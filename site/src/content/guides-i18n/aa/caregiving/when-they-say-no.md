@@ -1,34 +1,34 @@
 ---
-title: "Kas-Kallaco Luk Yan Num Qagitto Cinise Yimki"
-seoTitle: "Kas-Kallaco Luk Yan Num Qagitto Cinise Yimki"
-description: "Kas-kallaco luk yan num qagitto ciniseh gibbata sabbata, aakamah aban taamoomi, caddinoonum kee xakkiimih xaqut geytima waktiti."
+title: "Dementia-le num taamá faxewaay, yifoofeh yan waqdi"
+seoTitle: "Dementia-le num taamá faxewa waqdi"
+description: "Dementia-le num taamál faxewaah hinnay yifoofeh yan sabab, kak badalalsi haytoonu, kak waaso haytoonu, kee yifi kataysima waqdi daktarâ fan gexim."
 section: caregiving
 order: 3
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kas-kallaco luk yan num maleeyo yoome waqdi, sahhayuk oggolaay sarrah
-  wacyi culus ama aka fantaaxaw kaah hayisa. Ciniyyo fan-faniinik sabbata le:
-  taama gibiduk geytimtam, carok abnissit akah tantaw, dalka, jabu, xala ama
-  caracarak garab-baxo. Cinal maangacinaay macadlisina. Culaalayisa, namma
-  doora kaah hayisa, ama qokol kaak essera. Wakti caddod sissikuk gacta caalat,
-  xagan dhiibi kaxxa bicak sarrah takkem, sissikuk xakkiimih xaqut geytimtam faxximta.
+  Dementia-le num «mali» iyye waqdi, nagay kak oggol, kaadu lakal abto, hinnay
+  kalih taama kaah yace. Faxewaam baadoy sabab-le: taama xagar hinnay qaynat
+  koh yan, daddabe, dabi, qulul, hinnay sawtâ fan xagar. Maysabac, maxag.
+  Xaqi, nammay dooro kaah yace, hinnay kay cato faxa. Taatag hinnay sissik
+  badalalsima abto, qusuusiyyan cudur hinnay dawa qaynat lakal, daktarâ fan
+  sissik gexi.
 keyPoints:
-  - "\"Maleeyo\" cinaay gaba kaak kacan maxco kinni, gibda xaloonu hinna."
-  - "Ciniyyoh sabbata tan: gibidiyya, carok abnisiyya, dalka, dhiiba, manno-way ama caracara."
-  - "Gaba kaak kalah, wadaay sarrah wacyi culus, aka saaqatal ama culaalayise gurral hay."
-  - "Taama abito kaak esserak, qokol kaak essertam baxaabaxsa le afo le."
-  - "Macadlisina, maangacina, massa-massa maabinina. Sissik-maqaaneh kaat mayasaysacina."
-  - "Sissikuk gacta caalat, dhiibiyya ama cusub xarashah sarrah takkem, sissikuk xakkiimil orbisan."
+  - "«Mali» yab abtô faxxa yab, kak yiggirgiray faxxa taama hinna."
+  - "Faxewaam baadoy sabab-le: xagar, qaynat, daddabe, cudur-le, raaxo-le way, hinnay baaxô xagar."
+  - "Kot kak gutuq, wadir, kaadu lakal, waqdi kalah, hinnay taama saalah kak xayi abal abto."
+  - "Kak cato faxaam, kay taama kak faxaamak tayseh."
+  - "Maysabac, maxag, maquiz, matirtir. Atu sissik hinnay marih fan guf kak abtaamih isik ixxic."
+  - "Taatag hinnay sissik badalalsima abto, qusuusiyyan cudur hinnay dawa qaynat yan waqdi, daktarâ fan sissik gexi."
 faq:
-  - q: "Taamoomik kullum gaba akak kacan mayalla?"
-    a: "Yeey, woo ayro xalayuk. Ittat koboxuuk daffeyan, muuziqa ankacisan ama baaxo tubleeniik xiqtam tekke. Num agar-agarak kulliimtih wacyi waaseek, xakkiimih xaqut iyyi, sabbatah kaxxa rooce-gacsi, jabu ama aka dhiibi elle yan mayalla."
-  - q: "Kulliimik manguk kicnon baaxooya maacinisan?"
-    a: "Qadoh kicnoonu sugeenim dambiik yantuk geytimtam xiqta, kas-kallaco xiqtoota gibdissa waqdi, woo numuk weelo-way elle geytimtam xiqta. Qagittok culaala taama kaah aba, ceelalloh karafitti koboxiyya darat aaxaguk saglaala, ama dareemut bustaan bica tubleeniik aaxaguk daabisa."
-  - q: "Kaah oggolisaamal maangacoo?"
-    a: "Maleey. Kas-kallaco numuk gibdissam kaat mangacisan waqdi, roocak kaxxa cabsi kee gibbat akak tamaate. Maleeyo oggolaay, walal gaca, sarrah aka wacayuk kaah culus ama fantaaxaw dooris."
-  - q: "Caalatih gacaayiti aakamah xakkiimih sissik-gacsi kinni?"
-    a: "Num meesik addat yan waqdi ama sissik dhiiba geytimek 17 lakqoh hayisa. Saaqootak ama ayroorak addat sissikuk gacta kaskas-bayo, bica kaxxa dhiibi ama cusub xarashat geytimtam, sissikuk xakkiimil iyyi."
+  - q: "Taamá inkih kak xayi (skip) haynaam nagay?"
+    a: "Yeey, ayro kulli. Inkih daffeynaah, muusiga ankacsinnaah, hinnay baaxó ableh daffeynaam xiqqi koh yace. Num sumaqittek tuddaguk inkih tu kak yifóofeh yan waqdi, kay daktarâ fan kaa xaagis, sabab qalbi xiqqi, dabi hinnay kalah cudur kaa elle qabah dudah."
+  - q: "Away (kak) faxxaamal sugeenim maca faxewaanaa?"
+    a: "Qaynat (hobby) kaxxa waqdi dementia xagar kak abte skillitte koh yaceemih, kaadu num saalfitah. Taamá inki qaybi kak xayi abal abto, elle malis: caxxa (buttons) dooroysaah, hinnay ubâ (sewing) kak badal, bustaanâ (garden) sidooca ableh."
+  - q: "Kak oggoltim faxaam qimmi?"
+    a: "Ayti. Dementia xagar kak abte taama numul yiggiram (agitation) kah yaceemih sabab kinnim. «Mali» oggol, yab badalis, kaadu lakal hinnay kalah innal kaah yace."
+  - q: "Abto badalalsima waqdi maca waqdi hatattama (emergency) kinnim?"
+    a: "Num balaa yan hinnay isbitaalih hatattama asta yan waqdi Agat qaxmeqe caagidi xayyos. Saacittek hinnay ayroorak sissik badalalsima xagar (confusion) hinnay abto, qusuusiyyan qandho, cudur hinnay dawa qaynat yan waqdi, kay daktarâ fan sissik xaagis."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -50,87 +50,87 @@ related: [caregiving/how-to-play-together, caregiving/communication-tips, caregi
 health: false
 ---
 
-Kulliim tamxixxige, qagitto ama gexsit kaat culusse, tohik sarrah "Maleeyo" yoome. Ama qagitto meqek tabeeh tablet foocat kak kalisan kee calcal afoh gacta. Taamay roocak cabsi leem kinni, kinnuk manguk geytinta. Ciniyyo kee gibbata fan-faniinik xiqtootu kinni, cina mayan. Woo afoh fan-faniinu aaxaguk geytimaanam sarrah tu akah abtan gurra sin taybulluh xiqta.
+Atu inkih massossoysite, taama hinnay gexo kaah yace, kaadu «mali» ankacsisitto. Hinnay taama meqe taagisneeh, tablet fixiik yiggirgiray, yab qaraaruk yamurruqu. Tah nanu elle qabnaah, baaxol maggo maral yamaate. Faxewaam kee yifoofim baadoy yab, siba hinna. Baadoy yab kinnim ifaahak, gaba kalih abtoonu kinnim koh tascasse.
 
-## Kas-kallaco luk yan num qagitto maacinisa?
+## Dementia-le num taamá faxewaah sabab maca?
 
-Fan-faniinik sabbata le, woh yaabak xiqe waay yanim takkekkay. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) iyyaanam, ciniyyoh xiqtootu taama abe wayto xiqtam ama abeynah meesitak geytimam takkem xiqta. Ta fan-faniinik xiqta sabbatittek tuut:
+Baadoy sabab yan — num usuk yab abuh dudewaamak lakal. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) yab: numul yiggirgiray (resistance) yan waqdi, num taama abuh dudewaam hinnay abuh kak meesitaam bayisuh dudah. Ama sababitteh tan:
 
-- **Gibiduk geytima.** Qagitto kassiita xiqtoota faxximta, kas-kallaco gibdissam kinni, num foocat duude waynam numut cisaaba le.
-- **Caroh abnissa kinni.** Kaxxa maray kaxxa-marih buxxah bica, caroh afoo kee caroh xiqtah meklit abnaan qagittol aaxagu duddan.
-- **Dalka.** Mangoh yan marih saaqat afoh xiqtootu dagoota. Gubal tuble [assah caroraq wacyi](/caregiving/late-day-restlessness/).
-- **Maysaxxaqayih dhiiba.** [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) qaddoosam: jabu, xinin wayya, xabuk abalaay ankacisa dhabe waynaanam, baqud-dhab, xala, faqa kee cusub xarashak yamaate dhiiba roocah gibbata akah maata.
-- **Mangoh tan caracara.** Kaxxa TV, mangoh tan marih yaaba ama buxxak koboxi kaxxa kaxxa-garab akah yaake.
-- **Maangaco.** NIA qaddoosam: Alzheimer dhiibik sabbatah gibda taamoomit maangaco, ama taariikaay mara kassisan gurral maangaco roocah xiqtootu kaxxaaxissa.
-- **Roocah daylo.** Kulliimtih wacyi waasaanam roocah dhiibak takkem xiqta, xakkiimih xaqut elle yaabaanam faxximta.
-- **Caxa-kutut wacyi waasaanam.** Kaxxa maray maleeyo iyyam akah oggolam kinni.
+- **Xagar koh yan.** Taama dementia xagar kak abte skillitte faxxaah, num marih foocal korsa abeemih saalfitah.
+- **Qaynat koh yan.** Umar-le mar, cartoonih sidooca, sing-song sawt kee qaynatih (kids) loowot abte taamá able.
+- **Daddabe.** Maggo mar ayro sallem xagar (energy) xiqqi-le. [Ayro sallem taamá](/caregiving/late-day-restlessness/) able.
+- **Qusuusiyyan raaxo-le way.** [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) yab: dabi, xin dudewaam, ablewaam hinnay ankacsawaam xagar, calool xagar, qulul, dabba, kee dawa qaynatih caalat (side effects) dabaqâ (distress) sababitteh tan.
+- **Baaxô xagar.** TV sawt-le, maggo yab, hinnay qari marih fan guf-le (crowded) koh yace.
+- **Kak gutuq (pushed) kinnim.** NIA yab: numul dementia xagar kak abte taama abam, hinnay taamá hinnay mar kak xaganaam faxaam, yiggiram (agitation) sabab.
+- **Qalbi xiqqi.** Tu kak yifoofeh yan waqdi, depression asta kinnim dudah, kaadu daktarâ fan kaa xaagis.
+- **Usun faxewaam.** Umar-le mar «mali» iyyaam meqe-le.
 
-## Maleeyo yeenik tu akah maaba?
+## «Mali» iyye waqdi maca abo?
 
-Maleeyo yaab sahhayuk oggolaay, sarrah baxaabaxsa ab: saaqata, qagitto, culaala gurra ama akah essertan gurra.
+«Mali» nagay oggol, kaadu inki tu badalis: waqdi, taama, xagar, hinnay kaah ixxica innal.
 
-1. **Ta saaqatal cinaay cab.** "Meqem, sarrah nakke." Tohik sarrah kaxxa rooce-gacsik maleh aka caalatat gaxa.
-2. **Sarrah wacyi culus.** Alzheimer's Association tascasseemik sarrah ama aka saaqatal wacyi culusan.
-3. **Culaalayisaay daggoysa.** Kulli qagittok tiya qokol. Gaba-sarik tiya qokol. Dago bica, dago doora, bicoosak caddol taturak yabbalan.
-4. **Namma doora kaah hay.** "Haada bica tullu kictaa hinnay muuziqa tankacisu kictaa?" Doorit akah hayteenik doora kaat gactam akah tamxixxige.
-5. **Taama abito kaak esserak, qokol kaak esser.** "Taam koboxiyyat yoo qokoltoo?" ama "Iyya bica kaxxam meqe?" Qokol faxximtam num elle geytintaam kee taamissi kaat abaanam baxaabaxsa le.
-6. **Atu esserak maleh eglisa.** Esserak maleh kaah garabal taama aba. Mangoh yan mari taama eglisek koboxan, eglise waay yaanekkay ittat sugtan waktit geytinta.
-7. **Maysaxxaqah fantaaxaw ama sahhayih taamal gaxa.** Dago gexsit, muuziqa, maaqo, sari bica, ama ittat [sahhayuk fanti-gaca](/games/calm-breathing/) caba. NIA tascasseemik kas-kallaco muuziqat, kitaabal ama gexsiitit gacisaanam xiqtam takke.
-8. **Isih faxa gurral abe kaah oggola.** Qagittok mekla fan-fanik abe kicek, kaat gaxa. Alzheimer's Association fanteenuk caddol tan gurra tascasse.
+1. **Waqdih abto.** «Nagay. Lakal.» Kaadu kalih taama fan gex, xagar (sigh) abewaamak.
+2. **Lakal abto.** Alzheimer's Association yab: lakal, hinnay ayroh waqdi kalah abto.
+3. **Xiqqiysi.** Taama inkih kak badal match inki. Towel inki, buxa (laundry basket) kak badal. Sidooca xiqqiysi, dooro xiqqiysi, sidooca ifil hayis.
+4. **Nammay dooro yace.** «Kimbirih sidooca ableh hinnay muusiga ankacsittam faxxaah?» Dooro aamil kaah yace.
+5. **Taama kak badal cato faxa.** «Ama tu dooroysuh cato yoh abtaah?» hinnay «Inki (which) midi (color) kak meqe koh yaceem ixxicaah?» Cato faxaam, taama (test) kak faxaamak kalah kinnim.
+6. **Atu isik abto.** Kay garil taama isik taagis, kaah ixxicaamak. Maggo mar taama yan waqdi kak cula, kaadu culewaamak, atu wadî luk waqdi kak duudde.
+7. **Qusuusiyyan hinnay raaxo-le taama fan gex.** Gexo xiqqi, muusiga, qulul, buxa (laundry) xagar, hinnay [calm breathing](/games/calm-breathing/) wadî. NIA yab: muusigâ, kitâb hinnay gexô fan xin (attention) uyfis.
+8. **Usun innal abto.** Qanun (rules) iyye innal kak badal abam faxan waqdi, wadî luk gex. Alzheimer's Association yab: badalalsi (flexible) kinnim.
 
-## Rooca gibbata waqdi tu kaak maaxa?
+## Yifoofe waqdi maca iyya?
 
-Sissik-maqaane gaba kaak kelaay, afo qunxoosaay sahhayisa. [Alzheimer's Association agitation gudgud](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) tascasseemik gaba kaak kelaay oggol essera, sahhayu le meqe yaabat gaxa, namma doorik doorit hayisa. Yaaba meqe gurral iyyinam:
+Sissik, sawt xiqqiysi, kaadu nagay kaa hayis. [Alzheimer's Association guidance on agitation](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) yab: kot kak gutuq, idini ixxic, nagay yab abto, kaadu nammay dooro fanal tirtó dooro kaah yace. Ama innal yabitte:
 
-- "Yoo duma, ta qagitto gibda. Cabno."
-- "Atu meqe gurral tanta. Anu kok garabal aniyo."
-- "Aka taamal yoo qokoltu saaqat litoo?"
-- "Aka fantaaxawat shaahi cabnoo?"
+- «Qafu yoh ab, ama taama koh xagar. Wakti.»
+- «Atu meqe abta. Anu garil koh yan.»
+- «Kalih tuuh cato yoh abuh waqdi-laa?»
+- «Shah inki inkih nakmeh-laa?»
 
-Tohik sarrah kaxxa xawoh abe kalik qagitto caba. Ni [communication tips](/caregiving/communication-tips/) addat mangoh tan maxcootat geytinta.
+Kaadu taama dabaqâ (big deal) abewaamak wakti. [Yab abtih (communication) tips](/caregiving/communication-tips/) maggo yab-le.
 
-## Tu kak mayasaysacoo?
+## Maca kak waaso?
 
-Tenneek yamaate abnissitte caalat mangacissaam takke.
+Baadoy caalat (natural) yan yab taama xagar (worse) abta.
 
-- **Cadlisiyya ama maangaco.** "Koo, gaba kelaay tiyaaba ab" ama "Kicnitom" iyyam maqaane mayacta.
-- **Esser-esser ama massa-massa.** "Taam taaxige" ama "Maleey, woo tiya kosa" iyyam kaxxa gibbat akah maata.
-- **Koolat haytam.** NIA dacayri abeytiitih tascasseemik kas-kallaco dhiibi kinni, woo num hinna woo abnissak sabbata kinni.
-- **Sissik-baxa ama caddol garab-baxo.** Alzheimer's Association afo qunxoose waynaamak, meesit yubulliyeeniik, caddol baatooyak, caracarak, calcaluk, agag-waynaamak ama cadlisiyyak meesitaanam tascasse.
-- **Rooce-dhabat haytam.** "Koo sabbatah aam bicise" iyyam namma marak rooca waytissa.
-- **Migaqa carit haytam.** "Cina num" ama "Gibda num" iyyam fan-faniin sabbata cawissaay baxsale xalo akah dhabta.
+- **Maysabac, maxag.** «Am, inki kalah» hinnay «Ama tu faxxa» xiqqi cato-le.
+- **Maquiz, matirtir.** «Ama maca kinnim taaxige» hinnay «Ayti, woo midi korsa» dabaqâ (pressure) osisa.
+- **Isik maqimmi (take personally).** NIA yab: cudur, num hinna, ama badalalsi sabab.
+- **Guf, sissik.** Alzheimer's Association yab: sawt masoossoysin, meesitaam mataascasin, matirtirin, magufin, makabxin, maqaybin, madirqin, maysabacin, kaadu kay ablewaamak taatag (sudden) sool maabin.
+- **Qalbî (guilt) mahaysin.** «Ama inkih koh massossoyse» nammay sin dabaqâ (worse) koh yace.
+- **Maqaybin (label).** «Xagar-le» hinnay «dabaqâ-le» iyyaam sabab (real reason) qellisaah, xalluh xagar koh yace.
 
-## Mangoh tan ciniyyoh sabbata mannal garca?
+## Faxewaam kak badalalsima waqdi sabab maca kinnim sidoc geyah?
 
-Kulli saaqatal ayroorik tiya ama nammayot warqaqat elle gina. NIA tascasseemik abnissih gacaayiti ginaanamaay dacayri haytam kee xakkiimih mara xalo aaxagu qokla.
+Sumaq inki hinnay nammay kataysiis (note) xiqqi hayis. NIA yab: abto badalalsimaam kataysaam, cato-li mar kee daktar (health care providers) innal (pattern) geyah, kaadu sabab geytah.
 
-Kutbe:
+Kataysiis:
 
-- ayrok saaqata;
-- kaat culusseenim kee akah essertan gurra;
-- sin garabal sugeem (caracara, daddal-mari, TV);
-- mannal xine, yakme, yacbe kee baqud-dhabat gexe saaqata;
-- cusub xarash ama dhiibi yamaateem.
+- ayroh waqdi;
+- maca yaceeh, sidoc kak ixxicte;
+- koo kaxxa (around) maca yan (sawt, guest, TV);
+- sidoc xine, sidoc yakme, sidoc yakmeeh, kaadu maca waqdi bathroom kak yufne;
+- dawa qaynat hinnay cudur dabaqâ.
 
-Kulli gurrak tuut sissikuk caddol yamaate: 4 saaqatak sarrah cinaam, tiya qagittol cinaam, ama TV yaake waqdi cinaam. Family Caregiver Alliance [guide to dementia behaviors](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) qaddoosam: num mekla madudna, kinnuk ninke abnissa kee sin garab baxaabaxsa abnu duddan.
+Innal sissik ifa: faxewaam 16:00 lakal, taama inki-l, hinnay TV yan waqdi-l. Family Caregiver Alliance [guide to dementia behaviors](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) yab: num mamadallina, nanu nî caalat kee baaxó madallina.
 
-## Ciniyyo kee gibbatah caalat xakkiimil mannal yaaban?
+## Faxewaam hinnay yifoofim daktarâ luk waqdi yab abo?
 
-Sissikuk, dagal ama dhiibik xiqtootat abnissa gactek xakkiimil yaaba. NIA qaddoosam: sissikuk gacta abnissitte, xagan dhiibi ama cusub xarashak sarrah tekkeemik, sissikuk xakkiimih xaqut orbisan.
+Abto taatag, sissik, hinnay cudur asta luk badalalsima waqdi daktarâ luk yab ab. NIA yab: taatag hinnay sissik badalalsima abto, qusuusiyyan num cudur hinnay dawa qaynat yan waqdi, daktarâ fan sissik gexi.
 
-Taam tubleeniik xakkiimil sissikuk yaaba:
+Ama tu ablek daktarâ fan sissik xaagis:
 
-- saaqootak ama ayroorak addat sissik kas-kallaco ama kaxxa gacaayiti;
-- dhiibak xiqtootu, caddol afaaqu, maysaxxaqa aalle waytam ama gexso gibdissam;
-- bica kaxxa dhiibi ama aka xagan xiqtootu;
-- cusub xarashak sarrah abnissih gacaayiti;
-- kulliimtih wacyi waasaanam, rooce-xabiyya ama agag-wayto namma ayroorak dagal tekkeemik;
-- maaqo kee cabti cinam.
+- taatag xagar (confusion) hinnay saacittek hinnay ayroorak kaxxa badalalsi;
+- dabi asta, innal «wincing», qaybî (part) xagar, hinnay qaynat gexo dabaqâ;
+- qandho hinnay cudur asta;
+- dawa qaynat hinnay badalalsi, lakal abto badalalsi;
+- inkih tu kak yifoofeh yan waqdi, ooh (tearfulness) hinnay kak gutuq (withdrawal) nammay sumaqak tuddaguk;
+- akme hinnay yakme dabaqâ.
 
-Alzheimer's Association sissikuk yamaate abnissih xakkiimih sakbisiyya tascasse. Family Caregiver Alliance dhiibik sabbatah takkem xiqtaamih sabbatah xakkiimil yaabaanam tascasse. Xakkiimih yaabak maleh xarash maleey yaanaay, cabaay ama baxaabaxsa maabinina.
+Alzheimer's Association yab: num abto asta-le waqdi, qusuusiyyan taatag ifa waqdi, daktarâ fan xagar (thorough) checkup abam faxe. Family Caregiver Alliance yab: daktarâ luk yab ab, sabab abto xagar (problems) cudur sabab-le kinnim dudah. Daktar hinnay dawa-li num luk yab abewaamak dawa inki maagura, maagab, mamadala.
 
-Num meesik addat yan waqdi ama sissik dhiiba geytimek, 17 lakqoh hayisa. NIA tascasseemik woo num kas-kallaco leem sissikuk qaddoosaanam kinni.
+Num balaa yan hinnay isbitaalih hatattama asta yan waqdi Agat qaxmeqe caagidi xayyos. NIA yab: dispatcher kaa ixxica num dementia-le kinnim. Qalbî (anger) taama (physical) yakke waqdi, hatattama (safety) abtoonu [anger and aggression in dementia guide](/caregiving/when-anger-becomes-aggression-with-dementia/) able.
 
-## Tu abeek kalah sugnek meqee?
+## Inkih tu abewaamak nagay?
 
-Yeey. Tuut ayroorak addat kulli qagitto dagok sugteenim meqem kinni: ittat daffeyan, gaba ittal haytan, kicnon muuziqa ankacisan, ama daaqatak haada tubleeniik sugtaanam. Toh kallaaku hinna. Ni [guide to playing together](/caregiving/how-to-play-together/) qaddoosem sissikuk cabaay, ama eglise wayto meqe gurra akak takkem kinni.
+Yeey. Ayroorak inki, taamá kak meqe taama mali: inkih daffeynaah, gaba xagar (holding hands), record faxxaamih ankacsinaah, hinnay fitto (window) kak kimbir ableh. Tah korsa hinna. [How to play together guide](/caregiving/how-to-play-together/) yab: taama sissik wakti, hinnay inkih taagisaamak, meqe (right) kinnim maca.

@@ -1,37 +1,36 @@
 ---
-title: "Dementia-luk yan num arik gaco korisa waqdi"
-seoTitle: "Arik gaco korisan waqdi: Iyyan qokol"
-description: "Dementia lih yan num arik yanim arik gaco macah korsa, iyyan qokol, sabab-le taamoomi, kaadu awqu faxek nagaynan edde yaaben gita."
+title: "Dementia luk sugte num qari gexxaay faxa waqdi"
+seoTitle: "Dementia: Qari gexxaay faxa waqdi maca edde iyya"
+description: "Dementia luk sugte num qariik yani waqdi inkih qari gexo faxa sabbatah, maca edde iyya, xabcin kinnu qafiytah abtoodu, kaadu gexaabuh gaca waqdi nagayniitih dacrissa."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
-  Dementia-luk yan num arik gaco korisa waqdi, "ari" iyyaanam maggo waqdi
-  nagaynan kee wadirih araca kinnim iyyaanamak sa dabqa hinna. Arik
-  yanim kaah qaddoosuh madaadirina. Yab kaak oggola, nagaynan edde
-  yanim kaah qaddoysa, arik kaak essera, tohik lakal xannal boola,
-  muuziqah, qunxu maxco, giclo hinnay salfan taamât fanah tabsa.
-  Qulul, xabco, suwwayti faxiyya hinnay biyaakak essera. Gabbi-gabbiik
-  ugtek, xakimtô fanah seeca.
+  Dementia luk sugte num qari gexxaay faxa waqdi, “qari” mango waqdi nagayniitih
+  ascabukiyyi akke waytek, wakri tatre aroocat qari kinnim takkay immay, buxá
+  mayanna. Isi qariik yaniyya itta yayseecin. Isi ascabukiyya oggol, nagay yaniyya
+  diggoys, qari kinnim kaa essero, tohuk lakal taswiirih daylis, gabaa, qado
+  caddo, gedda akke sahlin taama edde gex. Qafiyat, lee, daaco akke lakimi faxam
+  yekkekkih cubbus. Usuk siirittak qimmisse waytek, isi doktori seece.
 keyPoints:
-  - "\"Arik gaco faxa\" iyyaanam maggo waqdi \"nagaynan maaxago hinnay mano massah mayana\" kinnim iyyaanamak sa adreesi essero hinna."
-  - "Arik yanim kaah qaddoysiyya hinnay madaadaru gibdinaano korsa. Tohik sah aabbinah yab kaah oggola."
-  - "Arik yaabo kaak essera, tohik lakal boola, muuziqah, qunxu maxco, giclo hinnay salfan taamâ fanah kallaaysisa."
-  - "Biyaakitan sabab wagita: qulul, xabco, suwwayti, biyaaka, dacaytu hinnay yabxi, carooriyya, xiinaano."
-  - "Kullim carra carrah takkek, sundowning takkem duuda; dumaa kee galtó meqe diifu qokola."
-  - "Awqu geytimuh diggi hayta nagaynan heela diggoysa, kaadu caddok taturte giddih xakimik garca."
+  - "“Anu qari gexxaay faxa” mango waqdi “Anu nagay hinna akke raaqa iyya” kinnim takkay immay, adresex faxa mayanna."
+  - "Yayseeciyya akke isi qariik yaniyya elle celsiisi mango waqdi ascabukiyya ossokokqiyya. Tohuk sissikuk, ascabukiyya gacsa."
+  - "Qari kinnim kaa essero, tohuk lakal taswiirih daylis, gabaa, qado caddo, gedda akke sahlin taama kaa xayyos."
+  - "Bicissa duudam faxximtam cubbus: qafiyat, lee, daaco, lakimi, kulsa akke qorra, xongolo, dagana."
+  - "Kulli carra saaku ukkuq kinnim yekkek waytek, ayró bada kinnim takkay duudam; meqe caalat kaadu meqe ifu kaa catam duuda."
+  - "Usuk gexaabuh gaca waqdi nagayniitih dacrissa, kaadu siirittak qimmisse milallaagitte waytek isi doktori seece."
 faq:
-  - q: "Yi ina dementia-luk tan num arik tanik macah arik gaco korissaa?"
-    a: "Dementia taaxige dabqoobik taamoomi hebeltoh ginah caraysisuh takke, kaadu mari dumi manô waqdih giddol yaninkah aagaran. \"Ari\" iyyaanam dumi baxoyna dabqa hinnay nagaynan kee salaamatta faxiyya akkuk geytimta. Toh kaah xawisiyyak aabbinat cato abaanam aysuk geytimta."
-  - q: "Arik gaco faxa yiyan waqdi maacah iyyuu?"
-    a: "\"Tah nagay nan araca, anu koo lih suga\" axcuk egeera, tohik lakal \"Ku arik yoh maqaissaay\" iyya. Yab kaak oggola, boola hinnay muuziqa kaah tacee, qunxu qeebi hinnay qunxu giclo kaah kallaaysa. \"Koo arik tan\" iyyaanamik xayyow, toh usun bayuk yaninkah qambalisaamat gactamih taagah."
-  - q: "Wadirlik arik gacenna iyyaanam maqaanee?"
-    a: "Buxaaxi kee dementia-h taamita koxxoomi a yaabal baxsa le. Maggih maray meqe ruffo kee kallaaysot qimbisa, kaadu duma nummâ yab gaba korsa waqdi xannal baxsalem iyyaana. Wonna hinnay hebelto dooritit kaxxa racmat kee konnow le gital gaca, kaadu kay aagaru manaqqoofina."
-  - q: "Dabqak awqu faateenik maacah abuu?"
-    a: "Guranayto koboxsa, kaadu usun gexaanamal waasô kalah gita lih gexa; qunxu giclo kaxxa faxo karsah tan. Dumaak nagaynan heela diggoysa, ID gaba-damiit, afaafih bilbila, kaadu fooca dumi boola bicisa. Usun bayeenik, amol qimbisa gurrusiyya, kaadu 15 daqiiqat geytam kalteek 112 seeca, num dementia lih yanim qaddoysa."
-  - q: "Xakimtô fanah seecaam kaxxa faxo aydoolee?"
-    a: "Essero hinnay bartaabaro gabbi-gabbiik ugtek hinnay saaqaat kee ayroorat kaxxa baytat gactek xakimtô fanah seece, kaxxa xiiniso, cusub daawa hinnay suwwayti biyaakih maaxagot. Gabbi-gabbiik uguta bartaabaro delirium takkem duuda, toh xakimtô kaxxa cato faxxa. Num qibnayto fanah radak tekkay tektek duddah 112 fanah seeca."
+  - q: "Inki inna, dementia luk sugtey, qariik tani waqdi qari gexxaay faxxaama maca sabbatah?"
+    a: "Dementia qariik tani aroocah taniyya qellissam duudam, kaadu mari wakri tatre waqdi manol yan innah ascabuk yekkekkah. “Qari” qunxamari qari akke nagay kaadu raaqa geyiyya ascabukiyya kinnim takkay duudam. Isi elle yan arooca kaa tiysissaanam edde gacsaamak, kaa ascabukiyyah gacsaamah meqem."
+  - q: "Usun qari gexxaay faxeenih waqdi maca iyyaanam faxximta?"
+    a: "“Atu edde nagay tani, anu kok luk ane” itta iyyaay cubbus, tohuk lakal “Ku qari kinnim yoo waris” itta esser. Kaa gacsa, taswiir akke gabaa kaa luk naba, kaadu lee akke xiq geda kaa xayyos. “Atu qariik tani” itta edde asgalliyya elle iyyaanam edde weec, usuk isi dirabboyseh yan innah ascabuk duudam."
+  - q: "“Sarrah qari gexna” iyyaanam meqee?"
+    a: "Buzaaxá kaadu dementia eglaaliiyih makaadooti taama fokkaaqoh tani. Mango mari inkih digga le racmattaay edde kuriyya qimmisak, kaadu numma ceela duudewaytam num akkewaytam akkol tani waqdi qagitah daggo dirab elle xayyosan. Atu faxxa haytam faxximtaamak, inkih xabcinno kaadu caalat luk tani, kaadu isi numma kinnim akkewaytam tukkume weec."
+  - q: "Usuk buxaak gexo gacan waqdi maca abtam faxximta?"
+    a: "Raaqata, kaa waasenim edde abah kaa luk gex. Xiq geda mango waqdi kaa gexo faxiyya raaqissa. Nagayniitih qellaamat inkih bicis, ceelalloh ID bilqa, qari af afaaf edde aba sinta kaadu xayih yan taswiir inna. Num barse waqdi, xayyowte aroocah nagay yani arooca cubbusay, awayih yan boliis akke qawwalayla xayyos. Gaba yaceenimih qaddose waqdi edde qambis."
+  - q: "Waqdi doktori seecam faxximta?"
+    a: "Esseri akke qellissiyya siirittak qimmisse waytek, akke saaqatah akke ayró fanal kak geytimte waytek, baxxaqqa luk kulsa, qusba dawa akke daacoh inkiiyih infeksiyonih asta iyyeenih waqdi, siirittak isi doktori seece. Siirittak qimmisse qellissiyya delirium kinnim duudam, usuk qawwalayla dacarsi faxa. Fayxi yani num yekkek waytek Agat qaxmeqe caagidi xayyos."
 sources:
   - title: "'I want to go home' - What to say to someone with dementia in care"
     publisher: "Alzheimer's Society"
@@ -51,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -68,87 +70,87 @@ related: [activities/visiting, caregiving/repeated-questions, caregiving/late-da
 health: false
 ---
 
-"Arik gaco faxa." Maggo buxaaxih ta yaaba aabbiyya kaxxa gibdi yab kinnuk geytima, xannal ku dacarsituh tan num isi dabqih baroocal daaciseh yan waqdi. Ta haala kaxxa mayso le, dementia-h kulli gaddal takkem duuda, kaadu ta yabát sabab-le, meqe gital gacsa heela tan. Ta gilqo ta yaabak macah kinnim, iyyan qokol, tohik ugutak meqe taamoomi, kaadu nagaynan heela diggoysiyya qaddoysa.
+“Anu qari gexxaay faxa.” Mango buzaaxah, ta atu dacrissa num isi qariih daffeyak yan waqdi yabbixxeenimih gibdi maxcok takkay duudam. Takkay mango waqdi yekkekkah, dementia kulli waqdi tellemmo duudam, kaadu raaqah kaadu abaanam duudewaytam caalat tan. A galih, ta yaabawoh mango waqdi maca kinnim takkay duudam, maca edde iyyaanam faxximta, wakri xabcin kinnu qafiytah abtooduh cataam duudam, kaadu nagay yan innah maca abtam faxximta ascossa.
 
-## Macah dementia-luk yan num arik gaco korisaa?
+## Dementia luk sugte num qari gexxaay faxaama maca sabbatah?
 
-Maggo waqdi, "ari" iyyaanam dabqak sa nagaynan kee wadirik tan aagaru. Alzheimer's Society qaddoossah tan ginah, toh dumi manô dabqak nagaynan hinnay meqem faxiyya kinni. Dementia dumi taaxige dabqoobik taamoomi hebeltoh ginah caraysisuh takke, kaadu num isi baxaabu kassiiseh yan waqdi hinnay baxiitik dumi aracal yaninkah kassiisam duuda.
+Mango waqdi, “qari” aroocak raaqah ascabukiyya kinnim takkay duudam. Alzheimer's Society usuk raaqa kaadu nagayniitih ascabukiyya, akke wakri tatre aroocak qari kinnim takkay ascossa, qari buxá kinnim hinna. Dementia qariik tani arooca qellissam duudam, kaadu num tatre waqdi manol yanim ascabuk duudam, wohuk qunxamari qari akke isi xaylo dabqisinnem qari.
 
-Ta yab kaxxa cusub sababik ugteemik xawissiyya takkem duuda: qulul, xabco, suwwayti faxiyya, biyaaka, dacaytu hinnay yabxi, carooriyya, xiinaano, hinnay gibdi culumluk sugaanam. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) biyaaka, culum, inkiinot sugaanam, maanoona kee daawayti giddik ugutta heela agitaasiyoh sabab kee caalat kinnim qaddoosa.
+Ta yaaba wohuk ayro wadiril tani caagid yanim elle celsiisi kinnim duudam: usuk qafite, le faxa, daaco gexxaay faxa, lakmi le, kulsa akke qorra geya, dagane, dubuk yane, meesite, akke xongolok wexxe. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) lakimi, xongolo, dubuk yan, caalatih milallaagittey kaadu dawa garci sabbatah ascabukiyya edde osissa.
 
-## Arik gaco faxa yiyan waqdi maacah iyyuu?
+## Usun qari gexxaay faxeenih waqdi maca iyyaanam faxximta?
 
-Yaabak sa aabbinat yab gacsa. [Family Caregiver Alliance](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) num bayuk yanim qaddoosiyyak xayyow iyya: ken aagaru numma, tohik ugutak dumaak meqe ruffo kee nagaynan kaah cula, tohik lakal xannal kallaaysa.
+Yaabaah hinnaak, ascabukiyyah gacsa. [Family Caregiver Alliance](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) num dirabbo yanim kaa diggoysiyya gactaam elle qellissa: isi ascabukiyya numma, tohih sabbatah inkih racmattaay diggoys, tohuk lakal xabcinno luk edde kuri.
 
-Meqeh qokola qangaraara:
+Mango waqdi cataama yaaba:
 
-- **Aabbinah migaq ece.** "Arik tan mano koo xagteh tanik mabla le."
-- **Nagaynan edde yaaba.** "Tah nagay nan araca, anu koo lih suga." [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) kaxxa salfan yaaba qaddoosa "Koo arike nagaynan leet tan."
-- **Kassit kallaaysa.** "Ku arik yoh maqaissaay. Ku kusina mannak sugtee?" Dumi manok esseraanam duma aysuk geytimta toh kaah yoo esseriyyak sa.
-- **Inkih hebelto taama abina.** "Dumaak shaahi qunxu kubbaaya dafeynaay," hinnay "Ta foocâ carqoobik yoo qokoltaa?"
+- **Ascabukiyya migaaq.** “Atu qari fakkiitiiy kinnuk yable.”
+- **Diggoys.** “Atu edde nagay tani, anu kok luk ane.” [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) sahlin yaaba “Atu edde nagay tani” elle xayyossa.
+- **Kaskasso essero.** “Ku qari kinnim yoo waris. Ku caddo macak sugte?” Ayro kinnimih tatre kaskasso esseri, asaaku kinnimih esserik raaqah duudam.
+- **Inkittih caagid xayyos.** “Naharat shaahi inxuqna,” akke “Ta foociil yoo catu duuddaa?”
 
-Meqe af kee gaba gabaat haytam, usun gaba xagut faxeenik, yaabak kaxxa meqe caalat tacee.
+Xabcin le xongolo kaadu, usuk faxek, gabal gacak, yaabaak mango kinnim warissam duudam.
 
-## Macak waytaamuu?
+## Maca abtam edde weecam faxximta?
 
-- **Madaadaru hinnay qaddoosiyya.** "Akkuk arik tan" hinnay "Tah 40 sanatak ku dabqa kinnim" dementia qambalissam gibdinaano tacee, kaadu bayuk yanimih qambalisaamat gacta.
-- **Esseró gibdi haytam.** "Makassiitannaa?" hinnay "Adreesi aydol tan?" gibdinaano korsa.
-- **Kurrut afaafa alifiyya.** Usun yewqeenik, guranayto koboxsaay ken lih gexa. Inkit qunxu giclo gexaanam kaxxa faxo karsa.
-- **Sissikaytu way.** Arik yaabaanankah gaba kaah cula, tohik lakal yaaba korsa.
+- **Yayseeciyya akke ascossiisi.** “Atu away qariik tani” akke “Ta ku qariih temeete sanatah takke” usuk dementia gibdah abem kaa oggoliyya faxa, kaadu usuk dirabbo yanim kaa tiysissaanam innah ascabuk duudam.
+- **Essero luk catiyya.** “Mataasek maay?” akke “Adresex maca?” qellat ossokokqa.
+- **Hangit luk afaaf waasiyya.** Usuk gexo gacak, raaqata kaadu kaa luk gex. Xiq gedda inkittih mango waqdi kaa gexo faxiyya raaqissa.
+- **Sissikiyya.** Maysaasa korsaanamih nahar kaa qari kinnim kaa luk yanim edde waris.
 
-## Ta waqdi qokola taamoomi
+## Wakri xabcin kinnu qafiytah cataama abtood
 
-Yab kaak oggolteek lakal, sabab-le taama aagaru baysiyya kalik aysuk gacsa.
+Ascabukiyya oggoleh gexxek lakal, raaqah kaadu qariik tani abtood, usuk inkih waasenim kaal xiqxaqissam duudam.
 
-1. **Arik kee buxah boola wagita.** Xafot alifiyyat maqaise ("Woo buxah daqaara wagita") esseró kalik. Taleefoonit hinnay tablet-il, [Photo pairs](/games/photo-pairs/) ku buxah boola qunxu giddi-masso taamâ fanah korsa, kaadu boola ku aalaatit raqta.
-2. **Arik yaaba.** [Conversation cards](/games/conversation-cards/) dabqa, kusina, quliiyi kee ayroorat esseró tacee, hebeltoh bayisso le xawishshok kalah.
-3. **Kaxxa kobox le muuziqa kallaaysa.** National Institute on Aging muuziqa agitaasiyo karsam qaddoosa. Wagita [music activities](/activities/music/).
-4. **Qunxu maxco hinnay qeebi ece.** Qulul kee xabco giddih takkem duuda. Shaahi qunxu kubbaaya hinnay kobox le maxco dabqah mano kassisa.
-5. **Giclo gexa hinnay derak dafe.** Gurusiyya kee ayrok diifu qokola, aysaak carra carrak duma.
-6. **Taaxigen salfan taama ece.** Saaqo bicisiyya, carqoobi massoysiyya hinnay qasbi lee kariyya arik taama kassisa.
-7. **Kullim sissikaytuk karsa.** TV alifa, culum kee diifuk xayyow, kaadu inkih [calm breathing](/games/calm-breathing/) abina.
+1. **Qari kaadu buzaaxah taswiira uble.** Esseroomik sissikuk, galitte kee gabitte ab (ceelalloh, “A biqil uble”) iyya. Telefoon akke tablet addat, [Photo pairs](/games/photo-pairs/) isi buzaaxah taswiira sahlin ramaddoysiyya digirih korsitta, kaadu taswiira isi aalatat raaqak sugaanam.
+2. **Qari kinnim yabe.** [Conversation cards](/games/conversation-cards/) qari, caddo, qari xayyol kaadu ayro ayyaamah faxe essero sittalluk xayyossa, tirto gersi mayanna.
+3. **Usuk faxxa gabaa digir.** National Institute on Aging ascabukiyya raaqissaanamih caalat fanat raaqah gabaa elle qaddosa. Ni [gabaah abtood](/activities/music/) uble.
+4. **Qado caddo akke lee xayyos.** Qafiyat kaadu lee raaqinnal yanim innah yable duudam. Shaahi akke faxxa caddo qariik yanih xiq caalat kinni.
+5. **Gedda akke iro gexay daffey.** Angoyyaa kaadu ayro ifu cata, baxxaqqa luk ayro elle qimboh.
+6. **Qariik tani taama xayyos.** Sari dafeysi, qucba bicisi akke biqil le akah xayyiyya qari dacrisiyya ascabukiyya gacsa duudam.
+7. **Inkih caagid xabcinno ab.** TV baxiss, xongolo kaadu ifi gibda daggos, kaadu inkittih [xabcin ufuy ruubo](/games/calm-breathing/) edde gabbata.
 
-Inki heela kaltek, wadirlik gaca. Inkit salaamat dafeynaan meqe baxsalem kinni.
+Inki fakoot maaduudek, wadir fanah gersi gabbat. Inkittih raaqah daffeynaanamal meqe xalu kinni.
 
-## Sabab biyaakittam wagita
+## Atu bicissam duudam sababa cubbus
 
-| Wagita | Abaanam |
+| Maca cubbustam | Maca abtam |
 | --- | --- |
-| Qulul hinnay xabco | Qeebi kee qunxu maxco kaah ece |
-| Suwwayti faxiyya | Suwwayti gita kallaaysa, kaxxa culum maleh |
-| Biyaaka hinnay gibdinaano | Raba, gaba hebelto aracal hayta hinnay qoxxaani wagita, xakimik garca |
-| Carooriyya hinnay yabxi | Carqoobi massoysa hinnay daqayti diifu korsa |
-| Culum hinnay marô kobox | Culum maleh yan dabqâ fanah gexa, TV alifa |
-| Xiinaano hinnay daqarsiyya | Rammata, diifu xayyowsa, qunxu muuziqa faka |
-| Carra carrah takkem | Sundowning gilqo guba wagita |
+| Qafite akke le faxa | Lee kaadu xiq qado caddo xayyos |
+| Daaco faxa | Raaqah, hangit kal daaco arooca gexem kaa xayyos |
+| Lakimi akke raaqinnay | Uwway abiyya, exxa bagul waasiyya akke garcih digaalat innah asta ublay, isi doktori waris |
+| Kulsah akke qorrah geya | Sari akke qarih kulsa milallaag |
+| Xongolo akke mango mari | Xongolo daggoyte qari fan gex, TV baxiss |
+| Dagane akke kak taqabi geya | Raq, qari diimin, xabcin le gabaa digir |
+| Carra saaku | Gubal yan ayró bada caalat uble |
 
-Alzheimer's Society kassaara tacee ta essero ayroorat aydoole takkem wagitinaankah, maaqok duma, daahoorik lakal, hinnay carra carra. Heela aagaru meqem bicisa.
+Alzheimer's Society esseri waqdi, ceelalloh qado caddok nahar, geytuh wadir akke ayro culma waqdi, yanim qunxaaneyti kito abtam elle qellissa. Qafitte caalat inkih naharat bicissaanamah cata.
 
-## Xannal numma kaltaam maqaanee?
+## Qagitah daggo dirab iyyaanam meqee?
 
-Tah kaxxa yab kinnuk geytimta, kaadu meqe buxaaxi baxsa le gital gacta. Alzheimer's Society inki gital maqaaneh tan iyyaanam mayan iyya: numma hinna yab marat kaxxa culum cula, tohik taagah kay maqaane fanah wagitaay konnow le gital suga. Penn Memory Center xakimtî mabla numma duma kinnim, kaadu xannal meqe yab numma qambalisa gaba kalik callat akkuk geytimtam iyya, kaadu ken manaqqoofina.
+Ta numma qellissiyya, kaadu xabcin buzaaxá gersi gersi arac fanah yemeete. Alzheimer's Society inki tirto mayan innah tiysissa: daggo dirab mari mari ossotinaama geytimaanam duudam, tohih sabbatah numih meqe kinnim faxxa haytay, caalat luk tani. Penn Memory Center addat, isi co-director ascabukiyya numma caalat yanim qimbo kinnim, kaadu daggo xabcin dirab usuk numma ceela duudewaytam wakri nummah qagitak elle xayyosam duudam, kaadu isi numma kinnim akkewaytam tukkume weecinnay yanim tiysissa.
 
-Maggo dacaris mari baris gita geyte: nummâ ruffo kee kallaaysot qimbisa ("Bar tahal sugna, kaadu anu koo lih an"), arik daqarah madaadaru kalah.
+Mango dacrissiyya fante caalat geytah: inkih digga le racmattaay edde kuriyya (“Barra edde naqna, anu atu edde ane”), qari ankeh yanamih yayseeciyya kal.
 
-## Carra carrah kullim takkek macah abuu?
+## Kulli carra saaku akke bara tekke waytek maca abtam?
 
-Carra carrah duma ugtam hinnay kaxxa gibdinaano gactam sundowning iyyaanamak taaxige. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) aysuk meqe saaqaat heela, ayroh diifu kee taama, carra xiinaano xayyowsiya, kaadu kafeeyin kee alkoohil carrak wayya qaddoosa. Carrak duma diifu fakiyya qokola. Nanu bicisne [calm late-afternoon activities](/caregiving/late-day-restlessness/) meqe qokol le.
+Carra saaku waqdi qimmissa akke geytima raaqinnay mango waqdi ayró bada kinnim migaaqam. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) caalat caalat luk, kulli ayro ayro ifu kaadu angoyyaa, carra saaku xiini daggosiyya, kaadu ayro culma kafeen akke alkool elle qellissa. Ayro culmaah nahar ifitte uriyya kaa catam duudam. Ni [carra saaku xabcin abtoodih](/caregiving/late-day-restlessness/) catih gersi yab tan.
 
-## Awqu faxeenik nagaynan diggoysiyya
+## Usuk gexaabuh gacak nagay yan innah abiyya
 
-Arik gaco faxa iyyaanam gicloh awqu karsam duuda. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) dementia lih yan marak taban numuk leceeyi num inki waqdi bayam duudan iyya.
+Qari gexxaay faxiyya gexaabuh gexo fan gacsaam duudam. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) dementia luk sugte mari leeh num inki adda gexaabuh gexam duudam innah qaddosa.
 
-**Dumaak bica:**
+**Inkih naharat bicis:**
 
-- ID hinnay xakimtô gaba-damiit migaq kee taleefoon numbre le, kaadu carqoot migaq hayya. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and) MedicAlert kee Alzheimer's Association Safe and Found heela qaddoosa, toh lacag faxam duuda.
-- Afaafih bilbila hinnay kaxxa alifiyya qusba hinnay guba hayya. Inki num inkiinot ma'alifina.
-- Fooca dumi boola, kaadu gexaanam duudan aracoocik tiya bicisa, dumi dabqa hinnay taamâ dabqa innaah tanim.
-- Meqe quliiyik garca, kaadu taleefoon numbre kenah ece.
+- Isi migaq kaadu ku telephoon loowo luk ID akke dayla bilqa, kaadu isi sarih addat migaaqitte. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and) MedicAlert kaadu Alzheimer's Association Safe and Found tadeera elle qaddosa, usuk mekla faxaam duudam.
+- Qari afaaf edde aba sinta akke qaysoytiyya, kaadu fayya akke guba luk aliffe. Num dubuk edde kal alif weec.
+- Xayih yan taswiir, kaadu usuk gexaam duudam aroocah rooru, ceelalloh tatre qari akke taama arooca.
+- Amantitte xayyol tiysiss, kaadu isi loowo kaa xayyos.
 
-**Bayeenik:** amol qimbisa gurrusiyya; Alzheimer's Association maggo mari 1.5 mayil giddol geytiman iyya. 15 daqiiqat ken geytam kalteek, 112 seeca kaadu num dementia lih yanim qaddoysa. Num qibnayto fanah radak tekkay tektek duddah 112 fanah seeca.
+**Usuk barse waqdi:** xayyowte nagay arooca cubbusay, awayih yan boliis akke qawwalayla xayyos. Gaba yaceenimih qaddose waqdi edde qambis. 2021 [U.S. Department of Justice barre mari geytoh baaxoh kataysiyya](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) qaanoon dacrissiyya eglaali qaddose waqdi faxek maay innah tiysissa; kaadu dementia celsiisi asta fayxi le digaal kinnim qaddosa. Arooca aroocah gaba yaceenih caalat gersi gersi. Num dementia luk sugte kinnim tiysiss, ellecaboh geytimte arooca kaadu xayih yan taswiir kaa xayyos, kaadu isi amri elle cattam ab. Gersi catta num yane waytek, isi telephoon xayyowak daffeyem kaa esser. Fayxi sinni arooca atu dubuk edde goranto weec.
 
-## Aydoolat xakimtô fanah seecuu?
+## Waqdi doktori seecam faxximta?
 
-Essero hinnay bartaabaro gabbi-gabbiik ugtek, hinnay saaqaat kee ayroorat kaxxa baytat gactek xakimtô fanah seece. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) gabbi-gabbiik korisa haala, kaxxa biyaaka hinnay daawayti korsat lakal, duddah wagitaanam faxximtam iyya. Gabbi-gabbiik ugutta bartaabaro delirium takkem duuda, toh [NHS](https://www.nhs.uk/symptoms/confusion/) kaxxa sissik cato faxxam iyya; suwwayti biyaaka idaltot kaxxa sababa kinnuk geytima.
+Esseri akke qellissiyya siirittak qimmisse waytek, akke saaqatah akke ayró fanal kak geytimte waytek, siirittak isi doktori seece. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) siirittak akke sissikuk milallaagte caalat, baxxaqqa luk infeksiyon akke dawa milallaagitte wadir, siirittak cubbustam faxximta innah tiysissa. Siirittak qimmisse qellissiyya delirium kinnim duudam, [NHS](https://www.nhs.uk/symptoms/confusion/) qawwalayla cata faxximta innah tiysissa; daacoh inkiiyih infeksiyooni mango waqdi nabamari addat mango sababa kinni.
 
-Kaadu xakimtô duma geytimaanamal meqe kassiisa hayyaanam qokola, biyaaka, qansaru, xiinah gibdinaano hinnay daawayti heela kullim edde geytimtamih taagah.
+Caalat caalat luk qafitte yanim xayyowte geyiyya waqdi tiysissaanamal kaa cata, lakimi, raaqinnay, xiini caagidi akke dawa garci sababa inkih taniino duudam.

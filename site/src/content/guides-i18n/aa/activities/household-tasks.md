@@ -1,33 +1,32 @@
 ---
-title: "Buxah Taamoomi Kas Bayti Le Marah Abnookah"
-seoTitle: "Kas Bayti Le Marah Buxah Taamoomi: Kulli Saaku Taama"
-description: "Saraaciyya, baxsaabaxsaleh celta, maadiddah xiso kee alcaanissiyya kas bayti le marah meqe abnookah takke. Taamoomik xiso, madaaqissa kee aamin abtu duydam."
+title: "Dementia luk suge marah buxah taama"
+seoTitle: "Dementia luk suge marah buxah taama"
+description: "Sarooguk xabbacsa, bicisiyya, maaqid daffeynaay qunxah caddok afiyya dementia luk suge marah taama kinnon. Bicis, massosiyyaay nagayaan akah dacrisaanam."
 section: activities
 order: 8
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kulli saaku buxah taamoomi, fooxoota saraaciyya, kalsiita baxsaabaxsaleh
-  xiso, maadidda massoysiyya, meysar taagookiyya, daroorta baxaagissiyya kee
-  xabuuqih qokol abiyya kas bayti le numuh duma meqe qokolih gide yeceeh. Ason
-  yaaxigen taamoomi doora, kulli gide inki gersiitil keenit baxsa, sayfiita
-  kee kalaluk tan heeloora kalala, taama "cakkik" abak gacaanamik gaba elle
-  heenooxa meqe qaxut oggola.
+  Sarooguh xabbacsa, sharaba bicisiyya, maaqid daffeyna, qunxah qari matacsa,
+  caxaay lee kee qunxa caddok afiyyah catiyyaay takke taama dementia luk suge
+  numuy buxal numma catak geytuh gideh yan gexxa kinnon. Is yaxigeen taama door,
+  inki inkit addat bicis, qasbaday qayribi ayfafakah gexaah, taama "massoyse"
+  abak kalah, geyiyya faxximtaamuh qimmise.
 keyPoints:
-  - "Yaaxigen taama abiyya num buxah miroocah yanik yabaah meqe num kinnim aagarak qokla, tamaam taama elle temceh tan qaxuk mangoh tayse."
-  - "Kulli taama inki gersiitil baxsa, yaabenik gaba essakisa, gigibik yenen gersiita qaxumuk sinam gaba kalala."
-  - "Sayfiita, saytuntiyyah dawoom kee saabuun alifa baaxol heya, garcil xabuuguk duma girah butuunitte cuggaasa kee isik tibbideh tan kalalo heya."
-  - "Saraaciseenih yan fooxoota numuk fofit gariik saraacoonam mafaxximta. Tu gariik massoysoonu faxximtek, sarrah kee inti elle matabel aba."
-  - "Taama gituk yabek hinnay daabisa tekkeh tektek, xabuuqih gersiital madaara, wadirih waktil gariik abtaanam korsa, hinnay inki garcil gaca."
+  - "Yaxigeen buxah taama, numu tamaateh tanih yascasseenimih buxal geyiyya geytuh catak geytimta, taama melleb abaanam kalah mango waqdi faxximta."
+  - "Taama inki inkit addat bicis, yaab kalah, elle cab, gibbat yemeeteh yan addatta atu yabbix."
+  - "Sakiin, saytunno caxxaay detergent pod gacis, qunxa caddok afiyyah nahar caxxa buutamih daffe gacis hinnay isih culeh edde yabbixem akke."
+  - "Xabbacse sarooguh atu numuh foocah kaadu xabbacsaanam faxximtam mali. Faxe waytek, wadirih ab, num isih ubuk kalah."
+  - "Taama nakri geytimtek, sahalik yan addattah tabis, wadir waqdi gabbat ab, hinnay isinni elle daffey."
 faq:
-  - q: "Kas bayti le num annah yan buxah taamoomil qokol abuw duuda?"
-    a: "Mangi mari sartan saraaciyya, kalsiita celtaanam, shawkoota kee maqlagoota baxsaabaxsaleh xiso, maadidda massoysiyya, meysar taagookiyya, buxa daamiyya, fikissiyya, daroorta baxaagissiyya hinnay buuruk korsiisa abuw duudan. Num duma abak yen taamoomi dooraah a saaku abuw duudam yallih gexsit massoysa. Wadirih kaddoomil, inki gersiitil takke taama, fooxoota qallacissiyyak gacaanam, xiqtah gide takku dudda."
-  - q: "Kas bayti le num buxah alcaanissiyyal qokol abam aamin kinnii?"
-    a: "Aamin takku dudda, cuggaasaleh aagarak kee meqe xisoh sabatah. Sayfiita, saytuntiyyah dawoom kee kalaluk tan xayi heeloora intiik kalala, girah butuunitte alifa hinnay isik tibbide kalalo heya, numuh aamin taama yeceya, daroorik qaxuk dacrisiyya, korsiisa hinnay seexoota maasaysiyya innaanih tan taama. Girah buxal kalalih gide num dibuk maqaatina."
-  - q: "Hinnay heeloora gituk saraaceenik hinnay fokkaaqu heenik manna abnaa?"
-    a: "Elle caba. Fayxi inki garcil wakti dacrisiyya kee qokol abaanam aagarak gacaanam kinni, kacanle taama hantiseh gacaanam hinna. Tu cakkik gariik massoysoonu faxximtek, wadirih waddah dacrisaah num sin wayuk tabel aba, sinam tiddifeenim maagaran kal."
-  - q: "Qokol abaanam qeedenik manna abnaa?"
-    a: "Maanqo yaanam tama saaku taama ceyteh, daabiseyteh hinnay daacteh tanim kassiissuh takku dudda. Num matambina. Xabuuqih gersiitil xisa, keenik inki garcil gacanay ixxa, hinnay saakuk meqe waktil gariik essera."
+  - q: "Dementia luk suge numu maca taamah catak geytuh dudda?"
+    a: "Mango mari sarooguh xabbacsuh, sharaba bicisuh, maaqid saaku bicisuh, maaqid daffeyuh, qunxah qari matacsuh, buxak wasak edde kaxuh, fiyuh, caxaay lee kee afiyyah darik sabbatah addat xabbacuh duddan. Num naharat abe taama door, awayih abtuh duddaamal xakbis. Elle dambeyti addat, inki fankacta abtam, axcih napkin leeleysa, xiqtah."
+  - q: "Dementia luk suge numu qunxah addal catah geyiyya nagay yan?"
+    a: "Yeey, xayyos dacrisaay massoyse bicis leemik. Sakiin, saytunno caxxaay qayribi ayfakah tani gacis, caxxa buutamih daffe gacis hinnay isih culeh edde yabbixem akke, nagay yan taama, axcih xaas meceysa, xabbacsa hinnay saakuk qari edde yabbixiyya, numuh ucuy. Caxxi urtem fan, inkih kaa cab."
+  - q: "Is massoyse xabbacsin waytek hinnay qawwalalitek maca abtam faxximta?"
+    a: "Cabal caba. Hadal taama, isinni elle waqdi geyiyyaay tamaate kinnimih ascabiyya, massoyse xalu mali. Faxe waytam kaadu abtam faxximtek, wadirih qambaala, num kaa ubuk waqdi, is massoysinnemih yascasseewaamak."
+  - q: "Catah geyiyya yacinnin waytek maca abtam faxximta?"
+    a: "Mali yaanam, taama awayih gibdi, qellissam hinnay taqabi yanim takkay dudda. Dirqi kah hinnaabin. Sahalik yan gexxa gabbates, atuuy elle daffeyak geyiyya esser, hinnay wadir meqe waqdi kaadu esser."
 sources:
   - title: "Adapting Activities for People With Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -46,114 +45,114 @@ related: [activities/daily-routine, activities/middle-stage, activities/for-men,
 health: false
 ---
 
-Kas bayti le marak mangi mari buxah maaqisso xisiyya, mara dadalisiyya hinnay taamoh araca massoysiyyal tabanih sanatitte gexsen. Cakkik buxah taamal qokol aba iyyu keenih eceenim "isin amolladih a buxah num kinniiton" yaanam qasbi gital keenih tascasse. A kaskasso meqe taamoomi tiya, elle xisaanih tan qaxu, korsa tekkeh tektek elle madaaqissan gita, kee alcaanissiyya akah saytisaanih tan buxa aaminik heyaanih tan gita warsah.
+Mango dementia luk suge mari sanat kee sanat buxa taama, xaylo dacrisa hinnay taama arac massooseenih sugten. Qunxaan taamah cato esseranama "atu awayih elle buxal tanito" yaabah yable, gersi taama mango yabbixen waqdi waytam. A tamaati page taama tan taama, bicisaanama, weelol osissaanamaay qunxah adday sarooguk qari nagayaan akah dacrisaanam yaabbe.
 
-## Buxah kulli saaku taamoomi macah meqe abnookah takkee?
+## Buxah taama maca taama kinnimih meqe?
 
-Taamoomi meqem yaaxigeenim kee baxsaleh tan meqe fayxi akah leemih sabatah kinni. National Institute on Aging seexoota xaacissiyya, maadidda massoysiyya, buxa daamiyya, fikissiyya, warakitte baxsaabaxsaleh xiso, sara saraaciyya kee qaxba baxsaabaxsaleh celtaanam a [daily activities people with Alzheimer's may enjoy](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) elle warsen. Alzheimer's Association tascasseh maadidda massoysiyya innaanih tan taamoomi num [feel like a valued part of the household](https://www.alz.org/help-support/caregiving/daily-care/activities) akah abtu duuddam kassiissa.
+Buxah taama meqe, sabab is yaxigeenih tanim kee qalali hadaf leemi. National Institute on Aging saaku meceysa, maaqid daffeyna, fiyya, buxak wasak edde kaxxa, posata bicisiyya, sarooguh xabbacsaay qayxaffo bicisiyya [Alzheimer's luk suge mari ruftuh dudda ayro taama](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) fan yaabbe. Alzheimer's Association maaqid daffeyna numu [buxal qimmoh tan kinnaanih yascasseenimih](https://www.alz.org/help-support/caregiving/daily-care/activities) catak geytuh dudda yaabbe.
 
-Taama akah qimbisan baxsale sabat elle leeh yamaate. "A fooxootal yo qokoltu duddan?" yaanam "Abnooka abnu faxxaana?" yaanamik gaba elle oggolaanam xabbicowtah.
+Buxah taama is qimmisak geyiyya sabbatah le. "A sarooguh yoh catah geddam duddaa?" yaanam "Taama abtam faxxaa?" yaanak sahalih "Yeey" yaanam dudda.
 
-## Buxah taamoomik korsa takkuh meqem tiya?
+## Maca buxah taama gabbatesaanam meqe?
 
-Num duma abak yen taamoomik qimbisaah, a saaku abuw duudan gidal madaaqisa.
+Num naharat abe taama fan qimbis, tohul awayih abtuh duddaamal xakbis.
 
-### Sartan kee saara
+### Sarooguh kee buxah xabba
 
-- **Fooxoota kee saytuntiyyah sara saraaciyya.** Qaxiqaxaleh tan heeloora le sabata keenih yeceya. Fooxoota meqem: gituk saraacen wayek tu matakka.
-- **Kalsiita baxsaabaxsaleh celtaanam.** Walalluk tan kalsiita meysaral heya. Lammaay celta heeloora tabel gituk ceytek, namma hinnay sidoocah baxsaleh tan kulla doora.
-- **Massoysiyya kee gariik xiso.** Maadidda fooxoota, firashih kalloita hinnay seexootah fooxoota massoysak dalwaluk xisaanih. Tamaam sarrah saraaciyya ceyteh gide tekkeh meqe qokol takke.
+- **Sarooguh kee qunxa gacse xabbacsa.** Qunxa, dadla sarooguh le leemi kofoh ucuy. Sarooguh sahalik tani, massoyse xabbacsaamay waytam.
+- **Sharaba bicisiyya.** Bicte kinnaana maaqid fan daffes. Lamma bicisiyya gibbitek, namma aki nammay baxsale catiyya bisu qaxih edde hay.
+- **Leeleysaay qambaalisa.** Napkin, barti kado gersi gacse sarooguh leeleysam kee qambaalisam dudda. Xabbacsa mango addat yemetemik wadir, taham meqe.
 
-### Maadidda kee alcaanissiyyah araca
+### Maaqid kee qunxah adda
 
-- **Maadidda massoysiyya.** Inki araca elle massooweh tan inna tascasseh num akah kalalu heya. Tamaam ceytek, inki heelo gersiitil yeceya: "Kulli seexoh inki shawkata tiya."
-- **Maqlagoota kee shawkoota baxsaabaxsaleh xiso.** Saytun shawkoota, maqlagoota kee zibtih sayfiita dhabayallal walallisaah baxsaabaxsaleh tan sanduuqal heya. Qariileh tan sayfiita kalala.
-- **Seexoota alcaanissiyya.** Plastik hinnay mawaqa seexoota kee qaxu-le fooxa a taama aamin abah.
-- **Maadidda hinnay meysar taagookiyya.** Qabaxle fooxa kee saytun araca. Alzheimer's Association num maadidda gaba elle taagookak yenek fooxa keenih yeceenim, tama daacti le gaba meqe taamal korsaah akah qoklaanam kassiissa.
+- **Maaqid daffeyna.** Inki arac maaqid fan ceelotih daffes, num kaa elle abuh caba. Toh mango yekkel, inki ayro inki ayroh ucuy: "Tama saakuk kulli saakuh fork."
+- **Maaqid saaku bicisiyya.** Saytuna mali fork, malqacay subag saaku inki koobit bicis, qaskala le xaysul bicis. Qasba saaku edde hayin.
+- **Saakuk qari qawsa.** Digga mali plastik saaku kee leele sarooguh tah taama nagay yakke.
+- **Maaqid hinnay qunxah qari matacsa.** Lee gacse kee qalali aroca. Alzheimer's Association num isi gabah maaqid matacse waytek, gacse ucuy yaanam, yascasse mali abto taamah abah catak geytimta yaabe.
 
-### Buxah aracal
+### Buxah addat
 
-- **Fikissiyya.** Qaxu-le duster kee qaxiqaxale meysara, shaahi meysara hinnay kitaabitteh araca innaanih tanim.
-- **Warakitte baxsaabaxsaleh xiso.** Buxah faxxi hayte wayta warakitte yeceyaah dalwaluk xisa: cina, qaxba aba, sarrah faka. Cakkik biil kee lakqo warakitte kalaluk tan aracal heya.
-- **Qaxba baxsaabaxsaleh xiso.** Saytun qaabatte, kurraat kee warakitte baxsaleh tan sanduuqitteh addal heya.
-- **Buxa daamiyya.** Qaxiqaxale buxah daamiyya alcaanissiyyah baaxol hinnay buxah fofit, gabataabit daaba tektek.
-- **Daroorta baxaagissiyya.** Qaxiqaxale lee korsiishiyya kee gaba elle guftah tan daroorta.
+- **Buxak wasak edde kaxxa.** Leele dusteraay dadla qunxa arooca, axcih qunxa maaqid hinnay kitaaba kaxxa.
+- **Posata bicisiyya.** Faxe mali posatay kataalog bicisuh ucuy: dacrisiyya, qayxaffa, wadir fakiyya. Qunxaan biili kee ceek gersi aracal hayis.
+- **Qayxaffo bicisiyya.** Saytun leh qasa, quraaray waraaqi baxsale bicisseh yan qambaalisal daffes.
+- **Fiyya.** Qari dadla le geytek, baranda hinnay qunxah qari fan qunxa fiyya.
+- **Caxaay lee.** Qunxa, dadla lee caxxa edde tani caxaay lee caxxa fan lee akah.
 
-### Cuggaasale aagarak xabuuqih alcaanissiyya
+### Dacrisa luk qunxa caddok afiyya
 
-Xabuuqi alcaanissiyya meqe kassiis kee kacanle aagartoota gacissuh takku dudda. NIA num alcaanissiyyah heeloora gaaboysuh, miizaanaah, walallisuh kee korsiisuh, hinnay cakkik is yaaxige alcaanissiyya garih warisuh meqem kassiissa. Meqe taamoomi aak gacta:
+Afiyya naharat meqe ascabiyya gacsuh dudda. NIA numu caxxa edde geyiyya, makiyya, xabbacsaay akuyya, hinnay is faxxa caddo maca akah afiyyaanam yaabuh kaa caba yaabe. Meqe taama:
 
-- daroorta hinnay caxah caxmiixota xaacissiyya
-- buuruk korsiisa hinnay salad korsiissiyya
-- salaatah ayfaafi gabaaxawisiyya
-- qariile wayta sayfiyil gaqombot zibti heyaanam
-- kaqkih buuruk sinil heyaanam
-- biitsah amol heeloora heyaanam
+- xaas hinnay caxa meceysa
+- afiyya darik hinnay qammi salaata xabbacsa
+- letus qasa ciggiila
+- qasba mali sakiin luk toost fan subag akiyya
+- cookie afiyya darik xaysul daffeyna
+- pizza fan daga edde yabbixiyya
 
-Miizaana ceytek, Alzheimer's Association isin miizaana duudusaah sarrah korsiissiyya innaanih tan baxsale gersiita keenih yeceenim kassiissa.
+Makiyya gibbat yemetek, Alzheimer's Association atu makiyya gaba kal, wadir gersi addat, axcih xabbacsa, kaa ucuy yaanam fayyissa yaabe.
 
-## Taama akah meqentah manna elle xisaa?
+## Taama meqeh yabbixuh maca akah bicisaanam faxximta?
 
-1. **Meqe saaku doora.** Num daacik kalaluuh daaba le saaku doora. Mangi marah tamaam saaku-saaku takke.
-2. **Araca saytisa.** Inki taama, inki meysara, maadidda amol tu kalen wayya.
-3. **Seeca, amri maxcina.** "Aheek yo qokoltu duddan?" yaanam "Sartan saraaciyyah saaku gufe" yaanamik mangoh tayse.
-4. **Ayyuntiisa essakisa.** Inki fooxa qaxumuk saraaca, sarrah teetit celta keenih yeceya. Gaba essakisaanam yaabenik mangoh baxsaleh tascasse.
-5. **Inki gersiita inki waktil yeceya.** Inki gide mangi amriite yeceenim num daabissa. Inki gersiita duudeemik wadir sarrah tiya warsa.
-6. **Inki aracal gariik taamita.** Inki taama inki garcil abiyya kacanle kasceena kinni, cuggaasale qebsa hinna.
-7. **Taamah yab, hantisiyyah mayabin.** "Toh mangoh qaxu-le" hinnay "Saran sanduuq akah xisaanaah yenen qaxu yo warisa" yaanam num mabbaxiyak yaaba fakta.
+1. **Meqe waqdi door.** Num mango waqdi rahat kee raaqe geytuh yan waqdi door. Mango marih, tah subcih waqdi takkay dudda.
+2. **Araca saytunis.** Inki taama, inki aroca, maaqid fan gersi ayfaf hinnaabin.
+3. **Essere, amri hinnaabin.** "A sarooguh yoh catak geddam duddaa?" yaanam "Away sarooguh xabbacsaanam waqdi" yaanak meqe.
+4. **Naharsi inki cab.** Inki sarooguh caddok xabbacsis, tohul gersi kaa ucuy. Caba yaabak qalale.
+5. **Inki waqdi inki addat ucuy.** Mango amri inki waqdi qellissuh dudda. Inki addat gaba kal, wadir gersi yaaba.
+6. **Garral elle taama aba.** Inki taama garral abaanama, dacrisa mali, kataysa kinni.
+7. **Xalu kalah, taama yaaba.** "A sarooguh kaxxam leele" hinnay "Sarooguh araca maca akah dacrisuh faxxam?" yaanam, num mayya esseran innah, walal geya.
 
-## Dudda korak gexxaamat taamoomi manna elle madaaqisaa?
+## Dudda weelol taama maca akah massosaanam?
 
-Dudda waktik waktil kee saakuk saakul korak gexxa. Alzheimer's Association biyaakik gexsiyya elle korak gexxa innaah xabuuqih tan, gariik takke taamoomit madaaranim kassiissa.
+Dudda waqdi kee waqdi weelooma, ayro kee ayro baxsale. Alzheimer's Association biyaakiyya elle geytuh yan waqdi, sahalik kee fankacta taama fan gexaanam fayyissa yaabe.
 
-| Ahe ceytek | Tohuk wadir ahe korsa |
+| Tah gibbat yemetek | Aham gabbates |
 | --- | --- |
-| Kaxxa firashih saara saraaciyya | Fooxoota saraaciyya hinnay maadidda saran massoysiyya |
-| Maadidda inkih massoysiyya | Kulli daful inki fooxa heyaanam |
-| Warakitte baxsaabaxsaleh xiso | Bahititte inki dalwaluk xiso |
-| Alcaanissiyyah amri katayaanam | Korsiisa, hinnay alcaanissiyyal wagitaah kacanle madaaqa aagaro |
-| Buxah baaxo inkih daamiyya | Qaxiqaxale meysara taagookiyya |
-| Taama inkih abiyya ceytek | Sin garcil dafaak sin qoklaanam |
+| Naba sarooguh xabbacsa | Qunxa gacse xabbacsa hinnay napkin leeleysa |
+| Inkoh maaqid daffeyna | Kulli aracal inki napkin daffeyna |
+| Posata qangorot bicisiyya | Envelop inki qambaalisal daffeyna |
+| Caddo katayya | Xabbacsa, hinnay atu afiyyah yan waqdi ubiyyaay xammaqiyya |
+| Inkoh qari fiyya | Inki qunxa maaqid matacsa |
+| Taama abam inkih | Atu taama abba haanam atuuy daffey |
 
-Wagitaanam meqe taama. NIA gariik mari wagitaanamik kacanle aagarto geyaanim tascasse, toh meqe gital abnookah tan.
+Ubiyya taama kinnuk geyiyya. NIA mari mango waqdi ubiyyak ruftaanama yaabe, tah meqe geyiyya gexxa.
 
-## Buxah taamoomi aaminik manna akah heeyaa?
+## Buxah taama nagay akah dacrisaanam?
 
-Aaminino duma tamaate, cakkik alcaanissiyyah aracal. NIA-h [home safety tips for Alzheimer's caregivers](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) elle tascassem:
+Nagay naharat faxximta, baxsaluk qunxah addal. NIA [Alzheimer's dacrisa marah buxah nagay fayyitte](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) addat, tah abeenim edde anuk:
 
-- Saytuntiyyah dawoom alifa baaxol heya hinnay kalala, saabuun karamaalla celah yanim kalala.
-- Sayfiita, maqaassittee kee kaxxa qidiiti alifak tan aracal heya.
-- Girah butuunitte kalalo leem heya kee isik tibbideh tan switch heya.
-- "Soli" hinnay "Mangoh kalala" yaa asta oven, mookoo kee girah cuggaasal heya, gira elle buulata wayta aracal.
-- Leeh kalalisaanama 49°C heya lee kalalo num mabiyaakissak gaca.
-- Caxah caxmiixot celta heeloora kee maaqok celta maagneetitte kalala, maaqoh celuh takkemih sabatah.
+- Saytunno caxxa, detergent pod edde anuk, gacis hinnay kalis, usun karamel akkuk yumbulluweh duddan.
+- Sakiin, miqraad kee cindaa qalab gacse aracal dacris.
+- Caxxa buutamih nagay buutaay isih culeh edde yabbixem akke.
+- "Soole" hinnay "Kaxxam qayri" yaaxige astooti tannix, tooster kee cuumag quxih daffes, uram duddaah innah.
+- Lee qaysarisiyya 120°F fan daffes, ceeriyya qawwalaytu daggoysuh.
+- Yagle caxxaay maaqid caxa yumbulleenimi kalis, usun tametuh duddan.
 
-Gariik meqe abnookah tan qaxu qokla:
+Gersi meqe caalat catak geytuh:
 
-- Gira, oven hinnay qariile qidiiti taamitak yaniinimik, tama aracal mara.
-- Mawaqa seexoota alcaanissiyya kee maadidda massoysiyyal xisa.
-- Buxah baaxo daamak hinnay taagookak yenen saaku alcaanissiyya kee saytuntiyal heya.
-- Num duma qidiiti taamitak yenek, Alzheimer's Association biyaakissa qidiiti kalalaanam kassiissa, caxah xabaaba innaanih tan aamin taamal abnooka abuw duudan.
+- Caxxi, tannix hinnay qasba qalab taama waqdi inkih qari fan gey.
+- Saakuk qari qawsiyyaay maaqid daffeynal digga mali saaku edde hay.
+- Fiyyah hinnay qari saytunisiyya waqdi qari lee kee ayfaf mali.
+- Num naharat qalab edde hayte waytek, Alzheimer's Association nagay yan taama, axcih kaxxa garci qasiyya, akah tanuh nagay mali ayfaf workshopik kalisa yaanam fayyissa yaabe.
 
-## "Gituk" abeenik manna abnaa?
+## Is "massoyse" aben waqdi maca abaanam?
 
-Elle caba. Fooxa nammah gidek gariik sidoocah saraaceenik, fooxa saraaceenim kinni. Alzheimer's Association baxaaxaguk tascasseh: meqem inki garcil wakti dacrisiyya kee num qokol abaanam aagarak gacaanam kinni, fooxoota gituk saraaceenim hinna. Tu cakkik gariik massoysoonu faxximtek, wadirih waddah dacrisaah num sin wayuk tabel aba.
+Caba. Sarooguh namma kalah, sidiica fan xabbacsime, awayih xabbacsime sarooguh kinni. Alzheimer's Association qalalik yaabe: faxximtama isinni elle waqdi geyiyyaay num tamaate kinnimih yascasseenimi, sarooguh massoyse xabbacsimeem mali. Faxe waytam kaadu abtam faxximtek, wadirih qambaala, num kaa ubuk kalah ab.
 
-Tama saaku cakkissiyya kacanle taama bayteh tan kas kassissiyyal korsa. "Gaxsa, meqe kaxxa qokol kinni" yaanam kulli saaku meqe yab kinni.
+Waqdi addat massoysiyya, meqe taama bayteh tanimih ascabissuh dudda. "Gadda gey, kaxxam yoh cate" yaanam mango waqdi massoyse.
 
-## Manna elle solnaa?
+## Ma waqdi soolaanam faxximta?
 
-Daabisa, daacti hinnay fayxih bayti tekkem tableenik sola hinnay korsa. Cuggaasal solisaanam meqe hantisi kinni, bayti hinna. Isin:
+Nakri, taqabi hinnay rufto mali ascabiyya ublek, sool hinnay tabis. Dagi waqdi soolaanama meqe xalu, mali kinnim mali. Atu abtuh dudda:
 
-- xabuuqih gersiital korsa
-- daaba le heelooral korsa, muuziqaa hinnay bunah fingaan innaanih tanim
-- wadirih waktil hinnay gariik saaku gariik aba
-- inki aracal dibuk dafa
+- sahalik yan addattah tabis
+- raaqe geyiyya, axcih gadab hinnay inki koob qunxah buna fan gex
+- wadirih hinnay gersi ayro gabbates
+- isinni elle daffey
 
-Num qeedek, matambina. Xabuuqih gital elle gacanah [what to do when they say no](/caregiving/when-they-say-no/) wagita.
+Num mali yaabak, dirqi kaa hinnaabin. [Mali yaabe waqdi maca abaanam](/caregiving/when-they-say-no/) sahalik akah gacsaamal ub.
 
-## Daaba le waktih xabuuqih abnooka
+## Raaqe waqdi sahalik gersi gexxa
 
-Baaxo taama abiyya ceytek, baxsaabaxsaleh xiso kee celtaanam dafaak abaanam duudan. [Sort Together](/games/sort-together/) alcaanissiyya hinnay daroortah sabatal suwarta korsiisaanam siinih cabta, [Picture Pairs](/games/picture-pairs/) kaxxa suwartale celta gaami kinni, saakule timer aalle kal. [Conversation Cards](/games/conversation-cards/) buxa kee garcah meqe yaaba le, taama duudak wadir buna dafaak aquban saaku kacanle yab yacee.
+Qafiyat taama duudewaytek, bicisiyyaay bicisiyya daffeh abtam dudda. [Sort Together](/games/sort-together/) qunxa hinnay bustaan koofit muxxi xukkusiyya kah caba, [Picture Pairs](/games/picture-pairs/) naba muxxi le, waqdi mali leele bicisiyya taama. [Conversation Cards](/games/conversation-cards/) buxaay xayloh essero le, taama wadir qunxah bunaay elle ruftuh meqe.
 
-Taamoomi saakul elle xisaanih gital, [calm daily routine](/activities/daily-routine/) wagita. Kaddoomih gitak gariik abnookah, [middle-stage activities](/activities/middle-stage/) wagita.
+Taama ayro fan akah bicisaanamal cato, ni [raaqe ayro caalata](/activities/daily-routine/) catoh gex. Addat akah baxsale taamah, [fana addat taama](/activities/middle-stage/) ub.

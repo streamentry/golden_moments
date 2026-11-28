@@ -1,29 +1,34 @@
 ---
-title: "Carra Carra: Kas Gaba Luk Yan Maroh Aymisaan Taamaami"
-seoTitle: "Carra Carra: Aymisaan Taamaami"
-description: "Carra carra hangada qokoltam duuda taamaami, dariifat aban mablooli kee kacanuk taqabi yewqe wak doogtor seecan wacyi."
+title: "Sundowning: Carra lakal salaamata taama"
+seoTitle: "Sundowning: Carra lakal salaamata taama"
+description: "Dementia luk sugeenimiyya hayta marih carra lakal rahteeni kee qasiyyaay lemtem takkay, qari gideh abto taama kee xakab yaanam wakti qimbisiyyaanam."
 section: caregiving
 order: 4
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Carra carra hangada, kaskasso hinnay qansar ayro korotuk gaba kaqooma wak qimbitta hinnay aagitta taqabi kinni. Qokoltam duuda qadaat: saaku taamaami kee ayroh ifo akah geyan inna abaama, carra xinti yaaxagoonu, bun kee shaahi dagan abaama, ayro koruk duma buxah ifo duqu abaanama, aymisaan buxa kee muusika, suworaari hinnay sara carrisiyya innaah yan qusbubut abaanama kinni. Qusba taqabi yewqek cakiim geyaanam faxximta.
+  Sundowning carra lakal woy ayro gurral rahteeni, asqassaabe woy qasiyyaay
+  qimbisimtam woy ossotam. Tuxxiq leemi lemtem takkay: kulli ayro elle geytimta
+  caalat, ayro fanal ifu kee taama, carra lakal mango xiini, carra lakal kafeeni
+  daggoysim, ayro culi wakti giddoti ifti barre uriyya, qari raaqe abiyya, kee
+  salaamata taama innah gabatiyya, tasaawiri wagitiyya woy saro kibbiyya. Qusba
+  woy ossotiyya taama xakab yaanam faxximta.
 keyPoints:
-  - "Carra carra hangada iyim ayro qimbot kaqooma wak qimbitta hinnay aagitta kaskasso kinni."
-  - "Gibdi taamaami, dibuk awqiyya kee qaxli saaku hinnay ayro giddu caba."
-  - "Ayroh ifo, saaku gexso, carra xinti yiggiliqeenim kee shaah/bun dagan abaanam carra aymisaanah abaanaah qokoltam duuda."
-  - "Ayro kortak duma ifo maaqanda, gaca dagan aba, aymisaan taamaamit gaca."
-  - "Ugussa sababo taaxigeenih kitaabat gaba koboxa, kaskasso qimbitta wak aymisaanaah diggi iyya."
-  - "Qusba taqabi hinnay aagitta kaskassoh doogtor geya: dhiibi, bukqa hinnay daawom sabab takkem duudak tengek."
+  - "Sundowning ayro ifi daggoysimak qimbisimta rahteeni woy asqassaabe kinnim tascasse."
+  - "Giclo faxxa taama, gexiyya kee dagoysiyya subac woy ayro fanal elle ab."
+  - "Ayro ifi, kulli ayro gexiyya, carra lakal mango xiini kee carra lakal kafeeni daggoysiyya ayro gurral salaamatah lemtem takkay."
+  - "Ayro culak naharal ifti barre ur, xongolo daggoys, kee salaamata, elle yaaxigeenimi taama fanah ibid."
+  - "Sababitte geytuh makattab qag, rahteeni qimbisimak salaamata kee digaalah yabbixeh."
+  - "Qusba woy ossotiyya taama xakab yaak: lakmi, infeksiooni woy daylitte akkalah geytimaanam dudda."
 faq:
-  - q: "Carra carra hangada carra manna wak qimbitta?"
-    a: "Doolat carra carra hinnay ayro qimbot kaqooma wak qimbitta hinnay aagitta. Wakhti numuk numul sissikah baxsimam duuda, toh sabatah tiya ayro hinnay lamma saftih kitaabal heeleenim qokolta."
-  - q: "Manna taamaami carra carra hangadah qokolta?"
-    a: "Aymisaan, yaaxigeenih yan, gibda maleh yan taamaami meqe: aymisaan muusika, suworaari wagitaanaama, kaxxam kicina filmi, sara carrisiyya, dagan gexso hinnay maaqo ittak lakat qalaanama. Qusba hinnay gibdi taamaami saakul caba."
-  - q: "Carra carra hangada caafiyat taqabih astah takkem duuddoo?"
-    a: "Caafiyat taqabi aagisam duuda, dhiibi, saala (afuroh bukqa), xiinah taqabi hinnay daawot sabab takkem duuda. Hangada qusbatah takkek hinnay aagittak, doogtorih seeca."
-  - q: "Carra carra hangadah daawok doogtor esseroo faxximta?"
-    a: "Toh doogtor luk walalan xisaaba kinni. Alzheimer's Association daawo maleh yan qokol duma koboxaanam tayse iyya, carra hangadah daawo gacsam tu taaxigeenik lakal takkem faxximta iyya. Ta kutbeh gaba daawot fasri mahayta."
+  - q: "Sundowning mangom ayro waqdi qimbisima?"
+    a: "Mango waqdi carra lakal woy ayro gurral qimbisima woy ossotta, ayro ifi daggoysimak. Waqdi numuk num fanah baxsale, tohih sabbatah ayyamixxa woy nammay ayyamixxa makattab qagoonuh tuxxiq le."
+  - q: "Sundowning lemtem faxxa taama maay kinnim?"
+    a: "Carra lakal salaamata, elle yaaxigeenimi, giclo daggo taama mango waqdi meqe: salaamata gabatiyya, tasaawiri wagitiyya, fayxi TV taama woy filim, saro kibbiyya, dagoo gexiyya, woy inkih maaqo akiyya. Qusba woy giclo faxxa taama ayro fanal elle cab."
+  - q: "Sundowning xakab caalat astooti takkay?"
+    a: "Lakmi, kaadu infeksiooni innaah urinary tract infeksiooni, xiini caalatitte woy dayli elle caba dariifaay ossotaanam dudda. Rahteeni qusba, xayih woy ossotiyya yakko, dementia luk sugeenimiyya hayta numuh xakab yaak cul."
+  - q: "Sundowningih daylih xakab yaak essero?"
+    a: "Tamah xakab yaaklih walal takkuh faxximta. Alzheimer's Association daylah sinni gurritte naharat daylah sinni gurritte gurral elle doorimtuh yascasse, kee ayro gurral qasiyyah dayli akke waytek qellissi kee tuxxiq fokkaaqak wadir elle fakko kinni. A kuta daylih fayu maay yacinna."
 sources:
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -42,101 +47,101 @@ related: [caregiving/asking-to-go-home, caregiving/when-they-say-no, caregiving/
 health: true
 ---
 
-Mangom garab inki xala wagitta: saaku aymisaanah yan, kinnih immay carra carra gaba kaqooma wak kas gaba luk yan num kaskassooba, hangadita, garayita hinnay qansara. Gexsacita, buxal yaniinim fanah "buxah gexna" iyyam duuda, hinnay sissikah xiqtam duuda. Ta xaloot doolat carra carra deqsitah geytimta.
+Mango buxah mari inki caalat yableen: subacitte mango waqdi salaamale, laakin carra yemeetek, dementia luk sugeenimiyya hayta num rahte le, naaxige, asqassaabe woy qassisse. Gexem dudda, qari gidal yanim takkay «qarih gexoh» yessero, woy sahlinuk qassisse. Tah mango waqdi sundowning yaanam.
 
-Inki furrayna malik immay, ayroh maaqandat aban mablooli, dariifa aymisoonu kee aban dambal baxsa abaanam carra carra aymisaanah abtam duuda. Ta kutbe National Institute on Aging kee Alzheimer's Association geytime caafiyat aymisaan xisaab koboxxa. Tey caafiyat fasri hinna. Taqabi qusba yakkek hinnay aagittak, cakiimik walala.
+Inki elle yemxeenimi d remedies mayana, laakin ayroh caalat, qari kee atu xayyossa taama korsiyya carra lakal salaamata abaanam dudda. A kuta National Institute on Aging kee Alzheimer's Association xayyosseh tan giclo sinni, xakab sinni gurritte fikirra kobxisiyya. Tah xakab fayu maay kinninna. Taama qusba, xayih woy ossotiyya yakko, dementia luk sugeenimiyya hayta numuh xakab yaak walal.
 
-## Carra carra hangada iyim kinni?
+## Sundowning maca?
 
-Carra carra hangada iyim ayro qimbot gaba kaqooma wak, carra hinnay ayro korotuk hangada, kaskasso hinnay garay qimbitta hinnay aagitta wacyi kinni. [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/tips-coping-sundowning) kaxxam daqaraay yanim carra hangada aagisitam duudam yescesse.
+Sundowning rahteeni, qasiyya, qasiyyaay woy asqassaabe kinnim, ayro ifi daggoysimak carra lakal woy ayro gurral qimbisimta woy ossotam. [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/tips-coping-sundowning) mango dacay mango waqdi carra lakal rahteeni ossotaanam dudda yascasse.
 
-## Carra carra hangada aagisan duudam maanna?
+## Carra lakal rahteeni maca ossosaanam dudda?
 
-Manga sababi ittal gaba heeleenih aagisan duuda. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/sleep-issues-sundowning) ta sababo koboxxa:
+Mango caalatitte akkalah geytimaanam dudda. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/sleep-issues-sundowning) ta caalatitte yascasse:
 
-- Ayro elle gexxem kaxxam daqaraama;
-- Qusba hinnay maaxigan dariifa;
-- Buxah "rubda saaqat" mablol baxisey ayrol xiinaah baral yewqeem;
-- Dagan ifo kee cirkiila, kaskasso bahtam duudaama;
-- Buxah marih hangada kee garay yabbixeenima;
-- Dagan xiina faxaanama, kaxxa maral geytimtam.
+- kulli ayroh dacay giddoti dagoy;
+- qusba woy asqassaabe arooca;
+- «addah yan ayro saaqata» elle sitta sinni, num ayro fanal xiine kee baral urra;
+- daggo ifti kee gaame, asqassaabe abaanam dudda;
+- derrek yan marih naaxige woy qasiyyaay yabli;
+- daggo xiini faxa, tah barse marih mango waqdi.
 
-NIA kaskassoh sabbatah dhiibi, raba-garay, daqara, xiina wayya, bagih qari, kaxxa gaca hinnay mangom marih tanim, kee garu daawom yeceenim warisse.
+NIA rahteeni sababa akah tan caalatitte ossa, innah lakmi, naaxige woy cunxo, xiini daggoyiyya, kabqi dacay, mango xongolo woy mango mari, kee baxsa daylitte woy dayli angaaraw.
 
-## Carra aymisaanah yakkek ayro mannal maysasoonu duuda?
+## Ayro gurral salaamatah ayro inkinnah bicisaanam duddu?
 
-Gibdi taamaami saakul heela, carra carra kalah aymisaanaah yaaxigeenih caba. NIA kee Alzheimer's Association inki gidik ayro maysasoonu meqe iyyaana. Taway wagittoonu duudan misaal:
+Giclo faxxa taama ayro fanal cab, carra lakal salaamata kee elle geytimta ab. NIA kee Alzheimer's Association inkih elle geytimta caalat yascasseen. Ku nanu ayroh ceela, atu ayroh elle bicis:
 
-| Wakhti | Qokoltam duudam |
+| Waqdi | Lemtem takkay taama |
 | --- | --- |
-| Saaku | Cakiim geyiyya, qaxli, awqiyya kee gibdi taamaami, kas garah meqennal |
-| Saaku gersi | Ayroh ifol raaqaanaama, dirriyo window koboxaanaama, gexso |
-| Ayro cawwal | Meqe qasro (Alzheimer's Association kaxxa qasro kee carra dagan maaqo meqe iyya) |
-| Carra qimbot | Faxximtek cilaaloosa, kinnih immay dhiikuk yan xinti carral maabaana |
-| Carra carra | Aymisaan, yaaxigeenih yan taamaami; maaqo kee cabto; bun kee shaahi maleh |
-| Ayro kortak duma | Ayro kortak duma buxah ifo duqu abaay koro xaleh fafta |
-| Carra | Dagan maaqo, aymisaan muusika, dagan gaca, diggi heele xiinah saaqat |
+| Subac | Xakab geyiyya, dagoysiyya, gexiyya kee giclo faxxa taama, mango mari mango waqdi caglisen waqdi |
+| Subac lakal | Iró giddal woy ifi le dariifa giddal waqdi; gexiyya woy kalah taama |
+| Qadoh | Naba laaqo (Alzheimer's Association naba laaqo kah abiyya kee ayro gurral daggo maaqo yascasse) |
+| Carra fanal | Faxek raaqa, laakin carra lakal derre xiini edde anuk |
+| Carra gideh | Salaamata, elle yaaxigeenimi taama; maaqo kee lee; kafeeni maya |
+| Ayro culak naharal | Qari giddal ifti barre ur kee ayro culak dariifa alif |
+| Ayro gurral | Daggo maaqo, salaamata gabatiyya, daggo angaaraw, elle geytimta xiini caalat |
 
-Kutbeh gaba koboxxe meqe gari:
+Qokolluk tan fikirrak baxsale:
 
-- **Ayroh ifo.** NIA ayro kuraanaah dirriyo window fanal ayroh ifol raaqaanam meqe iyya.
-- **Ayro gexso, kinnih immay gibdi hinna.** Ayro koboxxa taamaami dhiiku waytam dambal abaanaah yakkek tayse, NIA iyya.
-- **Carra cabto.** Alkol kee kafeen luk yan cabto, bun kee kookaa innaah yan carral dagan aba (NIA). Alzheimer's Association sigaara elle warisa.
-- **Cilaaloot.** Carra dhiikuk yan cilaaloosa dagan aba (NIA). Alzheimer's Association barik xiinah taqabi tekkek ayroh cilaaloot dagan abaanam tayse iyya.
+- **Ayro ifi.** NIA kulli ayro ifih woy dariifa giddal waqdi bicisuh yascasse.
+- **Kulli ayro angaagoyiyya, laakin mango maya.** NIA kulli ayro angaagoysiyya, mango taama bicisinnak ab yascasse.
+- **Carra lakal lee.** Carra lakal alkool kee kafeeni le lee, innaah bunaa woy kola, edde anuk (NIA). Alzheimer's Association nikotiini kaadu yascasse.
+- **Xiini.** Carra lakal derre xiini kee dooro edde cab (NIA). Alzheimer's Association baral xiini caalati tekkek ayro fanal xiini daggoysuh yascasse.
 
-Ayro maysasoonuh mangom [daily routine activities](/activities/daily-routine/) wagittoonu duudan.
+Elle geytimta ayro bicisiyya kusaq geytuh, [kulli ayro caalatah taama](/activities/daily-routine/) ub.
 
-## Buxa carra carra mannal aymisam abnu duuda?
+## Carra lakal qari salaamata inkinnah aba?
 
-Gaca dagan aba, ifo duqu aba, yaaxigeenih yan meqe tiya gaba koboxa.
+Xongolo daggoys, ifti ossok, elle yaaxigeenimi uwwa xayih cab.
 
-- **Duqu yan ifo.** Alzheimer's Association buxa carra carra meqennal ifisoonu koboxxa. Cirkiila yewqek duma ifisa.
-- **Dagan gaca.** TV kee raadiyow kalisa hinnay daggoysa, maro koboxiyya carral dagan aba. Alzheimer's Association carra gaca, taamaami kee kaxxa muusika daggoysaanam tayse iyya.
-- **Kicin meqe tiya.** NIA aymisaan muusika kee kicina suworaari buxal heeleenim tayse iyya.
-- **Kacanu wagitaanaama.** Alzheimer's Association dhiibi, qoloo, baxaaba, bagih qari, afuroh bukqa, daqara kee caracarak wagittoonu koboxxa, dariifah diqla meqennal heela.
-- **Ku nafsi rooci.** Mari hangada yabbixa. NIA gaba daggoysaay nafsih aymisaanaay ku hangada dagan abaanam meqe iyya.
+- **Ifi le, elle yekke ifti.** Alzheimer's Association ayro gurral qari ifi le akah cabiyya yascasse. Gaame yableenimak naharal arooca ifi bar.
+- **Daggo xongolo.** TV kee radio alif woy daggoys, kee ta waqdi mango cuggaane woy qari taama daggoys. Alzheimer's Association ayro gurral angaaraw daggoysuh yascasse, innaah TV, qari taama kee nabam gabatiyya.
+- **Elle yaaxigeenimi raaqa.** NIA salaamata gabatiyya kee kacan uwwa kee tasaawiri qari giddal cabiyya yascasse.
+- **Salaamata fokkaaqo.** Alzheimer's Association lakmi, bakaarri, quufa, kabqi dacay, qunxa buuxa, dacay, infeksiooni kee gala caalatitte fokkaaqiyya, kee qari fayxi hoh abiyya yascasse.
+- **Isih naaxige.** Mari naaxige yableen. NIA atu naaxige ossotek, sahhalat yab kee raaqe geytuh yascasse.
 
-## Carra carra maay aymisaan taamaami abnu duuda?
+## Carra lakal maca salaamata taama abna?
 
-Yaaxigeenih yan, sissik maleh yan, sissikah kalisan taamaami doorita. Alzheimer's Association aymisaan muusika, suworaari hinnay kicina filmi, dagan gexso ittal gexaanam hangada qokolta iyya. NIA maaqo hinnay cabto, kicina TV, muusika, gexso, aqraayay hinnay sara carrisiyya innaah yan qusbubut koboxxa.
+Elle yaaxigeenimi, sahha sinni, sahlinuk caboonuh taama door. Alzheimer's Association salaamata taama yascasse, innaah salaamata gabatiyya, tasaawiri woy fayxi filim, kee rahteeni daggoysuh inkih gexiyya. NIA maaqo woy lee, fayxi TV taama, gabatiyya, gexiyya, yaktubiyya, woy sahhala qari taama innaah saro kibbiyya yascasse.
 
-Abtookah doortan gari:
+Gabbat geya taama:
 
-1. **Sara ittal carrisa.** NIA ta dambal meqe iyya. Fowtaari sissikah carrisan, taamaami fanteena le.
-2. **Kicina muusika fana.** Qusba wakhtik kicine qango, dagan gacal. Dagan koriyya meqe. Mangom [music activities](/activities/music/) wagita.
-3. **Suworaari wagita.** Suworah kitaab, hinnay garabih suworaari [Photo Pairs](/games/photo-pairs/) addat tambulleenih, aymisaan walal bahta.
-4. **Dagan gexso.** Dariifal, buxah afal hinnay alfeenat, ayro kortak duma.
-5. **Maaqo kee cabto ittal qala.** Aymisaan, bun kee shaahi maleh yan xinto, tarabeesal ittal gaba heela.
-6. **Meqe baxisiyya.** [Picture Pairs](/games/picture-pairs/) affara suwora luk tambulleenih sissikah qimbisaanaah sissikah kalsan duudan.
-7. **Kaloor hayiyya.** [Coloring](/games/coloring/) askriinil hinnay warqatal, gaba caloosan giddu maleh.
-8. **Wagittoonu kee walaltoonu.** [Conversation Cards](/games/conversation-cards/) suwor kee meqe essero bahta. Wagitaanaam kaxxam meqe.
-9. **Kacanuk afuufa koboxa.** [Calm Breathing](/games/calm-breathing/) aymisaan, dagan afuufa koboxaanam kinni.
-10. **Gabah taama.** Kuluulo koboxa, lacafta carrisa, hinnay yaaxigeenih yan tiya abbixa. [sensory activities](/activities/sensory/) wagit.
+1. **Inkih saro kib.** NIA ta caalatih sahhala qari taama yascasse. Towele sahlinnuk ibbixxoonuh, taamâ kaadu elle gabakal elle geytimta.
+2. **Fayxi gabatiyya digir.** Usuk qunxaaneyti gabatitte, daggo codal. Gabat leh inkih gabiyya kaadu meqe. Kusaq fikir [gabatiyya taama](/activities/music/) giddal gey.
+3. **Tasaawiri wagit.** Tasaawiri kitaaba, woy [Photo Pairs](/games/photo-pairs/) giddal tasaawiri yableenah cabiyya, salaamata walal ugtaanam dudda.
+4. **Dagoo gexiyya ab.** Bustaana giddal, kataama giddal woy gexol, ayro culak naharal.
+5. **Maaqo kee lee inkih ak.** Sahhala, fayxi kee kafeeni sinni maaqo, inkih miizi giddal.
+6. **Salaamata ramaddosiyya.** [Picture Pairs](/games/picture-pairs/) affara taylelih kee tasaawiri yableenah, qimbisiyya kaadu cabiyya kaadu sahhala.
+7. **Qalam bixiyya.** [Coloring](/games/coloring/) skriin giddal woy kattaabe warqih giddal, gaba kaliyya hadaf sinni.
+8. **Wagitiyya kee walal.** [Conversation Cards](/games/conversation-cards/) tasaawiri kee fakut le essero xayyossa. Wagitto cakkum faxximta.
+9. **Ufuy ruubo waqdi.** [Calm Breathing](/games/calm-breathing/) sahhala, raaqe le waqdi, atu qimbissa kee atu cabta.
+10. **Gaba taama.** Bittone woy sokitte ramaddosiyya, raaqe le hule sahhalat massosiyya, woy elle yaaxigeenimi uwwa ibbixiyya. [Sensory taama](/activities/sensory/) ub.
 
-Qusba dambal, gibdi awqiyya kee kaxxa kas faxa taamaami carra carral maabina. Toh saakul heela.
+Ayro gurral qusba digire, mango marih gexiyya woy mango kas kee hangitte essera taama edde abina. Woh subacih cab.
 
-## Hangada qimbitta wak maanna abiyyu faxximta?
+## Rahteeni qimbisimak maca abtam faxximta?
 
-Aymisaana, diggi iyya, gaba meqennal baxis. NIA aymisaanah yabtoonu, faxam tassagaggoonu, giddit waytoonu, salaamat yanim warissoonu kee meqennal tabbixoonu qokolta iyya. Tohuk lakal: maaqo, cabto, muusika hinnay gexso koboxa.
+Salaamata cab, digaalah yabbixeh, kee sahhalat gurral ibid. NIA salaamat walal, numih naaxige ankaris, qaduwwi edde abina, isinni digir sinni yanim yabbixeh, kee tuxxiq lemtek sahhala xammaq yascasse. Wohuk lakal, gurral ibid: maaqo, lee, gabatiyya woy gexiyya.
 
-Alzheimer's Association "Taamiyyah salaamat lito" kee "Garayteemih garaba lee" iyyi iyya, ifo duqu abaay, daqara daggoysa iyya. Maro kaxxa gibda maabina, maagiddisina.
+Alzheimer's Association «Atu digir sinni addal tantoo» kee «Qassiteemih yi naxagaa» innaah gira yascasse, ifti ossokiyya, sahhalat abiyya kee angaaraw daggoysiyya kaadu fayu yac. Num edde marisina, edde kutubina, edde xabbicina, woy kaa luk edde qaduwwina.
 
-Num qansara yakkek, NIA aymisaan gexxoolat raaqaanaah aagisenna fan wagittoonu koboxxa. Kaxxa taqabil, ammaniyyah numbrik seeca (18 hinnay 17) kaaduk kas gaba luk yanim warisa.
+Num qasiyyaay abe waytek, NIA taamâ soolak digir fanah baaxoh sugiyya yascasse. Xayih caalat tekkek, Agat qaxmeqe caagidi xayyos kee num dementia luk sugeenimta yanim ascoss. Ni [qasiyyaay kee angaaraw fanah gaciyya cata](/caregiving/when-anger-becomes-aggression-with-dementia/) xayih digir kee wadir abtam faxximta yascasse.
 
-Nanu heele [communication](/caregiving/communication-tips/) kee [what to do when they say no](/caregiving/when-they-say-no/) addat aymisaan yaba wagitta.
+[Walal](/caregiving/communication-tips/) kee [«mala» yaanamih abtam faxximta](/caregiving/when-they-say-no/) kusaq salaamata gira yascasse.
 
-## Hangada ugussa sababo mannal baarisna?
+## Sababitte inkinnah geyaa?
 
-Tiyeey ayro hinnay lamma saftih kitaabal heeleenim meqe. Alzheimer's Association carra carra duma maanna tekkeem wagitoonu koboxxa. Hangada qimbitte saaqat, saaqat kaak duma tekkeem, cilaaloot, maaqo kee cabto, yemeete mari, gaca kee ifo kitaabal heela. Cakiimih tekkek bayissa. NIA dambal heeleenim doogtor kee dacrisaa numih qokolta iyya.
+Ayyamixxa woy nammay ayyamixxa dagoo makattab qag. Alzheimer's Association sundowning caalatitte naharat maca yanim geytuh makattab qagiyya yascasse. Rahteeni qimbisime waqdi, saaqatih naharat maca yekke, xiini, maaqo kee lee, cuggaane, xongolo kee ifti qag. Makattaba xakab yaak gey. NIA caalat korsiyya qagiyya, qansaritte kee xakab qansaritte caalata geyaanam cattaanam dudda yascasse.
 
-## Carra carra taqabih doogtor koboxiyya mannal faxximta?
+## Sundowningih maca wakti xakab yaak seecam faxximta?
 
-Kas gaba luk yan numih doogtor geya hangada qusbatah takkek, sissikah aagittak hinnay gersi taqabi luk temeetek. NIA sissikah gacta taqabi, bukqaak lakal hinnay daawo baxsitak lakal takkem sissikah doogtor koboxaanam faxximta iyya.
+Rahteeni qusba, xayih ossote, woy kalah korsiyya luk yemeete waytek, dementia luk sugeenimiyya hayta numuh xakab yaak cul. NIA xayih woy sahlinuk korsime caalatitte, baxsaluk infeksiooni woy xayih dayli korsiyyak wadir, xayih xakab yaak ascossuh faxximta yascasse.
 
-Carra aagissa taqabih doogtor essera. Alzheimer's Association afuroh bukqa, kaskasso luk yan raba-garay kee xiinah taqabi warissa, daawot saaqat doogtor esseroonu meqe iyya. NIA dhiibi, bagih qari kee daawot taqabi hangada baham duudam warisse.
+Ayro gurral gibdaabah abaanam dudda caalatitte fokkaaquh xakab yaak essero. Alzheimer's Association xagar caalatitte yascasse, innah urinary tract infeksiooni, lee mayxiyya, iba raaqe sinni caalati kee xiini ufuy caalati, kee kulli daylih ayroh maay waqdi meqe essero. NIA lakmi, kabqi dacay kee dayli elle caba dariifa woy dayli angaaraw rahteeni sababa kinnim yascasse.
 
-Alzheimer's Association daawo maleh yan qokol Alzheimer's xiinah meqe iyya, carra hangadah daawo gacsam toh caloosek lakal doogtor luk walalaanam faxximta iyya. Toh doogtorih fanteena kinni. Doogtorih fasri maleh daawo maqimbisina, makalisina, mabaxisina.
+Alzheimer's Association Alzheimer's luk xakab xiini caalatitte daylah sinni gurritte naharat doorimte kinnim yascasse, kee ayro gurral qasiyyah dayli woh elle yemxeenimak wadir, qellissi kee tuxxiq fokkaaqak wadir cakkum fakko kinni. Ta fanta xakab yaaklih kinni. Xakab fayu sinni dayli, xiini dayli woy ossotinah qimbisinnak, cabinnak woy korsinnak.
 
-## Yooba carra saaqat mannal kuuxisa?
+## Anu ayro gurral inkinnah taama?
 
-Carra carra dacrisaa maroh gibdi saaqat takkem duuda. Duuddek, buxah num, kataysa hinnay qokola num carra saaqat inki saaqatak gaba koboxuh seeca. Nanu heele [caregiver self-care](/caregiving/caregiver-self-care/) qokol fan kee Alzheimer's Association 24/7 Helpline warisse.
+Carra lakal qansari numuh ayroh gibdi waqdi takkay dudda. Duddah tekkek, buxah num, kataysa woy mekla qansari ayro gurral ayyamixxak barak, saaqatih innah takkay, ku osonuh essero. [Qansari isih dacarsi cata](/caregiving/caregiver-self-care/) raaqa dooritte kee mekle Alzheimer's Association 24/7 Helpline yascasse.
