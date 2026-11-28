@@ -1,32 +1,33 @@
 ---
-title: "Puzzles for People with Dementia: Jigsaws, Word Puzzles and Easy Online Puzzles"
-seoTitle: "Puzzles for Dementia: Jigsaws and Word Puzzles"
-description: "How to choose jigsaw, word and online puzzles for someone with dementia: piece size, pictures, large print, doing it together, and when to make it simpler."
+title: "ڈیمنشیا والے لُکن ہندِ خٲطرٕ پہیلیہٕ: جِگ سا، لفظی تہٕ آسان آن لائن پہیلیہٕ"
+seoTitle: "ڈیمنشیا خٲطرٕ پہیلیہٕ: جِگ سا تہٕ لفظی پہیلیہٕ"
+description: "ڈیمنشیا سٟتؠ متاثر کٲنٛسہِ شخصہٕ سٟتؠ جِگ سا، لفظی تہٕ آن لائن پہیلیہٕ کِتھ کٔنؠ چُنو: ٹُکڑن ہُنٛد سایِز، تصویر، بٔڈ چھاپ، مِل کٔرِتھ کَرُن، تہٕ کَر آسان بناوُن۔"
 section: activities
 order: 20
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  The best puzzle for someone with dementia is one they can finish with a
-  little help and enjoy along the way. Choose jigsaws with fewer, larger pieces
-  and a clear adult picture, keep the box picture in view, and sort the edge
-  pieces first. Word searches and crosswords work best in large print. Easy
-  online puzzles with four pieces suit the middle stage. Stop while it is fun.
+  ڈیمنشیا سٟتؠ متاثر کٲنٛسہِ شخصہٕ خٲطرٕ بہترین پہیلی چھے سُہ یۄس سُہ کینٛہہ مدد
+  سٟتؠ پۄرٕ کٔرِتھ ہیکہِ تہٕ یتھ دوران مزٕ تُلِتھ ہیکہِ۔ کم تہٕ بٔڈ ٹُکرٕ وٲلؠ جِگ
+  سا چُنو یتھ منز صاف بالغ تصویر آسہِ، ڈبُک تصویر نَظرِ تل تھٲوِو، تہٕ گۄڈٕ کِناری
+  ٹُکرٕ الگ کٔرِو۔ لفظی تلاش تہٕ کراس ورڈ بٔڈ چھاپس منز بہتر چھِ چلان۔ ژور ٹُکرن
+  وٲلؠ آسان آن لائن پہیلیہٕ درمیان ہندِ مرحلس منز موزوں چھے۔ ییلہِ مزٕ آسہِ تیلہِ
+  رُکِو۔
 keyPoints:
-  - "Choose by how it goes, not by a stage label: if a puzzle feels like work, try one with fewer pieces."
-  - "Large, sturdy pieces and a clear picture with distinct areas of color are easier than tiny pieces and big skies."
-  - "Adult pictures matter. Gardens, kitchens, cars and animals, not cartoons."
-  - "Doing it together is the point. Hand over pieces, sort edges, keep the box lid in view."
-  - "Large-print word searches and easy online puzzles with 4 or 9 pieces are free on this site."
+  - "مرحلٕچ لیبل نَہ، بلکہ یہِ وُچھِو زِ کِتھ چھُ چلان: اگر پہیلی محنت باسان آسہِ، تیٚلہِ کم ٹُکرن وٲلؠ آزمٲوِو۔"
+  - "بٔڈ، مضبوط ٹُکرٕ تہٕ واضح تصویر یتھ منز رنگن ہٕند الگ حصّہٕ آسن، چھِ لۄکچار ٹُکرن تہٕ بٔڈ آسمانن کھوتہٕ آسان۔"
+  - "بالغن ہٕند تصویر اہم چھے۔ باغ، کچَن، گاڑِ، جانور، نَہ زِ کارٹون۔"
+  - "مِل کٔرِتھ کَرُن چھُ اصل مقصد۔ ٹُکرٕ دِیِو، کِناری الگ کٔرِو، ڈبُک ڈَک نَظرِ تل تھٲوِو۔"
+  - "بٔڈ چھاپس منز لفظی تلاش تہٕ ژور یا نَو ٹُکرن وٲلؠ آسان آن لائن پہیلیہٕ چھے یتھ سایٹِ پیٹھ مفت۔"
 faq:
-  - q: "How many puzzle pieces are best for someone with dementia?"
-    a: "There is no single right number. Someone who did 1,000-piece puzzles may still enjoy a few hundred early on, while others do best with a dozen or so large pieces. If a puzzle feels like work or causes frustration, move to fewer pieces. Our online Picture puzzle has 4 or 9 pieces."
-  - q: "Are jigsaw puzzles good for people with dementia?"
-    a: "Many people enjoy them, especially if they liked puzzles before. A puzzle gives the hands something to do, a clear goal and a picture to talk about. No puzzle has been shown to treat or slow dementia, so choose them for enjoyment and company."
-  - q: "What can I do when someone can no longer manage a jigsaw?"
-    a: "Make it smaller and do more of it yourself: hand over one piece at a time, or leave just the last few pieces for them. Try a 4-piece online puzzle, sorting pieces by color, or simply looking at the finished picture together."
-  - q: "Are crosswords and word searches suitable for dementia?"
-    a: "They can be in the early stage, in large print. Word searches with words only across and down are easier than ones with diagonal or backward words. Read the clues or word list aloud and work on it together."
+  - q: "ڈیمنشیا سٟتؠ متاثر کٲنٛسہِ شخصہٕ خٲطرٕ کٲژاہ ٹُکرٕ چھِ بہترین؟"
+    a: "کانٛہہ اکھ ٹھیک تعداد چھُنہٕ۔ یُس شخص برونٹھ 1,000 ٹُکرن وٲلؠ پہیلیہٕ کران اوس، سُہ ہیٚکہِ ابتدائی دورس منز کینٛہہ سین ٹُکرن سٟتؠ تہِ مزٕ تُلِتھ، ییلہِ زَن باقی لُکھ کینٛہہ بٔڈ ٹُکرن سٟتؠ بہتر محسوس کران چھِ۔ اگر پہیلی محنت باسان آسہِ یا پریشٲنی پیدا کران آسہِ، تیٚلہِ کم ٹُکرن کُن گٔژِھو۔ سٲنؠ آن لائن تصویر پہیلی منز چھِ ژور یا نَو ٹُکرٕ۔"
+  - q: "کیا جِگ سا پہیلیہٕ چھا ڈیمنشیا سٟتؠ متاثر لُکن خٲطرٕ مفید؟"
+    a: "واریاہ لُکھ چھِ یِمَن پسند کران، خاص طور ییلہِ تِمن برونٹھ پیٹھے پہیلیہٕ پسند آسہٕ۔ پہیلی چھے اَتھن کینہہ کَرنس خٲطرٕ دِوان، اکھ صاف مقصد چھُ آسان، تہٕ اکھ تصویر چھے یتھ پیٹھ کتھ باتھ ہیٚکہِ گٔژِھتھ۔ کانٛہہ تہِ پہیلی چھُنہٕ ثٲبت گٔمژ زِ سۄ ڈیمنشیاک علاج چھے کران، سُہ ہلکاوان چھے یا رُکاوان چھے، تِمۄی چھِ یِم مزٕ تہٕ سنگت خٲطرٕ چُنو۔"
+  - q: "ییلہِ کانٛہہ شخص جِگ سا نَہ ہیکہِ سنبھٲلِتھ، تیٚلہِ کیا ہیٚکہِ کٔرِتھ؟"
+    a: "یہِ لۄکُٹ کٔرِو تہٕ واریاہ حصہ پنٕنؠ کٔرِو: اکھ اکھ ٹُکرٕ دِیِو، یا صرف ٲخری کینٛہہ ٹُکرٕ تِہندِ خٲطرٕ تھٲوِو۔ ژور ٹُکرن وٲلؠ آن لائن پہیلی آزمٲوِو، رنگن مُطٲبق ٹُکرٕ الگ کٔرِو، یا بس مکمل تصویر اکھ أکِس سٟتؠ وُچھِو۔"
+  - q: "کیا کراس ورڈ تہٕ لفظی تلاش چھا ڈیمنشیا منز موزوں؟"
+    a: "یِم ہیٚکن ابتدائی مرحلس منز موزوں ٲسِتھ، اگر بٔڈ چھاپس منز آسن۔ لفظی تلاش یتھ منز لفظ صرف سیدٕ یا بۄن کُن آسن چھِ تِمن کھوتہٕ آسان یِمن منز ترچھ یا پوٚت پھِرِتھ لفظ آسن۔ اشارٕ یا لفظن ہٕند فہرست زورٕ سان پٔرِو تہٕ مِل کٔرِتھ کٔرِو۔"
 sources:
   - title: "Adapting Activities for People With Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -45,87 +46,87 @@ related: [activities/memory-games, activities/printable, activities/early-stage,
 health: false
 ---
 
-A jigsaw spread out on the dining table is one of the easiest activities to share. You can sit together without needing to talk, the picture gives you something to chat about, and putting in the last piece feels good. Puzzles do need to change as dementia changes, though. A puzzle that is too hard can turn a calm afternoon into a frustrating one. This page covers how to choose and set up jigsaws, word puzzles and easy online puzzles, and what to do when they get hard.
+ڈائننگ میزس پیٹھ پھیٚلٲوِتھ تھٲومُت جِگ سا چھُ آسان ترین سرگرمین منز اکھ یۄس تُہؠ مِل کٔرِتھ ہیکِو کٔرِتھ۔ تُہؠ ہیٚکِو واریاہ کتھ باتھ بغیر اکھ أکِس نِش بیہِتھ، تصویر چھے کتھ باتھ ہندِ خٲطرٕ کینہہ دِوان، تہٕ ٲخری ٹُکرٕ تراونس چھُ اکھ اچھا احساس دِوان۔ البتہ ڈیمنشیا بدلنس سٟتؠ چھِ پہیلیہٕ تہِ بدلٕنچ ضرورت آسان۔ واریاہ مشکل پہیلی ہیٚکہِ اکھ پرسکون دوپہر پریشٲنی ہٕندِس وقتس منز بدلٲوِتھ۔ یتھ صفس منز چھُ بیان زِ جِگ سا، لفظی پہیلیہٕ تہٕ آسان آن لائن پہیلیہٕ کِتھ کٔنؠ چُننۍ تہٕ ترتیب دِنۍ، تہٕ ییلہِ یِم مشکل گژھن تیٚلہِ کیا کَرُن۔
 
-## Are puzzles good for people with dementia?
+## کیا پہیلیہٕ چھا ڈیمنشیا سٟتؠ متاثر لُکن خٲطرٕ ٹھیک؟
 
-Many people enjoy them, especially those who did puzzles before. The [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) lists word finds, card games and board games among activities for the early stage, and the [NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) mentions online games and puzzles on tablets as one way to stay engaged.
+واریاہ لُکھ چھِ یِمَن پسند کران، خاص طور تِم یِمن برونٹھ پیٹھے پہیلیہٕ پسند آسہٕ۔ [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) چھے ابتدائی مرحلس خٲطرٕ سرگرمین منز لفظی تلاش، کارڈ گیم تہٕ بورڈ گیم ہٕند ذکر کران، تہٕ [NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) چھُ ٹیبلیٹس پیٹھ آن لائن گیم تہٕ پہیلین ہُنٛد ذکر تہِ کران بطور اکھ طریقہٕ مشغول روزنس خٲطرٕ۔
 
-Puzzles are not a treatment. No puzzle has been shown to slow or stop dementia; our guide to [brain games and dementia](/brain-health/brain-games/) explains the research. The reason to do a puzzle is that it can be a pleasant, absorbing hour together. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) sums it up: focus on enjoyment, not achievement.
+پہیلیہٕ چھَنہٕ کانٛہہ علاج۔ کانٛہہ تہِ پہیلی چھُنہٕ یہِ ثٲبت گٔمُت زِ سۄ ڈیمنشیا ہلکاوان چھے یا رُکاوان چھے؛ سون [دماغی گیم تہٕ ڈیمنشیا](/brain-health/brain-games/) ہُنٛد رہنما چھُ تحقیق بیان کران۔ پہیلی کَرٕنچ وجہ چھے یہِ زِ یہِ ہیٚکہِ اکھ خوشگوار، دِلچسپ گھنٹہٕ اکھ أکِس سٟتؠ گزٲرِتھ۔ [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) چھُ اکھ سادٕ کتھ منز وَنان: مزس پیٹھ دھیان دِیِو، نَہ زِ کامیٲبی پیٹھ۔
 
-## How do you choose a jigsaw puzzle for someone with dementia?
+## ڈیمنشیا سٟتؠ متاثر کٲنٛسہِ شخصہٕ خٲطرٕ جِگ سا پہیلی کِتھ کٔنؠ چُننۍ؟
 
-Go by what the person enjoys and how the last puzzle went, not by a stage label.
+یہِ وُچھِو زِ تَس شخصس کیا پسند چھُ تہٕ پٔتمہِ پہیلی کِتھ ٲس، نَہ زِ کٲنٛسہِ مرحلٕچ لیبل۔
 
-### Number of pieces
+### ٹُکرن ہٕند تعداد
 
-There is no correct number. A lifelong puzzler may still enjoy a few hundred pieces early on, while someone else is happiest with a dozen. A practical rule: if the last puzzle felt like work, choose one with roughly half the pieces. If it was finished quickly and they wanted more, go up a little.
+کانٛہہ صحیح تعداد چھَنہٕ۔ یُس شخص ہمیشہ پہیلیہٕ کران چھُ، سُہ ہیٚکہِ ابتدائی دورس منز کینٛہہ سین ٹُکرن سٟتؠ تہِ مزٕ تُلِتھ، ییلہِ زَن بیٚیہِ کانٛہہ صرف کینٛہہ ٹُکرن سٟتؠ خوش آسہِ۔ اکھ سادٕ اصول: اگر پٔتمہِ پہیلی محنت باسان ٲس، تیٚلہِ تقریبا آدھ ٹُکرن وٲلؠ چُنو۔ اگر سۄ جلدی پۄرٕ گٔی تہٕ تِمن بییہِ ییژھ، تیٚلہِ کینٛہہ ہیرِ کٔرِو۔
 
-### Piece size and feel
+### ٹُکرن ہُنٛد سایِز تہٕ احساس
 
-- **Larger pieces** are easier to see, pick up and turn.
-- **Thick, sturdy pieces** stay put and survive being dropped.
-- **A matte finish** reduces glare under lamps and windows.
-- **Avoid tiny pieces** if the person might put things in their mouth, which can happen later in dementia.
+- **بٔڈ ٹُکرٕ** چھِ وُچھنَس، تُلنَس تہٕ پھِرنس آسان۔
+- **موٗٹ، مضبوط ٹُکرٕ** چھِ جایِہ پیٹھ روزان تہٕ پیٚنس پیٹھ تہِ خراب گژھان چھِنہٕ۔
+- **میٹ ختم** چھُ لیمپن تہٕ کھڑکین ہٕندِس روشنی منز چمک کم کران۔
+- **لۄکچار ٹُکرن نِش بچِو** اگر شخص کینہہ چیز منہِ منز تراوَنُک عٲدت تھٲوِتھ ہیکہِ، یُس ڈیمنشیا ہندِس بعد کِس مرحلس منز گژِھ ہیکہِ۔
 
-### The picture
+### تصویر
 
-- **Adult subjects.** Gardens, kitchens, old cars, farm animals, a seaside town, a favorite sport. Not cartoons or anything that looks like a children's toy.
-- **Distinct areas of color.** A red barn, a blue boat and a green field are easier than a sky that fills half the puzzle.
-- **Familiar and personal.** A picture of a place they lived or a hobby they loved gives you plenty to talk about. Some print shops can turn a family photo into a jigsaw.
+- **بالغن ہٕند موضوع۔** باغ، کچَن، پرٛٲنۍ گاڑِ، کھیتِک جانور، سمندری قصبہٕ، یا پسندیدہ کھیل۔ کارٹون یا بچن ہٕندِ کھلونہِ ہِیوٚنہِ چیز نَہ۔
+- **رنگن ہٕند صاف الگ حصّہٕ۔** ووزُل بارن، نیٗل ناو تہٕ سبز میدان چھِ تَمہِ آسمانہٕ کھوتہٕ آسان یُس آدھ پہیلی بھران آسہِ۔
+- **مانوس تہٕ ذٲتی۔** تِتھ جایِہ ہٕنز تصویر ییتِ تِم روزان ٲسِتھ یا تِژھ مشغلہٕ یۄس تِمن پسند ٲس، چھے کتھ باتھ خٲطرٕ واریاہ چیز دِوان۔ کینٛہہ پرنٹ دُکانہٕ ہیٚکن خاندٲنی فوٹو جِگ سا منز تہِ بدلٲوِتھ۔
 
-## How do you do a puzzle together?
+## پہیلی اکھ أکِس سٟتؠ کِتھ کٔنؠ کَرٕنۍ؟
 
-Set it up so the person can get straight to the enjoyable part.
+یتھ طریقہٕ تھٲوِو زِ شخص سیدٕ مزٕ وٲلِس حصس کُن گژِھ ہیکہِ۔
 
-1. **Pick a good spot.** Good light, a chair with arms, and a table or tray where the puzzle can stay out.
-2. **Prop up the box lid** where you can both see it.
-3. **Turn the pieces face up** before you start.
-4. **Sort the edges** yourself, or do the border first and leave the middle for them.
-5. **Group pieces by color** into a few shallow trays or plates.
-6. **Hand over one piece at a time** if the pile is overwhelming. "I think this one is part of the barn."
-7. **Talk about the picture,** not the progress. "That looks like the boat my dad had."
-8. **Leave it out.** Come back to it over several days. There is no hurry.
-9. **Stop on a good note,** after a piece goes in, while it still feels pleasant.
+1. **اچھ جایِہ چُنو۔** اچھی روشنی، ہتھَن وٲلؠ کرسی، تہٕ میز یا ٹرے یتھ پیٹھ پہیلی تھوٚد روزِ ہیکہِ۔
+2. **ڈبُک ڈَک** تِتھ جایِہ تھٲوِو ییتِ تُہؠ دۄنَوے وُچھِو۔
+3. **ٹُکرٕ شروٗع کرنہٕ برونٹھ** سیدٕ کٔرِو۔
+4. **کِناری ٹُکرٕ** پنٕنؠ الگ کٔرِو، یا گۄڈٕ بارڈر پۄرٕ کٔرِتھ منزومی حصہ تِہندِ خٲطرٕ تھٲوِو۔
+5. **رنگن مُطٲبق ٹُکرٕ** کینٛہن تھالن یا پلیٹن منز الگ کٔرِو۔
+6. **اگر ڈیر واریاہ بوٚڈ آسہِ** تیٚلہِ اکھ اکھ ٹُکرٕ دِیِو۔ «مے چھُ باسان یِہ آسہِ بارنُک حصہ۔»
+7. **تصویرس مُتعلق کتھ کٔرِو،** ترقی مُتعلق نَہ۔ «یہِ چھُ تٔژ ناو ہِیوٚ زِ ژٕ میٲنِس بابن ٲس۔»
+8. **یہِ نیرِتھ تھٲوِو۔** کینٛہن دۄہن دوران واپس یِیِو۔ کانٛہہ جلدی چھَنہٕ۔
+9. **أچھِس وقتس پیٹھ رُکِو،** اکھ ٹُکرٕ تراونہٕ پتہٕ، ییلہِ وُنہِ مزٕ آسہِ۔
 
-The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises helping the person get started, watching for frustration and letting them simply watch if they enjoy that more. Watching you put pieces in, and pointing out where one might go, is still taking part.
+[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) چھُ مشورٕ دِوان زِ شخصس شروٗع کرنس منز مدد کٔرِو، پریشٲنی پیٹھ نظر تھٲوِو، تہٕ اگر تِمن صرف وُچھُن پسند آسہِ تیٚلہِ تِمن وُچھنہٕ دِیِو۔ تُہؠ ٹُکرٕ تراوان وُچھُن، تہٕ کُنہِ جایِہ پیٹھ اشارٕ کَرُن زِ یِہ ہیٚکہِ ییٚتِ لگِتھ، یہِ تہِ چھُ حصہ نِن۔
 
-## Easy online puzzles
+## آسان آن لائن پہیلیہٕ
 
-A tablet puzzle has some real advantages: no lost pieces, large pictures that fill the screen, and no table to clear.
+ٹیبلیٹ پہیلی منز چھِ کینٛہہ حقیقی فٲیدٕ: نَہ ٹُکرٕ راوَن، بٔڈ تصویر یِم پوٗرٕ سکرین بھران چھِ، تہٕ میز صاف کَرٕنچ ضرورت چھَنہٕ۔
 
-Our free [Picture puzzle](/games/picture-puzzle/) cuts a picture into 4 or 9 pieces. Tap two pieces to swap them until the picture is whole. The complete picture stays on screen as a guide, there is no timer, and you can stop at any point. Four pieces suits many people in the middle stage with someone beside them.
+سٲنؠ مفت [تصویر پہیلی](/games/picture-puzzle/) چھے اکھ تصویر ژورن یا نَو ٹُکرن منز کاٹان۔ دۄن ٹُکرن پیٹھ تھپتھٲوِو تاکہ تِم بدلَن، یوٚت تام تصویر پوٗرٕ گژِھہ نَہ۔ پوٗرٕ تصویر چھے رہنمٲیی خٲطرٕ سکرینس پیٹھ روزان، کانٛہہ ٹایمر چھُنہٕ، تہٕ تُہؠ ہیٚکِو کُنہِ تہِ وقتس پیٹھ رُکِتھ۔ ژور ٹُکرٕ چھِ واریاہن لُکن خٲطرٕ درمیان ہندِس مرحلس منز موزوں، اگر نکھہ کانٛہہ آسہِ۔
 
-For even simpler picture play, try [Find the same](/games/find-the-same/), where you tap the picture that matches one at the top, or [Sort together](/games/sort-together/), where pictures go into baskets such as the kitchen or the garden.
+ہور تہِ سادٕ تصویر وٲلؠ کھیل خٲطرٕ، [ہِیوٗ وُچھِو](/games/find-the-same/) آزمٲوِو، یتھ منز تُہؠ پیٹھ کِنہِ تصویرِ ہِیوِس تصویرس پیٹھ تھپتھٲوان چھِو، یا [مِل کٔرِتھ ترتیب دِیِو](/games/sort-together/)، یتھ منز تصویر کچَن یا باغ ہِیوین ٹوکرین منز چھِ گژھان۔
 
-## Word puzzles: word searches and crosswords
+## لفظی پہیلیہٕ: لفظی تلاش تہٕ کراس ورڈ
 
-Word puzzles suit people who always enjoyed them, usually earlier in dementia.
+لفظی پہیلیہٕ چھِ تِمن لُکن خٲطرٕ موزوں یِمن یِم ہمیشہ پسند ٲس، عام طور ڈیمنشیا ہندِس ابتدائی دورس منز۔
 
-- **Large-print word search.** Our free [Word search](/games/word-search/) uses big letters and only a few words, running across and down, never diagonally or backward. Play it on screen or print it.
-- **Read the list aloud.** One person reads a word, the other looks for it. Circling just the first letter is fine.
-- **Large-print crosswords** from puzzle books can work early on. Read the clues aloud, share the pen and fill in answers together. Easy, themed crosswords are better than cryptic ones.
-- **Talk about the words.** "Garden" can lead to ten minutes about tomatoes.
+- **بٔڈ چھاپ لفظی تلاش۔** سٲنؠ مفت [لفظی تلاش](/games/word-search/) چھے بٔڈ اَچھَر تہٕ صرف کینٛہہ لفظ استعمال کران، یِم سیدٕ یا بۄن کُن چلان چھِ، زانٛہہ تہِ ترچھ یا پوٚت پھِرِتھ نَہ۔ یہِ کٔرِو سکرینس پیٹھ یا پرنٹ کٔرِو۔
+- **فہرست زورٕ سان پٔرِو۔** اکھ شخص چھُ اکھ لفظ پران، بیٚیِس چھُ سُہ ژھانڈان۔ صرف گۄڈنِک اَچھَر گول کَرُن تہِ ٹھیک چھُ۔
+- **بٔڈ چھاپ کراس ورڈ** پہیلی کتابن منز ہیٚکن ابتدائی دورس منز کٲم دِتھ۔ اشارٕ زورٕ سان پٔرِو، قلم بٲگراوِو تہٕ جواب مِل کٔرِتھ لیکھِو۔ آسان، موضوع وٲلؠ کراس ورڈ چھِ پیچیدہ کراس ورڈن کھوتہٕ بہتر۔
+- **لفظن پیٹھ کتھ کٔرِو۔** «باغ» ہیٚکہِ ٹماٹن ہٕنزِ کتھ باتھ ہندِس دہ منٹن تام نیتھ۔
 
-For more paper activities and how to print them so they are easy to see and hold, see [free printable dementia activities](/activities/printable/).
+بییہِ کاغذی سرگرمین ہندِ خٲطرٕ، تہٕ یِم وُچھنَس تہٕ تھپھ کرنس آسان بناونہٕ خٲطرٕ کِتھ کٔنؠ پرنٹ کَرٕنۍ، وُچھِو [ڈیمنشیا خٲطرٕ مفت پرنٹ یِوَن وٲلؠ سرگرمیہٕ](/activities/printable/)۔
 
-## Which puzzles suit each stage?
+## کٔم پہیلیہٕ چھِ پرٛتھ مرحلس سٟتؠ موزوں؟
 
-Stages overlap, and good and hard days are normal.
+مرحلٕ چھِ اکھ أکِس سٟتؠ رَلان، تہٕ اچھ تہٕ مشکل دۄہ ٲسِتھ چھِ عام۔
 
-| Stage | Puzzles that often fit | Your role |
+| مرحلہٕ | یِم پہیلیہٕ عام طور موزوں چھِ آسان | تُہُنٛد کردار |
 | --- | --- | --- |
-| Early | Familiar jigsaws with fewer pieces than before, large-print crosswords and word searches, 9-piece online puzzles | Partner: let them choose, help when asked |
-| Middle | Jigsaws with a dozen or so large pieces, 4-piece online puzzles, word search read aloud together | Set up, sort pieces, hand over one at a time |
-| Late | Looking at a finished picture together, Find the same with two pictures, handling a few large pieces | Bring it to them; your company is the activity |
+| ابتدائی | مانوس جِگ سا مگر برونٹھ کھوتہٕ کم ٹُکرن سٟتؠ، بٔڈ چھاپ کراس ورڈ تہٕ لفظی تلاش، نَو ٹُکرن وٲلؠ آن لائن پہیلیہٕ | ساتھی: تِمن چُننہٕ دِیِو، ییلہِ وَنن تیٚلہِ مدد کٔرِو |
+| درمیانی | کینٛہہ بٔڈ ٹُکرن وٲلؠ جِگ سا، ژور ٹُکرن وٲلؠ آن لائن پہیلیہٕ، مِل کٔرِتھ زورٕ سان پرنہٕ آمژ لفظی تلاش | تیار کٔرِو، ٹُکرٕ الگ کٔرِو، اکھ اکھ دِیِو |
+| اخیر | مکمل تصویر اکھ أکِس سٟتؠ وُچھٕنۍ، دۄن تصویرن سٟتؠ «ہِیوٗ وُچھِو»، کینٛہن بٔڈ ٹُکرن سٟتؠ کھیلن | تِمن نکھہ أنِو؛ تُہٕنز سنگت چھے پانے سرگرمی |
 
-## When should you make a puzzle easier, or stop?
+## پہیلی کَر آسان بناوٕنۍ یا رُکاوٕنۍ؟
 
-Watch for sighing, pushing pieces away, repeated "I can't" or worried looks. Those are signs to change something, not to push on.
+اہ بھرُن، ٹُکرٕ دۄر دھکیلُن، واریاہ لٹہِ «مے ہیٚکہِ نَہ» وَنُن، یا پریشٲن نظرٕ یِم چھِ نشان زِ کینہہ بدلٲوِو، نَہ زِ دباو دِیِو۔
 
-- **Make it smaller.** Fewer pieces, or leave only the last few for them.
-- **Do more of it yourself** and invite them to help with the easy bits.
-- **Switch to something nearby:** sorting pieces by color, a 4-piece online puzzle, or [coloring](/games/coloring/).
-- **Stop.** Put it aside and have a cup of tea. You can come back another day, or not at all.
+- **لۄکُٹ کٔرِو۔** کم ٹُکرٕ، یا صرف ٲخری کینٛہہ تِہندِ خٲطرٕ تھٲوِو۔
+- **واریاہ حصہ پنٕنؠ کٔرِو** تہٕ آسان حصن منز مدد خٲطرٕ وَنِو۔
+- **نکھہ کُنہِ آسان چیزس کُن گٔژِھو:** ٹُکرٕ رنگن مُطٲبق الگ کٔرِو، ژور ٹُکرن وٲلؠ آن لائن پہیلی، یا [رنگ بھرُن](/games/coloring/)۔
+- **رُکِو۔** یہِ تھوٚد تھٲوِو تہٕ چایِ ہیوٗ۔ تُہؠ ہیٚکِو بییہِ کُنہِ دۄہ یِتھ، یا بالکل نَہ تہِ۔
 
-If puzzles start to feel like a reminder of what is hard, it is fine to let them go. There are many other ways to spend good time together; our [101 activity ideas](/activities/ideas/) is a good place to look.
+اگر پہیلیہٕ مشکل چیزن ہٕنز یاد دہٲنی ہِیوٚنہِ لٔگن، تیٚلہِ یِم ترٛاونہٕ ٹھیک چھُ۔ اکھ أکِس سٟتؠ اچھ وقت گزارنٕکؠ واریاہ بییہِ طریقہٕ چھِ؛ سون [101 سرگرمی ہٕند خیال](/activities/ideas/) چھُ اکھ اچھ جایِہ وُچھنہٕ خٲطرٕ۔
