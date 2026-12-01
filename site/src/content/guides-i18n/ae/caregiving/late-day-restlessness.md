@@ -125,7 +125,7 @@ Rāmyō bava, šyātəm daϑata, ud hu-vərəzəm anya-dāta. NIA fradaϑaiti r�
 
 Alzheimer's Association vaocaiti yaϑa vaoca: "Tūm iδa hu-yānō ahi" ud "Mānam duž-manahya tē," ud fradaϑaiti raoca ud-brāzaya ud arathra kamna dāraya. Naēda aoi-basta, naēda zasta-aoza dāraya, naēda arəza.
 
-Yezī martiyō aozō-dātō bavaiti, NIA fradaϑaiti hu-yāna gātavā dāraya yaδa vərəza basta bavaiti. Yezī āzūitiš bavaiti, 112 zbayata ud gūša daϑata yaϑa martiyō manō-xratūm vi-bərəiti.
+Yezī martiyō aozō-dātō bavaiti, NIA fradaϑaiti hu-yāna gātavā dāraya yaδa vərəza basta bavaiti. Yezī āzūitiš bavaiti, 911 zbayata ud gūša daϑata yaϑa martiyō manō-xratūm vi-bərəiti. For immediate safety and what to do afterward, see our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 Paitiš nō paiti [communication](/caregiving/communication-tips/) ud [what to do when they say no](/caregiving/when-they-say-no/) rāmya srava dārayeinti.
 
