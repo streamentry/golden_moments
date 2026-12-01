@@ -1,28 +1,30 @@
 ---
-title: "Gaoša-Marəza uta Manaŋhō-Nyāsa: Čiš Paity-Āsti"
-seoTitle: "Gaoša-Marəza uta Manaŋhō-Nyāsa: Čiš Vīdvā"
-description: "Čim gaoša-marəza manaŋhō-nyāsa asti, čiš ACHIEVE parīkšanā vaēda, yaϑa gaoša parīkšaiti uta hu-framanyete."
+title: "𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬎𐬙𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱"
+seoTitle: "𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬎𐬙𐬀 𐬨𐬀𐬰𐬔𐬁: 𐬑𐬭𐬀𐬙𐬎𐬱"
+description: "𐬐𐬎𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬗𐬀𐬌𐬙𐬍, 𐬗𐬀 𐬀𐬗𐬵𐬌𐬎𐬎𐬈 𐬑𐬭𐬀𐬙𐬎𐬱 𐬛𐬀𐬉𐬛𐬀𐬌𐬙𐬌, 𐬗𐬀 𐬐𐬎𐬚𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌𐬨 𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬵𐬎𐬨𐬀𐬙𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌."
 section: brain-health
 order: 8
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Lancet Commission 2024 gaoša-marəzəm aēvam mazistąm aipya-daxštąm manaŋhō-nyāsāi nāmayeiti. Paiti ACHIEVE parīkšanā, gaoša-saokā vīspāi fra-vahištəm manaŋhō naēcit vərəzinti, aipica handatəm yō aipitarō bīmō darəgō kəhrpāyente. Gaoša-saokā hakərəc framanyana-ca aipi-zava-ca hu-vərəzinti. Gaoša-parīkšīm karəšva, baēšazəm paitišamrūta.
+  2024 𐬫𐬀𐬭𐬀 𐬀𐬵𐬎𐬥𐬀 𐬀𐬵𐬨𐬀𐬌 𐬮𐬀𐬧𐬗𐬈𐬙 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀 𐬯𐬭𐬀𐬎𐬙𐬌𐬨 𐬀𐬞𐬀𐬭𐬀𐬙𐬌𐬨 𐬫𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀𐬨 𐬨𐬀𐬵𐬌𐬱𐬙𐬀𐬨𐬀𐬨 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌𐬨 𐬫𐬋𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬧𐬙𐬈 𐬴
+  𐬀𐬗𐬵𐬌𐬎𐬎𐬈 𐬀𐬵𐬨𐬀𐬌 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬥𐬀 𐬎𐬎𐬌𐬯𐬞𐬀𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌𐬨 𐬀𐬞𐬀𐬌𐬌𐬀𐬙, 𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬎𐬞𐬀𐬨𐬀 𐬀𐬵𐬨𐬀𐬌 𐬐𐬀𐬨𐬌𐬌𐬋 𐬀𐬞𐬀𐬌𐬌𐬀𐬙 𐬴
+  𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬀𐬨𐬀𐬭𐬀𐬌 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀 𐬛𐬌𐬥𐬀 𐬏𐬌𐬎𐬎𐬀 𐬀𐬎𐬎𐬀𐬵𐬌𐬙𐬀 𐬀𐬯𐬙𐬌 𐬴 𐬯𐬭𐬀𐬎𐬙𐬌𐬨 𐬞𐬀𐬌𐬙𐬌𐬱 𐬐𐬀𐬭𐬀, 𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬎𐬙𐬀 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬈𐬨 𐬨𐬀𐬥𐬌𐬌𐬀, 𐬎𐬙𐬀 𐬵𐬀𐬐𐬌𐬨𐬀 𐬵𐬀𐬨𐬀 𐬵𐬀𐬨 𐬨𐬆𐬭𐬆𐬖𐬀.
 keyPoints:
-  - "Lancet Commission maite yaϑa gaoša-marəza haca 7% manaŋhō-nyāsa vīspō-zəmō aipi-bavaiti, aēvō mazistō haca 14 bīmābyō."
-  - "Paiti ACHIEVE parīkšanā haca 977 aməša-narō, gaoša-saokā ϑry-sarəda manaŋhō-nyāsəm naēcit vərəzinti."
-  - "Paiti kasu-handata paiti bīmō ACHIEVE, manaŋhō-nyāsa 48% namrōtarō bavat gaoša-saokābyō; aēta paitiš astūti kāmyeiti."
-  - "Haca Māh October 2022, vyānā narō paiti US yōi kasu-marəzəm dārayanti gaoša-saokā FDA vidātā a-baēšazata xrīnaite."
-  - "A-baēšaza dōiϑra-marəza paiti 2024 bīmō baγō bavat, aēva dōiϑra-parīkšā arəϑəm dārayati."
+  - "𐬮𐬀𐬧𐬗𐬈𐬙 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬀𐬞𐬀 7% 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌 𐬔𐬀𐬉𐬚𐬀𐬌𐬌𐬀 𐬵𐬀𐬗𐬀𐬌𐬙𐬌, 𐬫𐬋 𐬵𐬀𐬨𐬀 𐬀𐬵𐬨𐬀𐬌 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬠𐬀𐬵𐬭𐬀 𐬀𐬯𐬙𐬌 𐬀𐬧𐬙𐬀𐬭𐬀 14 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌𐬱."
+  - "𐬀𐬗𐬵𐬌𐬎𐬎𐬈 𐬀𐬵𐬨𐬀𐬌 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 977 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬥𐬀 𐬚𐬭𐬌 𐬫𐬀𐬭𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌𐬨 𐬎𐬎𐬌𐬯𐬞𐬀𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙."
+  - "𐬀𐬗𐬵𐬌𐬎𐬎𐬈 𐬀𐬵𐬨𐬀𐬌 𐬀𐬧𐬙𐬀𐬭𐬀 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬨𐬌𐬌𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬎𐬞𐬀𐬨𐬀, 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 48% 𐬨𐬀𐬧𐬛𐬀𐬙𐬀𐬭𐬀 𐬠𐬎𐬎𐬀𐬙; 𐬀𐬉𐬙𐬀𐬙 𐬵𐬋 𐬛𐬭𐬌𐬔𐬎𐬱 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀𐬌 𐬀𐬵𐬨𐬀𐬌."
+  - "𐬀𐬵𐬨𐬀𐬙 𐬀𐬊𐬐𐬙𐬋𐬠𐬀𐬭 2022, 𐬎𐬯 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬥𐬋 𐬫𐬋𐬌 𐬨𐬀𐬧𐬌𐬌𐬀𐬧𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬨𐬆𐬭𐬆𐬖𐬎 𐬎𐬙𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬯𐬙𐬌, 𐬯𐬐𐬀𐬙 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 FDA 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬑𐬭𐬌𐬥𐬀𐬧𐬙𐬌."
+  - "2024 𐬫𐬀𐬭𐬀 𐬀𐬵𐬎𐬥𐬀 𐬀𐬵𐬨𐬀𐬌, 𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬗𐬀𐬱𐬨𐬀 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬫𐬀𐬚𐬀 𐬥𐬀𐬎𐬎𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬀 𐬀𐬵𐬨𐬀𐬙; 𐬀𐬝𐬀 𐬗𐬀𐬱𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬋 𐬀𐬵𐬨𐬌𐬌𐬀 𐬀𐬯𐬙𐬌."
 faq:
-  - q: "Tā gaoša-saokā manaŋhō-nyāsəm paiti-dārayanti?"
-    a: "Aēta nōit vīstō asti. ACHIEVE parīkšanā ϑry-sarəda manaŋhō-nyāsəm naēcit vərəzinti vīspāi, aipica aēvō bīmōtarō handatō hu-fra-vərəzi. Gaoša-saokā aipi arəϑō dārayanti yaϑa fra-vaca, sruiti uta aipi-zava hu-vərəzinti."
-  - q: "Kō vi-baēšaza gaoša-saokā xrīnaite?"
-    a: "FDA framayeiti yaϑa narō 18 sarədō uta mazō yōi namra-marəzəm dārayanti gaoša-saokā hanjamana aēva antarat-zəm a-baēšazata xrīnaite. Nōit mazistāi marəzāi. Yōi gaoša-gara, xšvīdra, caxra-vaēga ayā saoxšna aipi-bavanti, baēšazəm pouru paitiš-amrūyąn."
-  - q: "Gaoša-marəza yaϑa manaŋhō-nyāsa daxšta bavaiti?"
-    a: "Hakərəc. National Institute on Aging framayeiti yaϑa hanarō yōi nōit hu-srunvanti duš-xratava ayā a-frasaŋha sahyeinti. Gaoša-parīkšā hu-xratu asti yaϑa nōit fra-srunoti."
-  - q: "Yavat dōiϑra-parīkšā aməša-naram arəϑō asti?"
-    a: "National Institute on Aging framayeiti yaϑa 60 sarədō pasca, dōiϑra aēva ayā dva sarəda parīkšaiti, ayā yaϑa dōiϑra-baēšaza framayeiti. Narō yōi šīkaro-vərəza ayā vohuni-xšafra dārayanti, aēva sarəda aipi parīkšaiti."
+  - q: "𐬐𐬎 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬨 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬌𐬙𐬌?"
+    a: "𐬀𐬉𐬙𐬀𐬙 𐬥𐬋𐬌𐬙 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬙𐬀𐬨 𐬀𐬯𐬙𐬌. 𐬀𐬗𐬵𐬌𐬎𐬎𐬈 𐬀𐬵𐬨𐬀𐬌 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬥𐬀 𐬎𐬎𐬌𐬯𐬞𐬀𐬌 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌𐬨 𐬀𐬵𐬨𐬀𐬌 𐬚𐬭𐬌 𐬫𐬀𐬭𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌𐬌𐬀 𐬎𐬎𐬌𐬥𐬛𐬀𐬙, 𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬎𐬞𐬀𐬨𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬠𐬎𐬎𐬀𐬙. 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬋 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬀𐬯𐬙𐬌, 𐬫𐬀𐬙 𐬵𐬀𐬨𐬀𐬭𐬀, 𐬀𐬭𐬀𐬐𐬱𐬌𐬌𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀 𐬛𐬌𐬥𐬀 𐬏𐬌𐬎𐬎𐬀 𐬭𐬀𐬨𐬀𐬙𐬀𐬭𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌."
+  - q: "𐬐𐬀 𐬯𐬐𐬀𐬙 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬑𐬭𐬌𐬥𐬀𐬧𐬙𐬌?"
+    a: "FDA 𐬀𐬥𐬎𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬥𐬋 18 𐬫𐬀𐬭𐬀 𐬎𐬙𐬀 𐬎𐬞𐬀𐬭𐬌 𐬫𐬋𐬌 𐬨𐬀𐬧𐬌𐬌𐬀𐬧𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬨𐬆𐬭𐬆𐬖𐬎 𐬎𐬙𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬯𐬙𐬌, 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 OTC 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌 𐬀𐬞𐬀𐬥𐬀 𐬎𐬙𐬀 𐬀𐬵𐬨𐬀𐬌 𐬀𐬥𐬙𐬀𐬭𐬀𐬥𐬀𐬙 𐬑𐬭𐬌𐬥𐬀𐬧𐬙𐬌. 𐬀𐬉𐬙𐬀 𐬥𐬀 𐬯𐬙𐬌𐬎𐬎𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌𐬌𐬀 𐬀𐬵𐬨𐬀𐬌. 𐬫𐬀𐬛𐬌 𐬐𐬀𐬯𐬗𐬌𐬙 𐬔𐬀𐬎𐬱𐬀 𐬛𐬀𐬭𐬆𐬔𐬀, 𐬀𐬵𐬨𐬀𐬙 𐬔𐬀𐬎𐬱𐬀 𐬭𐬀𐬎𐬛𐬀, 𐬛𐬀𐬭𐬆𐬱𐬀, 𐬎𐬙𐬀 𐬯𐬎𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬵𐬨𐬀𐬌, 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬵𐬀𐬐𐬌𐬨𐬀 𐬎𐬎𐬌𐬥𐬀𐬙."
+  - q: "𐬐𐬎 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬫𐬀𐬚𐬀 𐬛𐬌𐬯𐬌𐬌𐬀𐬙?"
+    a: "𐬐𐬀𐬛𐬀𐬗𐬌𐬙. 𐬥𐬀𐬙𐬌𐬌𐬋𐬥𐬀𐬮 𐬀𐬌𐬥𐬯𐬙𐬌𐬙𐬌𐬎𐬙 𐬀𐬎𐬎 𐬀𐬉𐬌𐬘𐬌𐬥𐬔 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬥𐬋 𐬫𐬋𐬌 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬥𐬀 𐬯𐬭𐬀𐬎𐬥𐬎𐬎𐬀𐬧𐬙𐬌, 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 𐬀𐬱𐬌𐬌𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬧𐬙𐬌 𐬫𐬀𐬙 𐬎𐬎𐬌𐬔𐬎𐬱𐬙𐬀 𐬎𐬙𐬀 𐬀𐬥𐬀𐬵𐬀𐬨𐬀𐬭𐬀 𐬀𐬯𐬙𐬌. 𐬫𐬀𐬛𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬀𐬞𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬎𐬎𐬀𐬴𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬫𐬀𐬙 𐬎𐬎𐬀𐬗𐬋 𐬥𐬀 𐬯𐬭𐬀𐬎𐬥𐬀𐬌𐬙𐬌, 𐬯𐬭𐬀𐬎𐬙𐬌 𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬎 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬞𐬀𐬛𐬀 𐬀𐬯𐬙𐬌."
+  - q: "𐬐𐬎𐬚𐬭𐬀 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬯𐬀𐬌𐬥𐬀 𐬗𐬀𐬱𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬐𐬀𐬭𐬀𐬌𐬌𐬀𐬧?"
+    a: "𐬥𐬀𐬙𐬌𐬌𐬋𐬥𐬀𐬮 𐬀𐬌𐬥𐬯𐬙𐬌𐬙𐬌𐬎𐬙 𐬀𐬎𐬎 𐬀𐬉𐬌𐬘𐬌𐬥𐬔 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬀𐬵𐬨𐬀𐬙 60 𐬫𐬀𐬭𐬀 𐬞𐬀𐬯𐬗𐬀 𐬵𐬀𐬨𐬀 𐬫𐬀𐬭𐬀 𐬎𐬙𐬀 𐬛𐬎𐬌𐬌𐬀 𐬫𐬀𐬭𐬀 𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀 𐬗𐬀𐬱𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬐𐬀𐬭𐬀𐬌𐬌𐬀𐬧, 𐬎𐬙𐬀 𐬫𐬀𐬚𐬀 𐬗𐬀𐬱𐬨𐬀 𐬀𐬭𐬀𐬐𐬱𐬀 𐬵𐬀𐬐𐬌𐬨 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌. 𐬫𐬋𐬌 𐬛𐬌𐬌𐬀𐬠𐬀𐬉𐬙𐬀 𐬎𐬙𐬀 𐬎𐬞𐬀𐬭𐬌 𐬑𐬭𐬎 𐬛𐬀𐬭𐬀𐬧𐬙𐬌, 𐬵𐬀𐬨𐬀 𐬫𐬀𐬭𐬀 𐬀𐬝 𐬥𐬌𐬎𐬎𐬀 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -47,94 +49,94 @@ related: [caregiving/communication-tips, brain-health/social-connection, brain-h
 health: true
 ---
 
-Gaoša-marəza paiti darəgō-jītim pouru-bavaiti, uta parīkšatārō aēva-daxštəm manaŋhō-nyāsāi dārayanti. Aēta gaoša-saokā nōit paiti-dārəna vərəzainti; pouru-parīkšanā yava vītā vaēda. Aēva pəzana sruiti daxšta paitiš, yaϑa gaoša parīkšaiti, čiš a-baēšaza gaoša-saokā santi, uta yaϑa hu-framanyete.
+𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬀𐬵𐬨𐬀𐬌 𐬛𐬆𐬭𐬆𐬖𐬀 𐬏𐬌𐬎𐬎𐬀 𐬀𐬵𐬨𐬀𐬌 𐬠𐬀𐬵𐬎 𐬀𐬯𐬙𐬌, 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬭𐬋 𐬀𐬉𐬙𐬀𐬙 𐬫𐬀𐬚𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌 𐬔𐬀𐬎𐬭𐬀𐬎𐬎𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬧𐬙𐬌. 𐬀𐬉𐬙𐬀𐬙 𐬥𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬨 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬌𐬙𐬌; 𐬫𐬋 𐬎𐬎𐬀𐬵𐬌𐬱𐬙𐬀 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬫𐬀𐬙 𐬀𐬛𐬀 𐬠𐬎𐬎𐬀𐬙, 𐬨𐬌𐬱𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬛𐬀𐬛𐬀𐬙. 𐬀𐬉𐬙𐬀 𐬞𐬀𐬙𐬀 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌 𐬐𐬎𐬙 𐬑𐬭𐬀𐬙𐬎𐬱 𐬗𐬌𐬙 𐬛𐬀𐬉𐬛𐬀𐬌𐬙𐬌, 𐬐𐬎𐬚𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌𐬨 𐬞𐬀𐬌𐬙𐬌𐬱 𐬐𐬀𐬭𐬀𐬌𐬌𐬀𐬧, 𐬐𐬎𐬙 𐬀𐬵𐬨𐬀𐬌 US 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬯𐬙𐬌, 𐬎𐬙𐬀 𐬐𐬎𐬚𐬭𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬭𐬀𐬨𐬀𐬙𐬀𐬭𐬀 𐬐𐬀𐬭𐬀𐬌𐬌𐬀𐬧.
 
-## Čim gaoša-sruiti manaŋhō draxvatahe arəϑəm dārayati?
+## 𐬐𐬎𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬭𐬋𐬔𐬌𐬌𐬀 𐬀𐬵𐬨𐬀𐬌 𐬀𐬵𐬨𐬌𐬌𐬀 𐬀𐬯𐬙𐬌?
 
-Gaoša-marəza manaŋhō-nyāsāi aipi-yunjaiti. Hō [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) maite yaϑa haca 7% manaŋhō-nyāsa vīspō-zəmō aipi-bavaiti. Aēta ham-baγō LDL čarəma-vərəza aēvō mazistō haca 14 bīmābyō paiti handāta, yaϑa [UCL's summary of the report](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors) vaēdayeiti.
+𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬵𐬀𐬨 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬀𐬥𐬀𐬌𐬙𐬌𐬌𐬀 𐬵𐬀𐬗𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌. [2024 𐬫𐬀𐬭𐬀 𐬀𐬵𐬎𐬥𐬀 𐬀𐬵𐬨𐬀𐬌 𐬮𐬀𐬧𐬗𐬈𐬙 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀](https://doi.org/10.1016/S0140-6736(24)01296-0) 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬀𐬉𐬙𐬀𐬙 𐬀𐬞𐬀 7% 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌 𐬔𐬀𐬉𐬚𐬀𐬌𐬌𐬀 𐬵𐬀𐬗𐬀𐬌𐬙𐬌. 𐬀𐬉𐬙𐬀𐬙 𐬵𐬀𐬨𐬀 𐬀𐬵𐬨𐬀𐬌 𐬠𐬀𐬵𐬭𐬀 𐬀𐬯𐬙𐬌 𐬵𐬀𐬨 𐬎𐬞𐬀𐬭𐬌 LDL 𐬗𐬀𐬮𐬈𐬯𐬙𐬆𐬭𐬋𐬮 𐬀𐬧𐬙𐬀𐬭𐬀 14 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀 𐬨𐬀𐬥𐬌𐬌𐬀, 𐬫𐬀𐬚𐬀 [UCL 𐬀𐬵𐬨𐬀𐬌 𐬯𐬀𐬧𐬔𐬭𐬀𐬵𐬀](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors) 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌.
 
-Mazistā vaēdā haca Commission:
+𐬀𐬵𐬨𐬌𐬌𐬀 𐬎𐬎𐬌𐬥𐬛𐬀𐬥𐬀 𐬀𐬵𐬨𐬀𐬙 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀:
 
-- **Mazistō bīmō gaoša-marəzāi.** Paiti xšvaš vahišta parīkšanā, narō yōi gaoša-marəzəm dārayanti 37% aipi bīmō dārayanti yaϑa narō hu-sruiti.
-- **Yavat marəza, avat bīmō.** Parīkšanā vaēdenti yaϑa yavat sruiti nyāsa bavaiti, avat manaŋhō bīmō vaxšaiti.
-- **Manya raϑa, nōit vi-vīstō.** Han-daxšta aēva a-framana, apa-manah, manaŋhō duš-hazaŋha, uta staxra sruiti manaŋhō kamna.
+- **𐬵𐬀𐬨 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬀𐬌𐬙𐬌.** 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬨 𐬎𐬎𐬌𐬨𐬆𐬭𐬆𐬱𐬀𐬥𐬀 𐬴 𐬎𐬎𐬀𐬵𐬌𐬱𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀 𐬀𐬵𐬨𐬀𐬌, 𐬫𐬋𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬛𐬀𐬭𐬀𐬧, 𐬀𐬞𐬀 37% 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬀𐬥𐬀𐬌𐬙𐬌 𐬛𐬀𐬭𐬀𐬧 𐬫𐬀𐬚𐬀 𐬫𐬋𐬌 𐬵𐬎 𐬯𐬭𐬀𐬎𐬙𐬌 𐬛𐬀𐬭𐬀𐬧.
+- **𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬞𐬀𐬭𐬀𐬙𐬌, 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬀𐬌𐬙𐬌.** 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀 𐬫𐬀 𐬯𐬙𐬌𐬎𐬎𐬌 𐬎𐬎𐬌𐬥𐬛𐬀𐬙, 𐬛𐬀𐬉𐬛𐬀𐬌𐬙 𐬫𐬀𐬙 𐬫𐬀𐬛𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬀𐬭𐬀 𐬠𐬎𐬎𐬀𐬙, 𐬀𐬥𐬀𐬌𐬙𐬌 𐬵𐬋 𐬎𐬎𐬀𐬐𐬱𐬀𐬙.
+- **𐬀𐬥𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬭𐬀𐬥𐬀, 𐬀𐬛𐬀 𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬙𐬀.** 𐬀𐬉𐬙𐬀 𐬀𐬧𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌 𐬀𐬉𐬐𐬀𐬐𐬌𐬌𐬀 𐬎𐬙𐬀 𐬀𐬞𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬎𐬎𐬀𐬴𐬀𐬌𐬙𐬌, 𐬛𐬎𐬱𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀, 𐬨𐬀𐬰𐬔𐬁 𐬀𐬵𐬨𐬀𐬌 𐬐𐬀𐬨𐬌𐬌𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌, 𐬎𐬙𐬀 𐬫𐬋 𐬀𐬝𐬌𐬐𐬀 𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬵𐬨𐬀𐬌 𐬛𐬀𐬭𐬀𐬌𐬙𐬌.
 
-Gaoša-marəza pouru-bavaiti. [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults) framayeiti yaϑa ϑri-baγa aməša-naram aēta dārayanti, uta sarəda vaxšāite.
+𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬠𐬀𐬵𐬎 𐬀𐬯𐬙𐬌. [𐬥𐬀𐬙𐬌𐬌𐬋𐬥𐬀𐬮 𐬀𐬌𐬥𐬯𐬙𐬌𐬙𐬌𐬎𐬙 𐬀𐬎𐬎 𐬀𐬉𐬌𐬘𐬌𐬥𐬔 (NIA)](https://www.nia.nih.gov/health/hearing-and-hearing-loss/hearing-loss-common-problem-older-adults) 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬀𐬞𐬀 𐬀𐬉𐬎𐬎𐬀 𐬚𐬭𐬌𐬱𐬎𐬎𐬀 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬀𐬉𐬙𐬀𐬙 𐬛𐬀𐬭𐬀𐬧𐬙𐬌, 𐬎𐬙𐬀 𐬀𐬵𐬨𐬀𐬌 𐬀𐬥𐬎𐬨𐬀𐬥𐬀 𐬵𐬀𐬨 𐬫𐬀𐬭𐬀 𐬎𐬎𐬀𐬐𐬱𐬀𐬙𐬌.
 
-## Čiš ACHIEVE gaoša-saoka parīkšanā vaēda?
+## 𐬀𐬗𐬵𐬌𐬎𐬎𐬈 𐬀𐬵𐬨𐬀𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙 𐬎𐬎𐬌𐬥𐬛𐬀𐬙?
 
-ACHIEVE aēvō paurvō arəϑa-parīkšanā gaoša-saokābyō uta manaŋhō-nyāsāi bavat. Vaēdā paiti [published trial report](https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/) aipi-stūta:
+ACHIEVE 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬥𐬌𐬎𐬎𐬀 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬠𐬎𐬎𐬀𐬙 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬎𐬎𐬌𐬥𐬛𐬀𐬙. 𐬀𐬵𐬨𐬀𐬌 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬠𐬀𐬵𐬎 𐬀𐬱𐬌𐬌𐬀 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌, 𐬀𐬝𐬀 𐬀𐬉𐬙𐬀 𐬀𐬯𐬙𐬌 𐬎𐬎𐬌𐬯𐬞𐬀 𐬀𐬵𐬨𐬀𐬙 [𐬞𐬎𐬙𐬀 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬯𐬀𐬧𐬔𐬭𐬀𐬵𐬀](https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/).
 
-- **Kōi aēta arəϑəm:** 977 aməša-narō 70 haca 84 sarədō a-baēšaza gaoša-marəzō uta a-manaŋhō nyāsa, paiti cəϑwāro US hanjamana.
-- **Čiš han-dātō:** Nīma gaoša-saokā uta sruiti-baēšaza paiti-frasa dārayanti. Nīma paiti draxvata jīti-framana dārayanti.
-- **Fra-daxšta:** Pasca ϑry-sarəda, **naēcit bī-vāra** paiti manaŋhō-nyāsa antare dva handatā bavat.
-- **Kasu-handata:** 238 narō haca zərəd-draxvata parīkšanā (ARIC) āyanta, uta aēte paiti mazistō bīmō būta. Paiti aēte, manaŋhō-nyāsa **48% namrōtarō** bavat gaoša-saokābyō. Paiti 739 draxvatō narō, naēcit bī-vāra bavat.
+- **𐬐𐬀 𐬵𐬀𐬨 𐬠𐬀𐬵𐬎 𐬠𐬎𐬎𐬀𐬙:** 977 𐬵𐬀𐬥𐬋 70 𐬀𐬙 84 𐬫𐬀𐬭𐬀, 𐬵𐬀𐬨 𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬎𐬙𐬀 𐬥𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀 𐬀𐬥𐬀𐬌𐬙𐬌, 𐬀𐬵𐬨𐬀𐬌 𐬗𐬀𐬚𐬎𐬎𐬀𐬭 𐬎𐬯 𐬵𐬀𐬨𐬀𐬭𐬀 𐬞𐬀𐬛𐬀.
+- **𐬐𐬎𐬙 𐬎𐬎𐬌𐬨𐬆𐬭𐬆𐬱𐬀𐬙:** 𐬀𐬭𐬆𐬛𐬀 𐬵𐬀𐬨 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬵𐬀𐬨 𐬀𐬎𐬛𐬌𐬌𐬋𐬮𐬋𐬔𐬌𐬯𐬙 𐬎𐬎𐬌𐬥𐬛𐬀𐬙. 𐬀𐬥𐬌𐬌𐬀 𐬀𐬭𐬆𐬛𐬀 𐬀𐬭𐬋𐬔𐬌𐬌𐬀 𐬏𐬌𐬎𐬎𐬀 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀 𐬎𐬎𐬌𐬥𐬛𐬀𐬙.
+- **𐬀𐬵𐬨𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬌𐬀:** 𐬚𐬭𐬌 𐬫𐬀𐬭𐬀 𐬞𐬀𐬯𐬗𐬀, **𐬥𐬀 𐬀𐬥𐬌𐬌𐬀𐬚𐬎𐬎𐬀** 𐬀𐬵𐬨𐬀𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬀𐬧𐬙𐬀𐬭𐬀 𐬛𐬎𐬌𐬌𐬀 𐬎𐬞𐬀𐬨𐬀 𐬎𐬎𐬌𐬯𐬞𐬀𐬌 𐬥𐬀 𐬠𐬎𐬎𐬀𐬙.
+- **𐬎𐬞𐬀𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬌𐬀:** 𐬀𐬉𐬙𐬀 𐬑𐬭𐬀𐬙𐬀𐬎𐬎𐬀 𐬀𐬵𐬨𐬀𐬙 𐬛𐬎𐬌𐬌𐬀 𐬞𐬀𐬛𐬀 𐬵𐬀𐬥𐬋 𐬎𐬎𐬌𐬥𐬛𐬀𐬙. 238 𐬵𐬀𐬥𐬋 𐬀𐬵𐬨𐬀𐬙 𐬛𐬆𐬭𐬆𐬖𐬀 𐬵𐬆𐬭𐬆𐬰 𐬀𐬭𐬋𐬔𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀 (ARIC) 𐬀𐬌𐬌𐬀𐬧, 𐬎𐬙𐬀 𐬫𐬀𐬚𐬀 𐬎𐬞𐬀𐬨𐬀 𐬀𐬵𐬨𐬀𐬌 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬀𐬌𐬙𐬌 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬛𐬀𐬭𐬀𐬧. 𐬀𐬵𐬨𐬀𐬌 𐬀𐬉𐬙𐬀 𐬎𐬞𐬀𐬨𐬀 𐬀𐬵𐬨𐬀𐬌, 𐬨𐬀𐬰𐬔𐬁 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 **48% 𐬨𐬀𐬧𐬛𐬀𐬙𐬀𐬭𐬀** 𐬠𐬎𐬎𐬀𐬙 𐬵𐬀𐬨 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱. 𐬀𐬧𐬙𐬀𐬭𐬀 739 𐬀𐬭𐬋𐬔𐬌𐬌𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬀𐬭𐬋, 𐬥𐬀 𐬯𐬞𐬀𐬱𐬙𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌 𐬎𐬎𐬌𐬥𐬛𐬀𐬙.
 
-Yaϑa arəš aēta pati-pərsaiti:
+𐬐𐬎𐬚𐬭𐬀 𐬀𐬉𐬙𐬀𐬙 𐬭𐬀𐬱𐬙𐬀 𐬞𐬀𐬚𐬀𐬌𐬙𐬌:
 
-- Vīspō fra-daxšta naēcit bī-vāra bavat.
-- Kasu-handata vaēdā paurva-framana bavat, aipica haca kasu handatō āyat. Paitiš stūti paiti anya parīkšanā kāmyeiti.
-- Narō vaēdenti katamō hanjamana dārayanti, yō vərəzəm varəzaiti.
-- Lancet Commission maite yaϑa gaoša-saokā vahišta vərəzinti narābyō yōi gaoša-marəzəm ham-dārayanti anya manaŋhō-nyāsa bīmābyō.
+- 𐬎𐬎𐬌𐬯𐬞𐬀𐬌 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬥𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌 𐬠𐬎𐬎𐬀𐬙.
+- 𐬎𐬞𐬀𐬨𐬀 𐬎𐬎𐬌𐬥𐬛𐬀𐬥𐬀 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬙𐬀 𐬠𐬎𐬎𐬀𐬙, 𐬀𐬚𐬀 𐬀𐬉𐬙𐬀𐬙 𐬀𐬵𐬨𐬀𐬙 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬨𐬌𐬌𐬀 𐬎𐬞𐬀𐬨𐬀 𐬎𐬎𐬌𐬨𐬆𐬭𐬆𐬱𐬀𐬥𐬀 𐬀𐬌𐬌𐬀𐬙. 𐬀𐬉𐬙𐬀𐬙 𐬀𐬵𐬨𐬀𐬌 𐬀𐬥𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀 𐬀𐬵𐬨𐬀𐬌 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀𐬌 𐬀𐬵𐬨𐬀𐬌.
+- 𐬵𐬀𐬥𐬋 𐬫𐬋𐬌 𐬵𐬀𐬨 𐬠𐬀𐬵𐬎 𐬠𐬎𐬎𐬀𐬧 𐬎𐬎𐬌𐬛𐬀𐬙 𐬐𐬎𐬙𐬀𐬭𐬀 𐬐𐬀𐬭𐬀 𐬀𐬵𐬨𐬀𐬌 𐬛𐬀𐬭𐬀𐬧𐬙𐬌, 𐬫𐬋 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬀𐬵𐬨𐬀𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌 𐬯𐬐𐬀𐬙.
+- 𐬮𐬀𐬧𐬗𐬈𐬙 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀 𐬀𐬉𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀 𐬫𐬀𐬚𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬱𐬈𐬱𐬀 𐬀𐬎𐬎𐬀𐬵𐬌𐬙𐬀 𐬀𐬯𐬙𐬌 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬥𐬋 𐬀𐬵𐬨𐬀𐬌, 𐬫𐬋𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬵𐬀𐬨 𐬀𐬥𐬌𐬌𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌𐬱 𐬛𐬀𐬭𐬀𐬧𐬙𐬌.
 
-Aipiča gaoša-saokā nōit paiti-dārəna manaŋhō-nyāsāi vīstō asti. Aipica hō sruiti, framanyana uta han-jīti vərəzaiti, yō arəϑō dārayati.
+𐬀𐬥𐬙𐬌𐬌𐬀 𐬎𐬎𐬀𐬗𐬋 𐬀𐬉𐬙𐬀𐬙 𐬀𐬯𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬙𐬀 𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬨 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬌𐬙𐬌. 𐬀𐬉𐬙𐬀 𐬵𐬀𐬥𐬋 𐬀𐬎𐬎𐬀𐬵𐬌𐬙𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬥𐬋 𐬯𐬭𐬀𐬎𐬥𐬎𐬎𐬀𐬧𐬙𐬌, 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬨𐬀𐬭𐬀 𐬵𐬀𐬨 𐬠𐬀𐬵𐬎 𐬠𐬀𐬎𐬎𐬀𐬧𐬙𐬌, 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬵𐬀𐬗𐬀𐬌𐬙𐬀 𐬠𐬀𐬎𐬎𐬀𐬧𐬙𐬌, 𐬫𐬋 𐬵𐬎 𐬐𐬀𐬭𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬙 𐬀𐬉𐬙𐬀𐬙 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌.
 
-## Yaϑa vaēdā yaϑa gaoša parīkšaiti?
+## 𐬐𐬎𐬚𐬭𐬀 𐬎𐬎𐬌𐬛𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬌?
 
-NIA framayeiti baēšazəm paitiš-amrūyąn yezī tū ayā hō yōm pātayehe:
+NIA 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬐𐬌𐬨𐬀 𐬎𐬎𐬌𐬥𐬀𐬙 𐬫𐬀𐬛𐬌 𐬙𐬎 𐬎𐬙𐬀 𐬫𐬋 𐬵𐬀𐬥𐬋 𐬫𐬀𐬙 𐬙𐬎 𐬀𐬭𐬀𐬐𐬱𐬀 𐬐𐬀𐬭𐬀𐬌𐬱𐬌:
 
-- Nōit hu-framanyete paiti dūra-sruiti
-- Duš-framana bavaiti yadi dva ayā frya narō framanyanti
-- Paiti-paiti paiti-framana paitiš-pərəsaiti
-- Sruiti-yantra staxra vərəzaiti yaϑa anya xšnūte
-- Duš-srunoti yadi gaoša-xšnaosa asti
-- Manyete yaϑa anya kasu-vaca framanyanti
+- 𐬀𐬵𐬨𐬀𐬌 𐬛𐬎𐬭𐬀𐬎𐬎𐬀𐬥𐬌 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬵𐬀𐬨𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀𐬌 𐬀𐬥𐬀𐬌𐬙𐬌 𐬛𐬀𐬭𐬀𐬙𐬌
+- 𐬫𐬀𐬛𐬀 𐬛𐬎𐬌𐬌𐬀 𐬎𐬙𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀𐬭𐬀 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨𐬀𐬭𐬀 𐬐𐬀𐬭𐬀𐬧𐬙𐬌, 𐬵𐬀𐬨𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀𐬌 𐬛𐬎𐬱𐬎𐬎𐬀𐬭𐬀 𐬀𐬯𐬙𐬌
+- 𐬠𐬀𐬵𐬎 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬥𐬋 𐬞𐬆𐬭𐬆𐬯𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬎𐬎𐬀𐬗𐬋 𐬞𐬎𐬥𐬀𐬭 𐬎𐬎𐬀𐬗𐬀𐬧𐬙𐬌
+- TV 𐬀𐬉𐬙𐬀𐬎𐬎𐬀𐬧𐬙 𐬎𐬗𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬥𐬋 𐬔𐬆𐬭𐬆𐬰𐬀𐬧𐬙𐬌
+- 𐬫𐬀𐬛𐬀 𐬞𐬀𐬱𐬗𐬀 𐬥𐬌𐬁𐬥𐬌𐬌𐬀 𐬀𐬯𐬙𐬌, 𐬎𐬎𐬀𐬗𐬋 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬥𐬀𐬌 𐬛𐬎𐬱𐬎𐬎𐬀𐬭𐬀 𐬀𐬯𐬙𐬌
+- 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬥𐬋 𐬨𐬆𐬭𐬆𐬨𐬆𐬭𐬀𐬧𐬙𐬌
 
-Haca paurva baēšaza paitiš-amrūta, yō sruiti-baēšaza ayā gaoša-baēšaza vaēdayeiti. Gaoša-kərəna aēvō pouru raϑō asti yō baēšaza parīkšaiti. **Saoxšna gaoša-marəza saoxšna baēšaza-arəϑō asti**, uta NIA framayeiti drasu baēšazəm paitiš-amrūyąn.
+𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬀𐬭𐬋𐬔𐬌𐬌𐬀 𐬀𐬭𐬀𐬐𐬱𐬀 𐬵𐬀𐬐𐬌𐬨𐬀 𐬵𐬀𐬨 𐬀𐬭𐬀𐬠𐬀, 𐬫𐬋 𐬙𐬎 𐬀𐬎𐬛𐬌𐬌𐬋𐬮𐬋𐬔𐬌𐬯𐬙 (𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬎𐬌𐬛𐬎𐬎𐬀𐬧) 𐬎𐬙𐬀 𐬔𐬀𐬎𐬱𐬀, 𐬥𐬀𐬯𐬀 𐬎𐬙𐬀 𐬔𐬀𐬮𐬎 𐬵𐬀𐬐𐬌𐬨𐬀 𐬞𐬀𐬌𐬙𐬌 𐬯𐬀𐬌𐬙𐬌 𐬯𐬐𐬀𐬙. 𐬔𐬀𐬎𐬱𐬀 𐬀𐬵𐬨𐬀𐬌 𐬨𐬀𐬮𐬀 𐬀𐬉𐬎𐬎𐬀 𐬠𐬀𐬵𐬎 𐬐𐬀𐬭𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬙 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬐𐬀𐬭𐬀𐬌𐬙𐬌, 𐬫𐬀𐬙 𐬵𐬀𐬐𐬌𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬯𐬐𐬀𐬙. **𐬯𐬎𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬭𐬎 𐬀𐬎𐬭𐬎𐬀𐬚𐬀 𐬀𐬯𐬙𐬌**, 𐬎𐬙𐬀 NIA 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬐𐬌𐬨𐬀 𐬵𐬀𐬨𐬀 𐬎𐬎𐬌𐬥𐬀𐬙.
 
-Gaoša-marəza yaϑa manaŋhō duš-xratu daxšta bavaiti. NIA framayeiti yaϑa aməša-narō yōi nōit hu-srunvanti a-xratu ayā duš-vāca sahyeinti. Yezī hō yōm fryanahi a-vaca ayā a-sruiti bavaiti, gaoša-parīkšā hu-xratu paurva kamna asti.
+𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬯𐬐𐬀𐬙 𐬵𐬀𐬨 𐬎𐬎𐬌𐬔𐬎𐬱𐬙𐬌 𐬀𐬱𐬌𐬌𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌. NIA 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬥𐬋 𐬫𐬋𐬌 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬥𐬀 𐬯𐬭𐬀𐬎𐬥𐬎𐬎𐬀𐬧𐬙𐬌, 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 𐬀𐬱𐬌𐬌𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬧𐬙𐬌 𐬫𐬀𐬙 𐬎𐬎𐬌𐬔𐬎𐬱𐬙𐬀, 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀, 𐬎𐬙𐬀 𐬀𐬥𐬀𐬵𐬀𐬨𐬀𐬭𐬀 𐬀𐬯𐬙𐬌. 𐬫𐬀𐬛𐬀 𐬫𐬋 𐬵𐬀𐬥𐬋 𐬫𐬀𐬙 𐬙𐬎 𐬛𐬋𐬱𐬙𐬀 𐬐𐬀𐬭𐬀𐬌𐬱𐬌 𐬀𐬞𐬀 𐬵𐬀𐬨𐬀𐬭𐬀 𐬎𐬎𐬀𐬴𐬀𐬌𐬙𐬌 𐬛𐬌𐬯𐬌𐬌𐬀𐬙𐬌, 𐬎𐬙𐬀 𐬫𐬀𐬙 𐬎𐬎𐬀𐬗𐬋 𐬥𐬀 𐬯𐬭𐬀𐬎𐬥𐬀𐬌𐬙𐬌, 𐬯𐬭𐬀𐬎𐬙𐬌 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬉𐬎𐬎𐬀 𐬵𐬎 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬞𐬀𐬛𐬀 𐬀𐬯𐬙𐬌.
 
-## Čiš a-baēšaza gaoša-saokā santi?
+## 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬐𐬎𐬙 𐬀𐬯𐬙𐬌?
 
-Haca Māh October 17, 2022, [FDA](https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know) dāšt a-baēšaza gaoša-saokā. Yaϑa aēte paiti baēšaza-saokā han-daϑyente:
+𐬀𐬵𐬨𐬀𐬙 𐬀𐬊𐬐𐬙𐬋𐬠𐬀𐬭 17, 2022, [FDA](https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know) 𐬀𐬥𐬎𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙 𐬀𐬉𐬎𐬎𐬀 𐬎𐬞𐬀𐬨𐬀 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 (OTC) 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱. 𐬀𐬉𐬙𐬀 𐬀𐬯𐬙𐬌 𐬐𐬎𐬚𐬭𐬀 𐬀𐬉𐬙𐬀 𐬵𐬀𐬨 𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬨𐬆𐬭𐬆𐬱𐬀𐬧𐬙𐬌:
 
-| Daxšta | A-baēšaza gaoša-saokā | Baēšaza gaoša-saokā |
+| 𐬎𐬎𐬌𐬱𐬈𐬱𐬀 | OTC 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 | 𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 |
 | --- | --- | --- |
-| Kōi arəϑō | Narō 18 sarədō uta mazō yōi kasu-marəzəm dārayanti | Vīspa marəza, vīspa sarəda |
-| Yada xrīnaite | Hanjamana ayā antarat-zəm, vi-parīkšā | Haca sruiti-baēšaza vidātō |
-| Ham-vərəza | Xva-dāta paiti yantra | Baēšaza framayeiti paiti tana sruiti |
+| 𐬐𐬀𐬌 𐬀𐬵𐬨𐬀𐬌 | 𐬵𐬀𐬥𐬋 18 𐬫𐬀𐬭𐬀 𐬎𐬙𐬀 𐬎𐬞𐬀𐬭𐬌, 𐬵𐬀𐬨 𐬨𐬀𐬧𐬌𐬌𐬀 𐬫𐬀𐬙 𐬨𐬆𐬭𐬆𐬖𐬎 𐬎𐬙𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 | 𐬵𐬀𐬭 𐬯𐬙𐬀𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌, 𐬵𐬀𐬭 𐬫𐬀𐬭𐬀 |
+| 𐬐𐬎𐬚𐬭𐬀 𐬎𐬎𐬌𐬥𐬛𐬀𐬙 | 𐬀𐬞𐬀𐬥𐬀 𐬎𐬙𐬀 𐬀𐬥𐬙𐬀𐬭𐬀𐬥𐬀𐬙, 𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬛𐬀𐬭𐬎𐬥𐬀 | 𐬀𐬵𐬨𐬀𐬌 𐬀𐬥𐬎𐬨𐬀𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬎𐬌𐬛𐬎𐬎𐬀𐬧 𐬵𐬀𐬨 |
+| 𐬀𐬭𐬀𐬱𐬙𐬀𐬥𐬀 | 𐬙𐬎 𐬑𐬎𐬛 𐬀𐬭𐬀𐬱𐬙𐬀𐬌𐬱𐬌, 𐬠𐬀𐬵𐬎 𐬵𐬀𐬨 𐬀𐬞𐬞 | 𐬎𐬎𐬌𐬛𐬎𐬎𐬀𐬧 𐬀𐬉𐬙𐬀 𐬀𐬵𐬨𐬀𐬌 𐬙𐬎𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬭𐬀𐬱𐬙𐬀𐬌𐬙𐬌 |
 
-FDA framayeiti yaϑa a-baēšaza saokā nōit staxra marəzāi santi. Baēšazəm, vahištō gaoša-baēšazəm, pouru paitiš-amrūta yezī dārayahi:
+FDA 𐬨𐬆𐬭𐬆𐬖𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 OTC 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬥𐬀 𐬯𐬙𐬌𐬎𐬎𐬌 𐬎𐬙𐬀 𐬔𐬀𐬵𐬀𐬥𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌𐬌𐬀 𐬀𐬵𐬨𐬀𐬌. 𐬀𐬉𐬙𐬀𐬙 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬐𐬌𐬨𐬀 𐬎𐬎𐬌𐬥𐬀𐬙, 𐬎𐬎𐬌𐬱𐬈𐬱𐬀 𐬔𐬀𐬎𐬱𐬀, 𐬥𐬀𐬯𐬀 𐬎𐬙𐬀 𐬔𐬀𐬮𐬎 𐬎𐬎𐬌𐬛𐬎𐬎𐬀𐬧, 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬫𐬀𐬙 𐬑𐬭𐬌𐬥𐬀𐬧𐬙𐬌, 𐬫𐬀𐬛𐬌 𐬙𐬎 𐬛𐬀𐬭𐬀𐬌𐬱𐬌:
 
-- Gaoša-gara ayā a-draxvata
-- Xšvīdra, pus ayā vohuni haca gaoša paiti 6 māh
-- Saoxšna ayā vī-vāra sruiti
-- Kamna sruiti paiti aēva gaoša, ayā sruiti-tanu paiti aēva
-- Caxra-vaēga ayā gaoša-dvāiti
-- Pouru gaoša-kərəna
+- 𐬔𐬀𐬎𐬱𐬀 𐬛𐬀𐬭𐬆𐬔𐬀 𐬎𐬙𐬀 𐬀𐬥𐬀𐬭𐬀𐬨𐬀𐬌𐬙𐬌
+- 𐬀𐬵𐬨𐬀𐬌 𐬔𐬀𐬛𐬀 𐬴 𐬨𐬀𐬵𐬀 𐬀𐬵𐬨𐬀𐬌, 𐬀𐬵𐬨𐬀𐬙 𐬔𐬀𐬎𐬱𐬀 𐬭𐬀𐬎𐬛𐬀, 𐬞𐬎𐬌𐬌𐬀, 𐬎𐬙𐬀 𐬑𐬭𐬎 𐬀𐬌𐬌𐬀𐬙
+- 𐬯𐬎𐬭𐬀 𐬎𐬙𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬥𐬙𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌
+- 𐬀𐬉𐬎𐬎𐬀 𐬔𐬀𐬎𐬱𐬀 𐬀𐬵𐬨𐬀𐬌 𐬀𐬥𐬌𐬌𐬀 𐬀𐬞𐬀𐬭𐬀𐬙𐬀𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌, 𐬎𐬙𐬀 𐬔𐬀𐬎𐬱𐬀 𐬭𐬀𐬎𐬛𐬀 𐬀𐬵𐬨𐬀𐬌 𐬀𐬉𐬎𐬎𐬀 𐬔𐬀𐬎𐬱𐬀 𐬀𐬵𐬨𐬀𐬌
+- 𐬛𐬀𐬭𐬆𐬱𐬀 𐬎𐬙𐬀 𐬎𐬎𐬆𐬭𐬙𐬌𐬔𐬋
+- 𐬠𐬀𐬵𐬎 𐬔𐬀𐬎𐬱𐬀 𐬨𐬀𐬮𐬀
 
-Gaoša-saokā han-yāna kāmyeiti, aēva paiti-dāiti xratum parīkšva yaϑa FDA framayeiti. NIA framayeiti baēšaza-yāna paitiš-pərəsa yezī arəϑō aipi-bavaiti. Hō yō manaŋhō-marəzəm dārayati, sruiti-baēšaza vaēdayeiti katamō saoka hu-vərəza bavaiti.
+𐬵𐬀𐬨 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬭𐬀𐬨𐬀𐬌𐬙𐬌 𐬀𐬵𐬨𐬀𐬌 𐬀𐬠𐬌𐬌𐬀𐬯𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌, 𐬀𐬝𐬀 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬫𐬀𐬙 𐬑𐬭𐬌𐬥𐬀𐬧𐬙𐬌 𐬞𐬎𐬥𐬀𐬭 𐬎𐬎𐬀𐬭𐬙𐬀𐬥𐬀 𐬥𐬌𐬌𐬀𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱, 𐬫𐬀𐬚𐬀 FDA 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌. NIA 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬞𐬆𐬭𐬆𐬯𐬀 𐬐𐬎 𐬙𐬎𐬌 𐬠𐬌𐬨𐬀 𐬀𐬵𐬨𐬀𐬌 𐬐𐬌𐬌𐬀𐬙𐬀 𐬠𐬀𐬵𐬭𐬀 𐬛𐬀𐬛𐬀𐬌𐬙𐬌. 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬥𐬋 𐬀𐬵𐬨𐬀𐬌 𐬫𐬋 𐬵𐬀𐬨 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌 𐬏𐬌𐬎𐬎𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌, 𐬀𐬎𐬛𐬌𐬌𐬋𐬮𐬋𐬔𐬌𐬯𐬙 𐬯𐬐𐬀𐬙 𐬀𐬎𐬎𐬀𐬵𐬌𐬙𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬐𐬎𐬙𐬀𐬭𐬀 𐬎𐬞𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬀𐬭𐬀𐬱𐬙𐬀𐬥𐬀 𐬵𐬀𐬨𐬀 𐬛𐬌𐬥𐬀 𐬀𐬵𐬨𐬀𐬌 𐬭𐬀𐬨𐬀𐬙𐬀𐬭𐬀 𐬠𐬀𐬎𐬎𐬀𐬙.
 
-## Yaϑa haca vahištō framanyete aēva yō gaoša-marəzəm dārayati?
+## 𐬐𐬎𐬚𐬭𐬀 𐬵𐬀𐬨 𐬫𐬋 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨𐬀𐬭𐬀 𐬭𐬀𐬨𐬀𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬗𐬀𐬌𐬙𐬌 𐬫𐬋 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬛𐬀𐬭𐬀𐬌𐬙𐬌?
 
-NIA framayeiti:
+NIA 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌:
 
-1. **Paitiš-dōiϑra bava uta dōiϑra-dāiti dāraya**, paiti hu-raoca, yaϑa aōšta uta dōiϑra dārayanti.
-2. **Asūra gātu vinda.** Sruiti-yantra apa-karəšva ayā apa-xšnaosa bava.
-3. **Maza-vaca framanya, nōit zgarəzva.** Hu-framanyana uta arəš vazaiti.
-4. **Aōšta rāiti dāraya.** Nōit xvara, nōit aōšta paiti-dāraya yaϑa framanyahi.
-5. **Anya-vaca framanya nōit hā-framanya** yadi nōit srunoti.
-6. **Aēva narō paiti aēva zru.** Paiti pouru-narō, hō paiti-barəti dāraya.
-7. **Hu-manah bava uta pərəsa yaϑa upastam vərəzahi.**
+1. **𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬭𐬎𐬌𐬙 𐬠𐬀𐬎𐬎𐬀, 𐬎𐬙𐬀 𐬗𐬀𐬱𐬨𐬀 𐬵𐬀𐬨 𐬗𐬀𐬱𐬨𐬀 𐬛𐬀𐬭𐬀**, 𐬀𐬵𐬨𐬀𐬌 𐬵𐬎 𐬭𐬀𐬎𐬗𐬀 𐬀𐬵𐬨𐬀𐬌, 𐬫𐬀𐬙 𐬀𐬉𐬱𐬀 𐬙𐬎𐬌 𐬀𐬎𐬱𐬙𐬀 𐬎𐬙𐬀 𐬭𐬎𐬌𐬙 𐬎𐬎𐬌𐬥𐬛𐬀𐬙.
+2. **𐬀𐬉𐬎𐬎𐬀 𐬱𐬀𐬧𐬙𐬀 𐬞𐬀𐬛𐬀 𐬎𐬎𐬌𐬥𐬛𐬀.** TV 𐬀𐬞𐬀𐬌𐬌𐬀, 𐬎𐬙𐬀 𐬀𐬵𐬨𐬀𐬙 𐬥𐬌𐬁𐬥𐬌𐬌𐬀 𐬛𐬎𐬭𐬀 𐬎𐬎𐬀𐬴𐬀.
+3. **𐬐𐬀𐬨𐬌𐬌𐬋 𐬎𐬗𐬀𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬗𐬀, 𐬀𐬚𐬀 𐬥𐬀 𐬥𐬌𐬁𐬥.** 𐬭𐬀𐬨𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬭𐬀𐬨𐬀 𐬔𐬀𐬙𐬌𐬌𐬀 𐬎𐬎𐬀𐬗𐬀.
+4. **𐬙𐬎𐬌 𐬀𐬎𐬱𐬙𐬀 𐬀𐬯𐬞𐬀𐬱𐬙𐬀 𐬛𐬀𐬭𐬀.** 𐬫𐬀𐬛𐬀 𐬎𐬎𐬀𐬗𐬀𐬌𐬱𐬌, 𐬥𐬀 𐬑𐬎𐬎𐬀𐬭, 𐬥𐬀 𐬔𐬎𐬨, 𐬥𐬀 𐬀𐬎𐬱𐬙𐬀 𐬞𐬀𐬌𐬙𐬌 𐬥𐬀 𐬐𐬀𐬭𐬀.
+5. **𐬫𐬀𐬛𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬙𐬀𐬙, 𐬀𐬥𐬌𐬌𐬀 𐬭𐬀𐬌𐬙𐬌𐬌𐬀 𐬎𐬎𐬀𐬗𐬀, 𐬥𐬀 𐬞𐬎𐬥𐬀𐬭 𐬎𐬎𐬀𐬗𐬀.**
+6. **𐬀𐬉𐬎𐬎𐬀 𐬵𐬀𐬥𐬋 𐬀𐬵𐬨𐬀𐬌 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬉𐬨𐬀𐬥𐬀.** 𐬀𐬵𐬨𐬀𐬌 𐬎𐬞𐬀𐬨𐬀 𐬀𐬵𐬨𐬀𐬌, 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬵𐬀𐬨𐬀𐬭𐬀 𐬐𐬀𐬭𐬀.
+7. **𐬛𐬆𐬭𐬆𐬖𐬀𐬨𐬀𐬥𐬀 𐬠𐬀𐬎𐬎𐬀, 𐬎𐬙𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬐𐬎𐬚𐬭𐬀 𐬙𐬎 𐬀𐬎𐬎𐬀𐬵𐬌𐬙𐬀 𐬯𐬐𐬀𐬙.**
 
-Aēte frasaste paiti [dementia communication tips](/caregiving/communication-tips/) hu-vərəzinti. Paiti-daxšta arəϑā nōit staxra sruiti kāmyeinti. [Picture Pairs](/games/picture-pairs/) uta [Conversation Cards](/games/conversation-cards/) paiti dōiϑra-darəsna vərəzinti, uta [Finish the Saying](/games/finish-the-saying/) aipi-daxštəm dōiϑrāyeiti nōit vaca. Paiti dūra-sruiti, [phone and video calls](/activities/phone-and-video-calls/) pəzana darəsa.
+𐬀𐬉𐬙𐬀 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀 𐬵𐬎 𐬵𐬀𐬨 𐬀𐬵𐬨𐬀𐬌 𐬀𐬵𐬨𐬀 𐬐𐬀𐬭𐬀𐬌𐬧𐬙𐬌 𐬫𐬀 𐬨𐬀 𐬵𐬀𐬨 𐬛𐬀𐬭𐬀𐬨 [𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌 𐬵𐬀𐬨𐬀𐬭𐬀 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀](/caregiving/communication-tips/). 𐬗𐬌𐬚𐬭𐬀 𐬀𐬵𐬨𐬀𐬌 𐬐𐬀𐬭𐬀 𐬵𐬋 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬵𐬨𐬀𐬌 𐬔𬎎𐬭𐬀𐬥𐬌 𐬐𐬀𐬨𐬌𐬌𐬋 𐬐𐬀𐬭𐬀𐬌𐬧𐬙𐬌. [Picture Pairs](/games/picture-pairs/) 𐬎𐬙𐬀 [Conversation Cards](/games/conversation-cards/) 𐬀𐬵𐬨𐬀𐬌 𐬫𐬀𐬙 𐬙𐬎 𐬎𐬎𐬌𐬥𐬛𐬀𐬌𐬱𐬌 𐬐𐬀𐬭𐬀𐬌𐬧𐬙𐬌, 𐬎𐬙𐬀 [Finish the Saying](/games/finish-the-saying/) 𐬀𐬥𐬎𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬀𐬧𐬙𐬌𐬌𐬀 𐬛𐬀𐬉𐬛𐬀𐬌𐬱𐬌, 𐬥𐬀 𐬎𐬎𐬀𐬗𐬀𐬌𐬱𐬌. 𐬀𐬵𐬨𐬀𐬌 𐬛𐬎𐬭𐬀𐬎𐬎𐬀𐬥𐬌, 𐬎𐬎𐬌𐬥𐬛𐬀 𐬀𐬵𐬨𐬀 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀 [𐬛𐬎𐬭𐬀𐬎𐬎𐬀𐬥𐬌 𐬎𐬙𐬀 𐬎𐬎𐬌𐬛𐬌𐬌𐬋 𐬵𐬀𐬨𐬀𐬭𐬀](/activities/phone-and-video-calls/).
 
-## Dōiϑra-sruiti aipi arəϑō dārayati
+## 𐬗𐬀𐬱𐬨𐬀 𐬵𐬋 𐬀𐬵𐬨𐬌𐬌𐬀 𐬀𐬯𐬙𐬌
 
-Paiti 2024 Lancet Commission a-baēšaza dōiϑra-marəza yaϑa nava bīmō baγō dāšt. UCL aēta paiti 2% manaŋhō-nyāsa vaēdayeiti, uta Commission vīspāi dōiϑra-baēšaza framayeiti. [NIA advises](https://www.nia.nih.gov/health/vision-and-vision-loss/aging-and-your-eyes) dōiϑra parīkšaiti aēva ayā dva sarəda pasca 60 sarədō, uta dōiϑra-vastra parīkšaiti. Kasu-marəza dōiϑra aipi bīmō draoša vaxšayeiti.
+2024 𐬫𐬀𐬭𐬀 𐬀𐬵𐬎𐬥𐬀 𐬀𐬵𐬨𐬀𐬌 𐬮𐬀𐬧𐬗𐬈𐬙 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬙𐬀 𐬗𐬀𐬱𐬨𐬀 𐬀𐬞𐬀𐬭𐬀𐬙𐬌 𐬫𐬀𐬚𐬀 𐬥𐬀𐬎𐬎𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬙. UCL 𐬀𐬵𐬨𐬀𐬌 𐬯𐬀𐬧𐬔𐬭𐬀𐬵𐬀 𐬀𐬉𐬙𐬀𐬙 𐬀𐬞𐬀 2% 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌, 𐬎𐬙𐬀 𐬐𐬀𐬨𐬌𐬱𐬌𐬌𐬀 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬗𐬀𐬱𐬨𐬀 𐬀𐬥𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬀𐬎𐬭𐬎𐬀𐬚𐬀 𐬵𐬀𐬭 𐬵𐬀𐬥𐬋 𐬀𐬵𐬨𐬀𐬌 𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀 𐬠𐬀𐬎𐬎𐬀𐬙. [NIA 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌](https://www.nia.nih.gov/health/vision-and-vision-loss/aging-and-your-eyes) 𐬫𐬀𐬙 𐬀𐬵𐬨𐬀𐬙 60 𐬫𐬀𐬭𐬀 𐬞𐬀𐬯𐬗𐬀 𐬵𐬀𐬨𐬀 𐬫𐬀𐬭𐬀 𐬎𐬙𐬀 𐬛𐬎𐬌𐬌𐬀 𐬫𐬀𐬭𐬀 𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀 𐬗𐬀𐬱𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬐𐬀𐬭𐬀𐬌𐬌𐬀𐬧, 𐬎𐬙𐬀 𐬗𐬀𐬱𐬨𐬀 𐬀𐬌𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬋 𐬞𐬀𐬌𐬙𐬌𐬱. 𐬀𐬞𐬌 𐬐𐬀𐬨𐬌𐬌𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬵𐬨𐬀𐬌 𐬗𐬀𐬱𐬨𐬀 𐬯𐬐𐬀𐬙 𐬞𐬀𐬙𐬀𐬥𐬀 𐬀𐬥𐬀𐬌𐬙𐬌 𐬎𐬎𐬀𐬐𐬱𐬀𐬌𐬙𐬌.
 
-## Baēšazəm paitiš-amrūta
+## 𐬵𐬀𐬐𐬌𐬨𐬀 𐬵𐬀𐬨 𐬵𐬀𐬨 𐬎𐬎𐬀𐬗𐬀
 
-Baēšazəm paitiš-pərəsa paiti gaoša uta dōiϑra parīkšā yezī aēte daxšta dārayahi. Saoxšna baēšazəm vinda yezī saoxšna gaoša-marəza, gaoša-gara, ayā xšvīdra haca gaoša bavaiti. Yezī hō yōm pātayehe manaŋhō-marəzəm dārayati, baēšazāi aēte daxšta paitiš-amrūta, yōi manō-draxvata, draoša uta han-jīti vərəzinti.
+𐬵𐬀𐬐𐬌𐬨𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬀𐬵𐬨𐬀𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬙𐬀 𐬗𐬀𐬱𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬫𐬀𐬛𐬌 𐬙𐬎 𐬀𐬎𐬞𐬀𐬭𐬌 𐬀𐬉𐬙𐬀 𐬛𐬀𐬉𐬛𐬀𐬌𐬱𐬌 𐬎𐬎𐬌𐬥𐬛𐬀𐬌𐬱𐬌. 𐬵𐬀𐬨𐬀 𐬀𐬎𐬭𐬎𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬭𐬀𐬠𐬀 𐬀𐬵𐬨𐬀𐬌 𐬯𐬎𐬭𐬀 𐬯𐬭𐬀𐬎𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬙𐬌, 𐬔𐬀𐬎𐬱𐬀 𐬛𐬀𐬭𐬆𐬔𐬀, 𐬎𐬙𐬀 𐬀𐬵𐬨𐬀𐬙 𐬔𐬀𐬎𐬱𐬀 𐬭𐬀𐬎𐬛𐬀. 𐬫𐬀𐬛𐬌 𐬙𐬎 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬥𐬋 𐬀𐬭𐬀𐬐𐬱𐬀 𐬐𐬀𐬭𐬀𐬌𐬱𐬌 𐬫𐬋 𐬵𐬀𐬨 𐬨𐬀𐬰𐬔𐬁 𐬀𐬥𐬀𐬌𐬙𐬌 𐬏𐬌𐬎𐬎𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌, 𐬀𐬵𐬨𐬀𐬌 𐬵𐬀𐬐𐬌𐬨𐬀 𐬀𐬵𐬨𐬀𐬌 𐬯𐬭𐬀𐬎𐬙𐬌 𐬎𐬙𐬀 𐬗𐬀𐬱𐬨𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌 𐬨𐬆𐬭𐬆𐬖𐬀, 𐬫𐬀 𐬯𐬐𐬀𐬧𐬙𐬌 𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀, 𐬀𐬭𐬀𐬐𐬱𐬌𐬌𐬀, 𐬎𐬙𐬀 𐬐𐬎𐬚𐬭𐬀 𐬀𐬉𐬱𐬀 𐬵𐬀𐬥𐬋 𐬵𐬀𐬨 𐬵𐬀𐬨𐬀𐬭𐬀 𐬠𐬀𐬎𐬎𐬀𐬙𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬙𐬌.
 
-Aēta pəzana hāmo-vaēdā asti, nōit baēšaza-frasasti. [medical disclaimer](/medical-disclaimer/) darəsa. Aipi paiti-pərsva [social connection and brain health](/brain-health/social-connection/).
+𐬀𐬉𐬙𐬀 𐬞𐬀𐬙𐬀 𐬎𐬎𐬌𐬯𐬞𐬀 𐬎𐬎𐬌𐬛𐬌𐬌𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬀 𐬛𐬀𐬭𐬎 𐬀𐬎𐬞𐬀𐬛𐬀𐬉𐬱𐬀. 𐬎𐬎𐬌𐬥𐬛𐬀 𐬀𐬵𐬨𐬀 [𐬛𐬀𐬭𐬎 𐬀𐬥𐬀𐬭𐬀𐬨𐬀𐬌𐬙𐬌 𐬨𐬆𐬭𐬆𐬖𐬀𐬥𐬀](/medical-disclaimer/). 𐬨𐬀𐬵𐬌𐬱𐬙𐬀𐬭𐬀 𐬞𐬀𐬚𐬀 [𐬵𐬀𐬨𐬀𐬭𐬀 𐬵𐬀𐬗𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬨𐬀𐬰𐬔𐬁 𐬀𐬭𐬋𐬔𐬌𐬌𐬀](/brain-health/social-connection/).
