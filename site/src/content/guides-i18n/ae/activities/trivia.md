@@ -1,33 +1,28 @@
 ---
-title: "Frašnā Hu-kereta Zaurvalaēibyo Vī-Āzanghō"
-seoTitle: "Frašnā Hu-kereta Zaurvalaēibyo: 50 Pərəsa"
-description: "50 hu-kereta frašnā zaurvalaēibyo xratu-harəzanā, vīcithanā gāθanāca, yāϑa naēčiš āzanghō vaēdaiti."
+title: "𐬀𐬯𐬀𐬥 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬧𐬋 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀 𐬀𐬞𐬀 𐬛𐬀𐬠𐬀𐬌𐬙𐬌"
+seoTitle: "𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀, 𐬵𐬀𐬛𐬀 𐬞𐬀𐬌𐬙𐬌𐬱"
+description: "𐬞𐬀𐬧𐬗𐬀𐬯𐬀𐬙 𐬀𐬯𐬀𐬥 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀, 𐬵𐬀𐬛𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬀𐬌𐬙𐬌𐬎𐬎𐬀𐬗𐬀 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀, 𐬎𐬙𐬀 𐬐𐬀𐬚𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬞𐬀 𐬀𐬵𐬨𐬀𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌."
 section: activities
 order: 19
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Hu-kereta frašnā zaurvalaēibyo yōi xratūm harəzinti vaŋhauue caraiti yaϑa
-  saxvārə manaitē, nōit pərəsat-vīcāra. Pərəsa ciϑrā pourvīm cištim, yaϑa
-  pourvya gāϑā, vačō-aršta, jaranā azdāiti, uta aivishvat dūvā vā θrayō vā
-  vīcithō dāte. Paitivaxši narmem fravaca, aēvam tanūm ma pərəsa, aγrām ma
-  rīca, uta aēva-aēva paitiš saxvanə̄m dārayo. "Aēm vā aom vā" frašnā ana
-  duš-paitiš apara-dāšibyo vazaiti.
+  𐬀𐬯𐬀𐬥 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬯𐬞𐬆𐬧𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬛𐬀 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬀𐬵𐬨𐬀𐬌𐬌𐬀. 𐬞𐬆𐬭𐬆𐬯𐬀 𐬀𐬵𐬌 𐬫𐬀 𐬛𐬏𐬭𐬀𐬙 𐬵𐬎𐬑𐬙𐬀, 𐬬𐬀𐬚𐬀 𐬞𐬎𐬭𐬁𐬥𐬀 𐬔𐬁𐬚𐬁, 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀, 𐬫𐬀𐬌𐬭𐬌𐬌𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀-𐬰𐬍𐬎𐬎𐬀𐬥𐬀, 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬛𐬎𐬎𐬀 𐬬𐬁 𐬚𐬭𐬌 𐬗𐬌𐬚𐬭𐬀 𐬛𐬀𐬜𐬀. 𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬛𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬎𐬎𐬀𐬊𐬗𐬀, 𐬨𐬁 𐬐𐬀𐬚𐬀𐬗𐬌𐬙 𐬀𐬉𐬎𐬎𐬀𐬨 𐬟𐬭𐬀 𐬨𐬀𐬰𐬛𐬀, 𐬨𐬁 𐬔𐬀𐬥𐬀𐬌𐬌𐬀, 𐬎𐬙𐬀 𐬵𐬀𐬭𐬎𐬎𐬀𐬨 𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬛𐬀 𐬀𐬉𐬙𐬌𐬌𐬀 𐬐𐬀𐬚𐬀 𐬎𐬎𐬆𐬭𐬆𐬰𐬌𐬌𐬀𐬌𐬙𐬌. "𐬀𐬉𐬙𐬀𐬙 𐬬𐬁 𐬀𐬥𐬌𐬌𐬀?" 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬞𐬀 𐬀𐬥𐬀𐬭𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬥𐬀 𐬀𐬞𐬀𐬭𐬀𐬨 𐬀𐬎𐬎𐬀𐬯𐬚𐬁𐬨 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬀𐬥𐬙𐬌.
 keyPoints:
-  - "Pərəsa pourvya-cištim: gāθā, sravah, parabutō-ayārā, xᵛarəθa uta nmānya caraiti pourvya-zrvānē."
-  - "Dāta duvā vā θrayō vā vīcithō, yaϑa paitiš vī-ciϑvaiti nōit bərəza-uzuxši."
-  - "Paitiš fravaca hu-manahā uta fravaza. Hacā vī-mīmərəsa yā saxvanə̄m jaidyeiti, hu-fraθra asti."
-  - "Nōit aγrā, nōit taxma-haxedrā, nōit aēvam tanūm pərəsa. Paiti-vacō hacā vīspasmāt nmānāt āyātū."
-  - "Yadā vīciti arəzanaiti, vaša pərəsaibyo 'aēm vā hāu vā' yōi nōit aγra-paitiš dārayante."
+  - "𐬞𐬆𐬭𐬆𐬯𐬀 𐬀𐬵𐬌 𐬫𐬀 𐬛𐬏𐬭𐬀𐬙 𐬵𐬎𐬑𐬙𐬀: 𐬔𐬁𐬚𐬁, 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀, 𐬫𐬀𐬌𐬭𐬌𐬌𐬀, 𐬑𐬀𐬭𐬆𐬚𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀-𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬯𐬀𐬭𐬆 𐬎𐬎𐬀𐬭𐬆𐬰𐬀."
+  - "𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬛𐬎𐬎𐬀 𐬬𐬁 𐬚𐬭𐬌 𐬗𐬌𐬚𐬭𐬀 𐬛𐬀𐬜𐬀, 𐬫𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌-𐬛𐬁𐬙𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬀𐬵𐬌 𐬯𐬨𐬀𐬭𐬀𐬥𐬀."
+  - "𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬛𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬎𐬎𐬀𐬊𐬗𐬀 𐬎𐬙𐬀 𐬟𐬭𐬀 𐬎𐬎𐬀𐬌𐬙𐬀. 𐬵𐬀𐬭𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬫𐬀 𐬀𐬉𐬙𐬌𐬌𐬀𐬨 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌, 𐬵𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬯𐬙𐬌."
+  - "𐬥𐬀 𐬔𐬀𐬥𐬀, 𐬥𐬀 𐬛𐬀𐬯𐬙𐬀 𐬀𐬵𐬌 𐬙𐬀𐬗𐬀𐬌𐬙𐬌, 𐬥𐬀 𐬀𐬉𐬎𐬎𐬀𐬨 𐬥𐬀𐬭𐬆𐬨 𐬟𐬭𐬀 𐬨𐬀𐬰𐬛𐬀. 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬙 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬀𐬌𐬌𐬀𐬧𐬙𐬎."
+  - "𐬫𐬀𐬛𐬀 𐬗𐬌𐬚𐬭𐬀-𐬞𐬀𐬌𐬙𐬌𐬱 𐬛𐬎𐬱𐬑𐬀𐬭𐬀 𐬀𐬯𐬙𐬌, 𐬀𐬞𐬀 '𐬀𐬉𐬙𐬀𐬙 𐬬𐬁 𐬀𐬥𐬌𐬌𐬀?' 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬞𐬀 𐬀𐬥𐬀𐬭𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌𐬨 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌."
 faq:
-  - q: "Asti frašnā hu-vərəz caraiti narəbyo yōi xratūm harəzinti?"
-    a: "Bavaiti, yaϑa nemō-haca vərəzyeiti. Hāu Alzheimer's Foundation of America frašnā aētada paitiš apara-hanjamanē pourvye zrvāne dāδaiti. Dārayo pərəsa pourvya-cištya paitiš, dāte vīcithō, ma aēvam tanūm pərəsa, uta dāta paiti-vacō yaϑa pantam saxvārē nōit pərəsat-vīcāra."
-  - q: "Katarā padā vahištā frašnābyo zaurvalaēibyo?"
-    a: "Yā pourvya zrvāne cisti vahištō caraiti: sravō-gāθā uta sravayanō hacā yvānē zrvānē, sravah, parabutō-ayārā, xᵛarəθa, taxma-sparda, uta nmānya caraiti yaϑa payō-bara uta caxra-raγvat. Vī-para apara-xšnūtem uta yā upa-mīmərəsa hacā hanjamanat vərəzyeiti."
-  - q: "Cifva frašnā hanjamanē dārayāmi nōit kahrpic a-xšnūtem dāiti?"
-    a: "Saxva aēva-aēva pərəsa vīspāi handāmāi, daēsayō vā fravaca vīcithō, uta paiti-jaurva paiti-vacō hacā vīspasmāt. Ma pərəsa aēvam vā aγrām dāraya. Paitiš fravaca zaranaēne yāvacit mīmərən, uta pərəsa apara-saxvanə̄m yaϑa 'Kō aēϑa pourvīm caxra-carəte arəθra vācayeiti?' yaϑa saxvāra bavaiti."
-  - q: "Ciš vərəzyāmi apara zrvāne yaϑa frašnā dīti?"
-    a: "Vaša pərəsaibyo yōi nōit duš-paitiš dārayante, yaϑa 'Kafē vā čayō?' vā 'Zrayō vā gairiš?', uta ham-fravaoca pourvya sravah vā gāθā. Də̄leshva patara uta ham-fravaca aēva-aēva caraiti."
+  - q: "𐬗𐬌𐬙 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬎𐬎𐬀 𐬐𐬀𐬭𐬆 𐬀𐬯𐬙𐬌 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀 𐬫𐬋𐬌 𐬎𐬎𐬀𐬯𐬙𐬌?"
+    a: "𐬀𐬵𐬨𐬀𐬌, 𐬫𐬀𐬛𐬀 𐬵𐬀𐬛𐬀 𐬥𐬆𐬭𐬆𐬨𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌. Alzheimer's Foundation of America 𐬟𐬭𐬀𐬯𐬥𐬀𐬨 𐬀𐬵𐬌 𐬐𐬀𐬭𐬀 𐬞𐬀𐬎𐬭𐬎𐬎𐬀-𐬀𐬎𐬎𐬀𐬯𐬚𐬁𐬌𐬌𐬀 𐬔𐬀𐬥𐬀𐬌𐬙𐬌. 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬵𐬌 𐬫𐬀 𐬛𐬏𐬭𐬀𐬙 𐬵𐬎𐬑𐬙𐬀 𐬛𐬀𐬭𐬀, 𐬗𐬌𐬚𐬭𐬀 𐬛𐬀𐬜𐬀, 𐬨𐬁 𐬀𐬉𐬎𐬎𐬀𐬨 𐬥𐬀𐬭𐬆𐬨 𐬟𐬭𐬀 𐬨𐬀𐬰𐬛𐬀, 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬫𐬀𐬚𐬀 𐬞𐬀𐬚𐬀 𐬀𐬵𐬌 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬨𐬀𐬥𐬌𐬌𐬀, 𐬥𐬋𐬌𐬙 𐬀𐬵𐬨𐬀𐬌𐬌𐬀."
+  - q: "𐬐𐬀𐬙𐬁𐬭𐬀 𐬎𐬎𐬌𐬛𐬀𐬙𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬀𐬥𐬙𐬌 𐬵𐬀𐬥𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀?"
+    a: "𐬫𐬀 𐬛𐬏𐬭𐬀𐬙 𐬵𐬎𐬑𐬙𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬀𐬥𐬙𐬌: 𐬔𐬁𐬚𐬁 𐬎𐬙𐬀 𐬔𐬁𐬚𐬀𐬐𐬀𐬭𐬀 𐬀𐬵𐬌 𐬫𐬀𐬎𐬎𐬀𐬥𐬀, 𐬵𐬎𐬑𐬙𐬀 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀, 𐬫𐬀𐬌𐬭𐬌𐬌𐬀, 𐬑𐬀𐬭𐬆𐬚𐬀, 𐬎𐬎𐬀𐬭𐬆𐬰𐬀, 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀-𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬬𐬀𐬚𐬀 𐬞𐬀𐬌𐬌𐬀-𐬠𐬀𐬭𐬀𐬥𐬀 𐬎𐬙𐬀 𐬗𐬀𐬑𐬭𐬀-𐬟𐬭𐬀𐬎𐬎𐬀𐬭𐬆𐬱𐬥𐬀. 𐬥𐬀𐬎𐬎𐬀 𐬑𐬱𐬀𐬚𐬭𐬀 𐬎𐬙𐬀 𐬫𐬀 𐬀𐬵𐬌 𐬵𐬀𐬨𐬀-𐬵𐬀𐬨𐬛𐬀𐬌𐬙𐬌 𐬯𐬨𐬀𐬭𐬀𐬥𐬀 𐬀𐬞𐬀𐬉𐬙𐬌, 𐬨𐬁 𐬞𐬆𐬭𐬆𐬯𐬀."
+  - q: "𐬐𐬀𐬚𐬀 𐬀𐬵𐬨𐬀𐬌 𐬟𐬭𐬀𐬯𐬥𐬀𐬨 𐬀𐬵𐬌 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬀𐬞𐬀 𐬱𐬀𐬭𐬆𐬨 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌?"
+    a: "𐬵𐬀𐬭𐬎𐬎𐬀𐬨 𐬟𐬭𐬀𐬯𐬥𐬀𐬨 𐬀𐬵𐬌 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬞𐬀𐬚𐬀, 𐬗𐬌𐬚𐬭𐬀 𐬛𐬀𐬜𐬀 𐬬𐬁 𐬎𐬎𐬀𐬊𐬗𐬀, 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬙 𐬐𐬀𐬚𐬀𐬗𐬌𐬙 𐬞𐬀𐬛𐬌𐬭𐬌𐬌𐬀. 𐬨𐬁 𐬀𐬉𐬎𐬎𐬀𐬨 𐬥𐬀𐬭𐬆𐬨 𐬟𐬭𐬀 𐬨𐬀𐬰𐬛𐬀 𐬎𐬙𐬀 𐬨𐬁 𐬔𐬀𐬥𐬀𐬌𐬌𐬀. 𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬛𐬀 𐬎𐬎𐬀𐬊𐬗𐬀, 𐬫𐬀 𐬗𐬌𐬙 𐬀𐬯𐬙𐬌 𐬔𐬎𐬟𐬙𐬀, 𐬎𐬙𐬀 𐬞𐬀𐬯𐬗𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬬𐬀𐬚𐬀 '𐬐𐬀𐬱 𐬀𐬵𐬌 𐬀𐬉𐬙𐬀𐬙 𐬔𐬀𐬚𐬀 𐬀𐬞𐬀 𐬭𐬀𐬚𐬀-𐬐𐬀𐬭𐬀 𐬔𐬀𐬙𐬀?' 𐬫𐬀𐬚𐬀 𐬀𐬵𐬌 𐬀𐬉𐬙𐬌𐬌𐬀 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌."
+  - q: "𐬐𐬀𐬙𐬀𐬭𐬆𐬨 𐬀𐬵𐬨𐬀𐬌 𐬀𐬞𐬀𐬭𐬀𐬨 𐬀𐬎𐬎𐬀𐬯𐬚𐬁𐬨 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌?"
+    a: "𐬀𐬞𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬞𐬀 𐬀𐬥𐬀𐬭𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌𐬨 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌, 𐬬𐬀𐬚𐬀 '𐬐𐬀𐬟𐬀 𐬬𐬁 𐬗𐬀𐬌?' 𐬬𐬁 '𐬛𐬀𐬭𐬀𐬌𐬌𐬀 𐬬𐬁 𐬔𐬀𐬌𐬭𐬌𐬌𐬀?', 𐬎𐬙𐬀 𐬵𐬎𐬑𐬙𐬀 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀 𐬬𐬁 𐬔𐬁𐬚𐬁 𐬵𐬀𐬨𐬀𐬛𐬀 𐬞𐬎𐬭𐬎𐬌𐬌𐬀. 𐬵𐬀𐬨𐬀𐬛𐬀 𐬗𐬌𐬚𐬭𐬀 𐬛𐬌𐬛𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬀𐬵𐬌 𐬀𐬥𐬁𐬌 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬙𐬌."
 sources:
   - title: "Therapeutic Activities for 3 Main Stages of Alzheimer's disease"
     publisher: "Alzheimer's Foundation of America"
@@ -46,135 +41,135 @@ related: [activities/care-home-groups, activities/reminiscence, activities/memor
 health: false
 ---
 
-Frašnā asti aēva hacā vahištō jaidyō hanjamana-vərəzya nmānō zaurvano uta ayāra-dāna, uta pouru nmānya haxedrā upa xᵛarəθō-mīza paitiš cārayeinti. Yaϑa ayānē vərəzyeiti, aγra-haca uta aēva-tanū paitivaca, maši ya xratūm harəzaiti āzanghō vaēdaiti. Narmem vərəzyō, hāu asti urvāzəm vaza saxvārā paitiš. Apara 50 hu-kereta frašnā paiti vīcithā uta saxvanə̄-māra dārayante, paitiš yaϑa hanjamana vazāiti.
+𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬀𐬵𐬌 𐬐𐬀𐬭𐬀 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬀𐬵𐬌 𐬔𐬆𐬭𐬆𐬛𐬀-𐬨𐬀𐬥𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀-𐬭𐬋𐬗𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬞𐬀𐬉𐬙𐬌, 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬀𐬵𐬌 𐬨𐬀𐬌𐬰𐬀 𐬀𐬞𐬌 𐬐𐬆𐬭𐬆𐬥𐬙𐬌. 𐬫𐬀𐬛𐬀 𐬬𐬀𐬚𐬀 𐬥𐬌𐬌𐬀𐬨𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌, 𐬵𐬀𐬛𐬀 𐬔𐬀𐬥𐬀 𐬎𐬙𐬀 𐬀𐬉𐬎𐬎𐬀 𐬥𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬛𐬀𐬜𐬀𐬌𐬙𐬌, 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀 𐬫𐬀 𐬀𐬵𐬌 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬙𐬌 𐬨𐬀𐬌 𐬀𐬵𐬨𐬀𐬌𐬌𐬀 𐬥𐬌𐬌𐬀𐬰𐬀𐬌𐬙𐬌. 𐬫𐬀𐬛𐬀 𐬵𐬀𐬛𐬀 𐬥𐬆𐬭𐬆𐬨𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌, 𐬀𐬉𐬯𐬀 𐬵𐬎𐬎𐬀 𐬞𐬀𐬚𐬀 𐬀𐬯𐬙𐬌 𐬀𐬵𐬌 𐬀𐬉𐬙𐬌𐬌𐬀 𐬱𐬭𐬀𐬎𐬎𐬀𐬥𐬀. 𐬀𐬛𐬀𐬌𐬭𐬌 𐬞𐬀𐬧𐬗𐬀𐬯𐬀𐬙 𐬀𐬯𐬀𐬥 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬙𐬀 𐬀𐬉𐬙𐬌𐬌𐬀 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀, 𐬎𐬙𐬀 𐬞𐬀𐬯𐬗𐬀 𐬀𐬉𐬙𐬀𐬙 𐬐𐬀𐬚𐬀 𐬵𐬀𐬨𐬀-𐬵𐬀𐬨𐬛𐬀𐬌𐬙𐬌𐬨 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌.
 
-## Cifva frašnā hu-keretəm vərəzyehi maš́yāi ya xratūm harəzaiti?
+## 𐬐𐬀𐬚𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀 𐬐𐬀𐬭𐬆 𐬀𐬯𐬙𐬌?
 
-Dāraya aēte paitiš vī-xšnāiti uta zrvānō-cištim pourvye, uta vīspa paiti-vacō friva caraye.
+𐬀𐬉𐬯𐬀𐬨 𐬀𐬵𐬌 𐬞𐬀𐬌𐬙𐬌-𐬛𐬁𐬙𐬀 𐬎𐬙𐬀 𐬛𐬏𐬭𐬀-𐬯𐬨𐬀𐬭𐬀𐬥𐬀 𐬐𐬆𐬭𐬆𐬥𐬀, 𐬎𐬙𐬀 𐬵𐬀𐬭𐬎𐬎𐬀𐬨 𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬛𐬀 𐬞𐬀𐬛𐬌𐬭𐬌𐬌𐬀.
 
-1. **Pərəsa hacā dūra zrvānē.** Hāu [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/what-is-alzheimers) mraoti yaϑa pourvya saoka Alzheimer-marəxša asti duš-mīmərəsa nava-cistīm. Gāθā, sravah uta nmānya caraiti hacā dūra-zrvānē hōv-astara caraiti.
-2. **Aivishvat dāta vīcithō.** Vī-citi paiti-vacō hacā duvā vā θrayō vā hōv-astara asti yaϑa hacā an-astvaiti dāna.
-3. **Bərəzantem fravaca pərəsa uta maza daēsayō.** Bərəz-patara vā apara-dāšta daēsayō vaŋhauue upa-spasi narō yōi kaməna srvayante.
-4. **Fravaca paitivaxšim urvāzīm.** Yedi naēčiš xšnāiti, fravaca friya uta fravaza. Ma paitiš yaϑa "Ā-para, tvām aētəm xšnāhi."
-5. **Nōit aγrā.** Nōit aēva-tanūi, nōit mīzāi. Yedi narō aēvam aγrām vasənti, dāraya aēvam ham-aγrām.
-6. **Ma aēvam tanūm pərəsa.** Dāta paitivaca hacā vīspasmāt. Aēva-aēva paitiš, fravaca ham: "Manē asti sru-vīna. Cīm manahi tvām?"
-7. **Vərəzya saxvanə̄-māra.** Paiti-vacō asti patanā, nōit apavāna. Saxvārā asti hašya dāšta.
-8. **Murašu dāraya.** Dasa frašnā paiti saxvārā antarə asti vasō.
+1. **𐬞𐬆𐬭𐬆𐬯𐬀 𐬀𐬵𐬌 𐬛𐬏𐬭𐬀 𐬞𐬀𐬯𐬗𐬀.** [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/what-is-alzheimers) 𐬎𐬎𐬀𐬊𐬗𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬨-𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬛𐬀𐬉𐬱𐬀 𐬀𐬵𐬌 Alzheimer's 𐬀𐬯𐬙𐬌 𐬛𐬎𐬱𐬑𐬀𐬭𐬀 𐬀𐬵𐬌 𐬯𐬨𐬀𐬭𐬀𐬥𐬀 𐬥𐬀𐬎𐬎𐬀 𐬵𐬎𐬑𐬙𐬀. 𐬔𐬁𐬚𐬁, 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀-𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬀𐬵𐬌 𐬛𐬀𐬯𐬀 𐬯𐬀𐬭𐬆 𐬞𐬀𐬯𐬗𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬀𐬥 𐬞𐬀𐬚𐬀 𐬀𐬯𐬀𐬥𐬙𐬌.
+2. **𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬗𐬌𐬚𐬭𐬀 𐬛𐬀𐬜𐬀.** 𐬀𐬵𐬌 𐬛𐬎𐬎𐬀 𐬬𐬁 𐬚𐬭𐬌 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌-𐬛𐬁𐬙𐬀 𐬀𐬯𐬀𐬥𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬚𐬀 𐬀𐬵𐬌 𐬥𐬀𐬵𐬌𐬥𐬔 𐬀𐬵𐬌 𐬯𐬨𐬀𐬭𐬀𐬥𐬀 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌.
+3. **𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬛𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 𐬞𐬀𐬚𐬀 𐬎𐬙𐬀 𐬨𐬀𐬰𐬀𐬧𐬙 𐬛𐬀𐬜𐬀.** 𐬯𐬞𐬀𐬉𐬙𐬀-𐬟𐬭𐬀𐬯𐬀𐬧𐬔 𐬬𐬁 𐬛𐬀𐬱𐬙𐬀-𐬗𐬌𐬚𐬭𐬀 𐬎𐬞𐬀𐬌𐬭𐬌 𐬛𐬀𐬭𐬆𐬙𐬀 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌.
+4. **𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬛𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬎𐬎𐬀𐬊𐬗𐬀.** 𐬫𐬀𐬛𐬀 𐬐𐬀𐬱𐬗𐬌𐬙 𐬥𐬀 𐬛𐬁𐬙𐬀, 𐬵𐬀𐬛𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬎𐬎𐬀𐬊𐬗𐬀 𐬎𐬙𐬀 𐬟𐬭𐬀 𐬎𐬎𐬀𐬌𐬙𐬀. 𐬨𐬁 𐬎𐬎𐬀𐬊𐬗𐬀 "𐬀𐬌𐬌𐬀, 𐬙𐬏𐬨 𐬛𐬁𐬙𐬀."
+5. **𐬥𐬀 𐬔𐬀𐬥𐬀.** 𐬥𐬀 𐬵𐬀𐬥𐬀 𐬀𐬉𐬎𐬎𐬀𐬨, 𐬥𐬀 𐬵𐬀𐬥𐬀 𐬨𐬀𐬌𐬰𐬀. 𐬫𐬀𐬛𐬀 𐬥𐬀𐬭𐬋 𐬔𐬀𐬥𐬀𐬨 𐬎𐬎𐬀𐬥𐬙𐬌, 𐬀𐬉𐬎𐬎𐬀𐬨 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬔𐬀𐬥𐬀𐬨 𐬛𐬀𐬭𐬀.
+6. **𐬨𐬁 𐬀𐬉𐬎𐬎𐬀𐬨 𐬥𐬀𐬭𐬆𐬨 𐬟𐬭𐬀 𐬨𐬀𐬰𐬛𐬀.** 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬙 𐬐𐬀𐬚𐬀𐬗𐬌𐬙 𐬀𐬌𐬌𐬀𐬙𐬎. 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀-𐬀𐬵𐬌-𐬀𐬉𐬎𐬎𐬀, 𐬵𐬀𐬨𐬀𐬛𐬀 𐬞𐬀𐬌𐬙𐬌 𐬛𐬀𐬜𐬀: "𐬀𐬰𐬆𐬨 𐬨𐬀𐬥𐬌𐬌𐬀 𐬫𐬀𐬙 𐬞𐬌𐬌𐬀𐬥𐬋 𐬀𐬯𐬙𐬌. 𐬙𐬏𐬨 𐬗𐬌𐬙 𐬨𐬀𐬥𐬌𐬌𐬀?"
+7. **𐬀𐬵𐬌 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌.** 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬭𐬀𐬨𐬠𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬀𐬟𐬭𐬀𐬙𐬀𐬙𐬀. 𐬀𐬉𐬙𐬌𐬌𐬀 𐬀𐬭𐬆𐬚𐬀 𐬀𐬯𐬙𐬌.
+8. **𐬑𐬭𐬀𐬞𐬀 𐬛𐬀𐬭𐬀.** 𐬛𐬀𐬯𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬛𐬀 𐬀𐬉𐬙𐬌𐬌𐬀 𐬀𐬵𐬌 𐬨𐬀𐬌𐬛𐬌𐬌𐬀 𐬯𐬀𐬙𐬀 𐬀𐬯𐬙𐬌.
 
-Hāu [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) nemō-rāzanəm fravaca: daēsa ma a-xšnūtem uta dāraya yaϑa martiya haurva-fraθra vaēdaiti. Hāu [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) frašnā aētada paitiš pourvye zrvāne dāδaiti. Madəma zrvānē, dāraya duvā vīcithō uta upa saxvanə̄-māra dāsta. Apara, vaša pərəsaibyo "aēm vā hāu vā" apara dātem.
+[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) 𐬀𐬵𐬌 𐬨𐬎𐬟𐬭𐬀 𐬥𐬌𐬌𐬀𐬨𐬀 𐬵𐬀𐬛𐬀 𐬯𐬀𐬭𐬀𐬌𐬌𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬌𐬙𐬌: 𐬀𐬵𐬌 𐬛𐬎𐬱𐬨𐬀𐬥𐬌𐬌𐬀 𐬥𐬌𐬔𐬭𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬐𐬆𐬭𐬆𐬥𐬀 𐬫𐬀𐬙 𐬥𐬀𐬭𐬀 𐬵𐬎𐬎𐬀-𐬯𐬞𐬆𐬧𐬙𐬀 𐬨𐬀𐬥𐬌𐬌𐬀. [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) 𐬟𐬭𐬀𐬯𐬥𐬀𐬨 𐬀𐬵𐬌 𐬐𐬀𐬭𐬀 𐬞𐬀𐬎𐬭𐬎𐬎𐬀-𐬀𐬎𐬎𐬀𐬯𐬚𐬁𐬌𐬌𐬀 𐬔𐬀𐬥𐬀𐬌𐬙𐬌. 𐬀𐬵𐬌 𐬨𐬀𐬌𐬛𐬌𐬌𐬀-𐬀𐬎𐬎𐬀𐬯𐬚𐬁, 𐬀𐬞𐬀 𐬛𐬎𐬎𐬀 𐬗𐬌𐬚𐬭𐬀 𐬛𐬀𐬭𐬀 𐬎𐬙𐬀 𐬀𐬵𐬌 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬀𐬵𐬌 𐬀𐬯𐬭𐬀𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀. 𐬀𐬞𐬀𐬭𐬀𐬨, 𐬀𐬞𐬀 𐬀𐬉𐬙𐬀𐬙-𐬬𐬁-𐬀𐬥𐬌𐬌𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬛𐬀𐬌𐬭𐬌 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌.
 
-## Gāθō-cisti uta urvāzem frašnā
+## 𐬔𐬁𐬚𐬁 𐬎𐬙𐬀 𐬎𐬎𐬌𐬭𐬀𐬨𐬀-𐬐𐬀𐬭𐬀 𐬟𐬭𐬀𐬯𐬥𐬀
 
-Paitivaxš asti **stūra-nibərəta**. Hu-kereta cara narə̄: ya yvānē Motown sraošta apara gāθa vasəti yaϑa hāu ya maza-bāzu gāθa sraošta.
+𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬌 **𐬔𐬀𐬎𐬭𐬀** 𐬀𐬯𐬙𐬌. 𐬀𐬉𐬙𐬀 𐬀𐬵𐬌 𐬥𐬀𐬭𐬀 𐬯𐬀𐬗𐬀𐬌𐬌𐬀: 𐬐𐬀𐬱 𐬵𐬀𐬛𐬀 Motown 𐬎𐬎𐬀𐬑𐬱𐬙𐬀, 𐬀𐬥𐬌𐬌𐬀 𐬔𐬁𐬚𐬀𐬐𐬀𐬭𐬀 𐬎𐬎𐬀𐬥𐬙𐬌 𐬫𐬀𐬚𐬀 𐬐𐬀𐬱 𐬵𐬀𐬛𐬀 𐬨𐬀𐬰𐬀𐬧𐬙 𐬛𐬀𐬯𐬙𐬀 𐬎𐬎𐬀𐬑𐬱𐬙𐬀.
 
-| Pərəsa | Vīcithā | Saxva paiti |
+| 𐬟𐬭𐬀𐬯𐬥𐬀 | 𐬗𐬌𐬚𐬭𐬀 | 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 |
 | --- | --- | --- |
-| Kō sahyate Xšayaθiya Rock and Roll? | **Elvis Presley**, Frank Sinatra, Bing Crosby | Cašmanē dit Elvis upa TV? |
-| Katarō gāθanō nāmne Ol' Blue Eyes sahyate? | Dean Martin, **Frank Sinatra**, Perry Como | Kataram Sinatra gāθam frāyo friva dārayahi? |
-| Bing Crosby manō-dāšta aourva... | **Christmas**, zaoθra, nmāna | Gāϑa aēvam srūm ham-carā |
-| Louis Armstrong sravayeiti "What a Wonderful..." | Day, **World**, Life | Ciš caraiti aētəm gaēθəm urvāzem tvaēibyo? |
-| "Over the Rainbow" srāvaye Judy Garland katarō daēsa-cinah? | **The Wizard of Oz**, Gone with the Wind, Singin' in the Rain | Yada cašmanē dita friva daēsa-cinah? |
-| Kō Lucy upa "I Love Lucy" daēsayō? | **Lucille Ball**, Doris Day, Betty White | Katarā daēsa nmānya ham cašmanē dit? |
-| Katarō aspa-bara aspa nāmne Trigger carayeiti? | **Roy Rogers**, Gene Autry, John Wayne | Zrvānē apanō-yvānē aspa-barō vərəzyahe? |
-| Kō dāraya "The Tonight Show" 30 sarədō? | Ed Sullivan, **Johnny Carson**, Bob Hope | Xšapā bərəz dārayō upa TV cašmanē dīte? |
-| Katarō hunara-yantu 88 caxra-spas dārayaiti? | Tanbūra, **piano**, xšvi-sru | Anyō nmānē aētəm hunara-yantu carayeiti? |
-| Katarō frašna-rāza cārayeiti aēva-duvā-θrayō, aēva-duvā-θrayō? | **Waltz**, twist, tango | Yada frašna-rāza yahi? |
+| 𐬐𐬀𐬱 𐬀𐬵𐬌 𐬑𐬱𐬀𐬌𐬚𐬌𐬌𐬀 𐬀𐬵𐬌 Rock and Roll 𐬥𐬁𐬨𐬀 𐬛𐬀𐬙𐬀? | **Elvis Presley**, Frank Sinatra, Bing Crosby | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 Elvis 𐬀𐬵𐬌 𐬛𐬏𐬭𐬀-𐬗𐬌𐬚𐬭𐬀 𐬛𐬌𐬛𐬀? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬔𐬁𐬚𐬀𐬐𐬀𐬭𐬀 𐬀𐬵𐬌 Ol' Blue Eyes 𐬥𐬁𐬨𐬀 𐬛𐬀𐬙𐬀? | Dean Martin, **Frank Sinatra**, Perry Como | 𐬐𐬀𐬙𐬀𐬭𐬀 𐬔𐬁𐬚𐬀 𐬀𐬵𐬌 Sinatra 𐬙𐬏𐬨 𐬵𐬎𐬎𐬀𐬭𐬆 𐬛𐬋𐬱𐬀𐬌𐬙𐬌? |
+| Bing Crosby 𐬀𐬵𐬌 𐬯𐬞𐬀𐬉𐬙𐬀 𐬀𐬵𐬌 𐬵𐬎𐬎𐬀𐬞𐬥𐬀 𐬛𐬌𐬛𐬀... | **Christmas**, wedding, house | 𐬵𐬀𐬨𐬀𐬛𐬀 𐬀𐬉𐬎𐬎𐬀𐬨 𐬞𐬀𐬛𐬀𐬨 𐬔𐬀𐬌𐬌𐬀 |
+| Louis Armstrong "What a Wonderful..." 𐬔𐬀𐬌𐬌𐬀𐬙 | Day, **World**, Life | 𐬗𐬌𐬙 𐬔𐬀𐬉𐬚𐬁𐬨 𐬵𐬎𐬎𐬀𐬭𐬆 𐬙𐬀𐬎𐬎𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬌𐬙𐬌? |
+| "Over the Rainbow" 𐬀𐬵𐬌 𐬐𐬀𐬙𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬀𐬵𐬌 Judy Garland 𐬔𐬀𐬌𐬌𐬀𐬙𐬀? | **The Wizard of Oz**, Gone with the Wind, Singin' in the Rain | 𐬐𐬎𐬚𐬭𐬀 𐬙𐬏𐬨 𐬵𐬎𐬎𐬀𐬭𐬆 𐬗𐬌𐬚𐬭𐬀 𐬛𐬌𐬛𐬀? |
+| 𐬐𐬀𐬱 𐬀𐬵𐬌 "I Love Lucy" 𐬀𐬵𐬌 Lucy 𐬀𐬯𐬙𐬀? | **Lucille Ball**, Doris Day, Betty White | 𐬐𐬀𐬙𐬁𐬭𐬀 𐬛𐬀𐬱𐬙𐬀-𐬗𐬌𐬚𐬭𐬀 𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬵𐬀𐬨𐬀𐬛𐬀 𐬛𐬌𐬛𐬀? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬔𐬀𐬎𐬎𐬀-𐬭𐬀𐬚𐬀 𐬀𐬵𐬌 𐬀𐬯𐬞𐬀 𐬥𐬁𐬨𐬀 Trigger 𐬥𐬌𐬱𐬀𐬯𐬙𐬀? | **Roy Rogers**, Gene Autry, John Wayne | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬐𐬀𐬉𐬭𐬆𐬙𐬁𐬙 𐬔𐬀𐬎𐬎𐬀-𐬭𐬀𐬚𐬀 𐬐𐬆𐬭𐬆𐬙𐬀? |
+| 𐬐𐬀𐬱 "The Tonight Show" 𐬵𐬀𐬥𐬀 30 𐬯𐬀𐬭𐬆 𐬥𐬌𐬱𐬀𐬯𐬙𐬀? | Ed Sullivan, **Johnny Carson**, Bob Hope | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬛𐬆𐬭𐬆𐬖𐬀𐬨 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬀𐬵𐬌 𐬛𐬏𐬭𐬀-𐬗𐬌𐬚𐬭𐬀 𐬛𐬌𐬛𐬀? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬛𐬌𐬙𐬀-𐬎𐬎𐬀𐬰𐬀 88 𐬐𐬌𐬟𐬌𐬛𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌? | Guitar, **piano**, trumpet | 𐬗𐬌𐬙 𐬐𐬀𐬱𐬗𐬌𐬙 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬎𐬎𐬀𐬰𐬀𐬌𐬙𐬌? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬥𐬆𐬭𐬆𐬙𐬀 𐬀𐬉𐬎𐬎𐬀-𐬛𐬎𐬎𐬀-𐬚𐬭𐬌, 𐬀𐬉𐬎𐬎𐬀-𐬛𐬎𐬎𐬀-𐬚𐬭𐬌 𐬔𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌? | **Waltz**, twist, tango | 𐬐𐬎𐬚𐬭𐬀 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬥𐬆𐬭𐬆𐬙𐬀 𐬔𐬀𐬙𐬀? |
 
-Apara gāθa-cisti, spasya [music activities for dementia](/activities/music/).
+𐬵𐬀𐬥𐬀 𐬔𐬁𐬚𐬁 𐬨𐬀𐬰𐬌𐬌𐬀𐬙𐬀𐬭𐬀, 𐬛𐬌𐬛𐬀 [𐬔𐬁𐬚𐬁 𐬐𐬀𐬭𐬀 𐬵𐬀𐬥𐬀 𐬨𐬀𐬰𐬛𐬁𐬌𐬌𐬀](/activities/music/).
 
-## Ayāra-caraiti frašnā
+## 𐬵𐬀𐬨𐬀-𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬟𐬭𐬀𐬯𐬥𐬀
 
-| Pərəsa | Vīcithā | Saxva paiti |
+| 𐬟𐬭𐬀𐬯𐬥𐬀 | 𐬗𐬌𐬚𐬭𐬀 | 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 |
 | --- | --- | --- |
-| Pourvīm yaxa-dāna, nmānē xᵛarəθa yaoxšta dārayente antarə... | **Yaxa-nmānē**, ātara-dāna, upara-nmānē | Kō yaxa ābaraiti? |
-| Kō payō ābərəte arəθra glass-kāra? | Nāma-bara, **payō-bara**, kāgata-bara | Ciš anyō nmāne ābərəte? |
-| Cifva caxra-raγvat dīsahe? | Gūza-spas, **caxra-vərəz**, paiti-saxva | Fravaca paiti dūra-saxva tvām nmānē |
-| Katarō fradāna vərəzya Model T caxra-carəta? | **Ford**, Chevrolet, Buick | Fravaca paiti caxra-carəta yā friva dārayahi |
-| Yada soda jerk vīndahi? | **Soda xᵛarəθō-dāna**, paurva-nmāna, zarana-dāna | Cīm pərəsahe upa caranā? |
-| Ciš hunara-zbayō asti ayaŋha-zrvān yā gātu-paiti vazaiti? | Yo-yo, **Slinky**, caxra-hūp | Katarō hunara-zbayō friva dārayahe? |
-| Drive-in asti dāna spasyahe... | **Daēsa-cinah hacā caxra-carəte**, sparda, yātu-para | Yō ham aētada šyehe? |
-| Kahanm paiti-dīti upa aēva-dollar kāgata? | Lincoln, **George Washington**, Jefferson | Cīm aēva dollar pourvye zrvāne parā-dāiti? |
-| Kahanm paiti-dīti upa penny ayaŋha? | **Abraham Lincoln**, Washington, Franklin | Penny ayaŋha dārayahi antarə dāna pourvye? |
-| Cifva cistō asti frashna-caxra? | Suhra, **zairita**, axšaēna | Cifva fra-šyehe frašna-nmāna? |
+| 𐬞𐬌𐬱 𐬀𐬵𐬌 𐬯𐬀𐬭𐬆𐬙𐬀-𐬛𐬀𐬭𐬀, 𐬵𐬀𐬨 𐬨𐬀𐬥𐬀 𐬑𐬀𐬭𐬆𐬚𐬀 𐬀𐬵𐬌 𐬯𐬀𐬭𐬆𐬙𐬀 𐬀𐬵𐬌... 𐬛𐬀𐬭𐬀𐬌𐬙𐬌 | **Icebox**, oven, attic | 𐬐𐬀𐬱 𐬬𐬀𐬑𐬱𐬀𐬨 𐬀𐬎𐬎𐬀𐬠𐬀𐬭𐬀𐬌𐬙𐬌? |
+| 𐬐𐬀𐬱 𐬞𐬀𐬌𐬌𐬀𐬨 𐬀𐬵𐬌 𐬰𐬀𐬎𐬎𐬀𐬐𐬀 𐬠𐬀𐬙𐬌𐬌𐬀 𐬀𐬵𐬌 𐬛𐬀𐬭𐬀 𐬀𐬎𐬎𐬀𐬠𐬀𐬭𐬀𐬌𐬙𐬌? | The mailman, **the milkman**, the paperboy | 𐬗𐬌𐬙 𐬀𐬥𐬌𐬌𐬀 𐬀𐬵𐬌 𐬨𐬀𐬥𐬀 𐬀𐬎𐬎𐬀𐬠𐬀𐬭𐬀𐬌𐬙𐬌? |
+| 𐬐𐬀𐬚𐬀 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬗𐬀𐬑𐬭𐬀-𐬟𐬭𐬀𐬎𐬎𐬀𐬭𐬆𐬱𐬥𐬀 𐬛𐬎𐬭𐬀-𐬎𐬎𐬀𐬊𐬗𐬀 𐬔𐬀𐬥𐬀𐬌𐬙𐬌? | Pressing buttons, **turning a wheel**, talking to it | 𐬀𐬵𐬌 𐬛𐬎𐬭𐬀-𐬎𐬎𐬀𐬊𐬗𐬀 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬨𐬀𐬥𐬀 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬐𐬀𐬭𐬀-𐬔𐬀𐬚𐬀 Model T 𐬭𐬀𐬚𐬀𐬨 𐬐𐬆𐬭𐬆𐬙𐬀? | **Ford**, Chevrolet, Buick | 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬭𐬀𐬚𐬀 𐬫𐬀 𐬙𐬏𐬨 𐬛𐬋𐬱𐬀𐬌𐬙𐬌 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 |
+| 𐬐𐬎𐬚𐬭𐬀 𐬙𐬏𐬨 soda jerk 𐬛𐬌𐬛𐬀? | **A soda fountain**, a bakery, a bank | 𐬀𐬵𐬌 𐬞𐬀𐬌𐬱𐬀-𐬨𐬀𐬌𐬰𐬀 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬞𐬆𐬭𐬆𐬯𐬀𐬌𐬙𐬌? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎𐬎𐬀𐬐𐬀 𐬀𐬉𐬎𐬎𐬀 𐬀𐬌𐬌𐬀𐬥𐬀-𐬗𐬀𐬑𐬭𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬀𐬵𐬌 𐬞𐬀𐬌𐬌𐬀-𐬯𐬋𐬞𐬁𐬥𐬀 𐬟𐬭𐬀 𐬔𐬀𐬨𐬀𐬌𐬙𐬌? | Yo-yo, **Slinky**, hula hoop | 𐬐𐬀𐬙𐬁𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎𐬎𐬀𐬐𐬀 𐬙𐬏𐬨 𐬛𐬋𐬱𐬀𐬌𐬙𐬌? |
+| 𐬭𐬀𐬚𐬀-𐬛𐬌𐬛𐬀 𐬀𐬉𐬎𐬎𐬀 𐬔𐬀𐬚𐬀 𐬀𐬯𐬙𐬌 𐬀𐬵𐬌... 𐬛𐬌𐬛𐬀 | **Movies from your car**, ball games, parades | 𐬵𐬀𐬛𐬀 𐬐𐬀𐬱 𐬙𐬏𐬨 𐬔𐬀𐬙𐬀? |
+| 𐬐𐬀𐬱𐬀 𐬭𐬎𐬌𐬙𐬀 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀-𐬛𐬭𐬀𐬵𐬨 𐬐𐬀𐬖𐬀𐬰𐬀 𐬀𐬯𐬙𐬌? | Lincoln, **George Washington**, Jefferson | 𐬀𐬵𐬌 𐬀𐬥 𐬰𐬆𐬨𐬀𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬛𐬭𐬀𐬵𐬨 𐬗𐬌𐬙 𐬑𐬀𐬭𐬌𐬙𐬀? |
+| 𐬐𐬀𐬱𐬀 𐬭𐬎𐬌𐬙𐬀 𐬀𐬵𐬌 𐬞𐬀𐬌𐬌𐬀-𐬛𐬭𐬀𐬵𐬨 𐬀𐬯𐬙𐬌? | **Abraham Lincoln**, Washington, Franklin | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬀𐬥 𐬰𐬆𐬨𐬀𐬥𐬀 𐬞𐬀𐬌𐬌𐬀-𐬛𐬭𐬀𐬵𐬨 𐬀𐬵𐬌 𐬐𐬎𐬨𐬠𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌? |
+| 𐬵𐬎𐬥𐬌𐬱𐬐𐬀-𐬭𐬀𐬚𐬀 𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬐𐬀𐬙𐬀𐬭𐬀 𐬭𐬀𐬢𐬔𐬀 𐬀𐬯𐬙𐬌? | Red, **yellow**, blue | 𐬐𐬀𐬚𐬀 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬵𐬎𐬥𐬌𐬱𐬐𐬀 𐬔𐬀𐬙𐬀? |
 
-## Parabutō-ayārā, cišti uta dāna
+## 𐬫𐬀𐬌𐬭𐬌𐬌𐬀, 𐬛𐬁𐬨𐬀 𐬎𐬙𐬀 𐬔𐬀𐬚𐬀 𐬟𐬭𐬀𐬯𐬥𐬀
 
-| Pərəsa | Vīcithā | Saxva paiti |
+| 𐬟𐬭𐬀𐬯𐬥𐬀 | 𐬗𐬌𐬚𐬭𐬀 | 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 |
 | --- | --- | --- |
-| Katarō parabutō asti caθrušanm jaranō antarə November? | Vərəz-ayāra, **Thanksgiving**, Mīmərəsa-ayāra | Ciš aivishvat upa tvām mīza dāraye? |
-| Jack-o'-lanterns vərəzyente katarō parabutō? | **Halloween**, Easter, Christmas | Fravaca Halloween yada yvānē zrvāne dārayahi |
-| Fourth of July urvāzaiti Srāvayenō... | Rātīm, **Āzātīm**, Fra-vaša | Yada ātra-cinah cašmanē dita? |
-| Mātara-ayāra katarō māhi caraiti? | April, **May**, June | Cifva nmānya urvāzayahe? |
-| Cvantō stārō paiti American drafša? | 48, **50**, 52 | Drafša 48 stārō dāraya pairi 1959. Dūvā vahištā mīmərəsa |
-| Katarō zrayō upa Hū-vərəza Tīra asti? | Pacific, **Atlantic**, Arctic | Zrayō-tīra šyehe? |
-| Katarō varədra asti Statue of Liberty? | Boston, **New York**, Philadelphia | New York šyehe? |
-| Cīm madu-vaxšō vərəzyente? | Payō, **madu**, ašava | Madu upa xᵛarəθa vā antarə čayo? |
-| Yō azō gaona sahyate... | Foal, **calf**, kid | Gō-dāna upa nmāne dārayahi? |
-| Katarō bərəza zairita spərəza hvare-paiti vərəzyeiti? | Vareda, **Hvare-vərəza**, tulip | Ciš antarə pairi-daēza caraiti? |
-| Cvantō ayārā antarə vī-zrvāna sarəda? | 365, **366**, 360 | Fravaca jaranō-ayāra yā mīmərəsahe |
-| Katarō zrvān āyāti pasca zayana? | Paiti-zayana, **vahara**, hama | Katarō zrvāna vahištō tvaēibyo? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬫𐬀𐬌𐬭𐬌𐬌𐬀 𐬀𐬵𐬌 𐬗𐬀𐬚𐬎𐬭𐬎𐬎𐬀 𐬵𐬀𐬨-𐬭𐬋𐬗𐬀 𐬀𐬵𐬌 November 𐬀𐬯𐬙𐬌? | Labor Day, **Thanksgiving**, Memorial Day | 𐬗𐬌𐬙 𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬨𐬀𐬌𐬰𐬀 𐬀𐬯𐬙𐬌? |
+| Jack-o'-lanterns 𐬵𐬀𐬥𐬀 𐬐𐬀𐬙𐬀𐬭𐬀 𐬫𐬀𐬌𐬭𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬙𐬌? | **Halloween**, Easter, Christmas | 𐬀𐬵𐬌 Halloween 𐬀𐬵𐬌 𐬐𐬎𐬚𐬭𐬀 𐬙𐬏𐬨 𐬎𐬎𐬀𐬑𐬱𐬙𐬀 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 |
+| Fourth of July 𐬀𐬵𐬌 𐬟𐬭𐬀𐬰𐬀𐬥𐬀 𐬀𐬵𐬌... 𐬫𐬀𐬌𐬭𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬌𐬙𐬌 | Rights, **Independence**, Freedom | 𐬐𐬎𐬚𐬭𐬀 𐬙𐬏𐬨 𐬁𐬙𐬀𐬭𐬀-𐬎𐬎𐬌𐬭𐬀𐬨𐬀 𐬛𐬌𐬛𐬀? |
+| Mother's Day 𐬀𐬵𐬌 𐬐𐬀𐬙𐬀𐬭𐬀 𐬨𐬁𐬵 𐬀𐬯𐬙𐬌? | April, **May**, June | 𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬐𐬀𐬚𐬀 𐬫𐬀𐬌𐬭𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬙𐬀? |
+| 𐬗𐬌𐬨 𐬯𐬙𐬀𐬭𐬀 𐬀𐬵𐬌 𐬛𐬭𐬀𐬟𐬱𐬀 𐬀𐬵𐬌 𐬀𐬨𐬆𐬭𐬌𐬐𐬁 𐬀𐬯𐬀𐬥𐬙𐬌? | 48, **50**, 52 | 𐬛𐬭𐬀𐬟𐬱𐬀 𐬙𐬀 1959 48 𐬯𐬙𐬀𐬭𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. 𐬵𐬀𐬭𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬵𐬎𐬎𐬀 𐬯𐬨𐬀𐬭𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬰𐬭𐬀𐬌𐬌𐬀𐬵 𐬀𐬵𐬌 𐬵𐬎𐬎𐬀𐬭𐬀-𐬭𐬀𐬯𐬀𐬧𐬙 𐬀𐬯𐬙𐬌? | Pacific, **Atlantic**, Arctic | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 𐬀𐬵𐬌 𐬛𐬀𐬭𐬀𐬌𐬌𐬀 𐬔𐬀𐬙𐬀? |
+| 𐬀𐬵𐬌 𐬐𐬀𐬙𐬀𐬭𐬀 𐬱𐬀𐬵𐬭𐬀 𐬀𐬯𐬙𐬌 𐬞𐬀𐬌𐬐𐬀𐬭𐬀 𐬀𐬵𐬌 𐬁𐬰𐬁𐬙𐬁? | Boston, **New York**, Philadelphia | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬀𐬵𐬌 New York 𐬔𐬀𐬙𐬀? |
+| 𐬨𐬀𐬑𐬱𐬌𐬌𐬀 𐬗𐬌𐬙 𐬐𐬆𐬭𐬆𐬥𐬙𐬌? | Milk, **honey**, silk | 𐬨𐬀𐬛𐬎 𐬀𐬵𐬌 𐬥𐬁𐬥 𐬬𐬁 𐬀𐬵𐬌 𐬗𐬀𐬌? |
+| 𐬐𐬀𐬉𐬭𐬆𐬙𐬀-𐬞𐬎𐬚𐬭𐬀 𐬀𐬵𐬌 𐬔𐬀𐬎𐬎𐬀𐬨 𐬥𐬁𐬨𐬀 𐬀𐬯𐬙𐬌... | Foal, **calf**, kid | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 𐬥𐬀𐬰𐬛𐬌𐬐 𐬀𐬵𐬌 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬙𐬌? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬛𐬆𐬭𐬆𐬰 𐬰𐬀𐬌𐬭𐬌𐬙𐬀 𐬔𐬎𐬟 𐬀𐬵𐬌 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬵𐬌 𐬵𐬎𐬎𐬀𐬭𐬆 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬯𐬭𐬎𐬙𐬀 𐬀𐬯𐬙𐬌? | Rose, **sunflower**, tulip | 𐬗𐬌𐬙 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬠𐬀𐬖𐬀 𐬎𐬎𐬀𐬑𐬱𐬙𐬀? |
+| 𐬗𐬌𐬨 𐬭𐬋𐬗𐬀 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬯𐬀𐬭𐬀 𐬀𐬵𐬌 𐬟𐬭𐬀𐬯𐬞𐬀-𐬯𐬀𐬭𐬀 𐬀𐬯𐬀𐬥𐬙𐬌? | 365, **366**, 360 | 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬰𐬀𐬥𐬙𐬀-𐬭𐬋𐬗𐬀 𐬫𐬀 𐬙𐬏𐬨 𐬯𐬨𐬀𐬭𐬀𐬌𐬙𐬌 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬭𐬌𐬙𐬎 𐬞𐬀𐬯𐬗𐬀 𐬰𐬌𐬌𐬁𐬥𐬀 𐬀𐬌𐬌𐬀𐬌𐬙𐬌? | Fall, **spring**, summer | 𐬙𐬀𐬎𐬎𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬭𐬌𐬙𐬎 𐬐𐬀𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌? |
 
-## Xᵛarəθa uta taxma-sparda frašnā
+## 𐬑𐬀𐬭𐬆𐬚𐬀 𐬎𐬙𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀 𐬟𐬭𐬀𐬯𐬥𐬀
 
-| Pərəsa | Vīcithā | Saxva paiti |
+| 𐬟𐬭𐬀𐬯𐬥𐬀 | 𐬗𐬌𐬚𐬭𐬀 | 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 |
 | --- | --- | --- |
-| Raisins asti hōšīta... | Plums, **grapes**, cherries | Xᵛarəθa-dāna raisins dārayahe? |
-| Prunes asti hōšīta... | **Plums**, figs, apples | Kō nmānē prunes friva dārayaiti? |
-| Peanut butter uta... | **Jelly**, cheese, ham | Hō-nərəma vā stūra? |
-| Guacamole vərəzyeiti hacā... | Spaxšta, **avocados**, cucumbers | Ciš xᵛarəθō-paitiš ā-yāt paiti urvāzem? |
-| Katarō pie asti Thanksgiving friva? | **Pumpkin**, lemon, cherry | Kataram pie tvām vərəzyahe? |
-| Cvantō spardo-narō upa baseball sparda-dāna? | 7, **9**, 11 | Kataram sparda-hanjamana friva dārayahe? |
-| Cvantō strikes vərəzyente an-ast baseball? | Duva, **θraya**, caθwārō | Baseball sparda spardayehe? |
-| Babe Ruth kasō-xšnūta katarō sparda? | Mušti-sparda, **baseball**, golf | Sparda cašmanē dit upa sparda-dāna? |
-| Cvantō gartō upa standard golf sparda-dāna? | 9, **18**, 24 | Golf vā kaməna-golf spardayehe? |
-| Katarō sparda touchdown vərəzyeiti? | **Football**, hockey, basketball | Kō football upa tvām nmāna cašmanē dīte? |
+| 𐬵𐬎𐬱𐬐𐬀 𐬀𐬢𐬎𐬭𐬀 𐬀𐬯𐬀𐬥𐬙𐬌... | Plums, **grapes**, cherries | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬵𐬎𐬱𐬐𐬀 𐬀𐬢𐬎𐬭𐬀 𐬀𐬵𐬌 𐬥𐬀𐬵𐬁𐬭𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌? |
+| 𐬵𐬎𐬱𐬐𐬀 𐬯𐬀𐬌𐬌𐬀 𐬀𐬯𐬀𐬥𐬙𐬌... | **Plums**, figs, apples | 𐬐𐬀𐬱 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬵𐬎𐬱𐬐𐬀 𐬯𐬀𐬌𐬌𐬀 𐬛𐬋𐬱𐬀𐬌𐬙𐬌? |
+| 𐬠𐬀𐬛𐬁𐬨-𐬨𐬀𐬛𐬎 𐬎𐬙𐬀... | **Jelly**, cheese, ham | 𐬯𐬀𐬑𐬙𐬀 𐬬𐬁 𐬥𐬆𐬭𐬆𐬨𐬀? |
+| Guacamole 𐬵𐬀𐬨-𐬠𐬌𐬱𐬙𐬀 𐬀𐬵𐬌... 𐬐𐬆𐬭𐬆𐬥𐬙𐬌 | Peas, **avocados**, cucumbers | 𐬐𐬀𐬙𐬁𐬭𐬀 𐬨𐬀𐬛𐬎-𐬵𐬀𐬨-𐬑𐬀𐬭𐬆𐬚𐬀 𐬀𐬵𐬌 𐬫𐬀𐬌𐬭𐬌𐬌𐬀 𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬌𐬙𐬌? |
+| 𐬐𐬀𐬙𐬀𐬭𐬀 𐬞𐬌𐬌𐬀 𐬀𐬵𐬌 Thanksgiving 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬙𐬌? | **Pumpkin**, lemon, cherry | 𐬐𐬀𐬙𐬀𐬭𐬀 𐬞𐬌𐬌𐬀 𐬙𐬏𐬨 𐬐𐬆𐬭𐬆𐬙𐬀? |
+| 𐬗𐬌𐬨 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬐𐬀𐬭𐬀 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬯𐬙𐬀 𐬀𐬵𐬌 baseball 𐬀𐬵𐬌 𐬨𐬀𐬌𐬛𐬁𐬥 𐬀𐬯𐬀𐬥𐬙𐬌? | 7, **9**, 11 | 𐬵𐬀𐬥𐬀 𐬐𐬀𐬙𐬀𐬭𐬀 𐬛𐬀𐬯𐬙𐬀 𐬙𐬏𐬨 𐬵𐬀𐬨-𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬀? |
+| 𐬗𐬌𐬨 𐬰𐬀𐬥𐬀 𐬀𐬵𐬌 baseball 𐬀𐬉𐬎𐬎𐬀𐬨 𐬀𐬵𐬌 𐬠𐬀𐬌𐬭𐬎𐬥 𐬐𐬆𐬭𐬆𐬥𐬀𐬌𐬙𐬌? | Two, **three**, four | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 𐬔𐬎𐬟 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌? |
+| Babe Ruth 𐬵𐬀𐬥𐬀 𐬐𐬀𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀 𐬯𐬭𐬎𐬙𐬀 𐬀𐬯𐬙𐬀? | Boxing, **baseball**, golf | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬔𐬎𐬟-𐬎𐬎𐬀𐬭𐬆𐬰𐬀 𐬔𐬀𐬙𐬀? |
+| 𐬗𐬌𐬨 𐬔𐬀𐬭𐬙𐬀 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬥𐬌𐬌𐬀𐬨𐬀 golf 𐬨𐬀𐬌𐬛𐬁𐬥 𐬀𐬯𐬀𐬥𐬙𐬌? | 9, **18**, 24 | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬐𐬀𐬛𐬀𐬗𐬌𐬙 golf, 𐬬𐬁 mini golf, 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌? |
+| 𐬀𐬵𐬌 𐬐𐬀𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀 𐬙𐬏𐬨 touchdown 𐬔𐬀𐬥𐬀𐬌𐬙𐬌? | **Football**, hockey, basketball | 𐬐𐬀𐬱 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬨𐬀𐬥𐬀 football 𐬛𐬌𐬛𐬀? |
 
-## Pourvya sravah
+## 𐬵𐬎𐬑𐬙𐬀 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀
 
-Apara-srāvaya sravah vaza cištim pourvye zrvānē uta hōv-astara caraiti. Nōit [Finish the saying](/games/finish-the-saying/) hunara dārayaiti pouru anyō, aēva sparšta paitiš apara-daēsa.
+𐬀𐬉𐬎𐬎𐬀 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀 𐬞𐬎𐬭𐬎𐬌𐬌𐬀 𐬀𐬵𐬌 𐬛𐬏𐬭𐬀-𐬵𐬎𐬑𐬙𐬀 𐬵𐬌𐬰𐬎𐬎𐬁 𐬀𐬯𐬭𐬀𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬀𐬯𐬀𐬥 𐬀𐬌𐬌𐬀𐬌𐬙𐬌. 𐬀𐬵𐬨𐬀 𐬐𐬀𐬭𐬀 [Finish the saying](/games/finish-the-saying/) 𐬵𐬀𐬨 𐬨𐬀𐬰𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌, 𐬵𐬀𐬛𐬀 𐬀𐬉𐬎𐬎𐬀 𐬰𐬀𐬥𐬀 𐬵𐬀𐬥𐬀 𐬵𐬀𐬭𐬎𐬎𐬀 𐬀𐬟𐬭𐬀𐬙𐬁𐬙 𐬛𐬀𐬜𐬀.
 
-| Sravah | Vīcithā | Saxva paiti |
+| 𐬎𐬑𐬙𐬀𐬎𐬎𐬀𐬐𐬀 | 𐬗𐬌𐬚𐬭𐬀 | 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 |
 | --- | --- | --- |
-| Aēva baši paiti-ayāra dūra dārayaiti... | **Bīšaza**, vāra, sūnō | Kō aētəm sravah fravaca tvaēibyo? |
-| Ušah-muraγa aēva-nita vīndaiti... | Caxra, **kərəma**, aspa-vaza | Ušah-martiya astahi? |
-| Ma muraγa-putra hisābaya pourvīm yaϑa... | **Frā-bəsa**, svapna, srvaya | Nmānē muraγa-putra dārayahi? |
-| Aēva penny dāšta asti penny... | **Hacā-dāšta**, rīca, para-dāšta | Kō dānō-dāra nmānē dāraye? |
-| Nmāna asti yada... | Pairi-daēza, **zarədaya**, xᵛarəθō-dāna | Ciš dārayaiti nmānəm yaϑa hašya nmāna? |
-| Vahištō apara yaϑa... | Pourva, **naēda**, a-xšnūta | Kō aivishvat apara ā-yāti? |
-| Vīspa aodra dārayaiti ərəzata... | **Tīra**, paitiš-dāna, zarana | Fravaca paiti hu-baxti zrvānē |
-| Vərəzyā bərəz-tara vacayeiti yaϑa... | **Saxvanō**, gāθā, tan-garəza | Fravaca paiti narō yō aētəm fravaca |
+| An apple a day keeps the... | **Doctor away**, rain away, cat away | 𐬐𐬀𐬱 𐬀𐬉𐬙𐬀𐬙 𐬀𐬵𐬌 𐬙𐬏𐬨 𐬎𐬎𐬀𐬊𐬗𐬀𐬌𐬙𐬌? |
+| The early bird catches the... | Bus, **worm**, train | 𐬗𐬌𐬙 𐬙𐬏𐬨 𐬥𐬀𐬭𐬀 𐬀𐬵𐬌 𐬎𐬱𐬀 𐬀𐬯𐬙𐬌? |
+| Don't count your chickens before they... | **Hatch**, sleep, sing | 𐬗𐬌𐬙 𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬐𐬆𐬭𐬐𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌? |
+| A penny saved is a penny... | **Earned**, lost, spent | 𐬐𐬀𐬱 𐬀𐬵𐬌 𐬙𐬀𐬎𐬎𐬀 𐬐𐬎𐬙𐬎𐬨𐬠𐬀 𐬛𐬀𐬭𐬀𐬐𐬀 𐬀𐬯𐬙𐬀? |
+| Home is where the... | Garden is, **heart is**, kitchen is | 𐬗𐬌𐬙 𐬀𐬉𐬎𐬎𐬀 𐬔𐬀𐬚𐬀 𐬫𐬀𐬚𐬀 𐬨𐬀𐬥𐬀 𐬨𐬀𐬥𐬌𐬌𐬀? |
+| Better late than... | Early, **never**, sorry | 𐬐𐬀𐬱 𐬵𐬀𐬨𐬀𐬌𐬌𐬀 𐬛𐬆𐬭𐬆𐬰 𐬀𐬌𐬌𐬀𐬌𐬙𐬌? |
+| Every cloud has a silver... | **Lining**, spoon, coin | 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬵𐬎𐬎𐬀𐬭𐬆 𐬯𐬎𐬛 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 |
+| Actions speak louder than... | **Words**, music, thunder | 𐬀𐬵𐬌 𐬐𐬀𐬱𐬗𐬌𐬙 𐬫𐬀 𐬀𐬉𐬙𐬀𐬙 𐬎𐬎𐬀𐬊𐬗𐬀𐬌𐬙𐬌 𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬎𐬎𐬀𐬊𐬗𐬀 |
 
-## Pərəsa "aēm vā hāu vā" ana duš-paitiš
+## 𐬀𐬉𐬙𐬀𐬙-𐬬𐬁-𐬀𐬥𐬌𐬌𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬞𐬀 𐬀𐬥𐬀𐬭𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌𐬨
 
-Aētē vīspāi zrvānē dārayante, apara zrvāne paitiš, yaϑa naēda arəza-paitiš caraiti. Pərəsa, srvaya, uta fravaca tvām paitiš.
+𐬀𐬉𐬙𐬀 𐬵𐬀𐬥𐬀 𐬵𐬀𐬭𐬎𐬎𐬀 𐬀𐬎𐬎𐬀𐬯𐬚𐬁 𐬵𐬎𐬎𐬀𐬭𐬆 𐬀𐬯𐬀𐬥𐬙𐬌, 𐬀𐬞𐬌 𐬀𐬞𐬀𐬭𐬀𐬨, 𐬗𐬌𐬚𐬭𐬀 𐬥𐬀𐬵𐬌𐬥𐬔 𐬀𐬥𐬀𐬭𐬀𐬚𐬀 𐬥𐬀 𐬀𐬯𐬙𐬌. 𐬞𐬆𐬭𐬆𐬯𐬀, 𐬱𐬭𐬀𐬎𐬎𐬀𐬥𐬀 𐬐𐬆𐬭𐬆𐬥𐬀, 𐬎𐬙𐬀 𐬙𐬀𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬨 𐬀𐬞𐬌 𐬎𐬎𐬀𐬊𐬗𐬀.
 
-- Kafē vā čayō?
-- Zrayō vā gairiš?
-- Spānō vā maoirīš?
-- Hama vā zayana?
-- Pie vā cake?
-- Frašna-rāza vā cašma-dīti?
-- Hū-fra-šyūti vā hū-napti?
-- Pourva-caranā vā apara-pairi-daēza?
-- Radio vā gāθō-caxra?
-- Pancakes vā muraγa-aēva?
-- Vareda vā daisies?
-- Caxra-carəta vā rāϑya carəta?
+- 𐬐𐬀𐬟𐬀 𐬬𐬁 𐬗𐬀𐬌?
+- 𐬛𐬀𐬭𐬀𐬌𐬌𐬀 𐬬𐬁 𐬔𐬀𐬌𐬭𐬌𐬌𐬀?
+- 𐬯𐬞𐬁 𐬬𐬁 𐬔𐬀𐬙𐬎?
+- 𐬵𐬀𐬨𐬌𐬥𐬀 𐬬𐬁 𐬰𐬌𐬌𐬁𐬥𐬀?
+- 𐬞𐬌𐬌𐬀 𐬬𐬁 𐬐𐬀𐬉𐬐𐬀?
+- 𐬥𐬆𐬭𐬆𐬙𐬀 𐬬𐬁 𐬛𐬌𐬛𐬀?
+- 𐬵𐬎𐬎𐬀𐬭𐬆-𐬎𐬰𐬀𐬌𐬌𐬀𐬥𐬀 𐬬𐬁 𐬵𐬎𐬎𐬀𐬭𐬆-𐬟𐬭𐬀𐬯𐬀𐬥𐬀?
+- 𐬞𐬎𐬭𐬎𐬎𐬀-𐬀𐬌𐬎𐬎𐬀𐬥𐬀 𐬬𐬁 𐬞𐬀𐬯𐬗𐬀-𐬠𐬀𐬖𐬀?
+- 𐬱𐬭𐬀𐬎𐬎𐬀-𐬎𐬎𐬀𐬰𐬀 𐬬𐬁 𐬔𐬁𐬚𐬀-𐬗𐬀𐬑𐬭𐬀?
+- 𐬥𐬁𐬥-𐬞𐬀𐬙𐬀𐬥𐬀 𐬬𐬁 𐬵𐬀𐬉𐬨𐬀?
+- 𐬔𐬎𐬟 𐬬𐬁 𐬛𐬀𐬌𐬯𐬌𐬌𐬀?
+- 𐬭𐬀𐬚𐬀-𐬔𐬀𐬨𐬀𐬥𐬀 𐬬𐬁 𐬭𐬀𐬚𐬀-𐬯𐬞𐬀𐬌𐬌𐬀𐬥𐬀?
 
-Frašnā paitiš patara cašma-dāna, spasya printable [Conversation cards](/games/conversation-cards/).
+𐬵𐬀𐬥𐬀 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬫𐬀 𐬵𐬀𐬛𐬀 𐬗𐬌𐬚𐬭𐬀 𐬀𐬌𐬌𐬀𐬥𐬙𐬌, 𐬀𐬵𐬨𐬀 𐬗𐬁𐬞𐬀-𐬗𐬌𐬚𐬭𐬀 [Conversation cards](/games/conversation-cards/) 𐬀𐬯𐬨𐬀𐬌𐬌𐬀.
 
-## Cifva hanjamana frašnā dārayahi antarə nmāna zaurvano vā hanjamanē?
+## 𐬐𐬀𐬚𐬀 𐬀𐬵𐬨𐬀𐬌 𐬟𐬭𐬀𐬯𐬥𐬀-𐬵𐬀𐬨𐬛𐬀𐬌𐬙𐬌𐬨 𐬀𐬵𐬌 𐬔𐬆𐬭𐬆𐬛𐬀-𐬨𐬀𐬥𐬀 𐬬𐬁 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬎𐬀𐬌𐬙𐬌?
 
-1. **Gātu-dāta narō yaϑa dīna uta srvana vīndante.** Sru-yantu dāšta, cašma-aēnō dāšta, TV an-ātra.
-2. **Saxva yaϑa urvāzəm saxvārā.** "Dārayāmi pərəsa pourvya zrvānē, uta manē asti tvām fra-xšnāhi yaϑa azəm."
-3. **Fravaca aēva-aēva pərəsa dūvā uta daēsayō vīcithō maza.**
-4. **Paitī-jaurva paiti-vacō hacā vīspasmāt.** Ham-fravaca hu-paitiš yaϑa vīspa srunvanti.
-5. **Fravaca paitivaxšim vīspasmāt,** apara pərəsa saxvanə̄-māra vīspāi dāna.
-6. **Carā paiti urvāzəm.** Yedi aēva pərəsa dasa murašu saxvārā dārayaiti, dārayāhi.
-7. **Apavāna paiti gāθā vā aēm-hāu-vā rāza,** yaϑa vīspō hu-nemō apavāiti.
+1. **𐬥𐬀𐬭𐬋 𐬀𐬉𐬛𐬎𐬨 𐬥𐬌𐬱𐬀𐬥𐬀 𐬫𐬀𐬙 𐬛𐬌𐬛𐬀𐬥 𐬎𐬙𐬀 𐬱𐬭𐬀𐬎𐬎𐬀𐬥𐬀𐬥.** 𐬱𐬭𐬀𐬎𐬎𐬀-𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬐𐬀 𐬀𐬵𐬌 𐬔𐬀𐬎𐬱𐬀, 𐬗𐬀𐬱𐬨𐬀-𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬐𐬀 𐬀𐬵𐬌 𐬗𐬀𐬱𐬨𐬀, 𐬛𐬏𐬭𐬀-𐬗𐬌𐬚𐬭𐬀 𐬀𐬞𐬀-𐬐𐬆𐬭𐬆𐬙𐬀.
+2. **𐬀𐬉𐬯𐬀𐬨 𐬫𐬀𐬚𐬀 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬀𐬭𐬀𐬨𐬠𐬀.** "𐬨𐬀𐬥𐬀 𐬗𐬌𐬱𐬗𐬌𐬙 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬵𐬌 𐬞𐬎𐬭𐬁𐬥𐬀 𐬭𐬋𐬗𐬀 𐬀𐬯𐬀𐬥𐬙𐬌, 𐬎𐬙𐬀 𐬀𐬰𐬆𐬨 𐬨𐬀𐬥𐬌𐬌𐬀 𐬫𐬀𐬙 𐬙𐬏𐬨 𐬀𐬵𐬌 𐬨𐬀𐬥𐬀 𐬨𐬀𐬰𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬛𐬁𐬙𐬀."
+3. **𐬵𐬀𐬭𐬎𐬎𐬀𐬨 𐬟𐬭𐬀𐬯𐬥𐬀𐬨 𐬛𐬎𐬎𐬀-𐬎𐬀𐬭 𐬞𐬀𐬚𐬀 𐬎𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬨𐬀𐬰𐬀𐬧𐬙 𐬛𐬀𐬜𐬀.**
+4. **𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬵𐬨𐬀𐬙 𐬀𐬵𐬌 𐬵𐬀𐬭𐬎𐬎𐬀 𐬔𐬀𐬚𐬀 𐬀𐬵𐬌 𐬔𐬀𐬚𐬀 𐬞𐬀𐬛𐬌𐬭𐬌𐬌𐬀.** 𐬵𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬞𐬎𐬥𐬀𐬭 𐬎𐬎𐬀𐬊𐬗𐬀 𐬫𐬀𐬙 𐬵𐬀𐬨𐬀 𐬱𐬭𐬀𐬎𐬎𐬀𐬥𐬀𐬥.
+5. **𐬞𐬀𐬌𐬙𐬌𐬨 𐬵𐬀𐬥𐬀 𐬵𐬀𐬨𐬀 𐬎𐬎𐬀𐬊𐬗𐬀,** 𐬞𐬀𐬯𐬗𐬀 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬀𐬵𐬌 𐬔𐬀𐬚𐬀.
+6. **𐬀𐬵𐬌 𐬎𐬎𐬍𐬭𐬌𐬌𐬀 𐬞𐬀𐬌𐬭𐬎𐬎𐬌𐬌𐬀.** 𐬫𐬀𐬛𐬀 𐬀𐬉𐬎𐬎𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬛𐬀𐬯𐬀 𐬨𐬌𐬥𐬎𐬙 𐬀𐬉𐬙𐬌𐬌𐬀 𐬀𐬭𐬀𐬨𐬠𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬌𐬙𐬌, 𐬀𐬉𐬯𐬀𐬨 𐬀𐬯𐬙𐬎 𐬎𐬎𐬀𐬌𐬙𐬀.
+7. **𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬔𐬁𐬚𐬀 𐬬𐬁 𐬀𐬉𐬙𐬀𐬙-𐬬𐬁-𐬀𐬥𐬌𐬌𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬀𐬟𐬭𐬀𐬙𐬀 𐬐𐬆𐬭𐬆𐬥𐬀,** 𐬫𐬀𐬙 𐬵𐬀𐬨𐬀 𐬀𐬵𐬌 𐬀𐬯𐬀𐬥 𐬗𐬌𐬱 𐬀𐬟𐬭𐬀𐬙𐬀 𐬀𐬌𐬌𐬀𐬥𐬙𐬌.
 
-Anyō hanjamana-caraiti, patara-bingo uta ham-gāθā paitiš, spasya [group activities for care homes](/activities/care-home-groups/).
+𐬵𐬀𐬥𐬀 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬭𐬏𐬙𐬌𐬱, 𐬵𐬀𐬨 𐬗𐬌𐬚𐬭𐬀-𐬠𐬌𐬥𐬔𐬋 𐬎𐬙𐬀 𐬵𐬀𐬨-𐬔𐬁𐬚𐬀, 𐬛𐬌𐬛𐬀 [𐬵𐬀𐬨𐬀-𐬔𐬀𐬚𐬀 𐬐𐬀𐬭𐬀 𐬵𐬀𐬥𐬀 𐬔𐬆𐬭𐬆𐬛𐬀-𐬨𐬀𐬥𐬀](/activities/care-home-groups/).
 
-## Yadā upa-rāza vašahe
+## 𐬐𐬀𐬛𐬀 𐬥𐬌𐬌𐬀𐬨𐬀𐬨 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌
 
-Yedi martiya a-xšnūto vaēdaiti, tūšna bavaiti vā fravaca "Nōit xšnāmi" para yaϑa aēva, hu-keretəm cara: duvā vīcithō dāta, ham paitivaca, vā vaša pərəsaibyo "aēm vā hāu vā". Yedi hanjamana vīspa ayāra upa aēva pərəsa saxvanə̄m dārayaiti, aētada asti vahištō haurva-fraθra. Dāšta nōit caraiti arəza-paitiš. Asti zrvāna vaŋhauue haxedrē.
+𐬫𐬀𐬛𐬀 𐬐𐬀𐬱𐬗𐬌𐬙 𐬗𐬌𐬧𐬙𐬀 𐬛𐬌𐬛𐬀𐬌𐬙𐬌, 𐬵𐬀𐬨-𐬎𐬎𐬀𐬊𐬗𐬀 𐬀𐬯𐬙𐬌, 𐬬𐬁 "𐬥𐬀 𐬛𐬁𐬙𐬀" 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬬𐬀𐬭 𐬨𐬀𐬰𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬌𐬙𐬌, 𐬀𐬯𐬀𐬥𐬙𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬥𐬀: 𐬀𐬞𐬀 𐬛𐬎𐬎𐬀 𐬗𐬌𐬚𐬭𐬀 𐬟𐬭𐬀 𐬀𐬎𐬎𐬀𐬌𐬌𐬀, 𐬵𐬀𐬨𐬀𐬛𐬀 𐬞𐬀𐬌𐬙𐬌 𐬛𐬀𐬜𐬀, 𐬬𐬁 𐬀𐬞𐬀 𐬀𐬉𐬙𐬀𐬙-𐬬𐬁-𐬀𐬥𐬌𐬌𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬎𐬎𐬆𐬭𐬆𐬰𐬀𐬌𐬙𐬌. 𐬫𐬀𐬛𐬀 𐬔𐬀𐬚𐬀 𐬀𐬵𐬌 𐬀𐬉𐬎𐬎𐬀 𐬟𐬭𐬀𐬯𐬥𐬀 𐬵𐬀𐬨𐬀 𐬞𐬀𐬯𐬗𐬀-𐬭𐬋𐬗𐬀 𐬵𐬀𐬨-𐬨𐬆𐬣𐬛𐬀𐬎𐬎𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬌𐬙𐬌 𐬎𐬎𐬀𐬥𐬙𐬌, 𐬀𐬉𐬯𐬀 𐬯𐬞𐬆𐬧𐬙𐬀 𐬀𐬯𐬙𐬌. 𐬀𐬭𐬆𐬚𐬀 𐬥𐬀 𐬀𐬭𐬀𐬱𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬯𐬙𐬀. 𐬀𐬭𐬆𐬚𐬀 𐬵𐬎𐬎𐬀 𐬰𐬆𐬨𐬀𐬥𐬀 𐬀𐬵𐬌 𐬵𐬎𐬎𐬀 𐬵𐬀𐬨-𐬱𐬀𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬀.
