@@ -1,33 +1,33 @@
 ---
-title: "Ciϑra-paēsa-vərəzyā̊ Alzheimer uta Manō-framarštīm"
-seoTitle: "Ciϑra-paēsa Alzheimer uta Manō-framaršti"
-description: "Paēsa-vərəzya martiyānām Alzheimer yā vā manō-framarštīm dārayəṇti: hananām sahyā̊, masita paēsa-kalamā, tərəsa-paēsa urvi-karanā, uta āsūtiyā paiti-štātayā."
+title: "Raiθβanąm Varədaŋhō Ahuuāi yā Alzheimer mazāi yā Dementia"
+seoTitle: "Varədaŋhō Ahuuāi yā Alzheimer mazāi yā Dementia"
+description: "Varədaŋhō maṣ̌iiānąm yōi Alzheimer ahmāt vā dementia ahmāt: varədaŋhō pərəθuuaŋhō, gərəzā̊ daŋgrauuaŋhō, varədaŋhō yā hām.jasaṇti zī spara, utā varədaŋhō yā frā.θβarəšaiṇti, haca hām.rāθβanąm utā hām.stāiti vīspaŋhąm aŋhuuąm."
 section: activities
 order: 25
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  Ciϑra-paēsiya hvāsō uta vīvaδa asti: nōit aŋhat agha paiti-uxšiš, uta
-  yāva-kācit aŋhaya paiti-štāite bavaiti. Martiyānām yōi Alzheimer vā
-  manō-framarštīm dārayəṇti, hananām fradaϑa masitāiš a-paŋtāiš karšyāiš vaś́ya,
-  uta pəreθu paēsa-kalamā daδa. Pašanāt aēṣ̌ām hišta, paēsa spasyā nōit
-  frazusta-kərətim, uta maš́yəm sāra-bərətim dāraya kaδa paiti-štāite.
-  Tərəsa-paēsa urvi-karana uta nibixta sahyā̊ bādu vaēkā hanti.
+  Varədaŋhō sauuahīmca bāzuuā̊sca: nōit asti ašauuanə daēnā, utā āat̰ yāuuat̰
+  kāma hām.stāiti. Maṣ̌iiānąm yōi Alzheimer ahmāt vā dementia ahmāt, varəzā̊
+  varədaŋhō pərəθuuaŋhō yā daŋgrauuaŋhō utā nōit ham.pərəθβa, utā dāidī
+  gərəzā̊ daŋgrauuaŋhō vā ciθrā̊ daŋgrauuaŋhō. Hadā hām.niš.hidā, staomā
+  varəna nēit ašō.kərəta, utā dāidī maṣ̌īm hām.stāiti yaθa kāma. Varədaŋhō yā
+  hām.jasaṇti zī spara utā varədaŋhō yā frā.θβarəšaiṇti, ubaiiā̊ vaēδaiieṇti.
 keyPoints:
-  - "Hananām fradaϑa vaś́ya, yaϑa daŋheuš ciϑrā, caxra-ciϑrā, xšnūta vastrā, uta masita a-fraspašta karšyā, nōit a-frazaxtā frakerenavā."
-  - "Masita paēsa-kalamā uta pəreθu drafšā vərəzya. Paitāna paiti-drānjaya uta kəsu paēsanām hąm-dāitīm dāraya."
-  - "Ciϑra-paēsiya paiti aēna-paθa vərəzyāte yaϑa paēsa tərəsāite uta ciϑrahē paiti-vicā, yaδa a-hastō-drafša vasnā būzyāite."
-  - "Paiti paēsa uta ciϑrəm mravaya, nōit yaϑa maš́yō karšyā-antare ašta vā nōit."
-  - "Āsūtiyā paiti-štātiš hu-keretā asti. Kəsu zrvan paēsa-vərəzya hakat pərena vərəzya bavaiti."
+  - "Varəzā̊ varədaŋhō pərəθuuaŋhō yaθa vərəzāna, maṇδala, daēnąm zī zanaṇtąm utā pərəθuuaŋhō sauuahīm, nōit ciθrā̊ apərənāiiu."
+  - "Vərəzā̊ gərəzā̊ daŋgrauuaŋhō, ciθrā̊ daŋgrauuaŋhō vā gərəzā̊ yā pərəθuuaŋhō. Darəzā̊ kahrpəm stāuuaiiā̊, utā varəna pauruua nōit dāidī."
+  - "Varədaŋhō spara.paiti vərəziieiti: varənəm hām.jasa, aθa aŋhąm kahrpəm. Nōit aiβi.varəta zasta daŋgra."
+  - "Vaoča varəna utā ciθrəm paiti, nōit yaθa maṣ̌iiō anərəθβā̊ aiβi.raēθβaiiat̰ vā nōit."
+  - "Hām.stāiti pasca frašō.kərəta sauuahī. Cuuat̰ haṇcamanəm hadā varədaŋhō, hām.kərətīm pouruua asti."
 faq:
-  - q: "Tā paēsa-vərəzya hu-dāitā asti martiyānām yōi Alzheimer dārayəṇti?"
-    a: "Aēva hvāsa uta rāzama vərəzya asti yā manō rāmayeiti, uta nōit maršnəm ca nōit arš-paiti-vacəm apereyāiti. Nōit aēša baēšaza asti, uta ahmya naēciš mraoti yaδa aēša vīvānəm maŋhayeiti. Imąm yaϑa hu-zaota hąm-vərəzyām dāraya."
-  - q: "Kat paēsa-sahyā̊ vahištā vərəzyente hananām yōi manō-framarštīm dārayəṇti?"
-    a: "Sahyā̊ masitāiš vīspō-bāmu-vīciϑrāiš uta xšnūtāiš dātu-vaēnāiš vahištā vərəzyente: urvarā, vaodra, pairi-daēza, vāya, navā, yā vā xšnūta vasta. A-pəreθu fraspašta karšyā paiti-tarasva, uta fradaϑa yā a-frazaxtā vaēnante paiti-tarasva. Nibixta hananām sahyā̊ uta tərəsa-paēsa urvi-karana dōiθra hu-vaēkā hanti."
-  - q: "Māta mē a-rāmā bavaiti yaδa an-tare karšyānām paēsayate. Čiš azəm karanyāne?"
-    a: "Ahmāi mravaya yaδa karšyā nōit pərəna hanti. Sahyām masita-keretīm vaś́ya, yā vā ahmāi framrava vīspəm sahyām aēva paēsayā paēsayāte. Paēsa yā aēša vaś́yāte spasyā, uta paiti-šta yaδa a-rāmā bavaiti."
-  - q: "Tā ciϑra-paēsiya paiti tablet-paθa vərəzyāte?"
-    a: "Bā. Golden Moments dārayeiti paēsa-urvi-karanəm yaδa paēsa tərəsasi uta pasca ciϑrahē karanam tərəsasi. Nōit masita zasta-drānjayā apereyāiti, uta hvāsa asti paiti-frasāite uta paiti-štāite."
+  - q: "Varədaŋhō vohu maṣ̌iiānąm yā Alzheimer?"
+    a: "Hām.kərətīm sauuahī utā xᵛāθrəm asti, yaθa pouruš maṣ̌iiā̊ xšnauuaiieṇti, utā nōit aiβi.varəta mazdāθəm vā ašauuanə daēnąm. Nōit asti baēšazəm, utā nōit aētahmi vaocāma yaθa yāhīm stāuuaiieiti. Vərəzā̊ āat̰ yaθa hām.kərətīm xᵛāθrəm hadā."
+  - q: "Katārā̊ varədaŋhō.kahrpā̊ vohu maṣ̌iiānąm pərəθuuaŋhō yā dementia?"
+    a: "Kahrpā̊ yā daŋgrauuaŋhō utā spašta, haca daēnąm zī zanaṇtąm, vohu vərəziieṇti: vārəŋta, hauruua, vərəzāna, mərəγō, nāuuā̊, vā daēnąm yaθa maṣ̌iiō xšnauuaiti. Mā varəzā̊ kahrpā̊ yā kəhrpa utā ham.pərəθβa, utā mā varəzā̊ kahrpā̊ yā apərənāiiu vaēnaṇti. Varədaŋhō.kahrpā̊ yā frā.θβarəšaiṇti utā varədaŋhō yā hām.jasaṇti zī spara, ubaiiā̊ vohu."
+  - q: "Mā hā aŋhaiiā̊ xšmaθrā̊, yaθa ana raēθβanąm varədaiti. Kaṭ āat̰ vərəzāni?"
+    a: "Vaocā hē yaθa raēθβā̊ nōit aiβi.varəta. Varəzā̊ kahrpəm daŋgram, vā vaocā yaθa vīspąm kahrpəm aēuuā varənā varədaiti. Staomā varəna yā hā varəzaiti, utā hām.stāidī yaθa hā aŋhaiiā̊ xšmaθrā̊."
+  - q: "Varədaŋhō spara.paiti vərəziieiti?"
+    a: "Āθ. Golden Moments asti varədaŋhō.kərətīš yaθra varənəm hām.jasa utā aθa aŋhąm kahrpəm hām.jasa. Nōit aiβi.varəta zasta daŋgra, utā sauuahī frašō.kərətīš utā hām.stāiti."
 sources:
   - title: "Music / Art Therapy, Alzheimer's & Dementia"
     publisher: "Alzheimer's Association"
@@ -46,51 +46,51 @@ related: [activities/arts-and-crafts, activities/art-projects, activities/printa
 health: false
 ---
 
-Ciϑra-paēsiya aēva aŋhat hvo-kereta vərəzyanām yā ahmāi daδāite yō Alzheimer vā anya manō-framarštīm dārayeiti. Nōit kərənavanəm, nōit maršnəm, uta nōit arš-paiti-vacəm apereyāiti. Zastā vərəzyente, paēsā raocayeiti, uta ciϑrəm asti paiti yim vāca fravaxšyāte. Aēša sūraiti framraoti yaϑa sahyā̊ vaś́yāte, čiš paiti-dāϑra daδāite, uta yaϑa hakat paēsayāte a-frazaxtō-daēna a-pərəsa-paiti-vaēkā.
+Varədaŋhō aēuua sauuahīm hām.kərətīm asti, yaθa maṣ̌īm yōi Alzheimer ahmāt vā aṇiiō dementia ahmāt vərəziieiti. Nōit aiβi.varəta paθā, nōit mazdāθəm, nōit ašauuanə daēnąm. Zastā̊ jasaṇti, varənā̊ vaēnaṇti, utā ciθrəm asti yaθra vaocāma. Aēm mərəγō vaocaiti yaθa kahrpā̊ varəzāma, kaṭ dāidīma, utā yaθa hadā varədaŋhō vərəzāma, aβa apərənāiiu vā aβa parəsa.
 
-## Čiš rāzarē ciϑra-paēsiya pourunām yōi manō-framarštīm dārayəṇti saite
+## Kaṭ varədaŋhō vohu pouruš maṣ̌iiānąm yā dementia
 
-Ciϑra-paēsiya zastanām vərəzyām daδāiti uta cašmanām paθəm yim spasyāiti. Aēša vərəzyāte paiti mez-paθa vā paiti gātu paiti sraoci-dvara hištanam, uta hvāsa asti ahmya frapaiti-dare uta ava-ni-daδāite. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/art-music) fravaoca hu-kərətim yaϑa paθəm ahmāi daδanai yō hąm-dāitīm frasāite uta nūrəm rāmayeiti, uta nōit hu-hunara frazaxtīm apereyāiti.
+Varədaŋhō zastā̊ dāiti kərətīm, utā cašmanā̊ dāiti daēnąm yaθa pasca.jasaṇti. Vərəziieiti niš.hiδaṇtəm paiti mazəm vā niš.hiδaṇtəm paiti āsnəm, utā sauuahī frā.uzbāzaiieiti utā hām.stāiti. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/art-music) vaocaiti yaθa ciθra.kərətīš maṣ̌īm dāiti vaocā̊ aŋhuuā̊ utā xšnauuaiti imat̰ yāt̰ astī, utā vaocaiti yaθa nōit aiβi.varəta ciθra.hunara.
 
-[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) framraoti vərəzyanām vaēkīm yā ahmāi hąm-hištate yim maš́yō dārayeiti vərəzyanai, uta aēṣ̌ąm pašnanam yaδa zāvar vī-jasāite. Ciϑra-paēsiya hvāsō paiti-parštāite: masita ciϑrəm, pəreθu paēsa-kalamā, kəmba paēsā, yā vā tərəsa-paēsa aēna-paθa.
+[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) upa.daēza yaθa varəzāma hām.kərətīm yā maṣ̌iiō vərəziieiti, utā yaθa aiβi.varəzāma yaθa hunarā̊ vīciieṇti. Varədaŋhō sauuahī aiβi.varəzaiieiti: kahrpəm daŋgram, gərəzā̊ daŋgrauuaŋhō, varənā̊ pauruua, vā spara yā hām.jasaṇti varənəm.
 
-## Hananām fradaϑa vaś́ya
+## Varəzā̊ varədaŋhō pərəθuuaŋhō
 
-Hananō maš́yāka apaya nōit frazaxtō-ciϑra vaś́yənti. Spasya ahmya:
+Pərəθuuā̊ maṣ̌iiā̊ baē varəšąm nōit xšnauuaiieṇti ciθrā̊ apərənāiiu. Varəzā̊:
 
-- **Daŋheuš ciϑrā:** pairi-daēza masitāiš urvarāiš, vairiš navayā, vāyō paiti hvaraocā.
-- **Xšnūta vastrā:** caē-patra, dva-caxra, vaodra, xaoδa.
-- **Masita, a-fraspašta karšyā:** caxra-ciϑrā uta darəga-rādāiš karšyā kəmba masitāiš vī-dātāiš.
-- **Hu-keretō-ciϑrā vā daŋhu-pāitīš** yōi maš́yō vaēdāite paiti xšnūta gātu vā fra-paēsaye.
+- **Vərəzāna:** vərəzānəm haca vārəntā̊ daŋgrauuaŋhō, zraiiaŋhəm haca nāuuā, mərəγō paiti uruua.
+- **Daēnąm zī zanaṇtąm:** kaṇtā, caχrəm, hauruua, pūθra.
+- **Pərəθuuaŋhō sauuahīm utā daŋgrauuaŋhō:** maṇδala utā aŋhąm pərəθuuaŋhō daŋgrauuaŋhō haca aŋhā̊ daŋgrauuaŋhō pauruua.
+- **Ciθrā̊ vā vərəzāna.ciθrā̊** yā maṣ̌iiō zanaiti haca daēnąm xšnūtəm vā ciθra.kərətārəm.
 
-Sahyā̊ kəsu fraspašta vīciϑrāiš paiti-tarasva, yōi a-rāma-kərəti hanti pərənanai. Nibixta hananām sahyā̊ hu-vaēkā hanti, uta ahmākəm [free printable dementia activities](/activities/printable/) masita-nibixta sahyā̊ dārayeiti.
+Mā varəzā̊ kahrpā̊ yā kəhrpa utā ham.pərəθβa, yā aŋhaiiā̊ xšmaθrā̊ varədaŋhąm. Varədaŋhō.kahrpā̊ pərəθuuaŋhō yā frā.θβarəšaiṇti vohu, utā amā̊ [free printable dementia activities](/activities/printable/) daēnaṇti kahrpā̊ daŋgrauuaŋhō.
 
-## Čiš paiti-dāϑra ni-daδāite
+## Kaṭ dāidīma
 
-- **Pəreθu, hu-dāraya vərəzyastā.** Masita paēsa-kalamā, pəreθu drafšā, vā paēsa-sūra pəreθu zasta-drānjayā hvāsō hanti an-tare tanu kalamāiš.
-- **Kəsu paēsanām hąm-dāitiš.** ϑrayō vā caϑwārō paēsā a-dāiti hanti. Pōuru vaēkā a-rāmā bavaiti.
-- **Amavand paitāna vā kart.** Tanu paitāna darəzaite uta sraoseiti. Karana bandaya vā paitāna-draŋjayā vərəzya.
-- **A-fraspašta mez.** Taršnəm apanaya uta aēva sahyām zrvane ni-daδa.
-- **Čiš ahmya ni-jasaite vā hąm-raocayeiti,** yaϑa vastra vā spōŋga, a-darəga paēsayā.
+- **Vərəza daŋgra utā sauuahī darəzaiieiti.** Gərəzā̊ daŋgrauuaŋhō, ciθrā̊ daŋgrauuaŋhō vā gərəzā̊ yā pərəθuuaŋhō sauuahīm darəzaiieṇti aβi kəhrpa darəšta.
+- **Varəna pauruua.** θrāiiō vā caθβārō varənā̊ sauuahī. Pouruua varənā̊ āat̰ maṣ̌īm ham.pərəθβaiieṇti.
+- **Kahrpəm stauuua vā daŋgram.** Kahrpəm kəhrpəm θβarəjaiieiti utā srāuuiieiti. Kārəna nābā̊ dārəza vā vərəzā̊ darəštəm.
+- **Mazəm spaštəm.** Ham.pərəθβanąm uzbāza, utā dāidī aēuuəm kahrpəm aēuua.
+- **Daēnąm yaθa frā.mərəza vā ham.mərəza,** yaθa vastrəm vā spanjam, aθa mrūtō vaēδaiieiti.
 
-## Ciϑra-paēsiya paiti tablet
+## Varədaŋhō paiti spara
 
-Aēša [coloring game](/games/coloring/) paiti Golden Moments vərəzyate yaδa paēsa tərəsasi uta pasca ciϑrahē karanam tərəsasi. Nōit masita zasta-drānjayā apereyāiti, ahmāi rāzarē saite martiyānām yōi zasta a-darəza bavaiti. Pašanāt aēṣ̌ahē hišta yaδa aēna-paθəm hąm-vaēnāite, uta ahmāi daδa paēsa vaś́yāte. Fravaocanām apa-dāraya yaδa ciϑrəm aēva dōiθra aŋhate.
+[Coloring game](/games/coloring/) paiti Golden Moments vərəziieiti: varənəm hām.jasa, aθa aŋhąm kahrpəm hām.jasa. Nōit aiβi.varəta zasta daŋgra, yaθa maṣ̌iiānąm yōi zastō daŋgra nōit asti, vohu vaēδaiieiti. Hadā hām.niš.hidā maṣ̌īm paiti, yaθa spara hadā vaēna, utā dāidī hē varənā̊ varəzaiti. Abarəzā̊ daēnąm yaθa vaocā̊ srāuuiieṇti, yaθa ciθrəm stāiti.
 
-## Yaϑa hakat paēsayāte
+## Yaθa hadā varədaŋhō vərəzāma
 
-1. **Hakat paoiryəm karšyām frasāite.** Kalaməm ahmāi hąm-dāraya, yā vā tava zastəm paiti aēṣ̌ahē zasta daδa kəsu karšyāiš, pasca apa-sraoca.
-2. **Paiti paēsa uta gātū framrava.** "Aēša srīra xšaošno-paēsa asti. Kū tū āpəm ahmya paēsayā vaēdā?" aēša hąm-vaxšyām daδāiti a-pərəsayā.
-3. **Vaēkīm spasyā, nōit arš-kərətim.** "Tū garmō-paēsā vaēš́i" srīrō saite an-tare "Tū an-tare karšyāiš ašta."
-4. **Ahmāi fraxštīm daδa.** Yezi aēša vīspəm sahyām a-karšya paēsayāte vaś́yeiti, ahmāi daδa.
-5. **Paiti-šta yaδa aēša paiti-šteiti.** Kalamā ava-ni-daδa, uta caē-patrəm vā yātu-paθəm framrava.
+1. **Frašō.kərətīm paoirīm hadā.** Darəzā̊ gərəzəm hadā hē, vā zastəm auua zastəm hē dāidī cuuat̰ frašō.kərətīm, aθa uzbāza.
+2. **Vaocā varəna utā daēnąm.** "Aēm vohu varənō zraiiaŋhō. Kuθra vaēnō āpəm yaθa aēm varənō?" vaocā̊ dāiti, nōit parəsa.
+3. **Staomā varəna, nōit ašō.kərəta.** "Tū varənā̊ xᵛāθrā̊ varəzō" vohu aβi "Tū anərəθβā̊ stāitō."
+4. **Dāidī hē frāya.** Yaθa hā kāma vīspąm kahrpəm varədaŋhąm, dāidī hē.
+5. **Hām.stāidī yaθa hā hām.stāiti.** Gərəzā̊ nī.dāidī, utā vaocā cašəm vā jasəm.
 
-## Pašnanam yaδa manō-framaršti vī-jasāite
+## Aiβi.varəzaiieiti yaθa dementia vīciieiti
 
-Paoirye gātu, maš́yāka pouru-vīciϑra sahyā̊ rāmayəṇti uta xᵛa paēsa uta karšyā vaś́yəṇti. Maidyāne gātu, masitā ciϑrā uta kəmba vaēkā a-spasyeiti. Paiti apəra gātvō, aēva masita-karša, narmō-paēsa paitāna, yā vā aēva kalaməm dāraya yaδa tū gāθām sravayeiti. Kəcit maš́yāka rāmayəṇti spasyanai pərena ciϑrəm taršnō an-tare kərənavanai.
+Paoirīm aŋhu, maṣ̌iiā̊ baē xšnauuaiieṇti kahrpā̊ daŋgrauuaŋhō utā varənā̊ utā kahrpā̊ varəzaiieṇti. Maδəmā aŋhu, kahrpā̊ daŋgrauuaŋhō utā varənā̊ pauruua upa.dāeza. Apərəm aŋhu, vərəzā̊ aēuuəm daŋgram aŋhąm, kahrpəm mrūtəm, vā darəzaiieiti gərəzəm yaθa tū gāθąm vaocā. Kaēci maṣ̌iiā̊ xšnauuaiieṇti vaēna ciθrəm kərətəm aβi kərətīm.
 
-Pərəna paiti hu-kərəta vərəzyāiš paiti vīspe gātvō, spasya [arts and crafts for adults with dementia](/activities/arts-and-crafts/) uta [art projects for people with dementia](/activities/art-projects/).
+Vahištəm vohu.kərətīm paiti aŋhu, vaēna [arts and crafts for adults with dementia](/activities/arts-and-crafts/) utā [art projects for people with dementia](/activities/art-projects/).
 
-## Kaδa paiti-štāite
+## Kaδa hām.stāiti
 
-Paiti-šta yezi maš́yō a-rāmo bavaiti, paitānəm apa-nasaite, vā xšvīdra vaēnāite. Paiti-štātiš pasca 2 dakika hu-srištiš asti yezi rāmīm vindən. Tū pasca paiti-jasāi, yā vā anya ciϑrəm vā anya vərəzyām spasya yaϑa [sensory play](/activities/sensory/).
+Hām.stāidī yaθa maṣ̌iiō aŋhaiiā̊ xšmaθrā̊, kahrpəm apā.pərəsa, vā vaēna yaθa tārəštō. Hām.stāiti pasca biia haṇcamanā̊ asti vohu, yaθa hā xšnauuat̰. Tū apərəm vərəziiehi, vā vərəzā̊ aṇiiəm kahrpəm vā aṇiiąm hām.kərətīm yaθa [sensory play](/activities/sensory/).

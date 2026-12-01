@@ -1,33 +1,33 @@
 ---
-title: "𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀"
-seoTitle: "𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀: 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀"
-description: "𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀: 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀 𐬬𐬀𐬗𐬀𐬵 𐬓𐬀𐬉𐬯𐬀, 𐬭𐬀𐬢𐬔𐬀 𐬞𐬀𐬌𐬙𐬌, 𐬗𐬌𐬚𐬭𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬐𐬀𐬭𐬙𐬀, 𐬗𐬌𐬚𐬭𐬀 bingo, 𐬎𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀."
+title: "Āzātā̊ karətaiiō frastarətā̊ yā mazdāi"
+seoTitle: "Āzātā̊ karətaiiō frastarətā̊: mazā̊ vācō"
+description: "Āzātā̊ karətaiiō frastarətā̊: mazā̊ vācō vīnāθāi, raŋgā̊ŋhāne, frašna paitiš uxδa, uta paitiš binga, uta upāiiā̊ frastarəṇti."
 section: activities
 order: 16
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Golden Moments 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬛𐬀𐬛𐬀𐬌𐬙𐬌: 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀 𐬬𐬀𐬗𐬀𐬵 𐬓𐬀𐬉𐬯𐬀,
-  𐬭𐬀𐬢𐬔𐬀 𐬞𐬀𐬌𐬙𐬌, 𐬗𐬌𐬚𐬭𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬐𐬀𐬭𐬙𐬀, 𐬎𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 bingo 𐬐𐬀𐬭𐬙𐬀.
-  𐬐𐬀𐬭𐬆𐬨𐬀 𐬞𐬀𐬌𐬙𐬌 𐬬𐬌𐬛𐬀𐬙𐬀, 𐬎𐬙𐬀 Print 𐬎𐬞𐬀𐬌𐬌𐬀. 𐬨𐬀𐬰𐬀𐬢𐬵, 𐬎𐬘𐬀𐬔, 𐬀𐬑𐬱𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎;
-  𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬛𐬀𐬭𐬆𐬙𐬎. 𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 𐬐𐬀𐬔𐬀𐬜𐬀 𐬗𐬌𐬚𐬭𐬀 𐬥𐬌𐬱𐬀𐬌𐬌𐬀,
-  𐬎𐬙𐬀 𐬞𐬎𐬥𐬀𐬭 𐬎𐬞𐬀𐬌𐬌𐬀 𐬬𐬀𐬭𐬆𐬛𐬀𐬌𐬙𐬌. 𐬵𐬀𐬛𐬀 𐬥𐬆𐬨𐬀𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌, 𐬫𐬀𐬚𐬀
-  𐬘𐬌𐬎𐬎𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬬𐬀 𐬛𐬌𐬥𐬀 𐬗𐬌𐬚𐬭𐬀, 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+  Golden Moments daδāiti āzātā̊ karətaiiō frastarətā̊: mazā̊ vācō vīnāθāi,
+  raŋgā̊ŋhāne, paitiš frašna uxδa, uta paitiš binga. Karətō pərəsā̊ŋhāi
+  vīciδāi, uta Print paitiš zbayā̊. Mazā̊, spə̄ṇtā̊ vācō, aṇtarə aēuua karətəm
+  paiti aēuua paitiš, uta stə̄rąm paitiš lamənāi, yaθa tā̊ paiti apərəsā̊ŋhāi.
+  Hāuuanā̊ karətaiiō frastarətā̊, yaθa paitiš jīuuanō, daδanō paitiš, vā
+  duuarā̊ paitiš, upa sāxšaiṇti.
 keyPoints:
-  - "𐬀𐬵𐬨𐬀𐬐𐬆𐬨 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬀𐬯𐬙𐬌: Word Search, Coloring, Conversation Cards, 𐬎𐬙𐬀 Picture Bingo. 𐬵𐬀𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬞𐬀𐬌𐬙𐬌 Print 𐬀𐬯𐬙𐬌."
-  - "𐬨𐬀𐬰𐬀𐬢𐬵, 𐬎𐬘𐬀𐬔, 𐬀𐬑𐬱𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬎𐬙𐬀 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬛𐬀𐬭𐬆𐬙𐬎."
-  - "𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 𐬐𐬀𐬔𐬀𐬜𐬀 𐬬𐬀 card stock 𐬛𐬀𐬭𐬆𐬙𐬎. 𐬞𐬎𐬥𐬀𐬭 𐬎𐬞𐬀𐬌𐬌𐬀 𐬬𐬀𐬭𐬆𐬛𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 dry-erase markers 𐬎𐬞𐬀𐬌𐬌𐬀."
-  - "𐬵𐬀𐬛𐬀 𐬥𐬆𐬨𐬀𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌, 𐬫𐬀𐬚𐬀 𐬘𐬌𐬎𐬎𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌, 𐬛𐬌𐬥𐬀 𐬗𐬌𐬚𐬭𐬀, 𐬬𐬀 𐬛𐬠𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀, 𐬯𐬀𐬭𐬀𐬮𐬀 𐬎𐬙𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌."
-  - "𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬵𐬎𐬎𐬀𐬥𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬀 𐬐𐬀𐬭𐬀. 𐬀𐬥𐬱𐬀 𐬬𐬀 𐬥𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬵𐬎𐬎𐬀𐬭𐬀 𐬀𐬯𐬙𐬌."
+  - "Ahmākə̄ŋ karətaiiō frastarətā̊ āzātā̊: Word Search, Coloring, Conversation Cards uta Picture Bingo. Harə karətō paitiš Print paitiš asti."
+  - "Mazā̊, spə̄ṇtā̊ vācō, xšāθrəm raocō, uta aēuua karətəm paiti aēuua paitiš frastarāi."
+  - "Stə̄rąm paitiš vā karətō paitiš hauuīštarəm darətəm, uta aṇtarə lamənāi yaθa paiti apərəsā̊ŋhāi dry-erase māṛkərāiš."
+  - "Hāuuanā̊ karətaiiō frastarətā̊, yaθa jīuuanō paitiš, daδanō paitiš, vā duuarā̊ paitiš, sə̄rəδiiā̊ uta upāiiā̊."
+  - "Paitiš frastarətō xšnāuθrəm, nōit karətəm drujəm. Aipi aṇtarə karətəm, aipi nōit, vahištəm."
 faq:
-  - q: "𐬀𐬫𐬀 𐬫𐬎𐬱𐬨𐬀𐬐𐬆𐬨 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬀𐬯𐬙𐬌?"
-    a: "𐬵𐬀𐬎. Word Search, Coloring, Conversation Cards, 𐬎𐬙𐬀 Picture Bingo 𐬞𐬀𐬌𐬙𐬌 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬀𐬯𐬙𐬌. 𐬐𐬀𐬭𐬆𐬨𐬀 𐬞𐬀𐬌𐬙𐬌 𐬬𐬌𐬛𐬀𐬙𐬀 𐬎𐬙𐬀 Print 𐬎𐬞𐬀𐬌𐬌𐬀."
-  - q: "𐬐𐬀𐬙𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀?"
-    a: "𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬯𐬀𐬭𐬀𐬮𐬀, 𐬎𐬘𐬀𐬔, 𐬎𐬙𐬀 𐬨𐬀𐬰𐬛𐬀 𐬀𐬯𐬙𐬌: 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀 𐬬𐬀𐬗𐬀𐬵 𐬓𐬀𐬉𐬯𐬀, 𐬭𐬀𐬢𐬔𐬀 𐬞𐬀𐬌𐬙𐬌, 𐬗𐬌𐬚𐬭𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬐𐬀𐬭𐬙𐬀, 𐬎𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 bingo 𐬵𐬀𐬨 𐬔𐬀𐬌𐬚𐬀. 𐬐𐬀𐬭𐬆𐬨𐬀 𐬫𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬀𐬵𐬎𐬎𐬀𐬙𐬌 𐬎𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬎𐬎𐬀𐬥𐬀 𐬀𐬯𐬙𐬌; 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬛𐬀𐬭𐬆𐬙𐬎."
-  - q: "𐬐𐬀𐬚𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬛𐬀𐬭𐬆𐬙𐬎 𐬎𐬙𐬀 𐬎𐬞𐬀𐬌𐬌𐬀 𐬯𐬀𐬭𐬀𐬮𐬀 𐬐𐬆𐬭𐬆𐬙𐬎?"
-    a: "𐬨𐬀𐬰𐬀𐬢𐬵, 𐬎𐬘𐬀𐬔 𐬀𐬑𐬱𐬀𐬭𐬀, 𐬯𐬌𐬫𐬀𐬵 𐬭𐬀𐬢𐬔𐬀 𐬯𐬞𐬀𐬉𐬙𐬀 𐬬𐬀 𐬐𐬭𐬌𐬨 𐬐𐬀𐬔𐬀𐬜𐬀 𐬎𐬞𐬀𐬌𐬌𐬀, 𐬎𐬙𐬀 𐬠𐬀𐬵𐬎 𐬯𐬚𐬀𐬥𐬀 𐬛𐬀𐬭𐬆𐬙𐬎. 𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 𐬐𐬀𐬔𐬀𐬜𐬀 𐬬𐬀 card stock 𐬎𐬞𐬀𐬌𐬌𐬀, matte 𐬐𐬀𐬔𐬀𐬜𐬀 𐬎𐬞𐬀𐬌𐬌𐬀, 𐬎𐬙𐬀 clipboard 𐬬𐬀 non-slip mat 𐬎𐬞𐬀𐬌𐬌𐬀. Laminate 𐬐𐬆𐬭𐬆𐬙𐬎 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌 𐬛𐬀𐬉𐬭𐬆𐬖𐬀𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌."
-  - q: "𐬀𐬫𐬀 𐬀𐬵𐬆𐬨 𐬐𐬀𐬭𐬆𐬨𐬀 𐬵𐬀𐬨 𐬥𐬆𐬨𐬀𐬥𐬀 𐬬𐬀 𐬛𐬌𐬥𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 𐬱𐬀𐬐𐬆𐬨?"
-    a: "𐬵𐬀𐬎. 𐬐𐬀𐬭𐬆𐬨𐬀 𐬎𐬞𐬀𐬯𐬙𐬀 𐬀𐬵𐬨𐬀𐬐𐬆𐬨 𐬞𐬀𐬌𐬙𐬌 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 𐬱𐬀𐬐𐬆𐬥𐬙𐬌. Picture Bingo 𐬵𐬀𐬨 𐬔𐬀𐬌𐬚𐬀 𐬀𐬯𐬙𐬌 𐬎𐬙𐬀 on-screen caller 𐬛𐬀𐬭𐬆𐬙𐬌, 𐬫𐬀 TV 𐬬𐬀 projector 𐬎𐬞𐬀 𐬛𐬀𐬭𐬱𐬀𐬌𐬌𐬀 𐬱𐬀𐬐𐬀𐬙𐬌."
+  - q: "Ahmākə̄ŋ karətaiiō frastarətā̊ āzātā̊ hąṇti?"
+    a: "Āat. Word Search, Coloring, Conversation Cards uta Picture Bingo paitiš ahmi aŋ́he āzātā̊ hąṇti paiti upayāitīm uta frastarəṇti. Karətō paitiš vīciδāi uta Print paitiš zbayā̊."
+  - q: "Katārā̊ karətaiiō frastarətā̊ mazdāi vahištā̊ hąṇti?"
+    a: "Vahištā̊ frastarətā̊ sə̄rəδiiā̊, spə̄ṇtā̊ uta maš́iiānąm: mazā̊ vācō vīnāθāi yaθa vācō aipi apąm uta nižbərətəm, raŋgā̊ŋhāne spə̄ṇtāiš rə̄zāiš, paitiš uxδa yā frašnąm frasā̊ŋhaiṇti, uta paitiš binga paiti haṇjamanəm. Karətəm paiti maš́iiā̊ kāməm uta nū zāuuarə vīciδāi, uta aēuua karətəm paiti aēuua paitiš darəδāi."
+  - q: "Kaθa frastarətā̊ sauuīštarā̊ paiti vaēnəṇti uta upayāitīm karənāuuaṇi?"
+    a: "Mazā̊, spə̄ṇtā̊ vācō, təmąm syaoθnąm aipi spaētəm vā krəpəm paitiš, uta pouru spaθəm zbayā̊. Stə̄rąm paitiš vā karətō paitiš frastarāi yaθa paitiš darətəm raocaiti, mat paitiš glārəm naēciš, uta clipbōrd vā nōit-slīp mat paitiš darətāi. Lamənāi paitiš darəγō.jītīm dāiti."
+  - q: "Ahmākə̄ŋ karətaiiō paiti nmānəm sərəδō vā daδanō haṇjamanəm frastarəṇtəm xšaiiā̊?"
+    a: "Āat. Karətō varəštārō xšnāuθrā̊ hąṇti ahmākə̄ŋ paitiš frastarəṇti paiti maš́iiā̊ uta haṇjamanā̊. Picture Bingo paiti haṇjamanā̊ kərətō asti uta aṇtarə on-screen kālərəm dāiti yəm TV vā prōjēktarə vaēnəṇtəm xšaiiā̊."
 sources:
   - title: "Activities at Home: Planning the Day for a Person Living with Middle- or Late-Stage Alzheimer's"
     publisher: "Alzheimer's Association"
@@ -52,109 +52,109 @@ related: [activities/ideas, activities/care-home-groups, activities/arts-and-cra
 health: false
 ---
 
-𐬵𐬀𐬐𐬀𐬙 𐬵𐬎𐬎𐬀𐬭𐬀𐬙𐬀𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬔𐬀𐬜𐬀 𐬎𐬙𐬀 𐬀𐬉𐬎𐬎𐬀 𐬮𐬀𐬑𐬌 𐬀𐬯𐬙𐬌. 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬥𐬀 𐬗𐬀𐬭𐬔𐬀, 𐬥𐬀 𐬔𐬎𐬜𐬀 𐬬𐬀𐬗𐬀𐬵, 𐬥𐬀 𐬛𐬀𐬭𐬱𐬀𐬥𐬀 𐬀𐬞𐬀𐬌𐬙𐬌; 𐬫𐬎𐬱𐬨𐬀𐬐𐬆𐬨 𐬵𐬀𐬨 𐬵𐬀𐬛𐬀 𐬎𐬞𐬀 𐬛𐬀𐬭𐬱𐬀𐬥𐬀 𐬱𐬀𐬐𐬀𐬙𐬀. 𐬌𐬨𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀, 𐬐𐬀𐬚𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬎𐬙𐬀 𐬗𐬌 𐬯𐬀𐬭𐬀𐬮𐬀 𐬵𐬀𐬛𐬀 𐬥𐬆𐬨𐬀𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌 𐬛𐬀𐬭𐬱𐬀𐬌𐬙𐬌.
+Caiδīm vahištəm karətəm asti paitiš kahrpəm uta pēnəm paiti daδanō mīza. Frastarətā̊ naēciš cārəṇti, naēciš passvōrδ, naēciš skrīnəm, uta sə̄rəδiiā̊ paiti pərəsaṇti vā haṇjamanəm barəṇti. Ayąm paitiš frasā̊ŋhaiti āzātā̊ karətaiiō frastarətā̊ ahmi aŋ́he, kaθa tā̊ frastarəṇti yaθa sauuīštā̊ vaēnəṇti uta darətəṇti, uta ciciθβā̊ sə̄rəδiiā̊ hāuuanā̊ frastarətā̊ yā̊ nmānəm uta karətō varəštārō upāiiā̊ vaēnəṇti.
 
-## 𐬐𐬀𐬙𐬀𐬭𐬀 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬫𐬎𐬱𐬨𐬀𐬐𐬆𐬨 𐬛𐬀𐬛𐬀𐬌𐬙𐬌?
+## Katārā̊ āzātā̊ karətaiiō frastarətā̊ dāθāi?
 
-𐬀𐬵𐬆𐬨 𐬗𐬀𐬚𐬡𐬀𐬭 𐬀𐬥𐬀𐬵𐬌𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬛𐬀𐬛𐬀𐬌𐬙𐬌. 𐬐𐬀𐬭𐬆𐬨𐬀 𐬞𐬀𐬌𐬙𐬌 𐬬𐬌𐬛𐬀𐬙𐬀 𐬎𐬙𐬀 **Print** 𐬎𐬞𐬀𐬌𐬌𐬀.
+Caturō āzātā̊ frastarətā̊ dāmahi. Aṇiia karətō paitiš vīciδāi uta **Print** paitiš zbayā̊ yaθa frastarətō vərəziiaŋhāi.
 
-| 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 | 𐬐𐬀𐬙 𐬀𐬯𐬙𐬌 | 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 |
+| Frastarətō | Cīm asti | Vahištəm paiti |
 | --- | --- | --- |
-| [Word Search](/games/word-search/) | 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀 𐬬𐬀𐬗𐬀𐬵 𐬓𐬀𐬉𐬯𐬀, 𐬬𐬀𐬗𐬀𐬵 𐬀𐬭𐬆𐬛 𐬎𐬙𐬀 𐬥𐬌𐬘𐬀 𐬎𐬞𐬀 | 𐬱𐬀𐬥𐬙𐬀 𐬯𐬀𐬨𐬀𐬫𐬀 𐬵𐬀𐬨 𐬮𐬀𐬑𐬌; 𐬫𐬀 𐬞𐬎𐬭𐬎𐬎𐬀 𐬞𐬀𐬰𐬆𐬮 𐬀𐬵𐬎𐬎𐬀𐬙 |
-| [Coloring](/games/coloring/) | 𐬭𐬀𐬢𐬔𐬀 𐬞𐬀𐬌𐬙𐬌 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 𐬬𐬀 𐬛𐬀𐬭𐬱𐬀𐬥𐬀 𐬎𐬞𐬀 𐬭𐬀𐬢𐬔𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 | 𐬱𐬀𐬥𐬙𐬀, 𐬭𐬀𐬢𐬔𐬀 𐬯𐬀𐬨𐬀𐬫𐬀; 𐬵𐬀𐬨 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 |
-| [Conversation Cards](/games/conversation-cards/) | 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬙𐬀 𐬵𐬀𐬨 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬀𐬵𐬎𐬎𐬀𐬥𐬀 | 𐬛𐬀𐬭𐬱𐬀𐬥𐬀, 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌, 𐬵𐬀𐬨 𐬔𐬀𐬌𐬚𐬀 |
-| [Picture Bingo](/games/picture-bingo/) | 𐬗𐬌𐬚𐬭𐬀 bingo 𐬐𐬀𐬭𐬙𐬀 𐬎𐬙𐬀 on-screen caller | 𐬥𐬆𐬨𐬀𐬥𐬀, 𐬛𐬌𐬥𐬀 𐬐𐬀𐬭𐬆𐬨𐬀, 𐬵𐬀𐬨 𐬔𐬀𐬌𐬚𐬀 |
+| [Word Search](/games/word-search/) | Mazā̊ vācō vīnāθāi yaθa vācō aipi apąm uta nižbərətəm gā̊ṇti | Šāntəm vaxš paiti pēnəm; maš́iiā̊ yō paiti puzl xšnāuθrəm asti |
+| [Coloring](/games/coloring/) | Raŋgā̊ŋhāne paitiš frastarəṇti, vā aipi skrīnəm raŋgəm karəṇti | Šāntəm, kərətaθrəm vaxš; aṇiia stānam upa sāxšaiiā |
+| [Conversation Cards](/games/conversation-cards/) | Paitiš uxδa paiti spə̄ṇtąm paitiš, frašna uxδa yaθa nōit frašna drujəm | Pərəsaṇti, zbayā̊, nmānō xratu, smarana haṇjamanā̊ |
+| [Picture Bingo](/games/picture-bingo/) | Bingo paitiš paiti paitiš, nōit aṇkā̊, uta on-screen kālərəm | Sərəδō nmānā̊, daδanō haṇjamanā̊, nmānō haṇjamanā̊ |
 
-### 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀 𐬬𐬀𐬗𐬀𐬵 𐬓𐬀𐬉𐬯𐬀
+### Mazā̊ vācō vīnāθāi
 
-[Word Search](/games/word-search/) 𐬨𐬀𐬰𐬀𐬢𐬵 𐬀𐬑𐬱𐬀𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀 𐬎𐬙𐬀 𐬬𐬀𐬗𐬀𐬵 𐬀𐬭𐬆𐬛 𐬎𐬙𐬀 𐬥𐬌𐬘𐬀 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬌. 𐬵𐬀𐬨 𐬐𐬀𐬭𐬆𐬙𐬎: 𐬀𐬉𐬎𐬎𐬀 𐬬𐬀𐬗𐬀𐬵 𐬞𐬀𐬙𐬀𐬌𐬙𐬌, 𐬀𐬥𐬌𐬌𐬀 𐬓𐬀𐬉𐬯𐬀𐬙𐬌. 𐬫𐬀𐬛𐬌 𐬓𐬀𐬉𐬯𐬀 𐬛𐬎𐬱𐬀𐬭𐬀 𐬀𐬯𐬙𐬌, 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬀𐬑𐬱𐬀𐬭𐬀 𐬵𐬀𐬨 𐬗𐬌𐬥𐬎𐬙𐬀, 𐬬𐬀 𐬬𐬀𐬗𐬀𐬵 𐬞𐬀𐬙𐬀𐬌𐬙𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬐𐬆𐬭𐬆𐬙𐬀.
+[Word Search](/games/word-search/) mazā̊ vācō upayāiti uta vācō aipi apąm uta nižbərətəm darəδāiti, nōit apākəδra, nōit apərətō. Haθra karətəm: aēuua vācəm paθaiti, aṇiiō vīnaiti. Yezi vīnəṇti dušxarəθrəm, paoirīm vācō akərəm haθra carānāuuā̊, vā vācō raθəm paθānāuuā̊ uta aipi harə vācəm hamvaθβanāuuā̊.
 
-### 𐬭𐬀𐬢𐬔𐬀 𐬞𐬀𐬌𐬙𐬌
+### Raŋgā̊ŋhāne paitiš
 
-[Coloring](/games/coloring/) 𐬞𐬀𐬌𐬙𐬌 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 𐬱𐬀𐬐𐬀𐬙𐬌, 𐬬𐬀 𐬛𐬀𐬭𐬱𐬀𐬥𐬀 𐬎𐬞𐬀 𐬭𐬀𐬢𐬔𐬀 𐬐𐬆𐬭𐬆𐬙𐬎. 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬵𐬀𐬨, 𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 markers 𐬎𐬙𐬀 𐬗𐬌 𐬭𐬀𐬢𐬔𐬀 𐬀𐬉𐬎𐬎𐬀 𐬯𐬀𐬨𐬀𐬫𐬀 𐬛𐬀𐬛𐬀𐬙𐬀. [𐬭𐬀𐬢𐬔𐬀 𐬎𐬙𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬞𐬀𐬌𐬙𐬌](/activities/arts-and-crafts/) 𐬬𐬌𐬛𐬀𐬙𐬀.
+[Coloring](/games/coloring/) paitiš frastarəṇti paiti māṛkərāiš vā raŋgā̊ŋhāne pēnāiš, vā aipi tablēt raŋgəṇti paiti raŋgəm uta paitiš aŋhəm. Paiti frastarətā̊ paitiš, stə̄rąm māṛkərā̊ uta ciciθβā̊ raŋgā̊ paiti aēuua vaxš dāθā̊. Vaēnāi ahmākə̄m [hastō.karətəm uta kərətaθrəm upāiiəm](/activities/arts-and-crafts/) yaθa raŋgəṇti maš́iiānəm uta šāntəm darətāi.
 
-### 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬐𐬀𐬭𐬙𐬀
+### Frašna paitiš
 
-[Conversation Cards](/games/conversation-cards/) 𐬗𐬌𐬚𐬭𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬀𐬵𐬎𐬎𐬀𐬥𐬀 𐬛𐬀𐬭𐬆𐬙𐬌. 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬀𐬥𐬱𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬛𐬀𐬭𐬱𐬀𐬥𐬀 𐬛𐬀𐬭𐬆𐬙𐬎. [𐬯𐬨𐬀𐬭𐬀𐬥𐬀 𐬐𐬀𐬭𐬆𐬨𐬀](/activities/reminiscence/) 𐬵𐬀𐬨 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+[Conversation Cards](/games/conversation-cards/) spə̄ṇtąm paitiš haθra vərəzīiəm uxδəm dāiti, yaθa «Mā̊ mraotū aipi...» vā «Cīm vaēnāi?». Tā̊ paiti vərəzīiə uxδa nibištā̊ hąṇti, nōit frašna drujəm. Aēuuąm gąm frastarāi, xšauuāi, uta ciciθβā̊ paiti bāg darəδāi paiti pərəsaṇti vā paiti zbayā̊. Tā̊ aipi [smarana](/activities/reminiscence/) haṇjamanā̊ vahištā̊ hąṇti.
 
-### 𐬗𐬌𐬚𐬭𐬀 bingo 𐬐𐬀𐬭𐬙𐬀
+### Paitiš binga paitiš
 
-[Picture Bingo](/games/picture-bingo/) 𐬗𐬌𐬚𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀, 𐬥𐬀 𐬀𐬢𐬐𐬀. 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬭𐬙𐬀 𐬵𐬀𐬭𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 𐬎𐬙𐬀 on-screen caller 𐬎𐬞𐬀 𐬛𐬀𐬭𐬱𐬀𐬌𐬌𐬀. 𐬫𐬀𐬎𐬎𐬀𐬙 𐬵𐬀𐬭𐬀 𐬐𐬀𐬭𐬙𐬀 𐬞𐬎𐬭𐬥𐬀 𐬫𐬀𐬎𐬎𐬀𐬙. [𐬵𐬀𐬨 𐬔𐬀𐬌𐬚𐬀 𐬐𐬀𐬭𐬆𐬨𐬀](/activities/care-home-groups/) 𐬬𐬌𐬛𐬀𐬙𐬀.
+[Picture Bingo](/games/picture-bingo/) paitiš paiti paitiš upayāiti, nōit aṇkā̊. Aēuuąm paitiš paiti harə karətārəm frastarāi uta on-screen kālərəm aipi lapṭāp, TV vā prōjēktarə zbayā̊. Daδāmahi yāuuaṭ vīspanąm paitiš pərəna, yaθa naēciš apərətō raēca. Vaēnāi [haṇjamanō karətaiiō paiti sərəδō nmānā̊](/activities/care-home-groups/) yaθa haṇjamanəm varəzāi.
 
-## 𐬐𐬀𐬚𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬯𐬀𐬭𐬀𐬮𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎?
+## Kaθa karətaiiō frastarəṇti yaθa sauuīštā̊ upayāitīm?
 
-𐬗𐬌 𐬞𐬀𐬭𐬎𐬎𐬀 𐬎𐬞𐬀𐬌𐬌𐬀 𐬨𐬀𐬰𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬌.
+Ciciθβā̊ vərəziiā̊ paiti frastarəṇti mazā̊ vərəziiəm dā̊ṇti.
 
-### 𐬛𐬀𐬭𐬆𐬙𐬎 𐬯𐬀𐬭𐬀𐬮𐬀 𐬐𐬆𐬭𐬆𐬙𐬎
+### Sauuīštəm vaēnəṇti karāi
 
-- **𐬨𐬀𐬰𐬀𐬢𐬵, 𐬎𐬘𐬀𐬔 𐬀𐬑𐬱𐬀𐬭𐬀.** 𐬨𐬀𐬰𐬀𐬙𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀.
-- **𐬎𐬘𐬀𐬔 𐬬𐬌𐬛𐬀𐬉𐬙𐬌.** 𐬯𐬌𐬫𐬀𐬵 𐬭𐬀𐬢𐬔𐬀 𐬯𐬞𐬀𐬉𐬙𐬀 𐬬𐬀 𐬐𐬭𐬌𐬨 𐬐𐬀𐬔𐬀𐬜𐬀 𐬎𐬞𐬀.
-- **matte 𐬐𐬀𐬔𐬀𐬜𐬀** 𐬭𐬀𐬎𐬗𐬀 𐬥𐬌𐬱𐬀𐬌𐬌𐬀.
-- **𐬗𐬀𐬱𐬨𐬀𐬥 𐬎𐬙𐬀 𐬭𐬀𐬎𐬗𐬀** 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+- **Mazā̊, spə̄ṇtā̊ vācō.** Mazō.frastarətō vərəziiəm zbayā̊ yō paitiš paiti raocaiti. Srīrā̊ vā skriptō vā fōntā̊ naēciš zbayā̊.
+- **Xšāθrəm raocō.** Təmąm syaoθnąm aipi spaētəm vā krəpəm paitiš. Gri paitiš vā raŋgō būmīm naēciš zbayā̊.
+- **Mat paitiš** glārəm apąm baraiti paiti xšaētā̊ raocā̊.
+- **Cašmanā̊ uta gaōšā̊ vaēnāi.** Alzheimer’s Association mraoiti yaθa vaēnəṇti uta sraōša dušxarəθrā̊ hamvaθβanəm dušxarəθrəm karəṇti, uta vaēnəṇti paiti darəγəm vaxš. Xšaētəm, hamō raocō aipi sāxšaiti.
 
-### 𐬛𐬀𐬭𐬆𐬙𐬎 𐬯𐬀𐬭𐬀𐬮𐬀 𐬐𐬆𐬭𐬆𐬙𐬎
+### Sauuīštəm darətəṇti karāi
 
-- **𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 𐬐𐬀𐬔𐬀𐬜𐬀 𐬬𐬀 card stock** 𐬎𐬞𐬀𐬌𐬌𐬀.
-- **clipboard** 𐬬𐬀 non-slip placemat 𐬎𐬞𐬀𐬌𐬌𐬀.
-- **𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 markers** 𐬛𐬀𐬭𐬆𐬙𐬎 𐬯𐬀𐬭𐬀𐬮𐬀 𐬀𐬯𐬙𐬌.
+- **Stə̄rąm paitiš vā karətō paitiš** darətəm raocaiti, sauuīštarəm uzbarəṇti, uta pouru upayāitīm dāraiti.
+- **Clipbōrd** vā nōit-slīp mat paitiš naēciš slīdaiti.
+- **Stə̄rąm māṛkərā̊ vā stə̄rā̊ pēnā̊** sauuīštarā̊ darətəṇti yāθa tanuiiā̊ pēnā̊.
 
-### 𐬞𐬎𐬥𐬀𐬭 𐬎𐬞𐬀𐬌𐬌𐬀 𐬱𐬀𐬐𐬀𐬙𐬌 𐬐𐬆𐬭𐬆𐬙𐬎
+### Paiti apərəsā̊ŋhāi karāi
 
-- **laminate 𐬐𐬆𐬭𐬆𐬙𐬎** 𐬬𐬀 𐬎𐬘𐬀𐬔 𐬞𐬀𐬌𐬙𐬌 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬎. dry-erase markers 𐬎𐬞𐬀𐬌𐬌𐬀.
-- **matte pouches** 𐬎𐬞𐬀𐬌𐬌𐬀 𐬫𐬀𐬛𐬌 𐬭𐬀𐬎𐬗𐬀 𐬀𐬯𐬙𐬌.
-- **𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌-𐬛𐬀𐬭𐬀** 𐬛𐬀𐬭𐬆𐬙𐬎.
+- **Paitiš lamənāi** vā spaētā̊ šīt prōtēktarā̊ aṇtarə darəδāi. Dry-erase māṛkərāiš aipi vācō vīnāθāi uta binga paitiš zbayā̊, pasca apərəzāi.
+- **Mat lamənāi pōucā̊ zbayā̊** yezi glārə dušxarəθrəm asti, uta **lamənātā̊ paitiš kārənā̊ gərəwnāi** yaθa sauuīštā̊ darətəṇti.
+- **Fōldarəm darəδāi** paiti kāmā̊ yaθa hamō paitiš harə haftəm naēciš frastarāi.
 
-### 𐬯𐬀𐬭𐬀𐬮𐬀 𐬛𐬀𐬭𐬆𐬙𐬎
+### Sə̄rəδiiəm darəδāi
 
-- **𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬭𐬆𐬨𐬀.**
-- **𐬠𐬀𐬵𐬎 𐬯𐬞𐬀𐬉𐬙𐬀 𐬯𐬚𐬀𐬥𐬀.**
-- **𐬛𐬀𐬭𐬱𐬀𐬌𐬙𐬀, 𐬥𐬀 𐬞𐬀𐬙𐬀𐬌𐬙𐬀.**
-- **𐬞𐬀𐬌𐬙𐬌 𐬀𐬥𐬱𐬀 𐬐𐬆𐬭𐬆𐬙𐬎** 𐬫𐬀𐬛𐬌 𐬞𐬎𐬭𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬛𐬎𐬱𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+- **Aēuua karətəm paiti aēuua paitiš.** Aēuuō vācō vīnāθāi vā aēuuō paitiš, nōit pouru karətaiiō haṇdaxtā̊.
+- **Pouru spaētəm spaθəm.** Pərəna paitiš stə̄rəm vaēna.
+- **Nōit frašna paθəṇti, yaθa xšaiiā̊.** Maš́iiāi dāθā̊ cīm karətəm.
+- **Paitiš kərəṇtāi.** Yezi pərəna paitiš pouru asti, aipi duua vā gufnāi yaθa aēuuō aŋhō vaēna.
 
-## 𐬀𐬥𐬌𐬌𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬫𐬀 𐬥𐬆𐬨𐬀𐬥𐬀 𐬎𐬞𐬀 𐬐𐬆𐬭𐬆𐬙𐬎 𐬱𐬀𐬐𐬀𐬙𐬌
+## Katārā̊ aṇiiā̊ upāiiā̊ frastarətā̊ nmānəm kərəṇtəm xšaiiā̊?
 
-𐬵𐬀𐬭𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬐𐬀𐬭𐬆𐬨𐬀 𐬥𐬀 𐬀𐬯𐬙𐬌. 𐬌𐬨𐬀 𐬯𐬀𐬭𐬀𐬮𐬀 𐬀𐬯𐬙𐬌.
+Nōit vīspō upāiiō frastarətō karətəm asti. Īmā̊ sə̄rəδiiā̊ hąṇti paiti vācō karətārəm uta frastarətārəm.
 
-### 𐬘𐬌𐬎𐬎𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌
+### Aēuua jīuuanō paitiš
 
-𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬨 𐬗𐬌𐬚𐬭𐬀, 𐬥𐬁𐬨𐬀, 𐬥𐬆𐬨𐬀𐬥𐬀, 𐬐𐬀𐬭𐬀, 𐬵𐬎𐬎𐬀𐬭𐬀 𐬑𐬀𐬭𐬆𐬚𐬭𐬀, 𐬔𐬀𐬚𐬀, 𐬎𐬙𐬀 𐬫𐬀 𐬱𐬀𐬥𐬙𐬌 𐬬𐬀 𐬛𐬎𐬱𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬌. Dementia Australia [memory book](https://www.dementia.org.au/living-dementia/staying-connected/visiting-someone-dementia) 𐬎𐬞𐬀𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌 𐬯𐬎𐬘𐬀𐬌𐬙𐬌.
+Aēuua paitiš «aipi mā̊» paiti paitiš, nāma yəm maš́iiā̊ kāmaiieiti, kuθra vaxšat, karətəm, nmānəm, kāmā̊ xratu, gāθā̊, uta cīm šāitīm vā stə̄rəm karaiti. Dementia Australia upāiiəm dāiti [smarana vərəziiəm](https://www.dementia.org.au/living-dementia/staying-connected/visiting-someone-dementia) paiti maš́iiā̊ jīuuanō, kāmā̊ uta spə̄ṇtā̊ maš́iiā̊, yaθa pərəsaṇtā̊ uta sərəδō varəštārō sāxšaiti uta hamvaθβanəm frasā̊ŋhaiti.
 
-𐬌𐬨𐬀 𐬵𐬀𐬨 𐬥𐬆𐬨𐬀𐬥𐬀 𐬎𐬙𐬀 𐬥𐬀𐬎𐬎𐬀 𐬥𐬆𐬨𐬀𐬥𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌. NIA [personal information sheet](https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital) 𐬎𐬞𐬀𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌 𐬯𐬎𐬘𐬀𐬌𐬙𐬌.
+Īm upa xšāθrəm asti paiti vastarānə̄m uta nauuā̊ sərəδō nmānā̊. NIA upāiiəm dāiti vastarānə̄m varəštārō [xšvaēpāitīm uxδō paitiš](https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital) dāθā̊, paiti maš́iiā̊ daδanō, kāməm nāma, kāmā̊ uta nōit kāmā̊, xšāθrā̊ stə̄rā̊, uta nōit-vācō cīm dāxštā̊.
 
-### 𐬛𐬌𐬥𐬀 𐬗𐬌𐬚𐬭𐬀
+### Daδanō paitiš
 
-𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬰𐬀, 𐬯𐬀𐬭𐬀𐬮𐬀 𐬛𐬌𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬵𐬀𐬨 𐬯𐬀𐬨𐬀𐬫𐬀, 𐬗𐬌 𐬬𐬀𐬗𐬀𐬵, 𐬎𐬙𐬀 𐬗𐬌 𐬗𐬌𐬚𐬭𐬀. Alzheimer's Association [daily care plan](https://www.alz.org/help-support/caregiving/daily-care/daily-care-plan) 𐬎𐬞𐬀𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌 𐬯𐬎𐬘𐬀𐬌𐬙𐬌. 𐬗𐬀𐬱𐬨𐬀𐬥 𐬯𐬀𐬨𐬀 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬎. [𐬛𐬌𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌](/activities/daily-routine/) 𐬬𐬌𐬛𐬀𐬙𐬀.
+Mazō, sə̄rəδō daδanō paitiš paiti vaxšāiš, ciciθβāiš vācāiš uta ciciθβāiš paitiš paiti harə aŋhəm: nāšta, carəθβō, piθβō, šāitīm, gāθā̊, xratu. Alzheimer’s Association [daδanō karətō upāiiō](https://www.alz.org/help-support/caregiving/daily-care/daily-care-plan) upāiiəm dāiti paiti maš́iiā̊ vahištā̊ vaxšā̊ daδanō karətəm, paiti hamō uštānəm uta xšapō, uta paiti karətəm uta šāitīm hamō. Aipi cašmanō raocō darəδāi, mazdāi aipi frīz, uta sə̄rəδiiəm darəδāi. Vaēnāi ahmākə̄m [daδanō upāiiəm](/activities/daily-routine/) pouru.
 
-### 𐬗𐬌𐬚𐬭𐬀 𐬥𐬁𐬨𐬀 𐬵𐬀𐬨 𐬛𐬠𐬀𐬭𐬀 𐬎𐬙𐬀 𐬛𐬀𐬭𐬀
+### Duuarā̊ uta druxδā̊ paitiš
 
-NIA 𐬭𐬀𐬢𐬔𐬀 𐬗𐬌𐬚𐬭𐬀 𐬬𐬀 𐬯𐬀𐬭𐬀𐬮𐬀 𐬗𐬌𐬚𐬭𐬀 𐬎𐬞𐬀 [𐬥𐬁𐬨𐬀 𐬐𐬆𐬭𐬆𐬙𐬎](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) 𐬯𐬎𐬘𐬀𐬌𐬙𐬌. 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, laminate 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬎𐬙𐬀 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬎.
+NIA upāiiəm dāiti xšaētā̊ raŋgō cīmā̊ vā sə̄rəδiiā̊ paitiš [nmānəm, xšapanəm uta daδanō nmānəm nibištəṇti](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips). Hamō uxδəm paiti druxδā̊ uta kapātā̊ asti: sōkā̊ paitiš aipi sōkō druxδō, kapā̊ aipi kapō kapātō. Frastarāi, lamənāi uta darəδāi.
 
-### 𐬀𐬥𐬱𐬀 𐬗𐬌𐬚𐬭𐬀 𐬔𐬀𐬌𐬚𐬀
+### Vīciδa gąm
 
-𐬛𐬎𐬎𐬀 𐬯𐬀𐬭𐬀𐬮𐬀 𐬔𐬀𐬌𐬚𐬀 𐬗𐬌𐬚𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬀𐬥𐬱𐬀 𐬐𐬆𐬭𐬆𐬙𐬎, 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬔𐬀𐬌𐬚𐬀 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬎. 𐬛𐬀𐬭𐬱𐬀𐬥𐬀 𐬎𐬞𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 [Sort Together](/games/sort-together/) 𐬀𐬯𐬙𐬌.
+Paitiš duua sə̄rəδiiā̊ gąmā̊ frastarāi, yaθa xratu uta pušpā̊ vā karətaiiō uta daδanō karətaiiō, aipi karətō paitiš. Xšauuāi uta haθra duua bastā̊ vīciδāi. Aipi skrīnəm hamō vərəziiəm asti [Sort Together](/games/sort-together/).
 
-### 𐬔𐬀𐬚𐬀 𐬬𐬀𐬗𐬀𐬵 𐬞𐬀𐬌𐬙𐬌
+### Gāθā̊ vācō paitiš
 
-𐬵𐬎𐬎𐬀𐬭𐬀 𐬔𐬀𐬚𐬀 𐬬𐬀𐬗𐬀𐬵 𐬨𐬀𐬰𐬀 𐬀𐬑𐬱𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎. 𐬵𐬀𐬨 𐬔𐬀𐬌𐬙𐬎 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+Ciciθβā̊ kāmā̊ gāθā̊ vācō paiti mazō mazā̊ vācō frastarāi paiti haθra.gāθāi. Maš́iiā̊ yōi nū pouru naēciš paθəṇti, aipi paitiš darətəm xšnāuθrəm vaēnəṇti.
 
-### 𐬥𐬆𐬨𐬀𐬥𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌
+### Nmānō paitiš paitiš
 
-𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬨 4 𐬎𐬙𐬀 6 𐬨𐬀𐬰𐬀 𐬗𐬌𐬚𐬭𐬀, 𐬵𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬥𐬌𐬘𐬀 𐬥𐬁𐬨𐬀. 𐬌𐬨𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬎𐬞𐬀 𐬀𐬵𐬎𐬎𐬀𐬙𐬌.
+Aēuua paitiš paiti caturō vā xšuuaš mazā̊ nmānō paitiš, harə aēuuō paoirīm nāma aδairi. Aipi mīza raocaiti yaθa vīspō baraiti uta hamvaθβaiti. Nāma sāxšaiṇti pərəsaṇtā̊ uta varəštārō, uta naēciš pərəsaiti «Kō īm asti?»
 
-### 𐬑𐬀𐬭𐬆𐬚𐬭𐬀 𐬐𐬀𐬭𐬙𐬀
+### Xratū paitiš
 
-𐬵𐬎𐬎𐬀𐬭𐬀 𐬥𐬆𐬨𐬀𐬥𐬀 𐬑𐬀𐬭𐬆𐬚𐬭𐬀 𐬨𐬀𐬰𐬀 𐬀𐬑𐬱𐬀𐬭𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬎. 𐬵𐬀𐬨 𐬞𐬀𐬗𐬀𐬌𐬙𐬎 𐬬𐬀 𐬵𐬀𐬨.𐬎𐬑𐬙𐬌 𐬐𐬆𐬭𐬆𐬙𐬎 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+Kāməm nmānō xratū paiti mazā̊ vācō frastarāi. Upayāi haθra xratu karətəm, vā aipi paouruiiā̊ xratu hamvaθβanəm.
 
-## 𐬐𐬀𐬚𐬀 𐬗𐬌𐬚𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬀𐬵𐬎𐬎𐬀𐬙𐬎 𐬫𐬀𐬚𐬀 𐬐𐬀𐬭𐬀 𐬥𐬀 𐬀𐬯𐬙𐬌?
+## Kaθa frastarətō paitiš dāθā̊ yaθa nōit karətəm drujəm vaēna?
 
-𐬌𐬨𐬀 𐬵𐬀𐬨 𐬐𐬀𐬭𐬆𐬨𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬀 𐬞𐬀𐬭𐬌𐬑𐬱𐬀.
+Paitiš dāθā̊ yaθa haθra.varəštəm, nōit frašna drujəm.
 
-- **𐬵𐬀𐬨 𐬥𐬌𐬱𐬀𐬌𐬙𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬨𐬀𐬌𐬙𐬀.** "𐬀𐬵𐬆𐬨 𐬌𐬨𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬐𐬆𐬭𐬆𐬨. 𐬀𐬫𐬀 𐬫𐬎𐬱𐬨𐬀𐬐𐬆𐬨 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬙𐬀?"
-- **𐬵𐬀𐬨 𐬐𐬀𐬭𐬆𐬙𐬎.**
-- **𐬀𐬭𐬀𐬱𐬙𐬀 𐬬𐬀 𐬀𐬥𐬀𐬭𐬀𐬱𐬙𐬀 𐬥𐬀 𐬛𐬀𐬭𐬆𐬙𐬎.** Alzheimer's Association [activities at home](https://www.alz.org/getmedia/5337a7c3-15c6-4b4d-a3a0-ca00a0839a6b/alzheimers-dementia-activities-at-home-ts.pdf) 𐬐𐬀𐬭𐬆𐬨𐬀 𐬎𐬙𐬀 𐬵𐬎𐬎𐬀𐬭𐬀𐬙𐬌 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬎 𐬯𐬎𐬘𐬀𐬌𐬙𐬌.
-- **𐬞𐬀𐬌𐬙𐬌 𐬎𐬞𐬀 𐬛𐬀𐬭𐬆𐬙𐬎.**
-- **𐬫𐬀𐬎𐬎𐬀𐬙 𐬫𐬎𐬱𐬨𐬀𐬐𐬆𐬨 𐬀𐬵𐬎𐬎𐬀𐬙𐬌, 𐬎𐬞𐬀𐬭𐬀𐬨𐬀𐬌𐬙𐬀.** 𐬀𐬥𐬱𐬀 𐬭𐬀𐬢𐬔𐬀 𐬞𐬀𐬌𐬙𐬌 𐬵𐬎𐬎𐬀𐬭𐬀 𐬀𐬯𐬙𐬌. 𐬞𐬀𐬌𐬙𐬌 𐬎𐬞𐬀𐬭𐬀𐬨𐬀𐬌𐬙𐬀 𐬎𐬙𐬀 𐬗𐬀𐬌 𐬞𐬌𐬙𐬎 𐬵𐬎𐬎𐬀𐬭𐬀 𐬀𐬯𐬙𐬌.
+- **Haδa nišāδa uta xᵛā karāi.** «Azəm īm vācō vīnāθāi karəmi. Mā̊ sāxšaiš ‘bāγəm’ vīnaiti?»
+- **Haθra karətəm.** Pərəca vā, aēuua vīnaiti uta aṇiiō caraiti.
+- **Nōit hīš ašəm vā drujəm mraotū.** Alzheimer’s Association [nmānəm karətaiiō upāiiō](https://www.alz.org/getmedia/5337a7c3-15c6-4b4d-a3a0-ca00a0839a6b/alzheimers-dementia-activities-at-home-ts.pdf) upāiiəm dāiti paiti karətō paθəm, nōit paiti apərəṇāiiūkəm, uta paiti xšnāuθrəm yāθa apərəṇāiiūkəm.
+- **Paitiš vīspe darəδāi.** Hamō upāiiō mraoiti skrapbōkā̊, paitiš vərəziiā̊ vā paouruiiā̊ mąθrā̊ paiti sauuīštā̊ aŋhā̊ darəδāi. Frastarətā̊ paitiš uta paitiš paitiš aipi aṇtarə mīzō haθra raocəṇti.
+- **Yaθa kāmaiieiti apərəzāi.** Arəδəm raŋgā̊ŋhāne paitiš vahištəm apərəm asti. Aipi paitiš apąm darətəm uta cāi pītəm.
 
-## 𐬀𐬥𐬌𐬌𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬓𐬀𐬉𐬯𐬀𐬙𐬎
+## Kuθra pouru vaēnāi
 
-[𐬵𐬀𐬭𐬀 𐬐𐬀𐬭𐬆𐬨𐬀 𐬎𐬙𐬀 𐬗𐬌𐬚𐬭𐬀 𐬞𐬀𐬌𐬙𐬌](/games/) 𐬬𐬌𐬛𐬀𐬙𐬀, 𐬬𐬀 [𐬵𐬀𐬭𐬀 𐬀𐬎𐬎𐬀𐬯𐬚𐬀 𐬵𐬀𐬨 𐬐𐬀𐬭𐬆𐬨𐬀](/activities/ideas/) 𐬬𐬌𐬛𐬀𐬙𐬀.
+Vīspā̊ ahmākə̄ŋ [karətaiiō uta frastarətā̊](/games/) vaēnāi, vā vaēnāi [karətaiiō paiti vīspąm stānəm](/activities/ideas/) pouru uxδāiš, haθra paitiš uta bərəz paitiš.
