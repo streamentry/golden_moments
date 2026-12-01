@@ -1,32 +1,33 @@
 ---
-title: "Kas Dagomtu Le Marah 20 Essero Kee Walalo Dabal"
-seoTitle: "20 Essero Kee Walalo Dabal Kas Dagomtu Le Marah"
-description: "Kas dagomtu le marah 20 essero kee walalo dabal, numuk iima meqe yab akke kal, daraja malii kee saqatah kalih dabal."
+title: "Dementia luk yayse marah tabna essero kee walal digir"
+seoTitle: "Dementia marah 20 essero kee walal digir"
+description: "Dementia luk yayse marah tabna essero kee walal digir, numma yaaxige, maxco, waktih caddo kee kaskasso mali."
 section: activities
 order: 29
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  20 essero meqe dabal akke duuda num usuk gaba-kallac yaabita wakti.
-  Usuk hebelto caagid kasit yaaba, atu yeey-hinna essertaa, num mayessera.
-  Gari walaloh dabalu, «Tanna hido Toh» kee «Maha doortaa?» innah, ta taamatah
-  gexsit le: usun hebelto numuk kas kee taariikh gacan, numuk iima meqe kal.
-  Dabalah gide dagoyisa, numuk gaba calo oggola, esseroh gide mayadidin.
+  Tabna essero sahluk, soolat le digir akko dudda, numma gacsa yaaxigeeh atu
+  esseroota tekkek. Usuk uwway abtam kassita, atu yeey maliiy essero esserta,
+  numma kaskassoowa mali. Gersi walal digiroh digir, "Tamaay akiiy?" hinnay
+  "Maca dooritta?" inna haytah, usun inki gide akkuk taama abaanam: raaya kee
+  taama caba esseran, xaqu mali. Digir muxxiik gacta hayis, numma taturtam
+  faxxa hayis, essero mango makkinna.
 keyPoints:
-  - "Num hebelto caagid hido baacalo yabtaamal kasit yaaboh oggola, usuk aamine num akku. Atu essero essertaa, usun yeey hido hinna iyyan."
-  - "Tohuk taturem, calaamat hido gaba giclo oggola. Num mayessera, esseroh gide maxasbina."
-  - "Numuk manok maaqo, hebelto taamâ qokol hido meqe baaxo innah tan caagid doora."
-  - "Kasih essero, «Tamaam doortaa hido tohmey...?» innah tanim, uma gaba malit."
-  - "Num fantaaxaw kalek dabal xisa. Namma hido sidooca tabsa gactam fayu le."
+  - "Numma uwway hinnay laa kassitam hayis, tokkel usuk yaaxige yakku. Atu esseroota esserta, usuk yeey maliiy yakka."
+  - "Taturtam, catto, hinnay gabo astá hayis. Maxco maysisinnay manga esserol gexxa makkinna."
+  - "Nummah mano yan ummatta dooris, axcih meqe maaqo, saro hinnay araca."
+  - "Raayah essero, axcih 'Maca dooritta hayta?' hinnay 'Maca kaxxa kicinta?', umam gacta gacsa mali."
+  - "Nummah cakku yibbixxigeh yakke waqdi digir xabbacowsis. Namma hinnay sidoc digir taama faxxa."
 faq:
-  - q: "20 essero kas dagomtu le marah meqee?"
-    a: "Meqem akke duuda, num usuk gaba-kallac yaabita wakti, num mayessera. Kaa esseroh dabal fan gactek, dacrissam numuk kas hebelto caagid maaxago celta, iimaan gactam faxximta. Dabalih caagid sissik kee kaxxa qokolit xisa."
-  - q: "Num 20 esserol mahak yaabitam duuda?"
-    a: "Koboxu meqem: maaqo, baacalo, taamâ qokol, ubuklu, daboh addah cindam, hido meqe baaxo. Kas ceytam, maray manô migaq kee rooxi daggoytam doora bayisa."
-  - q: "Num yeey hido hinna iyaam duudee kalek mahay?"
-    a: "Gaba giclo, amo cugguqo, hido kártah sawra waraaga cula. Qangara kaxxa yabak acayuk, usuk amo cugguqiyyah hido musleninnah gaba acayu duuda."
-  - q: "Kas dagomtu le kaxxa marah gari walaloh dabalu yanii?"
-    a: "Yeey. «Tanna hido Toh» namma caagidak miyya doortam essera. «Maha doortaa?» kasih yab faxa. Golden Moments walaloh kárta innah tan kártah dabal, manô taariikh kee yab gacissa."
+  - q: "Tabna essero dementia luk yayse marah meqe digirii?"
+    a: "Meqe akko dudda, numma gacsa yaaxigeeh numma kaskassoowa waqdi. Dacriseyna numma kassitam faxximta xiqta yaaxigeenik kaskasso akkuk yabbixen waqdi, kaskasso innah yasmiteeh dudda. Qawwalayla faxe kee qansaru hayis."
+  - q: "Tabna esserol numma maca kassitam dudda?"
+    a: "Sahli, yaaxigeen ummatta mango meqe: cado, laa, saro, guub qoborta, dariifah uwway, hinnay usuk meqeh yaaxige araca. Xaqqi adda caba, marih migaaqitte, kee numma qansaritak dudda ummatta doorinnay."
+  - q: "Numma yeey maliiy akko madudda yekke maca abtam faxximta?"
+    a: "Gabo, gabat fayya hinnay guba, hinnay taswiir kartih elle cabis. Atu gacsah yaaxigeenim yoh yableeh, usuk amo, nacsub hinnay qangara luk gacsa koh tacem dudda."
+  - q: "Dementia luk yayse marah gersi walal digiroh digir tan?"
+    a: "Yeey. 'Tamaay akiiy?' namma ummatak maca kaxxa kicintah esserta. 'Maca dooritta hayta?' raaya esserta. Faxe essero le karti digir, axcih Golden Moments walal kartitte, ayro manol taama cabah caba esseran."
 sources:
   - title: "Communicating With Someone Who Has Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -45,51 +46,51 @@ related: [activities/trivia, activities/reminiscence-questions, activities/finis
 health: false
 ---
 
-Mangoh tan buxah mari ittat dabal xisaanam faxa, toh walalo kinnimih caalatat, iimaan kinniimih caalatat hinna. 20 essero kee tama dabal innah tanim meqennal gexsit duuda, caagid sissik kinniimih sabbatah kee walalo hebelto fantaaxaw culaamih gideh. Meqe gurral gexsiyaanam: atu dacrisaa num usuk gaba-kallac yaabita, atu essertaa. Ta kaxxa waraaqat dabal meqennal elle xisan gurra kee kas dagomtu le marah meqe walaloh dabalu baxxaqissa.
+Mango buxah mara sittal digirtam faxa digir faxaanam, kaskasso hinnaak walal innah yasmite. Tabna essero kee tonnah kaadu yaaxige digirroh digir meqeh taama abaanam duddan, qawwalayla sahli kinni kee walal faxe aracal gexxi. Kaxxam gide waa, caalatih doori xoqoysis: numma gacsa yaaxige, atu esseroota esserta. A baaxoh, ta digirro sahluk inkih digirtanama kee dementia luk yayse marah meqe walal digiroh digir ayyenta yoh caddossa.
 
-## Macah caagid gannik qellisan?
+## Macah caalatih qawwalayla xoqoysinna?
 
-Kobox esserol, inki num essera, aka num aaganam faxximta. Toh kas dagomtu le numuk duude-waa caagid culsa, duude-waam numuk rooxi radissa. Usuk hebelto caagid doorak atu esseriyyah gactek, usuk aamine num akku wayta. Usuk gaba-kallac le, yeey hido hinna iyaam usuk doora, atu essertam yabaliiluk gaba cina.
+Caagidik kaskassol, inki num esseraah aki num yaaxigem faxximta. Ta dementia luk yayse numma radeeh dudda aracal geyta, rade nummah qansar leemi akko dudda. Usuk uwway doori yekkek atu yaaxigem faxxa waqdi, usuk yaaxige yakku. Gacsa usuk gabba haanam, yeey maliiy yakku waqdi usuk maqna, atu gabbat gitak rufto.
 
-[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) dacrisaa marah sissik qangaraat, inki essero inki wakti, kee sabri le awwalah yab xisaanamih qokol yacee. Ta meqe taama dabalih gexsoh kaxxam meqe.
+[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) dacriseyna muxxik, sahli maxcitte, inki waqdi inki essero, kee qansaru, sabri le aynanah yasmite. Ta caalat tabna esseroh digirral meqeh taama abta.
 
-## 20 essero meqe gurral elle dabalitan inna
+## Tabna essero sahluk inkih digirtaanama
 
-1. Numuk manok **koboxu hebelto tema doora**, daboh adda, coox, baacalo, hido badah gari innah tanim.
-2. **Usuk hebelto caagid yaaboh oggola** kaadu sissiknah yaabu, hido sawrah kárta uybullu atu aaganam faxxiimuu kal.
-3. **Inki wakti inki yeey-hinna essero essera.** «Toh yabaloona maaqoo?» «Kopoh daguk kaxxa?»
-4. **Hebelto gacsa oggola.** Amo cugguqo, amo waynam, hido muslenin inkih meqe.
-5. **Essero kaxxa qangarat acaya** kaadu walaloh fantaaxawa. Gacsak garaytek, ittat fantaaxawa.
-6. Num caagid gexsu wek **qokol acaya**: «Toh daboh addal tanim.»
-7. **Esseroh gide mamadin** kaadu daraja hebelto wakti mahasin.
+1. **Nummah manok mawqo dooris**, axcih maaqo buxa, birta, laahi hinnay bada.
+2. **Usuk uwway kassitam hayis** kee sissikuk yoh waris, hinnay atu mabbatay inkih taswiir karti uybulluy.
+3. **Inki waqdi inki yeey maliiy essero esseris.** "Akim atu akaltam uwwayii?" "Akim kabuk nabam?"
+4. **Faxe gacsa oggol.** Amo, amo gexis, hinnay taye mango oggolu le.
+5. **Gacsah yaaxige** kee rufo. Atu gitah yaaxigeh tekkek, sittal farci.
+6. **Numma qasirle yab yekkek catto tacee**: "Akim maaqo buxal tan uwway."
+7. **Esseroota maysisinnay maxco maysisinna.**
 
-Num caagid taamisaam duudee kalek, sissik gurral gexa: atu gari caagid migaq acaya, usuk meqe sawrat gaba cula.
+Numma qawwalayla katattam madudda yekke, sahlik gey: atu ummatta mango yableeh usuk gitah tanim elle cabisa.
 
-## Dooritah meqe caagid
+## Doortam meqe ummatta
 
-- Kaxxam kicnon maaqo, caxâ mixo, hido ubuklu
-- Buxah baacalo, caxâ baacalo, hido usun daanisak sugen baacalo
-- Taamâ qokol, martello, fariid, hido karbaabu innah tanim
-- Daboh addah cindam hido firaash
-- Meqennal yaaginen baaxo, parki hido magaala innah tanim
-- Qaxsa kicnon sara
+- Kaxxa kicinta cado, dariifa hinnay guub qoborta
+- Buxa laa, laa garbol hinnay usuk leeh yan buxa laak laa
+- Saro, axcih martello, reeko hinnay xaytil silsil
+- Dariifah uwway hinnay buxah saro
+- Usuk meqeh yaaxige araca, axcih birta araca hinnay magaala
+- Usuk kicinnuh saro le saro
 
-Maray manô migaq, numuk rooxi radisa caagid, kee qawwalaytu le hido kas ceyta hebelto caagidak xada.
+Marih migaaqitte, qansara geytuh dudda ummatta, kee qawwalih dudda hinnay sahlik xiqtah dudda ummatta doorinnay.
 
-## Gari walaloh dabalu
+## Gersi walal digiroh digir
 
-- **Tanna hido Toh.** Namma caagid uybulluk miyya doortam essera: shaahi hido bun, qaleela hido bada, qasa sara hido buluu sara. Duude-waa gacsa aytik mali.
-- **Maha doortaa.** Sissik, meqe essero essera: «Buxak daran maaqo takmeenim doortaa hido koboxal?»
-- **Kasit gacsa.** Kaxxam yaaginen qangara gaba kaluk xisa. Ku qokoluh meqe [finish-the-saying games](/activities/finish-the-saying/) dabal wagit.
-- **Baaxô migaq acaya.** Kicnon dabo, magaala hido meqe wagitto yabaloona essera, atu sawrat tublem innah.
-- **Kártah yab dabal.** Ni [conversation cards](/games/conversation-cards/) koboxul kártah yab yacee, xamullal xisan waraaqata.
+- **Tamaay akiiy.** Namma dooro taceeh maca kaxxa kicintah esseris: shaahi hinnay bunu, qale hinnay bada, qasa saro hinnay bula saro. Gitah gacsa mali.
+- **Maca dooritta hayta.** Sahluk, qansaru mali essero esseris: "Buxak taama akalto dooritta haytaay dariifah taama akalto?"
+- **Maxca xabbacowsis.** Yaaxige maxca, elle caboh gacsa faxe akku. [Maxca xabbacowsih digirro](/activities/finish-the-saying/) yable gide abe.
+- **Araca migaaqa.** Kaxxa kicinta qari, magaala hinnay elle yable aracah yoh cabtam esseris, atu kaa sittal kassitam hayis.
+- **Faxe essero le kartitte.** Ni [walal kartitte](/games/conversation-cards/) mawqol faxe essero taceen, maaqot maysaxxagak duddan.
 
-Kasaak yab kee manô taariikh faxxa hawaluk, [reminiscence questions](/activities/reminiscence-questions/) wagit. Meqe gurral kobox esserol fantaaxaw faxxek, doorit leeh daraja male [easy trivia for seniors with dementia](/activities/trivia/) wagit.
+Kassi kee manoh caagidil cagaysoonuh gersi fikirra faxxa tekkek, [kassi essero](/activities/reminiscence-questions/) yable. Kaskasso innah ruftoh digir faxxa tekkek, [dementia luk yayse marah sahli kaskasso](/activities/trivia/) yable, usun dooritte yasmiteenih maxco mali.
 
-## Numuk rooxi raddek mahay?
+## Numma nakri lem yekkek maca abtam faxximta?
 
-Sol, musle kaadu «Aka dabal fan gexna» ixxic. Rooxi radam dabal korsaamih calaamata, num kaxxam qasbaamih hinna. Ni gaba-kallac [how to play games with someone who has dementia](/caregiving/how-to-play-together/) dabalih gide korsaamih meqe gurra baxxaqisa.
+Soole, nacsubay, "Gersi digir digirno" innah waris. Nakri digir xoqoysisaanam yascasse, cuggaane akke waytaamay. [Dementia luk numma luk inkih digirtaanama](/caregiving/how-to-play-together/) ni gide abe qawwalayla digir gideh inkih xoqoysissam caddossa.
 
-## Dabalu dumaam kee duude-waam
+## Digirro maca abtam duddaah maca abtam madudda
 
-Walaloh dabalu fantaaxaw kee kobox le taama. Num ittat cuggaawu kee manô taariikh ittat acayu duuda. Ta dabalu kas dagomtu ma-urisa, ma-dagoyisa hido ma-waassa. Kaxxa faan meqennal xisa: meqe wakti ittat gexsa.
+Walal digiroh digir rufto leeh soolat le. Mari sittal angaarawtam kee taama caba cabtam cataah duddan. Usun dementia madaystaanam, mayxoqoysissaanam hinnay kalisaanam maduudan. Gacsa sahlik hayis: sittal qansaru waqdi.

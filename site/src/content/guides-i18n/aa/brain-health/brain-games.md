@@ -1,34 +1,33 @@
 ---
-title: "Kas Deebit Kas-kassow Waasisaa? Sumaq Yalluh Tanem"
-seoTitle: "Kas Deebit Kas-kassow Waasisaa? Sumaq"
-description: "Kas deebit kee kas-kassowul cilmi iyyaanam: kas walalalisu, kompiyiter baritto, ACTIVE qilsi kee FTC Lumosity xaagih baxxaqqa iyya baxxaqqe."
+title: "Kasaara ciyáy dementia kalisaanaa? Cayli yableemi"
+seoTitle: "Kasaara ciyáy dementia kalisaanaa? Cayla"
+description: "Kasaara ciyáy kee dementia ilaalak kusaaqi yableemi: kasaarah xiyaw, kompiiterih ciyáy, ACTIVE kusaaqi kee FTC Lumosity caagidi, qaddosaanam."
 section: brain-health
 order: 3
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kas-kassow waasisa deebi taniimih sumaq maayanna. Kompiyiter kas baritto
-  mangoh yimixxigeenim yaabbiyeeniih garsitan taamoomi qimbisaanam calla.
-  ACTIVE qilsik yemeete tii sissik baritto kee xayiitih tan ussubti kaxxa
-  marooral 20 sanatih addat dagoo kas-kassow sumaq culem yaabag yan, usuk
-  dagoo summada. Kas-kassow le marah, buttat aban kas walalalisu dagoomih
-  keeroh yab xayi waktil edde yallu duuda. Deebit kaxxam garay kee walalak
-  fayxih edde radan wayti kaxxa maqaane le.
+  Kasaara ciyáy inki dementia kalisa yemfimtem maysabakka. Kompiiteri ciyáy
+  mango waqdi mari barteenimik kah meqe taama abaanam. ACTIVE kusaaqih fanah
+  inki kusaaqi, baxsale ciyáy kee ossotinah ciyáy, 20 sanatih addat dagooma
+  dementia qaddoseenimik qawwal geytimteemi yuble, tama baxxaqisah geytimte.
+  Dementia luk suge marih, butta kasaarah xiyaw dagooma, qaddow wakti
+  cato taama yable. Ciyáy meqeh rufto kee inkih addah geytimta waktiih taama.
 keyPoints:
-  - "Kas barittoh qilsis yaabaanam mara garsitan taamoomil yayseeniih, ta abto kaxxa caagidil kulli ayróh manoh addat gaba kaltamih sumaq maayanna."
-  - "ACTIVE qilsil, sissik baritto kee edde tanoomisiyyen maroor abbaasite mara callak 20 sanatih addat kas-kassow dagoomih edde yubleeni. Sissik baritto tanoomisiyye aalle kal, kas kee fakkon baritto ta gersi ma-tobsiicinna."
-  - "Sanat 2016-l, Lumosity ginnaani 2 miliyon doolar FTC-h yaxceenih yengeddeleni, kas-kassow eleelisaanamaay iyyan yab saynis sumaq aalle waytoomi edde yubleeniih sabbatah."
-  - "Kas-kassow dagoo le marah, kas walalalisa butta dagoomih kaxxa waktih yab kas fakkonul yayseeniih, kaxxam baxxaqqa le kaxxa maqaane marih garay kee walalal edde yallu duuda."
-  - "Golden Moments deebit kaxxam fayxi kee ittal gacsi waktih aban deebita. Usun daawo hinna, kas-kassow kawaa ma-waasisaana, eleele kisaah ma-duddaana."
+  - "Kasaara barittó kusaaqitte mari barteenimik meqe taama abaanam yableen, tama taama aydaaduk taama fanah gexsitak geytimta cayli dagooma."
+  - "ACTIVE kusaaqih addat, baxsale ciyáy kee ossotinah ciyáy abe mari qaidih, 20 sanatih addat dementia qaddoseenimi dagooma yuble. Ossotinah ciyáy mali baxsale ciyáy, kassiti kee makaaqa barittó tama ceela mayuble."
+  - "2016 sanatih addat, Lumosity gina num $2 miliyon FTC essero kalih mekla, dementia xayyowta esserooh mihratile ciyá kah hinna kinni yaabemih sabbatah."
+  - "Dagooma illaa fantiita dementia luk suge marih, butta kasaarah xiyaw dagooma kasaarah qaddow wakti cato kee yaab kee ayyunta fanah baxxaqqa le cato yable."
+  - "Golden Moments ciyáy rufto kee inkih addah geytimta waktiih taama. Usun daylisiyya hinna, dementia kalisoonuh hinnay xayyowsoonuh mabta."
 faq:
-  - q: "Kas deebit Alzheimer's waasisaa?"
-    a: "Alzheimer's hinnay gersi kas-kassow waasisa deebi yanimih sumaq num magenninna. National Institute on Aging (NIA) iyyaanam suuqut yandoore kas baritto applikeshinit qilsis qande yubleeni innaah tan maqaane leemih diggoowe sumaq aalle waytoomi. Deebit kay dumaay kaxxam cuggaane kee fayxih waktil gacaanamaay edde yan."
-  - q: "ACTIVE qilsi sissik baritto kee kas-kassowul macal gace?"
-    a: "Sanat 2026-h qilsi ACTIVE addat suge mara Medicare reekordit 20 sanatah xayyoyse. Sissik-taama baritto kee tanoomisiyye maro abbaasite marak kas-kassow yubleenim baritto aalle wayte marak dagoh suge. Tanoomisiyye aalle kal aben sissik baritto, kas hinnay fakkon baritto baxxaqqa le kaxxa maqaane ma-tobsiicinna."
-  - q: "Puzzles kee deebit kas-kassow cule numuh maqaane liinoo?"
-    a: "Numuk meqe yakku duuda, usuk fayxi edde le tekkek. Buttat kas walalalisu, qangari deebit, puzzles, muusika kee walal edde tanem, dagoo waktil kas fakkonul dago maqaane xayyowta, marih walal kee garayul kaxxa baxxaqqa le yayseene xayyowta. Fayxi kinni kaxxa madqa, qilsi fakkon hinna."
-  - q: "Lumosity macah FTC finise?"
-    a: "Sanat 2016-l Federal Trade Commission (FTC) Lumos Labs kay deebit idaltu kas-kassow eleelisaah, kas-bada waasisa iyyak science sumaq aalle kal deedal xaagiteenimih edde qidbaane abte. Kumpani 2 miliyon doolar yaxceenih meqe saynis sumaq aalle kal tama yab wadir ma-abnamal yengeddeleni."
+  - q: "Kasaara ciyáy Alzheimer's kalisaanaa?"
+    a: "Kasaara ciyáy inki Alzheimer's hinnay gersi dementia kalisak geytimta maysabakka. National Institute on Aging yaabeemih, sarrimali kasaara-barittó appitte kusaaqih addat yableenimi ceelá geytoonuh faxximta cayli mango matan. Ciyáy takkay immay, meqe wakti taturiyya duudam."
+  - q: "ACTIVE kusaaqi baxsale ciyáy kee dementia ilaalak maca yuble?"
+    a: "2026 kusaaqih fakki ACTIVE geyte mari Medicare raaqta 20 sanatah edde raaqisse. Baxsale-barittó ciyáy abe mari kee inki ossotinah ciyáy geyte mari, barittó male butta luk suge marih, qaddose dementia dagooma dago kinni. Ossotinah ciyáy mali baxsale ciyáy, kassiti hinnay makaaqa barittó baxxaqqa le ceela mayuble."
+  - q: "Dementia luk suge numuh mucaacá kee ciyáy meqeek?"
+    a: "Usuk rufto tekkek, meqe duudaanam. Butta kasaarah xiyaw, yaaba, kassiti, mucaacá, qasira kee gabah dagooma, yaab kee ayyunta fanah dagooma cato kee kasaarah qaddow wakti cato yable. Rufto, maysaabaqidda hinnay, gitat taama kinni."
+  - q: "FTC maca sabbatah Lumosity mekse?"
+    a: "2016 sanatih addat Federal Trade Commission Lumos Labs, Lumosity gina num, esseroh qellise. FTC yaabeemih, taama fanah kee barittó fanah meqe taama, karma xayyowwaytam xayyowiyya kee dementia, mihratile ciyá hinna yaaba. Ta kobxisiyya $2 miliyon mekla kee wadirih taama esserooh faxximta saayih ciyá geytuh dirke."
 sources:
   - title: "Impact of cognitive training on claims-based diagnosed dementia over 20 years: evidence from the ACTIVE study"
     publisher: "Alzheimer's & Dementia: Translational Research & Clinical Interventions (via PMC)"
@@ -59,148 +58,89 @@ related: [brain-health/can-dementia-be-prevented, caregiving/choosing-apps-and-g
 health: true
 ---
 
-Kas deebit kulli kaxxa baaxol yimixxigeeniih, mangom ku kas qusbaay idaltu kasik kalnam deqsita.
-Atu kas-kassow le num dacrisaah tekkek, hinnay isi kas fakkon meqeemiik gactek, usun
-qokol yallu duudaanam esseritinam celta caagida. Cilmi nummaak yubleem taamal edde
-tani, fayxi xayyowtam kee maqaane aalle waytam inkih edde tani.
+Kasaara ciyáy inkih tanih yan, mango kaadu kasaarah qunxaaney yabbixeewaytam esseran. Atu dementia luk suge num dacrisam tekkek, hinnay isi kasaara yanim kah tatriso tekkek, usun tet ciyissam catam faxximtam duudam. Kusaaqi asmatah yubleemi, elle cabsi le gideh kee elle cabsi mali gideh edde anuk, tan.
 
-Ta yaabi umman yaaba, xakkiimih yab hinna. Nanu le [medical disclaimer](/medical-disclaimer/) wagit.
+Tama amolladih oyti, dayla qhafar hinna. Ni [dayla digir](/medical-disclaimer/) ubul.
 
-## Kas deebit kas-kassow waasisaa?
+## Kasaara ciyáy dementia kalisaanaa?
 
-Kas-kassow waasisa deebi yanimih sumaq num magenninna. National Institute on
-Aging (NIA) kompiyiter kee internet deebit kas yayseenaah iyyiinam gabbataanaah,
-suuqut yandoore kas baritto applikeshinit qilsis qande yubleeni innaah tan maqaane
-leemih diggoowe sumaq aalle waytoom baxxaqqissa ([NIA on preventing Alzheimer's](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)).
+Kasaara ciyáy inki dementia kalisak geytimta maysabakka. National Institute on Aging (NIA) mari kompiiteri kee online ciyáy kassiti meqeysaanam yaaba esserooh dacayro yascasse, ku sarrimali kasaara-barittó app inki kusaaqih addat yekkeenim innah ceelá leemi faxximta ciyá matan yaabe ([NIA Alzheimer's kalisiyya ilaalak](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)).
 
-Woo yab deebit tuuma hinna iyyaanam ma-kicna. Ken qiimati kaxxam fayxi,
-garay kee kulli ayróh caadaay edde yan mara kas-kassowuk dacrisaanam hinna.
+Tama ciyáy faayda mali yaanam ma'aybulle. Usun fayda ruftoh, inkih addah geytimta waktiih kee caalatih addat yan, dementia kal qabuk hinna.
 
-## "Xayi gaba-kaltu" iyyaanam macay, macah kaxxa caagid yakke?
+## "Xayyih gexsiyya" maca, maca sabbatah faxximta?
 
-Taama barittak, woo taamal kaxxam tayse. Cilmi abbaasite mari taamat barittoh
-maqaane axcuk seecan. Kaxxa esserooy gaba-kaltu **fersam** yaabaanaami: celta
-taamoomil (xayi gaba-kaltu) hinnay kulli ayróh manol, garay kasit kalu hinnay lakqo dacrisuu
-innaah tanem (xer gaba-kaltu).
+Atu inki taama barittam tekkek, mango waqdi tama taama fanah meqe taama abtam. Kusaaqitte tama "barittó ceela" yaabaan. Gibda essero tekkem, ta meqe taama gersi taama fanah gexsitaa? Xayyih taama fanah (xayyih gexsiyya) hinnay aydaaduk taama fanah, inay kassitiyya hinnay lakqo lowsiisiyya kinnim (xayyo gexsiyya).
 
-Sanat 2016-l kaxxa qilsis baritto abte kumpanitte meqe sumaq axcuk xayyowte qilsis
-wagitte. Mari barite taamal yayseemih mangi sumaq edde yubleeni, xayi taamal yayseeniih
-dagoo sumaq yubleeni, kulli ayróh manol yayseemih kaxxa dagoo sumaq suge. Mangi
-qilsi gersi qilsis caagid kee carba sugeemih sabbatah diggoowe meqe fakkon yaceenim ma-duddaana
-([Simons and colleagues, Psychological Science in the Public Interest](https://journals.sagepub.com/doi/10.1177/1529100616661983)).
+2016 sanatih addat inki naba kusaaqi, kasaara-barittó kobxisiyyi isi meqe ciyá yaaba kusaaqitte fakke. Mari barteenimik taama fanah meqe taama abaanam mango ciyá yuble, xayyih taama fanah meqe taama abaanam dagooma ciyá yuble, barittó aydaaduk kasaaro meqeysaanam ciyá dagooma yuble ([Simons kee kataasite, Psychological Science in the Public Interest](https://journals.sagepub.com/doi/10.1177/1529100616661983)).
 
-## Kompiyiter kas barittoh qilsis macal yabta?
+Mangom kusaaqitteh digga le gabaaqagititte yan, asmatah gabbaaqqa geyu dudda hinnay.
 
-Cochrane qilsis, meqe qilsis taturte maroor ittal culusak, 12 aydo kee wadir
-suge kompiyiter barittol yabte:
+## Kompiiterih kasaara barittó ilaalak fakki gacsa maca yaabaan?
 
-- **65 sanat kee wadir yan fayya le idaltu:** 1,183 num le bicaal 8 qilsi aben. Sumaq
-  dagoo hinnay kaxxam dagoo quwatah suge. Barittok sarrah dago maqaane tanem duuda,
-  wadir edde raqtamih diggoowe sumaq mayan
-  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Kas fakkon dagoomih kalte mara:** 660 num le bicaal 8 qilsi aben. Num kas-kassow
-  culem mayublinna, sumaq kaxxam quwata aalle wayteemih fakkon culum ma-duddaana
-  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+Cochrane fakki gacso, meqe le kusaaqitte inkih addah hee, 12 ayyam hinnay mango wakti kompiiterih barittó fakkeen:
 
-## ACTIVE qilsi macal gace?
+- **65 sanat kee daga le qaafiyat mari:** bahara kusaaqi, 1,183 marah. Cayli dagooma hinnay baxxa dagooma kinni. Barittó wadirih qaddow cato leemi duudam, tama geytimtaah geytima faxximta ciyá matan ([Cochrane fakki gacsa, qaafiyat le daga mari](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **Dagooma kasaarah qellat le mari:** bahara kusaaqi, 660 marah. Inki kusaaqik mari dementia geytimaanam mayable, cayli kaadu dagooma gabbaaqqa geyuh dagooma kinni ([Cochrane fakki gacsa, dagooma kasaarah qellat](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
-ACTIVE kaxxa US qilsi 1998-l qimbise, 65 sanat kee wadir yan 2,802 idaltu isi
-manol sugeeniih kas fakkon kaxxa dambiyya aalle wayte mara inkih qimbise. Mara
-sidiica buttal baxsiyyeenih (sissik baritto, kas baritto, hinnay fakkon baritto) hinnay
-tu-aalle wayte buttal culusen. Baritto tabna maroor 5 elle caba 6 aydoh addat suge.
-Mangi maroor duude marih garul **tanoomisiyye maroor** 1 kee 3 sanatih wadir xayyowen.
+## ACTIVE kusaaqi maca yuble?
 
-Sissik baritto kaxxam sissik waktil ubleeniim kasit kalu kee fakkon culum, mari yaysem
-wagittaamal kaxxam daabisiyya abak sugeenim kinni.
+ACTIVE naba US kusaaqi, 1998 sanatih addat qimmisse, 65 sanat kee daga le 2,802 marah, isi mano fanah geytimak sugeen kee naba kasaarah hinnay kasaarah qellat maliin. Mari sidoc butta barittó gexso (xayyih barittó, kassiti, hinnay makaaqa) hinnay angaaraw mali butta fanah raaqimte. Barittó konoy illaa lacey ayyaamah addat tabna ciyá geytimte. Qimboh ciyáy inkih addah abe mari, inki sanat kee sidoc sanat wadirih, **ossotinah ciyáy** geytuh qolloowen.
 
-Sanat 2026-l cilmi abbaasite mari 2,021 mara Medicare reekordil 20 sanatah xayyoyse ([ACTIVE 20-year analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12884427/)).
-Yubleeniim baxxaqqa luk taamal edde tani:
+Xayyih barittó, qaddow wakti addat muuci taama uble kee barittam, mari meqe taama abbaah yan innah qellatta caddoh.
 
-- **Sissik baritto kee tiik yayse tanoomisiyye maro:** tu-aalle wayte buttak
-  kas-kassow dagoomih edde yubleeni (hazard ratio 0.75, kaxxam 25% dagoo yakke).
-- **Tanoomisiyye aalle wayte sissik baritto:** dagoo ma-succa.
-- **Kas hinnay fakkon baritto:** kas-kassowul kaxxa baxxaqqa le maqaane mayublinna.
-- **Kulli baritto butta tu-aalle wayte buttâ luk taturteek:** dagoh gactam celtak,
-  statistiks baxxaqqa ma-xayyowte.
+2026 sanatih addat, kusaaqitte 2,021 geyte mari Medicare raaqta 20 sanatah edde raaqissen ([ACTIVE 20 sanatih fakki](https://pmc.ncbi.nlm.nih.gov/articles/PMC12884427/)). Usun geyteenim asmatah tan:
 
-### Ta sumaqih xaquut
+- **Xayyih barittó kee inki ossotinah ciyáy:** angaaraw mali buttah luk suge marih, qaddose dementia dagooma dago kinni (hazard ratio 0.75, tama qaddoh 25% dagooma yaanam).
+- **Ossotinah ciyáy mali xayyih barittó:** dagooma ma'addowinna.
+- **Kassiti hinnay makaaqa barittó:** dementia qaddosem fanah baxxaqqa le ceela mayuble.
+- **Kulli barittó butta angaaraw mali buttah luk:** dagooma addowwaytam duudam, laakin baxxaqqa le kinnim mayuble.
 
-- Usuk **xakkiimi dacrisul sissik baritto kee tanoomisiyye maro** callal cula,
-  umman kas deebit inkih hinna.
-- Baxxaqqa le fakkon yemeetem **dagoo butta** (qimbóh maroor duudeeniih tanoomisiyye
-  geye mara), inkih sissik butta hinna.
-- Kas-kassow **Medicare reekordih kuud** luk qimmisen, numuk num wagitaanam hinna.
-  Qimbóh marak 25% taturte mara Medicare Advantage leemih sabbatah reekord inkih aalle
-  wayteenih caben.
-- Qimbisen waqdi marin kas dambiyya ma-aallinna. Ta fakkon **kas-kassow cule marak**
-  deebit wagittaamal tu ma-yabta.
+### Ta geytimi caddol
 
-Ta kaxxam meqe sumaq cilmi bicisa caagida. Tu applikeshin kas-kassow waasisa iyya
-sumaq ma-yallu duuda.
+- Tama **inki baxxaqisah, mihratile xayyih barittó kee ossotinah ciyáy** fanah taama, inkih tan kasaara ciyáy hinna.
+- Baxxaqqa le geytimi **butta fan qaxmih addat** geytime (qimboh ciyáy mango abe mari kee ossotinah ciyáy qolloowe mari), inkih tan xayyih butta hinna.
+- Dementia **Medicare essero raaqta qaddose koodi** luk qaddose, kulli num fakak hinna. Qimboh marak rubu inki caalatih ossimte, Medicare Advantage addat yan marah, usun inkih tan essero raaqta mayan.
+- Qimmissam waqdi geyte marih naba kasaarah qellat mali. Geytimi **awah dementia luk suge marih** ciyáy ilaalak ma'aybulluwa.
 
-## FTC Lumosity wagittaamal macal iyye?
+Tama mango kusaaqi faxxa geytimi kinnim, laakin inki app dementia kalisa yaanam ciyá hinna.
 
-Sanat 2016-l Lumos Labs, Lumosity ginnaani, Federal Trade Commission (FTC)
-deedal xaagiyyah qidbaane abteemil 2 miliyon doolar yaxceenih yengeddeleni. FTC
-iyyaanam kumpani saynis sumaq aalle kal isi deebit taamal kee barittol yayseeniih,
-idaltu kas-kassow, dago kas-bada, kee Alzheimer's waasisaanaah iyyeenim edde yubleeni.
-Amri kumpani meqe saynis sumaq aalle kal ta yab wadir ma-abnamal yengeddeleni ([FTC press release](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)).
+## FTC Lumosity ilaalak maca yaabe?
 
-Buxah maraay baritaanam: kas dacrisaah hinnay kas-kassow waasisa iyyak yabta deebi,
-applikeshin hinnay barittol kaxxam kas-leela yakkoonay garci.
+2016 sanatih qimbô ayro, Lumos Labs, Lumosity gina num, $2 miliyon mekle Federal Trade Commission esseroh qellissiyyal dirke. FTC yaabeemih, ta kobxisiyya isi ciyáy taama fanah kee barittó fanah meqe taama abaanam, karma xayyowwaytam xayyowiyya, dagooma kasaarah qellat, dementia kee Alzheimer's xayyowsoonam yaabe, faxximta ciyá hinnaah. Ta amri kobxisiyya wadirih taama esseroh faxximta saayih ciyá geytuh dirke ([FTC xaagu](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)).
 
-## Kas-kassow cule numuh deebit qokol yallu duudaa?
+Buxah mara barittuh faxximta: kassiti dacrisoonuh hinnay dementia kalisoonuh essera ciyáy, app hinnay barnaamij dacayro ab.
 
-Meqe ayróh manoh edde amxagoonaah duuda, toom kaxxam kaxxa caagida. Kaxxam meqeh
-cilmi aben caagid **kas walalalisu**: buttat aban fayxi le deebit, walal, cusiyya,
-qangari deebit, puzzles kee muusika, kaxxa waktil buttal num dacrisak aban taama.
+## Awaah dementia luk suge numuh ciyáy catam duudanaa?
 
-Sanat 2023 Cochrane qilsis 37 qilsi kee 2,766 dago kas-kassow le maral abteemi yuble
-([Cochrane review of cognitive stimulation](https://pubmed.ncbi.nlm.nih.gov/39804128/)):
+Usun meqe ayro edde osaanam duudaanam, tama naba taama. Mango kusaaqi geyteemi **kasaarah xiyaw**: rufto le butta taama, gabá, kassitiyya, qangara ciyáy, mucaacá kee qasira, mango waqdi dagooma buttah addat mihratile luk.
 
-- kas fakkon qilsil **dagoo, xayi waktih maqaane** (quwatah tan sumaq);
-- **marih yab kee garayul kaxxa baxxaqqa le yayseene**
-  (fayya le sumaq, dagoo qilsis addat);
-- manoh maqaane, kas kee caadat **dagoo maqaane**.
+2023 sanatih addat Cochrane fakki gacsi, 37 kusaaqi 2,766 dagooma illaa fantiita dementia luk suge marih, geyteemi ([Cochrane kasaarah xiyaw fakki gacsa](https://pubmed.ncbi.nlm.nih.gov/39804128/)):
 
-Maqaane tabna aydoh barittok sarrah qimmisen, xer waktil edde raqtam dagoo qilsi wagitte.
-Kas walalalisu buttat aban caada kinni, toh sabbatah tabletil callih deebi gaca
-numuh inkih ma-cula.
+- kasaarah tukkusiyyah **dagooma, qaddow wakti cato** (fantiita cayli le ciyá);
+- **yaab kee ayyunta fanah baxxaqqa le meqe taama** (daga cayli le ciyá, dagooma kusaaqittel);
+- mano caalat, rufto kee taama fanah **qaddow cato**.
 
-Sanat 2024 Lancet Commission kas-kassow le marah taamoomi kaxxam kaxxa caagidaay,
-fayxi kee maqaane dacrisaanam edde yaaba ([Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0)).
+Catitte mango waqdi tabna ayyaamah barnaamij wadirih qaddoseen, dagooma kusaaqitte geytimtaah geytimaanam mafakken. Kasaarah xiyaw mihratile butta barnaamij kinni, tohih sabbatah ta geytimi inki num tabletil isi kah ciyissam fanah asmatah ma'aybulluwa.
 
-## Deebit nummaak macah meqe?
+2024 Lancet Commission kaadu yaabe, taama barnaamijitte dementia luk suge marih rufto kee hadaf dacrisuh faxximta ([Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0)).
 
-Meqeh dooran waqdi, deebit xayyowtam duuda:
+## Ciyáy asmatah maca cato le?
 
-- **Fayxi.** Nummantin rubuq saaqat fayxil gacaanam kaxxa meqe caagida.
-- **Garay.** Garbul gacaanam walal dambiyya yan waqdi ittal gacaanamih fantaaxa celta.
-  Wagit [how to play together](/caregiving/how-to-play-together/).
-- **Caada.** Kulli ayró inki waktil aban caada meqe salaama yacee.
-- **Kaskaso.** Num abuu duuda taamah deebi dooran waqdi, usuk isi gaba yubleenaah,
-  qilsi fakkon hinna.
-- **Walal.** Suura hinnay kas-le qangara cusiyya fakkal gaca. Wagit
-  [conversation cards](/games/conversation-cards/) hinnay
-  [finish the saying](/games/finish-the-saying/).
+Meqeh doorimteh, ciyáy tama edde osaanam duudaanam:
 
-Wacaysi: waktih saaqatta, iskóor, kee kas carba celta hebeltoomik yaaxeenim waasi.
-Num garci culek, caba. Sissikuk cawlaanam hinnay itta garbul dafan, kaxxa meqe gaba-kaltu.
-Nanu le qokol [choosing apps and games](/caregiving/choosing-apps-and-games/) celta daabisa luk yan.
+- **Rufto.** Meqe saaqat rufto issih taama.
+- **Inkih addah geyiyya.** Gari fanah ciyiyya, yaab gibdi tekkek, faxe taama edde ossa. [Inkih addah ciyiyya](/caregiving/how-to-play-together/) ubul.
+- **Caalat.** Kulli ayro inki waqdi fanah barte taama raaqa edde haanam duudam.
+- **Isih amanto.** Num awah abam duudam taama fanah ciyiyya, usuk isi dudda yabba hayta, maysaabaqinna.
+- **Gabá.** Taswiir hinnay barte yaaba gabá fakki duudam. [Gabá karditte](/games/conversation-cards/) hinnay [yaaba gabbaaqis](/games/finish-the-saying/) gabbat.
 
-## Golden Moments elle gaca fantaaxa
+Dacayro faxximta: wakti xayyowso, qaddoysiyya, silsiliyya kee kassitih tukkusiyya kinnim taama. Num raq tekkek, soolis. Gabul soolisiyya, hinnay inkih addah daffeyiyya, meqe taama. Ni [appitte kee ciyáy dooriyya](/caregiving/choosing-apps-and-games/) qafarih kataasay luk.
 
-Golden Moments deebit, celtaanam [picture pairs](/games/picture-pairs/),
-[picture puzzle](/games/picture-puzzle/) kee
-[large-print word search](/games/word-search/), kaxxam fayxi kee ittal gacan waktih
-abina. Saaqat aalle kal kee iskóor mali. Usun daawo **hinna**, kas-kassow
-**ma-waasisaana** eleele kisaah ma-duddaana. Hebelto deebi xayyowtu waytam baxxaqqa
-luk koh naaguraanam nanu kicna.
+## Golden Moments anke geytimta
 
-## Xakkiimik waraaris
+Golden Moments ciyáy, innaah [taswiir namma](/games/picture-pairs/), [taswiir mucaacá](/games/picture-puzzle/) kee [naba qunxa qangoori fokkaaqo](/games/word-search/), rufto kee inkih addah geytimta waktiih ginaak tane. Wakti xayyowso kee qaddoysiyya mayana. Usun daylisiyya **hinna**, dementia kalisoonuh hinnay xayyowsoonuh kaadu **mabta**. Inki ciyáy mayabam esseroh abnaah, tama qaddosaanam nanu doorisse.
 
-Ku kas hinnay atu dacrisaa numih kasik meqe kaltoomik garci leek, applikeshin
-kicnaanamak xakkiimik garay. Xakkiimi daawo geya caagid wagitak, meqe saynis
-sumaq luk yan caagidil yaabam duuda, dhiig-fayya kee ayti wagitaanam innaah tanem.
-Wagit [Can dementia be prevented?](/brain-health/can-dementia-be-prevented/) gersi yabih.
-Sissik kas-kassow hinnay sarrih kaltoomik, sissik xakkiimi qokol gey.
+## Daylaa beyah yaab
+
+Atu isi kasaara hinnay atu dacrisam numih kasaara koriyya yanim kah tatriso tekkek, appitte amantuk daylaa beyah gex. Daylaa beyah qellisso duuda sababitte fakak duudam kee meqe ciyá le taama, innaah qaraama dhiibbaa lowsiisiyya kee ango barittó, yaabak duudam. Mango oyti [Dementia kalissa duudanaa?](/brain-health/can-dementia-be-prevented/) ubul. Sissikuk qellat hinnay gersi sissikuk koriyya tekkek, sissikuk dayla catta gorris.

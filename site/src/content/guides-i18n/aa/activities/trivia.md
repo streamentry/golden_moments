@@ -1,34 +1,33 @@
 ---
-title: "Kas bayte idaltooh xabbi esseroora, gariir maleh"
-seoTitle: "Kas bayte idaltooh xabbi esseroora: 50 essero"
-description: "Kas bayte idaltooh 50 xabbi esseroora, doorit kee walal gubat leeh, numtinah mokkor akkewuk korooromiyyi abiyyah gaba-kalto."
+title: "Dementia luk yan barri marih sahli saltow essero"
+seoTitle: "Dementia luk yan barri marih saltow essero, gacsa luk"
+description: "Dementia luk yan barri marih 50 sahli saltow essero, doorit gacsaay yaabitte, saltow gide sinni num cule waytek akah abtam faxximta."
 section: activities
 order: 19
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kas bayte idaltooh ixxigah esseroora meqem meqe waqdi mokkor akkewuk
-  walalah yakke waqdi kinni. Warrayte uddur barittin caagidat essera, warrayte
-  gaaliita, maxcooca, ayyanta kee kulli ayro manot essera, kaadu kullumay
-  nammay hinnay sidiica doorit kaah acuy. Gacsa gabbac maleh kaah ixxica, numtin
-  koboxuk mayisinna, lakqo kabxisaay, kulli gacsa walal kee xaagah qimbisiyyah
-  abbaasita. "Taah hinnay too tiya" iyyah yan esserooray dambiyyi gacsa sinni
-  udduuruk warrayte arcat meqe.
+  Dementia luk yan barri marih sahli saltow essero meqe wayta wakti, yaaba
+  kinniimih, eqelamay akkel. Nabam waktiih barteenim essera, aki qaraanxá, gabay,
+  ayyaamaay ayro mawqa kinnuk geytimtam; kulli wakti nammay akke sidoc dooriti
+  xayyos. Gacsah raaqat akah yacee, inkih num mayaaxigeenim, doolat maabin, essero
+  kulli aydaadu qimbisak. "Tama akke too" essero, gacsah qellitti mali, wadir
+  caddoh exxaaxik geytimta.
 keyPoints:
-  - "Warrayte uddur ixxigak yan caagidat essera: gaaliita, maxcooca, ayyanta, maaqi kee kulli ayro manok."
-  - "Nammay hinnay sidiica doorit kaah acuy, kassitak gactamuk doorit akkek taaxigem xabbowtam keh."
-  - "Gacsa qimbisal xaafuk ixxicaay warraya. Xaaga qimbissa kulli maxco meqe gacsa kinni."
-  - "Lakqo maleh, buttaani cissuk maleh, inki numuk mayessirina. Gacsa maro ittak mayso."
-  - "Doorit gactam gibiddiiddita waqdi, taah hinnay too tiya iyyah yan gariir male esserooral gaca."
+  - "Nabam waktiih barte taama essera: qaraanxá, gabay, ayyaama, maaqooy ayro kinnuk geytimtam taama."
+  - "Nammay akke sidoc dooriti xayyos, gacsa kasuu duddaamal geytimak."
+  - "Gacsah raaqat akah yacee, tokkeluk katay. Aydaadu qimbisa gacsa meqe gacsa."
+  - "Niqtu mali, butta kok yasqaxxen mali, inkih num maweeqeenim. Gacsa butta inkih gide abtam faxximta."
+  - "Dooritih gactek gibbattek, gacsah qellitti mali \"tama akke too\" essero fanah ibiddil."
 faq:
-  - q: "Esseroori korooroma kas bayte marah meqe taamoo?"
-    a: "Meqe takkem duddah, xabbowtih tewqe tekkek. Alzheimer's Foundation of America esseroori korooromiyya qimbisa caradit taamah addat kassiisa. Warrayte uddur caagidat essera, doorit acuy, numtin gariirul mahadina, gacsaasa mokkor koboxuk akkek walalah gaba-kaltol abbaasita."
-  - q: "Kas bayte marah aysuk meqe esseroori caagid iyya kinni?"
-    a: "Duma barittin caagid meqem takke: idaltuh yabur suge gaaliit kee gaaliit-abbeytit, xayi maxcooca, ayyanta, maaqi, cuggaane, kee kulli ayro mano. Qilsi xaagoota kee esseroori uddur duma yabak sugen caagid kassiisam faxxa esseroorik waasita."
-  - q: "Dacrisiyyah aricol numtin wacyi maleh esseroora mannal gaba-kalan?"
-    a: "Essero kulli marah qimbisal aqriya, doorit itta luk ixxica hinnay yaybula, kaadu kulli numuk gacsa oggola. Inki numuk mayessirina, lakqoh kobox makabinna. Gacsa gacisen fantaaxawuk xayyowsa, sarrah 'Ahiddo esseroora luk sugeh yan num mayanoo?' axcuk walalal gaca."
-  - q: "Warrayte arcal esseroori korooromih gubat maana abnam duuda?"
-    a: "Dambiyyi gacsa sinni esserooral gaca, 'Kafeey makko shayi?' hinnay 'Baxariro makko caxale qale?', kaadu xayi maxcooca hinnay gaaliita ittal gaba-kalah abnam meqe. Suwwoora lih walaluuy kaat yabnam kaadu meqem kinni."
+  - q: "Dementia luk yan marih saltow meqe taamaa?"
+    a: "Yee, raaqat akah abbimteh. Alzheimer’s Foundation of America saltow qimboh caddoh taama edde elle tantifiqem xaquk geytima. Essero nabam waktiih barte caagiditte essera, dooriti xayyos, inkih num mayaaxigeenim, gacsa yaabak bicsah gorrisinnaah, eqelamay akkel cubbus."
+  - q: "Dementia saltowuh mayti caagidi meqe wayta?"
+    a: "Nabam waktiih barteenim inkih gide meqe wayta: num qunxah wakti qaraanxáay gabay yaabeyti, barte gabitte, ayyaama, maaqooy ayro mawqa kinnuk geytimtam taama, inki adab xayyoosiyyiiy rotating telefoon elle geytimtannah. Xayi xaagittey esserol wadir geytimtannah kassittam faxxa taama maessin."
+  - q: "Dacarsiyya buxal saltow gide sinni num cule waytek akah abam dudda?"
+    a: "Essero kulli butta inkih gide kawis, dooritih uybulluy akke yacee, inkih numuk gacsa arcibis. Num mayaaxigeenim, doolat maabin. Gacsa kinnuk mango gacsa raaqat akah yacee, wohuk lakal 'isin anni drive-in gide geetee?' axcuk essero aydaadu fanah ibiddil."
+  - q: "Wadir caddol saltowih arac gide maca abam dudda?"
+    a: "Gacsah qellitti mali esseroh ibiddil, inki 'Bun akke shaahi?' akke 'Baddaari akke qaleela?', qaraanxáy gabitte butta inkih gide gaba kalis. Taswiir fokkaaqak butta inkih gide yaabataanam meqe taama."
 sources:
   - title: "Therapeutic Activities for 3 Main Stages of Alzheimer's disease"
     publisher: "Alzheimer's Foundation of America"
@@ -47,135 +46,135 @@ related: [activities/care-home-groups, activities/reminiscence, activities/memor
 health: false
 ---
 
-Esseroori korooromiyya dacrisiyyah burtitte kee kulli ayro gabat agattat maggo mari essera korooroma kinni, kaadu maggo garooqela maaqi gabat teetit korooromta. Duma aban gurral, lakqo luk inki numuk gacsa esserak aban waqdi, kas bayte num gariir kee mokkorul gaba kallaah yabbiddeemih maxco takke. Xabbowtih aban waqdi, xaagoora yaabbiinimih meqe margaqat yakke. Gubat 50 xabbi esserooray doorit leeh kaat walalan caagid lih tani, sarrah gaba-kalto mannal aban warraytam taturte.
+Saltow dacarsiyya buxaay ayro barnaamijitte addal mango faxximta butta taama kinni, mango buxá qari mihratle addal inkih gide digirak geytima. Niqtu luk, inkih num gacsa yacee yakkeenim abtek, dementia luk yan num culeh yabbixeekah yab yecee. Raaqat akah abbimteh, aydaadu yaabak meqe gide kinni. Gubal 50 sahli essero, doorit gacsaay kulli esserol yaabak caagid luk, wohuk lakal saltow gide akah abbintam faxximta.
 
-## Kas bayte numuh esseroora mannal meqennal abaanam duudan?
+## Dementia luk yan numuh saltow akah meqe abtam dudda?
 
-Warrayte uddur ixxiga kassiisaanam kee aaxaguk meqem abina, kulli gacsa oggolaanamih caagid aba.
+Nabam waktiih barte taama kasuuy yaaddek, gacsa kulli arcibis.
 
-1. **Warrayte xaleela essera.** [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/what-is-alzheimers) iyyeemih gurral, Alzheimer dambisiyyi qimbisa asti qusbuk bariten ixxiga kassiitam gibiddiitaam kinni. Tabnaan sanootak duma suge gaaliita, maxcooca kee kulli ayro mano xabbowta baras kinni.
-2. **Kullumay doorit kaah acuy.** Nammay hinnay sidiica dooritik nummaantol tani dooraanam, umaanem maleek gactamuk maggo xabbowta.
-3. **Esseroora kaxxa xawuk aqriyaay nabam yaybula.** Alluwwaay tablet yaybulen waqdi yab aaxaguk gibiddiita marat gaba-kala.
-4. **Gacsa sorkocobbaxuk acuy.** Numtin mayaxaginna tekkek, naba qimbisal ixxicaay warraya. Makina: "Atu aah taaxigee, kassiit."
-5. **Lakqo makabinna.** Numtin marak makabinna, gabbotik makabinna. Maro lakqo faxak tenyek, kulli maro inki lakqol koboxa.
-6. **Inki numuk mayessirina.** Gacsa kulli numuk maacisiyya. Nammayih taniinimik itta lih gaca: "Anu piyano kinni axceh. Atu maana tecte?"
-7. **Walalah yan caagid abbaasita.** Gacsa qimbisa kinni, katuk hinna. Xaagoora kinni nummaanti fayla.
-8. **Qawwalaylaha aba.** Tabna esserooray fantaaxawul xaagoora leeh gaba-kalan meqem kinni.
+1. **Nabam wakti taama essera.** [Alzheimer’s Association](https://www.alz.org/alzheimers-dementia/what-is-alzheimers) Alzheimer qimboh asta taama qusba xaagu kasso gibbat kinniim qaddose. Liggidi sanat akak qaraanxá, gabittey ayro mawqa kinnuk geytimtam taama sahli gide kinnuk suga.
+2. **Kulli wakti dooriti xayyos.** Nammay akke sidoc dooritit gide meqe gacsa dooriyya, faxe gide kalisam gibbatak sahlan.
+3. **Essero xongolo kawisay naba uybulluy.** Saydhir boroy akke tableet fayya haanam meqe digire yakke.
+4. **Gacsah raaqat akah yacee.** Num maaxiginnak, raaqat akah yacee tokkeluk katay. "Atu taaxigeh, atu tamixxigeh" maxiceenim.
+5. **Niqtu mali.** Numuh mali, mihratle buttaah mali. Num mango faxek, butta inkih niqtu dag.
+6. **Inkih num mayaaxigeenim.** Gacsa inkih numuk yamate. Inkih inkih gidel, inkih gide gacsa: "Anu piano kinniim akkele. Atu maca tekkelle?"
+7. **Yaabak caagid xoqoysis.** Gacsa qimmoh, elle caboh mali. Aydaadu digga hadaf kinni.
+8. **Uddur akah dag.** Aydaaduk fanal tabna essero mango kinni.
 
-[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) qimbisa madqa xabbowtih xayyowsa: rooxi maleenik waasitaay isi numuk yeyyeceh axcuk maacisa. [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) esseroori korooromiyya qimbisa caradit meqe taamah addat kassiisa. Fantaaxawu caradit, nammay doorituk mayisinaay walal caagidal gaca. Sarrah, gubat yan taah-hinnay-too-tiya esserooral gaca.
+[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) namma seeco sahlan: cule kinnim cubbusay num elle meqe wayte yasmiteenim kinnim keelo cisaabis. [Alzheimer’s Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) saltow qimboh caddoh taama addal xaquk geytima. Fanti caddol, nammay dooriti dagay yaabak caagiditte xoqoysis. Wadir caddol, gubal geytimta "tama akke too" esseroh ibiddil.
 
-## Gaaliit kee korooromiyyi esseroora
+## Qaraanxáy digir taama saltow
 
-Gacsa **caddi afit** yan. Taaha numuh xabbowsa: Motown gaaliit lih yabure num, kaxxa burtitte gaaliit lih yabure numuk baxsale gaaliit abbeytit faxa.
+Gacsa **naba qaynat** addat yan. Taama ku numuh qagisso: Motown luk yumbulle num big band luk yumbulle numuk baxsale gabay yaabeyti faxa.
 
-| Essero | Doorit | Kaat walala |
+| Essero | Dooriti | Yab |
 | --- | --- | --- |
-| Rock and Roll amoyta iyyeenih yaaxigen num iyyee? | **Elvis Presley**, Frank Sinatra, Bing Crosby | Elvis TV-t tablem maacissaa? |
-| Ol' Blue Eyes iyya migaq luk suge gaaliit abba iyyee? | Dean Martin, **Frank Sinatra**, Perry Como | Frank Sinatra-k meqe gaaliit iyyatiyay atu kacantoo? |
-| Bing Crosby qado caddok tewqe marih gaaliit yabbixe... | **Christmas**, alaqo, ari | Inki xolto itta lih aba |
-| Louis Armstrong "What a Wonderful..." iyyeh yaabbiye gaaliit maana? | Day, **World**, Life | Addunya kok mannal maccantaah meqennal tewqee? |
-| "Over the Rainbow" Judy Garland maanno sinima addat gaalitte? | **The Wizard of Oz**, Gone with the Wind, Singin' in the Rain | Kaa kacante sinima maanno arcal tablee? |
-| "I Love Lucy" sinima addat Lucy migaqal tamceceh suge num iyyee? | **Lucille Ball**, Doris Day, Betty White | Ku garooy ku mara ittal maanno tivi tableenih sugteenii? |
-| Trigger deqsita fardo kaxxa kowboy iyyee? | **Roy Rogers**, Gene Autry, John Wayne | Qunxaanel kowboy korooromak sugteenii? |
-| "The Tonight Show" 30 sanatah dacriseh suge num iyyee? | Ed Sullivan, **Johnny Carson**, Bob Hope | Bar-koboxul tivi wagitak sugteenii? |
-| 88 meceefa le muusiqah gariib iyyee? | Gitaar, **piyano**, turumbetta | Ku garot aah abbaasita num yan sugee? |
-| Inki-nammay-sidiica axcuk lakqotan sawwar iyyee? | **Waltz**, twist, tango | Saawaram mannol gacten? |
+| Rock and Roll Amoyti iyyeh yaamine num iyya? | **Elvis Presley**, Frank Sinatra, Bing Crosby | Elvis TV addal taama wakti tublée? |
+| Mayti gabay yaabeyti Ol’ Blue Eyes iyyeh yaamine? | Dean Martin, **Frank Sinatra**, Perry Como | Frank Sinatra gabay fanah atu faxxa gabay mayya? |
+| Bing Crosby qidi... | **Christmas**, digib, qari | Gufne inkih gide gaba |
+| Louis Armstrong "What a Wonderful..." gaba gabe. | Ayro, **Baada**, Mano | Baada atu fayya kinnuk abta maca? |
+| "Over the Rainbow" Judy Garland mayti filim addal gabe? | **The Wizard of Oz**, Gone with the Wind, Singin’ in the Rain | Atu faxxa filim anni geyte? |
+| "I Love Lucy" addal Lucy akah digire num iyya? | **Lucille Ball**, Doris Day, Betty White | Ku buxá butta inkih gide mayti barnaamij uble? |
+| Mayti cowboy Trigger iyya faras xakabe? | **Roy Rogers**, Gene Autry, John Wayne | Qunxah wakti cowboy akah digireeniiy? |
+| "The Tonight Show" liggidi sanat 30 sanat abte num iyya? | Ed Sullivan, **Johnny Carson**, Bob Hope | TV ublak bar cutaak sugteeniiy? |
+| Mayti muuziqah aalat 88 fure luk suge? | Gitaara, **piano**, trumpet | Ku buxá addal num digireeh? |
+| Mayti nacaas inkih-namma-sidoc, inkih-namma-sidoc akah loowo? | **Waltz**, twist, tango | Nacaasak anni gexeenii? |
 
-Gaaliit caagid maggowtam faxxeenik, [music activities for dementia](/activities/music/) wagita.
+Muuziqah taama mango xaquh, [dementia luk yan marih muuziqah taama](/activities/music/) ubul.
 
-## Kulli ayro manoh esseroora
+## Ayro mawqa kinnuk geytimtam taama saltow
 
-| Essero | Doorit | Kaat walala |
+| Essero | Dooriti | Yab |
 | --- | --- | --- |
-| Firijji taysekkah, maggo garo maaqi qaxissah sugeenim maanat... | **Icebox (Baraf buxa)**, fornuy, carsa | Baraf siinih baaha num iyyee? |
-| Caano galaasah qulaaballit buxah arcat baaha num iyyee? | Posta num, **Caanoh num**, Waraaqat num | Qarih arcat akaanam maana baahen? |
-| Giriixisa tilfoon mannal giraasaanaah wacaysan? | Buttoona koboxuk, **Giraasa giraasak**, Kaat yaabak | Ku qaril suge tilfoonik yoo baxsa |
-| Model T mootor makina tece konbaniya iyya? | **Ford**, Chevrolet, Buick | Atu kacantu sugte makinak yoo baxsa |
-| Soda jerk iyyeenim mannol geytima? | **Soda fountain**, furnay buxa, baanki | Kaawunteril maana essertak sugtee? |
-| Dabaqak ooba burtukah birtoynay korooromiyyah yan toy maana? | Yo-yo, **Slinky**, hula hoop | Atu kacantu sugte toy maana? |
-| Drive-in deqsitah sugteemik maana wagitak sugten... | **Sinima isi makinay addak**, koorah koroorom, dibaala | Iyyah lih gacten? |
-| Inki dollarih bartaarat yan fooca iyyee? | Lincoln, **George Washington**, Jefferson | Tohut inki dollar maana acayak sugee? |
-| Penny (inki sent) bartaarat yan fooca iyyee? | **Abraham Lincoln**, Washington, Franklin | Penny bartaara kuppayat gaba-kaltak sugteenii? |
-| Madrasah baas manno culay luk sugte? | Qasa, **Asayto**, Boola | Madrasat mannal gactak sugteenii? |
+| Barraad sanduug dukkuuk duma, mango buxá maaqo xamqisak suge... | **Xamqi sanduuq (icebox)**, forno, qari daga | Xamma iyya baahak suge? |
+| Zajaja qunxa addal can marih afa gide baahak suge iyya? | Posta baahay, **can baahay (milkman)**, gaazeta baahay | Aki maca qari gide baahaak suge? |
+| Rotating telefoon akah xagtaak sugteeniiy? | Buttoona xukkut, **moyya makit**, kal yaabak | Ku qarih telefoon yoo waris |
+| Model T kokkobe mayti kampani ginte? | **Ford**, Chevrolet, Buick | Atu faxxa kokkobe yoo waris |
+| Soda jerk anni geytama? | **Soda fountain**, dubuk tan qari, banki | Counter addal maca gabatteeniiy? |
+| Mayti digir aalat birta spring kinni, salfa addal gexak duddah? | Yo-yo, **Slinky**, hula hoop | Mayti digir aalatah atu kicnoyte? |
+| Drive-in anni filim uble... | **Kokkobe addal filim**, kubba digir, yayseyna | Iyya luk gexeenii? |
+| Inkih-dollar notal iyya weelo geytima? | Lincoln, **George Washington**, Jefferson | Woh wakti inkih dollar maca yakkume? |
+| Penny addal iyya weelo geytima? | **Abraham Lincoln**, Washington, Franklin | Woh wakti penny jar addal dagtaak sugteeniiy? |
+| Iskuul baas mango wakti mayti bisuh kinni? | Qisi, **qasa**, bulu | Iskuul akah gexeeniiy? |
 
-## Ayyanta, qada kee arca
+## Ayyaama, caylaay arac
 
-| Essero | Doorit | Kaat walala |
+| Essero | Dooriti | Yab |
 | --- | --- | --- |
-| Nowanbar agattat affaraffahe kamsat yan ayro manno ayyo? | Labor Day, **Thanksgiving**, Memorial Day | Siinih maaqi gabat kulli uddur maana tan? |
-| Jack-o'-lanterns iyyan fanoo manno ayyantah aban? | **Halloween**, Easter, Christmas | Atu nabee arcal Halloween mannal sugtee? |
-| 4th of July ayyan maanno xisne ayro kassiisa? | Rights, **Independence**, Freedom | Diraaco mannol wagitak sugten? |
-| Inah Ayro manno alsol tewqee? | April, **May**, June | Ku garo mannal kassiisak sugtee? |
-| Ameerikah calamat maggo cutuk tan? | 48, **50**, 52 | 1959 sanatah fantaaxaw calamat 48 cutuk sugte. Namma gacsay meqe |
-| East Coast arcal yan kaxxa baaxo bahar iyyee? | Pacific, **Atlantic**, Arctic | Baxeeriyyat gacteenim kassiissaanam maacissaa? |
-| Statue of Liberty manno magaalah tan? | Boston, **New York**, Philadelphia | New York-ut gacteenii? |
-| Zizzaale maana tewqee? | Caano, **Mala**, xariir | Malih maaqi gaaliit lih takkaa? |
-| Saah baxah maana iyyana? | Foal, **Calf (Baxa)**, Kid | Qaraah dafal sugteenii? |
-| Ayroh fanah gacta qaxmeqe asayto ful manno ful? | Rooda, **Sunflower (Ayro ful)**, Tulip | Siinih buxah arcat maana qubate? |
-| Kulli affaraffahe sanatah xisaab sanatal maggo ayro tan? | 365, **366**, 360 | Kassiitan dhaloota ayrok yoo baxsa |
-| Badaaduk warraylak maanno uddur temqe? | Fall, **Spring (Cax-qayso)**, Summer | Kacan uddur iyyah yan uddura? |
+| November addal afara kamiisi ayro mayti ayyaam kinni? | Labor Day, **Thanksgiving**, Memorial Day | Ku mihratle addal mango wakti maca geytimta? |
+| Jack-o’-lanterns mayti ayyaamah abtam? | **Halloween**, Easter, Christmas | Atu qunxah aracal Halloween akah suge yoo waris |
+| July afara ayro mayti Declaration of... ayyaama kinni? | Huquuq, **Independence**, Freedom | Girat anni ubleenii? |
+| Inna Ayro mayti alsal geytima? | April, **May**, June | Ku buxá akah ayyaama abtaak suge? |
+| Ameerika bandiral mango cutukti geytima? | 48, **50**, 52 | Bandir 1959 fan 48 cutukti luk sugte. Nammay gacsa meqe kassit kinni |
+| Mayti badda Barri Gacih Xaqul geytima? | Pacific, **Atlantic**, Arctic | Baddaari gide gexeeniiy? |
+| Statue of Liberty mayti magaala addal geytima? | Boston, **New York**, Philadelphia | New York gide gexeeniiy? |
+| Xoox maca gina? | Can, **malab**, xariir | Malab toost addal akke shaahi addal? |
+| Qunxa saga laqay... iyyeh yaamineenim | Faras qunxa, **laqay qunxa (calf)**, reeda qunxa | Baacoh xaqul taama wakti taneeniiy? |
+| Mayti derri qasa dariifa ayroy fanah makitan geytimta? | Wardi, **ayro dariifa (sunflower)**, tulip | Ku bustaan addal maca baxaak suge? |
+| Leap sanat addal mango ayro geytima? | 365, **366**, 360 | Atu kassitta qunxah ayro yoo waris |
+| Karma kalo wadir mayti waqdi tama? | Qaydaad, **sugum**, kayna | Atu faxxa waqdi mayya? |
 
-## Maaqi kee korooromiyyah esseroora
+## Maaqoy kubba digir saltow
 
-| Essero | Doorit | Kaat walala |
+| Essero | Dooriti | Yab |
 | --- | --- | --- |
-| Zabib maanno xabuk qaxise mara? | Koxxoyta, **Woyna**, Cherries | Zabib maaqi addat haytak sugteenii? |
-| Prunes iyyeenim maanno caxak qaxeenim? | **Koxxoyta**, Belles, Tufax | Ku qaril aah kacan num iyyee? |
-| Fuluul buro (Peanut butter) kee... | **Jelly**, Jiibna, Ham | Qawwalaylah yan makko xabbowta? |
-| Guacamole maggo adda maanat aban? | Misir, **Avocados**, Qiyaar | Koroorom buxat maana baahan? |
-| Thanksgiving ayyantat meqe paay (pie) iyyee? | **Pumpkin (Duba)**, Lemon, Cherry | Manno paay abtak sugtee? |
-| Baseball korooromal maggo mari maydaanal geytima? | 7, **9**, 11 | Manno butta kacantak sugtee? |
-| Baseball korooromal maggo strikes-ik awut tewqee? | Nammay, **Sidiica**, Affara | Koorah korooromtam maacissaa? |
-| Babe Ruth manno korooromal naba migaq luk sugee? | Boks, **Baseball**, Golf | Koorah garbol gactak sugteenii? |
-| Golf korooromi maydaanal maggo boqo tan? | 9, **18**, 24 | Golf korooromtam maacissaa? |
-| Manno korooromal touchdown iyya lakqo geyan? | **Football**, Hockey, Basketball | Ku buxat football wagitak suge num iyyee? |
+| Raisins qidimte... | Plums, **cinab**, cherry | Cunxoh addal raisins dagtaak sugteeniiy? |
+| Prunes qidimte... | **Plums**, fig, tuffaac | Ku buxá addal iyya prunes kicnoowe? |
+| Peanut butter kee... | **Jelly**, jibuuti, lahmi | Qarrisse akke raaqi? |
+| Guacamole mango caalat akah abeenim... | Ater, **avocado**, cucumber | Ayyaamah mayti dips yamateenii? |
+| Mayti pay Thanksgiving addal mango faxximta? | **Dubba (pumpkin)**, limoon, cherry | Mayti pay atu abteeniiy? |
+| Baseball butta aracal mango digireyti geytima? | 7, **9**, 11 | Mayti butta atu taageeniiy? |
+| Baseball addal mango strike out abtam? | Namma, **sidoc**, afara | Atu kubba digirteeniiy? |
+| Babe Ruth mayti kubba digirah yaamine? | Digba, **baseball**, golf | Kubba digir ublak gexeeniiy? |
+| Caadi golf aracal mango booxa geytima? | 9, **18**, 24 | Golf akke mini golf digirteeniiy? |
+| Mayti kubba digir addal touchdown loowtam? | **Football**, hockey, basketball | Ku qari addal iyya football uble? |
 
-## Xayi maxcooca
+## Barte gabitte
 
-Maxcok abuuruk gactam duma baritten afik yamaateeh xabbowtih tewqe. Ni [Finish the saying](/games/finish-the-saying/) korooroma maggo maggom leeh, inki taabisal gaba-kaltam duddan.
+Gaba kalisam nabam waktiih barte afa xoqoysisa, mango wakti sahlan. Ni [Gabitte gaba kalis](/games/finish-the-saying/) digir mango akah geytima, kulli gaba kalisoonuh xukkus.
 
-| Maxco | Doorit | Kaat walala |
+| Gabitte | Dooriti | Yab |
 | --- | --- | --- |
-| Kullayro inki tufax abak tenyek... | **Doktoruk wattowta**, robuk wattowta, muuk wattowta | Ah kok iyyak suge num iyyee? |
-| Saaku ugutta caxaytu geytam... | Baas, **Burtuuka (Ciloo)**, Baabur | Atu saaku marih numtii? |
-| Bakaarit manam xisbik mayisinaay sarrah... | **Dhaltamuk duma**, diicak duma, gaalak duma | Garo bakle dacrisak sugtee? |
-| Gaba-kalten bartaaray kassiisan... | **Geyte bartaara**, bayte bartaara, xayyowte bartaara | Ku garol lakqo dacrise num iyyee? |
-| Qari iyyeenim mannol... | Xalot tan arca, **Sorkocobbax yan arca**, Furnay yan arca | Inki carcat qarih axceh yoo abtem maana? |
-| Gaba-kaban aysuk meqeek... | Dudda, **Mawqa maleek**, gariiruk | Kulli uddur waaqida mari iyyee? |
-| Kulli qilsi qiblit leeh... | **Qado leemih noole**, kowmaata, bartaara | Ku manot meqe fantaaxaw kassiissa? |
-| Taama yabaak... | **Xawuk kaxxa**, muusiqak kaxxa, xanxanak kaxxa | Ah yexce num kassiisa? |
+| Ayro inkih tuffaac... | **Daqtara yexeexe (Doctor away)**, roob yexeexe, dummu yexeexe | Tama atu iyya yok yaabaak suge? |
+| Qunxah kimmiro baahay... | Baas, **cucsu (worm)**, baabur | Atu subac numiiy? |
+| Dorró yimixxigeenik duma dorro ma... | **Xayyoosan (Hatch)**, xiinisan, gabaan | Ku buxá dorro dagtaak sugteeniiy? |
+| Daggoyse penny inkih penny... | **Geyte (Earned)**, bayte, yakkume | Ku buxá addal daggoyse num iyya? |
+| Qari anni... | Bustaan tani, **qalbi tani (heart is)**, kusaaq tani | Arac qari kinniim maca abah? |
+| Gexak meqe... | Qunxa, **waynam (never)**, qadabu | Iyya mango wakti gexaak suge? |
+| Kulli qaynit gide lakqo... | **Sarri (Lining)**, maalko, lacag | Meqe nasiib yoo waris |
+| Abina afitte... | **Yab (Words)**, muuziqa, angaade | Tama yaabaak suge num yoo waris |
 
-## Taah hinnay too tiya esserooray dambiyyi gacsa sinni
+## Gacsah qellitti mali "tama akke too" essero
 
-Ta esseroora kulli caradah meqem kinni, sarra carad koboxak, nummaantoy abaanam faxxinta kaltaah. Esseraay, ankacisaay, isi gacsa kaadu ittal acuy.
+Tama kulli caddoh meqe, wadir caddol inkih gide, gacsah qellitti mali. Essere, abbis, atu gacsa inkih gide yacee.
 
-- Kafeey makko shayi?
-- Baxariro makko caxale qale?
-- Kuta makko muuwa?
-- Karra makko gilala?
-- Paay makko keeki?
-- Saawaraanam makko wagitil sugaanam?
-- Ayroh mawqa makko ayroh qarba?
-- Qarih saal makko qarih duma?
-- Raadiyow makko rekordi?
-- Fancak makko kuka?
-- Rooda makko deezi ful?
-- Baabur safar makko makinah safar?
+- Bun akke shaahi?
+- Baddaari akke qaleela?
+- Kuta akke dummu?
+- Kayna akke karma?
+- Pay akke keeki?
+- Nacaas akke ubleenim?
+- Ayro culma akke ayro cabba?
+- Fooca baranda akke derre bustaan?
+- Radio akke rekordi?
+- Pancake akke ukkuq?
+- Wardi akke daisy?
+- Baabur safar akke kokkobe safar?
 
-Suwwoora lih walal faxxeenik, waraaqatal tewqe ni [Conversation cards](/games/conversation-cards/) korooromaantey wagit.
+Taswiir luk yaabak essero faxek, ni edde yabba haytamma [Yaabak kaarditte](/games/conversation-cards/) digir.
 
-## Dacrisiyyah arci hinnay buttat esseroori korooromiyya mannal gaba-kalan?
+## Dacarsiyya buxal akke butta addal saltow akah abbintam dudda?
 
-1. **Yablon kee yaabben gurral mara dafisa.** Ayti-makina hayyaanam, kullaata hayyaanam, TV kalwaanam.
-2. **Walalah kinni axcuk qimbisa.** "Warrayte ayrootak esseroora luk anioh, kaadu yook aysuk taaxigeenim asmata."
-3. **Kulli essero namma adda aqriyaay doorit nabam yaybula.**
-4. **Maroorik kulli arcak temqe gacsa oggola.** Meqe gacsa kulli num yoobbeh axcuk qimbisa.
-5. **Kulli marah gacsa ixxica,** sarrah walalah yan caagid mara essera.
-6. **Xayi margaqat kataya.** Inki essero tabna daqiiqah xaagool gactek, kabina.
-7. **Gaaliit hinnay taah-hinnay-too-tiya korooromal gaba-kala,** kulli num xabbi caagidal gaba-kalon keh.
+1. **Mari ubleenih yaabenih akah daffees.** Angaacak digre aalat geytimak, meena geytimak, TV xiis.
+2. **Yaabak kinniimih qaddos.** "Nabam ayroh essero liyo, anuuk atu mango taaxigeh akkela."
+3. **Essero kulli namma katta kawisay dooriti naba akah uybulluy.**
+4. **Qari inkih gide yamate gacsa kulli arcibis.** Meqe gacsa elle mari inkih yaabenih gaba kalis.
+5. **Butta inkih gide gacsa yacee,** wohuk lakal yaabak caagid butta essera.
+6. **Mangaali catiy.** Inki essero tabna daqiiqah aydaadu qimbisek, akah cab.
+7. **Gabay akke "tama akke too" esseroh gaba kalis,** kulli num sahli taamah gaba kalisa.
 
-Aka buttaatih gurriitah, picture bingo kee gaaliit kobxisiyya lih, [group activities for care homes](/activities/care-home-groups/) wagita.
+Aki butta taama, picture bingo kee gaba, [dacarsiyya buxaah butta taama](/activities/care-home-groups/) ubul.
 
-## Qokol mannal gariiroonah
+## Wakti plaan ibiddilam faxximta
 
-Numtin rooxi luk yembulleh, cakkum yeeceh hinnay "Anu maaxiga" namma addak maggom yexcek, xabbowsa: nammay dooritul ooba, itta lih gacsa, hinnay taah-hinnay-too-tiya esserooral gaca. Butta inki esserol kulli ayró yabtam faxxek, toh nummaanti meqe gaba-kalto kinni. Qasbi kullumay nummaanti gacsal hinna suge. Meqe marah fantaaxawul marot sugen uddura suge.
+Num cule yabbixeekah yable, taturteh, akke "anu maaxiga" inkih kattak mango yakke, sahlin ab: nammay dooriti fanah oobis, inkih gide gacsa, akke "tama akke too" esseroh ibiddil. Butta inki esseroh ayro kibu yaabak faxek, usuk meqe gide kinni. Hadaf meqe gacsa mali. Meqe marih addal wakti tatrusaanam kinni.

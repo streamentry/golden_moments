@@ -1,36 +1,35 @@
 ---
-title: "Kas bayisso waasisaanam duudan? Xiinisso ittam"
-seoTitle: "Kas bayisso waasimiyya? Xiinisso ittam"
-description: "Lancet Komishiin 2024 kee gulgul xiinisso kas bayisso gabbaaqoytit daggoysiyyah baxxeem, wayteem kee daktar luk yabnam faxximta caagid."
+title: "Dementia kak yaggallem duddah innaa? Qimbisiyyi ma yabbaa"
+seoTitle: "Dementia kak yaggallem duddah innaa? Qimbis ma yabbe"
+description: "2024 Lancet Komisiyon kee gexsô qimbisiyyi dementia riskih caagidil ma yabben, ma yabben, kee doktoor luk kak yabben caagid."
 section: brain-health
 order: 1
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Num kas bayisso waasiselem cakkik ma-xayyoosa. 2024 Lancet Komishiin baaxô
-  bagul kas bayissoh meqe fanti (45% gibdin) 14 gabbaaqoytah sababah lih
-  cindhaanim yeceen, amaa sababoobi korsan duudan waqdit, dhiigih gaba koruk
-  yaniim, ayti kassoowaanam kee sissik miyawoonim cato le. Saynisih xiinissoyli
-  kas xiinissoh tintoobox daggowtam tuybulleem maysax, kas bayisso daggoysiyya
-  meqeeti ma-tascasse. Kulli caalat meqe gurral aban mari mangih kas bayisso
-  luk yanim geytima, kaadu taam numtin maaqiddi hinna.
+  Inki num dementia kak waasin xagana ma duddah. 2024 Lancet Komisiyon
+  yabbeh, addunyâ fan dementia caagidih badam kak garab 14 riski caagidil
+  xagnan, eh yaggallem duddah, dhiig caddadis badi, ankac kak baytem kee
+  jismi abto daggoyse. Qimbiswa faxxin qimbisil xiqqa cato yableeni, kinnih
+  immay dementia xiqqa yaggallem dalil mayan. Badi num "xaqul" inkih abe
+  wayteeh dementia yafeeh, kinnih immay inki numuh dambi mayan.
 keyPoints:
-  - "2024 Lancet Komishiin baaxô bagul kas bayissoh caalootik 45% cindhaanim korsa duudan 14 gabbaaqoytit lih kalti leem yuskuuden. Taam ummattah kalkalo kinuk, kulli numti cakkik heele gaba hinna."
-  - "Gabbaaqo daggoysiyya iyyaanam inkih yan ummattah garil gabbaaqo daggoysiyya kinni. Numtin inki num kas bayisso akak kalatam duuda iyyaanam ma-tascassa."
-  - "Kaxxa xiinissoyli takkeem FINGER, US POINTER kee SPRINT MIND kas yabooysiyyah tintoobol cindha meqe fanti geyen, takkay immay inki manô garrih porogiram kas bayisso korsa axcuk ma-tascasse."
-  - "Alzheimer biyakah kaxxa gabbaaqoytah aaxigen sabab idaltu kinni, kaadu tet korsa ma-duudan. Fayya le manô gurra luk yaniinim mangi mari kas bayisso luk geytima."
-  - "Mangi addat xiinisen heewenta, dhiigih gaba qidbiyya, ayti qokolitte abituukaa kee sissik-miyawoonim, daktar luk wagsiisiyyah qaxme le, usun kalah tan caafiyatik tan idollal kaxxa cato lennik."
+  - "2024 Lancet Komisiyon addunyâ fan dementia caagidih 45% xaqul 14 riski caagidil xagne, toh yaggallem duddah. Toh badi numih xaqul kinni, numih xagana mayan."
+  - "Riski waggallem badi numih chance waggallem yabbe. Inki num dementia kak waasin ma yabbe."
+  - "Kaxxa qimbis FINGER, US POINTER kee SPRINT MIND faxxin qimbisil hinnay xiqqa faxxin dambil xiqqa cato yable, kinnih immay inki qimbis lifestyle program dementia kak waasin dalil ma yable."
+  - "Sanat Alzheimer's kaxxa riski caagid kinni, kaa yaggallem ma duddah. Badi num fayya adat-le kinnih immay dementia yafeen."
+  - "Badi qimbisime caagid, dhiig caddadis badi dawa, ankac cato kee abto, doktoor luk yab faxximta, sabab aka git fayya cato abta."
 faq:
-  - q: "Kas bayisso waasisaanam duudan?"
-    a: "Numtin inki numuh kas bayisso waasisaanam duudaanamaa axcuk tascasse gide mayana. Xiinisso tascasseem tekkeh, dhiigih gaba koruk yan, ayti kassoowaanam kee sigaara qaqiteenim, ummattah addal kas bayissoh fanti daggoysam duuda hido qimbisa waqdi siirisam duuda. Taam kalti gidba kinuk, qahid hinna."
-  - q: "Lancet Komishiin yeceem 45% fanti macah tascassa?"
-    a: "2024 Lancet Komishiin baaxô bagul kas bayissoh caalootik 45% cindhaanim korsa duudan 14 gabbaaqoytit lih kalti leem yuskuuden. Ta kalkalo amaa sababoobi kas bayisso bahha axcuk heeleenimih bagul tanoomik, kutbeh abbiiti gar-kalti inki fanah baaha caagid takkem duudam yuskuuden. Taam ummattah inkittinaane kassissa akke waytek numtin inki numih gabbaaqo ma-kassissa."
-  - q: "Yi idaltu meqe manô garra luk suge koo, macah kas bayisso luk yanim tekke?"
-    a: "Idaltu, genooti kee num gaba kaluuwa waam kas bayissot kaxxa adda le. Lancet Komishiin kutbeh abbiiti ummattah addal gabbaaqo daggoysiyya numtin inki num kas bayisso akak kalatam heela ma-yeceem yuskuuden. Kas bayisso luk yanim num kaxxa garte abeemih tascassit hinna."
-  - q: "65 liggida dabanik lakal kas bayissoh gabbaaqo daggoysiyyah waqdi taturtee?"
-    a: "Lancet Komishiin gabbaaqo daggoysiyya maasaay kaadu waqdi taturtam mayana itta, takkay immay mangi xiinisso manô fanta wagsiisa. Ayti kee inti gabbaaqoytit qidbiyya, sissik miyawoonim kee marâ luk keltaanam idaltut aban heewenta kinni. Sin caafiyatik lih yamqem daktar luk walsita."
-  - q: "Samad qidimitte hido baxsale maaqoobi kas bayisso waasisaanam duudaa?"
-    a: "Inki qidi, maaqo, cato maaqo hido manô garri kas bayisso waasisaanam tascasseem mayana. Sidiica liggidih MIND maaqoh xiinisso kas yabooysiyyagil baxsaale meqe fanti ma-geyne, kaadu fayyissiyyah bayyan computer kas tabsoh porogiramitte xiinissot yembulleh yan meqe fanti leem ma-tuybulle."
+  - q: "Dementia kak yaggallem duddah innaa?"
+    a: "Inki numuh dementia kak waasin dalil-le git ma yan. Qimbisiyyi yabbeh, inki inki riski waggallek, dhiig caddadis badi, ankac kak baytem dawa-le mayan kee tabaako, badi numih dementia chance waggallem hinnay wadir kak yaggallem duddah. Toh chance kinni, xagana mayan."
+  - q: "Lancet Komisiyon 45% xaqul ma yabbe?"
+    a: "2024 Lancet Komisiyon addunyâ fan dementia caagidih 45% xaqul 14 riski caagidil xagne, nazariyan yaggallem duddah. Xaqul toh caagid dementia sabab kinni yabbe, kee katab abe num inki inki caagid badi xaqul sabab kinni yabbe. Toh badi num yabbe, inki numih riski ma yabbe."
+  - q: "Yi awka hinnay yi ina fayya lifestyle-le kinnih immay ma sabab kak dementia yafee?"
+    a: "Sanat, gen kee badi caagid num kak waase wayte dementia addal kaxxa caagid. Lancet Komisiyon katab abe num yabbeh, badi numih riski waggallek inki num dementia kak waasin xagana mayan. Asta inki num dambi-le asta mayan."
+  - q: "65 sanat kak daggoyse dementia riski waggallem wadir innaa?"
+    a: "Lancet Komisiyon yabbeh, riski waggallemuh waktih daggoyse hinnay wadir mayan, dalil badi fanâ waktih caagid kinnih immay. Ankac kee inti dambi dawa, abto kee num luk yan wadir waktih caagid qimbisime. Ku fayya kak yan caagid doktoor luk yab."
+  - q: "Faxxin tamaate hinnay qusba maaqo dementia kak waasin innaa?"
+    a: "Tamaate, maaqo, dawa xiqqa hinnay maaqo dementia kak waasin dalil-le mayan. MIND maaqo sidoc sanat qimbis faxxin xaqul baxsim ma yable, aka maaqo luk, kee dukaan faxxin app qimbis nataafa yable mayan."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -64,139 +63,124 @@ related: [brain-health/risk-factors, brain-health/brain-games, brain-health/diet
 health: true
 ---
 
-Isin kas bayisso luk yan num qokolak tanton tekkek, hido sin xala luk sugeem tableen tekkek, taam waasisaanam duudak sugteem kee sin bagul gactam waasisaanam duudan caagid kassit akkettoonu waytan. Ta gidba saynisih xiinisso cakkik ittam sorkocobbaxiyyah yabitteh xayyossa. Sissik gaba-kaltu: numtin inki num kas bayisso waasiselem cakkik ma-xayyoosa, takkay immay xiinisso garih yan gabbaaqoytit daggoysan duudaanamaa kee ummattah addal daggooysiyya mangi marat kas bayisso akak waasaanam hido siirisaanam duudam tascasse.
+Dementia-le numuh cato abta, hinnay dementia-le yan awka hinnay ina kak yable num, toysa kaa kak waasin innaa, kee koo luk yaggallem duddah innaa, kalah faxximta. Ta warqat qimbisiyyi xaqul ma yabbe, aaxaguk yab kinni. Yab kok: dementia kak waasin inki num duddah mayan, kinnih immay qimbisiyyi yabbeh, inki inki riski kak waggallem duddah, kee badi numuh kak waggallek, dementia-le num xiqqa yaafeen hinnay wadir yaafeen.
 
-Taam aytikumuy kinuk, daktarih gaba-kaltu hinna. Qaxwol nani [medical disclaimer](/medical-disclaimer/) tankiriyyanam kee sin caafiyat wagsiisaamal daktar luk walsitaanam faxximta.
+Ta caagid qarab fayya yab kinni, doktoor yab mayan. Ni [qarab fayya kak waasin](/medical-disclaimer/) aaxag, kee ku fayya caagidil doktoor luk yab.
 
-## Kas bayisso waasisaanam duudan?
+## Dementia kak yaggallem duddah innaa?
 
-Numtin inki numuh kas bayisso waasisaanam duudaanamaa axcuk tascasse geytimte gide mayana. National Institute on Aging (NIA) ittam
-[Alzheimer waasisaanam duudaanamaa tascasseem waqdi mayana](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know),
-takkay immay xiiniseenit tuxxiq le meqe gurri geyaanamaa kee meqeem kee umam baxsak yaniinim yuskuuden.
+Inki numuh dementia kak waasin dalil-le git ma yan. National Institute on Aging (NIA) yabbeh, [Alzheimer's kak waasin inki caagid dalil-le ma yan](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) kinnih immay qimbisiyyi num dalil-le git qimbiseeh, ma yaggalleeh ma yaggallem aaxagak yan.
 
-Xiinisso *tascasseem* tekkeh, garih yan caafiyat caalooti kee manô koroosiyya kas bayissoh fayya le gabbaaqoyta lih kalti le. Amaa gabbaaqo inkih yan ummattah garil daggowta waqdi, kas bayisso luk yan mari daggowtam duuda, hido idaltut gactam duuda. Taam cakkik heele gaba kinnimik kaxxa baxsa le.
+Qimbisiyyi *yablem*: inki inki fayya caagid kee adat dementia badi chance-luk yan. Toh riski badi numuh kak waggallek, dementia-le num xiqqa yaafeen hinnay wadir yaafeen. Toh xaganaak kaxxa baxsim kinni.
 
-Inki meqe tascassit: 2024 Lancet Komishiin gaba-kaltu baaxô bagul kaxxa qidi le baaxooxil (US kee UK lih) idaltut kas bayisso luk yan mari daggowtam tuybulle. Kutbeh abbiiti taam fayya le baritto, caafiyat dacarsiyya kee dhiigih xali daggowtam bahtam takkem duuda axcuk heleen,
-[University College London's summary of the report](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors) tascasseemik.
+Inki dalil-le asta: 2024 Lancet Komisiyon yabbeh, inki inki maal-le baaxo (US kee UK kak daggoyse) addal, dementia-le qiddi numih xaqul waggallem. Katab abe num faxximtaan, toh badi xaqul qilsi fayya, fayya cato fayya, kee dhiig git xiqqa kak baytem sabab kinni, [University College London katab kak yabbeh](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors).
 
-## 2024 Lancet Komishiin tu-geyem maaciya?
+## 2024 Lancet Komisiyon ma yable?
 
-Lancet Komishiin kas bayisso waasisaanam, gaba-kaliiyya kee dacarsiyyah fayda 27 xiinisso-abbob kinuk kulli fanti liggidal xiinisso yabooysa mara. Usun 2024 gaba-kaltul korsa duudan **14 gabbaaqoyta** uskuuden, kaadu baaxô bagul **kas bayissoh fanti (45% cindhaanam)** amaa sababoobi lih cindhaanam yeceen. Kutbeh abbiitih yaballih, amaa sababoobi kalanam duudek ta caalooti *fikrih garral* waasisaanam hido siirisaanam duudak sugte
-([2024 Lancet Commission report](https://doi.org/10.1016/S0140-6736(24)01296-0)).
+Lancet Komisiyon dementia kak waasin, cato kee dacarsi caagidil, 27 dementia qimbisiyyi numih butta kinni, usun xiqqa sanootak xiqqa sanoota dalil kak yableen. Ken 2024 katab **14 riski caagid** yaggallem duddah yabbe, kee **addunyâ fan dementia caagidih badam kak garab (45% xaqul)** kak yan yabbe. Katab abe numih yab: riski kak baytek, ta caagid *nazariyan* kak waasin hinnay wadir yaafeen duddah ([2024 Lancet Komisiyon katab](https://doi.org/10.1016/S0140-6736(24)01296-0)).
 
-Amaa 14 gabbaaqoyta manô fanta kaxxa xiinisso le garral baxsuk:
+14 caagid, dalil kak xayyowem yan waktih xaqul kak baxsimeh:
 
-- **Manô qimbisiyya:** barittoh daggowti.
-- **Manô fanti (40 akak 65 liggidih fan):** ayti kassoowaanam, fayya le LDL ("umi") kolesterol, kas-biyak, amoh booxa, sissik miyawoonim wayti, sukkari, sigaara qaqiteenim, dhiigih gaba koruk yaniim, kibnaan, kee fayya le faranji cabba.
-- **Idaltu waqdi:** marak baxsimiyya, cawoh leelan, kee intih buxo qidbe kaloonim.
+- **Qunxâ waktih:** xiqqa qilsi.
+- **Fanâ waktih (40 kak 65 sanat xaqul):** ankac kak baytem, LDL ("xayi") cholesterol badi, qelbi xayi, matab kak radda, jismi abto daggoyse, diabetes, tabaako, dhiig caddadis badi, jismi badi, kee khamri badi.
+- **Wadir waktih:** numuk kak baxsim, xaafu xayi, kee inti kak baytem dawa-le mayan.
 
-2024 addat osiseen nammay: fayya le LDL kolesterol kee intih buxo qidbe kaloonim. Kaxxa caalooti lih cindha sababoobi ayti kassoowaanam kee fayya le LDL kolesterol (kulli tiya 7% fanti), lakal barittoh daggowti kee marak baxsimiyya (kulli tiya 5% fanti).
+2024 addal namma qusba caagid: LDL cholesterol badi kee inti kak baytem dawa-le mayan. Caagidih badi xaqul yan caagid: ankac kak baytem kee LDL cholesterol badi (7% xaqul), tohuk lakal xiqqa qilsi kee numuk kak baxsim (5% xaqul).
 
-Nanu linom [risk factors guide](/brain-health/risk-factors/) kulli 14 gabbaaqoyta teebullal tuybulle, xiinisso ittam kee abtan duudan caagid wagsiisak.
+Ni [riski caagidih git](/brain-health/risk-factors/) 14 caagid inkih table addal yable, qimbisiyyi ma luk yan kee ma abtam duddah.
 
-### 45% fanti ittam waytaamal kas-leem
+### 45% xaqul ma yabbe?
 
-Ta lambar gar-garral ankacisaanam sahal kinnik, baxsah aaxaguk faxximta:
+Ta xaqul xiqqa kak xayi aaxagitta, toysa xaqul yab xayyoysa:
 
-- **Taam ummattah kalkalo kinni.** Baaxô bagul yan kas bayisso wagsiisa, sin hido sin idaltih gabbaaqo ma-kassissa.
-- **Sabab kee tuxxiq bahtam teceen.** Kutbeh abbiiti kaxxa xiinisso le sababoobi fanah qidiseen, takkay immay garih yan sababoobi inki fanah baaham takkem duuda. Timbulluk, idaltut yan kas-biyak kas bayissoh baaham akke waytek, qimbisiyyah tascassit takkem duuda.
-- **Numtin inki numuh heela ma-taca.** UCL gaba-kaltu gabbaaqo daggoysiyya ummattah garil taamita axcuk, numtin inki num kas bayisso akak kalatam ma-tascassa.
-- **Garih yan fanti ta sababoobil ma-baxxaqa.** Idaltu, genooti kee saynis mari aaxige wee sababoobi garih yan fanti baaha.
+- **Badi numih xaqul kinni.** Addunyâ fan dementia caagid yabbe, ku chance hinnay ku awka hinnay ina chance mayan.
+- **Sabab kee nataafa yabbe.** Katab abe num yabbeh, dalil-le riski caagid koko haysite, kinnih immay inki inki caagid badi xaqul sabab kinni. Xaqul: wadir waktih qelbi xayi inki waktil dementia qunxâ asta kinni, sabab koko mayan.
+- **Inki numuh xagana mayan.** UCL katab yabbeh, riski waggallem badi numih xaqul abta, inki num dementia kak waasin xagana mayan.
+- **Garáb garab ta caagidil baxsim mayan.** Sanat, gen kee qimbisiyyi num aaxagak yan sabab garab kak yan.
 
-## "Gabbaaqo daggoysiyya" kee "waasisaanam" fanta baxsal leem maaciya?
+## "Riski waggallem" kee "kak waasin" baxsim ma yabbe?
 
-**Gabbaaqo daggoysiyya** iyyaanam gabbaaqo daggoynaanam kinni. Kaxxa ummatta dhiigih gaba daggowta tekkek, usun mangi liggidil kas bayisso luk yan mari daggowtam duuda. Takkay immay amaa marak garih yan mari kas bayisso luk geytima.
+**Riski waggallem** chance waggallem yabbe. Badi num butta ken dhiig caddadis waggallek, xiqqa num badi sanoota dementia yaafeen, hinnay kak daggoyse. Inki inki num ta butta addal dementia yaafeen.
 
-**Waasisaanam** iyyaanam tu gactam inkinnah kalatam tascasse. Kas bayissoh garral, taam saynisih xiinisso numtin inki numuh cakkik heeleem hinna.
+**Kak waasin** caagid inkih kak waasin yabbe. Dementia caagidil, qimbisiyyi num ta ayro inki numuh xagana ma duddah.
 
-Xiiniseenit **siirisaanam** wagsiisak yaaben. Lancet Komishiin tascasseem tekkeh, gabbaaqo daggoysiyya kas bayisso qimbissam siirisam duuda kaadu num biyakat suga waqdi daggowtam duuda. Cindha liggida siirisaanam num kee buxah maratah kaxxa meqem kinni.
+Qimbisiyyi num **wadir** caagidil yabban. Lancet Komisiyon qusba dalil yabbeh, riski waggallek dementia kak yaggallem wadir kaxxa, kee fayya xayi luk yan waktih waggallem. Xiqqa sanoota wadir abtam numuh kee kay buquluh kaxxa caagid kinni.
 
-Ta saytil, nanu "gabbaaqo daggoysiyya" kee "lih cindha" axcuk qaxwol fayyisna. "Alzheimer waasisaanam" itta dawwa hido porogiram tableen waqdi, qaxwol heela luk abbaha. NIA daktar luk walsitaanam faxximta itta Alzheimer waasisa itta kinini hido qidbiyya qimbisaanamik duma, usun caafiyat meqee kaloonim hido lakqo habal-owiyya takkem duudanik.
+Ta site addal, "riski waggallem" kee "kak yan" xaqul xaagu. Badi caagid, dawa hinnay program "Alzheimer's kak waasin" xagana yablek, kak dacarsa. NIA yabbeh, Alzheimer's kak waasin xagana dawa hinnay dacarsi inki dawa kak daggoyse doktoor luk yab, sabab toh caagid qataatama, maal baytem, hinnay namma inkih kinni.
 
-## Kaxxa xiinissoyli geytem maaciya?
+## Kaxxa qimbiswa ma yable?
 
-Ummattah caalat wagitan xiinissoyli kalti tascasse. Randomized trials iyyaanama, marak gari porogiramal kaadu gari wagittaamal fanteenim, kaxxa xiinisso kinni. Kaxxa xiinissoyli geyteem taama:
+Yable qimbis (numuh waktih addal ma yaggallem yable) caagid yable. Randomized qimbis, numuh program hinnay butta chance-luk kak baxsime, kaxxa qimbis kinni. Aka kaxxa qimbis ma yable:
 
 ### FINGER (Finland)
 
-FINGER xiinisso 60 akak 77 liggid fanah yan 1,260 num kas bayissoh fayya le gabbaaqo lennik culsen. Fanti namma liggidih porogiram (maaqoh gaba-kaltu, gabat-qagita, computer kas tabso kee sorkocobbax dacarsiyya) geye; garih yan fanti ummattah caafiyat aytikumuy geye. Porogiram geye mari kas tintoobol cindha meqe fanti tuybulle, kaxxa baxsa tekkeem maysax
-([FINGER trial in The Lancet](https://pubmed.ncbi.nlm.nih.gov/25771249/)). Xiinisso tintooboh gaba-kaltu xiinise akke waytek kas bayisso luk yaniinim ma-xiinisse.
+FINGER qimbis 1,260 num (60 kak 77 sanat) dementia riski badi-le kak haysite. Garab namma sanat program: maaqo yab, jismi abto, computer faxxin abto kee qelb kee dhiig git fayya qimbis; garab aka fayya yab xiqqa haysite. Program butta faxxin qimbisil xiqqa xayyowte, xiqqa kinnih immay xaqul baxsim ([FINGER qimbis The Lancet addal](https://pubmed.ncbi.nlm.nih.gov/25771249/)). Qimbis qimbis nataafa yable, dementia asta mayan.
 
 ### US POINTER (United States)
 
-US POINTER 60 akak 79 liggid fanah yan 2,111 num sissik-miyawoonim wayti, maaqoh daggowti kee gabbaaqoytit luk suge mara culsen. Nammey fanti sissik-miyawoonim, kas taama, meqe maaqo, marâ luk keltaanam kee sorkocobbax dacarsiyyah qidbeen. Inki fanti kaxxa qokol luk suge; garih yan fanti isi garih abe. Namma liggidal kas tintooboh gaba-kaltu **nammey** fantil meqee tekke, kaadu qokol geye fantil daggowuk meqe
-([US POINTER trial in JAMA](https://pubmed.ncbi.nlm.nih.gov/40720610/)). Kutbeh abbiiti ta baxsa kulli ayro manô garral fayda leem aaxaguk wadirih xiinisso faxximta itte. Tu abee kal suge fanti ane weemik, porogiramitte tuxxiq leem kaxxa garral ma-tascasse.
+US POINTER 2,111 num (60 kak 79 sanat) jismi abto daggoyse, maaqo xayi-le kee aka riski caagid-le kak haysite. Namma butta inkih jismi kee faxxin abto badi, maaqo fayya, num luk yan kee qelb fayya kak qimbisse. Inki butta program dalil-le haysite; aka butta isi isi haysite. Namma sanat addal, faxxin qimbis nataafa **namma butta** inkih xayyowte, dalil-le butta xiqqa badi ([US POINTER qimbis JAMA addal](https://pubmed.ncbi.nlm.nih.gov/40720610/)). Katab abe num yabbeh, badi wadir qimbis faxximta, baxsim ayroh addal caagid-le innaa aaxaguk. "Inki caagid abe wayte" butta ma yan, qimbis program namma butta ma cato abte caagid aaxaguk ma duddah.
 
-### SPRINT MIND (dhiigih gaba)
+### SPRINT MIND (dhiig caddadis)
 
-SPRINT MIND 50 liggida kee dabanik yan 9,361 US mari fayya le dhiigih gaba luk culsen. Usun daggowti dhiigih gaba heela (amo lambar 120 cindha) hido ummattah heela (140 cindha) baxsani. Daggowti heela **cindha kas daggowti** (mild cognitive impairment), kas bayissoh duma tama kassi gabbaaqo, meqe gurral daggoysse. **Kas bayissoh takkem duuda caalat**, daggowti heelah fantil cindha mari geytima, takkay immay baxsa kaxxa xiinissot ma-tuybulle. Xiinisso sissikuk qaqitte kaadu qambalen gide kas bayisso ma-tekke, ta caagid baxxaqisaanamah daggowuk sugte
-([SPRINT MIND in JAMA](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
+SPRINT MIND 9,361 US num (50 kee kak awla) dhiig caddadis badi-le qimbise. Waggalle dhiig caddadis xaqul (bad num 120 kak xiqqa) hinnay xaqul (140 kak xiqqa) kak baxsime. Waggalle xaqul **xiqqa faxxin dambi** waggallem, faxxin kee qimbis dambi dementia kak daggoyse yan. **Dementia xaqul** waggalle butta addal xiqqa yan, kinnih immay baxsim xaqul mayan. Qimbis wadir xaganaah, dementia xiqqa yan, toysa qimbis xiqqa kinni ([SPRINT MIND JAMA addal](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
 
-### Xiinissoh gaba-kaltitte baxxeem maaciya?
+### Qimbiswa inkih ma yabbe?
 
-2021 Cochrane gaba-kaltu sagla kaxxa xiinissoyli 18,000 marak kaxxa luk culsen. Kas tintoobol cindha meqe fanti geyen, takkay immay namma xiinissol **kas bayisso luk yan mari giddah baxsa ma-tuybulle**
-([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
+2021 Cochrane qimbis sagla kaxxa qimbis (18,000 num) inkih haysite, badi riski inkih kak waasin program. Faxxin qimbisil xiqqa cato yable, kinnih immay **dementia-le num xiqqa yaggallem xaqul baxsim ma yan**, namma qimbis addal ([Cochrane multi-domain qimbis](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
-2017 gaba-kaltu National Academies of Sciences, Engineering, and Medicine abeem, NIA tuybulleem, sidiica garral "meqe takkay immay cakkik tascassee wayta" fanti tuybulle: dhiigih gaba dacarsiyya, sissik miyawoonim fayyisaanam, kee kas tabsiisaanam.
+2017 National Academies of Sciences, Engineering, and Medicine qimbis, NIA yabbeh, sidoc abtoh "dalil-le kinnih immay xaqul mayan" yable: dhiig caddadis badi cato, jismi abto badi, kee faxxin qimbis.
 
-## Qimbisan waqdi tuxxiq lee?
+## Ma waktih addal kak baxsimta innaa?
 
-Lancet Komishiin ittam gabbaaqoytit sahal waqdit daggoysaay derreexeh daggowuk sugeenim: "sahalu meqe" kee "derreexu meqe." Kaadu gabbaaqo daggoysiyya inkinnah sahalu wayta hido waqdi taturta axce kaloonim faxximta. Mangi xiinisso manô fanta wagsiisa (40 akak 65 liggid fan), takkay immay inti gabbaaqoytit kee marak baxsimiyya idaltut aban waqdi tuxxiq le.
+Lancet Komisiyon yab: riski qunxâ waktih kak waggalle kee wadir waktih xaqul waggalle: "qunxâ, xayyow" kee "wadir, xayyow". Yabbeh, riski waggallemuh waktih daggoyse hinnay wadir mayan. Dalil badi fanâ waktih (40 kak 65 sanat) caagid, kinnih immay inki inki caagid, inti kak baytem kee numuk kak baxsim, wadir waktih riski kinni, wadir abto caagid-le.
 
-Gaba-kaltu gabbaaqoyta luk derreexeh sugeenim kaxxa tuxxiq leem tascasse. Timbulluk, manô fantal qimbisa sukkari idaltut qimbisamuk kaxxa adda le.
+Katab yabbeh, wadir waktih riski kak yan num kaxxa caagid yable. Xaqul: fanâ waktih diabetes wadir waktih diabetes kak kaxxa caagid kinni.
 
-## Kas bayissoh gabbaaqo kulli numuh inki giddah yanii?
+## Dementia riski num inkih innaa?
 
-Malee. Komishiin geytem tekkeh, cindha kee fanti lakqo le baaxooxil yan mari, cindha marooba kee lakqo wayti le mari ta gabbaaqoytit mangih luk yanim, toomik kas bayisso sahal liggidal geytima. Mangi gabbaaqoytit usun doore ween caalooti lih cindha, timbulluk cindham bariteen baritto, cawoh leelan, kee meqe maaqo sahaluk geytimaanam.
+Mayan. Komisiyon yableh, xiqqa kee fan maal-le baaxo num, xiqqa butta num kee xiqqa maal-le num badi ta riski haysitan, toysa dementia qunxâ sanat yaafeen. Badi riski num kak doorite wayte caagidil xagnan, urruh waktih qilsi fayya, usun yaan baaxoh xaafu, kee fayya maaqo xiqqa maal-le kee xaqul yan innaa.
 
-Toomih sabbatah Komishiin gaba-kaltu doolat kee numtin mara lih kassissa: kulli cindhamah meqe baritto, meqe cawo, sigaara daggoysiyya, sukkari kee carbo maaqot daggoysiyya, kee ayti qokol faxximta maratah yeceenim. Kulli numti taama faxximta, takkay immay manol yan baaxo kaxxa adda le. Kas bayisso luk yan num maaqiddi heeweenimih inki sabab taama.
+Toh sabab kinni Komisiyon yab dawla kee num inkih xaqul yan: urru inkih qilsi fayya, xaafu xayi xiqqa, tabaako waggallem caagid, dukaan kee restorang addal sukkar kee cassab xiqqa, kee ankac cato inkih kak faxximta numuh. Numih abto caagid-le, kinnih immay num yaan addunyâ caagid-le. Toh aka sabab kinni inki num asta xaqul dambi-le kak taama.
 
-## Ta xiinissoh cakkik tan kaxxoobi maaciya?
+## Ta qimbisiyyi dalil ma yabbe?
 
-- **Kas bayisso gactam mangi liggida abbaha**, takkay immay mangi xiinisso nammak konoyu liggida fan takke. Kas bayisso wagsiisaamal xiinisso derreexe liggiditte faxxa.
-- **Mangi xiinisso kas tintoobox xiinisa.** Tintoobol meqem geyaanam kas bayisso luk yan mari daggowtam hido manô garri sahaluk yanim ma-tascassa.
-- **Xiinisso culan mari mangih caafiyat le** kee baritto le mara. Lancet Komishiin tascasseem mangi xiinisso fayya le lakqo le baaxooxik tama kaadu cindha marooba daggowuk yaniinim.
-- **Garih yan sababoobi nammey garral taamita.** Sissik miyawoonim wayti hido marak baxsimiyya kas bayissoh sabab akke waytek qimbisiyyah tascassit takkem duuda.
-- **Maaqoh xiinissoyli meqe gaba-kaltu ma-baahin.** Sidiica liggidih MIND maaqoh xiinisso kas yabooysiyyagil baxsaale meqe fanti ma-geyne. Nanu linom [diet guide](/brain-health/diet/) wagita.
-- **Samad qidimitte kas bayisso waasisaanam ma-tascasse.** Nanu linom [brain games and dementia](/brain-health/brain-games/) wagita.
-- **Somaanam numtin addal cindha xiinisso le**, kaadu idaltut gabbaaqo takkem duuda. Nanu linom [fasting guide](/brain-health/fasting/) wagita.
+- **Dementia badi sanoota kak yaggallem**, kinnih immay badi qimbis namma kak konoy sanat. Dementia isi qimbis, qimbis nataafa koko mayan, kaxxa wadir kee kaxxa qimbis faxximta.
+- **Badi qimbis faxxin qimbis yable.** Qimbisil xiqqa xayyowtem dementia xiqqa yaggallem hinnay ayroh addal xayyowem xaqul mayan.
+- **Volunteer num badi fayya-le** kee badi qilsi-le num kak xiqqa. Lancet Komisiyon yabbeh, dalil badi maal-le baaxo kak yan, kee xiqqa butta num xiqqa yanin.
+- **Inki inki caagid namma git yan.** Jismi abto daggoyse hinnay numuk kak baxsim dementia qunxâ nataafa kinni, sabab koko mayan.
+- **Maaqo qimbis xaqul mayan.** MIND maaqo sidoc sanat qimbis faxxin xaqul baxsim ma yable, aka maaqo luk. Ni [maaqo git](/brain-health/diet/) aaxag.
+- **Faxxin tamaate dementia kak waasin dalil-le mayan.** Ni [faxxin tamaate kee dementia git](/brain-health/brain-games/) aaxag.
+- **Sawm numih dalil xiqqa**, kee qiddi numuh qataatama. Ni [sawm git](/brain-health/fasting/) aaxag.
 
-## Num kulli caalat "meqe gurral" abek, maacih kas bayisso luk geytima?
+## Inki num "xaqul" inkih abe, toysa ma sabab kak dementia yafee?
 
-Kas bayisso manô dooriti gaba kinnimik kaxxa adda lennik. NIA ittam
-[idaltu Alzheimer biyakah kaxxa gabbaaqoyta](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease),
-kaadu num korsa ma-duuda. Genooti adda le. Saynis mari mangi marat Alzheimer maacih tamaam cakkik ma-aaxiga. Kulli 14 gabbaaqoytit kallek way, Lancet Komishiin fanti kaxxa marat ma-baxxaqa.
+Sabab dementia dooritih nataafa koko mayan. NIA yabbeh, [sanat Alzheimer's kaxxa riski caagid kinni](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease), inki num kaa yaggallem ma duddah. Gen caagid-le. Kee qimbisiyyi num Alzheimer's badi numuh ma sabab kak yan aaxagak mayan. 14 riski caagid inkih kak baytek, Lancet Komisiyon isi xaqul badam kak garab caagid baxsim mayan.
 
-Tohuk sabbatah isin qagita abe, meqe maaqo qomme, sigaara qaqite weeh kas bayisso luk yan num qokolak tanton tekkek, sin garik hido ken garik maaqiddi ma-tekke. Isin kas bayisso luk tanton tekkek, taam sin maaqiddi hinna. Guilt hido isi wacaysiyya mangi buxaaxol geytimta, takkay immay toh faxxiime kaltoomi. Kulli ayro faxximtam asgalla, inkittinaane kee meqe ayroora kinni, kaadu nanu linom [activity ideas](/activities/ideas/) kee [caregiver self-care guide](/caregiving/caregiver-self-care/) qimbisiyyah meqe iddo.
+Toysa jismi abto abe, maaqo fayya yable, tabaako abe wayte, kinnih immay dementia-le yan numuh cato abta, toysa usun dambi mayan, ati dambi mayan. Ati dementia-le num kinnit, ku dambi mayan. Buqul addal dambi faxxim badi, kinnih immay dambi mayan. Ta ayro caagid: xagana, num luk yan kee ayro fayya, kee ni [abto faxxin](/activities/ideas/) kee [cato abe num isi cato git](/caregiving/caregiver-self-care/) xayyowem git kinni.
 
-## Daktar luk wagsiisiyyah qaxme le takkeytit maaciya?
+## Doktoor luk ma caagidil yabta duddah?
 
-Ta idollal mangi addat xiinisen. Daktar checkup garil wagsiisiyyah qaxme le, usun sorkocobbax, rooci kee isi garih manô qaxme lennik, kas bayissot le fanti maaciyya takkay.
+Ta caagid badi qimbisime. Qimbis waktil yab faxximta, sabab badi qelb fayya, qelbi kee isi cato cato abta, dementia caagid ma yaggallem koko.
 
-1. **Dhiigih gaba.** Sin lambar maaciya kee sin giddah yamqem essera. Lancet Komishiin 40 liggidal amo lambar 130 hido cindham heela abaanam tascasse, takkay immay idaltuh faxximtam caafiyatik tan.
-2. **Ayti.** Ayti xiinisso essera, kaadu ayti qokoli cato lee essera. Nanu linom [hearing guide](/brain-health/hearing/) xiinisso baxxaqisa.
-3. **Inti.** Intih xiinisso aba, kaadu cataracts hido inti buxo qidbiyya duudaanamaa essera.
-4. **Kolesterol.** LDL kolesterol xiinisaanam faxximtaa kee korsiyya faxximtaa essera.
-5. **Sukkari.** Sukkari luk tanton tekkek, meqe gurral qidbiyya essera.
-6. **Kas-biyak.** Kas-biyak geytima kaadu qidban duuda. Namma saftaak kaxxa kas-daggooti luk sugteenik daktarah warisa.
-7. **Sigaara kee faranji cabba.** Sigaara cabaanamah cato kee faranji cabbah heela essera.
-8. **Miyawoonim.** Sin caafiyatik lih yamqe sissik miyawoonim essera. Nanu linom [exercise guide](/brain-health/exercise/) fikraditte le.
-9. **Amo dacarsiyya.** Baisikil kee gabat-qagitah helmet giga, kaadu radaanam waasisaanam essera.
-10. **Marâ luk keltaanam.** Marâ luk yanoonim meqe manô garra kinni. Nanu linom [social connection](/brain-health/social-connection/) kee [sleep](/brain-health/sleep/) wagita.
+1. **Dhiig caddadis.** Ku xaqul ma yan kee kuuh ma xaqul kinni doktoor kak yab. Lancet Komisiyon yabbeh, 40 sanat kak bad num 130 hinnay kak xiqqa xaqul, kinnih immay qiddi numuh xaqul isi fayya kak yan.
+2. **Ankac.** Ankac qimbis kee ankac cato cato abtam duddah doktoor kak yab. Ni [ankac git](/brain-health/hearing/) qimbisiyyi yable.
+3. **Inti.** Inti qimbis badi ab, kee inti dambi (cataract) dawa-le innaa doktoor kak yab.
+4. **Cholesterol.** Ku LDL cholesterol qimbisime faxximta kee inki caagid yaggallem faxximta doktoor kak yab.
+5. **Dhiig sukkar.** Diabetes-le kinnit, xaqul kaa haysittam doktoor kak yab.
+6. **Qelbi.** Qelbi xayi badi kinnih immay dawa-le. Namma sabti kak taturtem qelbi xayi hinnay caagidik faxxin baytek, ku doktoor kaa yab.
+7. **Tabaako kee khamri.** Tabaako kak waasin cato kee khamri xaqul doktoor kak yab.
+8. **Abto.** Kuuh ma abto xaqul kinni doktoor kak yab. Ni [jismi abto git](/brain-health/exercise/) faxxin-le.
+9. **Matab cato.** Baskilet kee tamaate addal kofiy xagar, kee kak radda kak waasin doktoor kak yab.
+10. **Num luk yan.** Aka num luk waktih fayya caagid kinni. Ni [num luk yan git](/brain-health/social-connection/) kee [rako](/brain-health/sleep/) aaxag.
 
-Dawwa, maaqo, cato maaqo, somaanam hido gabat-qagita korsa anamik duma, daktar luk duma walsita, sorkocobbax biyak, sukkari, radah taarik, hido kas bayisso luk tanton tekkek.
+Dawa, maaqo, dawa xiqqa, sawm hinnay jismi abto yaggallek daggoyse, doktoor luk yab, qelbi dambi, diabetes, kak radda, hinnay dementia-le kinnit.
 
-## Daktar luk walsita
+## Doktoor luk yab
 
-Sin nafsik hido kalah tan numuk kassi hido kas korsiyya tableen tekkek, daktar appointment aba. NIA ittam
-[kassi gabbaaqoytit kalah tan sababoobi lennim duuda](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging),
-timbulluk dawwah gaba, thyroid biyak, kas-biyak hido vitamin B12 daggowti, kaadu ta sababoobi qidbita waqdi kassi gabbaaqoytit gaba kala. Nanu linom [warning signs guide](/brain-health/warning-signs/) wagitan duudan caagid baxxaqisa.
+Ati hinnay aka num faxxin hinnay qimbis yaggallem yablek, doktoor waktih haysit. NIA yabbeh, [qimbis dambi aka sabab-le](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging), dawa nataafa, thyroid dambi, qelbi xayi hinnay vitamin B12 xiqqa, kee inki inki dambi sabab dawa-lek kak baytem. Ni [asta git](/brain-health/warning-signs/) ma yablem yabbe.
 
-**Sissik caafiyat gaba-kaltu geya** sissik garrih korsiyyah: sissik garrih kas-finqilla, inki gabah xiinaana hido qimbisiyya, yabiyyah gibda, hido kaxxa amo-biyak stroke hido kalah tan sissik gabbaaqoytah tascassit takkem duuda. 15 wacaysita.
+**Qataatama cato** qunxâ yaggallemuh: qunxâ faxxin, garab xiqqa hinnay garab xagar, yab xiqqa, hinnay matab dambi kaxxa istirook hinnay aka qataatama asta kinni. Agat qaxmeqe caagidi xayyos.
 
-## Golden Moments kah cattam anuk tan iddo
+## Golden Moments ma xaqul yan
 
-Golden Moments sahaluuk itta luk aban qidimitte xayyossa, timbulluk
-[conversation cards](/games/conversation-cards/),
-[picture bingo](/games/picture-bingo/) kee
-[calm breathing pause](/games/calm-breathing/). Usun wallaysiyya kee ittal sugaanama kinni. Usun qidbiyya hinna, kaadu kas bayisso ma-waasisaana kaadu ma-siirisaana.
+Golden Moments abto qusba abta, [yab kart](/games/conversation-cards/), [sawir bingo](/games/picture-bingo/) kee [xagana neef](/games/calm-breathing/). Usun xagana kee inkih waktih caagid kinni. Usun dawa mayan, dementia kak waasin hinnay waggallem mayan.

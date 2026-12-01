@@ -1,33 +1,33 @@
 ---
-title: "Kas-dhab Sababitte: Lancet Komision Xayyoose 14 Sababa"
-seoTitle: "Kas-dhab Sababitte: 14 Lancet Sababitte"
-description: "2024 Lancet Komision xayyoose kas-dhab korisa 14 sababa, manô daqaarah, xiinissah gersiik kee dooktor luk walalsitanim."
+title: "Dementia Keelelalloh Sababitte: Lancet Komishin Baxxaabak 14"
+seoTitle: "Dementia Keelelalloh Sababitte: Lancet 14 Sababitte"
+description: "2024 Lancet Komishin baxxaabak dementia keelelalloh 14 sababitte, manol tanih wakti, kusaaqih qellisso celtam kee doktori luk mawqaal elle tabtuh."
 section: brain-health
 order: 2
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  2024 Lancet Komision korsimiyya duuda 14 kas-dhab qanbi sababa xayyoose:
-  baran dhab, ayti kale, caxlafe LDL kolesterol, rufto dhab, amô biyaakita,
-  moyyaqu dhab, sukkar biyak, sigaara cabiyya, dhiigiik feyya, mango nabsit,
-  caxlafe farqe cabiyya, marak baxsimiyya, cawoy finqitimte kee urrisiyya
-  male inti dhiiqo. Ittaluk addunyah addat geytima biyakik 45% edde koboxsitaana,
-  kullumuk numuk kalal gaba-kalteh suge waytam luk.
+  2024 Lancet Komishin baxxaabak dementia keelelalloh 14 milallaagimta sababitte:
+  daggo baritto, angoyyah abitto, nabam LDL kolesteroole, calayli, qaafiyatih
+  dagaaqe, soolok maqnaane, sokkar-biyyaak, sigaar cabiyya, nabam qasri dhiibba,
+  qellam kaxxa xiyaw, mango alkool cabiyya, ayyuntiino, qari igirah qasri, kee
+  daylissam aymatah abitto. Inkih baadal yakkeenim tan, baadak kaal 45% caalatal
+  celtam, faxximtam numuh digaalá mayana.
 keyPoints:
-  - "Tama 14 sababa kulli numuk manô gidih tunkulle: inki sababi dago manot, taban sababi manô garbat, kaadu sidiica sababi kaxxa manot."
-  - "Ayti kale kee manô garbal yan caxlafe LDL kolesterol, kulli tiya addunyah kas-dhabik 7% lih koboxsita, inki sababak bahta kaxxa dacsi kinni."
-  - "Ta darsiina addunyah marah yeceen gactek gacta kinni, sabab kee yabto celtaamah. Gari xiqte baxsaleh tan sababak tano duudda."
-  - "Umri kee nasabi (genes), num kaluu deemewam, naba qanbi sababitte kinni. Ta 14 sababa daggoysiyyam num kas-dhabak kalalu duudaaxik baxxaqqa maleh."
-  - "Aban gersi gexsit, dhiigpresser, ayti kee inti dhiiqo dacrisiyya, gersi fayyah kayfi kinni kaadu dooktor luk walalsitanim meqe."
+  - "14 sababitte manol inkih tan wakti edde yabbixeenih: inki qunxaaneytah, taban fan wakti, kee sidoc later wakti."
+  - "Angoyyah abitto kee fan wakti nabam LDL kolesteroole, baadak kalah inkih baadal yakkeenim tan, dementia caalat baadak kaal 7% caalatal celtam, inkih sabab kalah kaxxam faxxiime."
+  - "Tama boqooxa baadak amoh seecoh caddo kinni, sabab kee xalu duugumih tascasse. Inki inki angaaraw qellissoh elle duugum akke waytam dudda."
+  - "Karma kee gini, num milaagim madudda, usunuk kaxxam keelelalloh sababitte kinnoonuh. 14 sababitte daggoysa hayisaanam, num dementia kaluh yacuyyaanam digaalá mayana."
+  - "Mango taama, qasri dhiibba, angoyya kee ayma elle edde gorrisiyya, kalah caafiyatih fayya le kinnoonuh, doktori luk mawqaal elle tabtuh faxximta."
 faq:
-  - q: "Kas-dhabak korsimiyya duuda 14 sababa iyyaayi?"
-    a: "2024 Lancet Komision xayyoose sababitte: baran dhab, ayti kale, caxlafe LDL kolesterol, rufto dhab, amô biyaakita, moyyaqu dhab, sukkar biyak, sigaara cabiyya, dhiigiik feyya, mango nabsit, caxlafe farqe cabiyya, marak baxsimiyya, cawoy finqitimte kee urrisiyya male inti dhiiqo kinni. Ittaluk addunyah addat geytima kas-dhabik duma-garb edde koboxsitaana."
-  - q: "Kas-dhab sababittek baxaabaxsituk aysuk dambiyyi kaxxa sababi iyyihi?"
-    a: "Addunyah maral, Komision ayti kale kee manô garbal yan caxlafe LDL kolesterol kulli tiya 7% addunyah biyakat koboxsitam ceelisa, tohuk lakal baran dhab kee marak baxsimiyya 5% kulli tiyah edde koboxsita. Numuk iyyi sababi kaxxam kaah fayyah tayse dooktor luk walalu meqe."
-  - q: "2024 sanatal namma cusub sababa edde erreenii?"
-    a: "Yeey. 2024 riporte manô garbal yan caxlafe LDL (uma) kolesterol kee kaxxa manol urrisiyya male inti dhiiqo, 2020 xayyoowte 12 sababat edde oggole. Komision 7% kee 2% biyakat koboxsitam tece."
-  - q: "Umri korsimiyya duuda sababaa?"
-    a: "Maleey. Umri Alzheimer biyakak kaxxa sababa kinni, korsiyya maduuda. Nasabi (genes) kaadu qidda luk yan. Ta warqatal yan 14 sababi xiinissah gersi korsimiyya duuda axcuk xayyooseh yanim kinni."
+  - q: "Dementia keelelalloh 14 milallaagimta sababitte maca?"
+    a: "2024 Lancet Komishin daggo baritto, angoyyah abitto, nabam LDL kolesteroole, calayli, qaafiyatih dagaaqe, soolok maqnaane, sokkar-biyyaak, sigaar cabiyya, nabam qasri dhiibba, qellam kaxxa xiyaw, mango alkool cabiyya, ayyuntiino, qari igirah qasri, kee daylissam aymatah abitto baxxaabe. Inkih baadal yakkeenim tan, baadak dementia caalat garabuk kalah celtam."
+  - q: "Dementia keelelalloh sababittel inkih kaxxam faxximta tani ayti?"
+    a: "Baadak mara kaal, Komishin fan wakti angoyyah abitto kee nabam LDL kolesteroole inkih baadal yakkeenim tan caalat 7% caalatal celtam, kaadu daggo baritto kee ayyuntiino inkih baadal yakkeenim tan 5% caalatal celtam yekke. Inki numuh ayti sababitte kaxxam faxximtaanam, isi caafiyatih xaalat edde cabtam kinni, tohih doktori inkih meqe katayyah kinni."
+  - q: "2024 sanat osissimte nammay sababitte tani?"
+    a: "Yeey. 2024 gabaxxaqi 2020 sanat baxxaabime 12 sababitte fan wakti nabam LDL (uma) kolesteroole kee later wakti daylissam aymatah abitto ossise. Komishin usun inkih baadal yakkeenim tan caalat 7% kee 2% caalatal celte."
+  - q: "Karma milallaagimta keelelalloh sabab kinni?"
+    a: "Male. Karma Alzheimer biyaakih baxxaabak yaaxigeenimi inkih kaxxam keelelalloh sabab kinni, usuk milaagim maduuda. Giniik kalah geyto le. Ta gali elle tan 14 sababitte kusaaqih qellisso milaagimta akke dudda yable."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -49,80 +49,122 @@ related: [brain-health/can-dementia-be-prevented, brain-health/hearing, brain-he
 health: true
 ---
 
-Qanbi sababi axceenim biyak numul yemeetem kee kaxxam geytimaanamih gersi kinni. Toh kulli uddur sababa axcek mawaagita, kaadu inki sabab luk sugeenim kas-dhab lito axce kalta. Ta warqat 2024 Lancet Komision korsimiyya duuda axcuk xayyoose kas-dhabak 14 sababa, xiinissah gersi edde koboxsitam, kee dooktor luk walalsitanim kaxxa baxxaqqal tacee.
+Keelelalloh sabab, biyaak geytuh nabam kaxxam akke waytam luk celtam caagid
+kinni. Usuk inkih addat inkih waqdi sabab mahinna, tohum geytim kee atu
+dementia geytaanam maay meaninna. Ta gali 2024 Lancet Komishin milaagimta akke
+dudda yable dementia keelelalloh 14 sababitte, kusaaqih qellisso maca luk
+celte, kee doktori luk atu mawqaal elle tabtuh duddam baxxaabeyna.
 
-Kaxxa baxxaqqa geyoomaah, naba farrintitte fanah, [Kas-dhab korsimiyya duudaa? Xiinissa ittam](/brain-health/can-dementia-be-prevented/) gexsitik qimbisa. Ta warqat umman marah tan gersi kinni, dooktorik farrin kalta; ni [dooktorik baxxaqqa](/medical-disclaimer/) gubal yaabe.
+Kaxxam xaagu yubleek, kaxxam mokkoritte maca geyteenim edde anuk,
+[Can dementia be prevented? What the research says](/brain-health/can-dementia-be-prevented/)
+wak fanah qimbis. Tah amolle oyti kinni, qaafiyatih dacrisi mahinna; nanu
+[qaafiyatih qaddoysiyya](/medical-disclaimer/) ubul.
 
-## Kas-dhabak 14 sababa iyyaayi?
+## Dementia keelelalloh 14 sababitte maca?
 
-[2024 Lancet Komision](https://doi.org/10.1016/S0140-6736(24)01296-0),
-27 kas-dhab xiinissah marak gaba-kaltu luk yantifiqeenim, korsimiyya duuda 14 sababa ittaluk addunyah addat geytima kas-dhabik 45% celtaamal baxxaqise. Guba elle tan kulli sababah gersi addunyah koboxsat Komision tece gacta kinni, qaxaamat korsinteh. Gari mari mangom sababa ittat luk yanimih sabbatah, lakqo itta culteh 45% tekke.
+[2024 Lancet Komishin](https://doi.org/10.1016/S0140-6736(24)01296-0),
+27 dementia kusaaqisse qembiseenih, 14 milallaagimta sababittek baadal yakkeenim
+tan, baadak dementia caalat kaal 45% caalatal celtam yekke. Gubal tan inkih
+sababih boqooxa, Komishin baadak usuk luk celtam caalatih faxxi caddoh qellise,
+inkih loowoh saytuume. Loowoh elle osimteh, mango mari mango keelelalloh geytoonuh,
+tohih sabbatah 45% yakkeenih, kaxxam maduudinna.
 
-| Qanbi sababa | Manô daqaara | Kotti gacta | Xiinissa edde koboxsittam | Atu abo duddam |
+| Keelelalloh sabab | Manol tanih wakti | Caalatih faxxi | Kusaaqih qellisso celta | Atu abtuh dudda |
 | --- | --- | --- | --- | --- |
-| Baran dhab | Dago mano | 5% | Madrasat dago sanoota sugeenim kaxxa qanbi lih koboxsita. Manô garbal kas luk yan gexsit dacrisiyya korsiyya celta, dago baran luk yan maray akke way. | Kulli umril baritto kee kas korsa gexsit dacrisa: aqriyya, farakka gexsit, baritto, gersî luk digir. |
-| Ayti kale | Manô garba | 7% | Urrinte wayte ayti kale kaxxa qanbi lih koboxsita. Maray uddur gexsitik cata ayti caawiyta faydissam dago qanbi lih koboxsita. | Ku ayti intifiqa. Ayti caawiyta kok cattam essera, yecen tektek edde xaxa. Naba qaagook ayti dacrisa. |
-| Caxlafe LDL kolesterol | Manô garba (40 sanatak warrayak) | 7% | Manô garbal yan caxlafe LDL ("uma") kolesterol kaxxa qanbi lih koboxsita. Statins xatayan mari dago qanbi luk yanim darsiina tascasse, takkay immay kaxxa manol koboxsewayte. | Dooktorik kolesterol intifiqaanim kee tu edde abaanim essera. |
-| Rufto dhab | Manô garba | 3% | Rufto dhab kaxxa qanbi lih koboxsita. Kaxxa manol, rufto dhab kas-dhabih qimbô kasli akke duuda. | Kaxxa rufto dhab namma saamantuk warrayteh tektek dooktorik ixxica. Rufto dhab urrisiyya le. |
-| Amô biyaakita | Manô garba | 3% | Kulli umril yemeete amô biyaakit, isportik yemeetem takkay immay, kaxxa qanbi lih koboxsita. | Baskeel kee isportil amo dacrisiyta xaxa. Radak kalal essera. Amô biyaakitak lakal farta kee intifiqa. |
-| Moyyaqu dhab | Manô garba | 2% | Moyyaqu abaanah isport digira mari kas-dhab geytam dago. Darsiina kah tacee sumaq dagoo kinni. | Ku fayyah meqe moyyaqu dooktorik essera, kaadu kictam geya. Ni [moyyaquh gexsit](/brain-health/exercise/) guba yaabe. |
-| Sukkar biyak | Manô garba | 2% | Sukkar biyak, manô garbal qimbisak hinnay mangoomah sugak, kaxxa qanbi lih koboxsita. | Dhiigik sukkar intifiqa. Sukkar biyak lito tektek, ku dacayuk yan marâ luk dacrisa. |
-| Sigaara cabiyya | Manô garba | 2% | Sigaara cabiyya kaxxa qanbi lih koboxsita. Sigaara cabte mari gari sigaara caba marak dago qanbi luk yanim darsiina tascasse. | Cabaanamih cato essera. Kulli umril cabaanam meqe. |
-| Dhiigiik feyya | Manô garba | 2% | Manô garbal yan dhiigiik feyya kaxxa qanbi lih koboxsita. Dhiig dawâ farrin kas-dhab kee kas dhiiqok dago qanbi leem tascasse. | Ku lakqooba ixxica. Komision 40 sanatak warrayak 130 hinnay gubal sugam tekcem tascasse; kok meqeem dooktorik essera. |
-| Mango nabsit | Manô garba | 1% | Manô garbal yan mango nabsit kaxxa qanbi lih koboxsita, kaadu sukkar biyak bahta. | Ku fayyah meqe nabsit dooktorik essera. Kaxxa umri le mari dooktorih amri maleh nabsit daggoysu male. |
-| Caxlafe farqe cabiyya | Manô garba | 1% | Farqe mango cabiyya kaxxa qanbi lih koboxsita. Farqe daggoysiyya dago qanbi lih koboxsita. | Kok meqe giddi essera, kaxxam ku dawaawit luk. |
-| Marak baxsimiyya | Kaxxa mano | 5% | Marâ luk geytimiyya waynam kaxxa qanbi lih koboxsita. | Marâ luk meqe gexsit dacrisa. Ni [marâ luk geytimiyyah gexsit](/brain-health/social-connection/) guba yaabe. |
-| Cawoy finqitimte | Kaxxa mano | 3% | Cawoy finqitimtel sugeenim kaxxa qanbi lih koboxsita. Saytun cawoy dago qanbi lih koboxsita. | Kaxxa garbi gashshoysiyyah tu kinni. Cawoyh gersi intifiqa kaadu finqiti kaxxa ayroorat barra sugiyya daggoysa. |
-| Urrisiyya male inti dhiiqo | Kaxxa mano | 2% | Kalale wayte inti dhiiqo kaxxa qanbi lih koboxsita. Inki naba US darsit katarakt qamaluyya dago qanbi lih koboxsitam tescesse. | Umman intî intifiqa aba. Katarakt celta dhiiqo urrisiyya duddam essera. |
+| Daggo baritto | Qunxaaneyta manol | 5% | Daggow baritto sanat daggoysa, kaxxam keelelalloh luk celtam. Fan wakti kasluk taama abaanam kalah dacrissam akkuk yable, daggo baritto dagga geytim marih kalah. | Karmaay inkih, barittaanam kee kasluk taama abaanam rub: kitoob kah yaabiyya, fayya taama, baritto kutbeh, kalah mari luk digir. |
+| Angoyyah abitto | Fan wakti | 7% | Daylissam angoyyah abitto kaxxam keelelalloh luk celtam. Wakti edde mara katassa kusaaqitte, angoyyah dacrissiyya xoqoysimiyya angoyyah abitto daggoysa luk celtam. | Angoyyak edde gorris. Angoyyah dacrissiyya atu catam faxximtaak, yascasse; yoo yaysiimeenih, hayis. Nabam qaynat angoyyak kalal. |
+| Nabam LDL kolesteroole | Fan wakti (karmat 40 fanah) | 7% | Fan wakti nabam LDL ("uma") kolesteroole kaxxam keelelalloh luk celtam. Uwwayti kusaaqitte statin xoqoysimiyya daggo keelelalloh luk celtam, takkay immay later wakti mokkoritte tah maay ubleeninna. | Doktori kolesteroole edde gorrisaanam faxximtaah, faxximteek maca abaanam faxximta yascasse. |
+| Calayli | Fan wakti | 3% | Calayli kaxxam keelelalloh luk celtam. Later wakti, calayli dementia qimbok tascasseemik kalah akke wayta. | Rammah niyya daggoysa aw fayya taamah fayxi nammay ayyam kaxxam edde raageenik, doktori uwwis. Calayli daylissaama. |
+| Qaafiyatih dagaaqe | Fan wakti | 3% | Karmaay inkih kee ayro kalah qaafiyah dagaaqe, digirih digire edde anuk, kaxxam keelelalloh luk celtam. | Saykil kee digirih digirey abte waqdi qaafiyatih dacrisi hayis. Raqteenam kalal. Qaafiyah dagaaqeek lakal, ufuy rub kee edde gorris. |
+| Soolok maqnaane | Fan wakti | 2% | Soola abah kee digra digirah yan mari dementia geytuh daggo akke wayta. Mokkorih caddo uxih dagga kinni. | Atu abtuh dudda soola fayya leemi yascasse, atu faxxam taama gey. Nanu [soolah katayya](/brain-health/exercise/) ubul. |
+| Sokkar-biyyaak | Fan wakti | 2% | Sokkar-biyyaak, baxxaaqis fan wakti qimmisse aw mango wakti raageenik, kaxxam keelelalloh luk celtam. | Qasa dariifah edde gorris. Sokkar-biyyaak geyteh, isi dacrissiyah buxah luk fayya lelih dacrissuh taama ab. |
+| Sigaar cabiyya | Fan wakti | 2% | Sigaar cabiyya kaxxam keelelalloh luk celtam. Kusaaqitte, sigaar cabaanam cabbay mari, cabiyya fokkaqah yan marih akkuk kaxxam ossimte keelelallo mayana. | Cabaanam cabbaytuh catoh yascasse. Karmaay inkih cabbaysaanam fayya le. |
+| Nabam qasri dhiibba | Fan wakti | 2% | Fan wakti nabam qasri dhiibba kaxxam keelelalloh luk celtam. Qasri dhiibbah daylah mokkoritte, dementia aw kaslih dagaaqe daggo keelelalloh celtam. | Isi loowoh aaxig. Komishin karmat 40 fanah, amoh gubak 130 aw gubak daggoysa faxa yekke; atu faxximta hadaf doktori luk yascasse. |
+| Qellam kaxxa xiyaw | Fan wakti | 1% | Fan wakti qellam kaxxa xiyaw kaxxam keelelalloh luk celtam, sokkar-biyyaak keelelallok kalah ossisa. | Atu fayya le qellam doktori luk yascasse. Kaxxam karmat gey mari qaafiyatih dacrisih mayso malih qellam daggoysuh maabinna. |
+| Mango alkool cabiyya | Fan wakti | 1% | Mango alkool cabiyya kaxxam keelelalloh luk celtam. Mango cabiyyaak daggoysa, daggo keelelalloh luk celtam. | Atu fayya le caddo macaak yascasse, baxxaaqis isi daylak luk. |
+| Ayyuntiino | Later wakti | 5% | Aydaaduh mango waqdi mayabaanam kaxxam keelelalloh luk celtam. | Atu faxxam ginol mara luk angaaraw cat. Nanu [ayyuntiinô katayya](/brain-health/social-connection/) ubul. |
+| Qari igirah qasri | Later wakti | 3% | Mango qari igirah qasri luk manol kaxxam keelelalloh luk celtam. Kusaaqitte, sayyah qari daggo keelelalloh luk celtam. | Kaxxinnuk amoh siyaasah caagid kinni. Aracal qarih caafiyatih ayti maysaasah, mango qasri igirah le ayrorah iro elle mayan wakti daggoys. |
+| Daylissam aymatah abitto | Later wakti | 2% | Daylissam aymatah caalat kaxxam keelelalloh luk celtam. Inki kaxxam US kusaaqay, kataraktih qalayli daggo keelelalloh luk celte. | Ayma inkih waqdi edde gorrisiyya ab. Kataraktih akkuk caalat daylissam duddaah yascasse. |
 
-## Ta darsiina gacta mannal aqriyoonu waytaana?
+## Ta boqooxa maca ginnah yakriyya faxximta?
 
-Kaxxa dacsiluk. Komision tece riporte kasal haytaanam faxximta qadaada xayyoossa:
+Cubbussaah. Komishin isi gabaxxaqak kasah ta elle celsiisiyya faxximta
+caagiditte yable:
 
-- **Marâ baxsal yaabaanaaxik, inki numuk male.** University College London
-  [riporte koboxse warqat](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors)
-  qanbi daggoysiyya umman maral gexxa axcaah, inki num kas-dhabak gaba-kalteh suge waytam tascasse.
-- **Sabab kee yabto celtam xabbacaysaanam kinni.** Yantifiqe mari meqe sumaq le sababitte erreeni, immay gari koboxsat sabab inki koti akke duudam iyyeen.
-- **Addunyah kotti gacta kinni.** Naba gersi naba galti le baaxook yemeete, inki baaxo hinnay qellat baxsaluk geytima.
-- **Dago darsiina kaxxam tunkulle duudda.** 2% addunyah biyakat koboxsita sababi, mangom maral tunkullem kinni.
+- **Usun baadak mara, inki num maay baxxaqsinna.** University College London
+  [gabaxxaqih dagoysiyya](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors)
+  keelelallo daggoysa baadak mara fanah taama abam, takkay inki num dementia
+  kaluh yacuyyaanam digaalá mayana yable.
+- **Usun sabab kee xalu duugum tascasseenih.** Qembissem mari meqe caddo le
+  sababitte doora, takkay inki inki angaaraw qellissoh elle duugum akke waytam
+  dudda yableenih.
+- **Usun baadak loowoh kinni.** Mango oyti gaddalih baaxoh geytim baaxoobak temeete,
+  inkih baaxo aw inkih ayyunta faxximta faxxi baxsaleemi dudda.
+- **Daggow boqooxa kalah faxximta le.** Baadak caalat 2% luk celtam sabab,
+  mango kaxxam mara geyta.
 
-## 2024 sanatal iyyi sababitte edde erreenii?
+## 2024 sanat ayti keelelalloh sababitte ossimte?
 
-2024 riporte 2020 xayyoowte 12 sababat namma sababa edde erte:
+2024 gabaxxaqi 2020 sanat baxxaabime 12 sababitte nammay ossise:
 
-- **Manô garbal yan caxlafe LDL kolesterol**, 7% addunyah biyakat koboxsita.
-- **Kaxxa manol urrisiyya male inti dhiiqo**, 2% addunyah biyakat koboxsita.
+- **Fan wakti nabam LDL kolesteroole**, caalat kaal 7% luk celtam.
+- **Later wakti daylissam aymatah abitto**, caalat kaal 2% luk celtam.
 
-## Korsiyya maduuda sababitte iyyaayi?
+## Ayti keelelalloh sababitte milaagim maduudinna?
 
 National Institute on Aging
-[umri Alzheimer biyakak aysuk kaxxa sababa](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease)
-kinnoomah num korsiyya maduuda axce. Nasabi (genes) kaadu qidda luk yan; Alzheimer qanbi korta inki naba nasabi APOE deqsita. NIA sayntistitte kas-dhabik mangom maral sababa baxxaqqa luk mayana axce. Lancet Komision numuk nasabi qanbi akkuk yanim takkay immay korsimiyya duuda sababa daggoysaanam meqe axce.
+[karma Alzheimer biyaakih baxxaabak yaaxigeenimi inkih kaxxam keelelalloh sabab](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease)
+kinni yable, num usuk milaagim maduuda. Giniik kalah geyto le; Alzheimer
+keelelalloh edde geytim yaaxigeenimi inki gini APOE akyan yable. NIA mango marih
+Alzheimer maca sabab akkah yakkeenim uxih taamaay aaxigem mayana yekke.
+Lancet Komishin, num ginik geytim keelelalloh akak yanim inkih, milaagimta
+sababitte daggoysam dudda yable.
 
-Umri kee nasabi naba qidda lemik sabbatah, ta 14 sababak inki sababa hin mari kas-dhab geytam duuda. Toh numuk zambi hinna.
+Karma kee gini kaxxam faxxi geytoonuh sabbatah, 14 sababittel inki kalah
+mayanim mango mari dementia geyta. Toh nanu fayla mahinna.
 
-## Ta sababitte korsiyyah sumaq mayaaxci?
+## Ta keelelalloh milaagissuh mokkorih caddo maca yable?
 
-Kas-dhab qanbi sababa lih koboxsiyaanam kee korsiyya kas-dhab qanbi daggoysam inki kassi hinna. Sumaq elle soola kotiyaak garik:
+Keelelalloh sabab dementia luk celsiisiyya, usuk milaagissaanam dementia
+keelelallo daggoysa yubleenim cakkum mahinna. Mokkorih caddo anke weenih inki
+inki ceelallo:
 
-- **Dhiigpresser.** SPRINT MIND darsit, dago dhiigpresser kas dhiiqo daggoysam tescesse. Kas-dhab meqem daggoysaaxik baxxaqqa maleh, darsit kaxxa dacsi luk suge wayteemik sabbatah ([SPRINT MIND in JAMA](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
-- **Ayti caawiyta.** Lancet Komision sidiica sanatih ayti caawiyta darsit kasal naba korsiyya abewayteem baxxaqissa, immay kaxxa qanbi le maral cató bahte. Uddur gexsitik maral yantifiqeen darsiina ayti caawiyta xaxiyya dago qanbi lih koboxsitam tascasse. Ni [ayti gexsit](/brain-health/hearing/) gubal mangom le.
-- **Moyyaqu.** National Institute on Aging moyyaqu kas dhiiqo hinnay Alzheimer kalalu duuda axceenimih sumaq darsiinak geyaanaanam dagoom tascasse, takkay immay umriik gari dhiiqo cataam ceelisa
-  ([NIA on preventing Alzheimer's](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)).
+- **Qasri dhiibba.** SPRINT MIND mokkorit, daggoyse qasri dhiibbah hadaf daggo
+  kaslih dagaaqe caddoh daggoyse. Usuk dementia yaaxigeenim caddoh maay daggoysinna,
+  takkay mokkoro tah ubbuluuh dagga akke wayte
+  ([JAMA addat SPRINT MIND](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
+- **Angoyyah dacrissiyya.** Lancet Komishin sidoc sanat angoyyah dacrissiyyah
+  mokkoro yable, amol kaslih taama fanah inkih catta maay geyin, takkay kaxxam
+  keelelalloh geytim marih butta fanah fayda geyte. Wakti edde mara katassa
+  kusaaqitte, angoyyah dacrissiyya xoqoysimiyya daggo keelelalloh luk celtam.
+  Nanu [angoyyah katayya](/brain-health/hearing/) ossim oyti le.
+- **Soola taama.** National Institute on Aging, soola Alzheimer aw daggo kaslih
+  dagaaqe kalisuh aw uguugusuh dudda yeyyeeqem ubleenim mokkorih caddo gidda
+  mahinna yable, takkay inki inki kusaaqitte karmal celtam dagaaqeh catam
+  dudda yable
+  ([Alzheimer kalisaanamah NIA](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)).
 
-Kas-dhab yemeetem qambala darsiina xalot naba galti le, toohik gersi marat uddur gexsitik cata darsiina meqe sumaq tacee. Toh cató le, immay darsit faylak dago.
+Dementia yemeeteenih qambaala derby le mokkoritte meqeh wakti kee galtó faxa,
+tohih sabbatah mango sababitte meqe caddo sanat edde mara katassa kusaaqittel
+yemeete. Tama caddo fayya le, takkay mokkorih caddok daggow kinni.
 
-## Xiina kee maaqo mannal tani?
+## Xiini kee maaqo maca?
 
-Komision xiina kee maaqo takte immay sababat maarisiyya maduudda, sumaq kaxxa koboxsat luk suge wayteemih sabbatah. Ni [xiina](/brain-health/sleep/) kee [maaqoh](/brain-health/diet/) gexsit meqe baxxaqqa tacee.
+Komishin xiini kee maaqo edde gorre, takkay caddo digga aw inkih ginol maay
+gein sabbatah, rorta addat maay ossisin. Nanu [xiinih katayya](/brain-health/sleep/)
+kee [maaqoh katayya](/brain-health/diet/) yaaxigeenimi qaddoose.
 
-## Dooktor luk yaaba
+## Doktori luk mawqaal
 
-Sanatih intifiqa ta gersi yabtaanih meqe uddur kinni. Ta warqat bahteeniih essera:
+Sanatih caafiyatih gorrisiyya ta caagiditte uwwa gide meqe waqdi kinni. Atu ta
+rorta bahteh, amay kaak yascassem dudda:
 
-- Yi dhiigpresser, sukkar kee kolesterol mannal tani, dacrisiyya faxximtaam litoo?
-- Yi ayti kee intî intifiqa abu fannaa?
-- Yô meqe moyyaqu abaa kaadu meqee?
-- Yi dawaawit kas hinnay maaqo kalal leem litoo?
+- Anu qasri dhiibba, qasa dariifah kee kolesterooleh loowoh maca, fokkaaqtuh
+  faxximta tani?
+- Angoyya kee ayma edde gorrisaanam faxximtaa?
+- Anu abey taama fayya leeh giddak tani?
+- Anu daylak fokkaaqa kas kee yaada fanah catta leemi duddaa?
 
-Dawaawit, maaqo, sooma, moyyaqu hinnay korsa xatayoona korsaanaak duma dooktor luk walala. Atu hinnay ku dacayuk yan num kas finqisso, inki gari daqiq, hinnay yabih qidda liton tektek, hawaalah 15 dooqoysita.
+Dayla, maaqo, soom, soola aw ossotinah additte milaagissuh, qimboh doktori luk
+mawqaal ab. Atu aw atu dacrissam num, usuk qambaala kasri, inki gabul boolo, aw
+yab mayabaanam geyteek, Agat qaxmeqe caagidi xayyos.

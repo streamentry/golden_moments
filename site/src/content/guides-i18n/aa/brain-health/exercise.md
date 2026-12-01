@@ -127,6 +127,6 @@ CDC kaxxa num radeeh amo biyaakisitek doktoruh gexaanam meqe axcuk tescese, dhii
 
 ## Doktor luk yaba
 
-Qusba daaciyya qimbisaanikal doktoruk essera, wadir, sombo, qandhi biyaakita, gano wayta hido kas finqit le marak aysuk raaqa. Doktor hido fysio meqe daaciyya tascasam kee daawoomi gano kalaytam wagita. Kulli rado doktoruh yaba, biyaaki male radom takkek fanna. Daaciyya wakti numuk tu biyaakisitek solisa. Koroor biyaakita, rooqiyya qansaruk yan hido kas fidin yemeetek, 112 fanah wacaysiyya.
+Qusba daaciyya qimbisaanikal doktoruk essera, wadir, sombo, qandhi biyaakita, gano wayta hido kas finqit le marak aysuk raaqa. Doktor hido fysio meqe daaciyya tascasam kee daawoomi gano kalaytam wagita. Kulli rado doktoruh yaba, biyaaki male radom takkek fanna. Daaciyya wakti numuk tu biyaakisitek solisa. Koroor biyaakita, rooqiyya qansaruk yan hido kas fidin yemeetek, Agat qaxmeqe caagidi xayyos.
 
 Ta maxca kas kee baxxaqqah kinni, caafiyat doktor yab hinna. Ni [medical disclaimer](/medical-disclaimer/) wagita. Kaxxa caagidih, [what research says about dementia risk factors](/brain-health/risk-factors/) kee [whether dementia can be prevented](/brain-health/can-dementia-be-prevented/) akriye.

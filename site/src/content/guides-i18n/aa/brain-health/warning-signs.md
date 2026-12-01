@@ -1,31 +1,33 @@
 ---
-title: "Kas-baysit Naharsi Astooti kee Doktor Yuble Wakdi"
-seoTitle: "Kas-baysit Naharsi Astooti kee Doktor Yuble Wakdi"
-description: "Kas-baysit naharsi astooti, idaltuk baxsa luk tanim, kas dambiyak dacrisiyyi xalay kee doktorto wagtan garab geytimiyya."
+title: "Dementia astooti qaynatih astootiyyi kee doktór fan faxximtam waqdi"
+seoTitle: "Dementia astooti qaynatih astootiyyi kee doktór fan faxximtam waqdi"
+description: "Dementia astooti qaynatih astootiyyi, caddó karmak korosuk baxxaqisso, kas abtam duudam kasitte, kee doktórih ballaaqe bicissamih gulgulu."
 section: brain-health
 order: 10
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kulli ayró maaqatta kalissa kas-bayiyya, taamoomit gibda geyaanam, wakdi kee aracal kas-bayiyya,
-  tonnaah qasbi kee meklit koros kas-baysit naharsi astooti kinnim takke. Gidih buurti gibda,
-  B12 fitamiin dambiyya, xalaftoh biyaakita, qaxu-biyaak kee xinto-dambi tonnaah tan koros
-  baaha duudan. Doktortok kalah num xagana yaaxige waa. Qilsi kas-bayiyya askamem faxxa.
+  Kulli ayro manó caddol qawwalayla kasitto, tammemem tani taama qawwalayla qasmato, waqdiiy kee
+  arac fan asqassubiyya, kee niyyaay amó gacsa korosuk dementia astooti qaynatih astootiyyi tekkek
+  duudan. Mango wadir baxsaleela sinni caalatitte, thyroid caalatitte, vitamin B12 daggosiyya,
+  dawaayih qawwalayla tukkooke, ruffaay iró caalatitte, takkay immay tan korositte abaanam
+  duudan. Dementia bicissam duudah mihratile fayyale abba haanam duddah. Akkuk yemeete asqassubiyya
+  xayyos gaciyya faxxa.
 keyPoints:
-  - "Wacyi-kalah kas-bayiyya idaltut mango; kulli ayró maaqatta kalissa koros dooqaysiyyi faxxinta."
-  - "Alzheimer's Association 10 kassiise astit warrayte, kullim idaltut nummah tan koros lih qimbisaanam."
-  - "Gidih buurti gibda, B12 fitamiin dambiyya, xalaftoh biyaakita, qaxu-biyaak, biyaaka kee xinto-dambi kas baxsa duuda, gari dacrisiyyah gaba leeh."
-  - "Doktorto dibuk kas-baysit xagana yaaxigem duuda; intarnet gaba-xinto xagana mayantah."
-  - "Qilsih tamaate kas-bayiyya, saaqoot kee ayrooral, qilsi biyaak kinnim takkeeh dooqaysiyyi faxxinta."
+  - "Waqdi-wakti kassitiino karmak mango waqdi taama kinnim; kulli ayro manó caddol qawwalayla abta korositte fokkaaqo faxximta."
+  - "Alzheimer's Association tabna qaynatih astootiyyi koonaa yascasseh, kulli tii karmak mango waqdi taama kinnim luk qafalelitak."
+  - "Thyroid caalatitte, vitamin B12 daggosiyya, dawaayih qawwalayla tukkooke, ruffaay iró caalatitte, infeksioonitte kee iró caalatitte kasittol takkay immay abaanam duudan, kee fooci daylisam duudan."
+  - "Dementia bicissam duudah mihratile fayyale abba haanam duddah; internettiy esserooy yaabeyyo testsitte hinna bicissam maduudan."
+  - "Saacitteey ayroorak addat akkuk yemeete asqassubiyya delirium tekkek duuda, xayyos fayyale gaciyya faxxa."
 faq:
-  - q: "Kas-bayiyya idaltut nummah tanim kinni?"
-    a: "Gari kinni. National Institute on Aging iyyeh innah, wacyikalah aala baysiyya hinnay qilsi billa bayissiyya idaltut dagó kas-bayiyya kinnim takke. Kas-baysiyya idaltut nummah tanim hinna. Kulli ayró taamoomit makaado dirkisiyya, silki abiyya hinnay buxo geyiyya gibdah abte kas biyaak doktortot ayrobbisiyyi maqaane leeh."
-  - q: "Kas-bayiyya kas-baysit kalah aka caagid baaha duuda?"
-    a: "Yeey. National Institute on Aging gidih buurti, kule hinnay afkaxxa gibda, xalaftoh biyaakita, qaxu-biyaak kee cato, B12 fitamiin dambiyya, alkoqol qansar, xinto-dambi, biyaaka kee amo biyaakita warrayte. Tanim gari xalaftoh dacrisiyyat duudduurta, toh doktortot yabiyyi meqe sabbaba."
-  - q: "Buxol numuk kas-baysiyya xagana abam duuda?"
-    a: "Malee. Doktorto dibuk kas-baysit xagana yaaxigem duuda, qafiyyat warrayti, sayyoti qilsi xagana, kas kee meklit fantaaxaw, lab xagana kee samiiqih rasmik geytimta. Doktorti qilsih abbaaha taama kas-baysit xaganaay gaba mayantah."
-  - q: "Num qilsih kas-bayeh tekkeek maara abam faxxinta?"
-    a: "Safar-doolat askamem faxxinta. Qilsih kas-bayiyya delirium kinnim takke, VA usuk caagid kaxxa qilsi biyaak kinnim yexce. Numuk qafiyyat doktorto seeca hinnay 15 seeca, usuk lih suga, kaah yaceen xalafita waraagsita."
+  - q: "Kassitiino karmak taama kinnimii?"
+    a: "Inki inki waqdi kinnim. National Institute on Aging iyyeh, waqdi-wakti uwwayti bayisiyyaay bill kassitiino mango waqdi taama kinnimih dagow kassitiino kinni. Dementia karmak taama kinnimih exxa maabin. Kokkooritiyya, telefoonik takkuyyat kee buxa fan gexiyya cakkum sinni taama abtah qawwalayla abta kasittih caalatitte doktór luk fokkaaqo faxximta."
+  - q: "Kasittih caalatitte dementia akke waytek wadir sababa abak duudanaa?"
+    a: "Yeey, duudan. National Institute on Aging thyroid, kaliyyaay kabqah caalatitte, dawaayih qawwalayla tukkooke, ruffaay anxina, vitamin B12 daggosiyya, alkool xagni takku, iró caalatitte, infeksioonitte kee amo qawwalayla, wadir sinni caalatitte adda yascasse. Takkay immay dayla waqdi wayyaam duudan, tohih sabbatah fayyale fokkaaqo faxximta."
+  - q: "Buxah addat num dementia yaabeyyo test abam duudaah?"
+    a: "Hinno. Dementia bicissam duudah mihratile fayyale abba haanam duddah, fayyale taariikh, xaakumiyya, kasittoy mabla yaabeyyo testsitte, lab testsitte kee waqdi-wakti amo scansitte xoqoysimak. Doktooritte xoqoysimta qaxmeqe yaabeyyo testsitte faxxiimik dementia bicissam maduudan."
+  - q: "Num akkuk asqassubeh yakke waqdi maca abtam faxximtaa?"
+    a: "Xayyos fayyale gaciyya gey. Akkuk yemeete asqassubiyya delirium tekkek duuda, VA usuk fayyale xayyos caalata kinni iyye. Usuk fayyale gacsa abba haanam xayyos seecah, hinnay Agat qaxmeqe caagidi xayyos, kaa xaqul tan, kee usuk yabbixe dawaayitte yasmite."
 sources:
   - title: "10 Early Signs and Symptoms of Alzheimer's and Dementia"
     publisher: "Alzheimer's Association"
@@ -53,94 +55,96 @@ related: [brain-health/risk-factors, brain-health/hearing, brain-health/sleep, c
 health: true
 ---
 
-Ku kassiisi koros hinnay atu kaxxa kicni numuk koros tableem meysi le caagida. Ah ku cattiyaah doktortoh xagana abtam kee mannal massoowatam kassisiyyah tan waray. Num kas-baysit luk yanim kee wayam ku maawarta. **Doktorto dibuk kas-baysit xagana yaaxigem duuda**, kas-bayiyya bahta mangi caagid kas-baysiyya hinna. Intarnet gaba-xinto hinnay isih aban xaganat ma-kibalina.
+Isih kasittol, hinnay kacinô num kasittol korositte yuble waqdi, meesi tekkek duuda. A galih doktór ballaaqe waqdi bicissaanam kee usuk akkinnan bicissaanam faxximtamuh ku catam duuda. Num dementia luk geytimta ku warissam maduuda. **Dementia bicissam duudah mihratile fayyale abba haanam duddah**, kee kasittih caalatitte abta mango caalatitte dementia maabin. Internettiy esserooy yaabeyyo testsittel tatrusaanam manay.
 
-## Kas-baysit naharsi astooti macay?
+## Dementia astooti qaynatih astootiyyi macaay?
 
-[Alzheimer's Association](https://www.alz.org/alzheimers-dementia/10_signs) 10 naharsi asta warrayte. Kullim idaltut nummah tan koros lih qimbissaah baxsa warissa. Ni yabti inoh:
+[Alzheimer's Association](https://www.alz.org/alzheimers-dementia/10_signs) tabna qaynatih astootiyyi yascasse. Kulli tii karmak mango waqdi taama kinnim luk qafalelitak yascasse. Ni maxcok:
 
-| Dooqaysiyyi faxximta asta | Idaltut mango koros |
+| Fokkaaqo faxximta astooti | Karmak mango waqdi taama kinnim |
 | --- | --- |
-| Kulli ayró maaqatta kalissa kas-bayiyya, qilsi caagida bayissiyya hinnay inki caagid takraarisseh essaaranta | Wacyikalah migaq hinnay xagana bayisseh sarrak kassitaanam |
-| Meytatto hinnay caagid qokol gibda, tamqem tamo hinnay billo dacrisiyya | Buxo billol dagó hoxxat geytimiyya |
-| Buxol, taamal hinnay dariifal taaxige taamoomi gaba kaqussiyyi gibda | Wacyikalah mikroweyv hinnay TV fooca dacrisiyyah cato faxa |
-| Ayró, soso hinnay yan aracaak kas bayiyya | Ayróh ayro bayisseh sarrak kassitaanam |
-| Fantaaxaw meklit, akriyo hinnay kuluul baxsaamak cusub gibda | Intih biyaakik tamaate inti-koros |
-| Qangarat cusub gibda, yabal fanal solu hinnay aala hoxxah migaq yeceen | Wacyikalah meqe qangara geyiyyat gibda |
-| Aala baxsa luk tan aracat xisaanaah elle sugte arac kas-kalah geyaanam | Aala wacyikalah bayisseh elle sugeenim kas-luk geyaanam |
-| Meklit dambiyya, lakqo hinnay qaró dacrisiyyat | Wacyikalah dambiyyi meklit abaanam |
-| Kaxxa koboxit, taama hinnay agattah marak gaba kalanam | Wacyikalah buxoh kobox hinnay agattah aracal gexaamih fayxi wayti |
-| Qasbi kee mariinot koros, kas-bayiyya, shakkisso, meysit kee cato geyaanam | Inki inoh taama abbaah, taama korortek kaxxa naaqu geyaanam |
+| Kulli ayro manó caddol qawwalayla abta kasitiino, axcih xayyow temeete tekkookaay inki caagid qagitak essero | Waqdi-wakti migaaq hinnay ballaaqe kassitak wadir waqdi kassito |
+| Gulguluy qasmato qawwalayla, axcih tammemem tani maaqo cataa kee billsitte kattattaysiyya | Buxa billsittel waqdi-wakti soka |
+| Buxah addat, taama aracal hinnay gexal tammemem tani taama gaba kaliyya, axcih microwave settingiy hinnay TV taama qagiriyya | Waqdi-wakti microwave settingiy hinnay TV taama qagiriyyah catama faxxa |
+| Ayro, waqdi, hinnay anuk tantom kassitiino | Ayroh ayró soka, wadir waqdi geyto |
+| Faxeexih gidda, kawsiyaay qasa macalsiyya yaabamih qusba caalata | Cataracts sabbatah inti korositte |
+| Yabittel qusba caalatitte, axcih walal addat soolisiyya hinnay uwwayti soka migaaqak seeciyya | Waqdi-wakti faxximta yab geytah qawwalayla |
+| Uwwayti caalih yanin aracal gacsiyyaay usun gexoonuh kah gexaanam maduuda | Waqdi-wakti uwwayti bayisiyyaay gexoonuh gexiyya |
+| Meqe sinni gacsa, axcih maaliyy kee isi dacrissa | Waqdi-wakti meqe sinni gacsa abiyya |
+| Raagiyya, taama hinnay ayyunti taamaak raaqa | Waqdi-wakti buxaay ayyunti taama fan gexah fayxi mayanak |
+| Niyyaay caalatih korositte, axcih asqassubiyya, shakkisiyya, meesi hinnay anxina | Suge taama abiyya kee suge taama korrube waqdi carrita |
 
-Inki asta dibuk kas-baysit maaqatta hinna. Kaxxa caagid **too numuk nummah sugtemak koros**, haysit kulli ayró maaqatta gibdah abbaaha.
+Inki astooti faxxiimik dementia maabinna. Faxximtaamay **woh numuh mango waqdi taama kinnimak korosiyya**, baxsaluk kulli ayro manó qawwalayla abta waqdi.
 
-## Nummah tan idaltu kee kas-baysit fan baxsa macay?
+## Karmak taama kinnim dementiaak akkinnan baxxaqissaanam?
 
-[National Institute on Aging (NIA)](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging) warissaah mangi idalti caagid sassah kassitaanam, aala wacyikalah bayissiyya hinnay billa bayissiyya yubleenim. Tah dagó kas-bayiyya kinnim takke. **Kas-baysiyya idaltut nummah tanim hinna.** Kaxxa kas-bayiyya kulli ayró maaqatta gibdah abta, makaado dirkisiyya, silki abiyya hinnay buxo geyiyyat.
+[National Institute on Aging (NIA)](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging) mango karmak geytimtih sinni uwwayti caddok kassitan innah, hinnay waqdi-wakti uwwayti bayisan innah, hinnay bill kassitan innah yuble. Tama mango waqdi dagow kassitiinoh astootiyyi kinni. **Dementia karmak taama kinnimih exxa maabin.** Kaxxam kasittih caalatitte kokkooritiyya, telefoonik takkuyyat kee buxa fan gexiyya cakkum sinni kulli ayro taama abaanam qawwalaylisa.
 
-NIA doktortot yabaanam meqeet yacee, num:
+NIA num:
 
-- Inki esseroora takraarisseh esserik
-- Taaxige sugen aracooral bayik
-- Tamo hinnay fan-warrayti dacrisiyyat gibda luk
-- Wakdi, mara kee aracooral kas-bayiyya mangak
-- Is dacrisiyya cabik, xalay-kalah maaqo kommoosiyya, amo-calso wayti hinnay salaamatal gibda luk
+- Inki caagid qagitak essero essera waqdi
+- Meqe sinni yaaxige aracal bayeh waqdi
+- Maaqo cataa hinnay gexiyya cataatah qawwalayla waqdi
+- Waqdi, seedaay arac fan mango asqassube waqdi
+- Isih dacrisak soola waqdi, axcih meqe sinni maaqo maaqam, mayyaaqam hinnay nagay sinni taama abam
 
-Gari maray **dagó kas kee meklit fantaaxaw (MCI)** luk yani yane. Toh kay idaltih marak gaba luk kas kee meklit gibda luk yan, maaqatta kulli ayróh dacrisak. NIA MCI Alzheimer's naharsi asta takkem duuddaah, MCI luk yan mari inkih toh ma-gexa iyye.
+yok doktór luk yab abam fayxisa.
 
-## Kas-bayiyya aka macat baaha duuda?
+Inki inki seeda **mild cognitive impairment (MCI)** luk geytiman. Tama axcuk kasittoy mabla caalatitte sinni karmak geytimtih sinni caalatittek mango, takkay immay kulli ayro manó kattatayan. NIA MCI Alzheimer's astooti qaynatih astooti tekkek duuda iyye, laakin MCI luk geytima inkihimik usuk Alzheimer's maduuda.
 
-Kas-baysit kalah mangi caagid kas baxsa duuda, gari dacrisiyyah gaba leeh. NIA warraytam:
+## Kasittih caalatitte wadir maca abak duudanaa?
 
-- **Gidih buurti, kule hinnay afkaxxa gibda**
-- **Xalaftoh biyaakita**
-- **Qaxu-biyaak kee cato**
-- **B12 fitamiin dambiyya** hinnay meqe maaqo kommoose wayti
-- **Xinto-dambi**
-- **Alkoqol hinnay xalafitah qansar**
-- **Biyaaka, dhiig-xisaab hinnay buxxi** samiiqil
-- **Amo biyaakita**, concussion innaanom
-- **Kaxxa qaxu hinnay kaxxa xinto**, taama cabiyya hinnay baqalti rabi innaanom
+Dementia akke waytek mango caagidi kasittol takkay immay abaanam duudan, kee fooci daylisam duudan. NIA tama yascasse:
 
-Ayti kee inti gibda kas-bayiyyaay axceenim duudda; ni [hearing guide](/brain-health/hearing/) wagita. Toh sabbatah doktortot dooqaysiyyi kaxxa maqaane leeh. [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/diagnosis/visiting-your-doctor) warissaah innah, doktorti dhiig xagana abbaah gidih buurti, fitamiin dambiyya kee biyaaka dooqaysaanam. Meqe [sleep](/brain-health/sleep/) kee qaxu-biyaak dacrisiyyi meqe sabbaba.
+- **Thyroid, kaliyyaay kabqah caalatitte**
+- **Dawaayih qawwalayla tukkooke**
+- **Ruffaay anxina**
+- **Vitamin B12 daggosiyya** hinnay nagay sinni maaqo maaqam dagga
+- **Irò caalatitte**
+- **Alkool hinnay dawa xagni takku**
+- **Amo addat infeksioonitte, qibih xukkooy taama hinnay tumorsitte**
+- **Amo qawwalayla**, axcih concussion
+- **Kaxxam qawwalaylaay gadda**, axcih taama cabiyya hinnay barra kobxisiyya
 
-## Qilsih tamaate kas-bayiyya kaxxa caagidda
+Anxariy inti caalatitte asqassubiyyal ekkele tekkek duudan; ni [anxari gulgulu](/brain-health/hearing/) ubul. Tohih sabbatah fayyale fokkaaqo faxximta. [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/diagnosis/visiting-your-doctor) akah yaceen inna, doktooritte thyroid caalatitte, vitamin daggosiyyaay infeksiooni fokkaaqoonuh mango waqdi qib blood taama amrissa. Meqe [iro](/brain-health/sleep/) geyiyyaay ruffa daylisiyya esseraanam faxximta.
 
-**Kas-bayiyya saaqoot kee ayrooral qilsih temeetek, safar-doolat askamem faxxinta.** Delirium kinnim takke. [VA describes delirium](https://www.va.gov/geriatrics/pages/delirium_when_should_i_worry_about_delirium.asp) kaxxa qilsi biyaak kinnim yexceeh, numuk qafiyyat doktorto seeca hinnay 15 seeca iyye. Astooti:
+## Akkuk yemeete asqassubiyya xayyos caalata kinni
 
-- Kassit qokol gaba-kalah korora
-- Kassis cato wayti
-- Kas fantaaxaw bayiyya
-- Xinto wayti mangiyya hinnay qilsih cato geyiyya
+**Saacitteey ayroorak addat akkuk yemeete asqassubiyya xayyos fayyale gaciyya faxxa.** Delirium tekkek duuda. [VA delirium](https://www.va.gov/geriatrics/pages/delirium_when_should_i_worry_about_delirium.asp) fayyale xayyos caalata kinnim iyyeh, usuk fayyale gacsa abba haanam xayyos seecah hinnay Agat qaxmeqe caagidi xayyos fayxisa. Astootiyyi:
 
-Tah inkih numul tamaateem duudda, kas-baysit luk yan mara garih abbaaha. [NHS](https://www.nhs.uk/symptoms/confusion/) warissaah innah, kaxxa sabab biyaaka (asqasit biyaaka idaltit kee kas-baysit mara luk mango), dhiig fantaaxaw, sukkari biyaak dambiyya, amo biyaakita kee gari xalafta. Cato qambaltan wakdi, too num lih sugaah, qilsi qangarat sabri kaah acaya. Mangi esseroora me-esserina, yaceen xalafita waraagsita.
+- Saacissak mablamih dudda korositte
+- Yascatte cattamih qawwalayla
+- Gulgul sinni mabla
+- Mango waqdi ruffa, hinnay mango waqdi naqabu sinniy qawwalayla
 
-## Doktortoh xaganat mannal massowtaa?
+Tama inkihimuk tekkek duuda, xayyow dementia luk geytima seeda edde anuk. [NHS](https://www.nhs.uk/symptoms/confusion/) akah yaceen inna, mango waqdi sababa kinni infeksioonitte (urinary tract infeksioonitte karmak geytimtay dementia luk geytima seedal mango waqdi taama), stroke, diabetes luk geytima seedal qibih sokkar daggosiyya, amo qawwalaylaay inki inki dawaayitte. Gaciyya qambaala waqdi, num xaqul tan kee qaxmeqe, salfa yabittek kaa ruffa hayis. Mango essero kaa esseraanam manay, kee usuk yabbixe dawaayitte yasmite.
 
-Meqe xagana meqe waraagak qimbisa. [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/diagnosis/visiting-your-doctor) aala baahaanam yexce:
+## Doktór ballaaqeh akkinnan bicissam?
 
-1. **Koros warrayti** kas, qasbi kee mariinot koros, baxxa luk tan warrayti kee elle qimbiste wakdi
-2. **Sugte kee tan qafiyyat caagida**, buxoh kas-bayiyya warrayti luk
-3. **Kulli xalafta kee dukkaani xalafta**
-4. **Fitamiina kee qokol maaqo**
-5. **Ku esseroora**, makko xagana abaanam, manna wakdi tekkem kee awli wakdi natiija tammoowaam
+Meqe ballaaqe meqe qagaaqibuk qimmisse. [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/diagnosis/visiting-your-doctor) tama baahaanam fayxisa:
 
-Tonnaah too num taaxige buxoh num hinnay katays baahaanam cato le. [NIA explains](https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed) doktorti too num kee kay buxoh num esserak qafiyyat, xalafita, kulli ayró maaqatta kee mariinot koros dooqaysiyyi takke. Doktorti tonnaah:
+1. **Kasitto, niyyaay caalatih korositte rolla**, baxsa le misaalitteey elle qimmisse waqdi luk yascasse
+2. **Tatreey awayih yan fayyale caalatitte**, buxah addat kasittih caalatitte yaninanaa edde anuk
+3. **Inkih tan amrih dawaayitte kee fayyale amri akke waytek geytimta dawaayitte**
+4. **Inkih tan vitaminitteey supplementsitte**
+5. **Ku essero**, axcih maca yaabeyyo testsitte abtam, magide waqdi beyya kee xalu magide waqdi tamaatem
 
-- Kas, caagid meklit, kassis, xisaab kee af xagana yacee
-- Dhiig, asqasa kee aka xagana abak aka sabab wagita
-- Qaxu-biyaak kee aka kas qafiyyat wagita
-- Samiiqih rasmi CT hinnay MRI abbaaha
-- Kaxxa doktortol fanta, geriatrician, neurologist hinnay neuropsychologist innaanam
+Num meqe sinni yaaxige buxa maray hinnay kataysi baahaanam faxximta. [NIA yascasseh](https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed) doktooritte numuy buxa marah fayya, dawaayitte, kulli ayro taamaay caalatih korositte esseraanam duudan. Doktooritte takkay immay:
 
-NIA Medicare Annual Wellness Visit kas xagana kaxxa caagid kinnim yexce, tamaat caagid ugsaanam meqe wakdi kinni. Doktorti qilsih abbaaha xagana kas-baysit xaganaay gaba mayantah. Usuk naharsi taamaay kaxxa xaganah fan gexa, xagana inki ayrók mangom abtaah duudda. NIA kas gibda le mara 6 ilaa 12 alsi koboxit doktortol gexaanam meqeet yacee.
+- Kasitto, qasmato bicisso, yascatte, loowiyyaay yabit yaabeyyo testsitte abaanam duudan
+- Wadir sababa fokkaaqoonuh qib, daacooy wadir yaabeyyo testsitte amrissaanam duudan
+- Ruffa hinnay wadir mabla fayyale caalatitte fokkaaqoonuh
+- CT hinnay MRI axcih amo scansitte amrissaanam duudan
+- Mihratile fayyalah, axcih geriatrician, neurologist, geriatric psychiatrist hinnay neuropsychologist fan ruhusaanam duudan
 
-## Caagid xannal ugsaanam
+NIA kasittih yaabeyyo fokkaaqo Medicare Annual Wellness Visit addat faxximta exxa kinni iyye, tama anxina esseraanamih meqe waqdi tekkek duuda. Doktooritte xoqoysimta qaxmeqe yaabeyyo testsitte faxxiimik dementia bicissam maduudan. Tama kaxxam fokkaaqoh naharsi qimmò kinni, kee bicisso inki ballaaqek mango tekkek duuda. NIA kasittih caalati luk geytima seeda 6 illâ 12 alsih addat doktór fan gacaanam faxximta iyye.
 
-Aka numuk meysit luk tektek, salaam le araca kee dibuk sugan wakdi doora. Tuble caagid warrayta, usun qafiyyat cato kinnim warisak, koros waytam hinna. Umman qafiyyat wagiyya fayxi wayteem meysi kalta. Too num meklit elle culaah, kaxxa numu inoh kaal yabá. Ni [communication tips](/caregiving/communication-tips/) ku cattam duudda.
+## Nagaane luk caagid esseri
 
-## Doktortol yabá
+Wadir numuh anxina lito waqdi, ruffat, cuumi waqdi doorit. Tuble uwwayti baxsale le caagidak, kaa anqasiyya akke waytek kaa fayyah anxinak yab. Amolle fokkaaqo fayxisa esseriya daggow meesi tekkek duuda. Num gacsal edde hayis kee kaa num kinnimih yab. Ni [walal gulgulu fayitte](/caregiving/communication-tips/) catam duudan.
 
-Kas, meklit, qasbi hinnay kulli ayró taamoomit cusub koros tublek, doktortol xagana aba. Qilsih kas-bayiyya tektek, 15 seeca hinnay numuk doktorto seeca. Gidih xagana abaanam dacrisiyyah gaba le caagida bahta, kas-baysiyya tektek, meqe wakdi geytimaah meytatto kee cato geyaanam duudda. Isi qafiyyat dacrisa; ni [caregiver self-care guide](/caregiving/caregiver-self-care/) wagita.
+## Doktór luk yab
 
-Ta fooca umman waray kinni, doktortoh xagana hinna. Ni [medical disclaimer](/medical-disclaimer/) wagita.
+Kasitto, mabla, niyya hinnay kulli ayro dudda addat qusbaay qagitak taama abta korositte tublen waqdi, naharsi fayyale doktór ballaaqe bicis. Akkuk yemeete asqassubiyya waqdi, Agat qaxmeqe caagidi xayyos hinnay usuk fayyale gacsa abba haanam xayyos seec. Xayyos fokkaaqiyya daylisam duuda sababa geytammih catama, kee dementia tekkek yekkek, gulguluy catama geytah mango waqdi geytima. Atu edde isih dacris; ni [dacrissa abba haanamah isi dacris gulgulu](/caregiving/caregiver-self-care/) ubul.
+
+A gali amolle oyti, fayyale miraacina maabin. Ni [fayyale miraacina axeeri](/medical-disclaimer/) ubul.
