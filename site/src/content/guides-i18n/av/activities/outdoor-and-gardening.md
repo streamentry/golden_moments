@@ -4,8 +4,8 @@ seoTitle: "Бахчаялда ва ахӏулда ризигьал деменц�
 description: "Бахчаялда ва ахӏулда ризигьалул пикру деменциялда бугеб инсанальул, гьоркьор клумбаяз, контейнер бахчаяз ва чӏвал, гӏурмахъ ва гӏадамазул бичӏчӏилалул кьеялда ван ахӏулдасан ризигьарал."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Бахчаялда ва ахӏулда вакин деменциялда бугеб инсанальул сабру ва цӀуру
   ризиги хӏисаб гьабизе бегьула. Гьадинна ахӏулда хӏуравиги, туркӏа гьабизе,
@@ -25,7 +25,7 @@ faq:
   - q: "Гӏурмахъ деменциялда бугеб инсан гьакьи гурогӏа гьабизе кӏвалахъ гӏакъил?"
     a: "Ахӏулда сахӏрадаса ва гурабаса гьабиялъ, къватӀиса гьабиялъ, вакин цӀидаз ахъалго гьабиялъ. Ахъаз гьаниб, гӏатӀи шапка, гӏамру ва гьабилаб гӏатӀилаб тулуб, гӏуцӀ лъабиялъ. Гӏакъил инсаназ гӏурмахъ гьаниб хатар гӏаламан буго, ва юткаб, гьайи ва тӏабахъ гьорсу ахъе асари буго. Гьорсулъа хисиялъ, сиса кӏвалаз гӏутӀиялъ ва къватӀиса гьабиялъ."
   - q: "Инсан гьабизе тӀаку хисилеб гьайиги, гьаниб ахӏулда ва бахчаялда хисизе бегьула?"
-    a: "Бегьулаб гьарщ гӏакъил кӏвалда ахӏулаб кӏвал, гӏасул дагъа ахъе, яги гъатӀни чӏвал сахӏрадаса ва гурабаса гьабизе бегьула. Ризигьалъул гӏадатӀа гурогӏа гьабиялъ ва гьанже бисиялъ, инсанал гьабиялъ ва ахъе гӏатӀилаб гӏуцӀ лъабиялъ. Гьайи ахъе инсан гьарщ гьабиялъ, Alzheimer's Association гьаниб 112 гьабизе ахъе гӏорлъи гӏуцӀиялъ гьабилаб ва 15 минутал гьоризе ахъалго гьабизе гуро."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Бахча гьабилълъи лъугӏа гьайиги?"
     a: "Гьамдаса гъалӏа гӏалъи ахъе, хӏуравиги гӏалабан ахъе, яги гӏурмахъ стол ахъе туркӏа тулуб гъатӀни гурхӏа гьабиялъ гьорсулъа буго. Парк, гӏалабаз гӏакъил бахча яги гӏурун бахча гӏалъиялъ. Ахъаз гурхӏа гьабизе, гьайгъа ахъе, ахъе гьабиялъ, гьорсун ахӏулда ризигьаб буго."
 sources:
@@ -44,6 +44,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -113,13 +116,13 @@ health: false
 - **Солнцезащитный крем гьабиялъ.** NIA гьабиялъ SPF 15 яги гъатӀни, дагъа гьабиялъ.
 - **Гӏасул гьабиялъ.** Стол дерево яги зонт ахъе.
 - **Гьабилалъ гъатӀни.** ГӏатӀилаб гурабаса гъатӀни, гӏурмахъ гьабилаб.
-- **Гьорсун гьабиялъ.** NIA гьабиялъ, гӏурмахъ гьабилалъ, гӏурмахъ тӏаку, гьайи ва гӏуцӀ. Деменциялда инсан гьайи гьабилалъ гьабиялъ. Гьорсун гьабиялъ, гурабаса кӏвалаз гӏутӀиялъ, тӏаку ва гӏасул гьабиялъ. Гьайи ахъе гьабилалъ, медицинская помощь гьабиялъ. Тепловой удар гьабилалъ, гьорсун гьабиялъ, гьорсу ахъе, гьабизе гьорсунасан: 112 гьабизе.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 ГӏатӀи ахъе гьабиялъ. Гьарщ гьабиялъ, гӏуцӀ ва тӏабахъ гьабизе гьабиялъ.
 
 ## Гьабилалъ ахъе гьабилалда, гурабаса гьабиялъ?
 
-Инсан гурабаса гьабилалъ гьабиялъ. Alzheimer's Association гьабиялъ [гӏакъил 10 инсандасан 6](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) деменциялда бугеб инсан гурабаса гьабизе, ва гьорсу гӏатӀи гьабизе. Гьарщ гӏакъил гьабиялъ.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA [гурабаса ва гьабилалъ гӏакъил](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) гьабиялъ:
 
@@ -131,7 +134,7 @@ NIA [гурабаса ва гьабилалъ гӏакъил](https://www.nia.ni
 
 Alzheimer's Association гьабиялъ гьарщ ахъе гьабилалъ ва гьорсулъа гьабилалъ, ва гӏурмахъ гьабилалъ. ГӏатӀилаб, зилиги бахча гьабилалъ, гьарщ гьабиялъ [гьабилалъ гӏакъил ахъе](/caregiving/late-day-restlessness/).
 
-Инсан гьабилалъ гьарщ, Alzheimer's Association гьабиялъ гурогӏа ахъе гьабилалъ ва 112 гьабилалъ, 15 минутал гьорисар. Полиция гьабилалъ, инсан деменциялда бугеб.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Бахчаялъ гьабилалъ гьабиялъ гьабилалъда?
 

@@ -92,13 +92,13 @@ Hakilina wɛrɛw: [daminɛ wagati baara](/activities/early-stage/).
 
 Alzheimer's Association b'a fɔ ko cɛmancɛ wagati de ka teli ka jan, wa a bɛ se ka mɛn saan caman. Kumaw bɛ ɲagami, dimi bɛ na nɔgɔman na, ani mɔgɔ in bɛ ladonni caman ɲini. Alzheimer's Foundation of America b'a fara a kan ko mɔgɔ caman bɛ dɛmɛ ɲini walasa ka baara daminɛ walima k'a taa a fɛ. I ka baara bɛ yɛlɛma ka kɛ fɛnw labɛnni ye, ka jira sanni ka ɲɛfɔ, ani ka baara gɛlɛnw ta.
 
-1. **Fini ko, tila ani ɲɔgɔn bɔ.** Finimugu, susɛti, dumunikɛminɛnw, butɔniw kulɛri la. Baara lakikaw, kɛ ɲɔgɔn fɛ.
-2. **Dɔnkili fɔ ani lamaga ni fɔli ye.** Teli kɛ, yɛlɛma walima dɔn tobilikɛyɔrɔ la. I yɛrɛ ka dɔnkili daminɛ, o kɔ a to a ka fara i kan.
-3. **Ja gafew lajɛ.** I bɛ min ye, o ɲɛfɔ, ani maana ɲini: "Mobili in ka ɲi kosɛbɛ. A ko la i ye ne fɔ." Tɔgɔ o tɔgɔ a bɛ fɔ, sɔn o ma.
-4. **Ja tulon nɔgɔmanw kɛ.** [Picture pairs](/games/picture-pairs/) ni ja 4 fo 6 ye, ja ka to ɲɛ na, walima [Find the same](/games/find-the-same/) ni sugandi 2 walima 3 ye.
-5. **Kumasen dɔnnenw dafa.** "N ye mun fɔ..." Kumasen minnu dege ka kɔrɔ, olu ka teli ka nɔgɔya. [Finish the saying](/games/finish-the-saying/) lajɛ, yɔrɔ min na i bɛ se ka laban jira digi kelen na.
-6. **Falaw ji di ani u ladon.** Kɔnɔ nakɔdagaw walima nakɔyɔrɔ kɔrɔtalen, ni ji bɔlan fitinin ye.
-7. **Tulo bɛnni dɔ dilan ni denbaya jaw ye.** [Photo pairs](/games/photo-pairs/) bɛ baara kɛ ni ja minnu i yɛrɛ sugandilen don i ka minɛn kan, wa u tɛ bɔ yen.
+1. **Fold, sort and match.** Towels, socks, silverware, buttons by color. Real jobs, done side by side.
+2. **Sing and move to music.** Clap, sway or dance in the kitchen. Start singing yourself and let them join in.
+3. **Look through photo albums.** Describe what you see and invite stories: "What a car. Tell me about it." Go along with whatever names they use.
+4. **Play simple picture games.** [Picture pairs](/games/picture-pairs/) with four to six tiles and pictures left showing, or [Find the same](/games/find-the-same/) with two or three choices.
+5. **Finish familiar sayings.** "An apple a day keeps the..." Sayings learned long ago often come easily. Try [Finish the saying](/games/finish-the-saying/), where you can show any ending with one tap.
+6. **Water and tend plants.** Indoor pots or a raised bed, with a small watering can.
+7. **Make a matching game from family photos.** [Photo pairs](/games/photo-pairs/) uses pictures you choose on your device, and they never leave it.
 
 Hakilina wɛrɛw: [cɛmancɛ wagati baara](/activities/middle-stage/).
 

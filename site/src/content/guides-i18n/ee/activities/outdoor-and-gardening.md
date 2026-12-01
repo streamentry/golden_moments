@@ -4,8 +4,8 @@ seoTitle: "Abɔdede kple gotagome dɔwɔnawo le ŋkuɖoɖo ƒe kuxi me"
 description: "Abɔdede kple gotagome dɔwɔna ƒe susuwo na ame siwo le agbe nɔm kple ŋkuɖoɖo ƒe kuxi, kple abɔ siwo kɔ kpo, ze me abɔwo, kple dzoxɔxɔ, ɣe kple tsatsam ƒe ametakpɔkpɔ ƒe aɖaŋuɖoɖowo."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Abɔdede kple ɣeyiɣi zazã le gota ate ŋu anye dɔwɔna si fa akɔ na eye wònye
   nusi ame si le agbe nɔm kple ŋkuɖoɖo ƒe kuxi nya nyuie. Te kpɔ be nàde tsi
@@ -26,7 +26,7 @@ faq:
   - q: "Aleke mawɔ akpɔ ame si le agbe nɔm kple ŋkuɖoɖo ƒe kuxi ta le dzoxɔxɔ me?"
     a: "Ðo gotagome ɣeyiɣi ɖe ŋdi kanya alo fiẽ si me vuvɔ le wu, wɔe kpui, eye nàna tsi ame la edziedzi. Tia vɔvɔli, kuku si keke gbadza, awu siwo le bɔbɔe eye womele kpekpem o, kple ɣeŋutakpɔnu. Afɔku si le dzoxɔxɔ ƒe dɔléle me lolo wu na ame tsitsiwo, eye tɔtɔ, mo ƒe tsatsam alo dɔléle ate ŋu anye nuxlɔ̃amedzesiwo, eyata ne èkpɔ wo la, ge ɖe aƒe me enumake nàfa tu."
   - q: "Aleke míawɔ ayi gota ne edzɔa zi geɖe be wòtsana?"
-    a: "Nɔ ame la gbɔ ɣeyiɣi bliboa, zã abɔ si ŋu gli kple agbo si wotu le, eye nàkpɔ egbɔ be alidzesi alo dzesidenu le esi. Lé eƒe foto yeye ɖe asi. Ne ame la bu la, Alzheimer's Association ɖoa aɖaŋu be woayɔ 112 ne womekpɔe le aɖabaƒoƒo 15 megbe o."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Nukae míawɔ ne abɔ mele mía si o?"
     a: "Ze ʋɛ aɖewo le akpata dzi, fesrenu ze, alo amagbewo le agba dzi le nuɖukplɔ̃ dzi sɔ gbɔ. Àte ŋu ayi abɔ siwo amewo katã zãna, abɔ gã aɖe alo nutome abɔ hã. Anyinɔnɔ le gota nèse xeviwo ƒe ha hã nye gotagome dɔwɔna."
 sources:
@@ -45,6 +45,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -114,13 +117,13 @@ Tia ati siwo ŋu asikaka le dedie, eye ne anya wɔ la, esiwo megblẽa nu ne wo�
 - **Zã ɣeŋutakpɔnu.** NIA ɖoa aɖaŋu be woazã broad-spectrum SPF 15 alo esi wu nenema, eye woagbugbɔ asi enu le ŋkekea me.
 - **Tia vɔvɔli.** Ðo atidodoe kplɔ̃a ɖe ati alo vɔvɔlita te.
 - **Wɔe kpui.** Ɣeyiɣi kpui aɖe le gota ate ŋu asɔ gbɔ, vevietɔ le ŋkeke siwo dzi dzoxɔxɔ le.
-- **Lé ŋku ɖe nuxlɔ̃amedzesiwo ŋu.** NIA yɔ taɖuame, tɔtɔ, mo ƒe tsatsam alo dɔléle be woate ŋu anye dzoxɔxɔ ƒe dɔléle ƒe dzesiwo. Ame si le agbe nɔm kple ŋkuɖoɖo ƒe kuxi ate ŋu magblɔ na wò be yemele nyuie o, eyata kpɔ eƒe mo kple eƒe nuwɔnawo. Ge ɖe aƒe me, fa tu kple tsi kple avɔ fafɛ, eye nàdi atikewɔla ƒe kpekpeɖeŋu ne eƒe nɔnɔme meva nyo kaba o. Dzoxɔxɔ ƒe dɔvɔ̃, si ƒe dzesiwo ate ŋu anye anyidzedze, tɔtɔ, alo ŋutigbalẽ ƒuƒu si me tsi mele o, nye nudzɔdzɔ kpata si hiã atikewɔla ƒe kpekpeɖeŋu enumake: yɔ 112.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Vuvɔ hã le vevie. Le vuvɔŋɔli me la, wɔ gotagome ɣeyiɣia kpui eye nàkpɔ egbɔ be asi kple afɔ le dzoxɔxɔ kple ƒuƒu me.
 
 ## Aleke mawɔ akpɔ tsatsam gbɔ ne míeyi gota?
 
-Nɔ ame la gbɔ ɣesiaɣi si wòle gota. Alzheimer's Association gblɔ be [ame 10 dometɔ 6 siwo le agbe nɔm kple ŋkuɖoɖo ƒe kuxi](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) atsa mɔ zi ɖeka ya teti, eye wo dometɔ geɖe wɔa esia wu zi ɖeka. Ate ŋu adzɔ le akpa ɖesiaɖe me.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA ƒe [aɖaŋuɖoɖowo tso tsatsam kple bubu ŋu](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) lɔ:
 
@@ -132,7 +135,7 @@ NIA ƒe [aɖaŋuɖoɖowo tso tsatsam kple bubu ŋu](https://www.nia.nih.gov/heal
 
 Alzheimer's Association gado susu ɖa be woawɔ teƒe siwo le aƒe me kple gota siwo me woate ŋu azɔ dedie le, eye woaɖo dɔwɔnawo ɖe ŋkeke ƒe akpa si me dzigbɔgbɔɖi dzɔna zi geɖe wu ŋu. Mɔzɔzɔ le abɔ si ŋu gli le, si le dedie me ate ŋu anyo na fiẽ me dzigbɔgbɔɖi. Kpɔ míaƒe mɔfiame tso [fiẽ me dzigbɔgbɔɖi](/caregiving/late-day-restlessness/) ŋu.
 
-Ne ame la bu la, Alzheimer's Association ɖoa aɖaŋu be woadi eyome le nutome enumake eye woayɔ 112 ne womekpɔe le aɖabaƒoƒo 15 megbe o. Gblɔ na kpovitɔwo be ŋkuɖoɖo ƒe kuxi le ame la ŋu.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Aleke matrɔ abɔdede ne nuwo trɔ?
 

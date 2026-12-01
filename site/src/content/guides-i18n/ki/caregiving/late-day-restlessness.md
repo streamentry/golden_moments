@@ -127,7 +127,7 @@ Ikara ũhooreire, mũũmĩrĩrie, na ũmũgarũrĩrie na ũhooreru. NIA ĩtaarag
 
 Alzheimer’s Association ĩtaaraga ciugo ta „Ũrĩ na ũgitĩri haha” na „Nĩ ndaigua ũũru nĩ ũndũ ũraigua ũũru,” na ĩgakũũria wongerere ũtheri, ũnyiihie ihenya na ũnyiihie maũndũ marĩa maramũrangaria. Ndũkamuoherie, ndũkamũrigiicĩrie mũno, ndũkamũnyiite na hinya, kana mũkararanie nake.
 
-Mũndũ angĩambĩrĩria kũgĩa na ũrukĩ, NIA ĩtaaraga ũikare haraihu handũ ha ũgitĩri nginya mwerekera ũcio ũthire. Hĩndĩ ya ũgwati, hũra thimũ 999 kana 112 na ũtaarĩrie atĩ mũndũ ũcio arĩ na ndwari ya gĩthirĩkĩro.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Mĩtaratara iitũ ya [kwaranĩria](/caregiving/communication-tips/) na [ũrĩa wagĩrĩirwo nĩ gwĩka rĩrĩa arega](/caregiving/when-they-say-no/) ĩrĩ na maũndũ mangĩ ma ciugo cia kũhooreria.
 

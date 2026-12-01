@@ -79,8 +79,14 @@ Numekuku gã aɖe si wowɔ le ƒe 2016 me dzro numekuku siwo susu-hezã dɔwɔƒ
 
 Cochrane ƒe numekukuwo, siwo ƒoa dodokpɔ nyuitɔ siwo li nu ƒu, dzro kɔmpiuta dzi hehee si xɔ kwasiɖa 12 alo wu ɖo me:
 
-- **Ame tsitsi siwo xɔ ƒe 65 alo wu siwo le lãmesẽ me nyuie:** dodokpɔ 8 siwo me ame 1,183 nɔ. Kpeɖodziawo ƒe nyonyome bɔbɔ alo bɔbɔ ŋutɔ. Ate ŋu anye be vi sue aɖe le eme le hehee megbe teti, gake kpeɖodzi si me kɔ be enɔa anyi didi mele o ([Cochrane numekuku, ame tsitsi siwo le lãmesẽ me](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Ame siwo ƒe susu dɔwɔwɔ gbɔdzɔ vie:** dodokpɔ 8 siwo me ame 660 nɔ. Dodokpɔ aɖeke megblɔ be amewo va dze ŋkuɖodzinuŋɔŋlɔ gɔme emegbe hã o, eye kpeɖodziawo megbɔna be woaƒo nya ta o ([Cochrane numekuku, susu dɔwɔwɔ ƒe gbɔdzɔgbɔdzɔ vie](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## Nu kae ACTIVE numekukua kpɔ?
 

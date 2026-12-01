@@ -55,9 +55,9 @@ health: false
 
 ### ꃀꌺꅐꄮꉐꈴꌠꌧꃀ
 
-- **ꌧꃀꌺꅐ。** ꌧꃀꈌꈁꌠꋍꈐꀋꉬꉆꀋꎪ。ꌧꃀꌌꇬꄿꐨꌺꅐꌠꌌꀋꇁꌠꀋꄷ。
-- **ꌺꅪꌦꇬ。** ꌺꅪꌤꌌꇬꎭꄻꏓꃅꌌꏥꐥ。ꌦꇬꄻꇬꌠꌌꑞꀻꊒꀋꄸꀋꄸꌠ 2 ꋍ 3 ꀻꊒꉆꀋꎪ。
-- **ꌺꅐꌤꌌꇬꏓꃅ。** ꌧꃀꌺꅐꈌꈁꌠ、ꏲꂷꌺꅐꄮꎭꄻꌺꅐꌌꌺꅐꌤꌌꇬꏓꃅꀋꎪ。ꌺꅐꌠꑘꁨꋌꇬꄻꇬꌠꇬꌠꌌꋌꇬꊿꐥ。
+- **Folding towels and washcloths.** Hand over a basket of small, flat items. Towels are forgiving: there is no wrong way to fold one.
+- **Matching socks.** Put a mixed pile on the table. If pairs get hard to spot, use only two or three very different colors.
+- **Smoothing and stacking.** Napkins, pillowcases or dish towels can be smoothed flat and stacked. This works well later on, when folding has become too many steps.
 
 ### ꎭꄻꏓꃅꌌꏥꐥꄮꁧꁦꁮꃀ
 

@@ -1,19 +1,18 @@
 ---
-title: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހުންނަށް 20 ސުވާލާއި ވާހަކަ ކުޅެތައް"
+title: "Twenty Questions and Conversation Games for People with Dementia"
 seoTitle: "ޑިމެންޝިއާއަށް 20 ސުވާލާއި ވާހަކަ ކުޅެތައް"
-description: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހުންނަށް 20 ސުވާލާއި އެހެން ވާހަކަ ކުޅެތައް، ސްކޯރެއް ނެތި، ވަގުތެއް ނެތި، އިމްތިހާނެއް ނެތި ކުޅޭ ގޮތް."
+description: "Twenty questions and other conversation games for people with dementia, rewritten so the person is the expert, with no score, no timer and no quizzing."
 section: activities
 order: 29
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  ޖަވާބު ދަންނަ މީހާ އަކީ ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާ ނަމަ، 20 ސުވާލުގެ ކުޅެއް
-  ހަމަޖެހި، އެކުވެ ކުޅެވޭ ކުޅެއްގެ ގޮތުގައި ކުޅެވޭނެ. އެމީހަކު އެއްޗެއް ހަނދާން
-  ކުރައްވައި، ތިޔަބޭފުޅު އާނެ/ނޫނެ ސުވާލު ކުރައްވާ؛ އެއީ އެއްވެސް މީހަކު
-  އިމްތިހާނު ނުކުރާ ކުޅެކެވެ. ”މިތަން ނޫން އެތަން“ އަދި ”ތިޔަބޭފުޅު ނަގާނީ ކޮންތަކެއް“
-  ފަދަ އެހެން ވާހަކަ ކުޅެތަކުންވެސް ހަގީގަތެއް ނޫން، ޚިޔާލާއި ހަނދާންތައް ހިއްސާ
-  ކުރެއްވުމަށް މަގު ހުޅުވޭނެ. ކުޅެން ކުރިއަށްދާ ވަގުތު ކުރުކޮށް، ދޫކޮށްލުމުގެ
-  ފުރުސަތު ދެއްވާ، އަދި އަންދާޒާ ކުރި ގުނަން ހިސާބު ނުކުރައްވާ.
+  Twenty questions can be a gentle, sociable game when the person is the one
+  who knows the answer. They think of something, you ask yes-or-no questions,
+  and nobody is tested. Other conversation games, like "This or that" and
+  "What would you pick?", work the same way: they invite opinions and stories
+  rather than facts. Keep the rounds short, let the person pass, and never
+  count the guesses.
 keyPoints:
   - "ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާއަށް އެއްޗެއް ނުވަތަ ޖަނަވާރެއް ހަނދާން ކުރެއްވުމަށް ދެއްވާ، އެގޮތުން ޖަވާބު ދަންނަ މީހާ އެމީހެއްވާނެ. ތިޔަބޭފުޅު ސުވާލު ކުރައްވާ، އެމީހަކު އާނެ ނުވަތަ ނޫން ޖަވާބު ދެއްވާ."
   - "ދޫކޮށްލުމަށް، އިތުރު އެހީއެއް ނެގުމަށް، ނުވަތަ އިޝާރާތަކުން ޖަވާބު ދިނުމަށް ފުރުސަތު ދެއްވާ. ސްކޯރެއް ނުބަހައްޓާ، ކިތަންމެ ސުވާލަކުން ޖަވާބު ލިބުނީތޯ ވެސް ހިސާބު ނުކުރައްވާ."
@@ -21,10 +20,10 @@ keyPoints:
   - "‘ތިޔަބޭފުޅު ކަމަށް ބޭނުންވަނީ ކޮންތަކެއް’ ނުވަތަ ‘އެންމެ ކަމަށް ޖެހެނީ ކޮންތަކެއް’ ފަދަ ޚިޔާލު އަހާ ސުވާލުތަކަށް ނުބައި ޖަވާބެއް ނެތް."
   - "ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާގެ ޝައުގުވެރިކަން މަދުވާ ހިސާބަށް ކުޅެން ހުއްޓާލައްވާ. ދެ ތިން ފަހަރު ކުޅެއްވުމުން ފުދޭނެ."
 faq:
-  - q: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހުންނަށް 20 ސުވާލުގެ ކުޅެއް އެކަށީގެންވޭތޯ؟"
-    a: "ޖަވާބު ހަނދާން ކުރަނީ ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާ ކަމުގައިވާއިރު، އަދި އެއްވެސް މީހަކު އިމްތިހާނު ނުކުރާ ނަމަ، އެކަށީގެންވެދާނެ. ނަމަވެސް ބެލެހެއްޓެވި މީހާއަށް ހަނދާން ކުރަންޖެހޭ ހަގީގަތެއް އަންދާޒާކޮށް ދޭ ސުވާލުކުޅެއްގެ ގޮތުގައި ކުޅެއްވިއްޔާ، އެއީ އިމްތިހާނެއް ފަދައިން އިހުސާސް ކުރެވިދާނެ. ގަވާއިދު ހަމަޖެހި، ހިތްހަމަޖެހޭ ގޮތަކަށް ބަހައްޓަވާ."
-  - q: "20 ސުވާލުގެ ކުޅެއްގައި ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާއަށް ހަނދާން ކުރެވޭނީ ކޮން އެއްޗެއް؟"
-    a: "މޭވާއެއް، ޖަނަވާރެއް، ސާމާނެއް، މާގެއް، ގޭގެ ތެރޭގައި ހުރި އެއްޗެއް، ނުވަތަ ރަނގަޅަށް އެނގޭ ތަނެއް ފަދަ ސާދާ، އާންމު އެއްޗެހި އެންމެ އެކަށީގެންވޭ. ސާފު ނުކުރެވޭ ޚިޔާލުތައް، މީހުންގެ ނަންތައް، އަދި ހިތާމަވެދާނެ އެއްވެސް ކަމެއް ހޮވުން ރަނގަޅެއް ނޫން."
+  - q: "Is twenty questions good for people with dementia?"
+    a: "It can be, when the person is the one who thinks of the answer and no one is tested. Used as a quiz, with the caregiver guessing a fact the person must remember, it can feel like a test. Keep the rules open and warm."
+  - q: "What can the person think of in twenty questions?"
+    a: "Simple, familiar things work best: a fruit, an animal, a tool, a type of flower, a piece of furniture, or a place they know well. Avoid abstract ideas, names of people and anything that could cause sadness."
   - q: "ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާއަށް އާނެ ނުވަތަ ނޫން ޖަވާބު ނުދެވޭނަމަ ކީއް ކުރަންވީ؟"
     a: "އިޝާރާތް، އިނގިލި މަތި/ތިރި ކުރުން، ނުވަތަ ތަސްވީރު ކާޑަކަށް އިނގިލިން ދެއްކުން ބޭނުން ކުރެއްވިދާނެ. ތިޔަބޭފުޅު ބައެއް ޖަވާބު އަޑުއަރާ ދެއްވާ، ބޯ ހިންގުމުން، ހިނިތުން ނުވަތަ ލަފުޒަކުން ޖަވާބު ދެއްވުމަށް ފުރުސަތު ދެއްވިދާނެ."
   - q: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ ބޭފުޅުންނަށް އެހެން ވާހަކަ ކުޅެތައް ހުރީތޯ؟"
@@ -47,7 +46,7 @@ related: [activities/trivia, activities/reminiscence-questions, activities/finis
 health: false
 ---
 
-ގިނަ އާއިލާތަކަށް ބޭނުންވަނީ އިމްތިހާނެއް ފަދައިން ނޫން، ވާހަކަދެއްކުމެއް ފަދައިން އެކުވެ ކުޅެވޭ ކުޅެއް ހޯދަން. 20ސުވާލުގެ ކުޅެއް. 20 ސުވާލާއި އެފަދަ އަންދާޒާ ކުރުމުގެ ކުޅެތައް ރަނގަޅަށް ކުޅެވިދާނެ، އެހެނީ ގަވާއިދު ސާދާ ކަމަށާއި ވާހަކަ ކޮން މަގަކަށް ވެސް ދެވިދާނެ ކަމަށް. އެކަން ހަމަޖެހޭނީ އާންމު ގޮތުގައި ކުރާ ދައުރުތައް އެއްކޮށް ބަދަލުކޮށްލުމުން: ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާ ޖަވާބު ހަނދާން ކުރައްވާ، ތިޔަބޭފުޅު ސުވާލު ކުރައްވާ. މި ސަފުހާގައި މި ކުޅެތައް ހަމަޖެހި ގޮތަކަށް ކުރިއަށް ގެންދާނެ ގޮތާއި، ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހުންނަށް އެކަށީގެންވޭ ވާހަކަ ކުޅެތައް ބަޔާންކޮށްދެނީ.
+Many families want a game to play together that feels like conversation, not a test. Twenty questions and similar guessing games can work well, because the rules are simple and the talk can go anywhere. The trick is to reverse the usual roles: the person thinks of the answer, and you ask. This page explains how to run these games gently, and which conversation games suit people with dementia.
 
 ## އާންމު ގަވާއިދު އެއްކޮށް ބަދަލުކުރަންވީ ކީއްވެ؟
 
@@ -55,7 +54,7 @@ health: false
 
 [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) އިން ބެލެހެއްޓެނިވެރިންނަށް ލަފުޒު ކުރު، ސާދާ ޖުމްލަތައް ބޭނުން ކުރުމަށާއި، އެއް ފަހަރަކު އެއް ސުވާލެއް ކުރުމަށާއި، ހަމަޖެހި، ކެތްތެރި އަޑެއްގައި ވާހަކަ ދެއްކުމަށް އިރުޝާދު ދެއެވެ. އެ އާދަތައް އަންދާޒާ ކުރުމުގެ ކުޅެތަކަށް ވަރަށް އެކަށީގެންވޭ.
 
-## 20 ސުވާލު ހަމަޖެހި ގޮތަކަށް ކުޅެން ޖެހޭ ގޮތް
+## How to play twenty questions, gently
 
 1. **ތިޔަބޭފުޅުން ބެލެހެއްޓެވި މީހާގެ ދިރިއުޅުމާ ގުޅޭ މައުޟޫޢެއް ހޮވާ،** މިސާލަކަށް ބަދިގެ، ބަގީޗާ، ޖަނަވާރުތައް ނުވަތަ ކަނޑުމަތީ ސަރަޙައްދު.
 2. **އެމީހަކަށް އެއްޗެއް ހަނދާން ކުރެއްވުމަށް ދެއްވާ** އަދި އެކަން ހަމަޖަށް ކިޔައިދެއްވާ، ނުވަތަ އަޑު ނޭވުމަށް ތަސްވީރު ކާޑެއް ދައްކަވާ.

@@ -17,8 +17,8 @@ keyPoints:
 faq:
   - q: "བློ་ཡིག་རྩེད་མོས་ཨལ་ཛ་ཧའི་མར་ སྲུང་ཐུབ་མེད་དམ།"
     a: "བློ་ཡིག་རྩེད་མོ་ཅིག་ཀྱང་ཨལ་ཛ་ཧའི་མར་ཡང་ན་གཞན་གྱི་བརྗེད་ནད་སྲུང་ཐུབ་པར་ཁ་ཤས་ཀྱིས་གྲུབ་པ་མ་ཡིན། ཨ་མེ་རི་ཀའི་རྒྱལ་གཞུང་གི་རྒས་རབས་ཞིབ་འཇུག་ཡོངས་ཁྱབ་ཀྱིས་ཁ་ཏོན་གྱི་བློ་སྦྱོང་ཉིན་བོད་ཀྱི་འབྲེལ་ཡོད་ཀྱི་ཞིབ་འཇུག་གི་ནུས་པ་ཡང་བདེན་པ་ཉུང་ཞེས་བཤད། རྩེད་མོ་ནི་ཐུན་ཚོད་ལ་དགའ་བའི་ཐབས་ཡིན།"
-  - q: "ACTIVE ཞིབ་འཇུག་གིས་མྱུར་ཚད་སྦྱོང་བ་དང་བརྗེད་ནད་ལ་ཅི་རྟོགས་བྱུང་།"
-    a: "2026 ལོའི་དཔྱད་གཞི་ལ་ ACTIVE ཞུགས་མཁན་ 2,021 ལ་ལོ་20 གྱི་ནང་ Medicare ཀྱི་ཡིག་ཚང་དང་སྦྲེལ་ཡོད། མྱུར་ཚད་སྦྱོང་བ་དང་ཁ་སྣོན་བསྐྱར་ཐེངས་གཅིག་ལྷག་ཡོད་པའི་མི་ཚོ་ནི་སྦྱོང་བ་མེད་པའི་སྡེ་ལས་བརྗེད་ནད་ངོས་འཛིན་ཉུང་བ་ཡོད། མྱུར་ཚད་སྦྱོང་བ་ཁ་སྣོན་མེད་པ་དང་། དྲན་ཤེས་ཡང་ན་རྟོག་པའི་སྦྱོང་བ་ལ་ཁྱད་པར་གསལ་པོ་མ་མཐོང་།"
+  - q: "What did the ACTIVE trial find about speed training and dementia?"
+    a: "A 2026 analysis linked ACTIVE participants to Medicare records over 20 years. People who did speed-of-processing training and at least one booster session had a lower rate of diagnosed dementia than the no-training group. Speed training without boosters, and memory or reasoning training, did not show a significant effect."
   - q: "བརྗེད་ནད་ཡོད་པའི་མི་ལ་རྩེད་མོ་དང་ཁ་སྐོང་ལས་ཕན་སམ།"
     a: "མི་དེ་ལ་དགའ་བ་ཡོད་ན་ཕན་ཐོགས་ཡོད་ཀྱང་ཁྱད་པར་ཅན་ཡིན། ཚིག་རྩེད་དང་ཁ་སྐོང་། རོལ་མོ་དང་གཏམ་བཤད་ནས་བཟུང་བའི་ཚོགས་སྡེའི་ཤེས་རིག་སྤྱོད་སྦྱོང་ལ་ཐུན་ཚོད་ཐུང་ངུ་དང་ཆུང་ཆུང་ཕན་ཐོགས་སྟོན་ཅིང་། འདྲི་སྤྲོད་དང་མཉམ་འབྲེལ་ལ་ལྷག་པའི་ཕན་ཡོད་པ་མཐོང་། དགའ་སྤྲོ་ནི་ཞིབ་བཤེར་གྱི་འབྲས་བུ་ལས་ལྷག་པའི་དམིགས་ཡུལ་ཡིན།"
   - q: "FTC ཀྱིས་ Lumosity ལ་ཁྲལ་ལན་ཅིས་གཏོང་བ་ཡིན།"
@@ -73,12 +73,24 @@ health: true
 
 Cochrane ཞིབ་བཤེར་ཚོས་ཞིབ་འཇུག་ཡག་པོ་ཆ་ཚང་སྡུད་ནས་ཡོད་པ་ཞིག་ཡིན། དེ་ཚོས་གློག་ཆས་ཀྱི་སྦྱོང་བ་ཞེས་པ་ཟླ་བ་ 12 གམ་ཁ་ཤས་ཡོད་པ་ལ་ལྟ་བ་ཡིན།
 
-- **ལོ་65 དང་འགོ་མིག་གི་ཡོན་ཏན་ཡོད་པའི་མི་ཚོ་:** ཞིབ་འཇུག་ 8 དང་མི་ 1,183 ཡོད། བདེན་པའི་ཚད་ནི་དམན་པ་ཞིག་ཡིན། སྦྱོང་བ་ཐེངས་གཅིག་གི་རྗེས་སུ་ཐོག་མར་ཕན་ཐོགས་ཆུང་ཆུང་སྟོན་ཡོད་ཀྱང་རྒྱུན་ལ་ཡོད་པའི་ཐག་གཅད་ཡོད་མེད་མ་གསལ། ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/))
-- **དྲན་ཤེས་ཆུང་ཆུང་ལ་གནོད་པ་ཡོད་པའི་མི་ཚོ་:** ཞིབ་འཇུག་ 8 དང་མི་ 660 ཡོད། བརྗེད་ནད་ཀྱི་མཐར་འཁྲིས་ཀྱི་ཡིག་ཚང་ཡོད་ཀྱང་ཞིབ་འཇུག་གང་ཡང་གསལ་བཤད་མ་བྱས། བདེན་པའི་ཚད་ཡང་དམན་ཏེ་གཏན་འཁེལ་གྱི་སྙིང་པོ་མེད། ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/))
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE ཞིབ་འཇུག་གིས་ཅི་རྟོགས་བྱུང་།
 
-ACTIVE ནི་ཨ་མེ་རི་ཀའི་ཞིབ་འཇུག་ཆེ་ཆུང་ཞིག་ཡིན་ཏེ་ 1998 ལོར་འགོ་བཙུགས། ཁ་ཡིག་ནང་ལོ་65 དང་འགོ་མིག་ 2,802 དེ་ཚོ་རང་རྐྱང་བསྡད་པ་དང་། དྲན་ཤེས་ཀྱི་ཆེ་ཆུང་གི་གནོད་པ་མེད་པའི་མི་ཚོ་ཡིན། ཁོང་ཚོ་དེ་ཡང་མྱུར་ཚད་སྦྱོང་བ། དྲན་ཤེས་སྦྱོང་བ་དང་། རྟོག་པའི་སྦྱོང་བ་སོགས་ཀྱི་མཐུན་ཚོགས་ཆུང་ཆུང་ཞིག་ནང་འདེམས་སུ་སྤྲོད། ཡང་ན་རྣམ་པ་མེད་པའི་སྡེ་ཞིག་ལ་འཇོག་གོ། སྦྱོང་བ་ལ་ཟླ་བ་ 5 དང་ 6 གི་ནང་ཐེངས་ 10 ཡན་ཆད་བྱས། ཐེངས་ཆེ་ཤོས་ལ་ཞུགས་པའི་མི་ཁ་ཤས་ལ་ཟླ་བ་ 1 དང་ 3 ཙམ་ལ་ཁ་སྣོན་བསྐྱར་ཐེངས་ **booster sessions** ཞེས་ཐུག་པ་ཞིག་གིས་ཕྱིས་སུ་འདེམས་ནས་སྤྲོད།
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 མྱུར་ཚད་སྦྱོང་བ་ནི་སྣང་བ་དང་ཤེས་སྐད་སྒྲིག་པའི་ཆེ་ཆུང་ལ་མགྱོགས་པོས་བལྟ་བ་དང་། དེ་ཚོ་ཐུབ་ནས་ཡག་པོར་འགྲོ་བ་དང་མཚུངས་སུ་ཆེ་ཆུང་འགྱུར་བ་ཡིན།
 
@@ -114,7 +126,10 @@ ACTIVE ནི་ཨ་མེ་རི་ཀའི་ཞིབ་འཇུག་�
 - འདྲི་སྤྲོད་དང་མཉམ་འབྲེལ་ལ་**གཏན་འཁེལ་གྱི་ཆ་ལ་ཕན་ཐོགས་གསལ་པོ་** (བདེན་ཚད་མཐོ་བ། ཞིབ་འཇུག་ཉུང་ངུའི་སྒོ་ནས་);
 - ཚེ་སྲིད་ཡོན་ཏན་ཡང་ན་སེམས་ཚོར་དང་སྤྱོད་ལམ་ལ་**ཆུང་ཆུང་ཕན་ཐོགས་**།
 
-ཕན་ཐོགས་ཀྱི་ཚད་ཆེ་ཤོས་ནི་ཟླ་བ་ 10 ཙམ་གྱི་ལས་རིམ་ཀྱི་རྗེས་སུ་མྱུར་ཚད་ལ་བཟུང་བ་ཡིན། ཐུབ་ནས་རྒྱུན་སྲིད་པ་ལ་ལྟ་བ་ཉུང་ངུ་ཡིན། ཤེས་རིག་སྤྱོད་སྦྱོང་ནི་ཚོགས་སྡེའི་ལས་རིམ་ཞིག་ཡིན་པས། འདི་ནི་མི་གཅིག་གིས་ཐབ་སྣེ་ལ་རྩེད་མོ་ཞིག་རྩེད་པ་ལ་རང་བཞིན་དུ་མི་འཇུག།
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 2024 ལོའི Lancet Commission ཀྱིས་ཡང་བརྗེད་ནད་ཡོད་པའི་མི་ཚོ་ལ་ཡིད་ཆེས་དང་དོན་གནད་སྐྱོང་བའི་ལས་རིམ་ཡོད་ཆེན་པོ་ཡིན་ཟེར། ([Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0))
 

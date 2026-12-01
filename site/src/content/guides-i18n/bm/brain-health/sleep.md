@@ -63,8 +63,8 @@ Dɔgɔ ni hakili ka ɲɛnamaya ɲɔgɔn fɛ kosɛbɛ, nka u ɲɔgɔn fɛ cogo mi
 
 Sɛgɛsɛgɛ dɔw b'a fɔ ko dɔgɔ gɛlɛn waati jan kɔnɔ b'a dɛmɛ ka dementia ka sɔrɔ ka kan, nka sɛgɛsɛgɛ ma sɔrɔ ka ɲɛnɛ sisan.
 
-- **Sɛgɛsɛgɛ min ye san 25 ye UK.** Mɛɛnw ye mɔgɔ ~8,000 ɲɛfɛ [Whitehall II sɛgɛsɛgɛ](https://www.nature.com/articles/s41467-021-22354-2) kɔnɔ. Mɔgɔ min ye dɔgɔ ka se 6 kɔnɔ san 50 walima 60 kɔnɔ, o ye dementia ka sɔrɔ ka kan ka bon mɔgɔ min ye dɔgɔ ka se 7 kɔnɔ. Mɔgɔ min ye dɔgɔ ka se 6 kɔnɔ san 50, 60 ni 70 kɔnɔ, o ye dementia ka sɔrɔ ka kan ka bon mɔgɔ min ye dɔgɔ ka se 7 kɔnɔ tile bɛɛ, a ka kɛ 30% ka bon. O ye sɛgɛsɛgɛ ye min b'a jira ko fɛn ɲɔgɔn b'a fɛ, nka a ma jira ko o ye sababu ye.
-- **Lancet Commission ka hakilina.** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) ma dɔgɔ sɔrɔ a ka fɛn 14 min b'a fɛ ka kɛcogo kɛ, ani o ma ɲɔgɔn fɛ. A y'a fɔ ko sɛgɛsɛgɛ ma sɔrɔ ka kɛ ɲɛfɛ sisan. Sababu dɔ ye "reverse causation" ye: dementia ka hakili yɛrɛw b'a daminɛ san caman sani dɔkitɔrɔ ka o dɔn, ani o b'a dɔgɔya ka kan. Sɛgɛsɛgɛ dɔ kɔnɔ, dɔgɔ jan ni dementia ɲɔgɔn fɛ, o tɛna sɔrɔ tuma min na, a ye san fɔlɔ 5 bɛɛ bɔ sɛgɛsɛgɛ kɔnɔ.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 Dɔgɔ gɛlɛn dɔ tile kelen-fɛɛ, o tɛ hakɛ ye. Dɔgɔ ɲɛnɛ, ka ɲɛfɛ tile bɛɛ, o ka ɲɛ kosɛbɛ, bɔnɛ ni ka ɲɛfɛ ka bɔ ka kɛ ɲɛfɛ bi ni sini, o ka ɲɛ.
 
@@ -82,15 +82,15 @@ Sɛgɛsɛgɛ nin ɲɛfɛ b'a dɛmɛ ka dɔn mun kosɔn sɛgɛsɛgɛkɛlaw b'a f�
 
 Mɔgɔ kɔrɔw b'a fɛ dɔgɔ ɲɛfɛ 7 ka se 9 tile kelen-kelen, i n'a fɔ mɔgɔ wɛrɛw, National Institute on Aging (NIA) [ka fɔ](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults) la. A ka fɛn min b'a fɛ, o ye nin ye:
 
-- **Sɔrɔ waati kɔnɔ.** Sɔgɔsɔgɔ kɔnɔ ka kɛ ka sɔrɔ ka wuli waati kelen kɔnɔ tile bɛɛ, ko don siyɛn kɔnɔ fana.
-- **Ka waati ɲɛnɛ dɔgɔ ka kɛ ka ɲɛ.** Ka kalan, ka mɛlɛ fɛn ɲuman, walima ka dibi ni ji ɲuman ka kɔ dɔgɔ kɔ.
-- **Ka kɔnɔ kɛ ɲɛfɛ**, ka dɛ ni ka ɲɛ, ka kɛ ka dɔgɔ ni ka fuu.
-- **Ka caman dɔgɔ kɛ tile kɔnɔ.** Kafe, ji ni kolanut, soda, ni cocolat b'a kɛ ka hakili ka sɔsɔ.
-- **Ka kɔlɔsi dɔgɔ**, ko tɔ ni ka caman ka kɔ, NIA b'a fɔ ko a ka kɛ ɲɛfɛ.
-- **Ka caman lafiɲɛ waati kɔnɔ dɔgɔ ka kɛ dɔgɔ kɔ sani 2 walima 3.** Ka ji caman min ka kɔ tile kɔnɔ, o fana ka kɛ dɔgɔ kɔ.
-- **Ka caman kɔrɔya ka kɛ, nka ka kɛ sani waati kɔnɔ dɔgɔ kɔ 3 kɔnɔ.** Aw ka kɛ [kɔrɔya gɛlɛn](/brain-health/exercise/) ka kɛ.
-- **Ka ekrɛn bɔ dɔgɔ kɔnɔ.** NIA b'a fɔ ko aw kana TV ye, kɔmpiyuutɛri, telefɔn walima tablet kɔnɔ dɔgɔ kɔnɔ.
-- **Ka kɔlɔsi bɔnɛ fɔ sani o bɛ kɛ ka bɔ, walima ka sɔrɔ bɔnɛ kɔfɛ, ni aw b'a sɛbɛn.**
+- **Keep a regular schedule.** Go to bed and get up at the same time each day, even on weekends.
+- **Build a wind-down routine.** Read, listen to soothing music or take a warm bath before bed.
+- **Make the bedroom comfortable,** not too hot or too cold.
+- **Limit caffeine late in the day.** Coffee, tea, soda and chocolate can keep you awake.
+- **Avoid alcohol,** even small amounts, the NIA advises.
+- **Avoid large meals within two to three hours of bedtime,** and large drinks late in the day.
+- **Exercise regularly, but not within 3 hours of bedtime.** See our [exercise guide](/brain-health/exercise/).
+- **Keep screens out of the bedroom.** The NIA suggests not watching TV or using a computer, phone or tablet there.
+- **Avoid late-afternoon or evening naps** if you can.
 
 ## Dɔgɔ gɛlɛya dementia kɔnɔ
 

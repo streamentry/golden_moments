@@ -130,7 +130,7 @@ Hungira nonganga ye tjimanga tji wa munu:
 
 Alzheimer's Association mai tunduuza okurorwa kuṱiṱu kuṱiṱu kouṱiṱu komundu auhe ngu noviraisiro vyomuinyo, tjinene tji vya munika tjimanga. Family Caregiver Alliance wina mai tunduuza okurora konganga rutenga, mena rokutja ouzeu womuinyo mape ya au kara nonda youṱiṱu. O uta, o esa poo o rundurura omuti auhe nokuhina okuhungira nonganga poo omuungure womiti.
 
-Tji pe nomundu ngu ri motjiponga poo pe noviraisiro vyotjiponga tjoutjitu tjimanga, isana 112. NIA mai tunduuza okuraera omuyakure wombosiro kutja omundu u nomutjise wokuzemba.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Ouwa tji matu ha tjiti otjiṋa?
 

@@ -75,12 +75,12 @@ Ebinom nso wɔ word search, coloring ne picture bingo a wobetumi aprint. Hwɛ [f
 
 ## Sɛnea wobɛhyehyɛ dwumadie bere
 
-1. **Paw bere a ɛyɛ dekɛ** bere a onipa no ada so. Anwummere bi ɛyɛ den ma nkurɔfo bi, enti hwɛ wo ankasa nhyehyɛe kan.
-2. **Fa screen a ɛyɛ kɛse.** Tablet a ɛwɔ stand so, anaa komputa a wɔde browser no ahyɛ kɛse, yɛ mmerɛ sɛ wobɛhunu na wobɛtumi ahyɛ ho.
-3. **Tew tabs foforo ne gyae notifications.** Pop-up a ɛba ntɛmntɛm de ahuhudi ba na betumi asɛe bere papa.
-4. **Fa wo ho begyina onipa no akyi, na nnyina ne tɔ so.** Sɛ wohwɛ ne ho pɛn no, ɛte sɛ obi a ɔne wo, na ɛnyɛ sɛ ɛyɛ sɔhwɛ.
-5. **Fi dwumadie baako ase bere a ɛyɛ simma 5 kosi 10.** Ma onipa no nna screen no anaa ma ɔmfa ne nsa so kyerɛ, na mo nyinaa yɛ mo kwan.
-6. **Gyae bere a ɛyɛ papa.** Gyae kwan, afei ka mfonini baako ho asɛm anaa ka sɛ moninom tii tii.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## Privacy ne ahobammɔ wɔ device a obi nyinaa de di dwuma
 

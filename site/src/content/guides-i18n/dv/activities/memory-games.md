@@ -7,12 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ ބޮޑެތި މީހުންނަށް ހަނދާން ކުޅެތައް އެންމެ ރަނގަޅަކީ
-  ހަނދާން ބޭނުންނުވާ ގޮތަށް ކުޅޭ އިރުއެވެ. ތަސްވީރުތައް ފެންނަ ގޮތަށް ބެހެއްޓައި
-  ގުޅުވައިލުމުގެ ކުޅެތައް ކުޅާށެވެ، 4 ނުވަތަ 6 ޓައިލް ބޭނުންކުރާށެވެ، އެއްކޮޓަރިއަކު
-  ކުޅާށެވެ، އަދި ސްކޯރު ދޫކޮށްލާށެވެ. ތަސްވީރެއް ދެނެގަތުމަކީ ހަނދާން ނެގުމަށްވުރެ
-  ފަސޭހަ ކަމަކަށް ވާތީ، ހުރިހާ އެއްޗެއް ފެންނަ ގޮތަށް ހުރި ކުޅެތައް ހޮވާށެވެ.
-  މަގްސަދަކީ ނަތީޖާއެއް ނޫން، އުފާވެރިވުމެވެ.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "ކްލާސިކް ހަނދާން ކުޅެތަކުގައި ކާޑުތައް ފޮރުވާފައި ވަނީ، އެއީ ޑިމެންޝިއާ އިން އުނދަގޫކޮށްދޭ ކަމެއް އިމްތިހާނު ކުރުމެވެ. އޭގެ ބަދަލުގައި ތަސްވީރުތައް ފެންނަ ގޮތަށް ބެހެއްޓާށެވެ."
   - "މަދު ޓައިލް، ބޮޑެތި ތަސްވީރުތައް، އަދި އެއް ފަހަރަކު އެއް ހިޔާރެއް ކުރުމުން ކުޅެވުން ފަސޭހަވެދެއެވެ."
@@ -20,8 +19,8 @@ keyPoints:
   - "އެއްވެސް ހަނދާން ކުޅެއްގެ ސަބަބުން ޑިމެންޝިއާ ފަރުވާކުރެވޭ، މަޑުކުރެވޭ، ނުވަތަ ހުއްޓުވޭ ކަމަށް ދައްކާފައެއް ނުވެއެވެ. އެއީ އެކުގައި އުފާވެރި ވަގުތެއް ހޭދަ ކުރުމަށް ކުޅާށެވެ."
   - "އަދިވެސް ރަނގަޅުތަނެއްގައި ހުއްޓާށެވެ. ތަސްވީރުތަކާ ގުޅިގެން ވާހަކަ ދެއްކުމަކީ ވެސް ރަނގަޅު ނަތީޖާއެކެވެ."
 faq:
-  - q: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހަކަށް ރަނގަޅު ހަނދާން ކުޅެއް ކޮބައިތޯ؟"
-    a: "ބޮޑެތި، އާންމު ތަސްވީރުތައް ފެންނަ ގޮތަށް ބެހެއްޓޭ ގުޅުވައިލުމުގެ ކުޅެއް ރަނގަޅެވެ، މިސާލަކަށް Picture pairs 4 ނުވަތަ 6 ޓައިލަށް ހަދާފައި. ފެންނަ ތަސްވީރެއްގެ އެއް ތަސްވީރު ހޯދުމުން، ކުރު މުއްދަތުގެ ހަނދާން އިމްތިހާނެއް ނުކުރެ އުފާވެރިކަން ލިބެދެއެވެ. Find the same އަކީ އެއަށްވުރެ ފަސޭހަ ކުޅެއް، މައްޗަށް އެއް ތަސްވީރާއި ތިރިއަށް 2 ނުވަތަ 4 ހިޔާރެއް ދެއެވެ."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "ހަނދާން ކުޅެތަކުން ޑިމެންޝިއާއަށް އެހީތެރިވެދޭތޯ؟"
     a: "އެއްވެސް ހަނދާން ކުޅެއްގެ ސަބަބުން ޑިމެންޝިއާ ފަރުވާކުރެވޭ، މަޑުކުރެވޭ، ނުވަތަ ހުއްޓުވޭ ކަމަށް ދައްކާފައެއް ނުވެއެވެ. Cochrane ބަލާލުމެއްގައި ކޮމްޕިއުޓަރ ބްރެއިން ޓްރެއިނިންގ ޑިމެންޝިއާ ދުރުކޮށްދޭތޯ ކިޔަން ލިބުނު ހެކިތައް މަދު ކަމަށް ފެނުނެވެ. އެހެން ނަމަވެސް، އެކުގައި ވަގުތު ހޭދަ ކުރަން ކުޅެތައް ބޭނުންތެރި ވެދާނެއެވެ. އުފާވެރިކަމަށާއި އެކުވެތިވުމަށް ކުޅާށެވެ."
   - q: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހަކާއެކު ކްލާސިކް Concentration ކުޅެން ހެއްޔެވެ؟"
@@ -80,11 +79,11 @@ health: false
 
 ### Picture pairs (ތަސްވީރު ފެންނަ ގޮތަށް ގުޅުވައިލުން)
 
-[Picture pairs](/games/picture-pairs/) އަކީ ބޮޑެތި ތަސްވީރުތަކާއި 4 ނުވަތަ 12 ޓައިލް ހިމެނޭ ގުޅުވައިލުމުގެ ކުޅެކެވެ. ތަސްވީރުތައް ފެންނަ ގޮތަށް ބެހެއްޓެވޭތީ، މިއީ އެ ތަސްވީރު ހުރި ތަން ހަނދާން ބަހައްޓުމެއް ނޫން، އެއް ތަސްވީރު ހޯދުމެކެވެ. 4 ޓައިލްއިން ފަށާށެވެ. ފެށުނު ފަސް މަރުހަލާގައި ހުރި، މަދު ދަތިކަމެއް ބޭނުންވާ މީހަކަށް **Hidden pictures** ބޭނުން ކުރެވިދާނެއެވެ، ނަމަވެސް އުފާ ދުރުވާ ވަގުތުން އަލުން ތަސްވީރު ފެންނަ ގޮތަށް ބަދަލުކުރާށެވެ.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
-[Find the same](/games/find-the-same/) ގައި މައްޗަށް އެއް ތަސްވީރާއި، ތިރިއަށް 2 ނުވަތަ 4 ހިޔާރެއް ދެއެވެ. އެއް ތަސްވީރަށް ޓަޕް ކުރާށެވެ. މި ސައިޓުގައިވާ އެންމެ ފަސޭހަ ގުޅުވައިލުމުގެ ކުޅެއް ކަމަށް ވާތީ، ފުރިހަމަ ގްރިޑެއް މާ ބުރަ ކަމަށް ފެނޭ މީހުންނަށް، އަދި ފަހުގެ ފަސް މަރުހަލާތަކުގައި އަރިހުގައި މީހަކު ހުރެގެން ކުޅޭ މީހުންނަށް ވެސް އެކަށީގެންވެއެވެ.
+[Find the same](/games/find-the-same/) shows one picture at the top and two to four choices below. Tap the one that matches. It is the simplest matching game on the site and suits people who find a full grid too busy, including many in the later stages with someone beside them.
 
 ### Photo pairs (އާއިލާގެ ފޮޓޯތަކުން ހަނދާން ކުޅެއް)
 
@@ -116,7 +115,7 @@ health: false
 
 އެއްވެސް ހަނދާން ކުޅެއްގެ ސަބަބުން ޑިމެންޝިއާ ފަރުވާކުރެވޭ، މަޑުކުރެވޭ، ނުވަތަ ހުއްޓުވޭ ކަމަށް ދައްކާފައެއް ނުވެއެވެ. މަދު ކޮގްނިޓިވް އިމްޕެއަރމަންޓް ހުރި މީހުންނަށް ކޮމްޕިއުޓަރ ކޮގްނިޓިވް ޓްރެއިނިންގ ކުރިއަށް ގެންދިޔުމާ ގުޅޭ [Cochrane ބަލާލުމެއް](https://pubmed.ncbi.nlm.nih.gov/30864747/) ގައި، އެއީ ޑިމެންޝިއާ ދުރުކޮށްދޭތޯ ކިޔަން ލިބުނު ހެކިތައް މާ މަދު ކަމަށް ފެނުނެވެ. އަޅުގަނޑުމެންގެ [ބްރެއިން ކުޅެތަކާއި ޑިމެންޝިއާ](/brain-health/brain-games/) ގެ މައުލޫމާތު ޞަފްޙާގައި ދިރާސާތަކުން ދައްކާ ކަންތައްތަކާއި ނުދައްކާ ކަންތައްތައް ބަޔާންކޮށްދީފައިވެއެވެ.
 
-އެއީ ކުޅެތައް ދޫކޮށްލަން ޖެހޭ ސަބަބެއް ނޫނެވެ. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) އިން އިރުޝާދު ދެނީ ކާމިޔާބަށް ނޫން، އުފާވެރިކަމަށް ސަމާލުވުމަށެވެ. ތަސްވީރުތައް ގުޅުވައިލައި، އެކަމާ ގުޅިގެން ވާހަކަ ދެއްކުމަށް ހޭދަ ކުރާ 10 މިނެޓަކީ ދުވަހުގެ ހަގީގަތުގައި ރަނގަޅު ވަގުތެއް ކަމުގައި ވެދާނެއެވެ.
+That is not a reason to skip games. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) advises focusing on enjoyment, not achievement. Ten minutes of matching pictures and talking about them can be a genuinely good part of the day.
 
 ## ޑިމެންޝިއާ ނެތް ބޮޑެތި މީހުންނަށް ހަނދާން ކުޅެތައް ހެއްޔެވެ؟
 

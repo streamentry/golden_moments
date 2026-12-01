@@ -79,8 +79,14 @@ Afe 2016 mu nsɛmfua a ɛkɔ akyiri bi, nhwehwɛfoɔ hwehwɛɛ nhwehwɛmu a adwe
 
 Cochrane nhwehwɛmu, a ɛboa ma wɔbɔ nhwehwɛmu a ɛwɔ hɔ ano, ahwehwɛ kɔmputa adwene so nhyehyɛe a ɛkɔɔ so bere a ɛyɛ nkɔsoɔ 12:
 
-- **Nnipa a wɔnnyɛ dementia a wɔn mfe yɛ 65 anaa ɛboro saa:** nhwehwɛmu 8 a nnipa 1,183 wɔ mu. Nsɛm no yɛ tiaa anaa ɛyɛ sɛ tiaa paa. Ebia ɛboa kakraa bi bere a wɔwie adwene so nhyehyɛe no, nanso nsɛm a ɛkyerɛ sɛ ɛtena so no nni hɔ ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Nnipa a wɔwɔ adwene nkaeɛ kakraa:** nhwehwɛmu 8 a nnipa 660 wɔ mu. Nhwehwɛmu biara amma yɛnim sɛ nnipa no bɛyɛ dementia anaa, na nsɛm no yɛ tiaa sɛ ɛbɛma yɛbɛtumi aka nsusuwii ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE nhwehwɛmu huu dɛn?
 
@@ -120,7 +126,10 @@ Afe 2023 Cochrane nhwehwɛmu a ɛfa nhwehwɛmu 37 a nnipa 2,766 a wɔwɔ mfe kak
 - **ɛboa paa wɔ nkasa ne nkɔmmɔ mu** (nhwehwɛmu a ɛyɛ nokware so, nanso ɛwɔ nhwehwɛmu kakra mu);
 - **nnɛyɛe kakra ma nkwa ne anigye, asetena ne ɔkwan a wɔfa so te** (ɛboa kakraa bi).
 
-Nnɛyɛe no kyerɛɛ sɛ ɛboaa bere a ɛyɛ nkɔsoɔ 10 a ɛdi kan, na nhwehwɛmu kakra pɛ na wɔhwehwɛɛ sɛ ɛtena so. Cognitive stimulation yɛ kuw mu nhyehyɛe a wɔhyehyɛ, enti nsɛm yi nnyɛ sɛ ɛte ase sɛ ɛbɛyɛ ma obi a ɔrekyinkyin agodie ankasa wɔ tablet so.
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 Afe 2024 Lancet Commission nso ka sɛ nnwuma a ɛma nnipa a wɔwɔ dementia wɔ anigye ne botaeɛ ho ho hia ([Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0)).
 

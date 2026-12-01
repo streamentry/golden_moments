@@ -129,6 +129,6 @@ CDC ota kumaida kutya omunamido ou a wa ndele ta denge omutwe na ka mone ndokoto
 
 ## Popyeni nandokotola
 
-Puleni ndokotola manga inamu hovela elandulafano lipe lokulinyenga kolutu, unene tuu komunhu e na omaupyakadi omutima ile omapunga, ouyahya womakipa, omaupyakadi ondjele yokukala ofika, ile oudu wokudimbwa. Ndokotola ile omupangi womalidilululo olutu ota dulu okukumaida omalidilululo a amenwa nokutala ngeenge omiti otadi kumu ondjele yokukala ofika. Lombweleni ndokotola kombinga yokuwa keshe, nonande inaku etifa oshiponga. Ngeenge osha yahama ile inashi kala nawa pefimbo lokulinyenga, kanghekeni. Ngeenge ope na ouyahya womomutima tau holoka ombadilila, oudjuu wokufuda, ile edimbakano tali holoka ombadilila, dengeni 10111.
+Check with a doctor before starting a new exercise routine, especially for someone who has heart or lung problems, joint pain, balance problems, or dementia. A doctor or physical therapist can suggest safe activities and check whether medicines affect balance. Tell the doctor about any fall, even one without injury. If something hurts or feels wrong during exercise, stop. For sudden chest pain, trouble breathing, or sudden confusion, call 911.
 
 Ependje eli ouyelele waaveshe, ha omayele ouhaku. Tala [elondwelo letu louhaku](/medical-disclaimer/). Opo u mone efano linene, lesha [osho omapekapeko taa ti kombinga yoinima tai yelula oshisho shoudu wokudimbwa](/brain-health/risk-factors/) nangeenge [oudu wokudimbwa otau dulu okukelelwa](/brain-health/can-dementia-be-prevented/).

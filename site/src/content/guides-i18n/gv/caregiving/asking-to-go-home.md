@@ -4,8 +4,8 @@ seoTitle: "Coayl cooinaghtyn: geearree goll thie"
 description: "Cre'n fa ta persoon ta beaghey lesh coayl cooinaghtyn geearree goll thie eer tra t'eh thie, cre dy ghra, obbraghyn kiun dy hroailt, as kiarail son sauçhys."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Tra ta persoon lesh coayl cooinaghtyn geearree goll thie, ta "thie" mennick
   cowraghey da ennaghtyn dy hauçhys ny boayl ass y traa t'er gholl shaghey, cha
@@ -29,7 +29,7 @@ faq:
   - q: "Vel eh mie gra dy jig mayd thie ny sanmey?"
     a: "Ta lughtyn-thie as sheshaghtyn coayl cooinaghtyn gobbraghey er aghtyn elley er y chooish shoh. Ta ymmodee goaill toshiaght lesh gerjaghey firrinagh as cur-lesh-ey ayns aght elley, as goaill breag veg meen ynrican tra nagh jinnagh y firrinys agh cur imnea er y phersoon nagh vod eh gobbraghey lesh. Cre-erbee t'ou reih, bee dwoaieagh as shickyr, as ny jean craidey erbee er yn aght t'adsyn dy hoiggal y theihll."
   - q: "Cre my t'ad prowal goll magh ass y thie?"
-    a: "Fuirree kiune as shooyl maroo ny ynnyd jeu cur lhiettrimys orroo; ta shooyl giare mennick cur shee er y yeearree. Cur greienyn sauçhys ayns ynnyd ro-laue, myr sampleyr bracelet ID, cleayshyn dorrys as jalloo noa. My t'ad goll er coayl, toshsee shirrey chelleeragh, as cur feysht er 999 mannagh vel oo er n'gheddyn ad cheusthie jeh 15 minnidyn, as insh dy vel coayl cooinaghtyn er y phersoon."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Cuin lhisagh mee cur feysht er lhiaghtee?"
     a: "Cur feysht er y lhiaghtee oc dy tappee my ta'n yeearree ny y vaynrys goaill toshiaght doaltattym ny goll ny smessey harrish ooraghyn ny laghyn, er-lheh lesh chiass, medicine noa ny cowraghyn doghan çheshvean. Foddee marringys doaltattym ve delirium, as ta feme er kiarail çhelleeragh. Cur feysht er 999 my ta peiagh erbee ayns gaue."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Foddee geearree goll thie leeideil gys shooyl ersooyl. Ta [Alzheimer's Associati
 - Jalloo faggys noa, as rolley jeh boaylyn oddagh ad goll huc, myr sampleyr thie ny boayl obbree roie.
 - Insh da naboonyn ta oo treishteil, as cur dty earroo daue.
 
-**My t'ad goll er coayl:** toshsee shirrey chelleeragh; ta Alzheimer's Association gra dy vel ymmodee feddynit cheusthie jeh 1.5 meeilley. Mannagh vel oo er n'gheddyn ad cheusthie jeh 15 minnidyn, cur feysht er 999 as gra dy vel coayl cooinaghtyn er y phersoon. Cur feysht er 999 chelleeragh my ta peiagh erbee ayns gaue.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Cuin lhisagh mee cur feysht er lhiaghtee?
 

@@ -9,7 +9,7 @@ translatedFrom: 2026-10-25
 summary: >-
   Sam long ol longfala stadi i konektem slip we i sot long midel laef wetem hae risk blong dementia, mo risets long lab i soem se slip i save helpem brein i klinim wes. Ol ples ia i stap yet long fes stej, mo Lancet Commission long 2024 i no putum slip olsem wan risk fakta we yumi save jenisim. Ol fasin blong slip we i regula i helpem fil blong yu long ol de. Slip problem long dementia i komon mo i gud blong talem long dokta.
 keyPoints:
-  - "Wan stadi long UK we i folem bambae 8,000 man long 25 yia i konektem slip 6 aoa o les long midel laef wetem hae risk blong dementia."
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "Jenis long slip i save kamap olsem wan fes sign blong dementia, so i had blong tokaotem wanem i kosem wanem."
   - "Risets we slip i klinim beta-amyloid long brein i stap, be i stap yet long fes stej, planti long hem i long mausu blong laboratri."
   - "Slip apnea i komon, i save trit, mo i konektem wetem dementia long ol stadi; longfala snoring mo sleepy long de i gud blong jekem."
@@ -59,8 +59,8 @@ Slip mo brein i gat wan koneksen we i klia, be hao i konektem i stap yet blong o
 
 Sam longfala stadi i konektem slip we i sot wetem hae risk blong dementia, be ol risets ia i no finis yet.
 
-- **Wan stadi long UK we i 25 yia.** Ol risej i folem bambae 8,000 man long [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). Ol man we oli slip 6 aoa o les taem oli 50 o 60 yia oli gat hae risk blong dementia afta, moa long ol man we oli slip 7 aoa. Ol man we oli slip 6 aoa o les long 50, 60 mo 70 yia oli gat abaot 30% hae risk moa long ol man we oli slip 7 aoa long regula. Hemi wan observational stadi, so hemi soem wan koneksen, no wan kos.
-- **Lancet Commission i talem wanem.** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) i no putum slip long lis blong 14 risk fakta we yumi save jenisim. Oli jajem se ol presen i no strong enaf. Wan rison hemi "reverse causation": jenis long brein we dementia i kosem i stat long ol yia bifo dokta i faenem, mo i save distebem slip. Long wan bigfala stadi, konekson long longfala slip mo dementia i lusum afta we ol fas faev yia blong folo-ap i bin set aside.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 So wan naet we slip i les nomo, i no wan rison blong worry. Slip we i regula mo i gud i wan gol blong kasem, from hemi helpem fil, tingting mo seftiwan tede.
 

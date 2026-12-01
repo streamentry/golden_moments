@@ -12,7 +12,7 @@ summary: >-
   шерашка Lancet комисси уйла дацар бен чулоцу. Дика уйла хьеш дахар каждедневно йина
   дика хетар дуьйцу. Деменцин уйла дахар хьакъ ду, и доктора кхетамца дуьйцу.
 keyPoints:
-  - "Британин цхьа хан 25 шерашка 8 000 адаме кхетарш долу дахар а, уйла 6 сахьт я кха хан а кхетарш долу деменцин хийлин кхетарш а."
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "Уйла гIовлар деменцин дуьххьара нышанах а ду, цуьнца хьакъ дуьйцу шен мохк ву ша а."
   - "Уйла смогIан бета-амилоид кхийсадеш хетарш хьакъ ду, амма дуьххьара ду, оьшучу мышкашца лерина."
   - "Уйла апноэ кхин дуьйцу, шен кхетамца дарий ду; кхо юхаяздан ойла а, кхин шен гIовла."
@@ -62,8 +62,8 @@ health: true
 
 Цхьа дуьххьара дахар уйла дацар деменцин хийлин кхетарш дуьйцу, амма хетарш хьакъ дац.
 
-- **25 шерашка британин дахар.** Исследователи 8 000 адаме кхетарш ло, [Whitehall II дахар](https://www.nature.com/articles/s41467-021-22354-2) долуш. 50 я 60 шерашка уйла 6 сахьт я кха хан ду адамаш хийла кхетар дуьйцу, 7 сахьт уьйлар адамаш бен. 50, 60 а 70 шерашка уйла 6 сахьт я кха хан ду адамаш деменцин 30% кхин кхетар ду, каждедневно 7 сахьт уьйлар адамаш бен. Иза наблюдение дахар ду, цуьнан хьакъ, хетарш кхетар а, хийла а ца дуьйцу.
-- **Lancet комисси хетар.** [2024 Lancet комисси](https://doi.org/10.1016/S0140-6736(24)01296-0) уйла 14 модифицируемий хийлин хетар кхин а дацар. Цуьнан ойла, хетарш дуьйцу хьакъ ца ду. Цхьа ойла: "обратная причинность": деменцин смогIан гIовла диагноз тIаьхьа шерашка хьа долу, уйла хийла. Цхьа оьшучу дахар, деменцин хийлин кхетар дуьйцу уйла 5 шерашка тIаьхьа дахар а боцу.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 Иштта, цхьа йоьхна уйла цхьа зама ца хьакъ ду. Дика, хьакъ уйла хьеш долу дахар хетар, ларам, дика а ду, хенаш.
 
@@ -81,15 +81,15 @@ health: true
 
 National Institute on Aging (NIA) дуьйцу, оьшучу адамаш 7-9 сахьт уйла хьеш ду, кхин адамаш санна. [NIA](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults) кхетамаш:
 
-- **Дика хан хьеш.** Каждедневно уьйлар сахьтан хьакъ, шовданан дийцаш ца, кхетам ло.
-- **Уйла тIаьхьа дахар хьеш.** Кхузахь дийцар, дуьйцар, ахь хьакъ уьйлар кхетамца дика тIаьхьа.
-- **Ларам гIовла дика ду,** ца хьакъ гIийнна, ца хьакъ кхуьйцу.
-- **Гайна кофе, чай, кола а, шоколад а дуьйцу** дуьйцуш долу уйла хийла.
-- **Алкоголь хьакъ ца дан,** цхьа оьмар дуьйцу, NIA кхетам.
-- **Уйла тIаьхьа оьшучу яхаш, хьакъ ца дан,** уйла 2-3 сахьт тIаьхьа.
-- **Каждедневно хьакъ дан, амма уйла 3 сахьт тIаьхьа ца.** Хьа [хьакъ гайд](/brain-health/exercise/).
-- **Экран гIовлара ца лахьа.** NIA дуьйцу, телевизор, компьютер, телефон я планшет гIовлара ца дан.
-- **Уйла гIовла ца лахьа, маршалла я хийла, хьакъ дан,** хьакъ дуьйцуш ду.
+- **Keep a regular schedule.** Go to bed and get up at the same time each day, even on weekends.
+- **Build a wind-down routine.** Read, listen to soothing music or take a warm bath before bed.
+- **Make the bedroom comfortable,** not too hot or too cold.
+- **Limit caffeine late in the day.** Coffee, tea, soda and chocolate can keep you awake.
+- **Avoid alcohol,** even small amounts, the NIA advises.
+- **Avoid large meals within two to three hours of bedtime,** and large drinks late in the day.
+- **Exercise regularly, but not within 3 hours of bedtime.** See our [exercise guide](/brain-health/exercise/).
+- **Keep screens out of the bedroom.** The NIA suggests not watching TV or using a computer, phone or tablet there.
+- **Avoid late-afternoon or evening naps** if you can.
 
 ## Деменцин уйла хийлин хетарш
 

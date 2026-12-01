@@ -4,8 +4,8 @@ seoTitle: "ޑިމެންޝިއާ: ގެއަށް ދާން އެދޭނަމަ ކީކޭ
 description: "ޑިމެންޝިއާ ހުރި މީހަކު އަމިއްލަ ގޭގައި ހުރެދާނެ ކަމަށް ވިޔަސް ގެއަށް ދާން އެދޭ ސަބަބު، ކިޔަންވީ ބަސް، ހަމަޖެހޭ މަސައްކަތްތައް، އަދި ނުކުމެދާން މަސައްކަތް ކުރާނަމަ ރައްކާތެރިކަން ބެހެއްޓުން."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   ޑިމެންޝިއާ ހުރި މީހަކު ގެއަށް ދާން އަނގަމުން ދަނީނަމަ، ”ގެ“ އަކީ ގިނަވެގެން ރައްކާތެރިކަމުގެ އިހުސާސެއް ނުވަތަ މާޒީގެ ތަނެއް ކަމަށް ވެދާނެ، އިމާރާތެއް ނޫން. އެމީހަކު މިހާރު ގޭގައި ތިބި ކަން އަރުވައި ނުބުނާށެވެ. އެމީހެއްގެ އިހުސާސް ޤަބޫލުކޮށް، ރައްކާތެރިކަން އަންގާ، ގެއާ ބެހޭ ގޮތުން ސުވާލުކޮށް، ދެން ފޮޓޯ، ލަވަ، ކާންތަކެއް، ހިނގާލުމެއް ނުވަތަ ސާދާ މަސައްކަތަކަށް މަޑުމައިތިރިން ގެންދާށެވެ. ބަނޑުހައިކަން، ފެންބުއިމުގެ ބޭނުން، ގުސްލްކޮޓަރީގެ ބޭނުން ނުވަތަ ވޭނެއް އޮންނަތޯ ބަލާށެވެ. މިކަން އެކަހެން ފެށިއްޖެނަމަ އެމީހެއްގެ ޑޮކްޓަރަށް ގުޅާށެވެ.
 keyPoints:
@@ -23,7 +23,7 @@ faq:
   - q: "ފަހުން ގެއަށް ދާނަން ކަމަށް ބުނުމުގައި ކުށެއް ނެތްތަ؟"
     a: "މިކަމާ ބެހޭ ގޮތުން އާއިލާތަކާއި ޑިމެންޝިއާ ޖަމިއްޔާތަކުގެ ނިންމުން ތަފާތުވެދާނެ. ގިނަ މީހުން ފުރަތަމަ ތެދުވެރި ހަމަޖެހުމާއި ވައްޓާލުމުން ފަށައި، ތެދުކަން ބުނުމުން އެމީހަކަށް ބޮޑު ހާލެއް ނުރައްކަލަށް އަންނަ ހާލަތްތަކުގައި މަޑުމައިތިރި ދޮގު ބަހެއް ބޭނުން ކުރެއެވެ. ތިޔަ ނަގާ ނިންމުމެއް ކަމުގައި ވީނަމަވެސް، އިހުތިރާމާ އެކު ބުނަންވާނެ، އެއްގޮތަކަށް ހުރަންވާނެ، އަދި އެމީހެއްގެ ހަގީގަތާ މެދު ފުރައްސާރައެއް ނުކުރަންވާނެ."
   - q: "ގެއިން ނުކުމެދާން މަސައްކަތް ކުރާނަމަ ކީކުރަން އެންމެ ރަނގަޅު؟"
-    a: "ހަމަޖެހިގެން ތިބެ، ދޮރު ބަންދުކޮށް ހުއްޓުވައި ނުބަހައްޓައި އެމީހާ އެކު ހިނގާށެވެ؛ ކުރު ހިނގާލުމަކުން ގިނަވެގެން އެ ހެޔޮ ހަމަޖެހެދާނެ. ކުރިން ރައްކާތެރިކަމުގެ ފިޔަވަޅުތައް އެޅުމަށް މަސައްކަތް ކުރާށެވެ، މިސާލަކަށް ނަމާއި ފޯނު ނަންބަރު ލިޔެފައިވާ ބޭންޑެއް، ދޮރު ހުޅުވުމުން އަޑުކުރާ ޗައިމެއް، އަދި އެންމެ ފަހުގެ ފޮޓޯއެއް. ގެލިއްޖެނަމަ ވަގުތުން ހޯދަން ފަށާށެވެ، އަދި 15 މިނެޓު ތެރޭގައި ނުފެނިއްޖެނަމަ 119 އަށް ގުޅައި، އެމީހަކަށް ޑިމެންޝިއާ ހުރި ކަން ބުނާށެވެ."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "ޑޮކްޓަރަށް ގުޅަންޖެހޭނީ ކޮން އިރަކުން؟"
     a: "މި ގޮތުގެ ސުވާލު ކުރުމެއް ނުވަތަ ހަލުވިކަން އެކަހެން ފެށިއްޖެނަމަ، ނުވަތަ ގަޑިއިރު ކުޑަ މުއްދަތެއްގެ ތެރޭގައި ވަރަށް ބޮޑަށް ބަދަލުވެއްޖެނަމަ، ވަގުތުން ޑޮކްޓަރަށް ގުޅާށެވެ. ޚާއްޞަކޮށް ހުންގެ ބަލިކަމެއް، އާ ބޭސެއް ފަށާފައިވުން ނުވަތަ ކުދިންގެ މަގުގެ އިންފެކްޝަންގެ އަލާމާތްތަކާ އެކު މިކަން ދިމާވެއްޖެނަމަ ސަމާލުވާށެވެ. އެކަހެން ހަލުވިކަމަކީ ޑިލީރިއަމް ކަމަށް ވެދާނެ، އެއީ ވަގުތުން ފަރުވާ ބޭނުންވާ ޙާލަތެކެވެ. ކޮންމެ މީހަކަށްވެސް ނުރައްކާކަން އޮންނަނަމަ 119 އަށް ގުޅާށެވެ."
 sources:
@@ -45,6 +45,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -130,7 +133,7 @@ Alzheimer's Society ލަފާ ދެނީ މި ސުވާލު ކުރަނީ ކޮން އ
 
 ## ނުކުމެދާން މަސައްކަތް ކުރާނަމަ ރައްކާތެރިކަން ބެހެއްޓުން
 
-ގެއަށް ދާން އެދުމުން ވަންދެވޭ ގޮތަކަށް (wandering) ދިޔުމަށް ދިމާވެދާނެ. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) ގެ އަންދާޒާއަކީ ޑިމެންޝިއާ ހުރި 10 މީހުންގެ ތެރޭގައި 6 މީހަކު އެންމެ ކުޑަމިނުން އެއްފަހަރަކު ވަންދެވޭ ގޮތަކަށް ދާނެ ކަމަށެވެ.
+Asking to go home can lead to wandering. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) estimates that six in ten people living with dementia will wander at least once.
 
 **ކުރިން ތައްޔާރުވާށެވެ:**
 
@@ -139,7 +142,7 @@ Alzheimer's Society ލަފާ ދެނީ މި ސުވާލު ކުރަނީ ކޮން އ
 - އެންމެ ފަހުގެ ސާފު ފޮޓޯއެއް، އަދި އެމީހަކު ދާން އިހުވެދާނެ ތަންތަނުގެ ލިސްޓެއް، މިސާލަކަށް ކުރިން ދިރިއުޅުނު ގެ ނުވަތަ މަސައްކަތް ކުރި ތަން.
 - އިތުބާރު ކުރެވޭ އަވަށްޓެރިންނަށް މިކަން ދަންނައި، ތިޔަ ނަންބަރު ދީށެވެ.
 
-**ގެލިއްޖެނަމަ:** ވަގުތުން ހޯދަން ފަށާށެވެ؛ Alzheimer's Association ބުނަނީ ގިނަ މީހުން ފެންނަނީ 1.5 މޭލްގެ ތެރޭގައި ކަމަށެވެ. 15 މިނެޓު ތެރޭގައި ނުފެނިއްޖެނަމަ 119 އަށް ގުޅައި، އެމީހަކަށް ޑިމެންޝިއާ ހުރި ކަން ބުނާށެވެ. ކޮންމެ މީހަކަށްވެސް ނުރައްކާކަން އޮންނަނަމަ ވަގުތުން 119 އަށް ގުޅާށެވެ.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## ޑޮކްޓަރަށް ގުޅަންޖެހޭނީ ކޮން އިރަކުން؟
 

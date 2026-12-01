@@ -121,12 +121,12 @@ Mahalaga ang panonood. Binabanggit ng NIA na may mga taong nasisiyahan lang mano
 
 Una ang kaligtasan, lalo na sa kusina. Kabilang sa [mga tip ng NIA sa kaligtasan sa tahanan para sa mga tagapag-alaga ng may Alzheimer's](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) ang:
 
-- Ikandado o alisin ang mga panlinis, kasama ang mga laundry detergent pod, na maaaring magmukhang kendi.
-- Itago sa nakakandadong lugar ang mga kutsilyo, gunting at power tool.
-- Maglagay ng safety knob at awtomatikong switch na pang-patay sa kalan.
-- Maglagay ng karatulang "Stop" o "Napakainit" malapit sa oven, toaster at plantsa, at ilagay ang mga ito sa paraang hindi masusunog.
-- Itakda ang water heater sa 120°F (mga 49°C) para mabawasan ang panganib na mapaso.
-- Alisin ang mga artipisyal na prutas at magnet na hugis pagkain, na maaaring magmukhang nakakain.
+- Lock up or remove cleaning products, including laundry detergent pods, which can look like candy.
+- Store knives, scissors and power tools in a locked area.
+- Add safety knobs and an automatic shut-off switch to the stove.
+- Put "Stop" or "Very hot" signs near the oven, toaster and iron, placed so they cannot catch fire.
+- Set the water heater to 120°F to lower the risk of scalding.
+- Remove artificial fruit and food-shaped magnets, which may look edible.
 
 May ilan pang praktikal na gawi na makakatulong:
 

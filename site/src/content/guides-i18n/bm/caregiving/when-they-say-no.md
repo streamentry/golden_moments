@@ -22,8 +22,8 @@ faq:
     a: "Kɛlɛ kura bɛ ka gɛlɛya ni a bɛ kɛ kɛlɛ ye min ka kan ka hakili ɲɛnɛ min dementia ka gɛlɛya kɛ, ani mɔgɔ bɛ ɲɛ sɔrɔ. Aw ka kɛlɛ kɔnɔ fɛn dɔ fitinin ɲɛ kɛ, i n'a fɔ kɛlɛ ɲɛ kɛ ka bɔ, walima ka jiri ɲɛ kɛ ka kɛlɛ yɛrɛ."
   - q: "Ne ka kan ka a ɲɛnɛ k'a ka hakilina?"
     a: "Ayi. Mɔgɔ ka kan ka kɛlɛ min dementia ka gɛlɛya kɛ, o ɲɛ kɛ ka a ɲɛsin, o bɛ mɔgɔ ka hakili ɲɛnɛ. Aw ka a qabul kɛ, fɛn wɛrɛ ɲɛ ko, k'a sɔrɔ tuma wɛrɛ la walima k'a fɛ kɛlɛ wɛrɛ di a ma."
-  - q: "Tuma jumɛn ye dɔ ye ka ko ta ka kɛ kɛlɛ ye?"
-    a: "Ni mɔgɔ bɛ gɛlɛya la walima a bɛ sɛgɛnɛ, aw ka 15 wele. Ni hakili sɔgɔsɔgɔ bɛ kɛ, walima ko bɛ ta sɛbɛn lɔ, ni a bɛ kɛ ni sumaya, infeksiyɔn walima dɔrɔgɛ kura ye, aw ka dokotoro wele kɔrɔ."
+  - q: "When is a change in behavior an emergency?"
+    a: "Call 911 if someone is in danger or has signs of a medical emergency. For sudden confusion or behavior that changes quickly over hours or days, especially with fever, infection or a new medicine, contact their doctor right away."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -124,7 +124,7 @@ Aw ka aw ka dokotoro wele ni aw ye nin ɲɛ:
 
 Alzheimer's Association ko aw ka mɔgɔ min bɛ sɔgɔsɔgɔ ko kɛ, o ka dokotoro ka sɛnɛkɛ fitinin ye, kɔrɔ tuma min na a bɛ kɛ dɔ ka sɔrɔ. Family Caregiver Alliance fana ko aw ka dokotoro ɲɛ ka kuma, bawo sɔgɔsɔgɔ ka sababu bɛ kɛ gɛlɛya ye. Aw kana dɔrɔgɛ kɛ, aw kana a bɔ, walima aw kana a ɲɛ kɛ dokotoro walima farmasiyɛn ka kuma ɲɛ.
 
-Ni mɔgɔ bɛ gɛlɛya la walima gɛlɛya ka dɔ bɛ kɛ, aw ka 15 wele. NIA ko aw ka wele ka fɔ ko mɔgɔ bɛ dementia la.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## A bɛ ɲɛ ni aw bɛ fɛn tɛ kɛ bɛɛ?
 

@@ -29,7 +29,7 @@ faq:
   - q: "No ngĩrĩirwo nĩ kũgeria kũmwĩra etĩkĩre?"
     a: "Aca. Kũhatĩrĩria mũndũ arute ũndũ ũrĩa dementia ĩtũmĩte ũtuĩke mũritũ nĩ ũndũ ũmenyekete ta kĩndũ kĩngĩtũma mũndũ araakare. Etĩkĩra kuga aca, garũra mũhĩrĩga wa mũario, na ũmũhe rĩngĩ thutha kana na njĩra ĩngĩ."
   - q: "Mĩtugo ĩgarũrũkĩte rĩ nĩ ya hatari o na rĩ?"
-    a: "Hũra thimũ 999 kana 112 mũndũ angĩkorwo arĩ hatarini kana arĩ na imenyithia cia hatari ya mwĩrĩ ya narua. Mũndũ angĩgarũrũka o rĩmwe kana mĩtugo ĩkagarũrũka na ihenya thĩinĩ wa mathaa kana mĩthenya, makĩria harĩ na kũhiũha mwĩrĩ, mũrimũ wa kũgwatana kana dawa njerũ, arĩria ndagĩtarĩ wake o narua."
+    a: "Call 911 if someone is in danger or has signs of a medical emergency. For sudden confusion or behavior that changes quickly over hours or days, especially with fever, infection or a new medicine, contact their doctor right away."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -130,7 +130,7 @@ Arĩria ndagĩtarĩ wake o narua ũngĩona:
 
 Alzheimer's Association ĩtaaraga gũthuthurio kũrĩa kwagĩrĩire kwa mwĩrĩ nĩ ũndũ wa mũndũ o wothe ũrĩ na imenyithia cia mĩtugo, makĩria ciambĩrĩria o rĩmwe. Family Caregiver Alliance o nayo ĩtaaraga kwambĩrĩria na kũũria ndagĩtarĩ, tondũ mathĩna ma mĩtugo no makorwo marĩ na gĩtũmi kĩa mwĩrĩ. Ndũkambĩrĩrie, ũtige, kana ũgarũre dawa o na ĩrĩkũ ũtaarĩtie na ndagĩtarĩ kana mũndũ wa dawa.
 
-Mũndũ o wothe angĩkorwo arĩ hatarini kana harĩ na imenyithia cia hatari ya mwĩrĩ ya narua, hũra thimũ 999 kana 112. NIA ĩtaaraga kwĩra mũndũ wa thimũ atĩ mũndũ ũcio arĩ na dementia.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Nĩ wega tũngĩaga gwĩka ũndũ o na ũrĩkũ?
 

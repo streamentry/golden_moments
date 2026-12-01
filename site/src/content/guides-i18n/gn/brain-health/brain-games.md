@@ -101,24 +101,24 @@ orekove avei apañuái jejapópe ha ndaikatúi oñemohuʼã porã mbaʼe ojehech
 Jehesaʼỹijo Cochrane, ombyatýva umi jehaʼã iporãvéva ojeguerekóva, ohecha
 ñembokatupyry kombutadórape orekóva 12 arapokõindy térã hetave:
 
-- **Tapichakuéra hesãi porãva 65 ary térã hetave:** 8 jehaʼã 1,183 tapicha
-  reheve. Jehechakuaa ijyvatéva térã ijyvatetereíva. Ikatu oĩ pytyvõ michĩ
-  oñembokatupyry rire, ha ndaipóri jehechakuaa hesakãva opytaha
-  ([Jehesaʼỹijo Cochrane, tapichakuéra tuichavéva hesãi porãva](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Tapichakuéra orekóva jejesareko ñembyai michĩ:** 8 jehaʼã 660 tapicha reheve.
-  Ndaipóri jehaʼã omombeʼúva tapichakuéra ohupytýpa demencia, ha jehechakuaa
-  ndaikatúi omoañete mbaʼeve
-  ([Jehesaʼỹijo Cochrane, jejesareko ñembyai michĩ](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## Mbaʼépa ACTIVE jehapykueho ohecha?
 
-ACTIVE haʼe peteĩ jehapykueho tuicháva Estados Unidos-pe oñepyrũva 1998-pe
-2,802 tapicha 65 ary térã hetave reheve, oikóva ijeheguiete ha ndorekóiva
-manduʼa térã jejesareko apañuái tuicháva. Tapichakuéra oñembojaʼo peteĩ
-mbohapy ñembokatupyry aty michĩvagui (ojehecha pyaʼe, manduʼa térã jejesareko)
-térã peteĩ aty oñeʼẽʼỹva hendive. Ñembokatupyry haʼe pa aty 10 jeýpe po térã
-poteĩ arapokõindýpe. Oĩ tapichakuéra ohupytýva heta aty oñekuaveʼẽvo avei
-ojehecha hag̃ua oguereko **mbohetapy joapyre** peteĩ ha mbohapy ary rire.
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 Ñembokatupyry pyaʼe omboʼe ojehecha ha oñemyesakã hag̃ua marandu ojehecháva
 sapyʼaitépeve, oñembohekopyahúva tapichakuéra oiko porãvévo.
@@ -139,16 +139,16 @@ Koʼápe oĩ mbaʼépa ohecha:
 
 ### Ko jehechakuaa rembeʼy
 
-- Ojehecha **peteĩ ñembokatupyry pyaʼe oñangarekóva ha mbohetapy joapyre rehe
-  añoite**, ndahaʼéi opaite ñembosarái akã rehegua rehe.
-- Pe mbaʼe oñemoañetéva ou peteĩ **aty michĩgui** (tapichakuéra ohupytýva heta aty
-  tenondegua ha oñekuaveʼẽva mbohetapýpe g̃uarã), ndahaʼéi opaite aty pyaʼe-gui.
-- Demencia oñemboheko **Medicare jehepymeʼẽ kuatia rupi**, ndahaʼéi oñehesaʼỹijo
-  peteĩteĩ tapicha. Ijyke 25% umi tapicha tenondegua ndoikéi oñemboheraguére
-  Medicare Advantage-pe, ndorekóiva kuatia opaite.
-- Tapichakuéra ndorekói jejesareko apañuái tuicháva oñepyrũvo. Umi mbaʼe
-  ojehecháva ndoheʼíri mbaʼeve ñembosarái rehegua **tapichakuéra oikovévape
-  demencia reheve** koʼág̃a.
+- It applies to **one specific kind of supervised speed training with booster
+  sessions**, not to brain games in general.
+- The significant result came from a **subgroup** (people who finished most of
+  the first sessions and were offered boosters), not from the whole speed group.
+- Dementia was measured using **diagnosis codes in Medicare claims**, not by
+  examining each person. About a quarter of the original participants were
+  left out because they were enrolled in Medicare Advantage, which lacks full
+  claims records.
+- Participants had no significant thinking problems when they started. The
+  results say nothing about games for people **already living with dementia**.
 
 Haʼe peteĩ jehechakuaa iporãva oikotevẽva jehapykueho hetave. Ndahaʼéi
 jehechakuaa ohechaukáva peteĩ tembiporuʼi omboykeha demencia.
@@ -183,10 +183,10 @@ demencia mbykýva térã mbytegua reheve ohecha
   michĩvévagui);
 - **pytyvõ michĩ** tekove porã, vyʼa ha teko rehegua.
 
-Pytyvõ oñemboheko hetave jey umi programa ohupytyvo 10 arapokõindy rupi, ha
-saʼi jehapykueho ohecha opytápa. Ñembokatupyry atyguáva haʼe peteĩ programa aty
-ojesarekováva, upévare koʼã mbaʼe ojehecháva ndoikói hag̃ua peteĩ tapicha
-añónte oñembosaráiramo peteĩ tembiporuʼípe.
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 2024 Lancet Commission avei heʼi tembiapo programa tuicha mbaʼe tapichakuéra
 oikovévape demencia reheve g̃uarã, oñongatu hag̃ua vyʼa ha jehupytyrã

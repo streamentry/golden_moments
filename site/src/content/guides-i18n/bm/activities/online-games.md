@@ -76,12 +76,12 @@ Kuma ɲɛfɛ, kɛnɛ foto ani ɲɔgɔnjɛ sɛbɛn fana bɛ sɔrɔ wasa tɔw ye m
 
 ## Wasa sigiyɔrɔ labɛnni cogo
 
-1. **Tuma ɲuman sugandi** tuma min mɔgɔ bɛ ɲɛnamaya ɲɔgɔn ye. Tile kɔfɛ bɛ gɛlɛya mɔgɔ dɔw ye, katuguni aw ka ɲɛfɛn ɲɛ daminɛ.
-2. **Ekran ka bon ka kɛ.** Tablet min bɛ sigi ni ordinatɛri min browser bɛ bon, o bɛ ɲɛ ani o bɛ se ka kɛ ni bolo.
-3. **Tabi wɛrɛw ka tɔ, notifikasiyɔn ka tɔ.** Pop-up bɛ mɔgɔ siran, o bɛ wasa to.
-4. **Sigi mɔgɔ yɔrɔ, a ɲɛ kɔrɔ tɛ.** Ɲɛfɛ ɲɔgɔn bɛ kɛ ni ɲɛnamaya ɲɔgɔn ye, a tɛ kɛ ka ɲɛ ta.
-5. **Wasa kelen daminɛ miniti 5 ka se 10 ma.** Mɔgɔ bɛ ekran ta walima a bɛ ɲɛ, aw ye kɛ tuma ɲɔgɔn ye.
-6. **Wasa ɲuman kɛ kɔfɛ.** Ɲɛfɛ dɔ kɔfɛ, foto kelen ko, walima a ye sɛnɛ min ta ka ɲɛ.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## Hakɛ ani ɲɛnamaya shared ordinatɛri kɔnɔ
 

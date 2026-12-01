@@ -62,26 +62,26 @@ health: false
 
 ތިރީގައިވާ ކޮންމެ ގޭމެއް ވެސް ވެބްސައިޓުން ޑައުންލޯޑެއް ނެތި ހުޅުވޭނެއެވެ. ގިނަ ގޭމްތައް ޓެބްލެޓެއް ނުވަތަ ކޮމްޕިއުޓަރެއްގައި ކުޅެވޭނެ؛ ބައެއް ގޭމްތައް ޕްރިންޓް ވެސް ކުރެވޭނެއެވެ.
 
-- **[Picture pairs](/games/picture-pairs/).** ތަސްވީރުތައް ފެންނަ ގޮތަށް ބޮޑު ޖޯޑުތައް، ޓައިމަރެއް ނުވަތަ ސްކޯއެއް ނެތި. ފުރަތަމަ ގޭމަކަށް ރަނގަޅެވެ.
-- **[Find the same](/games/find-the-same/).** މަތީގައި ތަސްވީރެއް، އަދި ތިރީގައި 2 އިން 4 އިޚްތިޔާރުތަކުގެ ތެރެއިން ހަމަ ތަސްވީރެވެ.
-- **[Shadow match](/games/shadow-match/).** މަތީގައި ލަވަޅު ހިޔަނިއެއް ފެންނަނީ؛ އެ ހިޔަނި އުފައްދާ ތަސްވީރު ޓަޗް ކުރާށެވެ.
-- **[Sort together](/games/sort-together/).** ތަސްވީރެއް ޓަޗް ކޮށް، ދެން އެއަށް ގުޅޭ ބާސްކެޓް ޓަޗް ކުރާށެވެ، މިސާލަކަށް ބަދިގެ ނުވަތަ ބަގީޗާގެ.
-- **[Picture puzzle](/games/picture-puzzle/).** ތަސްވީރެއް ބައިތަކަށް ކަނޑާފައިވާއިރު، މުޅި ތަސްވީރު އެހީއަކަށް ފެންނަ ގޮތުގައި ބަހައްޓައެވެ.
-- **[Finish the saying](/games/finish-the-saying/).** އެނގެން ހުރި ބަސްބުނުންތަކުގެ ފަހު ލަފުޒު ނެތި؛ އިޚްތިޔާރެއް ޓަޗް ކުރާ ނުވަތަ ނިމުން ދައްކާށެވެ.
-- **[Conversation cards](/games/conversation-cards/).** ވާހަކަ ދެއްކުމަށް ހުޅުވާލެވޭ ސުވާލުތަކާއެކު ތަސްވީރު ކާޑުތައް، އިމްތިހާނެއް ނޫނެވެ. ޕްރިންޓް ވެސް ކުރެވޭނެއެވެ.
-- **[Photo pairs](/games/photo-pairs/).** ތިޔަ ޑިވައިސްއިން ހޮވާ ފޮޓޯތަކުން ހަދާ ޖޯޑުތައް. ފޮޓޯތައް ހުރީ އެ ޑިވައިސްގެ ބްރައުޒަރުގައެވެ.
-- **[Calm breathing](/games/calm-breathing/).** އެކުވެ ހަމަޖެހިފައި ނެވޭނެ ހަމަހިމޭ، މަޑު ވަގުތެއް. ތިޔަބޭފުޅުން ފަށައި، ތިޔަބޭފުޅުން ހުއްޓާލެވޭނެއެވެ.
+- **[Picture pairs](/games/picture-pairs/).** Large matching pairs with the pictures showing, and no timer or score. Good for a first game.
+- **[Find the same](/games/find-the-same/).** One picture at the top, and the same one among two to four choices below.
+- **[Shadow match](/games/shadow-match/).** A soft shadow appears at the top; tap the picture that makes it.
+- **[Sort together](/games/sort-together/).** Tap a picture, then the basket it belongs in, such as kitchen or garden.
+- **[Picture puzzle](/games/picture-puzzle/).** A picture is cut into pieces and the whole image stays visible as a guide.
+- **[Finish the saying](/games/finish-the-saying/).** Familiar sayings with the last word missing; tap a choice or show the ending.
+- **[Conversation cards](/games/conversation-cards/).** Picture cards with open prompts for talking, not quizzing. Also printable.
+- **[Photo pairs](/games/photo-pairs/).** Matching pairs made from photos you choose on your device. The photos stay in the browser on that device.
+- **[Calm breathing](/games/calm-breathing/).** A slow, quiet pause to breathe together. You start it and you stop it.
 
 ވޯޑް ސަރޗް، ކުލަ ޖެހުން އަދި ތަސްވީރު ބިންގޯ ވެސް ޕްރިންޓް ކުރެވޭ މަސައްކަތްތަކެއްގެ ގޮތުގައި ލިބެން ހުރެއެވެ. އިތުރަށް [ޑިމެންޝިއާއަށް ހިލޭ ޕްރިންޓް ކުރެވޭ މަސައްކަތްތައް](/activities/printable/) ބަލާށެވެ.
 
 ## ގޭމެއްގެ ވަގުތެއް ތައްޔާރުކުރާނެ ގޮތް
 
-1. **ހަމަހިމޭ ވަގުތެއް ހޮވާށެވެ**، ތިޔަ ބެލެހެއްޓެވި މީހާ އަރާމުކޮށް ހުރި ވަގުތެއް. ބައެއް މީހުންނަށް ހަވީރު ފަހަތަށް އުނދަގޫވެދާނެ ކަމަށްވާތީ، އަދި ތިޔަބޭފުޅުންގެ އާދަ އެނގެން ބަލާށެވެ.
-2. **ބޮޑު ސްކްރީނެއް ބޭނުންކުރާށެވެ.** ސްޓޭންޑެއްގައި ބަހައްޓާފައިވާ ޓެބްލެޓެއް، ނުވަތަ ބްރައުޒަރު ޒޫމް ކުރެވިފައިވާ ކޮމްޕިއުޓަރެއް ފެންނަންވެސް ޓަޗް ކުރަންވެސް ފަސޭހަވެއެވެ.
-3. **އެހެން ޓެބްތައް ބަންދުކޮށް ނޮޓިފިކޭޝަންތައް ނިއްވާލާށެވެ.** އަވަސް ޕޮޕް-އަޕްތަކުން ބިރުގަނެވި، ރަނގަޅު ވަގުތެއް ހުއްޓިދާނެއެވެ.
-4. **ތިޔަ ބެލެހެއްޓެވި މީހާގެ ކައިރީގައި އިށީނދެލާ، ކުރިމަތީގައި ނޫނެވެ.** އެކުވެ ބެލުމުން އިމްތިހާނެއް ފެންނަށްވުރެ އެކުވެ ތިބުމެއް ފެންނަނީ.
-5. **ގޭމެއް 5 އިން 10 މިނެޓަށް ފަށާށެވެ.** ތިޔަ ބެލެހެއްޓެވި މީހާއަށް ސްކްރީން ޓަޗް ކުރަން ނުވަތަ އިޝާރާތް ކުރަން ދޫކޮށްލައި، ތިޔަބޭފުޅުން ދެމީހުން ބަދަލުވެ ބަދަލަށް ކުރާށެވެ.
-6. **ރަނގަޅު ގޮތަކުން ނިންމާށެވެ.** ބުރެއް ނިންމައިގެން، ތަސްވީރެއްގެ ވާހަކަ ދައްކާ ނުވަތަ ސައިއެއް ބޯން ހުށަހެޅުމަކީ ރަނގަޅެވެ.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## އެކުވެ ބޭނުންކުރާ ޑިވައިސްތަކުގައި ޕްރައިވަސީއާއި ރައްކާތެރިކަން
 

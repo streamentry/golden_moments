@@ -4,8 +4,8 @@ seoTitle: "Dɛmansi mɔgɔ bɛ so segin: awɔ bɛ se ka fɔ"
 description: "Mun na dɛmansi mɔgɔ bɛ so segin hali ni a bɛ so kɔnɔ, awɔ bɛ se ka fɔ, jɛkulu ko min bɛ se ka kɛ, ani o bɛ se ka kɛ cogo di walasa a kana bɔ."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Ni dɛmansi bɛ mɔgɔ fɛ min bɛ so segin tuma caman na, « so » bɛ kuma kɛ
   hɛrɛ ni yɛrɛ hakili fɛ, o tɛ so bɔnɛ ye. Aw kana kɛ ka a ɲɛnɛ ko a bɛ so kɔnɔ.
@@ -28,7 +28,7 @@ faq:
   - q: "A ɲɛ ka fɔ ko an bɛ so segin tuma dɔ na?"
     a: "Ɲɛmɔgɔ ni dɛmansi kɛlɛ ka kɛlɛbolo dɔw bɛ yɛrɛw ɲɛfɛ. Caman bɛ daminɛ ni hɛrɛ ni kumakan ka ɲɛ ye ka jɛɲɛ, ka kɔfɛ ka tiɲɛ kɛ ni kɛnɛ kɛlɛ dɔ ye, o kɛlɛ bɛ kɛ tuma min na tiɲɛ ka ɲɛnɛ fɔ ka tɛmɛ a ɲɛ ma, a tɛ se ka a hakili sɔrɔ. Ni min bɛ sugandi, aw ka kɛ ni hɛrɛ ni sigiyɔrɔ ye, aw kana mɔgɔ ɲɛnɛ ɲangi."
   - q: "Ni o bɛ so bɔ, mun na n ka kɛ?"
-    a: "Aw ka sigi ni hɛrɛ ye, aw ka taa ni a ye aw kana dɔ sigi a kɔrɔ. Tile fitini dɔ bɛ se ka a ɲɛgɛn. Aw ka yɛrɛdiya k'a bɔ tuma min na: sɛbɛn ka kɛɲɛ sigilen, da ka dɔnkili, ani foto kura. Ni a sɔrɔ, aw ka daminɛ ka a ɲini ka bɔ tuma min na, ani ni aw ma o sɔrɔ tile 15 kɔnɔ, aw ka sɛnɛkɛla nimɔrɔ wele, k'a fɔ ko « dɛmansi bɛ mɔgɔ dɔ la »."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Mun na n ka dɔktɔrɛ wele?"
     a: "Aw ka a dɔktɔrɛ wele ni tuma o tuma, ni kuma walima hakili tɛɛ ye daminɛ ni tuma kɔnɔ walima ni ɲɔgɔn bɛ ɲɛ kɔfɛ kosɛbɛ, khɔrɔ ni sanji, ni dawolo kura, walima ni cɛnɛ sɛbɛn don. Kojugu hakili tɛɛ bɛ se ka kɛ delirium ye, o bɛ ka dɛsɛ ni sɛgɛsɛgɛli ye. Ni mɔgɔ dɔ bɛ kɔngɛ, aw ka sɛnɛkɛla nimɔrɔ wele."
 sources:
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -135,7 +138,7 @@ Hakili ɲɛgɛnna walima ɲɔgɔn bɛ kɛ dibi ni tile kɛ, o bɛ kɛ sundowning
 
 ## A ka kɛ cogo di walasa a kana bɔ ni a b'a fɛ ka taa?
 
-So segin bɛ se ka kɛ ka bɔ. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) bɛ fɔ ko mɔgɔ 6 ni 10 ka kɛ dɛmansi bɛ ka mɔgɔ, o bɛ taa a yɛrɛ ka ɲɔgɔn ye, o bɛ taa ka bɔ tuma kelen.
+Asking to go home can lead to wandering. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) estimates that six in ten people living with dementia will wander at least once.
 
 **A ɲɛ ka kɛ kɔrɔ:**
 
@@ -144,7 +147,7 @@ So segin bɛ se ka kɛ ka bɔ. [Alzheimer's Association](https://www.alz.org/hel
 - Foto kura min bɛ mɔgɔ dɔ ɲɛ ye, ani sɛbɛn min bɛ yɔrɔ caman ko kan a bɛ taa ka kɛ, i n'a fɔ so kɔrɔ walima baarakɛlɛ yɔrɔ.
 - Aw ka mɔgɔ ɲɛmɔgɔ ye ka fɔ, ani aw ka telefɔn nimɔrɔ di u ma.
 
-**Ni a bɛ bɔ:** aw ka taa ka kɛ ka a ɲini tuma min na; Alzheimer's Association bɛ fɔ ko mɔgɔ caman bɛ sɔrɔ 1.5 miles kɔnɔ. Ni aw ma a sɔrɔ tile 15 kɔnɔ, aw ka sɛnɛkɛla nimɔrɔ wele, k'a fɔ ko « dɛmansi bɛ mɔgɔ dɔ la ». Ni mɔgɔ dɔ bɛ kɔngɛ, aw ka sɛnɛkɛla nimɔrɔ wele ka kɛ ni tuma o tuma ye.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Yɔrɔ min na n ka dɔktɔrɛ wele?
 

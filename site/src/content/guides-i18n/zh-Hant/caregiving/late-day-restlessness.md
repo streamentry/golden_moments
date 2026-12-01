@@ -122,7 +122,7 @@ NIA 還補充了造成躁動的其他一般原因，包括疼痛、憂鬱或壓�
 
 美國阿茲海默症協會建議說「您在這裡很安全」和「您這麼難過，我很抱歉」，並建議增加光線、放慢步調、減少刺激。不要把長輩逼到角落、圍住他、限制他的行動，或和他爭辯。
 
-如果長輩變得有攻擊性，NIA 建議在行為停止之前，保持安全的距離。緊急時，請撥打 119（美國為 911），並說明這個人有失智症。
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 我們的[溝通技巧](/caregiving/communication-tips/)和[他說「不要」時該怎麼辦](/caregiving/when-they-say-no/)指南，有更多關於安撫話語的說明。
 
@@ -140,4 +140,4 @@ NIA 還補充了造成躁動的其他一般原因，包括疼痛、憂鬱或壓�
 
 ## 我自己怎麼度過傍晚？
 
-傍晚可能是照顧者一天中最難熬的時段。如果可以，請家人、朋友或付費的幫手，每週有幾天接手傍晚的時間，即使只有一小時也好。我們的[照顧者自我照顧](/caregiving/caregiver-self-care/)指南列出了喘息服務的選項，以及美國阿茲海默症協會的免費 24 小時專線。在台灣，可以撥 1966 長照專線詢問喘息服務。
+Late afternoons can be the hardest part of a caregiver's day. If you can, ask a family member, friend or paid helper to cover the late afternoon a few days a week, even for an hour. Our guide to [caregiver self-care](/caregiving/caregiver-self-care/) lists respite options and the free Alzheimer's Association 24/7 Helpline.

@@ -83,12 +83,12 @@ health: true
 
 ## ᓴᐳᒻᒥᔭᐅᔪᑦ ᐊᐅᓚᕐᓂᕐᒧᑦ ᐊᑐᖅᑕᐅᔪᑦ ᐃᓐᓇᐃᑦ ᐊᑯᓐᓂᖏᑎᒍᑦ
 
-- **ᐃᓄᖕᓂᒃ ᐃᓚᐅᖃᑕᐅᓪᓗᑎᑦ ᐱᓱᒃᑎᑦᑎᓗᑎᑦ.** ᖃᐅᑕᒫᑦ ᐱᓱᒃᑎᑦᑎᓂᖅ ᐃᓄᖕᓄᑦ, ᓯᓚᑖᓂᖃᖅᑐᒧᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐱᓱᒃᑎᑦᑎᓂᕐᒧᑦ ᑲᑎᙵᔪᓄᑦ ᐅᖃᖃᑎᒌᓐᓂᕐᒧᑦ ᐊᑦᑕᕐᓇᙱᑦᑐᓂᕐᒧᓪᓗ ᐃᓚᓯᓗᑎᑦ.
-- **ᐃᒃᓯᕙᐅᑎᒥ ᐊᐅᓚᕐᓃᑦ.** ᐃᒃᓯᕙᐅᑎᒥ ᑕᓪᓕᖅ ᖁᑦᑎᖕᓂᖅᓴᐅᑎᑦ, ᓯᖁᒻᒥᒃ ᑲᐃᕙᓕᕐᓂᖅ, ᐃᓂᒋᔭᒥᓂ ᐱᓱᒃᑎᑦᑎᓂᖅ ᐊᒻᒪᓗ ᐃᒃᓯᕙᐅᑎᒥ ᔫᒐ ᓴᙱᓂᕐᒧᑦ ᐱᔭᕇᖅᓯᕗᑦ ᓇᓕᒧᒌᓕᕆᓂᕐᒧᑦ ᐊᑲᐅᓈᖅᑐᐃᓐᓇᕐᓂᕐᒧᑦ ᐱᔾᔪᑎᖃᙱᑦᑐᑦ.
-- **ᐃᒡᓗᕈᓯᕐᒥ ᒧᒥᕐᓗᑎᑦ.** ᐃᓄᒃᑎᑑᖅᑐᓂᒃ ᒪᒃᑯᖅᑐᓂ ᐊᒻᒪᓗ 20-ᓄᑦ ᐅᑭᐅᓂ ᐃᓅᓯᒪᓕᖅᑐᓂ ᐃᓄᖕᓄᑦ ᐱᔾᔪᑎᖃᕐᑐᓂᒃ ᐊᑐᕐᓗᑎᑦ, ᐊᐅᓪᓚᕐᓗᑎᑦ, ᐱᑉᐸᓪᓗᑎᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐱᓱᒃᑎᑦᑎᓗᑎᑦ. ᐅᕙᑦᑎᓐᓂ [ᐃᓄᒃᑎᑑᖅᑐᓂᒃ ᐱᙳᐊᕈᓐᓇᕐᓂᕐᒧᑦ ᒪᓕᒐᖅ](/activities/music/) ᐃᓱᒪᒋᔭᐅᔪᓂᒃ ᐱᖃᖅᑐᖅ.
-- **ᐃᒡᓗᒥ ᐱᔾᔪᑎᓂᒃ ᐊᑐᕐᓗᑎᑦ ᓴᙱᓂᕐᒧᑦ.** ᐃᒥᕐᒥᒃ ᐃᒪᓕᒻᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐃᒥᐅᕋᓛᓄᑦ ᑕᐅᑐᕋᐅᑎᓂᒃ ᖁᑦᑎᖕᓂᖅᓴᐅᑎᓂᒃ ᑕᑯᕋᓐᓈᖅᑎᑕᐅᓪᓗᑎᑦ ᓇᓕᐊᖕᓄᑐᐃᓐᓇᖅ ᓴᖅᑭᑕᐅᔪᒥᒃ.
-- **ᐱᕈᕐᐸᓕᐊᕐᓂᖅ ᐅᕝᕙᓘᓐᓃᑦ ᐃᒡᓗᒥ ᐱᓕᕆᐊᑦ.** ᐱᕈᕐᐸᓕᐊᓄᑦ ᐃᒥᕐᒥᒃ ᖁᕕᐊᓱᒃᑎᑦᑎᓂᖅ, ᐸᓂᖅᑐᓂᒃ ᑲᑎᑦᑎᓂᖅ, ᓴᓂᕋᔭᕐᓂᖅ ᐊᒻᒪᓗ ᐊᓐᓄᕌᓂᒃ ᐃᒡᓗᒍᑎᓂᒃ ᐃᒪᓪᓗᑎᒃ ᓈᒻᒪᑦᑎᐊᖅᑐᑦ. ᑕᑯᓗᒍ [ᓯᓚᑖᒃᑯᑦ ᐱᕈᕐᐸᓕᐊᕐᓂᕐᒧᑦ ᐱᙳᐊᕈᓐᓇᕐᓃᑦ](/activities/outdoor-and-gardening/) ᐊᒻᒪᓗ [ᐃᒡᓗᒥ ᐱᓕᕆᐊᑦ](/activities/household-tasks/).
-- **ᐃᒪᕐᒥ ᐊᐅᓚᕐᓂᖅ.** NIA ᐅᖃᐅᓯᖃᖅᑐᖅ ᐃᒪᕐᒥ ᐊᐅᓚᕐᓂᕐᒧᑦ ᐃᓕᓐᓂᐊᕐᓂᖅ ᐊᑐᖅᑕᐅᔪᓐᓇᖅᑐᖅ ᓄᓇᒥ ᐊᐅᓚᕐᓂᖅ ᓇᒡᒍᓄᑦ ᐊᔪᙱᓐᓂᖅᐸᑦ.
+- **Walk with company.** A daily walk with a friend, neighbor or walking group adds conversation and safety.
+- **Chair exercises.** Seated arm raises, ankle circles, marching in place and chair yoga build strength without balance risk.
+- **Dance in the kitchen.** Put on music from the person's teens and twenties and sway, tap or step. Our [music activities guide](/activities/music/) has ideas.
+- **Strength with household items.** Lift filled water bottles or soup cans while watching a favorite show.
+- **Garden or do chores.** Watering plants, raking, sweeping and folding laundry all count. See [outdoor and gardening activities](/activities/outdoor-and-gardening/) and [household tasks](/activities/household-tasks/).
+- **Water exercise.** The NIA lists water aerobics classes as one option for people who find land exercise hard on their joints.
 
 ## ᖃᓄᖅ ᐊᐅᓚᕐᓂᕐᒧᑦ ᐱᐅᓯᕚᓪᓕᕈᓐᓇᖅᑐᓂᒃ ᐊᑐᖅᑕᐅᔪᖅ ᐃᓄᖅ ᐃᓚᐅᖃᑕᐅᓪᓗᓂ
 

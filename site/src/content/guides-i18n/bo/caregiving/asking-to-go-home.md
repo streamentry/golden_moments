@@ -4,8 +4,8 @@ seoTitle: "བརྗེད་ནད་ཡོད་པས་ཁྱིམ་ལ་
 description: "བརྗེད་ནད་ཡོད་པའི་མི་ཁྱིམ་ནང་ཡིན་ཡང་ཁྱིམ་ལ་ཕྱིར་འགྲོ་ཞེས་ཟེར་བའི་རྒྱུ་མཚན་དང་། ག་དེ་ཟེར་དགོས་པ། ཞི་བདེ་འབྱེད་པའི་ཉམས་ཐག་དང་། ཕྱིར་འགྲོ་ཐབས་ཆད་པའི་ཚེ་བདེ་སྲུང་བྱེད་ཚུལ་ཡིན།"
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   བརྗེད་ནད་ཡོད་པའི་མི་ཞིག་ཡང་ཡང་ཁྱིམ་ལ་ཕྱིར་འགྲོ་ཞེས་ཟེར་ན། “ཁྱིམ”
   ཞེས་པ་ནི་ཁང་པ་ཙམ་མ་ཡིན་པར། བདེ་སྐྱིད་ཀྱི་ཉམས་ཤུགས་དང་། ཡང་ན་ཅུང་ཟད་སྔོན་གྱི་གནས་ཡུལ་ལ་བརྟེན་པ་ཡིན་ཞིན་པའི་ཐོག་ཏུ་ཡིན།
@@ -47,6 +47,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -141,7 +144,7 @@ Alzheimer's Society ནས་ཁོང་གིས་ཕྱིར་འགྲོ
 - དུས་ཚོད་ནས་ཉེ་ཚོད་ཀྱི་པར་གསལ་པོ་ཞིག་དང་། ཁོང་ཕྱིར་འགྲོ་ཐུབ་པའི་ས་ཁ་ཁ་ཤས་ཀྱི་ཐོ་ཡིག (དཔེར་ན་ཁྱིམ་སྔ་མ་ཡང་ན་ལས་ཁུངས་སོགས།)
 - སྐབས་སྲོལ་ཅན་གྱི་ཉེ་འཁོར་ལ་བརྡ་སྤྲོད་ནས་ཁྱེད་ཀྱི་ཁ་བྱང་གཏོང་།
 
-**ཁོང་ལྕོག་ཐེབས་ན།** ཚར་མ་ཐག་ཏུ་བཙལ་ཞིང་། Alzheimer's Association ནས་མི་མང་པོ་ཞིག་མི་ལམ་ཁ་ཤས་ཀྱི་ནང་ལ་རྙེད་སྲིད་ཅེས་བཤད་པ་ཡིན། ཁྱེད་ཀྱིས་སྐར་མ་བཅོ་ལྔའི་ནང་རྙེད་མ་ཐུབ་ན་ས་གནས་ཀྱི་འཕྲལ་རོགས་ཁ་བྱང་ལ་འབོད་ཅིང་། ཁོང་བརྗེད་ནད་ཡོད་པར་སྨྲ་དགོས། ཡིན་ཏེ་ཅི་ཡང་ཡིན་ན་ཚར་མ་ཐག་ཏུ་མི་ཁ་ཤས་ལ་འཕྲལ་རོགས་ཁ་བྱང་ལ་འབོད་དགོས།
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## སྨན་པ་ལ་གསོལ་བ་ག་དེ་བཏབ་དགོས།
 

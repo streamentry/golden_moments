@@ -45,7 +45,7 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Деменцин тӀехь хилла бакъонаш кхин бахьна ду: адам ялх-ялх шо 70 а, 80 а хьалха хилла бу. Цхьана 40 а, 50 а шо хьалхара адам дӀакхийна хьолахь, дайнарехь дахар кхин бу. Адам болх бан, хӀора-дахар а, машен бьхьо, бераш лелош ду. Дакъалар а цуьнан дахар хьалхара болх тӀекхача хилла бу. Иза дӀасаца, хьоьга а, кхеташ адамаш, а мила дакъалар тӀехь, тӀекхача дуьйцуш ду.
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
 ## Мила у ранний деменци?
 
@@ -55,7 +55,7 @@ health: false
 
 ## Адам дакъалар тӀехь хийла
 
-Ранний деменци долу адамаш тӀехь дукха хилла бу, цуьнан дахаран бакъонаш ду. [Альцгеймерн дуьхьало ахархохий институт](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) дакъалар адаман хьайн тӀехь хийла дуьйцу. 50 шо тӀехь адамна иза сихлаш ду:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **Хобби лелаш,** санна дуьхьало, карта, клуб, хор, гӀиллакхаш цхьана кхин хан а, цхьана кхеташ сан доьхначу, а дехар.
 - **Кхеташ адамца гулар а, велар а,** хьайна дешна хьалха дахар тӀехь.
@@ -68,7 +68,7 @@ health: false
 
 ## Музыка а, хьайн шерашна дешнаш хьахийла
 
-Адам 20, 30, 40 шо хьалхара музыка а, фотографи а, даьлла дахарехь гӀиллакхаш хьоьгуш ду. Иза дуьхьалхо кхеташ дешнаш а, хьоьгуш дешнаш а лела бу. [Музыкин дакъалар](/activities/music/) хьоьгуш гайтар, а [хьайн шерашна дешнаш](/activities/reminiscence/) фотографийн а, дешнаш а дуьйцуш гайтар. Цхьана кхеташ хьоьгуш геймаш, [дешнаш карточкаш](/games/conversation-cards/) хьоьгуш хьахийна, болх, эхь, бераш, кхеташ тӀехь.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Кхеташ фотографиш а, [фото-парн](/games/photo-pairs/) гайтар, адам бохуш шен фотографиш лела бу, цхьана адаман а, хан а дуьхьало. Фото-парн браузерехь ша дукха бахийла, иза ахархохийна дукха.
 

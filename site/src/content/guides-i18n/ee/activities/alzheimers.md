@@ -93,13 +93,13 @@ Aɖaŋuɖoɖo bubuwo: [nuwɔnawo le gɔmedzedzea akpa](/activities/early-stage/)
 
 Alzheimer’s Association ɖɔ titina akpa be zi geɖe la, eyae didi wu, eye wògblɔ be ate ŋu anɔ anyi ƒe geɖe. Nyawo tsakana, dzigbɔgbɔɖi vaa bɔbɔe, eye ame si nèle belélem na la hiã beléle geɖe wu. Alzheimer’s Foundation of America gblɔ kpee be ame geɖe hiã kpekpeɖeŋu be woate ŋu adze nuwɔna gɔme alo ayi edzi. Wò dɔ va zua nuwo dzadzraɖo, nu fiafia to nuwɔwɔ me tsɔ wu ɖeɖe me, kple akpa sesẽawo wɔwɔ ɖe eteƒe.
 
-1. **Bla nu, ɖo nu ɖe ɖoɖo nu eye nàtsɔ wo asɔ kple wo nɔewo.** Awuwo, afɔkpawo, nuɖugbadzɛwo, abɔdzesiwo le amadede nu. Wonye dɔ vavãwo, siwo miawɔ ɖekae.
-2. **Dzi ha eye nàʋuʋu kple ha.** Ƒo asikpe, ʋuʋu alo ɖu ɣe le nuɖakpe me. Dze hadzidzi gɔme wò ŋutɔ eye nàna wòage ɖe eme.
-3. **Mikpɔ foto agbalẽwo me.** Ɖe nu si nèkpɔ me eye nàbia be woagblɔ ŋutinya aɖe: «Kpɔ ʋu sia ɖa. Gblɔ nya aɖe tso eŋu nam.» Lɔ̃ ɖe ŋkɔ sia ŋkɔ si wòzã dzi.
-4. **Miwɔ nɔnɔmetata fefe bɔbɔewo.** [Picture pairs](/games/picture-pairs/) kple nɔnɔmetata 4 va ɖo 6 siwo wogblẽ ɖi woakpɔ, alo [Find the same](/games/find-the-same/) kple tiatia 2 alo 3.
-5. **Wu nya siwo wonya nyuie nu.** «Atikutsetse ɖeka gbesiagbe nana...» Nya siawo siwo wosrɔ̃ tso gbe aɖe gbe ke vaa bɔbɔe zi geɖe. Te [Finish the saying](/games/finish-the-saying/) kpɔ, afi si nàte ŋu afia nuwuwu nya sia nya kple asikaka ɖeka.
-6. **Ku tsi atiwo ŋu eye nàkpɔ wo dzi.** Ati siwo le ze me le aƒe me alo abɔ sue aɖe, kple tsigo sue aɖe.
-7. **Wɔ fefe si me woatsɔ nɔnɔmetatawo asɔ kple wo nɔewo tso ƒomea ƒe fotowo me.** [Photo pairs](/games/photo-pairs/) zãa fotowo siwo nètia le wò mɔ̃ dzi, eye womedzona le eme o.
+1. **Fold, sort and match.** Towels, socks, silverware, buttons by color. Real jobs, done side by side.
+2. **Sing and move to music.** Clap, sway or dance in the kitchen. Start singing yourself and let them join in.
+3. **Look through photo albums.** Describe what you see and invite stories: "What a car. Tell me about it." Go along with whatever names they use.
+4. **Play simple picture games.** [Picture pairs](/games/picture-pairs/) with four to six tiles and pictures left showing, or [Find the same](/games/find-the-same/) with two or three choices.
+5. **Finish familiar sayings.** "An apple a day keeps the..." Sayings learned long ago often come easily. Try [Finish the saying](/games/finish-the-saying/), where you can show any ending with one tap.
+6. **Water and tend plants.** Indoor pots or a raised bed, with a small watering can.
+7. **Make a matching game from family photos.** [Photo pairs](/games/photo-pairs/) uses pictures you choose on your device, and they never leave it.
 
 Aɖaŋuɖoɖo bubuwo: [nuwɔnawo le titina akpa](/activities/middle-stage/).
 

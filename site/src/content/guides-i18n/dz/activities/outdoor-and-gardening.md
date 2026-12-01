@@ -4,8 +4,8 @@ seoTitle: "དྲན་ཤེས་ཉམས་པའི་ལྡུམ་ར་
 description: "དྲན་ཤེས་ཉམས་པ་ཅན་གྱི་དོན་ལུ་ ལྡུམ་ར་སྐྱོང་བ་དང་ཕྱི་ཁའི་བྱ་བའི་གྲོས་འདེབས། མཐོ་ས་ལྡུམ་ར་ སྣོད་ནང་ལྡུམ་ར་ དང་ ཚ་དྲོད་ ཉི་འོད་ འཁྱམས་འགྲོའི་ཉེན་ཁ་ལས་ཉེན་སྲུང་གི་ལམ་སྟོན།"
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   ལྡུམ་ར་སྐྱོང་བ་དང་ཕྱི་ཁར་དུས་ཚོད་སྤྱོད་མི་འདི་ ཁྱོད་ཀྱིས་བདག་སྐྱོང་འབད་མི་དྲན་ཤེས་ཉམས་པ་ཅན་གྱི་དོན་ལུ་ ཞི་འཇམ་དང་རྒྱུས་མངའ་ཡོད་པའི་བྱ་བ་ཅིག་འབད་ཚུགས། ཆུ་བླུགས་པ་ སྨན་རྩི་ཤིང་སྣོད་ནང་བཙུགས་པ་ མེ་ཏོག་ཤུལ་མ་བཏོག་པ་ ཡང་ན་ ར་ལྡེ་ཅན་གྱི་ལྡུམ་ར་ནང་ཐུང་ཀུ་འགྲུལ་བའི་བྱ་བ་ཚུ་བརྩམ་ནི་བཏང་། མགོ་ལུ་མི་བསྡུ་ནིའི་དོན་ལུ་ མཐོ་ས་ལྡུམ་ར་ ཡང་ན་ ཅོག་ཙེ་ལག་ལེན་འཐབ། རྣོ་ཅན་གྱི་ལག་ཆས་དང་དུག་ཅན་གྱི་རྩི་ཤིང་ལས་འཛེམ། ཉིན་མའི་གྲང་ས་དུས་ཚོད་ནང་ཕྱི་ཁར་འགྱོ་ དེ་ལས་ ནམ་རང་འབད་རུང་ མི་དེ་དང་གཅིག་ཁར་སྡོད།
 keyPoints:
@@ -20,7 +20,7 @@ faq:
   - q: "དྲན་ཤེས་ཉམས་པ་ཅན་ལུ་ ཚ་དྲོད་ནང་ག་དེ་སྦེ་ཉེན་སྲུང་འབད་ནི་ག?"
     a: "ཕྱི་ཁའི་དུས་ཚོད་འདི་ ཞོགས་པ་སྔ་པོ་ ཡང་ན་ ཕྱི་ཉ་གྲང་སའི་སྐབས་ལུ་གྲོས་འཆར་འབད་ ཐུང་ཀུ་སྦེ་བཞག་ དེ་ལས་ ཆུ་འཐུང་ནི་ལུ་ཡང་ཡང་དྲིལ་བུལ། གྲིབ་མ་ མགོ་ཏོ་ཡངས་པའི་ཞྭ་མོ་ ཡང་མོ་དང་འཇམ་སམ་གྱི་གྱོན་ཆས་ དེ་ལས་ ཉི་སྲུང་སྨན་ལག་ལེན་འཐབ། ལོ་ན་ཆེ་བའི་མི་ཚུ་ལུ་ ཚ་དྲོད་ཀྱི་ན་ཚ་འབྱུང་སྲིད་པའི་ཉེན་ཁ་མཐོཝ་ཨིན་ དེ་ལས་ སེམས་ཁྲལ་ མགོ་འཁོར་ ཡང་ན་ སྐྱུག་པའི་ཚོར་བ་ཚུ་ ཉེན་བརྡའི་རྟགས་འབད་སྲིདཔ་ལས་ མཐོང་པ་ཅིན་ དེ་འཕྲལ་ལས་ནང་ལུ་ལོག་སྟེ་ གྲང་ས་བཟོ།"
   - q: "མི་དེ་འཁྱམས་འགྲོ་འབད་ནིའི་ཁུལ་ཡོད་པ་ཅིན་ ག་དེ་སྦེ་ཕྱི་ཁར་འགྱོ་ནི་ག?"
-    a: "དུས་ཚོད་ག་ར་ནང་ཡང་ མི་དེ་དང་གཅིག་ཁར་སྡོད། སྒོ་ལྕགས་བརྒྱབ་ཚུགས་པའི་ར་ལྡེ་ཅན་གྱི་ལྡུམ་ར་ ཡང་ན་ ས་ཁོངས་ལག་ལེན་འཐབ། མི་དེ་གིས་ ངོས་འཛིན་ལག་དཀྲིས་ ཡང་ན་ ངོས་འཛིན་ཡིག་ཆ་འཁྱེར་དགོཔ་ངེས་ཏིག་བཟོ། ཉེ་ཆར་གྱི་པར་ཅིག་གྲ་སྒྲིག་འབད་བཞག། གལ་སྲིད་ མི་དེ་མ་མཐོང་པ་ཅིན་ སྐར་མ་ ༡༥ གི་ནང་འཁོད་ལུ་མ་མཐོང་པ་ཅིན་ ཉེན་ཁ་ཨང་ ༡༡༣ ལུ་ཞུ་གནང་ཟེར་ Alzheimer's Association གིས་བསླབ་བྱ་བྱིན་ཡོད།"
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "ང་བཅས་ལུ་ལྡུམ་ར་མེད་པ་ཅིན་ག་དེ་སྦེ?"
     a: "མཐའ་སྐོར་གྱི་སྣོད་ཉུང་ཤོས་ཅིག་ སྒེའུ་ཁུང་གི་སྣོད་ ཡང་ན་ ཁང་མིག་གི་ཅོག་ཙེ་གུ་སྨན་རྩི་ཤིང་ཊེ་རེ་ཅིག་ཡང་ ལངམ་སྦེ་ཆོག། དེ་མ་ཚད་ མི་མང་ས་ཁོངས་ མི་མང་ལྡུམ་ར་ ཡང་ན་ མི་སྡེ་ལྡུམ་ར་ནང་ལུ་ཡང་འགྱོ་ཆོག། ཕྱི་ཁར་སྡོད་དེ་ བྱི་ལིའི་སྐད་ཉན་མི་འདི་ཡང་ ཕྱི་ཁའི་བྱ་བ་ཅིག་ཨིན།"
 sources:
@@ -39,6 +39,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -108,13 +111,13 @@ health: false
 - **ཉི་སྲུང་སྨན་ལག་ལེན་འཐབ།** NIA གིས་ ཉིན་མའི་ནང་ལོག་སྦྱར་དགོ་པའི་ SPF 15 ཡང་ན་ དེ་ལས་མཐོ་བའི་ཉི་སྲུང་སྨན་གྲོས་འདེབས་བྱིན་ཡོད།
 - **གྲིབ་མ་གདམ་ཁ་རྐྱབ།** ཤིང་འབྲས་ཀྱི་འོག་ ཡང་ན་ ཉི་གདུགས་ཀྱི་འོག་ལུ་ སྣོད་བཙུགས་སའི་ཅོག་ཙེ་གྲ་སྒྲིག་འབད།
 - **ཐུང་ཀུ་སྦེ་བཞག།** ཚ་བའི་ཉིནམ་ཚུ་ལུ་ ཕྱི་ཁར་ཐུང་ཀུ་སྦེ་འགྱོ་ནི་འདི་ཡང་ ལངམ་སྦེ་ཆོག
-- **ཉེན་བརྡའི་རྟགས་ལུ་གཟབ།** NIA གིས་ མགོ་ན་ནི་ སེམས་ཁྲལ་ མགོ་འཁོར་ ཡང་ན་ སྐྱུག་པའི་ཚོར་བ་ཚུ་ ཚ་དྲོད་ཀྱི་ན་ཚའི་རྟགས་འབད་སྲིདཔ་སྦེ་བརྗོད་ཡོད། དྲན་ཤེས་ཉམས་པ་ཅན་གྱིས་ ག་དེ་སྦེ་མི་བདེ་ཡོད་མི་སླབ་མ་ཚུགསཔ་ལས་ གདོང་དང་སྤྱོད་པ་ལུ་གཟབ་ནན་སྦེ་བལྟ། ནང་ལུ་ལོག་སྟེ་ ཆུ་དང་གྲང་ཤོས་ཀྱི་ལག་ཐོགས་གིས་གྲང་ས་བཟོ་ དེ་ལས་ མགྱོགས་པོ་སྦེ་མ་ཡར་རྒྱས་སོང་པ་ཅིན་ སྨན་བཅོས་རོགས་རམ་ལེན། སེམས་ཤོར་བ་ སེམས་ཁྲལ་དྲགཔོ་ ཡང་ན་ སྐམ་ཤུལ་ཅན་གྱི་པགས་པ་དམརཔོ་བཟུམ་གྱི་རྟགས་ཡོད་པའི་ཚ་དྲོད་ནད་དྲག་པོ་འདི་ མྱུར་དུ་སྨན་བཅོས་དགོ་པའི་གནས་སྟངས་ཅིག་ཨིན་ལས་ ཉེན་ཁ་ཨང་ ༡༡༣ ལུ་ཞུ་གནང་།
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 གྲང་མོའི་གནམ་གཤིས་ཀྱི་སྐབས་ཡང་ གལ་ཆེ། དགུན་ཁའི་སྐབས་ ཕྱི་ཁའི་དུས་ཚོད་ཐུང་ཀུ་བཟོ་སྟེ་ ལགཔ་དང་རྐངཔ་ཚུ་ དྲོ་ཞིང་སྐམ་སྦེ་བཞག
 
 ## ཕྱི་ཁར་འགྱོཝ་ད་ འཁྱམས་འགྲོ་འབད་མི་ལུ་ག་དེ་སྦེ་ལམ་སྟོན་འབད་ནི་ག?
 
-ཕྱི་ཁར་སྡོད་པའི་སྐབས་ ནམ་རང་འབད་རུང་ མི་དེ་དང་གཅིག་ཁར་སྡོད། Alzheimer's Association གིས་ [དྲན་ཤེས་ཉམས་པ་དང་མཉམ་སྡོད་པའི་མི་ ༡༠ ནང་ལས་ ༦ གིས་](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) ཉུང་མཐའ་ཚར་གཅིག་འཁྱམས་འགྲོ་འབདཝ་ཨིན་ དེ་ལས་ མང་ཤོས་ཅིག་ལུ་ ཚར་ལེ་ཤ་འབྱུངམ་ཨིན་ཟེར་སླབ་ཡོད། འདི་ གནས་སྟངས་ག་དུས་ར་འབད་རུང་ འབྱུང་སྲིད།
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA གི [འཁྱམས་འགྲོ་དང་ལམ་བསྐྱོད་པའི་ལམ་སྟོན་](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) ནང་ འོག་གི་གྲོས་འདེབས་ཚུ་ཚུད་ཡོད།
 
@@ -126,7 +129,7 @@ NIA གི [འཁྱམས་འགྲོ་དང་ལམ་བསྐྱོ�
 
 Alzheimer's Association གིས་ ནང་ཁུལ་དང་ཕྱི་ཁུལ་ནང་ ཉེན་སྲུང་ཅན་གྱི་སྦེ་ལྟ་ཞིབ་འབད་ཚུགས་པའི་ས་ཁོངས་བཟོ་ནི་ དེ་ལས་ མི་དེ་མང་ཤོས་རང་ཞི་མེདཔ་འབད་མི་དུས་ཚོད་ལུ་བྱ་བ་གྲོས་འཆར་འབད་ནིའི་གྲོས་འདེབས་ཡང་བྱིན་ཡོད། ཉེན་སྲུང་ཅན་གྱི་ར་ལྡེ་ཅན་ལྡུམ་ར་ནང་འགྲུལ་བའི་འདི་ ཕྱི་ཉའི་ཞི་མེད་གནས་སྟངས་ལུ་འོས་འབབ་འབད་སྲིད། ང་བཅས་ཀྱི་ [ཕྱི་ཉའི་ཞི་མེད་](/caregiving/late-day-restlessness/) སྐོར་གྱི་ལམ་སྟོན་ལུ་གཟིགས།
 
-གལ་སྲིད་ མི་དེ་མ་མཐོང་པ་ཅིན་ Alzheimer's Association གིས་ ཉེ་འཁོར་གྱི་ས་ཁོངས་ནང་དེ་འཕྲལ་ལས་འཚོལ་ཞིབ་འབད་ནི་ དེ་ལས་ སྐར་མ་ ༡༥ གི་ནང་འཁོད་ལུ་མ་མཐོང་པ་ཅིན་ ཉེན་ཁ་ཨང་ ༡༡༣ ལུ་ཞུ་གནང་ཟེར་བསླབ་བྱ་བྱིན་ཡོད། མི་དེ་ལུ་དྲན་ཤེས་ཉམས་པ་ཡོདཔ་སྦེ་ ཉེན་སྲུང་ལས་བྱེད་ལུ་བརྗོད།
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## གནས་སྟངས་འགྱུར་བའི་སྐབས་ ལྡུམ་རའི་བྱ་བ་ག་དེ་སྦེ་མཐུན་སྒྲིག་འབད་ནི་ག?
 
@@ -142,7 +145,7 @@ Alzheimer's Association གིས་ ནང་ཁུལ་དང་ཕྱི་�
 
 ## ནང་ལུ་ལོག་དགོ་པའི་དུས་ཚོད་ནམ་ཨིན་ན?
 
-མི་དེ་ ཐང་ཆད་ཡོདཔ་བཟུམ་ ཚ་དྲོད་ཚོར་བ་ གྲང་མོ་ཚོར་བ་ ཞི་མེདཔ་འབད་བ་ ཡང་ན་ མཇུག་བསྡུ་ནི་དགའ་བ་བཟུམ་མཐོང་པ་ཅིན་ ནང་ལུ་ལོག་འགྱོ། ཐུང་ཀུ་དང་ཡིད་དུ་འོང་བའི་སྐར་མ་ ༡༠ འདི་ སེམས་ཁྲལ་དང་མཇུག་འབྱུང་མི་ཉིནམ་རིང་མོ་ཅིག་ལས་ ལེགས་ཤོམ་ཨིན། སྔ་པོ་སྦེ་མཇུག་བསྡུ་ནི་འདི་ ལེགས་ཤོམ་གྱི་གྲུབ་འབྲས་ཅིག་ཨིན།
+Go in when the person looks tired, hot, cold, uneasy or ready to be done. A short, pleasant ten minutes is better than a long afternoon that ends in distress. Stopping early is a good outcome.
 
 ## ལྡུམ་རའི་ཚོར་བ་འདི་ གསལ་གཞིའི་ཐོག་ལུ་ནང་ཁུལ་ལུ་འཁྱེར་ནི།
 

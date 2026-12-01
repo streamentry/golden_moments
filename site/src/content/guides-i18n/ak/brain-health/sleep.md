@@ -13,7 +13,7 @@ summary: >-
   amfa ada nkɔ nea ɛma asiane bɛkɔ so no mu. Ada a wɔde ayɛ daa boa ɔbarima anaa ɔbaa ne nkitahodie
   da biara da. Ada ho haw wɔ dementia mu yɛ mmerɛ, na ɛsɛ sɛ wobɛka kyerɛ dokota.
 keyPoints:
-  - "Nhwehwɛmu a wɔyɛ UK wɔ mfe 25 bi kyerɛ sɛ nnipa bi, mpempem 8 bi, a wɔdaa mmere 6 anaa ɛsɛ ntem wɔ wɔn mfe a wɔwɔ mfe 50 ne 60 mu no, asiane dementia kɔ so pii."
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "Ada nsakra nso betumi aba sɛ dementia ahyɛ wɔ ase, enti ɛyɛ den sɛ wobɛhu nea ɛde ba ne nea ɛba akyiri."
   - "Nhwehwɛmu a ɛkyerɛ sɛ ada yi beta-amyloid afi ntini mu yɛ nokware nanso ɛrehyɛ ase; ɛboro so wɔ mmoa mu."
   - "Sleep apnea yɛ mmerɛ, wɔbɛtumi asan ayɛ ho yiye, na nhwehwɛmu bi kyerɛ sɛ ɛka ho ne dementia; ɛsɛ sɛ wohwɛ sɛ wo nnɛn yɛ mmerɛ anaa wo ada yɛ wo nwene ɛnkɔ so."
@@ -63,8 +63,8 @@ Ada ne adwene yare wɔ hokwan a ɛda mu, nanso sɛnea ɛyɛ no hɔ ka ho ɛda so
 
 Nhwehwɛmu bi a wɔyɛ mfe pii kyerɛ sɛ ada a ɛyɛ tiaa ka ho sɛ dementia asiane bɛkɔ so, nanso nsɛm no nni mu yie.
 
-- **Mfe 25 UK nhwehwɛmu.** Nhwehwɛfo daa nnipa bi, mpempem 8 bi, so wɔ [Whitehall II nhwehwɛmu](https://www.nature.com/articles/s41467-021-22354-2) mu. Nnipa a wɔdaa mmere 6 anaa ɛsɛ ntem wɔ wɔn mfe 50 anaa 60 no, dementia kɔ so pii akyiri yi, sɛ wɔn a wɔdaa mmere 7 daa. Nnipa a wɔdaa mmere 6 anaa ɛsɛ ntem wɔ wɔn mfe 50, 60 ne 70 no, asiane no ne ɔha 30 bi pii sɛ wɔn a wɔdaa mmere 7 daa. Saa nhwehwɛmu yi yɛ nhwɛso, enti ɛkyerɛ ntam kɔ, nanso ɛnkyerɛ sɛ ɛyɛ nea ɛde ba.
-- **Lancet Commission adwene.** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) amfa ada nkɔ ne nneɛma 14 a wɔbɛtumi asesa a wɔaka no mu. Wɔkaa sɛ nsɛm no nni mu yie sɛ ɛbɛyɛ. Ɛyɛ biribi ne sɛ "reverse causation": dementia a ɛba ntini mu ansa na wɔaka sɛ obi wɔ yaw no betumi ayɛ ada ho haw. Nhwehwɛmu kɛse bi mu no, ada a ɛyɛ tenten ne dementia ntam ntenenee no wie sɛ wɔpo mfe abien a ɛdi kan no.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 Enti ɛnyɛ ade a ɛsɛ sɛ wosuro sɛ wodaa anadwo tiaa daa daa. Ada a ɛyɛ daa, a ɛyɛ mfaso, yɛ nea ɛsɛ sɛ yɛpɛ, efisɛ ɛboa adwene ahoɔden, nkaeɛ ne ahobammɔ nnɛ.
 
@@ -82,15 +82,15 @@ Saa nhwehwɛmu yi boa ma yɛte nea nhwehwɛfo pɛ ada no. Ɛnkyerɛ sɛ ada a ɛ
 
 Nnipa a wɔn mfe ayɛ wɔn hia ada dɔnhwa 7 kɔsi 9 wɔ anadwo biara, sɛnea nnipa foforɔ hia, sɛnea [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults) ka. Ne nkyerɛkyerɛ mu bi ne yei:
 
-- **Di nhyehyɛe a ɛte nka.** Da na sɔre bere ko da biara, sɛ ɛyɛ awoada mpɛn so.
-- **Yɛ anadwo a ɛbɛma wo ho adwo.** Kenkan, tie nnwom a ɛma wo ho ayɛ dɛ anaa fɔ nsuo a ɛyɛ hyew ansa na woda.
-- **Ma wo dadan nyɛ fɛ,** nkwanta ne nhyew nso.
-- **Gyae kɔfi a ɛwɔ anadwo.** Kɔfi, tii, soda ne sokɔlɛte betumi ama wɔn ho nnyae.
-- **Gyae nsã,** ɛmfa ho sɛ ɛyɛ sɛ nsã ketewa, NIA kyerɛ.
-- **Gyae aduane kɛse ɛberɛ a ɛbɛyɛ nkɔnsɔ 2 kɔsi 3 ansa na wodaa, ne nsuo kɛse anadwo.**
-- **Di adwuma mu da biara, nanso nnyɛ no nkɔnsɔ 3 ansa na wodaa.** Hwɛ yɛn [exercise guide](/brain-health/exercise/).
-- **Ma nhwehwɛmu ahoɔfɛ nnkɔ dadan mu.** NIA ka sɛ ɛnsɛ sɛ wohwɛ TV anaa de computer, foon anaa tablet di adwuma wɔ hɔ.
-- **Gyae nna anadwo anaa nna a ɛyɛ nkyɛnkyɛn ɛberɛ a ɛbɛyɛ.**
+- **Keep a regular schedule.** Go to bed and get up at the same time each day, even on weekends.
+- **Build a wind-down routine.** Read, listen to soothing music or take a warm bath before bed.
+- **Make the bedroom comfortable,** not too hot or too cold.
+- **Limit caffeine late in the day.** Coffee, tea, soda and chocolate can keep you awake.
+- **Avoid alcohol,** even small amounts, the NIA advises.
+- **Avoid large meals within two to three hours of bedtime,** and large drinks late in the day.
+- **Exercise regularly, but not within 3 hours of bedtime.** See our [exercise guide](/brain-health/exercise/).
+- **Keep screens out of the bedroom.** The NIA suggests not watching TV or using a computer, phone or tablet there.
+- **Avoid late-afternoon or evening naps** if you can.
 
 ## Ada ho haw wɔ dementia mu
 

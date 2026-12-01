@@ -128,7 +128,7 @@ Jan ch'amampi sayt'añ, yanapt'aña, jan ch'amampi uñtasiñ. NIA sasa, jan ch'a
 
 Alzheimer's Association sasa, "Akan jan ch'amampi" ukat "Jumax jan ch'amampi uñtasiñ" sasa arsuñ yanapt'añ. Jan ch'uqi, jan ch'amampi uñtasiñ, jan ukax jan arsuña. Jaqi jan ch'amampi uñtasiñ ukhaxa, jan ch'amampi arsuñ.
 
-Jaqix ch'amanchasi ukhaxa, NIA sasa, jan ch'amampi uñtasiñ ukhamaraki sayt'añamawa. Jan ch'amampi ukhaxa, 110 jan ukax 118 uñt'añamawa, ukat jaqinakar sañamawa jaqix demencia ukan jakasiski.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Jan ukhaxa, [communication](/caregiving/communication-tips/) ukat [what to do when they say no](/caregiving/when-they-say-no/) sasa, arsuñanaka ukat yanapt'añanakax utjapxi.
 

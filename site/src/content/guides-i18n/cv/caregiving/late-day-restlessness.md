@@ -126,7 +126,7 @@ NIA хурланӑвӑн ытти сӑлтавӗсене те палӑртать
 
 Alzheimer's Association «Эсир кунта хӑрушсӑр» тата «Эсир пӑшӑрханнине каҫарни маншӑн хуйхӑ» пек сӑмахсем калама, ҫутӑ ӑшӑттарма, хӑвӑра вӑйне чакарма тата вӑй-хала чакарма сӗнет. Ҫынна кӗске ан хупӑр, ҫывӑх ан пулӑр, чарса ан тӑрӑр, унпа ан тавлашӑр.
 
-Ҫын витӗмлӗ пулса кайсан, NIA хӑрушсӑр пӗр айри вырӑнта тӑма, пурнӑҫӗ лӑпланиччен, сӗнет. Хӑтлӑх пулсан 112 номерпа шӑнкӑравлаӑр та ҫынӑн деменци пуррине калӑр.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 [Калаҫу мелӗсем](/caregiving/communication-tips/) тата [вӑл «ҫук» тесен мӗн тумалли](/caregiving/when-they-say-no/) страницӑсенче лӑплантаракан сӑмахсем пирки ытларах пур.
 

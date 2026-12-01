@@ -125,7 +125,7 @@ NIA एकरा संगे-संगे बेचैनी के अउर�
 
 अल्जाइमर एसोसिएशन अइसन बात कहे के सलाह देला जइसे "रउआ इहां एकदम सुरक्षित बानी" भा "हमार मन दुखी बा कि रउआ परेशान बानी।" साथ ही उजियार बढ़ावे, धीमा बोले आ आस-पास के हलचल कम करे के सलाह दिहल जाला। ओन्हन के घेरीं मत, दबाव मत बनाईं, पकड़ीं मत, आ कौनों बात पर बहस मत करीं।
 
-अगर इंसान उग्र भा आक्रामक हो जाव, त NIA सलाह देला कि जब ले ऊ शांत ना हो जास, तब ले सुरक्षित दूरी बना के राखीं। कौनों इमरजेंसी भा आपात स्थिति में, 112 पर फोन करीं आ समझाईं कि उनुका के डिमेंशिया बा।
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 शांत करे वाला बातन खातिर हमनी के [बातचीत के तरीका](/caregiving/communication-tips/) आ [जब ऊ ना कह देस](/caregiving/when-they-say-no/) वाला गाइड में अउरी बिस्तार से जानकारी बा।
 

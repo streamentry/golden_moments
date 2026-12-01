@@ -129,7 +129,7 @@ Frɛ wɔn dokota ntɛmntɛm sɛ wuhu:
 
 Alzheimer's Association kyerɛ sɛ obi a ɔwɔ suban a ɛyɛ ɔhaw no hwɛ ne ho yiye, titiriw de sɛ ɛba ntɛmntɛm. Family Caregiver Alliance nso kyerɛ sɛ wɔkɔ dokota nkyɛn ansa na wobɛyɛ biribi, efisɛ suban ho ɔhaw betumi afi ayaresa mu. Mma wo nnyɛ, nnyɛ nnyɛ, anaa nnsesa aduro biara, kɔsi sɛ woakasa kyerɛ dokota anaa aduro sɛnkafo.
 
-Sɛ obi wɔ asiane anaa ɛwɔ nsɛnkyerɛnne a ɛyɛ ayaresa ohia, frɛ 112. NIA kyerɛ sɛ kasa kyerɛ nea ɛfrɛ no sɛ ɔwɔ dementia.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Ɛyɛ yiye sɛ yɛnyɛ biribiara?
 

@@ -130,7 +130,7 @@ Ka na woƒe dɔnɔdzikpɔla enumake ne ède dzesii:
 
 Alzheimer's Association ɖo aɖaŋu be woawɔ lãmesẽ dodokpɔ blibo na ame sia ame si ɖea nuwɔna ƒe dzesiwo fiana, vevietɔ ne wodzena kpata. Family Caregiver Alliance hã ɖo aɖaŋu be woabia dɔnɔdzikpɔla gbã, elabena lãmesẽkuxi aɖe ate ŋu anɔ nuwɔna ƒe kuxiwo megbe. Mègadze atike aɖeke gɔme, adzudzɔe alo atrɔe evɔ mèƒo nu kple dɔnɔdzikpɔla alo atikedɔwɔla o.
 
-Ne ame aɖe le afɔku me alo ne lãmesẽkuxi kpata ƒe dzesiwo le eme la, yɔ 112. NIA ɖo aɖaŋu be woagblɔ na ame si xɔ yɔyɔa be dementia le ame la ŋu.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Ðe wònyo ne míewɔ naneke kura o hã?
 

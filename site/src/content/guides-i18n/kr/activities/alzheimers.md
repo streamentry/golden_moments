@@ -91,13 +91,13 @@ Awo gade: [sawa burwoye cidawa](/activities/early-stage/).
 
 Alzheimer's Association ye sawa dawunzə də ngəwuro kuruwu naptəro bayyinzəna, kuru saa ngəwu daajin. Manazə fasartə, hangal tutə dǝrǝs ro waljin, kuru kam də banazə ngəwu mata. Alzheimer's Foundation of America ye kəlanzəgulzəna am ngəwu də cida baditə-a dawartə-a ro banazə mata. Cidama də awo dabbartə, fǝlejinro bultənyi, kuru awo kəsuwu-a gotə.
 
-1. **Kataptə, tayiye, kuru kalkaltə.** Tawul, sutəl, cokali, kuru batǝn kalarro. Cida ngəyi, kəltəram sadəna.
-2. **Yaskiya yitə kuru naptə.** Mukko baktə, lutə, biya fado naptə. Nyi də burin yitə kuru shi ye kəltəramma ro koltə.
-3. **Foto albəm rui.** Awo ruminma bayyin kuru labar koro: "Moto adə shawa. Awonza wulsǝgǝne." Sun shi ye faidatəna sammaa amartə.
-4. **Foto biskewo balbe bisketə.** [Picture pairs](/games/picture-pairs/) tile 4 ye 6 ro kuru foto-a fǝlejin, biya [Find the same](/games/find-the-same/) kartə 2 biya 3-a.
-5. **Kalma kərmabe dazəptə.** "Tuffa kawu yaye..." Kalma burin kərməatəna də ngəwuro balbe ro isin. [Finish the saying](/games/finish-the-saying/) jarabtə, na-a dawu ngəwuso musko fal lan fǝlezəyin.
-6. **Səkkə njiyitə kuru nzundotə.** Fado səkkəwa biya bǝri səkkə, njiyitə kǝska-a.
-7. **Foto yadǝye-a lan biskewo kalkaltə dəptə.** [Photo pairs](/games/photo-pairs/) foto nyi kartənama faidatə, kuru na-a ndaramnzən kolzanyi.
+1. **Fold, sort and match.** Towels, socks, silverware, buttons by color. Real jobs, done side by side.
+2. **Sing and move to music.** Clap, sway or dance in the kitchen. Start singing yourself and let them join in.
+3. **Look through photo albums.** Describe what you see and invite stories: "What a car. Tell me about it." Go along with whatever names they use.
+4. **Play simple picture games.** [Picture pairs](/games/picture-pairs/) with four to six tiles and pictures left showing, or [Find the same](/games/find-the-same/) with two or three choices.
+5. **Finish familiar sayings.** "An apple a day keeps the..." Sayings learned long ago often come easily. Try [Finish the saying](/games/finish-the-saying/), where you can show any ending with one tap.
+6. **Water and tend plants.** Indoor pots or a raised bed, with a small watering can.
+7. **Make a matching game from family photos.** [Photo pairs](/games/photo-pairs/) uses pictures you choose on your device, and they never leave it.
 
 Awo gade: [sawa dawunzə cidawa](/activities/middle-stage/).
 

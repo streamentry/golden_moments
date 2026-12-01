@@ -129,7 +129,7 @@ Inai oi itaia neganai, haraga oi hereva:
 
 Alzheimer's Association ia gwau, badu kerere ia vara tauna ibounai, dokta ia itaia namonamo, badina gorere ia vara haraga neganai. Family Caregiver Alliance danu ia gwau, dokta dekenai gunalaia oi henanadai, badina badu kerere ena badina be tauanina kerere diba. Dokta eiava pharmacist ida oi hereva lasi, muramura oi hamatamaia lasi, oi dokona lasi, oi haidaua lasi.
 
-Taunimanima ia noho kerere ai o kerere bada ena toana ia vara, 111 oi toia. NIA ia gwau, oi toia tauna dekenai oi gwauraia, unai tauna be dementia ia noho.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Gaukara ta ita karaia lasi, ia namo, a?
 

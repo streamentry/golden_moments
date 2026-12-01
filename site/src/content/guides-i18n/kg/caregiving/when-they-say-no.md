@@ -131,7 +131,7 @@ Tubila munganga na yandi nswalu kana nge ke mona:
 
 Alzheimer's Association ke pesa ndongisila ya nsosa ya mvimba ya mavimpi sambu na konso muntu yina kele ti bikalulu ya mutindu yai, mingi-mingi kana yo ke monana na mbalakata. Family Caregiver Alliance ke ndongisa mpi kutala ntete na munganga, sambu mambu ya bikalulu lenda vanda ti kikuma ya mavimpi. Kuyantika ve, kuyambula ve to kusoba ve nkisi mosi kukonda kutubila munganga to muntu ya bankisi.
 
-Kana muntu kele na kigonsa to kele ti bidimbu ya diambu ya nswalu ya mavimpi, binga nimero ya lukanu ya nswalu ya kisika na nge (bonso 112). NIA ke pesa ndongisila ya kuzabisa muntu yina ke baka mbila nde muntu kele na maladi ya kuvila mambu.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Keti kele mbote kana beto sala kima ve?
 

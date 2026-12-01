@@ -120,12 +120,12 @@ Uñjañax jan ch'amapa. NIA yatiyañaxa, walja jaqinakax uñjañ kusisiyapxi, uk
 
 Seguridad nayraw utjaña, khitisa cocina ukan. [Home safety tips for Alzheimer's caregivers](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) ukan NIA yatiyañaxa, akanakax utjapxi:
 
-- Limpieza productonak, detergente pods uka jan ukax dulces uñtat uñjat uka, imt'asim jan ukax apaqat apagasim.
-- Cuchillonak, tijera ukat herramientanak cerradura ukan imt'asim.
-- Stove ukan safety knobs ukat automatic apagado churasim.
-- Horno, tostadora ukat plancha ukan "Stop" jan ukax "Very hot" letreronak churasim, nina jan ukat jan nina mayt'asiñapataki.
-- Calentador ukan 49°C ukar uñt'asim, ukhamat jan k'anchaskañapataki.
-- Jan chiqa fruta ukat comida uñtat imanakanak apaqasim, jan ukax jaqi jan uñjasiñapataki.
+- Lock up or remove cleaning products, including laundry detergent pods, which can look like candy.
+- Store knives, scissors and power tools in a locked area.
+- Add safety knobs and an automatic shut-off switch to the stove.
+- Put "Stop" or "Very hot" signs near the oven, toaster and iron, placed so they cannot catch fire.
+- Set the water heater to 120°F to lower the risk of scalding.
+- Remove artificial fruit and food-shaped magnets, which may look edible.
 
 Yaqha sum lurawinakax:
 

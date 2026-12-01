@@ -23,7 +23,7 @@ faq:
   - q: "我应该设法说服对方吗？"
     a: "不要。逼着一个人去做认知症已经让他觉得很难的事，是公认的引发躁动不安的诱因。接受这个“不”，换个话题，晚些时候或换一种方式再提议。"
   - q: "行为上的变化什么时候是紧急情况？"
-    a: "如果有人处于危险之中，或者有医疗急症的迹象，请拨打当地急救电话（例如 120 或 110）。对于突然的意识混乱，或者在几小时或几天内快速变化的行为，尤其是伴有发烧、感染或新药的，请立即联系对方的医生。"
+    a: "Call 911 if someone is in danger or has signs of a medical emergency. For sudden confusion or behavior that changes quickly over hours or days, especially with fever, infection or a new medicine, contact their doctor right away."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -124,7 +124,7 @@ health: false
 
 美国阿尔茨海默病协会建议，凡是有行为症状的人，都要做一次全面的体检，尤其是症状突然出现的时候。家庭照护者联盟也建议先问问医生，因为行为问题可能有医学上的原因。没有和医生或药师商量，不要开始、停止或更改任何药物。
 
-如果有人处于危险之中，或者有医疗急症的迹象，请拨打当地急救电话（例如 120 或 110；在美国是 911）。NIA 建议告诉接线员，对方有认知症。
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## 如果我们什么都不做，可以吗？
 

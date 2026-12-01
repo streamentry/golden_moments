@@ -15,8 +15,8 @@ keyPoints:
   - "ᐊᑐᕐᓗᑎᑦ ᓴᐃᓕᒪᓂᖅᑐᓂᒃ ᐃᖕᒥᒃᓴᓂᒃ ᓴᐃᓕᒪᑎᑦᑎᓂᐊᕐᓗᑎᑦ, ᐆᒻᒪᕆᒃᑐᓂᒡᓗ ᖁᕕᐊᓇᕐᓂᖅᑎᑦᑎᓂᐊᕐᓗᑎᑦ, ᐊᒻᒪ ᖃᐅᔨᒋᐊᕐᓗᑎᑦ ᐃᓄᖅ ᖃᓄᖅ ᐊᑦᑐᐃᓂᖃᕐᒪᖔᖅ."
   - "ᖃᐅᔨᓴᕐᓂᐅᔪᑦ ᐋᖅᑭᒃᓯᒪᓂᖃᖅᑎᓪᓗᒋᑦ ᐃᖕᒥᒃᓴᓂᒃ ᖃᓄᐃᓕᐅᕐᓂᕐᓂᒃ ᐊᒥᓲᙱᑦᑐᑦ; ᐅᕙᒍᑦ ᐃᖕᒥᒃᓴᐃᑦ ᐅᖃᐅᔾᔨᕗᑦ ᖁᕕᐊᓇᖅᑐᒦᑦᑎᐊᕐᓗᒋᑦ ᐊᑐᖃᑦᑕᕐᓂᖅ, ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᖅ ᐱᓇᓱᐊᕈᓯᕐᓂᒃ ᐋᖅᑭᒃᓯᒪᓂᖅ ᐱᖓᓱᓂᒃ."
 faq:
-  - q: "ᖃᓄᖅ ᐃᖕᒥᒃᓴᐃᑦ ᐱᐅᓂᖅᓴᐅᕙ ᐃᓄᒻᒧᑦ ᐱᑐᖃᕐᓗᒋᑦ ᐊᓯᔾᔨᖅᐸᓪᓕᐊᓂᖃᕐᑐᒧᑦ?"
-    a: "ᐃᖕᒥᒃᓴᐃᑦ ᐃᓄᖅ ᐅᖃᐅᓯᖃᕐᓂᖃᑦᑎᐊᖅᑕᖏᑦ ᐊᒻᒪ ᓂᕈᐊᕐᓂᖃᑦᑎᐊᖅᑕᖏᑦ ᐊᑯᓂᐅᔪᒥᒃ, ᐊᒥᓲᓂᖅᓴᐅᑎᒍᑦ ᐃᓐᓇᐅᓂᕐᒥ ᐊᕐᕌᒍᒋᔭᖏᓐᓂ 20-ᓂᒃ ᐊᒻᒪ 30-ᓂᒃ, ᐊᒻᒪᓗ ᐃᖕᒥᒃᓴᐃᑦ ᐅᒃᐱᕐᓂᖃᕐᓂᕐᒥᓂᑦ, ᐱᖅᑯᓯᕐᒥᓂᑦ ᐊᒻᒪ ᐃᓚᒌᒍᓯᕐᒥ ᖁᕕᐊᓱᒍᑎᖃᕐᓂᕐᒥᓂᑦ. ᐱᔪᓐᓇᕐᐸᑦ, ᐃᓄᖅ ᓇᖕᒥᓂᖓ ᓂᕈᐊᕐᓗᒍ. ᑭᓇᒥ ᐊᒻᒪ ᑎᒥᖓ ᖃᐅᔨᒋᐊᕐᓗᒍ ᖃᓄᖅ ᖁᕕᐊᓇᕐᓂᖃᕐᒪᖔᖅ, ᐊᒻᒪ ᐃᖕᒥᒃᓴᖅ ᐊᓕᐊᓇᐃᒍᓯᒪᒃᐸᑦ ᓄᖅᑲᕐᓗᒍ."
+  - q: "What kind of music is best for someone with dementia?"
+    a: "Music the person has known and loved for a long time, often from their teens and twenties, along with music from their faith, culture and family celebrations. If possible, let them choose. Watch their face and body to learn what they enjoy, and drop anything that seems to upset them."
   - q: "ᓯᐅᑎᒥᒃ ᓈᓚᒃᑐᒥᒃ ᐊᑐᕐᓂᐊᖅᐳᖓ?"
     a: "ᐃᓚᖏᑦ ᐃᓄᐃᑦ ᓯᐅᑎᒥᒃ ᓈᓚᒃᑐᒥᒃ ᖁᕕᐊᓇᕐᓂᖃᕐᐳᑦ ᓂᐸᖅᑎᑎᑦᑎᓂᖏᑦ ᓄᓇᖃᑎᒌᙱᑦᑎᐊᕐᒪᑕ, ᐊᓯᖏᑦ ᑕᒪᓐᓇ ᐱᔭᕆᐊᖃᙱᑦᑐᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᑐᑭᓯᐅᒪᔪᒃᓴᐅᙱᑦᑐᒥᒃ ᐃᓱᒪᒋᔭᐅᔪᓐᓇᖅᑐᖅ. ᓂᐸᖅᑎᑎᑦᑎᔪᒥᒃ ᐆᑦᑐᕋᐅᑎᒥᒃ ᐊᑐᕐᓗᑎᑦ ᓯᕗᓪᓕᕐᒥᒃ ᑲᑐᔾᔨᓗᑎᑦ ᓈᓚᖃᑦᑕᕐᓂᐊᕐᓗᑎᑦ. ᓯᐅᑎᒥᒃ ᓈᓚᒃᑐᒥᒃ ᐊᑐᕐᓂᐊᕐᐸᑦ, ᓂᐸᖅᑎᑎᑦᑎᓗᑎᑦ ᓴᐃᓕᒪᓂᖃᑦᑎᐊᕐᓗᒍ ᐊᒻᒪ ᖃᓂᒋᔭᖓᓂ ᐃᑎᑦᑎᓗᑎᑦ."
   - q: "ᐃᖕᒥᒃᓴᐃᑦ ᐃᑲᔫᔪᓐᓇᖅᐲᑦ ᓄᓇᙳᐊᖅᑐᓂᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐊᓕᐊᓇᐃᒍᓯᒪᓂᕐᒥᒃ?"
@@ -53,11 +53,11 @@ health: false
 
 ### ᐱᒋᐊᕐᓗᑎᑦ ᐃᓅᓯᖓᓂᑦ
 
-- **ᐃᓐᓇᐅᓂᕐᒥ ᐊᕐᕌᒍᒋᔭᖏᑦ ᐊᒻᒪ 20-ᒋᔭᖏᑦ.** ᐃᖕᒥᒃᓴᐃᑦ ᓈᓚᒃᑎᑕᐅᓯᒪᔪᑦ ᓇᓗᓇᐃᖅᑕᐅᓯᒪᓗᑎᒃ, ᒧᒥᕐᕕᓂ, ᐊᒻᒪ ᑕᕐᕆᔭᓕᐅᕐᓂᕐᓂ ᒪᒃᑯᒃᑐᓂ ᐃᓐᓇᐅᓂᕐᒥ.
-- **ᐱᒻᒪᕆᐅᔪᑦ ᐱᕕᒃᓴᐃᑦ.** ᑲᑎᑎᓂᕐᒥ ᐃᖕᒥᒃᓴᖅ, ᓯᕗᓪᓕᖅ ᒧᒥᕐᓂᖅ, ᐅᕝᕙᓘᓐᓃᑦ ᐃᓚᒌᒍᓯᕐᒥ ᐊᖅᑯᑎᒧᑦ ᐃᖕᒥᒃᓴᖅ ᓂᕈᐊᕐᓂᖃᑦᑎᐊᖅᑕᖓ.
-- **ᐅᒃᐱᕐᓂᖅ ᐊᒻᒪ ᐱᖅᑯᓯᖅ.** ᐅᒃᐱᕐᓂᕐᒧᑦ ᐃᖕᒥᒃᓴᐃᑦ, ᐅᒃᐱᕐᓂᖃᕐᓂᕐᒧᑦ ᐃᖕᒥᒃᓴᐃᑦ, ᐅᕝᕙᓘᓐᓃᑦ ᐃᖕᒥᒃᓴᐃᑦ ᓯᕗᓪᓕᖅ ᐅᖃᐅᓯᖓᓂ.
-- **ᐱᓕᕆᓂᖅ ᐊᒻᒪ ᐱᔨᑦᑎᕋᕐᓂᖅ.** ᐱᓯᒪᔪᑦ ᐃᖕᒥᒃᓴᖏᑦ, ᐱᓕᕆᓂᕐᒧᑦ ᐃᖕᒥᒃᓴᐃᑦ, ᐅᕝᕙᓘᓐᓃᑦ ᐃᖕᒥᒃᓴᐃᑦ ᐊᑐᖅᑕᐅᓯᒪᔪᑦ ᐅᓇᑕᖅᑐᓄᑦ ᐱᔨᑦᑎᕋᕐᓂᕐᒧᑦ.
-- **ᐃᓚᒌᒍᓯᑦ ᐃᖅᑲᐅᒪᔭᖏᑦ.** ᐊᐱᕆᓗᑎᑦ ᓇᖕᒥᓂᖃᖅᑎᖏᓐᓂᒃ, ᖁᑦᑎᖕᓂᖃᖅᑎᖏᓐᓂᒃ ᐊᒻᒪ ᐱᕈᖅᑐᓂᒃ ᐃᖕᒥᒃᓴᓂᒃ ᓂᐸᖅᑎᑦᑎᓯᒪᓂᖃᑦᑎᐊᖅᑕᖏᓐᓂᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐃᖕᒥᕐᓂᖃᑦᑎᐊᖅᑕᖏᓐᓂᒃ.
+- **Their teens and twenties.** Think about what was on the radio, at dances and in the movies when they were young.
+- **Big moments.** The music at their wedding, a first dance, a favorite family road-trip album.
+- **Faith and culture.** Hymns, gospel, sacred music, or songs in their first language.
+- **Work and service.** Marching bands, work songs, or music tied to a time in the military.
+- **What family remembers.** Ask siblings, children and old friends what they always played or sang.
 
 ### ᐃᓱᒪᒋᐊᕐᓗᑎᑦ ᖃᓄᐃᑦᑑᓂᖏᓐᓂᒃ, ᐃᖕᒥᒃᓴᐃᑦ ᑭᓯᐊᓂ ᐱᓇᓱᒐᖅ
 
@@ -105,11 +105,11 @@ Alzheimer's Association ᐅᖃᐅᔾᔨᕗᖅ ᐃᖕᒥᒃᓴᓂᒃ ᐊᑐᕐᓗ
 
 ## ᐃᑲᔫᑎᑦ ᐱᐅᔪᒥᒃ ᐊᑐᖅᑕᐅᓂᐊᕐᓗᓂ
 
-- **ᐊᓯᖏᑦ ᓂᐸᖅᑎᑎᑦᑎᓂᐅᔪᑦ ᖃᒪᓗᑎᑦ.** Alzheimer's Association ᐅᖃᐅᔾᔨᕗᖅ ᐃᒡᓗᕈᓯᕐᒧᑦ ᒪᑐᐃᖅᓯᕐᕕᓂᒃ ᐊᒻᒪ ᐅᒃᑯᐃᖓᔪᓂᒃ ᒪᑐᐃᖅᑕᐅᓗᑎᑦ ᐊᒻᒪ ᑕᓚᕖᓴᖅ ᖃᒪᓗᒍ ᐃᖕᒥᒃᓴᐃᑦ ᑭᓯᐊᓂ ᓂᐸᖅᑎᑎᑦᑎᓗᑎᑦ.
-- **ᓂᐸᖅᑎᑎᑦᑎᓂᖅ ᓴᐃᓕᒪᑎᑦᑎᓗᒍ.** ᐃᖕᒥᒃᓴᐃᑦ ᓴᐃᓕᒪᓂᖃᑦᑎᐊᕆᐊᖃᖅᑐᑦ, ᓂᐸᖅᑎᑎᑦᑎᓂᖅ ᐊᖏᔪᖅᑳᙱᑦᑐᖅ. ᐃᓄᖅ ᑐᓵᑦᑎᐊᕈᓐᓇᕐᓂᕐᒧᑦ ᐃᑲᔫᑎᓂᒃ ᐊᑐᕐᐸᑦ, ᐃᓕᓯᒪᓂᖏᑦ ᐊᒻᒪ ᐱᓕᕆᓂᖃᕐᓂᖏᑦ ᖃᐅᔨᒋᐊᕐᓗᒍ; ᑕᑯᓗᒍ [hearing](/brain-health/hearing/).
-- **ᐊᓕᐊᓇᐃᒍᓯᒪᔪᓂᒃ ᐃᖅᑲᐅᒪᔭᐅᔪᓂᒃ ᖃᐅᔨᒋᐊᕐᓗᑎᑦ.** ᐃᓚᖏᑦ ᐃᖕᒥᒃᓴᐃᑦ ᐃᖅᑲᐅᒪᔭᐅᔪᓐᓇᖅᑐᑦ ᐊᓕᐊᓇᐃᒍᓯᒪᓂᕐᒥᒃ, ᐅᓇᑕᖅᑐᓂᕐᒥᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐊᓯᐅᔨᓂᕐᒥᒃ. ᐃᖕᒥᒃᓴᖅ ᐃᓄᒻᒧᑦ ᐊᓕᐊᓇᐃᒍᓯᒪᒃᐸᑦ, ᓴᐃᓕᒪᑎᑦᑎᓗᒍ ᐊᒻᒪ ᐊᓯᐊᒍᑦ ᐃᖕᒥᒃᓴᖅ.
-- **ᐃᓄᖅ ᓯᕗᓕᖅᑎᖁᔨᓗᒍ.** ᐱᔪᓐᓇᕐᐸᑦ, ᐃᓄᖅ ᓇᖕᒥᓂᖓ ᐃᖕᒥᒃᓴᓂᒃ ᓂᕈᐊᕐᓗᒍ, ᐊᒻᒪ «ᐋᒃᑲ» ᐅᖃᐅᓯᖓ ᐊᑐᓕᕐᓗᒍ.
-- **ᓄᖅᑲᕐᓗᑎᑦ ᖃᓄᖅ ᐱᔭᕇᖅᓯᒪᓗᑎᑦ.** 5 ᒥᓂᑦᓰᑦ ᐃᖕᒥᒃᓴᓂᒃ ᐱᐅᔪᖅ ᖃᓄᐃᓕᐅᕐᓂᐅᔪᖅ. ᓄᖅᑲᕐᓗᑎᑦ ᐊᒻᒪ ᓴᐃᓕᒪᑎᑦᑎᓗᑎᑦ ᐃᖅᑲᓇᐃᔭᕐᓂᖅ ᐊᔾᔨᒌᙱᑦᑐᖅ.
+- **Turn off other noise.** The Alzheimer's Association suggests shutting windows and doors and turning off the TV so music is the only sound.
+- **Keep the volume gentle.** Music should be comfortable, not loud. If the person uses hearing aids, make sure they are in and working; see [hearing](/brain-health/hearing/).
+- **Watch for sad associations.** Some songs bring up grief, war or loss. If a song upsets them, comfort them and change it.
+- **Let them lead.** If possible, let the person choose the music, and accept a no.
+- **Stop anytime.** Five minutes of music is a fine activity. So is turning it off and sitting quietly.
 
 ## ᖃᐅᔨᓴᕐᓂᐅᔪᑦ ᖃᓄᖅ ᐅᖃᐅᔾᔨᕙ ᐃᖕᒥᒃᓴᓂᒃ ᐊᒻᒪ ᐱᑐᖃᕐᓗᒋᑦ ᐊᓯᔾᔨᖅᐸᓪᓕᐊᓂᕐᒥᒃ?
 

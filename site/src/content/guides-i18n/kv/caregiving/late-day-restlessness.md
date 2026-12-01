@@ -125,7 +125,7 @@ NIA содтӧ мукӧд помкаяс: дой, шогсьӧм, стресс, 
 
 Alzheimer’s Association советуйтӧ шуны шуам: «Тані ті дорын лӧнь» да «Ме гӧгӧрвоя, мый тіӧн шогсьӧны», сідзжӧ содтыны югӧр, вӧчны ставсӧ ньӧжйӧджык да чинтыны шум. Эн пондӧй мортӧс сибӧдны, зэв матын лоны либӧ венны сыкиӧд.
 
-Морт кӧ лоӧ лӧгасьӧм, NIA советуйтӧ овны лӧнь ылынын, дзикӧдз сійӧ лӧньмӧ. Экстреннӧй случайын шуӧй 112ӧ да висьтавӧй, мый мортын эм деменция.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Миян [сёрнитан ногъяс](/caregiving/communication-tips/) да [мый вӧчны, кор сійӧ шуӧ «оз»](/caregiving/when-they-say-no/) лист бокъясын эм унджык лӧнь кывъяс йылысь.
 

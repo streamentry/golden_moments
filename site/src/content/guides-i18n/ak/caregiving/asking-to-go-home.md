@@ -4,8 +4,8 @@ seoTitle: "Dementia Bisa Sɛ Ɔrekɔ Fie: Nea Wobɛka"
 description: "Adɛn nti na obi a ne dementia wɔ no bisa sɛ ɔrekɔ fie bere a ɔwɔ fie, nea wobɛka, ahohoyɛ a wobɛsɔ hwɛ, ne sɛnea wobɛbɔ ho ban sɛ ɔbɛguan."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Sɛ obi a dementia wɔ no bisa sɛ ɔrekɔ fie daa a, "fie" no gyina adwene a ɛma
   ɔte ase sɛ ɔwɔ baabi a ɛyɛ ne ho dwo, anaa baabi a ɔfiri atwam, na ɛnyɛ
@@ -28,9 +28,9 @@ faq:
   - q: "Ɛyɛ yie sɛ mɛka sɛ yɛbɛkɔ fie akyiri?"
     a: "Abusuafo ne dementia nhyehyɛe no nni hɔ pɛpɛɛpɛ. Pii fi nokorɛ a ɛma obi ate ase ne nsakraeɛ, na wodi nokware-nkaka sɛ nea ɛbɛyɛ den ma ɔmmɔ akyi a. Nea wopɛ no, yɛ adwene a ɛyɛ adɔe na wɔdi mu pɛpɛɛpɛ, na ɛnyɛ sɛ wobɛsɛe obi adwene wɔ ne nokware ho."
   - q: "Sɛ wɔbɛfa fie no kɔ akwan so a?"
-    a: "Yɛ komm na nantew no akyi, na mma wo nsa so. Nantew kakra betumi ama ɔdwodwo no ase. Siesie ahobammɔ anidaso kan, te sɛ ahoɔfɛ, ɔpon nkɔmhyɛ ne ne foto a ɛda so yi. Sɛ wɔwoo no a, fi ase hwehwɛ no ntɛm, na frɛ 112 sɛ worennya no wɔ simma 15 mu, na ka sɛ obi no wɔ dementia."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Ɛberɛ bɛn na mɛfrɛ dokota?"
-    a: "Frɛ ne dokota ntɛm sɛ bisa anaasɛ ayaresa no fi ntɛm, anaasɛ ɛyɛ den ankasa wɔ nnɔnhwerew anaasɛ nnafua mu, titiriw sɛ ɔwɔ ahoɔhyew, aduru foforo, anaasɛ nsɛnkyerɛnne a ɛyɛ akwakwaa-nsa-kɔ-nsuo-mu ayaresa. Ayaresa a ɛba ntɛm betumi ayɛ delirium, a ɛhia ayaresa ntɛm. Frɛ 112 sɛ obi wɔ amanehunu."
+    a: "Call their doctor promptly if the asking or confusion starts suddenly or gets much worse over hours or days, especially with fever, a new medicine or signs of a urinary tract infection. Sudden confusion can be delirium, which needs urgent care. Call 911 if anyone is in danger."
 sources:
   - title: "'I want to go home' - What to say to someone with dementia in care"
     publisher: "Alzheimer's Society"
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -144,7 +147,7 @@ Sɛ wɔpɛ sɛ wɔkɔ fie a, ɛbɛyɛ sɛ wɔkɔ akwantu. [Alzheimer's Associati
 - Foto a ɛda ne ho a ɛyɛ pɛ, ne baabi a ɔbɛkɔ, sɛ fie a ɔtenaa mu anaasɛ adwumadan.
 - Ka wo nkɔmhyɛ no kyerɛ wo nkurɔfo a wɔde wo ho nkɔ, na ma wɔn wo foon nɔma.
 
-**Sɛ wɔwoo no a:** fi ase hwehwɛ no ntɛm; Alzheimer's Association kyerɛ sɛ nnipa pii hunu wɔn wɔ kilomita 2.4 mu. Sɛ worennya no wɔ simma 15 mu a, frɛ 112 na ka sɛ obi no wɔ dementia. Sɛ obi wɔ amanehunu a, frɛ 112 ntɛm.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Ɛberɛ bɛn na mɛfrɛ dokota?
 

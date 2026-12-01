@@ -81,12 +81,12 @@ Adǝye lamar nǝm, badiyaram gǝnyi. CDC manazǝna: adǝga sadǝnǝm raknyima, d
 
 ## Futu lǝp-lǝp am ngawu-a tǝlamzayin
 
-- **Sawa kǝltǝ le.** Letǝ kullum sawa, kǝskǝma yaye jamma letǝbe lan, manano-a amarnyi-a sǝdǝna.
-- **Tǝlam kursi lan.** Mukkon gotǝ, shi tǝlamzǝ, na fal lan letǝ, kuru kursi yoga duno sǝdin amma cidǝ hangalnzǝ ngǝrɔ.
-- **Yawu dǝgan bǝla di.** Yawu saa gananzǝ-a saa 20-nzǝbe loktuye kǝskǝ, kuru tǝlamzǝ, bǝlazǝ yaye lezǝ. Shawari gade [futu cidawa yawu-a](/activities/music/) lan mbeji.
-- **Duno kǝre fatobe lan.** Boto nji be yaye kǝŋgǝ suwu be gotǝ, loktu cidawa nǝm ngǝla ruiyin ma.
-- **Kǝska cidawa yaye cidawa fato lan.** Kǝska nji kǝnzǝ, kǝska kǝshtǝ, fǝrǝ kǝshtǝ-a kazǝmu faltǝ-a tǝlamro nganzǝyin. [Cidawa deyan-a kǝska cidawa](/activities/outdoor-and-gardening/) kuru [cidawa fato](/activities/household-tasks/) rui.
-- **Tǝlam nji bǝn.** NIA manazǝna nji bǝn tǝlambe daras (aerobics) am tǝlam cidi-a dunonzaro kǝskǝna-a nankaro shawari.
+- **Walk with company.** A daily walk with a friend, neighbor or walking group adds conversation and safety.
+- **Chair exercises.** Seated arm raises, ankle circles, marching in place and chair yoga build strength without balance risk.
+- **Dance in the kitchen.** Put on music from the person's teens and twenties and sway, tap or step. Our [music activities guide](/activities/music/) has ideas.
+- **Strength with household items.** Lift filled water bottles or soup cans while watching a favorite show.
+- **Garden or do chores.** Watering plants, raking, sweeping and folding laundry all count. See [outdoor and gardening activities](/activities/outdoor-and-gardening/) and [household tasks](/activities/household-tasks/).
+- **Water exercise.** The NIA lists water aerobics classes as one option for people who find land exercise hard on their joints.
 
 ## Futu kam dementia-a kǝskǝna-a tǝlamzǝyin
 

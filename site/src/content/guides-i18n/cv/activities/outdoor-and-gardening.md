@@ -4,8 +4,8 @@ seoTitle: "Деменципе пахчара тата урамра ĕçлеме�
 description: "Деменципе пурăнакансем валли пахчара тата урамра ĕçлеме предложенисем: çÿллĕ клумбăсем, горшкăри сад тата ăшă, хĕвел, çухаласран хăтăлмалли мелсем."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Пахчара ĕçлесси тата урамра вăхăт ирттерни деменципе пурăнакан çыншăн
   лăпкă, паллă ĕç пулма пултарать. Шыв туярассине, курăк горшкăсемпе
@@ -26,7 +26,7 @@ faq:
   - q: "Деменципе пурăнакан çынна ăшăран мĕнле хÿтĕлемелле?"
     a: "Урамра вăхăта ирхине е каçхине, кун сивĕтĕрех чухне планлăр, вăхăтне кĕскерех тытăр, шыв час-часах парăр. Сӳлĕк, сарăлăк пери, çăмăл тум тирĕ тата хĕвелтен хÿтĕлекен майлăх суйласа илĕр. Ватă çынсен ăшăпа çыхăннă чирлеме йышăну хăрушлăхĕ ытларах, çавăнпа пĕр-пĕр намăсланни, пуç çаврăнни е кăмăл çимĕçленни курăнсан, хăвăрт таврăнса кĕрĕр те сивĕнĕр."
   - q: "Çын çухалма тăрăшакан пулсан, эпир мĕнле урама тухма пултаратпăр?"
-    a: "Пĕтĕм вăхăтра та çын патĕнче пулăр, йăпăлли алăкпа чарăнса хунă картана е пахчана усă курăр, çын çине паллăлăхлă браслет хума е паллăлăхне ун патĕнче тытма тивĕслĕхне тĕрĕслĕр. Юлашки сăнӳкерчĕкне аякра тытăр. Çын тупăнмасан, Alzheimer’s Association 15 минут хушшинчи тупăнмасан 112 шăлта ытла пырса пĕлтерме сĕнет."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Пирĕн пахча çук пулсан мĕн тумалла?"
     a: "Крыльцари темиçе горшĕк, чуллăк хĕрринчи йăр е кухня сĕтелĕ çинчи подносри курăк те çителĕклĕ. Çавăн пекех парк, халăх пахчи е пĕрлехи пахча çине кайма пулать. Урамра лараса кайăксен чĕвине итлесси те урамри ĕç шутланать."
 sources:
@@ -45,6 +45,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -114,13 +117,13 @@ health: false
 - **Хĕвелтен хÿтĕлекен майлăхпа усă курăр.** NIA сарăлăк спектрлă SPF 15 е ытларах майлăх усă курма тата кунсерен тепре çырма сĕнет.
 - **Сӳлĕк вырăн суйлăр.** Горшкăксем лартакан сĕтеле йывăç айĕнче е зонтик айĕнче лартăр.
 - **Вăхăта кĕскерех тытăр.** Ăшă кунсенче урамра кĕске вăхăт ларса тухни те çителĕклĕ пулма пултарать.
-- **Асăрхаттару паллисене сăнăр.** NIA ăшăпа çыхăннă чирлевĕн паллисем пек пуç ыратнине, пĕр-пĕр намăсланнине, пуç çаврăннине е кăмăл çимĕçленнине асăнать. Деменципе пурăнакан çын хăйне ырă мар туйнине каламасăр пуларать, çавăнпа унăн питне тата хăйне тытнине сăнăр. Хăвăрт таврăнса кĕрĕр, шывпа тата сивĕ салфеткăпа сивĕнĕр, ырăланни хăвăрт туйăнмасан врач пулăшăвне ыйтăр. Ăшăра ыратни (хытă ыратни) — çав тăлăхни, пĕр-пĕр намăсланни е типĕ, хĕрлĕ тире пек паллисем пур чухне — хăвăрт пырса пулăшмалли тĕслĕх: 112 шăлта шăнкăравлăр.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Сивĕ çанталăк та пĕлтерĕшлĕ. Хĕлле урамра вăхăта кĕскерех тытăр, алăсене тата урасене ăшă та типĕ тытма тивĕслĕхне тĕрĕслĕр.
 
 ## Урама тухнă чухне çухалассинчен мĕнле хÿтĕлемелле?
 
-Урамра чухне çын патĕнче яланах пулăр. Alzheimer’s Association каланă тăрăх, [деменципе пурăнакан 10 çынран 6-шĕ](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) пĕрре те пулин çухалма пуçтарать, нумайăшĕ темиçе хутчен. Ку кирек мĕнле тапхăрта та пулма пултарать.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA [çухаласси тата çухалса кайни](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) пирки канашĕсенче çакăсем пур:
 
@@ -132,7 +135,7 @@ NIA [çухаласси тата çухалса кайни](https://www.nia.nih.
 
 Alzheimer’s Association çавăн пекех пÿлĕмре те, урамра та хăрушсăр çÿреме май паракан вырăнсем хатĕрлеме тата çын чи лăпкăланакан вăхăт валли ĕçсем планлама сĕнет. Каçхине лăпкăланни пулсан, хăрушсăр, чарăнса хунă пахчара кĕскен утăм лайăх килĕшме пултарать. Пирĕн [каçхи лăпкăлану](/caregiving/late-day-restlessness/) пирки страницăна пăхăр.
 
-Çын çухалса кайсан, Alzheimer’s Association аякра вырăна хăвăрт шырама тата 15 минут хушшинчи тупăнмасан 112 шăлта пырса пĕлтерме сĕнет. Полиципе калаçнă чухне çынăн деменци пуррине калăр.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Хал-ăшсем улшăннă май пахчара ĕçе мĕнле улăштармалла?
 

@@ -73,12 +73,24 @@ health: true
 
 Cochrane བསྐྱར་ཞིབ་ཚུ་ ཡོད་པའི་བརྟག་དཔྱད་ལེགས་ཤོམ་ཚུ་མཉམ་བསྡོམས་འབད་མི་ཨིན། དེ་ཚུ་གིས་ ཉུང་མཐའ་ལུ་བདུན་ཕྲག་ 12 ཡུན་རིང་ལུ་འབད་ཡོད་པའི་གློག་རིག་སྦྱོང་བརྡར་ལུ་བལྟ་ཞིབ་འབད་ཡོད།
 
-- **ལོ་ 65 ལས་ལྷག་པའི་ནད་མེད་མི་རྒན་:** མི་ 1,183 ལུ་འབད་ཡོད་པའི་བརྟག་དཔྱད་ 8 ཡོད། སྒྲུབ་བྱེད་ཀྱི་སྤུས་ཚད་དམའ་བ་ ཡང་ན་ ཧ་ཅང་དམའ་བ་ཅིག་ཨིན་ཡོད། སྦྱོང་བརྡར་གྱི་ཤུལ་ལས་དེ་འཕྲལ་ལུ་ ཕན་ཐོབས་ཆུང་ཀུ་ཅིག་ཡོད་སྲིད། དེ་འབདཝ་ད་ འདི་རྒྱུན་འཁྱོངས་འབདཝ་ཨིན་པའི་སྒྲུབ་བྱེད་གསལ་ཏོག་ཏོ་མིན་འདུག། ([Cochrane བསྐྱར་ཞིབ་ ནད་མེད་མི་རྒན་](https://pubmed.ncbi.nlm.nih.gov/32104914/))
-- **དྲན་ཤེས་ཉམས་ཆག་ཆུང་ཀུ་ཡོད་པའི་མི་:** མི་ 660 ལུ་འབད་ཡོད་པའི་བརྟག་དཔྱད་ 8 ཡོད། བརྟག་དཔྱད་ག་ཅི་ར་གིས་ཡང་ མི་ཚུ་ཤུལ་ལས་ དྲན་ཤེས་ཉམས་པ་ལུ་འགྱོ་ཡོད་མེད་སྙན་ཞུ་མ་འབད། སྒྲུབ་བྱེད་འདི་ མཇུག་འབྲས་འབད་ནི་ལུ་ཞན་དྲགས་ཡོད། ([Cochrane བསྐྱར་ཞིབ་ དྲན་ཤེས་ཉམས་ཆག་ཆུང་ཀུ་](https://pubmed.ncbi.nlm.nih.gov/30864747/))
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE ཞིབ་འཇུག་གིས་ག་ཅི་སྟོན་ཡོད་ག?
 
-ACTIVE འདི་ ཨ་རིའི་ནང་ལུ་ 1998 ལུ་འགོ་བཙུགས་ཡོད་པའི་ཞིབ་འཇུག་སྦོམ་ཅིག་ཨིན། འདི་ནང་ ལོ་ 65 ལས་ལྷག་པའི་ རང་དབང་སྦེ་འཚོ་བཞིན་པ་ དེ་ལས་ དྲན་ཤེས་དང་བསམ་གཞིག་གི་དཀའ་ངལ་ཆེ་བ་མེད་པའི་མི་ 2,802 བཅའ་མར་གཏོགས་ཡོད། མི་ཚུ་ལུ་ སྡེ་ཚན་ཆུང་ཀུའི་སྦྱོང་བརྡར་རིགས་ 3 (མཐོང་སྣང་ལས་སྦྱོར་གྱི་མགྱོགས་ཚད་ དྲན་ཤེས་ ཡང་ན་ རིག་པ་) ནང་གཅིག་ ཡང་ན་ འབྲེལ་བ་མེད་པའི་སྡེ་ཚན་ནང་རང་བཞིན་གྱིས་བགོ་བཀྲམ་འབད་ཡོད། སྦྱོང་བརྡར་འདི་ བདུན་ཕྲག་ 5 ལས་ 6 གྱི་ནང་འཁོད་ལུ་ ཐེངས་ 10 ཚུན་འབད་ཡོད། སྦྱོང་བརྡར་མང་ཤོས་ཅིག་མཇུག་བསྡུ་མི་ལ་ལུ་ཅིག་ལུ་ ལོ་གཅིག་དང་ལོ་གསུམ་ཙམ་གྱི་ཤུལ་ལས་ **ལྷན་ཁག་སྦྱོང་བརྡར་** གནང་ནིའི་གདམ་ཁ་ཡང་རང་བཞིན་གྱིས་བྱིན་ཡོད།
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 མགྱོགས་ཚད་སྦྱོང་བརྡར་འདི་ མཐོང་སྣང་གི་བརྡ་དོན་མགྱོགས་དྲགས་སྦེ་མཐོང་ནི་དང་ ལས་སྦྱོར་འབད་ནི་ལུ་ཨིན། མི་ཚུ་ཡར་དྲག་འགྱོ་བའི་སྐབས་ལུ་ དཀའ་ཚད་ཀྱང་བསྒྱུར་བཅོས་འབད་དེ་འགྱོཝ་ཨིན།
 
@@ -100,7 +112,13 @@ ACTIVE འདི་ ཨ་རིའི་ནང་ལུ་ 1998 ལུ་འག
 
 ## Lumosity གི་སྐོར་ལུ་ FTC གིས་ག་ཅི་སླབ་ཡོད་ག?
 
-2016 ཟླ་ 1 པའི་ནང་ Lumosity བཟོ་མི་ Lumos Labs གིས་ མགོ་སྐོར་བའི་ཁྱབ་བསྒྲགས་ཀྱི་ཉེས་འཛུགས་བསལ་ནིའི་དོན་ལུ་ དངུལ་ཀྲམ་ 2 སྟོང་ས་ (ཨ་རིའི་ཌོ་ལར་) སྤྲོད་ནི་ལུ་མོས་མཐུན་འབད་ཡོད། Federal Trade Commission གིས་ ཚོགས་པ་དེ་གིས་ ཚད་ལྡན་གྱི་ཚན་རིག་སྒྲུབ་བྱེད་མེད་པར་ ཁོང་གི་རྩེདམོ་ཚུ་གིས་ ལཱ་ཁར་དང་སློབ་གྲྭའི་ལས་དོན་ཡར་དྲག་འབད་ཚུག་ དེ་ལས་ ལོ་རྒས་དང་འབྲེལ་བའི་ཉམས་ཆག་ དྲན་ཤེས་ཉམས་ཆག་ཆུང་ཀུ་ དྲན་ཤེས་ཉམས་པ་ དང་ Alzheimer's ཕྱིར་འགྱངས་འབད་ཚུག་ཟེར་བའི་ཁས་ལེན་འབད་ཡོདཔ་སྦེ་སླབ་ཡོད། བཀའ་རྒྱ་དེ་གིས་ ཚོགས་པ་དེ་གིས་ ཤུལ་མམ་འདི་བཟུམ་གྱི་ཁས་ལེན་མ་འབད་པའི་ཧེ་མ་ འོས་ཤིང་འབབ་པའི་ཡིད་ཆེས་འབད་ཚུག་པའི་ཚན་རིག་སྒྲུབ་བྱེད་ཡོད་དགོཔ་སྦེ་བཀོད་ཡོད། ([FTC གི་གསར་འགྱུར་གསལ་བསྒྲགས་](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program))
+In January 2016, Lumos Labs, the maker of Lumosity, agreed to pay $2 million to
+settle Federal Trade Commission charges of deceptive advertising. The FTC said
+the company claimed, without adequate science, that its games could improve
+performance at work and school and could delay age-related decline, mild
+cognitive impairment, dementia and Alzheimer's. The order requires the company
+to have competent and reliable scientific evidence before making such claims in
+the future ([FTC press release](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)).
 
 བཟའ་ཚང་ཚུ་གི་དོན་ལུ་སློབ་སྟོན་འདི་ཨིན། དྲན་ཤེས་སྲུང་སྐྱོབ་འབད་ཚུག་ ཡང་ན་ དྲན་ཤེས་ཉམས་པ་སྔོན་འགོག་འབད་ཚུག་ཟེར་བའི་ རྩེདམོ་ མཉེན་ཆས་ ཡང་ན་ ལས་རིམ་ག་ཅི་ར་ལུ་ཡང་ ཡིད་ཆེས་གཏང་ནི་ལུ་གཟབ་གཟབ་འབད་དགོ།
 
@@ -114,7 +132,10 @@ ACTIVE འདི་ ཨ་རིའི་ནང་ལུ་ 1998 ལུ་འག
 - **གཏམ་བཤད་དང་མི་མང་དང་མཉམ་འབྲེལ་ནང་ སྨན་བཅོས་ཀྱི་ཐོག་ལས་གལ་ཆེ་བའི་ཡར་དྲག་** (སྤུས་ཚད་མཐོ་བའི་སྒྲུབ་བྱེད་ དེ་འབདརུང་ཞིབ་འཇུག་གྲངས་ཉུང་སུ་ལས་)།
 - འཚོ་བའི་སྤུས་ཚད་ སེམས་ཁམས་ དང་སྤྱོད་པ་ཚུ་ལུ་ **ཕན་ཐོབས་ཆུང་ཀུ་** ཡོད།
 
-ཕན་ཐོབས་མང་ཤོས་ཅིག་ བདུན་ཕྲག་ 10 ཙམ་གྱི་ལས་རིམ་མཇུག་བསྡུ་བའི་ཤུལ་ལས་དེ་འཕྲལ་ལུ་ཚད་འཇལ་འབད་ཡོདཔ་ཨིན། འདི་ཚུ་རྒྱུན་འཁྱོངས་འབད་ཡོད་མེད་བལྟ་ཞིབ་འབད་མི་ཞིབ་འཇུག་ཉུང་ཤོས་ཅིག་ཨིན། ཀླད་པའི་ལཱ་འགུལ་འདི་ བཟོ་བཀོད་ཡོད་པའི་སྡེ་ཚན་ལས་རིམ་ཅིག་ཨིནམ་ལས་ མི་གཅིག་གིས་ཊེབ་ལེཊི་ནང་རང་གིས་རྩེདམོ་རྩེ་བའི་སྐབས་ལུ་ གྲུབ་འབྲས་འདི་ཚུ་རང་བཞིན་གྱིས་འཇུག་མི་ཚུགས།
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 2024 གི་ Lancet ལས་འཛིན་ཚོགས་སྡེ་ཡང་ དྲན་ཤེས་ཉམས་པ་དང་ལྷན་དུ་འཚོ་བཞིན་པའི་མི་ཚུ་གི་དོན་ལུ་ དགའ་སྤྲོ་དང་དམིགས་ཡུལ་རྒྱུན་འཁྱོངས་འབད་ནི་ལུ་ ལཱ་འགུལ་གྱི་ལས་རིམ་ཚུ་གལ་ཆེ་ཟེར་སླབ་ཨིན། ([Lancet ལས་འཛིན་ཚོགས་སྡེ་](https://doi.org/10.1016/S0140-6736(24)01296-0))
 
@@ -136,4 +157,9 @@ Golden Moments གི་རྩེདམོ་ཚུ་ དཔེར་ན་ [�
 
 ## སྨན་པ་དང་གཅིག་ཁར་གླེང་མོལ་འབད།
 
-ཁྱོད་རང་ ཡང་ན་ ཁྱོད་ཀྱིས་ལྟ་རྟོག་འབད་མི་གི་དྲན་ཤེས་འགྱུར་བའི་སྐོར་ལུ་ སེམས་ཁྲལ་ཡོད་པ་ཅིན་ མཉེན་ཆས་ལུ་བརྟེན་པའི་ཚབ་ལུ་ སྨན་པ་ལུ་སྟོན། སྨན་པ་གིས་ སྨན་བཅོས་འབད་ཚུག་པའི་རྒྱུ་རྐྱེན་ཚུ་བལྟ་ཚུག་ དེ་ལས་ ཁྲག་ཤུགས་འཛིན་སྐྱོང་འབད་ནི་ དང་ ཉན་ཤེས་ཞིབ་དཔྱད་འབད་ནི་བཟུམ་མའི་ སྒྲུབ་བྱེད་ལེགས་ཤོམ་ཡོད་པའི་གོ་རིམ་ཚུ་གི་སྐོར་ལུ་གླེང་མོལ་འབད་ཚུག། ཁ་གསལ་གྱི་དོན་ལུ་ [དྲན་ཤེས་ཉམས་པ་སྔོན་འགོག་འབད་ཚུག་ག?](/brain-health/can-dementia-be-prevented/) ལུ་བལྟ། གློ་བུར་དུ་སེམས་འཁྲུགས་ ཡང་ན་ གཞན་གློ་བུར་གྱི་འགྱུར་བ་ཡོད་པ་ཅིན་ མགྱོགས་མྱུར་སྨན་བཅོས་རོགས་རམ་ལེན་ ཡང་ན་ འབྲུག་ནང་ 112 ལུ་འབོ་བཏང་འབད།
+If you are worried about memory changes in yourself or someone you care for,
+see a doctor rather than relying on an app. A doctor can look for treatable
+causes and talk through the steps with the best evidence, such as managing blood
+pressure and checking hearing. See
+[Can dementia be prevented?](/brain-health/can-dementia-be-prevented/) for more.
+For sudden confusion or other sudden changes, get urgent medical help.

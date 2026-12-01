@@ -127,7 +127,7 @@ Freill dty hurrys, cur gerjagh, as cur-lesh y geill dy meein dys red elley. Ta�
 
 Ta’n Alzheimer’s Association coyrlaghey raaghyn myr “T’ou sauçhey ayns shoh” as “S’treih lhiam dy vel oo seaghnit”, as coyrlaghey dy chur soilshey er, goll ny s’moal as lheie greinnaghey. Ny jean corneil, ny lhieen mygeayrt, ny lhiettal y persoon, ny arganey maroo.
 
-My ta’n persoon cheet dy ve eulyssagh, ta’n NIA coyrlaghey tannaghtyn foddey sauçhey derrey scuirr y ymmyrkey. Ayns stayd anchasley, cur feysht er 999 as insh dy vel meenaghtys ec y persoon.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Ta tooilley ayns nyn goyrlaghyn mychione [cummeeys](/caregiving/communication-tips/) as [cre dy yannoo tra ta’d gra nagh vel](/caregiving/when-they-say-no/) mychione focklyn sheeoil.
 

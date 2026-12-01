@@ -130,7 +130,7 @@ Cur fys er y lhiaghtee oc dy tappee my hee oo:
 
 Ta'n Alzheimer's Association coyrlaghey scrutaght lheeys lane son peiagh erbee lesh cowraghyn ymmyrkey, er lheh tra t'ad jeeaghyn dy doaltattym. Ta Family Caregiver Alliance myrgeddin coyrlaghey dy loayrt rish y lhiaghtee hoshiaght, er-yn-oyr dy vod oyr lheeys ve ec doilleeidyn ymmyrkey. Ny toshighey, ny scuirr ny ny jean caghlaa er lheeys erbee gyn loayrt rish lhiaghtee ny pharmaseyder.
 
-My ta peiagh erbee ayns gaue ny my ta cowraghyn erbee ayns jeh stayd lheeys jeean, cur fys er 999. Ta'n NIA coyrlaghey dy insh da'n fer-freagyrtee dy vel meenaghtys er y phersoon.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Vel eh kiart mannagh vel shin jannoo red erbee?
 

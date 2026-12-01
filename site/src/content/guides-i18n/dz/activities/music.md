@@ -110,11 +110,11 @@ Alzheimer's Association གིས་ དགོས་མཁོ་ཡོད་པ�
 
 ## ཉམས་མྱོང་ལེགས་ཤོམ་ཅིག་གི་དོན་ལུ་གྲོས་འདེབས།
 
-- **གཞན་གྱི་སྒྲ་བཀག།** Alzheimer's Association གིས་ སྒེའུ་ཁུང་དང་སྒོ་ཁ་བརྒྱབ་ཞིནམ་ལས་ ཊི་བི་བཀག་པ་ཅིན་ རོལ་དབྱངས་རང་ཉན་ཚུགསཔ་སྦེ་འབད་ནིའི་གྲོས་འདེབས་འབདཝ་ཨིན།
-- **སྒྲ་ཚད་འཇམ་ཏོག་ཏོ་བཞག།** རོལ་དབྱངས་འདི་ མི་འཇམ་ཏོག་ཏོ་འོང་དགོཔ་ཨིན་ མཐོ་དྲགས་པ་མི་འོང་། ཁོང་གིས་ཉན་ཆས་སྨན་གྱི་འཕྲུལ་ཆས་ (hearing aids) སྤྱོད་མི་ཨིན་པ་ཅིན་ ལེགས་ཤོམ་སྦེ་གོན་ཡོད་མེད་དང་ལཱ་འབད་དོ་མེད་ཞིབ་དཔྱད་འབད། [ཉན་ནུས་](/brain-health/hearing/) ལུ་ཡང་བལྟ།
-- **སེམས་སྡུག་བཟོ་མི་གླུ་ལུ་དོ་སྣང་འབད།** གླུ་ལ་ལོ་ཅིག་གིས་ སེམས་སྡུག་ དམག་འཁྲུག་ ཡང་ན་ཉམས་གི་དྲན་ཤེས་སླར་འབྱུང་བཟོ་ཚུགས། གླུ་ཅིག་གིས་ཁོང་ལུ་སེམས་ཁྲལ་བཟོ་བ་ཅིན་ སེམས་གསོ་བཏང་ཞིནམ་ལས་གླུ་སོར།
-- **ཁོང་ལུ་འགོ་དངོས་བཏང་།** ཚུགས་པ་ཅིན་ ཁོང་རང་གིས་རོལ་དབྱངས་གདམ་ཁ་རྐྱབ་བཅུག་ དེ་ལས་ མི་དགོ་ཟེར་བའི་ལན་ལུ་ཡང་ངོས་ལེན་འབད།
-- **ནམ་རང་འབད་རུང་བཀག།** སྐར་མ་ ༥ ཙམ་གྱི་རོལ་དབྱངས་ཡང་ ལས་རིམ་ལེགས་ཤོམ་ཅིག་ཨིན། བཀག་སྟེ་སྐད་ཅོར་སྦེ་སྡོད་ནི་ཡང་ལེགས་ཤོམ་ཨིན།
+- **Turn off other noise.** The Alzheimer's Association suggests shutting windows and doors and turning off the TV so music is the only sound.
+- **Keep the volume gentle.** Music should be comfortable, not loud. If the person uses hearing aids, make sure they are in and working; see [hearing](/brain-health/hearing/).
+- **Watch for sad associations.** Some songs bring up grief, war or loss. If a song upsets them, comfort them and change it.
+- **Let them lead.** If possible, let the person choose the music, and accept a no.
+- **Stop anytime.** Five minutes of music is a fine activity. So is turning it off and sitting quietly.
 
 ## རོལ་དབྱངས་དང་སེམས་བརྟན་ཉམས་མེད་ཀྱི་སྐོར་ལས་ ཞིབ་འཇུག་གིས་ག་ཅི་སྟོནམ་ཨིན་ན?
 

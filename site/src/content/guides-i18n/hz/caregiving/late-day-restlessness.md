@@ -127,7 +127,7 @@ Kara nombepo, yandja omazeva omatendero, nu u vyarurire ko nombepo. NIA i tja hu
 
 Alzheimer’s Association i tja omambo tjimuna "Ove u ri mondjeverero mba" na "Mbi nombahemena kutja wa hihamwa," nu i rongo okuweda ondjerera, okuritiza nokutjiza oviṋa mbi eta ombosiro. O hinga omundu mokona, o mu tumbisa popezu tjinene, o mu ṋiṋikiza poo o mu pata.
 
-Omundu tje rira nomazenge, NIA i rongo okukara kokure ku ri mondjeverero ngandu omazenge tji ye ya pokuyarura. Motjiponga, ŋuna onomora yomeyama, tjimuna 112, nu u kahurura kutja omundu ngo u nomutjise wokuzemba.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Omikanda vyetu ohunga [nokuvatera okuhungira](/caregiving/communication-tips/) na [tji ve tja kako](/caregiving/when-they-say-no/) vi nomambo omengi omapozu.
 

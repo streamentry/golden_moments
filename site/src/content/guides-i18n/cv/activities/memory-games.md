@@ -7,11 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Деменципе пурӑнакан ват ҫынсем валли аса илӳ вӑййисем астӑва кӗтмест пулсан
-  лайӑхрах пурӑнаҫҫӗ. Пӗр килни вӑййисене сӑнӳсене уҫӑ туса вылӑр, 4—6
-  элемента усӑ курӑр, пӗрле вылӑр тата очкосене ан шутлӑр. Сӑнӑ паллӑса илесси
-  ӑна аса илессинчен ҫӑмӑлрах, ҫавна май мӗнпур ҫӗрте курӑнакан вӑййӑсене
-  суйлӑр. Тӗллев — результат мар, пӗрле киленни.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "Классика аса илӳ вӑййисенче картӑсене пытанасҫӗ — ку вара деменци йывӑртакан ӗҫех. Сӑнӳсене уҫӑ туса хӑварӑр."
   - "Сахалрах элемент, пысӑкрах сӑнӳсем тата пӗрре пӗр суйлав вӑййӑна хаваслӑ тӑваҫҫӗ."
@@ -19,8 +19,8 @@ keyPoints:
   - "Аса илӳ вӑййисем деменцине сиплеме, вӑй кӗртме е чарма пултараҫҫӗ тесе пӗлтермен. Пӗрле хушӑ пулни хаваслӑ пулнӑшӑн вылӑр."
   - "Хаваслӑ пулнӑ чухне чарӑнӑр. Сӑнӳсем ҫинчен калаҫни те лайӑх результат."
 faq:
-  - q: "Деменципе пурӑнакан ҫын валли мӗнле аса илӳ вӑййи лайӑх?"
-    a: "Пысӑк, паллӑ сӑнӳсемпе пӗр килни вӑййи лайӑх, сӑнӳсене уҫӑ туса хӑварма пулать, сӑмахран, Picture pairs вӑййине 4 е 6 элемент лартса. Куранса тӑракан сӑнӑн йӗкӗрешне тупасси кӑсӑлхи асӑна тӗрӗслемесӗр савӑнӑҫ парать. Find the same вӑййи ытларах та ансат: 2—4 вариантран пӗр сӑнӑ суйламасть."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "Аса илӳ вӑййисем деменципе пурӑнакансене пулӑшаҫҫӗ-и?"
     a: "Аса илӳ вӑййисем деменцине сиплеме, вӑй кӗртме е чарма пултараҫҫӗ тесе пӗлтермен; Cochrane тӗпчевӗ компьютерпа миме вӗрентни деменцине сӗрсе ӑрасть-и тесе калама ҫителӗклӗ мар тесе хакланӑ. Вӑййӑсем пӗрле вӑхӑт ирттерме пулӑшма пултараҫҫӗ. Вӗсене савӑнӑҫшӑн тата пӗрлех пулнӑшӑн суйлӑр."
   - q: "Деменципе пурӑнакан ҫынпа классика «Концентраци» вылямалла-и?"
@@ -79,11 +79,11 @@ health: false
 
 ### Picture pairs (сӑнӳсемпе пӗр килтересси)
 
-[Picture pairs](/games/picture-pairs/) — пысӑк сӑнӳсемпе, 4 тата 12 хушшинчи элементпа пӗр килтерӳ вӑййи. Сӑнӳсем курӑнакан пулма пултараҫҫӗ, ҫавна май ӗҫе — йӗкӗрешсене тупасси, вӗсем ӑҫта пулнине асту мар. 4 элементпа пуҫлӑр. Малтанхи тапхӑрти ҫын валли кӑшт ытларах ӗҫ тивӗҫ пулсан, **Hidden pictures** режима куҫма пулать, анчах хавассӑрланнӑ чухне те сӑнӳсене кӑтартмалли режима таврӑнӑр.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
-[Find the same](/games/find-the-same/) ҫӳлерех пӗр сӑнӑ, аялти пайра 2—4 вариант кӑтартать. Пӗр килекенне пусӑр. Ку — сайтри чи ансат пӗр килтерӳ вӑййи; тулли сетка йывӑр курӑннӑ ҫынсем валли, юлашки тапхӑрсенче те хӑш-пӗр ҫынсем валли, пӗр ҫын айӗнче пурсан, лайӑх.
+[Find the same](/games/find-the-same/) shows one picture at the top and two to four choices below. Tap the one that matches. It is the simplest matching game on the site and suits people who find a full grid too busy, including many in the later stages with someone beside them.
 
 ### Photo pairs (ҫемье сӑнӳкерчӗкӗсемпе)
 

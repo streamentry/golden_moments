@@ -125,7 +125,7 @@ Ta sauçhys hoshiaght, er-lheh sy chitchen. Ta [rauenyn sauçhys thie yn NIA son
 - Freill skynnyn, shiaaseyn as greienyn pooar ayns boayl fo ghlass.
 - Cur cronkyn sauçhys as caghlaaer çheet ass hene er y stoyl.
 - Cur cowraghyn “Scuirr” ny “Feer çheh” er-gerrey da’n oghe, y toasteyr as y yiarn, er aght nagh vod ad goaill aile.
-- Cur y chiow ushtey er 120°F (49°C) dy lhiettal losht.
+- Cur y chiow ushtey er 120°F dy lhiettal losht.
 - Gow ersooyl mess foalsey as meighnatyn ayns cummey bee, foddee jeeaghyn dy vel ad ry-ee.
 
 Ta kuse dy chliaghtaghyn elley ymmydoil:

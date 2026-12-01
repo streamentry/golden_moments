@@ -7,12 +7,12 @@ order: 1
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Дементи кхочушдан вожа хьо-са дац. 2024-чу Lancet комиссин меттигехь
-  хилла хетар: дуненахь дементин ахь 45%-ах доцу шаьш 14 риск-факторца, цара
-  хьа бакъо дуй хилла, масала юкъара тенаш, беш-лаьттар а, дуьхьало а. Исследовани
-  дукха хилла жима тестах, амма дементин кхин дукха адамах ца-кхочуш. Дукхахь
-  адамаш лахарах цхьаьна ойланца дакъа дий, амма дементи дукха адамна кхиа,
-  ца хилла шеца ца-хийла, а кхин ца дарий.
+  No one can promise to prevent dementia. The 2024 Lancet Commission estimated
+  that nearly half of dementia cases worldwide are linked with 14 risk factors
+  that can potentially be changed, such as high blood pressure, hearing loss and
+  inactivity. Trials show small effects on thinking tests, not proof of fewer
+  dementia cases. Many people who do everything "right" still develop dementia,
+  and it is no one's fault.
 keyPoints:
   - "2024-чу Lancet комиссин хетарш: дуненахь дементин ахь 45%-ах доцу 14 риск-факторца, цара хьа бакъо дуй хилла. Ахь шена доцу, дуненан юкъара хетар."
   - "Риск лахара дуьйцу дуненан юкъарара лахар ду. Цунах хилла ца-дарий, цхьа адам дементин ца-кхочуш."
@@ -103,9 +103,10 @@ Lancet комиссин дементин кхочуш, медицинан хьо
 - **ТIаьхьа хан:** хиллахь адамаш хьо ца-кхетар, хьан хьа хилла мерзел, дуьхьало
   ца-хилла дукха гIуллакх.
 
-2024-чу шерашкахь ахь хилла ахь 14 фактора: юкъара холестерин а, дуьхьало ца-хилла
-дукхо гIуллакх а. Дукхо риск-фактор: беш-лаьттар а (7% шен), дукхо тоьхна а, хиллахь
-адамаш а (5% шен).
+The two newest additions in 2024 were high LDL cholesterol and untreated vision
+loss. The factors linked with the largest share of cases were hearing loss and
+high LDL cholesterol (about 7% each), followed by less education and social
+isolation (about 5% each).
 
 Наш [риск-факторан гайд](/brain-health/risk-factors/) 14 фактор таблицехь
 дуьйцуш, муьлха исследовани хетар, хьо муьлха дан мегар хилла.
@@ -173,12 +174,16 @@ SPRINT MIND исследовани 9,361 АЦШ адам, 50 шо тIаьхьа,
 
 ### ТIаьхьа хетарш
 
-2021-чу Cochrane обзор 9 дукха исследовани, 18,000-ах адам, дукха риск тIехьа
-программаш. Иза тестах жима дика хетар гойтуш, амма **дукхо адам дементи ца-кхиа
-ца-доцу** цу исследовани ахь ([Cochrane обзор](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
+A 2021 Cochrane review pooled nine large trials of programs that tackle several
+risks at once, with more than 18,000 people. It found a small benefit on
+thinking tests, but **no clear difference in how many people developed
+dementia** in the two trials that measured it
+([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
-2017-чу NASEM обзор (NIA дуьйцуш) "дика, амма ца-доказа" хетар гойтуш 3 гIуллакх:
-юкъара тенаш дуьхьало, физически гIуллакх, ойлан тренинг.
+A 2017 review by the National Academies of Sciences, Engineering, and Medicine,
+summarized by the NIA, found "encouraging but inconclusive" evidence for three
+approaches: managing high blood pressure, increasing physical activity, and
+cognitive training.
 
 ## Муьлха хан хьо хьо дуьйцуш?
 
@@ -204,20 +209,24 @@ Lancet комиссин дуьйцуш: риск лахара хан дика, �
 
 ## Исследованин меттигашка хетарш муьлха ю?
 
-- **Дементи дукха хан кхиа,** амма дукха исследовани 2-5 шо. Дементин кхочуш
-  дукха хан а, дукха адам а хилла.
-- **Дукха исследовани тестах хетарш.** Тестах дика хилла дуьйцуш ца-хилла, дукхо
-  адам дементи ца-кхиа я, я дийнахь дика хиллахь бе.
-- **Волонтерш дукха дика, дукха тоьхна.** Lancet дуьйцуш, дукха доказа ЦАКЪО
-  мохк долу мохкахь, а дукха адамаш тIаьхьа.
-- **Цхьа хетарш ца-доцу кхин.** Ца-хилла я ца-доцу адам дукха — дементин юкъара
-  хетар, причина ца-хилла.
-- **Беш исследовани ца-дика хетар.** Три шо MIND беш исследовани ца-дика хетар
-  контрольна беш. См. [беш-лаьттаран гайд](/brain-health/diet/).
-- **Ойлан-программаш доказана ца-дуьйцуш.** См. наш гайд
-  [ойлан-программаш дементи](/brain-health/brain-games/).
-- **Беш-лаьттар (фастинг) адамашна дукха хетар ца-доцу**, дукхахь тIаьхьа адамна
-  ца-дика. См. [фастинган гайд](/brain-health/fasting/).
+- **Dementia takes decades to develop**, but most trials last two to five years.
+  Measuring dementia itself, not just test results, needs very long and very
+  large studies.
+- **Most trials measure thinking tests.** A small improvement on a test does not
+  necessarily mean fewer people will develop dementia or that daily life will be
+  easier.
+- **Volunteers are often healthier** and more educated than the general public.
+  The Lancet Commission notes that most evidence still comes from high-income
+  countries and that minority groups are under-represented.
+- **Some links run both ways.** Being less active or less social can be an early
+  effect of dementia, not only a cause.
+- **Diet trials have been disappointing so far.** A three-year trial of the
+  MIND diet found no significant difference in thinking compared with a control
+  diet. See our [diet guide](/brain-health/diet/).
+- **Brain games are not proven to prevent dementia.** See our guide to
+  [brain games and dementia](/brain-health/brain-games/).
+- **Fasting has very limited human evidence**, and it can be risky for older
+  adults. See our [fasting guide](/brain-health/fasting/).
 
 ## Адам дика гIуллакх дан, муьлха дукха дементи кхиа?
 

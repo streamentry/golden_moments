@@ -131,7 +131,7 @@ Kwatafana nandokotola waye diva ngeenge wa didilike:
 
 Alzheimer's Association otai kumaida ekonakono loukolele la kwata moiti komunhu keshe e na omadidiliko elihumbato, unene tuu ngeenge okwa holoka po diva. Family Caregiver Alliance nayo otai kumaida okupula ndokotola tete, molwaashi omikundu delihumbato otadi dulu okukala di na etomheno loukolele. Ino hovela, ino efa ile ino lundulula omuti nande oumwe ino popya nandokotola ile omunanghenda womiti.
 
-Ngeenge ope na omunhu e li moshiponga ile ope na omadidiliko oiponga youkolele ya endelela, denga onomola yoiponga (ngaashi 112). NIA otai kumaida okulombwela omupopili ponombola kutya omunhu oku na oudu wokudimbwa.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Oshi li nawa ngeenge itatu ningi sha nandenande?
 

@@ -69,22 +69,22 @@ bɔ Commission ka kɛɲɛ la, o ye mɔgɔw ka kɛɲɛ ye duniya kɔnɔ, u ka jɔ
 kɛɲɛ dɔ ye. Kɛɲɛ minnu bɛ bɔ, u bɛ ɲɔgɔn ye, bawo mɔgɔ caman bɛ teri caman
 la, o de bɛ kɛ u ka kɛɲɛ bɛɛ bɛ kɔ 45% ye, tɛ ka ca.
 
-| Teri | Ɲɛnamaya waati | Kɛɲɛ | Kalan bɛ min ɲɔgɔn ye | Aw bɛ se ka min kɛ |
+| Risk factor | Life stage | Share of cases | What research links | What you can do |
 | --- | --- | --- | --- | --- |
-| Kalan dɛsɛ | Kalan fɔlɔ | 5% | Kalan waati dɔgɔ bɛ ɲɔgɔn ye dimansi ka bon ni. Hakili kalan midlife la fana bɛ dimansi dɔgɔya, ko mɔgɔ kalan dɔgɔ bɛ bɔ. | Kalan ka kɛ ni hakili ka baara, waati bɛɛ: karamɔgɔya, kɛlɛ, sɛbɛn, kɛlɛ ni mɔgɔw ye. |
-| Kan bɔsɔli | Midlife | 7% | Kan bɔsɔli min tɛ kɛ, o bɛ ɲɔgɔn ye dimansi ka bon ni. Kalan min bɛ mɔgɔw ka waati kɔnɔ, o bɛ ɲɔgɔn ye ko kan bɔsɔli dɛmɛ bɛ dimansi dɔgɔya. | Kan bɔsɔli ka ɲɛfɛ. Ka ɲɛmɔgɔya kɛ ko kan dɔgɔ bɛ kɛ wa, ani ka sɔn ka kan dɔ kɛ ni sɔrɔ ye. Ka kɛ ka kan dɔgɔ ni kɛlɛ bɛɛ ye. |
-| LDL cholesterol bonya | Midlife (a bɛ kɛ 40 kɔ) | 7% | LDL ("bɔnɛ") cholesterol bonya midlife la, o bɛ ɲɔgɔn ye dimansi ka bon ni. Kalan min bɛ mɔgɔw ka waati kɔnɔ, o bɛ ɲɔgɔn ye ko statin dɛmɛ bɛ dimansi dɔgɔya, nka kɛlɛ later life la tɛ o yɛrɛyɛrɛ jate. | Ka dɔktɔrɔ ka kuma ka cholesterol ka kɛ wa, ani fɛn jumɛn ye min bɛ kɛ, ni a bɛ kɛ. |
-| Dusukasi | Midlife | 3% | Dusukasi bɛ ɲɔgɔn ye dimansi ka bon ni. Later life la, dusukasi bɛ kɛ dimansi ka fɔlɔ ka masike dɔ fana ye. | Ka dɔktɔrɔ fɔ hakilisɛnɛ min bɛ gɛlɛya, walima ko ɲɔgɔn ma sɔrɔ, waati ni tile 2 bɛ ka tɛmɛ. Dusukasi bɛ se ka dɔn. |
-| Kun kɔ dɔgɔya | Midlife | 3% | Kun kɔ dɔgɔya, a sɔrɔcogo bɛɛ ye, o ka kɛlɛ ni sport ye, bɛ ɲɔgɔn ye dimansi ka bon ni. | Ka kun kɔ ni kɔrɔfɛ ka kɛ kɛlɛ ni sport bɛɛ la. Ka kun kɔ kɔ kɔ kɔ dɔgɔya ka kɛ. Ka sɔn ka sɔrɔ kun kɔ dɔgɔya kɔ. |
-| Ɲɛnamaya ɲɛfɛ kɛ tɛ | Midlife | 2% | Mɔgɔ min bɛ ɲɛnamaya kɛ ni sport ye, u bɛ dimansi ka bon kɔ. Kalan bɛ ka ɲɛ tɛ jɛɲɔgɔn ye sisan. | Ka dɔn ko ɲɛnamaya min bɛ ɲɛ, ani ka fɛn dɔ sɔrɔ min bɛ ka di aw ma. Aw ka [sport ka kalan](/brain-health/exercise/) ye. |
-| Sukari bana | Midlife | 2% | Sukari bana, kɔ midlife la walima a ka tɛmɛ, o bɛ ɲɔgɔn ye dimansi ka bon ni. | Ka sukari ka kɛ ka ɲɛmɔgɔya. Ni aw bana, ka kɛ ni aw ka kɛlɛbolo ye ka sukari ka kɛ ɲɛ ye. |
-| Sigaret | Midlife | 2% | Sigaret bɛ ɲɔgɔn ye dimansi ka bon ni. Mɔgɔ min bɛ sigaret bɔ, u ma bɛ dimansi ka teri ka bon kɔ, i ko mɔgɔ min bɛ sigaret fu. | Ka sɔn ka dɛmɛ sɔrɔ ka sigaret bɔ. A ka ɲɛ waati bɛɛ la. |
-| Tansiyɔn bonya | Midlife | 2% | Tansiyɔn bonya midlife la bɛ ɲɔgɔn ye dimansi ka bon ni. Tansiyɔn dawolo kalan bɛ ɲɔgɔn ye ko dimansi dɔgɔya dɔgɔ. | Ka aw ka nɔmɛrɔ dɔn. Commission ka kuma ko tansiyɔn kɔnɔ ka 130 walima dɔgɔ, a kɔ 40 kɔ; ka kuma dɔktɔrɔ ye ko nɔmɛrɔ min bɛ aw ye. |
-| Kg bonya | Midlife | 1% | Kg bonya midlife la bɛ ɲɔgɔn ye dimansi ka bon ni, a bɛ sukari bana fana bonya. | Ka dɔktɔrɔ ka kuma ka kg ka ɲɛfɛ ye aw ye. Mɔgɔ ɲɛnɔgɔnin tɛ kɛ kg dɔgɔya ni dɔktɔrɔ ka ci tɛ. |
-| Nɛgɛ min bɛ ka bon | Midlife | 1% | Nɛgɛ ka bon bɛ ɲɔgɔn ye dimansi ka bon ni. Nɛgɛ ka dɔgɔya nɛgɛ min bɛ ka bon, o bɛ ɲɔgɔn ye dimansi ka teri dɔgɔ ni. | Ka dɔktɔrɔ ka kuma ko nɛgɛ ka dɔgɔ ye jɛ, ani dawolo ka kɛ ni. |
-| Mɔgɔw ma sɔrɔ ka tɛ | Later life | 5% | Mɔgɔw ma sɔrɔ ka tɛ fɔ ka tɛmɛ, o bɛ ɲɔgɔn ye dimansi ka bon ni. | Ka mɔgɔw ni kɛ ka ɲɛ tɔ ni fɛn min bɛ aw ye. Aw ka [mɔgɔw ka kalan](/brain-health/social-connection/) ye. |
-| Ɲɛfɛn fɛn sɔrɔ ye ka ɲɛ tɔ | Later life | 3% | Ɲɛfɛn fɛn caman bɛ ɲɔgɔn ye dimansi ka bon ni. Ɲɛfɛn fɛn dɔgɔ bɛ ɲɔgɔn ye dimansi ka teri dɔgɔ ni. | Ɲɛfɛn ka gɛlɛya jɛɲɔgɔnɲɛ ye, ko ɲɛ nɔ. Ka ɲɛfɛn ka kɛlɛ dɔn ka ɲɛfɛn ka kɛ la kɔrɔ ni fɛn ye. |
-| Ɲɛ dɔgɔya min tɛ ɲɛ kɛ | Later life | 2% | Ɲɛ dɔgɔya min tɛ ɲɛ kɛ, o bɛ ɲɔgɔn ye dimansi ka bon ni. Kalan dɔ Amerikɛ la bɛ ɲɔgɔn ye ko ɲɛ cataract kɛ bɛ dimansi dɔgɔya. | Ka ɲɛ kɔrɔfɛ ka tɛmɛ ni waati bɛɛ. Ka dɔn ko cataract bɛ se ka kɛ wa. |
+| Less education | Early life | 5% | Fewer years of schooling is linked with higher risk. Being mentally active in midlife also appears protective, even for people with little schooling. | Keep learning and doing mentally engaging things at any age: reading, hobbies, classes, games with others. |
+| Hearing loss | Midlife | 7% | Untreated hearing loss is linked with higher risk. Studies that follow people over time link hearing aid use with lower risk. | Get your hearing tested. Ask whether hearing aids would help, and wear them if prescribed. Protect ears from loud noise. |
+| High LDL cholesterol | Midlife (from about 40) | 7% | High LDL ("bad") cholesterol in midlife is linked with higher risk. Observational studies link statin use with lower risk, but trials in later life have not shown this. | Ask your doctor whether your cholesterol should be checked and what, if anything, to do about it. |
+| Depression | Midlife | 3% | Depression is linked with higher risk. In later life, depression can also be an early sign of dementia. | Tell a doctor about low mood or loss of interest lasting more than two weeks. Depression is treatable. |
+| Traumatic brain injury | Midlife | 3% | Head injury at any age and from any source, including contact sports, is linked with higher risk. | Wear a helmet for cycling and contact sports. Ask about fall prevention. Rest and get checked after a head injury. |
+| Physical inactivity | Midlife | 2% | People who exercise and play sport are less likely to develop dementia. Trial evidence is still limited. | Ask what activity is safe for you, and find something you enjoy. See our [exercise guide](/brain-health/exercise/). |
+| Diabetes | Midlife | 2% | Diabetes, especially when it starts in midlife or lasts longer, is linked with higher risk. | Get blood sugar checked. If you have diabetes, work with your care team on managing it safely. |
+| Smoking | Midlife | 2% | Smoking is linked with higher risk. Studies find ex-smokers do not carry the same raised risk as people who keep smoking. | Ask about support to stop. It is worth stopping at any age. |
+| High blood pressure | Midlife | 2% | High blood pressure in midlife is linked with higher risk. Trials of blood pressure medicines suggest a modest lower risk of dementia or cognitive impairment. | Know your numbers. The Commission suggests a top number of 130 or lower from about age 40; ask what goal suits you. |
+| Obesity | Midlife | 1% | Obesity in midlife is linked with higher risk, and it also raises the risk of diabetes. | Ask your doctor about a healthy weight for you. Older adults should not diet to lose weight without medical advice. |
+| Excessive alcohol | Midlife | 1% | Heavy drinking is linked with higher risk. Cutting down from heavy drinking is linked with lower risk. | Ask what a safe limit is for you, especially with your medicines. |
+| Social isolation | Later life | 5% | Infrequent social contact is linked with higher risk. | Keep in touch with people in ways you enjoy. See our [social connection guide](/brain-health/social-connection/). |
+| Air pollution | Later life | 3% | Living with more air pollution is linked with higher risk. Studies link cleaner air with lower risk. | Mostly a matter for public policy. Check local air quality alerts and limit time outdoors on very polluted days. |
+| Untreated vision loss | Later life | 2% | Uncorrected vision problems are linked with higher risk. One large US study linked cataract surgery with lower risk. | Have regular eye exams. Ask whether problems such as cataracts can be treated. |
 
 ## Nin kɛɲɛ minnu bɛ kɛ, o ka kɛ cogo di?
 

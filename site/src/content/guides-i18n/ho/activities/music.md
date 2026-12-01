@@ -110,11 +110,11 @@ Alzheimer's Association ese ia gwau, musika oi gaukaralaia oi ura henia hegerege
 
 ## Hebou namo toana dala namodia
 
-- **Regerege ma ta oi hadokoa.** Alzheimer's Association ese ia gwau, windo bona ikoukou oi koua, bona TV oi hadokoa, unai dainai musika sibona ia noho.
-- **Volume maragi oi atoa.** Musika be namo, goada lasi. Tau ia kamonai gauna ia gaukaralaia neganai, ia karaia namonamo oi itaia; [kamonai](/brain-health/hearing/) oi itaia.
-- **Lalo hisihisi oi itaia.** Ane haida ese lalo hisihisi, tuari, eiava hadikaia ia mailaia diba. Ane ta ese ia hahisihisi neganai, oi hanamoa bona oi haidaua.
-- **Ia ese ia gunalaia.** Diba neganai, tau ia sibona musika ia abia hidi, bona ia gwau lasi neganai oi abia dae.
-- **Nega ibounai oi hadokoa.** Musika miniti 5 be gaukara namo. Oi hadokoa bona maragi oi noho danu namo.
+- **Turn off other noise.** The Alzheimer's Association suggests shutting windows and doors and turning off the TV so music is the only sound.
+- **Keep the volume gentle.** Music should be comfortable, not loud. If the person uses hearing aids, make sure they are in and working; see [hearing](/brain-health/hearing/).
+- **Watch for sad associations.** Some songs bring up grief, war or loss. If a song upsets them, comfort them and change it.
+- **Let them lead.** If possible, let the person choose the music, and accept a no.
+- **Stop anytime.** Five minutes of music is a fine activity. So is turning it off and sitting quietly.
 
 ## Diba hereva be musika bona dementia dekenai dahaka ia gwau?
 

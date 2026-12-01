@@ -24,7 +24,7 @@ faq:
     a: "2024 Lancet Commission kyerɛɛ adesua a ɛyɛ kakra, tie nhunu, LDL kolesterol a ɛkɔ soro, awerɛhyɛ, tiri mfiase, nneyɛe bi nni, ɔyare a ɛwɔ shuga mu, sigara tu, mogya tɔ a ɛkɔ soro, nipɔ a ɛyɛ den, nsã a ɛyɛ den, nnipa a wɔnnyina ho, mframa a ɛyɛ bɔne ne ani a wɔankɔ so nni ho ban. Wɔka sɛ ebinom a ɛka ho ne ɛmfa ho ankɔ dementia ho bɛyɛ ɛfa dementia nsɛnkyerɛnne a ɛwɔ wiase so ho."
   - q: "Dementia asiane nsɛnkyerɛnne bɛn na ɛyɛ nea ɛsɔ ho nkɛntɛnsɛm pa?"
     a: "Wɔ wiase nyinaa mu, Commission no kyerɛɛ sɛ tie nhunu ne LDL kolesterol a ɛkɔ soro wɔ ɛkyɛn mmere ka ho kɔ ɛfa 7% biara, na adesua a ɛyɛ kakra ne nnipa a wɔnnyina ho ka ho kɔ ɛfa 5% biara. Nsɛnkyerɛnne bɛn na ɛsɔ ho nkɛntɛnsɛm ma obi biara gyina ne ankasa ahoyeɛ so, enti dokota ne akwankyerɛ a ɛyɛ pa."
-  - q: "Nsɛnkyerɛnne mmienu a wɔde ka ho wɔ 2024 no, wɔde ka ho wɔ 2024 anaa?"
+  - q: "Are the two new risk factors added in 2024?"
     a: "Aane. 2024 amanneɛ no de LDL (bɔne) kolesterol a ɛkɔ soro wɔ ɛkyɛn mmere ne ani a wɔankɔ so nni ho ban wɔ ɛtwa mmere ka ho nsɛnkyerɛnne 12 a wɔkyerɛɛ wɔ 2020 no. Commission no kyerɛɛ sɛ ɛka ho kɔ ɛfa 7% ne 2% biara."
   - q: "Mfeɛ ka ho nsɛnkyerɛnne a ebetumi asesa ana?"
     a: "Dabi. Mfeɛ ne Alzheimer's ayɛ nsɛnkyerɛnne kɛse a yɛnim, na obiara ntumi nsesa. Nnomaa nso wɔ baabi a ɛka ho. Nsɛnkyerɛnne 14 a ɛwɔ saa krataa yi mu yɛ nea nhwehwɛmu kyerɛ sɛ ebetumi asesa."

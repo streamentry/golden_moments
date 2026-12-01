@@ -7,13 +7,12 @@ order: 1
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Ta be dementia taravatu diba ia gwau hamomokania lasi. 2024 Lancet Commission
-  ia hesabia tanobada ai dementia case edia kahana hegeregere (45%) be risk
-  factor 14 ida idia hebou, idia haida be ita haidaua diba, hegeregere rara
-  pressure bada, kamonai kerere, bona tau hururuhuru lasi. Trial idia
-  hahedinaraia thinking test ai maragi maragidia, dementia case idia maragi
-  lasi toana lasi. Bema tau haida idia gau namodia ibounai idia karaia, to
-  dementia idia abia diba, bona unai be ta ena kerere lasi.
+  No one can promise to prevent dementia. The 2024 Lancet Commission estimated
+  that nearly half of dementia cases worldwide are linked with 14 risk factors
+  that can potentially be changed, such as high blood pressure, hearing loss and
+  inactivity. Trials show small effects on thinking tests, not proof of fewer
+  dementia cases. Many people who do everything "right" still develop dementia,
+  and it is no one's fault.
 keyPoints:
   - "2024 Lancet Commission ia gwau tanobada ai dementia case edia 45% hegeregere be risk factor 14 ida idia hebou, idia haida be ita haidaua diba. Unai be tanobada hesabu, tau ta ena gwarume lasi."
   - "Risk ihamaraina anina be tanobada ai tau momo edia odds ihamaraina. Unai anina be tau ta dementia ia abia lasi diba lasi."
@@ -134,7 +133,10 @@ SPRINT MIND ia stadilaia US tau 9,361, edia lagani 50 eiava bada, rara pressure 
 
 ### Ripoti itaia haida edia hebou
 
-2021 Cochrane review ia haboua trial badadia 9, risk momo idia karaia program, tau 18,000 ia hanaia. Ia davaria thinking test ai maragi durua, to **dementia abia taudia edia namba ia idau lasi** trial rua ai idia stadilaia
+A 2021 Cochrane review pooled nine large trials of programs that tackle several
+risks at once, with more than 18,000 people. It found a small benefit on
+thinking tests, but **no clear difference in how many people developed
+dementia** in the two trials that measured it
 ([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
 2017 ai National Academies of Sciences, Engineering, and Medicine ena ripoti itaia, NIA ia herevalaia, ia davaria ripoti “namona to diba lasi”: rara pressure bada naria, tau hururuhuru habada, bona cognitive training.

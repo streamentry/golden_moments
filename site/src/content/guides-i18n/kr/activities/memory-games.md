@@ -7,11 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Bìwá tákǝrbè am kura dementia-a ro kənzanamabe ngəla kǝla tákǝrbèro
-  gərtəyinba ma. Bìwá kǝltǝbe foto-a fəletəlan bìwò, tayil 4 au 6 faidatə,
-  kǝltǝ ro bìwò kuru lambabe koltə. Foto ruyinma asutəna tákǝrbèn,
-  adə nankaro bìwá-a suro foto sammaa fəlezəna faidatə. Kǝnji bìwabe,
-  kuru awo alagənyi, nasha bìwabe wo.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "Bìwá tákǝrbè adəbe kàrtà-a grəzəna, adəma awo dementia-a kǝskǝ zaktə jarabzəna. Nankaro foto-a fəletə kolnə."
   - "Awo bìwabe gana, foto kura-a kuru awo falro kǝrtaa bìwabe kǝjiro zaktə."
@@ -19,8 +19,8 @@ keyPoints:
   - "Bìwá tákǝrbè falma dementia-a kǝndoro, kǝlanzəro au dazəro tətawuna tǝdǝnyi. Kǝnji kǝltǝ ro sa ngəla zaktəbe nankaro bìwònə."
   - "Sawu kǝnjiyin ma daatə. Kǝla fotobero mana badiyo nasha ngəla."
 faq:
-  - q: "Bìwá tákǝrbè finte kam dementia-a ro kənzanamaro ngəla wo?"
-    a: "Bìwá kǝltǝ foto kura-a nozəna-a fəletə kəllan bìwo ma, misallo [Picture pairs](/games/picture-pairs/) tayil 4 au 6 ro dazəna. Foto ruyinma kǝltǝnzə matə kǝnjiyin, tákǝrbè ganaro jarabnyi. [Find the same](/games/find-the-same/) adǝn yaye asutəna, foto fal kǝltǝ indi au dewu suro kǝrtaa."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "Bìwá tákǝrbè-a dementia-a banazayin wa?"
     a: "Bìwá tákǝrbè falma dementia-a kǝndoro, kǝlanzəro au dazəro tətawuna tǝdǝnyi; kulashi Cochrane lan tǝdǝna dalil kǝla tǝlimi kǝmputa-be dementia-a dazəyinro kǝla bayin gana. Amma bìwá-a kǝltǝ ro sa ngəla zaktəro faidatəyin. Kǝnji-a kǝltǝbero kǝrənə."
   - q: "Bìwá Concentration adəbe kam dementia-a ro kənzanama-a rokko bìwoyin wa?"

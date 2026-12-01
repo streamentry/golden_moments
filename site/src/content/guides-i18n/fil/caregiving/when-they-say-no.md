@@ -130,7 +130,7 @@ Makipag-ugnayan agad sa doktor nila kung mapansin ninyo ang:
 
 Inirerekomenda ng Alzheimer's Association ang masusing medikal na checkup para sa sinumang may sintomas sa pag-uugali, lalo na kung biglaan itong lumitaw. Ipinapayo rin ng Family Caregiver Alliance na magtanong muna sa doktor, dahil maaaring may medikal na sanhi ang mga problema sa pag-uugali. Huwag magsimula, huminto o magbago ng anumang gamot nang hindi kinakausap ang doktor o parmasyutiko.
 
-Kung may sinumang nasa panganib o may senyales ng medikal na emerhensiya, tawagan ang inyong lokal na numero ng emerhensiya. Iminumungkahi ng NIA na sabihin sa operator na may dementia ang tao.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Ayos lang ba kung wala kaming gawin?
 

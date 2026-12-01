@@ -130,7 +130,7 @@ health: false
 
 Alzheimer's Association хӑй-пӑхалӑхра йывӑрлӑхсем пур ҫынна, уйрӑмах вӗсем хутшӑнса пуҫлансан, тӗплӗн медицина тĕрĕсленĕвĕнчен иртме сĕнет. Family Caregiver Alliance та малтан врача пĕлтерме сĕнет, мĕншĕн тесен хӑй-пӑхалӑх ыйтӑвӗсен медицина сӑлтавӗ пулма пултарать. Врачпа е фармацевтпа калаҫмасӑр эмеле ан пуҫлӑр, ан чарӑнтӑр, ан улӑштарӑр.
 
-Кам та пулин хӑрушлӑхра пулсан е медицина тӳрех пулӑшӑвĕ кирлĕ паллисем пур пулсан, 112 шăлла çыхăнăр. NIA диспетчера ҫынна деменци пуррине калама сĕнет.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Эпир ним те тумасан та юрӑх-и?
 

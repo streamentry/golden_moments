@@ -20,8 +20,8 @@ keyPoints:
   - "Jokku dillude e jokkondirde e woɗɓe so o yiɗii, tee waylu leñol ngal tawa wonaa lomtinde golle ɗee."
   - "Toppitiiɓe, tentinii wonnduɓe e ɓiɓɓe mawɓe, ena keɓa nafoore e fedde ballondiral e woɗɓe nannduɓe e maɓɓe."
 faq:
-  - q: "Hol ko woni majjere hakkil fuɗɗiinde?"
-    a: "Ko majjere hakkil fuɗɗoore ado duuɓi 65. Alzheimer's Association ina hollita wonde Alzheimer's ena wiyee fuɗɗiinde so nde heɓii neɗɗo les duuɓi 65. Majjere hakkil fuɗɗiinde wonaa heewi no majjere hakkil fuɗɗoore caggal duuɓi 65 nii, kono nde wonaa saɗtunde, tee dawrugol ngal ina keewi seertude: neɗɗo oo ena waawi tawo ina golla, ina woya oto e ina neha ɓiɓɓe."
+  - q: "What is early-onset dementia?"
+    a: "It is dementia that starts before age 65. The Alzheimer's Association notes that Alzheimer's is considered younger-onset when it affects someone under 65. Early-onset is less common than late-onset dementia, but it is not rare, and the experience often differs: the person may still work, drive and parent."
   - q: "Hol golle ena mofta e neɗɗo jogiiɗo majjere hakkil fuɗɗiinde?"
     a: "Golle jahdooje e nguurndam makko mawngal ɓuri mofde: fannu mo o anndi, yah-ngartaa e yiɗɗo, wallitde e golle renndo, defirde galle ngeenaari, jimɗi iwɗe e sukaaɓe makko, walla njillu to nokku mo o yiɗi. Accu mo suɓoo, tee waylu juutal e wonnduɓe tawa wonaa golle ɗee tigi."
   - q: "Hol to wonnduɗo walla ɓiɗɗo mawɗo waawi heɓde ballal?"
@@ -69,7 +69,7 @@ Accu neɗɗo oo suɓoo. Naamnaade "Hol ko njiɗɗaa waɗde hannde kikiiɗe?" ina
 
 ## Huutoro jimɗi e teskagol iwɗe e duuɓi makko
 
-Jimɗi e nate iwɗe e duuɓi 20, 30 e 40 neɗɗo ena mbaawi addude weltaare e yeewtere newnde. Yamre amen [golle jimɗi](/activities/music/) ina hollita no doggol jimɗi mahirtee, tee [golle teskagol](/activities/reminiscence/) ina kollita no nate e tinndinooje lollirtee tawa naamnoraaɗe muusɗe alaa. Ngam fijirde ɓurnde mawngal, eto [kaarteeji yeewtere](/games/conversation-cards/), e naamne udditiiɗe baɗte golle, njillu, yiɗɓe e galle.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Photo pairs waɗiraaɗe e nate galle ena mbaawi kadi naftoraade no feewi, sabu nate ɗee ko yimɓe e nokkuuji jogiiɗi faayiida e neɗɗo oo. [Photo pairs](/games/photo-pairs/) ina moofta nate ɗee e wanngorde ndee e kaɓirgol ngol.
 

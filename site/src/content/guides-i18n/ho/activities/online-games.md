@@ -75,12 +75,12 @@ Word search, coloring bona picture bingo be print diba gaukara ai danu e noho. H
 
 ## Geimu negana edena oi hamatamaia
 
-1. **Nega maragina abia hidi**, bema oi naria tauna e laga-ani. Adorahi kahanai be haida totona e auka diba, una dainai oiemu negana duahia.
-2. **Screen badana gaukaralaia.** Tablet be stand ai, o computer browser e zoom karaia, be itaia bona tou diba mai namo.
-3. **Tab ma haida koua bona notification off karaia.** Pop-up be e hagarerea diba bona negana namona e hadikaia diba.
-4. **Oi naria tauna badina ai noho, ia vairana ai lasi.** Hebou itaia be ruma taudia bamona, test bamona lasi.
-5. **Geimu ta amo hamatamaia, miniti 5 amo 10.** Oi naria tauna ese screen e tou o e gwauraia, bona umui ruaosi e heheni.
-6. **Namo ai dokona karaia.** Round ta haorea, bena picture ta dekenai hereva o ti kapu ta herevalaia.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## Shared device ai privacy bona safety
 

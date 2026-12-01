@@ -127,7 +127,7 @@ Manatiling kalmado, magpanatag, at dahan-dahang ibaling ang atensyon. Iminumungk
 
 Iminumungkahi ng Alzheimer's Association ang mga pariralang tulad ng “Ligtas po kayo rito” at “Pasensya na po at nababagabag kayo,” at pinapayuhang dagdagan ang liwanag, magdahan-dahan at limitahan ang pagpapasigla. Huwag ipitin, siksikin o pigilan ang tao, o makipagtalo sa kanila.
 
-Kung maging agresibo ang tao, pinapayuhan ng NIA na manatili sa ligtas na distansya hanggang tumigil ang kilos. Sa emergency, tumawag sa numero ng emergency sa inyong lugar at ipaliwanag na may dementia ang tao.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 May higit pang tungkol sa mga mahinahong salita sa aming mga gabay sa [komunikasyon](/caregiving/communication-tips/) at [ano ang gagawin kapag tumanggi sila](/caregiving/when-they-say-no/).
 

@@ -4,8 +4,8 @@ seoTitle: "དྲན་ཤེས་ཉམས་པ་ཅན་ཁྱིམ་ལ
 description: "དྲན་ཤེས་ཉམས་པ་ཅན་གྱི་མི་ཅིག་གིས་ཁྱིམ་ནང་ཡོད་རུང་ཁྱིམ་ལུ་འགྱོ་ནི་ལུ་སླར་སླར་སླབ་པའི་རྒྱུ་མཚན། ག་དེ་སླབ་ནི། སེམས་ཁྲལ་མེདཔ་བཟོ་ཐབས་དང་ཉེན་སྲུང་གི་ལམ་སྟོན།"
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   དྲན་ཤེས་ཉམས་པ་ཅན་གྱི་མི་ཅིག་གིས་ཁྱིམ་ལུ་འགྱོ་ནི་ལུ་སླར་སླར་སླབ་པའི་སྐབས། «ཁྱིམ་» ཟེར་མི་འདི་
   ས་གནས་ཤིག་ལས་ལྷགཔ་སྦེ་ཉེན་སྲུང་ཚོར་བ་ ཡང་ན་རྒྱབ་ལོག་གི་ས་གནས་ཤིག་ལུ་ཟེར་སྲིད།
@@ -28,7 +28,7 @@ faq:
   - q: "«ཤུལ་ལས་ང་བཅས་ཁྱིམ་ལུ་འགྱོ་གེ་» ཟེར་སླབ་ནི་འདི་བཏུབ་ག?"
     a: "ཁྱིམ་ཚང་དང་དྲན་ཤེས་ཉམས་པའི་ལས་འགན་ཚོགས་པ་ཚུ་གི་བསམ་འཆར་མ་འདྲཝ་འོང་། མང་ཆེ་ཤོས་ཀྱིས་དྲང་པོའི་སེམས་གསོ་དང་གཞན་ལུ་སྦྱོར་ནི་ལས་འགོ་བཙུགསཔ་ཨིན། དྲང་པོ་སླབ་པ་ཅིན་སེམས་ཁྲལ་ལྷག་སྟེ་འཕར་རུང་ཁོང་གིས་དེ་ལས་ཐར་མི་ཚུགས་པའི་སྐབས་རྐྱངམ་ཅིག་འཇམ་ཏོག་ཏོ་སྦེ་གཞན་སླབ་སྲིད། ག་ཅི་གདམ་རུང་བྱམས་པོ་དང་གཅིག་མཚུངས་སྦེ་སྤྱོད། ཁོང་གི་ཚོར་བ་ལུ་ཕབ་མ་སླབ།"
   - q: "ཁོང་ཁྱིམ་ནང་ལས་ཕྱི་ཁར་འགྱོ་ནི་ལུ་འབད་བ་ཅིན་ག་དེ་སྦེ་འབད?"
-    a: "སེམས་ཁྲལ་མེདཔ་སྦེ་བཞག ཁོང་ལུ་འགོག་ནི་ལས་མཉམ་དུ་འགྲུལ་འཁྱམ་འགྱོ། ཐུང་ཀུ་སྦེ་འགྲུལ་འཁྱམ་འགྱོ་བ་ཅིན་དེ་འབད་དགོ་མིའི་ཚོར་བ་ལྷོད་སྲིད། སྔོན་ལས་ཉེན་སྲུང་གི་གྲ་སྒྲིག་འབད། དཔེར་ན་ངོས་འཛིན་ལག་གདུབ། སྒོ་གི་དྲིལ་བུ་ དང་ཉེ་ཆར་གྱི་པར་རིས། ཁོང་མ་མཐོང་པ་ཅིན་དེ་འཕྲལ་ལས་འཚོལ། སྐར་མ་ ༡༥ གྱི་ནང་མ་མཐོང་པ་ཅིན་ཛ་དྲག་ཨང་ ༡༡༢ ལུ་ཁ་པར་རྐྱབ་སྟེ་ཁོང་ལུ་དྲན་ཤེས་ཉམས་པ་ཡོད་ཟེར་སླབ།"
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "ནམ་སྨན་པ་ལུ་ཁ་པར་རྐྱབ་དགོ?"
     a: "ཁོང་གིས་སླབ་ནི་འདི་ ཡང་ན་ཧ་ལམ་མི་ཤེས་པའི་གནས་སྟངས་འདི་གློ་བུར་དུ་འགོ་བཙུགས་པ་ཅིན་ ཡང་ན་ཆུ་ཚོད་དང་ཉིནམ་གཅིག་གཉིས་ཀྱི་ནང་ལྷག་སྟེ་ཚ་བ་ཅིན་དེ་འཕྲལ་ལས་སྨན་པ་ལུ་སླབ། དེ་ཡང་ཚ་བ། སྨན་གསརཔ་ ཡང་ན་གཅིན་ལམ་ནད་ཀྱི་རྟགས་ཚུད་པ་ཅིན་གལ་ཆེ། གློ་བུར་ཧ་ལམ་མི་ཤེས་པ་འདི་དུས་ཐོག་ལས་བདག་སྐྱོང་དགོཔ་འོང་སྲིད། སུ་ཅིག་ལུ་ཉེན་ཁ་ཡོད་པ་ཅིན་ཛ་དྲག་ཨང་ ༡༡༢ ལུ་ཁ་པར་རྐྱབ།"
 sources:
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -135,7 +138,7 @@ Alzheimer's Society གིས་འདི་འབད་དགོ་མི་འ
 
 ## ཁོང་ཕྱི་ཁར་འགྱོ་ནི་ལུ་འབད་བ་ཅིན་ཉེན་སྲུང་ག་དེ་སྦེ་འབད?
 
-ཁྱིམ་ལུ་འགྱོ་ནི་ལུ་སླབ་ནི་འདི་གིས་ལམ་ཁ་གོར་ནི་ལུ་འགྲོ་སྲིད། [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) གིས་དྲན་ཤེས་ཉམས་པ་ཅན་གྱི་མི་ ༡༠ ནང་ ༦ ཀྱིས་ཉུང་མཐའ་ཚར་གཅིག་ལམ་ཁ་གོར་སྲིད་ཟེར་ཚོད་དཔག་འབད་ཡོད།
+Asking to go home can lead to wandering. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) estimates that six in ten people living with dementia will wander at least once.
 
 **སྔོན་ལས་གྲ་སྒྲིག་འབད།**
 
@@ -144,7 +147,7 @@ Alzheimer's Society གིས་འདི་འབད་དགོ་མི་འ
 - ཉེ་ཆར་གྱི་གདོང་གི་པར་རིས་ཅིག་དང་ཁོང་འགྱོ་སྲིད་པའི་ས་གནས་ཚུ་བྲིས་བཞག དཔེར་ན་ཧེ་མའི་ཁྱིམ་ ཡང་ན་ལས་ཀ་འབད་སའི་ས་གནས།
 - ཡིད་ཆེས་ཆོག་པའི་ཁྱིམ་མཚེས་ཚུ་ལུ་སླབ་སྟེ་ཁྱོད་ཀྱི་ཁ་པར་ཨང་བྱིན།
 
-**ཁོང་མ་མཐོང་པ་ཅིན:** དེ་འཕྲལ་ལས་འཚོལ་འགོ་བཙུགས། Alzheimer's Association གིས་མི་མང་ཤོས་རང་མཱའིལ་ ༡.༥ གི་ནང་འཁོད་ལུ་མཐོང་སྲིད་ཟེར་སླབ་ཨིན། སྐར་མ་ ༡༥ གྱི་ནང་མ་མཐོང་པ་ཅིན་ཛ་དྲག་ཨང་ ༡༡༢ ལུ་ཁ་པར་རྐྱབ་སྟེ་ཁོང་ལུ་དྲན་ཤེས་ཉམས་པ་ཡོད་ཟེར་སླབ། སུ་ཅིག་ལུ་ཉེན་ཁ་ཡོད་པ་ཅིན་དེ་འཕྲལ་ལས་ ༡༡༢ ལུ་ཁ་པར་རྐྱབ།
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## ནམ་སྨན་པ་ལུ་ཁ་པར་རྐྱབ་དགོ?
 

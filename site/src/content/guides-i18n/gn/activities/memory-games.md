@@ -7,12 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Umi ñembosarái mandu'arã tapichakuérape oikovéva demensia ndive iporãve
-  oñembosaráiramo mandu'a'ỹre. Eñembosarái ta'anga joja reheve ta'anga
-  ojehechaukáva, eipuru 4 térã 6 pehẽ, peñembosarái oñondivepa ha eheja
-  puntuación. Ndahekýi ojehechakuaa peteĩ ta'anga oñemandu'a hag̃ua, upévare
-  eiporavo ñembosarái opa mba'e oĩva jehechahápe. Pe vy'a, ndaha'éi peteĩ
-  resultado, ha'e pe jehupytyrã.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "Umi ñembosarái mandu'arã ypykue oñomi umi kárta, ha upéva oha'ã pe demensia ojapo hasyvéva. Eheja umi ta'anga ojehechaukáva."
   - "Sa'ive pehẽ, ta'anga tuichave ha peteĩ poravokuaa peteĩ jeýpe omantene pe ñembosarái vy'apópe."
@@ -20,8 +19,8 @@ keyPoints:
   - "Ndaipóri ñembosarái mandu'arã ojehechaukáva oñepohano, omombegue térã omombyta demensia. Peñembosarái pórke ha'e peteĩ ára porã oñondive."
   - "Epyta vy'a gueteri aja. Ñe'ẽ umi ta'anga rehe avei ha'e peteĩ resultado porã."
 faq:
-  - q: "Mba'e ñembosarái mandu'arã iporã peteĩ tapicha oikovéva demensia ndive?"
-    a: "Peteĩ ñembosarái joja ta'anga tuicha ha ojekuaáva reheve, ikatúva opyta ojehechaukáva, Picture pairs oñemoĩva 4 térã 6 pehẽme. Ojejuhu peteĩ ta'anga mokõiháva ojehechahápe ombovy'a oñeha'ã'ỹre mandu'a pya'évare. Find the same ndahasyieterei, peteĩ ta'anga oñembojojáva 2 térã 4 poravokuaágui."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "Umi ñembosarái mandu'arã oipytyvõpa demensiape?"
     a: "Ndaipóri ñembosarái mandu'arã ojehechaukáva oñepohano, omombegue térã omombyta demensia; peteĩ jehechajey Cochrane ohechakuaa umi kuaapy tembiapokue kombutadórape oñembokatupyrýva rehegua ndaipohýiva he'i hag̃ua omboykéta demensia. Umi ñembosarái ikatu gueteri ha'e peteĩ mba'e porã ojapo hag̃ua oñondive. Eiporavo vy'a ha oñondivepa rehehápe."
   - q: "Añembosaráiva'erãpa Concentration ypykue peteĩ tapicha orekóva demensia ndive?"
@@ -80,11 +79,11 @@ Pe [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-careg
 
 ### Picture pairs (joja ta'anga ojehechaukáva reheve)
 
-[Picture pairs](/games/picture-pairs/) ha'e peteĩ ñembosarái joja ta'anga tuicha reheve ha 4 térã 12 pehẽ. Umi ta'anga ikatu opyta ojehechaukáva, upévare ha'e ojuhu hag̃ua mokõiháva, ndaha'éi oñemandu'a moõpa oĩ hague. Eñepyrũ 4 pehẽ reheve. Peteĩ tapicha etapa ñepyrũme g̃uarã ohayhúva peteĩ tembiporu hasyve, ikatu emoambue **Hidden pictures**-pe, ha katu eju jey ta'anga ojehechaukávape sapy'ánte ndavy'áiramo.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
-[Find the same](/games/find-the-same/) ohechauka peteĩ ta'anga yvategotyo ha 2 térã 4 poravokuaa iguýpe. Epoko pe oñembojojáva. Ha'e pe ñembosarái joja ndahasyivéva ko tendápe ha oñemoĩ porã umi tapichápe g̃uarã ohecháva peteĩ ta'ãnga aty tuichaiterei, umíva apytépe heta oĩva etapa paha gotyo oĩramo peteĩ tapicha ijykére.
+[Find the same](/games/find-the-same/) shows one picture at the top and two to four choices below. Tap the one that matches. It is the simplest matching game on the site and suits people who find a full grid too busy, including many in the later stages with someone beside them.
 
 ### Photo pairs (ñembosarái mandu'arã ta'anga familia reheve)
 
@@ -116,7 +115,7 @@ Umi etapa ha'e téra ndajesarekóiva hetaiterei. Ehecha mba'épa ombovy'a pe tap
 
 Ndaipóri ñembosarái mandu'arã ojehechaukáva oñepohano, omombegue térã omombyta demensia. Peteĩ [jehechajey Cochrane](https://pubmed.ncbi.nlm.nih.gov/30864747/) tembiapokue kombutadórape oñembokatupyrýva rehegua umi tapicha orekóva apytu'ũ akã mbykývape g̃uarã ohechakuaa umi kuaapy ndaipohýi he'i hag̃ua omboykéta demensia. Ore ñemyesakã [ñembosarái akã rehegua ha demensia](/brain-health/brain-games/) rehegua omyesakã mba'épa ohechauka ha ndohechaukái umi jehapykueho.
 
-Upéva ndaha'éi mba'e jaheja hag̃ua ñembosarái. Pe [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) oñe'ẽ ñepytyvõrã vy'áre ehecha hag̃ua, ndaha'éi jehupytyrãre. 10 aravo'i peve oñembojoja ta'anga ha oñeñe'ẽ hese ikatu ha'e peteĩ mba'e porã añete pe árape.
+That is not a reason to skip games. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) advises focusing on enjoyment, not achievement. Ten minutes of matching pictures and talking about them can be a genuinely good part of the day.
 
 ## Mba'épa umi ñembosarái mandu'arã tapichakuérape ndorekóiva demensia?
 

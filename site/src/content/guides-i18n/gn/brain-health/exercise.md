@@ -14,7 +14,7 @@ summary: >-
   ha'eño rehe. Eñe'ẽ pohanohára ndive remoñepyrũ mboyve peteĩ mba'e pyahu.
 keyPoints:
   - "Tapichakuéra ojepokuáva jepi oguereko jepi deménsia riesgo sa'ive, ha péva ou hetave jehapykueho ohechávagui, ndaha'éi ñeha'ãgui."
-  - "Peteĩ ñeha'ã 5 ary pukukue kakuaápe ndohechaukái mba'e iñambuéva tuicha arandu rehegua atykuéra apytépe."
+  - "A five-year exercise trial in older adults found no clear difference in thinking skills between groups."
   - "CDC ñemyesakã kakuaáva 65 ary ha hetaveguápe guarã omombe'u jepokuaa iñapytu'ũva, mbarete mombareteva ha joja rehegua; he'i avei michĩmi jepokuaa iporãve ndojapói gui."
   - "Tapichakuéra oikovéva deménsia reheve guarã, jepokuaa mbyky, ojekuaáva ha ojejapóva oñondive, peteĩ jeguata ára ha ára térã ñembosarái apyka guýgui, tuichave peteĩ papapy gui."
   - "Peteĩteĩ kakuaáva irundy apytégui peteĩ ho'a peteĩ ary pukukue, upévare oñeha'ãra joja rehe ha tenda tekorosã oñemotenonde."
@@ -59,9 +59,9 @@ Jehapykueho he'i tapichakuéra ojepokuáva jepi hasýive ohupyty hag̃ua deméns
 
 Ko'ápe ojehecha mba'éichapa pe kuaapy oĩ:
 
-- **Jehapykueho ohechávagui ou peteĩ hendápe.** Peteĩ jehechajey 58 jehapykueho rehegua, Commission omombe'úva, ohechakuaa tapichakuéra ojepokuáva jepi oguerekohague 20% rupi deménsia riesgo sa'ive. Pe iñambue tuichavéva oĩ umi tapicha ndojepokuáieterei ha umi ojapómiva michĩmi jepe apytépe.
-- **Pe joaju ikatu oho mokõi hendápe.** Commission he'i ndojepokuái ikatuha ombotuicha riesgo. Avei he'i deménsia ñepyrũ akãme, oñepyrũva heta ary oñemombe'u mboyve, ikatuha ojapo tapicha ndojepokuaséi.
-- **Ñeha'ã ndohesakãiete.** Peteĩ ñeha'ãme, 945 kakuaáva, ijyke 78 ary rupi, oñemboja'o 5 ary pukukue mokõi jey arapokõindýpe jepokuaa oñangarekóva térã peteĩ aty ambuépe. Opa rire, arandu rehegua ndojueheguaái atykuéra apytépe. Heta tapicha aty ambuévagui avei ojepokuaa, ha upéva ombohasyve pe mba'e ojehecháva ñemyesakã.
+- **Observational studies point one way.** A review of 58 studies, discussed by the Commission, found that physically active people had about a 20% lower risk of dementia. The biggest difference was between people who were almost completely inactive and those who did at least some activity.
+- **The link may run both ways.** The Commission notes that being inactive may raise risk. It also notes that the early brain changes of dementia, which start years before diagnosis, may make people less active.
+- **Trials are less clear.** In one trial, 945 older adults with an average age of 78 were assigned to five years of twice-weekly supervised exercise or to a comparison group. At the end, thinking skills did not differ clearly between the groups. Many people in the comparison group were also active, which makes the result harder to read.
 
 [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) omombe'u hesakãme. Ndojehechái joaju hesakãva jepokuaa ha Alzheimer ñangareko apytépe, ha ndaipóri kuaapy ñeha'ãgui hetaiterei ja'e hag̃ua jepokuaa oñangareko térã omomichĩha. Jepokuaa gueteri omomichĩ ho'a, ñeko'õi, diabetes, tuguy ojupíva ha tuguy atã ñeñapytĩ. Heta ko'ã mba'asy oñembojoaju avei arandu ñemomichĩ rehe.
 

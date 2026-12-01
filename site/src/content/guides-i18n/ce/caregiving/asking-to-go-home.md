@@ -4,8 +4,8 @@ seoTitle: "Деменци: «ЦӀа ваха лаьа» — муха эр ду"
 description: "Деменци йолчу стага шен цӀахь волуш а цӀа ваха лаьа муха эр ду, муха дуьйцур ду, муха гӀо дийр ду, иза ара вала гӀертахь кхерамзалла муха ларйийр ю."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Деменци йолчу стага сих-сиха «цӀа ваха лаьа» бохуш хилча, «цӀа» бохург
   дукха хьолахь кхерамзаллин синхаам бу, я хьалхалера меттиг ю. Цуьнан
@@ -29,7 +29,7 @@ faq:
   - q: "ТӀаьхьа цӀа дӀагӀур ду ала мегар дуй?"
     a: "Доьзалш а, деменцица болх беш йолу организацеш а кхузахь тайп-тайпана хета. Дукхахболчара хьалха бакъдолу а, кӀеда а дош а, тидам дӀабахар а леладо, ткъа бакъдерг цу стагана кхеташ ца хилча сингаттам бен ца боккхур болчу хенахь бен кӀеда харц дерг ца олу. ХӀуъа а хаьржича, дика а, рогӀера а хила, цуьнан бакъдолчунна забар ма йе."
   - q: "Иза цӀара ара вала гӀертахь муха дан деза?"
-    a: "Тийна хила, некъ ца бустуш цуьнца цхьаьна гӀаш лела; доцца гӀаш леларо дукха хьолахь и лаам лагӀбо. Хьалххе кхерамзаллин гӀулчаш хӀиттаде, масала ID-браслет, неӀарийн зевне а, тӀаьхьарчу хенахь даьккхина сурт а. Иза дӀавалахь, сихха леха волало, 15 минотехь ца карийча 112 зӀене, цу стагана деменци ю аьлла хаам бе."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Маца лоьран зӀе тоха еза?"
     a: "Цуьнан хаттарш я хьал кхетар цхьаьнаэшшара хийцаделча, я масех сахьтехь я деношкахь чӀогӀа телхича, лоьран зӀе сихха тоха, башха цомгашалла, керла молха, я бехкен некъийн уьнан билгалонаш хилча. Цхьаьнаэшшара хьал ца кхетар делириум хила тарло, цунна сихонца гӀо оьшу. Цхьаъ кхерамехь велахь 112 зӀене."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Alzheimer's Society хьехар до, и хаттарш маца хуьлу д�
 - ТӀаьхьарчу хенахь даьккхина уллера сурт, цуо дӀаваха тарлучу меттигийн могӀам — масала, хьалхалера цӀа я болх.
 - Тешаме лулахошна хаийта, хьан номер а ло.
 
-**Иза дӀавалахь:** сихха леха волало; Alzheimer's Association билгалдоккху, дукхахболчеран 1,5 миль гергга йолчохь каро. 15 минотехь ца карийча 112 зӀене, цу стагана деменци ю аьлла хаам бе. Цхьаъ кхерамехь велахь сихха 112 зӀене.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Маца лоьран зӀе тоха еза?
 
