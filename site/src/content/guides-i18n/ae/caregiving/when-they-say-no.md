@@ -130,7 +130,7 @@ Bēšazəm drasu paiti-zbaya yezica:
 
 Alzheimer's Association saŋhaiti vīspe bēšazahe paiti-spasyeti yaδa varəzahe dīštīm asū āiti. Family Caregiver Alliance paiti-dāiti paurva bēšazəm pərəsa, arəθra bā bēšaza-kərəta asti. Mā paurva, mā apa, mā vī-cara baēšaza a-bēšaza a-frasa.
 
-Yezica nā duš-kərəti asti ayāp bēšazahe āsitō caraiti, zbayōi 911. NIA saŋhaiti zbayārai mrūhi yaδa nā vīmanaŋha asti.
+Yezica nā duš-kərəti asti ayāp bēšazahe āsitō caraiti, zbayōi 911. NIA saŋhaiti zbayārai mrūhi yaδa nā vīmanaŋha asti. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Bavāiti yaδa a-śyōθna vispō carama?
 

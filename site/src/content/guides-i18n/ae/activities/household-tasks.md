@@ -1,31 +1,28 @@
 ---
-title: "Nmānahe vərəziš ayāuua nmānoguue"
-seoTitle: "Nmānō-vərəza ahmāi yəm harahi: Ayāuua"
-description: "Paiti-darəza, vī-baxšədra, xᵛarəθō-paiti-bərətiš nmānoguue ahmāi yəm harahi hu-baodā vərəziiante. Yāθa hu-dāraite paiti a-bīšim."
+title: "𐬑𐬀𐬥𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬚𐬀 𐬎𐬎𐬀𐬰𐬀𐬥𐬀 𐬒𐬆𐬥 𐬨𐬀𐬭𐬆𐬙𐬀𐬥 𐬫𐬋𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬌"
+seoTitle: "𐬑𐬀𐬥𐬀 𐬎𐬎𐬀𐬰𐬀𐬥𐬀 𐬒𐬆𐬥 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀: 𐬭𐬀𐬊𐬰𐬀 𐬐𐬀𐬭𐬀"
+description: "𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬥𐬌𐬛𐬀𐬚𐬀𐬥𐬀, 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥𐬀, 𐬨𐬌𐬰𐬀 𐬯𐬀𐬌𐬌𐬀𐬥𐬀 𐬎𐬙𐬀 𐬯𐬀𐬛𐬀 𐬞𐬀𐬗𐬀𐬥𐬀 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬎𐬎𐬀𐬰𐬀𐬥𐬀 𐬒𐬆𐬥 𐬨𐬀𐬭𐬆𐬙𐬀𐬥 𐬫𐬋𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬌 𐬠𐬀𐬎𐬎𐬀𐬥𐬙𐬌. 𐬐𐬀𐬚𐬀 𐬯𐬀𐬌𐬌𐬀𐬌𐬌𐬇𐬥, 𐬀𐬥𐬎𐬐𐬎𐬮𐬀𐬌𐬌𐬇𐬥 𐬎𐬙𐬀 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬛𐬀𐬭𐬀𐬌𐬌𐬇𐬥."
 section: activities
 order: 8
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Nmānahe vərəzā yaθana vastranam paiti-darəza, paiti-bərəte čātru-pərəθve,
-  aŋhvanam paiti-harəza ahmāi yəm harahi vaŋhīm aojīm dāiti.
-  Tā vərəza yā dāre hiskənti vərəziia, aēva-gāməm kərənu, dāram ca ātaram ca
-  dūrāt nidaθa, vərəziiamnəm ahmāi vaŋho yaθa ərəzvō-kərətam.
+  𐬭𐬀𐬊𐬰𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬚𐬀 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬥𐬌𐬛𐬀𐬚𐬀𐬥𐬀, 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥𐬀, 𐬨𐬌𐬰𐬀 𐬯𐬀𐬌𐬌𐬀𐬥𐬀, 𐬨𐬌𐬰𐬀 𐬨𐬀𐬭𐬆𐬰𐬀𐬥𐬀, 𐬎𐬭𐬎𐬎𐬀𐬭𐬀 𐬀𐬞 𐬛𐬀𐬥𐬀 𐬎𐬙𐬀 𐬯𐬀𐬛𐬀 𐬞𐬀𐬗𐬀𐬥𐬀 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬥𐬀 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬭𐬀𐬯𐬙𐬀 𐬛𐬀𐬛𐬀𐬥𐬙𐬌 𐬫𐬀𐬚𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬫𐬋 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬌 𐬯𐬀𐬙𐬌𐬌𐬀 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌. 𐬐𐬀𐬭𐬀 𐬫𐬋𐬌 𐬞𐬀𐬌𐬙𐬌𐬌𐬀𐬙𐬌 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙𐬀, 𐬀𐬌𐬎𐬎𐬀 𐬞𐬀𐬛𐬀 𐬀𐬌𐬎𐬎𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬙𐬌𐬖𐬭𐬀 𐬎𐬙𐬀 𐬙𐬀𐬞𐬙𐬀 𐬀𐬞𐬀𐬌𐬌𐬀 𐬛𐬏𐬭𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬎𐬙𐬀 𐬠𐬀𐬖 𐬃 𐬐𐬀𐬭𐬀 𐬎𐬎𐬀𐬰𐬀𐬙𐬀 "𐬭𐬀𐬯𐬙𐬀" 𐬥𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬙𐬀.
 keyPoints:
-  - "Nmānahe vərəza ahmāi yəm harahi dāiti manō ya nmāne aēiti, yā pouru-baodō asti yaθa ərəzvō-kərətiš."
-  - "Vərəzəm aēva-gāməm kərənu, daxštauua nōit fra-mrūiti, aipi aŋhe ya aojaiti arəzatə."
-  - "Kərətam, paiti-harəna ca varəcō dūrāt nidaθa, ātarə-gātum a-bīšim kərənu parō vərəziiāite."
-  - "Vastrā paiti-darəzitā nōit paiti-kərənuite ahmāi paitiš; yadi apipaiti kərənaoši, pasča dūrāt kərənu."
-  - "Yadi tbaēšō aēiti, a-bīšim gāməm kərənu, aipi ahmāi zruue paiti-pərəsa, aiiā aēuua-nmāne āmāta."
+  - "𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬑𐬀𐬥𐬀 𐬐𐬀𐬭𐬀 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬨𐬀𐬭𐬆𐬙𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬌𐬌𐬀 𐬎𐬙𐬀 𐬠𐬀𐬖 𐬒𐬆𐬥 𐬑𐬀𐬥𐬀 𐬀𐬥𐬎𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌, 𐬫𐬀𐬝 𐬠𐬀𐬵𐬎𐬙 𐬀𐬵𐬨𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬚𐬀 𐬐𐬀𐬭𐬀 𐬐𐬎𐬙𐬀 𐬭𐬀𐬯𐬙𐬀 𐬐𐬆𐬭𐬆𐬙𐬀."
+  - "𐬵𐬀𐬭 𐬐𐬀𐬭𐬀 𐬠𐬀 𐬀𐬌𐬎𐬎𐬀 𐬞𐬀𐬛𐬀 𐬠𐬀𐬖𐬀𐬌𐬌𐬀𐬙𐬀, 𐬛𐬀𐬭𐬱𐬀𐬌𐬌𐬀𐬙𐬀 𐬥𐬀 𐬎𐬎𐬀𐬗𐬀 𐬎𐬎𐬀𐬗𐬀𐬌𐬌𐬀𐬙𐬀, 𐬎𐬙𐬀 𐬞𐬀𐬛𐬀 𐬫𐬋 𐬛𐬎𐬱𐬎𐬎𐬀𐬭𐬀 𐬠𐬎𐬎𐬀𐬙 𐬀𐬭𐬀𐬨𐬀 𐬃 𐬖𐬭𐬀𐬵𐬌𐬙𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀."
+  - "𐬐𐬀𐬭𐬛𐬀, 𐬨𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬛𐬭𐬎𐬎𐬌𐬌𐬀 𐬎𐬙𐬀 𐬛𐬆𐬙𐬆𐬭𐬘𐬆𐬧𐬙 𐬞𐬀𐬊𐬛 𐬠𐬀𐬧𐬛𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬎𐬙𐬀 𐬞𐬀𐬌𐬱 𐬀𐬰 𐬵𐬀𐬨-𐬞𐬀𐬗𐬀𐬥𐬀 𐬀𐬝𐬀𐬭 𐬐𐬥𐬀𐬠 𐬞𐬎𐬱 𐬎𐬙𐬀 𐬯𐬎𐬎𐬀𐬌𐬌𐬀 𐬠𐬀𐬧𐬛 𐬐𐬀𐬭 𐬥𐬌𐬛𐬀𐬚𐬀𐬙𐬀."
+  - "𐬥𐬌𐬛𐬀𐬚𐬙𐬀 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬥𐬀 𐬠𐬀𐬌𐬌𐬀𐬙 𐬞𐬀𐬌𐬱 𐬨𐬀𐬭𐬆𐬙𐬀 𐬛𐬎𐬠𐬀𐬭𐬀 𐬥𐬌𐬛𐬀𐬚𐬙𐬀. 𐬀𐬖𐬀𐬭 𐬠𐬀𐬌𐬌𐬀𐬙 𐬛𐬎𐬠𐬀𐬭𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬞𐬀𐬯𐬗𐬀 𐬎𐬙𐬀 𐬛𐬏𐬭 𐬀𐬰 𐬗𐬀𐬑𐬱𐬨𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀."
+  - "𐬀𐬖𐬀𐬭 𐬐𐬀𐬭𐬀 𐬀𐬯𐬀𐬥𐬙𐬌 𐬀𐬎𐬎𐬀𐬭𐬀𐬙, 𐬠𐬀 𐬯𐬀𐬛𐬀𐬙𐬀𐬭𐬀 𐬞𐬀𐬛𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙𐬀, 𐬀𐬥𐬌𐬌𐬀 𐬰𐬨𐬀𐬥 𐬀𐬰𐬨𐬀𐬌𐬌𐬀𐬙𐬀, 𐬫𐬀 𐬵𐬀𐬨 𐬥𐬌𐬱𐬀𐬯𐬙𐬀."
 faq:
-  - q: "Kvacid nmānō-vərəzā ahmāi yəm harahi aipi vərəziiante?"
-    a: "Pouru nərəbiš vastrā paiti-darəzinti, taoxman paiti-cinanti, čātru-pərəθūm rāzaiianti, aŋhum paiti-harəzinti, uruuarā zaranunti aiiā xᵛarəθa-kərəte aŋhvan. Tā vərəza paiti-sāča yā parō kərənaot ahmāi čim aipi aojaiti. Yadi paite zrū, aēva sraoiš yaθa vastrahē paiti-darəzō paiti-bavaiti."
-  - q: "A-bīšiš asti xᵛarəθō-dānahi paiti vərəziiāite?"
-    a: "Bavaiti, yadi hu-dāraitē a-bīšim. Kərətam ca a-harəθra ca ātarəm dūrāt nidaθa, ātarə-dānam a-bīšim kərənu, ahmāi hu-dātəm vərəzəm daθa yaθana uruuarā snāiti aiiā xᵛarəθa-bāzā paiti-sāiti. Mā nē aēuua ātre nidaθa."
-  - q: "Čiš yadi nōit ərəzvō paiti-darəzaiti aiiā vī-mərənčeite?"
-    a: "Haca aēte. Baodō asti haxədra ca manō vərəzō, nōit ərəzvō-frasastiš. Yadi paiti-kərəte aēiti, ahmāt zrū paiti-dāra pasča dūrāt ahmāt ya nōit vaēnaite."
-  - q: "Čiš yadi paiti-mrūiti mā vərəziiāmi?"
-    a: "Paiti-mrūiti tbaēšəm maš vaēda aiiā fra-mərəzəm. Mā aojō dāhi. A-bīšim vərəzəm kərənu, aiiā dāθa haxədra, aiiā paiti-pərəsa vaŋhe zrū."
+  - q: "𐬐𐬀 𐬐𐬀𐬭𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬫𐬋 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬌 𐬵𐬀𐬥𐬎𐬰 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬌𐬌𐬀𐬙?"
+    a: "𐬠𐬀𐬵𐬎𐬙 𐬨𐬀𐬭𐬆𐬙𐬀 𐬵𐬀𐬥𐬎𐬰 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬥𐬌𐬛𐬀𐬚𐬀𐬥𐬙𐬌, 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬵𐬀𐬨-𐬐𐬀𐬭𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬥𐬙𐬌, 𐬗𐬀𐬨𐬗𐬀 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥𐬙𐬌, 𐬨𐬌𐬰𐬀 𐬯𐬀𐬌𐬌𐬀𐬥𐬙𐬌, 𐬨𐬌𐬰𐬀 𐬨𐬀𐬭𐬆𐬰𐬀𐬥𐬙𐬌, 𐬛𐬎𐬮 𐬞𐬀𐬐 𐬐𐬎𐬭𐬎𐬎𐬀𐬥𐬙𐬌, 𐬘𐬀𐬭𐬎 𐬐𐬎𐬭𐬎𐬎𐬀𐬥𐬙𐬌, 𐬎𐬭𐬎𐬎𐬀𐬭𐬀 𐬀𐬞 𐬛𐬀𐬥𐬀 𐬫𐬀 𐬠𐬀𐬖 𐬯𐬀𐬛𐬀 𐬞𐬀𐬗𐬀𐬥𐬀 𐬨𐬌𐬱𐬭𐬀𐬌𐬙𐬌 𐬨𐬀𐬌𐬌𐬀𐬥𐬙𐬌. 𐬐𐬀𐬭𐬀 𐬫𐬋𐬌 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬠𐬎𐬎𐬀𐬥𐬙 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙𐬀 𐬎𐬙𐬀 𐬠𐬀 𐬫𐬀 𐬥𐬏 𐬐𐬎𐬭𐬎𐬎𐬀𐬌𐬙𐬌 𐬨𐬀𐬌𐬌𐬀𐬙 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀. 𐬛𐬀𐬭 𐬞𐬀𐬯𐬗𐬌𐬥 𐬀𐬎𐬎𐬀𐬯𐬚𐬀, 𐬀𐬌𐬎𐬎𐬀 𐬞𐬎𐬥𐬀𐬭 𐬎𐬎𐬀𐬰𐬌𐬱𐬥, 𐬫𐬀𐬚𐬀 𐬥𐬀𐬞𐬐𐬌𐬥 𐬵𐬀𐬨𐬎𐬎𐬀𐬭 𐬐𐬀𐬭𐬀, 𐬨𐬀𐬌𐬌𐬀𐬙 𐬠𐬀𐬯 𐬠𐬎𐬎𐬀𐬙."
+  - q: "𐬀𐬌𐬌𐬀 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬚𐬀 𐬐𐬀𐬯𐬌-𐬗𐬌𐬙 𐬫𐬋 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬌 𐬛𐬀𐬭 𐬞𐬀𐬗𐬀𐬥𐬀-𐬑𐬀𐬥𐬀 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌?"
+    a: "𐬀𐬌𐬌𐬀, 𐬨𐬀𐬌𐬌𐬀𐬙 𐬠𐬎𐬎𐬀𐬙, 𐬠𐬀 𐬥𐬀𐬰𐬛𐬌𐬐 𐬥𐬌𐬔𐬀𐬵𐬠𐬀𐬥𐬌 𐬎𐬙𐬀 𐬭𐬀𐬯𐬙 𐬯𐬀𐬌𐬌𐬀𐬥𐬀. 𐬐𐬀𐬭𐬛𐬀, 𐬨𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬛𐬭𐬎𐬎𐬌𐬌𐬀 𐬎𐬙𐬀 𐬵𐬀𐬭 𐬗𐬌𐬰 𐬙𐬀𐬞𐬙𐬀 𐬛𐬏𐬭 𐬛𐬀𐬭𐬀𐬙𐬀, 𐬀𐬝𐬀𐬭 𐬐𐬥𐬀𐬠 𐬞𐬎𐬱 𐬫𐬀 𐬯𐬎𐬎𐬀𐬌𐬌𐬀 𐬠𐬀𐬧𐬛 𐬐𐬀𐬭 𐬥𐬌𐬛𐬀𐬚𐬀𐬙𐬀, 𐬎𐬙𐬀 𐬠𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙 𐬐𐬀𐬭 𐬛𐬀𐬛𐬀𐬙𐬀 𐬫𐬀𐬚𐬀 𐬯𐬀𐬠𐬰𐬌 𐬱𐬎𐬯𐬙𐬀𐬥, 𐬨𐬌𐬱𐬭𐬀𐬥, 𐬫𐬀 𐬞𐬌𐬌𐬀𐬮𐬀 𐬥𐬌𐬛𐬀𐬚𐬀𐬥. 𐬵𐬀𐬭𐬔𐬌𐬰 𐬀𐬎 𐬠𐬀 𐬀𐬝𐬀𐬭 𐬭𐬀𐬎𐬱𐬀𐬥 𐬙𐬀𐬥𐬵𐬀 𐬥𐬀 𐬵𐬌𐬱𐬙𐬀."
+  - q: "𐬗𐬌 𐬐𐬎𐬭𐬆𐬨 𐬀𐬖𐬀𐬭 𐬀𐬎 𐬖𐬀𐬮𐬀𐬙 𐬥𐬌𐬛𐬀𐬚𐬀𐬙 𐬫𐬀 𐬀𐬱𐬎𐬠 𐬐𐬎𐬭𐬎𐬎𐬀𐬙?"
+    a: "𐬀𐬎 𐬵𐬌𐬱𐬙𐬀 𐬠𐬎𐬎𐬀𐬙. 𐬵𐬀𐬛𐬀𐬟 𐬵𐬀𐬨-𐬠𐬎𐬛𐬀𐬥 𐬎𐬙𐬀 𐬀𐬥𐬎𐬠𐬀𐬎𐬎𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬌𐬌𐬀 𐬀𐬯𐬙𐬌, 𐬥𐬀 𐬞𐬎𐬭𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬌𐬀. 𐬀𐬖𐬀𐬭 𐬗𐬌𐬰 𐬭𐬀𐬯𐬙𐬀 𐬠𐬀𐬌𐬌𐬀𐬙 𐬛𐬎𐬠𐬀𐬭𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬞𐬀𐬯𐬗𐬀 𐬯𐬞𐬀𐬭𐬀𐬌𐬙𐬀 𐬎𐬙𐬀 𐬀𐬥𐬔𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀 𐬫𐬀𐬛𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬥𐬀 𐬛𐬌𐬛𐬀𐬌𐬙𐬌, 𐬫𐬀𐬚𐬀 𐬀𐬎 𐬑𐬎𐬛 𐬭𐬀 𐬯𐬀𐬵𐬎𐬎𐬀 𐬥𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬙."
+  - q: "𐬗𐬌 𐬐𐬎𐬭𐬆𐬨 𐬀𐬖𐬀𐬭 𐬀𐬎 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬥 𐬥𐬀 𐬐𐬎𐬥𐬀𐬙?"
+    a: "“𐬥𐬀” 𐬨𐬀𐬌𐬌𐬀𐬙 𐬨𐬀𐬥𐬀𐬙 𐬫𐬀𐬚𐬀 𐬐𐬀𐬭𐬀 𐬥𐬏 𐬠𐬀𐬵𐬎𐬙 𐬛𐬎𐬱𐬎𐬎𐬀𐬭𐬀, 𐬀𐬱𐬎𐬠 𐬫𐬀 𐬑𐬀𐬯𐬙𐬀-𐬐𐬎𐬥𐬀𐬥𐬛𐬀 𐬀𐬯𐬙𐬌. 𐬰𐬋𐬭 𐬥𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀. 𐬯𐬀𐬛𐬀𐬙𐬀𐬭𐬀 𐬭𐬏𐬞𐬀 𐬀𐬰𐬨𐬀𐬌𐬌𐬀𐬙𐬀, 𐬀𐬎 𐬭𐬀 𐬠𐬀 𐬵𐬀𐬨-𐬥𐬌𐬱𐬀𐬯𐬙𐬀𐬥 𐬥𐬌𐬨𐬀𐬥𐬙𐬀𐬥 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬫𐬀 𐬛𐬀𐬭 𐬠𐬆𐬵𐬙𐬀𐬭 𐬰𐬨𐬀𐬥 𐬛𐬎𐬠𐬀𐬭𐬀 𐬞𐬎𐬭𐬯𐬀𐬙𐬀."
 sources:
   - title: "Adapting Activities for People With Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -44,114 +41,114 @@ related: [activities/daily-routine, activities/middle-stage, activities/for-men,
 health: false
 ---
 
-Pouru martiiāka yōi nmāne daresa pouru sarada nmānəm dārayan, frazaintīm frā-bərənt, nmānoguue aojō dārayan. Yadi pərəsahe ahmāi vərəziiāite nmānō-vərəzəm, mraoti „tū nmāne aēhi“ yā aniiā ayāuua nōit aipi kərənaonti. Aēm daxštō mraoti yā vərəzā aēiti, yāθa hu-dāraite, yāθa paiti-sāčaiti yadi aojiš aēiti, aipi yāθa xᵛarəθō-dānəm ca vastrō-gātum a-bīšim harahi.
+𐬠𐬀𐬵𐬎𐬙 𐬨𐬀𐬭𐬆𐬙𐬀 𐬫𐬋𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬯𐬙𐬌 𐬛𐬀𐬵𐬀𐬐𐬀 𐬑𐬀𐬥𐬀 𐬗𐬀𐬮𐬀𐬌𐬌𐬀𐬥𐬙, 𐬐𐬎𐬎𐬀 𐬞𐬀𐬭𐬎𐬎𐬀𐬭𐬌𐬱 𐬐𐬀𐬭𐬛𐬀𐬥𐬙, 𐬫𐬀 𐬐𐬀𐬭𐬔𐬀𐬵 𐬭𐬀 𐬭𐬀𐬯𐬙 𐬛𐬀𐬱𐬙𐬀𐬥𐬙. 𐬀𐬖𐬀𐬭 𐬀𐬰 𐬀𐬎 𐬞𐬎𐬭𐬯𐬌𐬛𐬀 𐬱𐬀𐬎𐬀𐬙 𐬫𐬀𐬚𐬀 𐬠𐬀 𐬭𐬀𐬯𐬙 𐬐𐬀𐬭𐬀 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬥 𐬐𐬎𐬥𐬀𐬙, 𐬀𐬌𐬥 𐬨𐬀𐬌𐬌𐬀𐬙 𐬔𐬎𐬟𐬙 𐬫𐬀𐬚𐬀 "𐬙𐬏 𐬵𐬀𐬥𐬎𐬰 𐬠𐬀𐬖 𐬀𐬰 𐬀𐬌𐬥 𐬑𐬀𐬥𐬀 𐬵𐬀𐬯𐬙𐬌" 𐬠𐬀 𐬭𐬀𐬵𐬌 𐬐𐬀 𐬐𐬀𐬨 𐬎𐬎𐬀𐬰𐬀𐬥𐬀 𐬛𐬌𐬔𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬔𐬎𐬟𐬙. 𐬀𐬌𐬥 𐬞𐬀𐬔 𐬛𐬀𐬭𐬱𐬀𐬌𐬙 𐬐𐬀 𐬐𐬎𐬛𐬀𐬨 𐬐𐬀𐬭𐬀 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬱𐬎𐬛𐬀𐬥, 𐬗𐬎𐬥 𐬀𐬎 𐬭𐬀 𐬯𐬀𐬌𐬌𐬀𐬌𐬌𐬀𐬥, 𐬗𐬎𐬥 𐬀𐬎 𐬭𐬀 𐬠𐬀 𐬎𐬎𐬀𐬖𐬌𐬌𐬀𐬙 𐬀𐬥𐬎𐬐𐬎𐬮 𐬐𐬎𐬭𐬎𐬎𐬀𐬥, 𐬎𐬙𐬀 𐬗𐬎𐬥 𐬞𐬀𐬗𐬀𐬥𐬀-𐬑𐬀𐬥𐬀 𐬎𐬙𐬀 𐬭𐬀𐬑𐬙-𐬱𐬎𐬌 𐬭𐬀 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬛𐬀𐬭𐬀𐬥.
 
-## Čiš-ca nmānō-vərəzā ayāuuanam aēiti?
+## 𐬗𐬭𐬀 𐬭𐬀𐬊𐬰𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬚𐬀 𐬎𐬎𐬀𐬰𐬀𐬥𐬀 𐬑𐬎𐬠 𐬐𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙?
 
-Nmānō-vərəzā vaŋhō aēiti yaθa dāre hiskənti ca baodəm dārayanti. National Institute on Aging mraoti yāna-snāna, pərəθu-rāzayeiti, snāθra, vī-cinōiti paiti-vastram [daily activities people with Alzheimer's may enjoy](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease). Alzheimer's Association nidaθaiti ya čātru-pərəθūm rāzayeiti dāiti ahmāi [feel like a valued part of the household](https://www.alz.org/help-support/caregiving/daily-care/activities).
+𐬐𐬀𐬭𐬀 𐬐𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬗𐬎𐬥 𐬀𐬎 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬵𐬀𐬯𐬙𐬀𐬥𐬛 𐬎𐬙𐬀 𐬵𐬀𐬛𐬀𐬟 𐬭𐬀𐬎𐬱𐬀𐬥 𐬛𐬀𐬭𐬀𐬥𐬛. National Institute on Aging 𐬱𐬎𐬯𐬙𐬀𐬥 𐬰𐬀𐬭𐬟, 𐬨𐬌𐬰 𐬗𐬌𐬛𐬀𐬥, 𐬘𐬀𐬭𐬎 𐬐𐬀𐬭𐬛𐬀𐬥, 𐬛𐬎𐬮 𐬞𐬀𐬐 𐬐𐬀𐬭𐬛𐬀𐬥, 𐬥𐬀𐬨𐬀 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥, 𐬭𐬀𐬑𐬙 𐬥𐬌𐬛𐬀𐬚𐬀𐬥 𐬎𐬙𐬀 𐬠𐬀𐬰𐬌𐬌𐬀𐬟𐬙 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥 𐬭𐬀 𐬛𐬀𐬭 𐬨𐬌𐬌𐬀𐬥 [𐬭𐬀𐬊𐬰𐬀 𐬐𐬀𐬭𐬀 𐬐𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬠𐬀 𐬀𐬮𐬰𐬀𐬌𐬨𐬆𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬎𐬎𐬀𐬰𐬌𐬛𐬀𐬥](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) 𐬱𐬎𐬨𐬎𐬭𐬛𐬀 𐬀𐬯𐬙. Alzheimer's Association 𐬔𐬎𐬟𐬙 𐬐𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬚𐬀 𐬨𐬌𐬰 𐬗𐬌𐬛𐬀𐬥 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬠𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 [𐬀𐬥𐬎𐬠𐬀𐬎𐬎𐬀 𐬠𐬀𐬖 𐬀𐬭𐬰𐬌𐬱𐬨𐬀𐬧𐬛 𐬒𐬆𐬥 𐬑𐬀𐬥𐬀](https://www.alz.org/help-support/caregiving/daily-care/activities) 𐬀𐬎𐬎𐬌𐬌𐬀𐬞𐬀𐬥 𐬐𐬎𐬥𐬀𐬙.
 
-Vərəzəm xᵛadātam baodō dāiti frā-vərəzyaite. „Aipi-mā ahmāi vastrāi aojō daθa?“ vaŋhō paiti-mrūite yaθa „Aipi ayāuuəm kərənaoši?“
+𐬵𐬀𐬨𐬗𐬎𐬥𐬌𐬥 𐬐𐬀𐬭𐬀 𐬑𐬎𐬛 𐬛𐬌𐬮 𐬠𐬀𐬭𐬀𐬌 𐬱𐬎𐬭𐬎 𐬐𐬀𐬭𐬛𐬀𐬥 𐬛𐬀𐬭𐬀𐬙. "𐬀𐬌𐬌𐬀 𐬨𐬀 𐬭𐬀 𐬠𐬀 𐬀𐬌𐬥 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬀𐬎𐬎𐬌𐬌𐬀𐬞 𐬨𐬀𐬌𐬌𐬀𐬌?" 𐬔𐬎𐬟𐬙𐬀𐬥 𐬯𐬀𐬛𐬀𐬙𐬀𐬭 𐬀𐬯𐬙 𐬀𐬰 "𐬀𐬌𐬌𐬀 𐬨𐬌𐬑𐬎𐬀𐬵𐬌 𐬫𐬀𐬐 𐬎𐬎𐬀𐬰𐬀𐬥 𐬐𐬎𐬥𐬌?"
 
-## Kvacid nmānō-vərəzā vərəziiante?
+## 𐬐𐬎𐬛𐬀𐬨 𐬑𐬀𐬥𐬀 𐬐𐬀𐬭𐬀 𐬭𐬀 𐬀𐬰𐬨𐬀𐬌𐬌𐬀𐬥 𐬑𐬎𐬠 𐬀𐬯𐬙?
 
-Frā-vərəzya ahmāt yā parō kərənaot, aipi paiti-sāča ahmāi yā nūrəm aojaiti.
+𐬠𐬀 𐬐𐬀𐬭𐬀 𐬫𐬋𐬌 𐬨𐬀𐬭𐬆𐬙𐬀 𐬞𐬀𐬌𐬱 𐬐𐬀𐬭𐬛𐬀 𐬱𐬎𐬭𐬎 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬯𐬞𐬀𐬯 𐬀𐬎 𐬭𐬀 𐬠𐬀 𐬫𐬀 𐬥𐬏 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀𐬭𐬛 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀.
 
-### Vastrānom paiti-darəzō-ca vərəza-ca
+### 𐬭𐬀𐬑𐬙 𐬎𐬙𐬀 𐬞𐬀𐬭𐬗𐬀
 
-- **Vastrānom paiti-darəza.** Dāθa ahmāi patəm kasu-vastranam. Vastrā forgiving asti: nōit aka asti paiti-darəziti.
-- **Paiti-cinōiti taoxman.** Nidaθa čātru-pərəθue pouru. Yadi arəzatē, dāθa duua aiiā θrə̄iš vi-baodā vī-raoca.
-- **Paiti-rāzayeiti ca nidaθaiti ca.** Vastrā ca bərəzī-vastrā raozō paiti-darəziente. Aēm vaŋhō vərəziiate pasča yadi pouru gāmā arəzaiti.
+- **𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬎𐬙𐬀 𐬛𐬀𐬯𐬙-𐬨𐬀𐬮 𐬥𐬌𐬛𐬀𐬚𐬀𐬥.** 𐬫𐬀𐬐 𐬯𐬀𐬠𐬀𐬛 𐬐𐬎𐬗𐬀𐬐, 𐬵𐬀𐬨𐬎𐬎𐬀𐬭 𐬗𐬌𐬰 𐬛𐬀𐬛𐬀𐬙𐬀. 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬀𐬯𐬀𐬥 𐬵𐬀𐬯𐬙𐬀𐬥𐬛: 𐬵𐬌𐬗 𐬭𐬀𐬵 𐬖𐬀𐬮𐬀𐬙 𐬥𐬌𐬯𐬙.
+- **𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥.** 𐬫𐬀𐬐 𐬙𐬀𐬎𐬛𐬀 𐬀𐬨𐬌𐬑𐬙𐬀 𐬭𐬀 𐬠𐬀𐬭 𐬨𐬌𐬰 𐬥𐬌𐬵𐬀𐬛𐬀𐬙𐬀. 𐬀𐬖𐬀𐬭 𐬞𐬀𐬌𐬛𐬀 𐬐𐬀𐬭𐬛𐬀𐬥 𐬛𐬎𐬱𐬎𐬎𐬀𐬭 𐬱𐬀𐬎𐬀𐬙, 𐬙𐬀𐬥𐬵𐬀 𐬛𐬎 𐬫𐬀 𐬯𐬀 𐬭𐬀𐬧𐬔 𐬠𐬀𐬯 𐬐𐬀𐬭 𐬠𐬀𐬭𐬀𐬙𐬀.
+- **𐬵𐬀𐬨𐬎𐬎𐬀𐬭 𐬎𐬙𐬀 𐬗𐬌𐬛𐬀𐬥.** 𐬥𐬀𐬞𐬐𐬌𐬥, 𐬠𐬀𐬮𐬌𐬱 𐬫𐬀 𐬰𐬀𐬭𐬟-𐬞𐬀𐬐 𐬭𐬀 𐬵𐬀𐬨𐬎𐬎𐬀𐬭 𐬎𐬙𐬀 𐬗𐬌𐬛𐬀 𐬐𐬀𐬭𐬛𐬀𐬥 𐬱𐬀𐬎𐬀𐬙. 𐬀𐬌𐬥 𐬛𐬀𐬭 𐬞𐬀𐬯𐬗𐬌𐬥 𐬀𐬎𐬎𐬀𐬯𐬚𐬀 𐬑𐬎𐬠 𐬐𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬙, 𐬫𐬀𐬛𐬀 𐬥𐬌𐬛𐬀𐬚𐬀𐬥 𐬠𐬀𐬵𐬎𐬙 𐬞𐬀𐬛𐬀 𐬱𐬎𐬛𐬀 𐬀𐬯𐬙.
 
-### Xᵛarəθō-paiti-vərəzā čātru-pərəθu-ca
+### 𐬨𐬌𐬰 𐬎𐬙𐬀 𐬞𐬀𐬗𐬀𐬥𐬀-𐬑𐬀𐬥𐬀
 
-- **Čātru-pərəθu rāzayeiti.** Nidaθa aēuua dātem daxštāi aipi hō kərənaoiti. Yadi pouru asti, dāθa aēuua-gāməm: „Aēm aēvō tīdīš ahmāi tashtāi.“
-- **Vī-cinōiti xᵛarəθō-zayā.** Paiti-bərəta tīdīš, čamaš ca kərətam a-harəθra aipi vī-baxša ahmāi patō. Kərətam tiziarə dūrāt nidaθa.
-- **Huška-kərətiš tashtanam.** Tashtā a-sərəštiš aipi mərəzō vastrō dāθa a-bīšim vərəzəm.
-- **Paiti-harəzaiti pərəθūm.** Nəmra vastra aipi a-harəθra dāra. Alzheimer's Association mraoti yadi zastō pərəθūm mərəzaiti, dāθa vastram, yāθa rāmō zasto vaŋhīm vərəzəm kərənaoiti.
+- **𐬨𐬌𐬰 𐬗𐬌𐬛𐬀𐬥.** 𐬫𐬀𐬐 𐬘𐬀𐬌 𐬫𐬀𐬚𐬀 𐬥𐬀𐬨𐬎𐬥𐬀 𐬥𐬌𐬵𐬀𐬛𐬀𐬙𐬀 𐬎𐬙𐬀 𐬠𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬵𐬌𐬱𐬙𐬀 𐬐𐬀 𐬀𐬥𐬎𐬐𐬀𐬭𐬀 𐬐𐬎𐬥𐬀𐬙. 𐬀𐬖𐬀𐬭 𐬀𐬌𐬥 𐬠𐬀𐬵𐬎𐬙 𐬰𐬌𐬌𐬀𐬛 𐬀𐬯𐬙, 𐬀𐬌𐬎𐬎𐬀 𐬗𐬌𐬰 𐬛𐬀𐬙𐬀: "𐬀𐬌𐬥𐬗𐬀 𐬫𐬀𐬐 𐬗𐬀𐬧𐬔𐬀𐬮 𐬠𐬀𐬭𐬀𐬌 𐬵𐬀𐬭 𐬞𐬌𐬌𐬀𐬮𐬀."
+- **𐬗𐬀𐬨𐬗𐬀 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥.** 𐬞𐬀𐬐 𐬗𐬀𐬧𐬔𐬀𐬮, 𐬗𐬀𐬨𐬗𐬀 𐬎𐬙𐬀 𐬨𐬀𐬐𐬵𐬀𐬥 𐬐𐬀𐬭𐬛 𐬭𐬀 𐬛𐬀𐬭 𐬫𐬀𐬐 𐬰𐬀𐬭𐬟 𐬀𐬨𐬌𐬑𐬙𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀 𐬎𐬙𐬀 𐬠𐬀 𐬫𐬀𐬐 𐬙𐬀𐬑𐬙𐬀 𐬠𐬀𐬑𐬱 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬙𐬀. 𐬙𐬌𐬰 𐬐𐬀𐬭𐬛𐬀 𐬭𐬀 𐬛𐬏𐬭 𐬵𐬌𐬱𐬙𐬀.
+- **𐬰𐬀𐬭𐬟 𐬑𐬎𐬱𐬐 𐬐𐬀𐬭𐬛𐬀𐬥.** 𐬞𐬮𐬀𐬯𐬙𐬌𐬐 𐬫𐬀 𐬥𐬀-𐬱𐬌𐬐𐬀𐬯𐬙𐬀𐬥𐬌 𐬰𐬀𐬭𐬟 𐬎𐬙𐬀 𐬥𐬀𐬭𐬆𐬨 𐬛𐬀𐬯𐬙-𐬨𐬀𐬮 𐬀𐬌𐬥 𐬭𐬀 𐬫𐬀𐬐 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙 𐬐𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙.
+- **𐬨𐬌𐬰 𐬫𐬀 𐬞𐬀𐬌𐬱-𐬔𐬀𐬵 𐬞𐬀𐬐 𐬐𐬀𐬭𐬛𐬀𐬥.** 𐬫𐬀𐬐 𐬥𐬀𐬨 𐬞𐬀𐬭𐬗𐬀 𐬎𐬙𐬀 𐬭𐬀𐬎𐬱𐬀𐬥 𐬯𐬀𐬙𐬵. Alzheimer's Association 𐬞𐬌𐬱𐬥𐬵𐬀𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬀𐬖𐬀𐬭 𐬐𐬀𐬯𐬌 𐬵𐬀𐬥𐬎𐬰 𐬨𐬌𐬰 𐬭𐬀 𐬠𐬀 𐬛𐬀𐬯𐬙 𐬨𐬀𐬮𐬌𐬱 𐬨𐬀𐬌𐬌𐬀𐬙, 𐬫𐬀𐬐 𐬞𐬀𐬭𐬗𐬀 𐬞𐬌𐬱𐬐𐬀𐬱 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬫𐬀 𐬫𐬀𐬐 𐬠𐬌-𐬀𐬭𐬀𐬨 𐬎𐬎𐬀𐬰𐬌𐬱 𐬭𐬀 𐬠𐬀 𐬫𐬀𐬐 𐬎𐬞𐬀𐬐𐬀𐬭𐬌 𐬐𐬀𐬭 𐬠𐬀𐬛𐬀𐬮 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀.
 
-### Vispāiti nmāne
+### 𐬛𐬀𐬭 𐬔𐬌𐬭𐬛 𐬑𐬀𐬥𐬀
 
-- **Sərəšti-harəza.** Nəmra vastra aipi dāuru-tashta aiiā gātu-pātō.
-- **Vī-cinōiti frastem.** Dāθa frastem ahmāi vī-baxšaite: dāra, vī-kərənu, aipi zruue paiti-vaēna. Yā vaŋhō gaēθā dūrāt nidaθa.
-- **Vī-cinōiti paiti-kərətam.** Kasa ca glass ca paper paiti vī-baxša.
-- **Vərəzaiti gaēθanam.** Kasu-snāθra paiti nmānahe paiti-zbarō yadi padā ərəzvō asti.
-- **Uruuarā āpō dāiti.** Kasu āpō-dāna ahmāi uruuarā dāiti yā a-bīšim aēiti.
+- **𐬛𐬎𐬮 𐬞𐬀𐬐 𐬐𐬀𐬭𐬛𐬀𐬥.** 𐬫𐬀𐬐 𐬥𐬀𐬭𐬆𐬨 𐬛𐬎𐬮-𐬞𐬀𐬐 𐬎𐬙𐬀 𐬗𐬀𐬧𐬛 𐬯𐬙𐬎𐬎𐬀𐬭 𐬯𐬀𐬙𐬵, 𐬫𐬀𐬚𐬀 𐬨𐬌𐬰 𐬐𐬀𐬵𐬎𐬎𐬀 𐬫𐬀 𐬐𐬌𐬙𐬀𐬠-𐬙𐬀𐬑𐬙𐬀.
+- **𐬥𐬀𐬨𐬀 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥.** 𐬥𐬀𐬨𐬀𐬌 𐬠𐬌-𐬀𐬭𐬰𐬌𐬱 𐬎𐬙𐬀 𐬐𐬀𐬙𐬀𐬮𐬀𐬔 𐬭𐬀 𐬠𐬀𐬭𐬀𐬌 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥 𐬛𐬀𐬛𐬀𐬙𐬀: 𐬥𐬌𐬔𐬀𐬵 𐬛𐬀𐬱𐬙𐬀𐬥, 𐬠𐬀𐬰𐬌𐬌𐬀𐬟𐬙, 𐬞𐬀𐬯𐬗𐬀 𐬎𐬎𐬀𐬰 𐬐𐬀𐬭𐬛𐬀𐬥. 𐬭𐬀𐬯𐬙 𐬵𐬌𐬯𐬀𐬠 𐬎𐬙𐬀 𐬗𐬀𐬐 𐬭𐬀 𐬛𐬌𐬔𐬀𐬭 𐬘𐬀 𐬥𐬌𐬔𐬀𐬵 𐬛𐬀𐬭𐬀𐬙𐬀.
+- **𐬠𐬀𐬰𐬌𐬌𐬀𐬟𐬙 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥.** 𐬞𐬀𐬐 𐬐𐬀𐬥, 𐬠𐬎𐬙𐬀𐬮 𐬎𐬙𐬀 𐬐𐬀𐬖𐬀𐬛 𐬭𐬀 𐬠𐬀 𐬘𐬎𐬛𐬀 𐬯𐬀𐬙𐬮 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬙𐬀.
+- **𐬘𐬀𐬭𐬎 𐬐𐬀𐬭𐬛𐬀𐬥.** 𐬫𐬀𐬐 𐬐𐬎𐬗𐬀𐬐 𐬘𐬀𐬭𐬎 𐬛𐬀𐬭 𐬵𐬌𐬌𐬀𐬙 𐬫𐬀 𐬞𐬀𐬗𐬀𐬥𐬀-𐬑𐬀𐬥𐬀 𐬰𐬀𐬨𐬌𐬥, 𐬀𐬖𐬀𐬭 𐬙𐬀𐬭𐬀𐬰𐬎 𐬯𐬙𐬎𐬎𐬀𐬭 𐬀𐬯𐬙.
+- **𐬎𐬭𐬎𐬎𐬀𐬭𐬀 𐬀𐬞 𐬛𐬀𐬥𐬀.** 𐬫𐬀𐬐 𐬐𐬎𐬗𐬀𐬐, 𐬯𐬀𐬠𐬎𐬐 𐬀𐬞-𐬐𐬀𐬥 𐬎𐬙𐬀 𐬗𐬀𐬧𐬛 𐬎𐬭𐬎𐬎𐬀𐬭 𐬛𐬀𐬭 𐬛𐬀𐬯𐬙𐬭𐬀𐬯 𐬀𐬯𐬀𐬥.
 
-### Xᵛarəθa-kərətiš a-bīšiš vi-dāraθra
+### 𐬯𐬀𐬛𐬀 𐬞𐬀𐬗𐬀𐬥 𐬠𐬀 𐬥𐬌𐬔𐬀𐬵𐬠𐬀𐬥𐬌
 
-Xᵛarəθa-kərətiš vaŋhīm manō bərəiti. NIA mraoti dāθa ahmāi xᵛarəθō-taoxma hañ-jamanē, maza, vī-raocayeiti, aiiā mraoti aniiāi yāθa xᵛarəθəm kərənaoiti. Vaŋhī vərəzā aēiti:
+𐬞𐬀𐬗𐬀𐬥 𐬨𐬀𐬌𐬌𐬀𐬙 𐬟𐬎𐬎𐬌 𐬎𐬙𐬀 𐬑𐬎𐬱 𐬀𐬥𐬎𐬠𐬀𐬎𐬎𐬀 𐬠𐬀𐬰 𐬀𐬎𐬎𐬀𐬭𐬀𐬙. NIA 𐬞𐬌𐬱𐬥𐬵𐬀𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬵𐬌𐬱𐬙𐬀 𐬠𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬐𐬀𐬭 𐬎𐬎𐬀𐬰𐬀𐬙 𐬫𐬀𐬚𐬀 𐬘𐬀𐬨𐬎 𐬀𐬎𐬎𐬀𐬭𐬛𐬀𐬥, 𐬀𐬧𐬛𐬀𐬰𐬀 𐬔𐬌𐬭𐬌𐬟𐬙𐬀𐬥, 𐬀𐬨𐬌𐬑𐬙𐬀𐬥 𐬎𐬙𐬀 𐬭𐬌𐬑𐬙𐬀𐬥, 𐬫𐬀 𐬙𐬀𐬥𐬵𐬀 𐬠𐬀 𐬛𐬌𐬔𐬀𐬭𐬌 𐬔𐬎𐬟𐬙 𐬗𐬎𐬥 𐬫𐬀𐬐 𐬛𐬎𐬯𐬙 𐬑𐬎𐬭𐬀𐬐 𐬭𐬀 𐬐𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥 𐬱𐬀𐬎𐬀𐬙. 𐬑𐬎𐬠 𐬐𐬀𐬭𐬀 𐬀𐬌𐬥𐬀𐬥𐬛:
 
-- snāiti uruuarā aiiā zaranu
-- kərənuite mazam aiiā salat
-- čis-baxšaiti uruuarā
-- rāzayeiti haptahə karəna
-- nidaθaiti dāuru-kərət ahmāi
-- xᵛarəθō-bərətiš pizza paiti
+- 𐬯𐬀𐬠𐬰𐬌 𐬫𐬀 𐬨𐬌𐬎𐬎𐬀 𐬱𐬎𐬯𐬙𐬀𐬥
+- 𐬑𐬀𐬨𐬌𐬭 𐬫𐬀 𐬯𐬀𐬮𐬀𐬛 𐬨𐬌𐬱𐬭𐬀𐬥
+- 𐬐𐬀𐬵𐬎 𐬗𐬌𐬛𐬀𐬥
+- 𐬥𐬀𐬥 𐬠𐬀 𐬐𐬎𐬥𐬛 𐬐𐬀𐬭𐬛 𐬨𐬀𐬮𐬌𐬛𐬀𐬥
+- 𐬑𐬀𐬨𐬌𐬭 𐬐𐬎𐬐𐬌 𐬭𐬀 𐬠𐬀𐬭 𐬯𐬌𐬥𐬌 𐬥𐬌𐬵𐬀𐬛𐬀𐬥
+- 𐬠𐬀𐬮𐬀𐬌 𐬞𐬌𐬙𐬰𐬀 𐬭𐬀 𐬥𐬌𐬵𐬀𐬛𐬀𐬥
 
-Yadi maza arəzatē, Alzheimer's Association mraoti tū fra-kərənu maza aipi dāθa ahmāi aniiām gāməm, yaθana vi-rāzayeiti.
+𐬀𐬖𐬀𐬭 𐬀𐬧𐬛𐬀𐬰𐬀 𐬔𐬌𐬭𐬌𐬟𐬙𐬀𐬥 𐬛𐬎𐬱𐬎𐬎𐬀𐬭 𐬱𐬀𐬎𐬀𐬙, Alzheimer's Association 𐬞𐬌𐬱𐬥𐬵𐬀𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬱𐬎𐬨𐬀 𐬀𐬧𐬛𐬀𐬰𐬀 𐬭𐬀 𐬙𐬀𐬨𐬀𐬨 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀 𐬎𐬙𐬀 𐬞𐬀𐬯 𐬀𐬰 𐬀𐬥 𐬫𐬀𐬐 𐬞𐬀𐬛𐬀 𐬛𐬌𐬔𐬀𐬭 𐬛𐬀𐬛𐬀𐬙𐬀, 𐬫𐬀𐬚𐬀 𐬨𐬌𐬱𐬭𐬀𐬥.
 
-## Yāθa nmānō-vərəzəm hu-kərəntahi ahmāi?
+## 𐬗𐬎𐬥 𐬫𐬀𐬐 𐬐𐬀𐬭 𐬭𐬀 𐬯𐬀𐬌𐬌𐬀𐬌𐬌𐬀𐬥 𐬫𐬀𐬚𐬀 𐬑𐬎𐬠 𐬞𐬌𐬱 𐬭𐬀𐬎𐬀𐬙?
 
-1. **Vaŋhūm zrū vi-cina.** Paiti-sāča ahmāt zrū yadi aēm rāmo ca drvo asti. Pouru martiiāka aēm asne bavaiti.
-2. **Kərənu a-harəθra gātu.** Aēuua vərəz, aēuua pərəθu, naēciš aniiō.
-3. **Paiti-yāsa, mā aojō mrūiti.** „Aipi-mā ahmāi vərəzāi aojō daθa“ vaŋhō yaθa „Nūrəm vastrā paiti-darəza.“
-4. **Daxšta parō.** Paiti-darəza aēuua vastram gāθwya, pasča dāθa ahmāi aniiā. Daxšta vaŋhō asti yaθa frasastiš.
-5. **Aēuua-gāməm dāθa.** Pouru sraoiš arəzaiti. Paiti-dāra aēuua gāməm parō aniiām mrūši.
-6. **Haxədra vərəziiata.** Vərəz haxədra daθa baodō nmānoguue, nōit vi-dāraya.
-7. **Mrūi paiti vərəzəm, nōit ərəzvō-kərətam.** „Aēm vaŋhō nəmro asti“ aiiā „Mrūi-mā yāθa parō vastrā dārayahi“ bərəiti vaŋhūm manō a-bīšim.
+1. **𐬰𐬨𐬀𐬥 𐬭𐬀𐬯𐬙 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙𐬀.** 𐬠𐬀𐬑𐬱𐬌 𐬀𐬰 𐬭𐬎𐬰 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙𐬀 𐬐𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬥𐬀𐬨𐬀 𐬀𐬭𐬀𐬨 𐬎𐬙𐬀 𐬀𐬭𐬀𐬨𐬌𐬛𐬀 𐬀𐬯𐬙. 𐬠𐬀𐬭𐬀𐬌 𐬠𐬀𐬵𐬎𐬙 𐬨𐬀𐬭𐬆𐬙𐬀 𐬀𐬌𐬥 𐬯𐬎𐬠𐬀𐬵 𐬀𐬯𐬙.
+2. **𐬘𐬀 𐬭𐬀 𐬞𐬀𐬐 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀.** 𐬫𐬀𐬐 𐬐𐬀𐬭, 𐬫𐬀𐬐 𐬯𐬀𐬙𐬵, 𐬵𐬌𐬗 𐬗𐬌𐬰 𐬀𐬟𐬰𐬎𐬛𐬀 𐬠𐬀𐬭 𐬨𐬌𐬰 𐬥𐬀.
+3. **𐬥𐬌𐬨𐬀𐬥𐬙𐬀𐬥 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬥𐬀 𐬟𐬀𐬭𐬨𐬀𐬥 𐬛𐬀𐬛𐬀𐬥.** "𐬀𐬌𐬌𐬀 𐬨𐬀 𐬭𐬀 𐬠𐬀 𐬀𐬌𐬥 𐬀𐬎𐬎𐬌𐬌𐬀𐬞 𐬨𐬀𐬌𐬌𐬀𐬌" 𐬠𐬆𐬵𐬙𐬀𐬭 𐬀𐬯𐬙 𐬀𐬰 "𐬥𐬏 𐬎𐬎𐬀𐬑𐬙 𐬭𐬀𐬑𐬙 𐬥𐬌𐬛𐬀𐬚𐬀𐬥 𐬀𐬯𐬙."
+4. **𐬥𐬀𐬑𐬎𐬯𐬙𐬌𐬥 𐬭𐬀 𐬥𐬌𐬱𐬀𐬥 𐬛𐬀𐬛𐬀𐬙𐬀.** 𐬫𐬀𐬐 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬭𐬀 𐬀𐬵𐬌𐬯𐬙𐬀 𐬥𐬌𐬛𐬀𐬚𐬀𐬙𐬀, 𐬯𐬞𐬀𐬯 𐬛𐬎𐬎𐬎𐬎𐬎𐬨𐬌𐬥 𐬭𐬀 𐬛𐬀𐬛𐬀𐬙𐬀. 𐬥𐬌𐬱𐬀𐬥 𐬛𐬀𐬛𐬀𐬥 𐬭𐬀𐬎𐬱𐬀𐬥𐬙𐬀𐬭 𐬀𐬰 𐬱𐬀𐬭𐬵 𐬛𐬀𐬛𐬀𐬥 𐬀𐬯𐬙.
+5. **𐬀𐬌𐬎𐬎𐬀 𐬞𐬀𐬛𐬀 𐬛𐬀𐬭 𐬫𐬀𐬐 𐬰𐬨𐬀𐬥 𐬛𐬀𐬛𐬀𐬙𐬀.** 𐬠𐬀𐬵𐬎𐬙 𐬟𐬀𐬭𐬨𐬀𐬥 𐬫𐬀𐬐𐬠𐬀𐬭𐬀 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬯𐬀𐬭𐬔𐬀𐬭𐬛𐬀𐬥 𐬐𐬀𐬭𐬛. 𐬞𐬌𐬱 𐬀𐬰 𐬥𐬀𐬨 𐬠𐬎𐬭𐬛𐬀𐬥 𐬞𐬀𐬛𐬀 𐬛𐬎𐬎𐬎𐬎𐬎𐬨 𐬯𐬞𐬀𐬭𐬀𐬌𐬙𐬀.
+6. **𐬞𐬀𐬵𐬮𐬎 𐬠𐬀 𐬞𐬀𐬵𐬮𐬎 𐬐𐬀𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀.** 𐬵𐬀𐬨𐬀𐬥 𐬐𐬀𐬭 𐬭𐬀 𐬥𐬀𐬰𐬛 𐬫𐬀𐬐𐬛𐬌𐬔𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥 𐬵𐬀𐬨𐬭𐬀𐬵𐬌 𐬀𐬯𐬙, 𐬥𐬀 𐬥𐬌𐬔𐬀𐬵𐬠𐬀𐬥𐬌.
+7. **𐬛𐬀𐬭𐬠𐬀𐬭𐬀 𐬐𐬀𐬭 𐬔𐬀𐬞 𐬰𐬀𐬛𐬀𐬙𐬀, 𐬥𐬀 𐬛𐬀𐬭𐬠𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬌𐬀.** "𐬀𐬌𐬥 𐬠𐬀𐬵𐬎𐬙 𐬥𐬀𐬭𐬆𐬨 𐬵𐬀𐬯𐬙𐬀𐬥𐬛" 𐬫𐬀 "𐬠𐬀 𐬨𐬀 𐬔𐬎𐬟 𐬐𐬀 𐬗𐬎𐬥 𐬞𐬀𐬭𐬗𐬀-𐬑𐬀𐬥𐬀 𐬭𐬀 𐬥𐬌𐬔𐬀𐬵 𐬨𐬌𐬛𐬀𐬱𐬙𐬌" 𐬔𐬀𐬞 𐬭𐬀 𐬠𐬌 𐬀𐬰𐬨𐬀𐬌𐬌𐬀𐬥 𐬥𐬌𐬨𐬀𐬥𐬙𐬀𐬥 𐬨𐬀𐬌𐬌𐬀𐬙.
 
-## Yāθa vərəzəm haŋ-kərənahī yadi aojiš aēiti?
+## 𐬗𐬎𐬥 𐬐𐬀𐬭𐬀 𐬭𐬀 𐬠𐬀 𐬎𐬎𐬀𐬖𐬌𐬌𐬀𐬙 𐬙𐬀𐬎𐬀𐬥𐬀𐬌𐬌𐬌 𐬀𐬥𐬎𐬐𐬎𐬮 𐬐𐬎𐬭𐬎𐬎𐬀𐬥?
 
-Aojiš paite zrū aēiti aipi asni asni. Alzheimer's Association nidaθaiti rāmō-vərəzəm a-bīšim kərənuite pasča yadi aojiš mərəzaiti.
+𐬙𐬀𐬎𐬀𐬥𐬀𐬌𐬌𐬌 𐬠𐬀 𐬔𐬎𐬛𐬀𐬭 𐬰𐬨𐬀𐬥 𐬎𐬙𐬀 𐬵𐬀𐬙𐬀 𐬭𐬎𐬰 𐬠𐬀 𐬭𐬎𐬰 𐬛𐬌𐬔𐬀𐬭 𐬨𐬌𐬱𐬀𐬎𐬀𐬥𐬙. Alzheimer's Association 𐬞𐬌𐬱𐬥𐬵𐬀𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬵𐬀𐬨𐬭𐬀𐬵 𐬠𐬀 𐬞𐬌𐬱𐬭𐬀𐬟𐬙 𐬠𐬌𐬨𐬀𐬭𐬌 𐬠𐬀 𐬯𐬀𐬛𐬀𐬙𐬀𐬭, 𐬠𐬌𐬱𐬙𐬀𐬭 𐬞𐬎𐬥𐬀𐬭 𐬐𐬀𐬭𐬀 𐬭𐬀𐬎𐬀𐬥 𐬱𐬀𐬎𐬌𐬨.
 
-| Yadi aēm arəzaiti | Kərənu aēm ahmāt |
+| 𐬀𐬖𐬀𐬭 𐬀𐬌𐬥 𐬛𐬎𐬱𐬎𐬎𐬀𐬭 𐬱𐬎𐬛𐬀 𐬀𐬯𐬙 | 𐬀𐬌𐬥 𐬭𐬀 𐬠𐬀 𐬘𐬀𐬌 𐬀𐬥 𐬀𐬰𐬨𐬀𐬌𐬌𐬀𐬙𐬀 |
 | --- | --- |
-| Paiti-darəzaiti bərəzantō vastrā | Paiti-darəzaiti kasu-vastrā aiiā rāzayeiti |
-| Čātru-pərəθūm vī-rāzayeiti | Nidaθaiti aēuua vastram paitiš |
-| Vī-cinōiti frastem | Hāñ-cinōiti pouru aēuua gātu |
-| Kərənaoiti xᵛarəθəm vispəm | Mazaiti aiiā vaēnaiti ca cašaiti |
-| Snāiti vispəm nmānem | Paiti-harəzaiti aēuua pərəθūm |
-| Vərəziiate naēciš aojō | Haxədra āmāta aipi vaēnaiti |
+| 𐬠𐬎𐬰𐬎𐬭𐬔 𐬭𐬀𐬑𐬙 𐬥𐬌𐬛𐬀𐬚𐬀𐬥 | 𐬛𐬀𐬯𐬙-𐬨𐬀𐬮 𐬫𐬀 𐬥𐬀𐬞𐬐𐬌𐬥 𐬵𐬀𐬨𐬎𐬎𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥 |
+| 𐬙𐬀𐬨𐬀𐬨 𐬨𐬌𐬰 𐬗𐬌𐬛𐬀𐬥 | 𐬠𐬀𐬭𐬀𐬌 𐬵𐬀𐬭 𐬘𐬀 𐬫𐬀𐬐 𐬥𐬀𐬞𐬐𐬌𐬥 𐬥𐬌𐬵𐬀𐬛𐬀𐬥 |
+| 𐬥𐬀𐬨𐬀 𐬭𐬀 𐬠𐬀 𐬛𐬀𐬯𐬙𐬀 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥 | 𐬞𐬀𐬐𐬀𐬙 𐬭𐬀 𐬠𐬀 𐬫𐬀𐬐 𐬙𐬀𐬎𐬛𐬀 𐬗𐬌𐬛𐬀𐬥 |
+| 𐬛𐬀𐬯𐬙𐬎𐬭 𐬞𐬀𐬌𐬭𐬀𐬎𐬌 𐬐𐬀𐬭𐬛𐬀𐬥 | 𐬨𐬌𐬱𐬭𐬀𐬥, 𐬫𐬀 𐬛𐬌𐬛𐬀𐬥 𐬎𐬙𐬀 𐬗𐬀𐬱𐬥𐬌 𐬔𐬌𐬭𐬌𐬟𐬙𐬀𐬥 𐬛𐬀𐬭 𐬰𐬨𐬀𐬥 𐬞𐬀𐬗𐬀𐬥 |
+| 𐬙𐬀𐬨𐬀𐬨 𐬰𐬀𐬨𐬌𐬥 𐬭𐬀 𐬘𐬀𐬭𐬎 𐬐𐬀𐬭𐬛𐬀𐬥 | 𐬫𐬀𐬐 𐬐𐬎𐬗𐬀𐬐 𐬨𐬌𐬰 𐬭𐬀 𐬞𐬀𐬐 𐬐𐬀𐬭𐬛𐬀𐬥 |
+| 𐬀𐬯𐬮𐬀𐬥 𐬐𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥 | 𐬠𐬀 𐬱𐬎𐬨𐬀 𐬥𐬌𐬱𐬀𐬯𐬙𐬀𐬥 𐬎𐬙𐬀 𐬵𐬀𐬨𐬭𐬀𐬵𐬌 𐬐𐬀𐬭𐬛𐬀𐬥 𐬛𐬀𐬭 𐬰𐬨𐬀𐬥 𐬐𐬀𐬭 𐬱𐬎𐬨𐬀 |
 
-Vaēnaiti paiti-bavaiti. NIA mraoti pouru nərəbiš vaēnaiti rāzəm dāiti, aipi aēm vaŋhō haxədra asti.
+𐬛𐬌𐬛𐬀𐬥 𐬵𐬀𐬨 𐬵𐬌𐬯𐬀 𐬀𐬯𐬙. NIA 𐬌𐬀𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬠𐬀𐬭𐬌 𐬨𐬀𐬭𐬆𐬙𐬀 𐬙𐬀𐬥𐬵𐬀 𐬛𐬌𐬛𐬀𐬥 𐬭𐬀 𐬛𐬎𐬯𐬙 𐬨𐬌𐬛𐬀𐬭𐬀𐬥𐬛, 𐬎𐬙𐬀 𐬀𐬌𐬥 𐬫𐬀𐬐 𐬭𐬀𐬵 𐬑𐬎𐬠 𐬠𐬀𐬭𐬀𐬌 𐬵𐬌𐬯𐬀 𐬔𐬌𐬭𐬌𐬟𐬙𐬀𐬥 𐬀𐬯𐬙.
 
-## Yāθa nmānō-vərəzəm a-bīšim harahi?
+## 𐬗𐬎𐬥 𐬐𐬀𐬭𐬀𐬌 𐬑𐬀𐬥𐬀 𐬭𐬀 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬥𐬌𐬔𐬀𐬵 𐬛𐬀𐬭𐬀𐬥?
 
-A-bīšiš pourum aēiti, paitiš xᵛarəθō-dānahi. NIA [home safety tips for Alzheimer's caregivers](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) mraoti:
+𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬥𐬀𐬑𐬎𐬯𐬙 𐬀𐬯𐬙, 𐬎𐬎𐬌𐬰𐬀 𐬛𐬀𐬭 𐬞𐬀𐬗𐬀𐬥𐬀-𐬑𐬀𐬥𐬀. [𐬞𐬀𐬧𐬛𐬵𐬀𐬌 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬑𐬀𐬥𐬀 𐬠𐬀𐬭𐬀𐬌 𐬞𐬀𐬭𐬀𐬯𐬙𐬀𐬭𐬀𐬥 𐬀𐬮𐬰𐬀𐬌𐬨𐬆𐬭](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) 𐬀𐬰 NIA 𐬀𐬌𐬥 𐬭𐬀 𐬛𐬀𐬭 𐬠𐬀𐬭 𐬨𐬌𐬔𐬌𐬭𐬀𐬙:
 
-- Dūrāt nidaθa harəθra a-vaŋhūm, aipi vastrō-snāna yā kərənaoiti yaθa xᵛarəθa.
-- Nidaθa kərətam, karətō ca zayā a-bīšim dūrāt.
-- Ātarə-gātu a-bīšim kərənu aipi a-bīšiš fra-dāiti nidaθa.
-- Nidaθa daxštəm „Mā“ aiiā „Garəmō“ paiti ātarə-dāna, yā nōit ātarəm bərəiti.
-- Āpō garəmō-dāite 49°C (120°F) nidahi yāθa nōit saocaiiāite.
-- Dūrāt nidaθa dāuru-xᵛarəθa yā vaēnaiti yaθa xᵛarəθəm.
+- 𐬨𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬛𐬭𐬎𐬎𐬌𐬌𐬀 𐬭𐬀, 𐬵𐬀𐬨𐬭𐬀𐬵 𐬠𐬀 𐬞𐬀𐬊𐬛𐬵𐬀𐬌 𐬛𐬆𐬙𐬆𐬭𐬘𐬆𐬧𐬙 𐬭𐬀𐬑𐬙, 𐬠𐬀𐬧𐬛 𐬫𐬀 𐬛𐬏𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬗𐬎𐬥 𐬀𐬎 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬵𐬀𐬨𐬗𐬎𐬥 𐬱𐬌𐬭𐬌𐬥𐬌 𐬛𐬌𐬛𐬀 𐬱𐬀𐬎𐬀𐬥𐬛.
+- 𐬐𐬀𐬭𐬛𐬀, 𐬐𐬀𐬌𐬗𐬌 𐬎𐬙𐬀 𐬀𐬠𐬰𐬀𐬭𐬵𐬀𐬌 𐬠𐬀𐬭𐬟𐬌 𐬭𐬀 𐬛𐬀𐬭 𐬫𐬀𐬐 𐬘𐬀 𐬠𐬀𐬧𐬛 𐬥𐬌𐬔𐬀𐬵 𐬛𐬀𐬭𐬀𐬙𐬀.
+- 𐬠𐬀𐬭𐬀𐬌 𐬀𐬝𐬀𐬭 𐬐𐬥𐬀𐬠𐬵𐬀𐬌 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙𐬀 𐬎𐬙𐬀 𐬫𐬀𐬐 𐬐𐬮𐬌𐬛 𐬑𐬎𐬛𐬐𐬀𐬭 𐬠𐬀𐬭𐬀𐬌 𐬠𐬀𐬧𐬛 𐬱𐬎𐬛𐬀𐬥 𐬀𐬟𐬰𐬀𐬌𐬌𐬀𐬙𐬀.
+- 𐬥𐬌𐬱𐬀𐬥𐬀𐬌 "𐬀𐬌𐬯𐬙" 𐬫𐬀 "𐬠𐬀𐬵𐬎𐬙 𐬔𐬀𐬭𐬆𐬨" 𐬥𐬀𐬰𐬛 𐬀𐬎𐬎𐬀𐬥, 𐬙𐬎𐬯𐬙𐬀𐬭 𐬎𐬙𐬀 𐬀𐬎𐬙𐬎 𐬥𐬌𐬵𐬀𐬛𐬀𐬙𐬀, 𐬠𐬀 𐬔𐬎𐬥𐬀 𐬐𐬀 𐬀𐬎 𐬥𐬀 𐬙𐬀𐬎𐬀𐬥𐬀𐬥𐬛 𐬀𐬝𐬀𐬭 𐬔𐬌𐬭𐬌𐬟𐬙𐬀𐬥.
+- 𐬔𐬀𐬭𐬆𐬨𐬐𐬎𐬥 𐬀𐬞 𐬭𐬀 𐬠𐬀 120°F 𐬙𐬀𐬥𐬰𐬌𐬨 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀 𐬫𐬀𐬚𐬀 𐬑𐬀𐬙𐬀𐬭 𐬯𐬎𐬰𐬌𐬱 𐬐𐬀𐬨 𐬱𐬀𐬎𐬀𐬙.
+- 𐬨𐬌𐬎𐬎𐬀 𐬨𐬀𐬯𐬥𐬎𐬎𐬌 𐬎𐬙𐬀 𐬀𐬵𐬀𐬥-𐬱𐬌𐬐𐬀𐬮 𐬨𐬀𐬔𐬥𐬀𐬙𐬌𐬯 𐬭𐬀 𐬛𐬏𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬗𐬎𐬥 𐬀𐬎 𐬨𐬀𐬌𐬌𐬀𐬧𐬙 𐬑𐬎𐬭𐬛𐬀𐬥𐬌 𐬛𐬌𐬛𐬀 𐬱𐬀𐬎𐬀𐬥𐬛.
 
-Aipi aniiā vaŋhī dāiti:
+𐬗𐬀𐬧𐬛 𐬀𐬛𐬀𐬙 𐬐𐬀𐬭𐬌 𐬛𐬌𐬔𐬀𐬭 𐬵𐬀𐬨 𐬀𐬎𐬎𐬌𐬌𐬀𐬞 𐬨𐬀𐬌𐬌𐬀𐬧𐬙:
 
-- Nmāne āmāta yadi ātarə-gātu aiiā tizi-zayā vərəziiante.
-- Dāθa a-sərəšti tashta paiti pərəθūm.
-- Harəza zəm a-huška ca a-harəθra yadi snāiti.
-- Yadi martiiāka parō zayā dārayat, Alzheimer's Association mraoti dūrāt nidaθa a-vaŋhīm ahmāt vərəzō-gātu, yāθa a-bīšim dāuru paiti-mərəzaiti.
+- 𐬵𐬀𐬭𐬔𐬀𐬵 𐬐𐬀 𐬀𐬝𐬀𐬭, 𐬀𐬎𐬎𐬀𐬥 𐬫𐬀 𐬙𐬌𐬰 𐬀𐬠𐬰𐬀𐬭 𐬛𐬀𐬭 𐬐𐬀𐬭 𐬀𐬯𐬙 𐬛𐬀𐬭 𐬵𐬀𐬨𐬀𐬥 𐬀𐬙𐬀𐬟 𐬠𐬀𐬱𐬀𐬙𐬀.
+- 𐬠𐬀𐬭𐬀𐬌 𐬑𐬎𐬱𐬐 𐬐𐬀𐬭𐬛𐬀𐬥 𐬎𐬙𐬀 𐬨𐬌𐬰 𐬗𐬌𐬛𐬀𐬥 𐬀𐬰 𐬰𐬀𐬭𐬟𐬵𐬀𐬌 𐬥𐬀-𐬱𐬌𐬐𐬀𐬯𐬙𐬀𐬥𐬌 𐬐𐬀𐬭 𐬠𐬀𐬭𐬀𐬙𐬀.
+- 𐬛𐬀𐬭 𐬰𐬨𐬀𐬥 𐬘𐬀𐬭𐬎 𐬫𐬀 𐬞𐬀𐬐 𐬐𐬀𐬭𐬛𐬀𐬥 𐬰𐬀𐬨𐬌𐬥 𐬭𐬀 𐬑𐬎𐬱𐬐 𐬎𐬙𐬀 𐬞𐬀𐬐 𐬥𐬌𐬔𐬀𐬵 𐬛𐬀𐬭𐬀𐬙𐬀.
+- 𐬀𐬖𐬀𐬭 𐬨𐬀𐬭𐬆𐬙𐬀 𐬞𐬌𐬱 𐬀𐬰 𐬀𐬠𐬰𐬀𐬭 𐬐𐬀𐬭 𐬨𐬌𐬐𐬀𐬭𐬛, Alzheimer's Association 𐬞𐬌𐬱𐬥𐬵𐬀𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬗𐬌𐬰𐬵𐬀𐬌 𐬑𐬀𐬙𐬀𐬭𐬥𐬀𐬐 𐬭𐬀 𐬀𐬰 𐬐𐬀𐬭𐬔𐬀𐬵 𐬛𐬏𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀, 𐬫𐬀𐬚𐬀 𐬫𐬀𐬐 𐬯𐬎𐬭𐬀𐬑𐬱𐬌𐬙 𐬐𐬀𐬭, 𐬵𐬀𐬨𐬗𐬎𐬥 𐬫𐬀𐬐 𐬙𐬀𐬑𐬙𐬀 𐬗𐬎𐬠 𐬭𐬀 𐬵𐬀𐬨𐬎𐬎𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥, 𐬵𐬀𐬥𐬎𐬰 𐬎𐬎𐬀𐬰𐬌𐬛𐬀 𐬱𐬀𐬎𐬀𐬙.
 
-## Čiš yadi nōit ərəzvō vərəziiāte?
+## 𐬗𐬌 𐬐𐬎𐬭𐬆𐬨 𐬀𐬖𐬀𐬭 𐬀𐬎 "𐬖𐬀𐬮𐬀𐬙" 𐬐𐬎𐬥𐬀𐬙?
 
-Haca aēte. Vastrā paiti-darəzita θrə̄iš nōit duua aipi paiti-darəzita asti. Alzheimer's Association ərəzvō mraoti: čiš aēiti asti haxədra ca manō vərəzō, nōit yadi vastrā ərəzvō dāraitē. Yadi paiti-kərəte aēiti, paiti-dāra pasča ahmāt zrū dūrāt ahmāt ya nōit vaēnaite.
+𐬀𐬎 𐬭𐬀 𐬵𐬌𐬱𐬙𐬀 𐬠𐬎𐬎𐬀𐬙. 𐬫𐬀𐬐 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬐𐬀 𐬠𐬀 𐬯𐬀 𐬠𐬀𐬑𐬱 𐬠𐬀 𐬘𐬀𐬌 𐬛𐬎 𐬥𐬌𐬛𐬀𐬚𐬙𐬀 𐬱𐬎𐬛𐬀 𐬀𐬯𐬙, 𐬵𐬀𐬥𐬎𐬰 𐬫𐬀𐬐 𐬥𐬌𐬛𐬀𐬚𐬙𐬀 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬀𐬯𐬙. Alzheimer's Association 𐬭𐬀𐬎𐬱𐬀𐬥 𐬨𐬌𐬔𐬎𐬌𐬌𐬀𐬙: 𐬵𐬀𐬛𐬀𐬟 𐬵𐬀𐬨-𐬠𐬎𐬛𐬀𐬥 𐬎𐬙𐬀 𐬀𐬥𐬎𐬠𐬀𐬎𐬎𐬀 𐬎𐬞𐬀𐬐𐬀𐬭𐬌 𐬀𐬵𐬨𐬌𐬌𐬀𐬙 𐬛𐬀𐬭𐬀𐬙, 𐬥𐬀 𐬀𐬌𐬥𐬐𐬀 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬭𐬀𐬯𐬙 𐬥𐬌𐬛𐬀𐬚𐬙𐬀 𐬱𐬎𐬛𐬀 𐬀𐬥𐬛 𐬫𐬀 𐬥𐬀. 𐬀𐬖𐬀𐬭 𐬗𐬌𐬰 𐬭𐬀𐬯𐬙𐬀 𐬠𐬀𐬌𐬌𐬀𐬙 𐬛𐬎𐬠𐬀𐬭𐬀 𐬐𐬀𐬭𐬛, 𐬞𐬀𐬯𐬗𐬀 𐬯𐬞𐬀𐬭𐬀𐬌𐬙𐬀 𐬎𐬙𐬀 𐬀𐬥𐬔𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀 𐬫𐬀𐬛𐬀 𐬨𐬀𐬭𐬆𐬙𐬀 𐬥𐬀 𐬛𐬌𐬛𐬀𐬌𐬙𐬌, 𐬫𐬀𐬚𐬀 𐬀𐬎 𐬑𐬎𐬛 𐬭𐬀 𐬯𐬀𐬵𐬎𐬎𐬀 𐬥𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬙.
 
-Paiti-mrūiti ahmāt zrū mərəzaiti vaŋhūm manō. „Spās-tē, aēm vazrəkəm aojō asti“ vispāiti ərəzvō asti mrūiti.
+𐬛𐬀𐬭 𐬵𐬀𐬨𐬀𐬥 𐬛𐬀𐬨 𐬯𐬀𐬵𐬎𐬎𐬀 𐬐𐬀𐬭𐬛𐬀𐬥 𐬨𐬀𐬌𐬌𐬀𐬙 𐬫𐬀𐬐 𐬐𐬀𐬭 𐬑𐬎𐬱 𐬭𐬀 𐬠𐬀 𐬫𐬀𐬛𐬔𐬀𐬭𐬌 𐬀𐬰 𐬀𐬥𐬗𐬀 𐬐𐬀 𐬀𐬰 𐬛𐬀𐬯𐬙 𐬭𐬀𐬟𐬙𐬀 𐬀𐬯𐬙 𐬠𐬀𐬛𐬀𐬮 𐬐𐬎𐬥𐬀𐬙. "𐬯𐬞𐬀𐬯, 𐬀𐬌𐬥 𐬫𐬀𐬐 𐬠𐬎𐬰𐬎𐬭𐬔 𐬀𐬎𐬎𐬌𐬌𐬀𐬞 𐬀𐬯𐬙" 𐬥𐬀𐬰𐬛𐬌𐬐 𐬵𐬀𐬨𐬌𐬱𐬀 𐬭𐬀𐬯𐬙 𐬗𐬌𐬰 𐬀𐬯𐬙 𐬐𐬀 𐬔𐬎𐬟𐬙𐬀𐬥 𐬱𐬀𐬎𐬀𐬙.
 
-## Kadā paiti-asnuuāma?
+## 𐬐𐬀𐬌 𐬠𐬀𐬌𐬌𐬀𐬙 𐬀𐬌𐬯𐬙𐬀𐬛?
 
-Paiti-asnuua yadi vaēnahi tbaēšəm, arəzatəm aiiā tašō-manō. Frā-paiti-asnuua vaŋhō asti, nōit aka. Tū aipi:
+𐬀𐬌𐬯𐬙𐬀𐬛 𐬫𐬀 𐬠𐬀𐬛𐬀𐬮 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀 𐬫𐬀𐬛𐬀 𐬥𐬌𐬱𐬀𐬥𐬀𐬌 𐬀𐬯𐬀𐬥𐬙𐬌, 𐬑𐬀𐬯𐬙𐬀𐬔𐬌 𐬫𐬀 𐬎𐬎𐬀𐬖𐬌𐬛𐬀 𐬛𐬌𐬮 𐬛𐬌𐬛𐬀 𐬱𐬀𐬎𐬀𐬙. 𐬰𐬎𐬛 𐬙𐬀𐬨𐬀𐬨 𐬐𐬀𐬭𐬛𐬀𐬥 𐬫𐬀𐬐 𐬞𐬀𐬌𐬙𐬌𐬌𐬀 𐬑𐬎𐬠 𐬀𐬯𐬙, 𐬥𐬀 𐬱𐬌𐬐𐬀𐬯𐬙. 𐬱𐬎𐬨𐬀 𐬨𐬀𐬌𐬌𐬀𐬌𐬛:
 
-- a-bīšim gāməm dāhi
-- aēhi rāzanahi, yaθana gāθā aiiā xᵛāstram
-- paiti-pərəsa aniiasni aiiā pasča
-- aēuua-nmāne haxədra āmāta
+- 𐬠𐬀 𐬫𐬀𐬐 𐬯𐬀𐬛𐬀𐬙𐬀𐬭 𐬞𐬀𐬛𐬀 𐬎𐬎𐬀𐬭𐬀𐬌𐬌𐬀𐬙𐬀
+- 𐬠𐬀 𐬗𐬌𐬰 𐬀𐬭𐬀𐬨𐬌𐬛𐬀, 𐬵𐬀𐬨𐬗𐬎𐬥 𐬙𐬀𐬭𐬀𐬥𐬀 𐬫𐬀 𐬫𐬀𐬐 𐬞𐬌𐬌𐬀𐬮𐬀 𐬐𐬀𐬵𐬎𐬎𐬀, 𐬭𐬀𐬎𐬀𐬥 𐬱𐬎𐬛𐬀𐬥
+- 𐬞𐬀𐬯𐬗𐬀 𐬫𐬀 𐬛𐬀𐬭 𐬭𐬎𐬰 𐬛𐬌𐬔𐬀𐬭 𐬛𐬎𐬠𐬀𐬭𐬀 𐬀𐬰𐬨𐬀𐬌𐬌𐬀𐬙𐬀
+- 𐬙𐬀𐬥𐬵𐬀 𐬠𐬀 𐬵𐬀𐬨 𐬥𐬌𐬱𐬀𐬯𐬙𐬀𐬥
 
-Yadi aēm mrūiti „mā“, mā aojō kərənu. Vaēna [what to do when they say no](/caregiving/when-they-say-no/) yā vaŋhīm gāθwya paiti-mrūiti.
+𐬀𐬖𐬀𐬭 𐬨𐬀𐬭𐬆𐬙𐬀 "𐬥𐬀" 𐬔𐬎𐬟𐬙, 𐬰𐬋𐬭 𐬥𐬀 𐬐𐬎𐬭𐬎𐬎𐬀𐬙𐬀. 𐬠𐬀𐬭𐬀𐬌 𐬭𐬀𐬵𐬵𐬀𐬌 𐬥𐬀𐬭𐬆𐬨 𐬞𐬀𐬯𐬎𐬑 𐬛𐬀𐬛𐬀𐬥 [𐬗𐬌 𐬐𐬀𐬭 𐬐𐬎𐬭𐬎𐬎𐬀𐬥 𐬫𐬀𐬛𐬀 𐬀𐬎 "𐬥𐬀" 𐬔𐬎𐬟𐬙](/caregiving/when-they-say-no/) 𐬭𐬀 𐬠𐬠𐬌𐬥𐬀𐬙𐬀.
 
-## Rāmō-dāiti a-xᵛarəθa rāzanam
+## 𐬀𐬟𐬰𐬎𐬛𐬀𐬌 𐬯𐬀𐬛𐬀 𐬠𐬀𐬭𐬀𐬌 𐬫𐬀𐬐 𐬛𐬀𐬨 𐬀𐬭𐬀𐬨𐬙𐬀𐬭
 
-Yadi tanu-vərəza nōit bavaiti, vī-baxša aipi rāzo ahmāi pərəθu. [Sort Together](/games/sort-together/) dāiti pata paiti xᵛarəθō-dānō aiiā uruuarā-gātu, aipi [Picture Pairs](/games/picture-pairs/) asti a-bīšiš vī-baxša vazrəka daxšta a-zruue. [Conversation Cards](/games/conversation-cards/) dāiti paiti-pərəsa nmāne ca nərəbyō yā vaŋhō aēiti xᵛarəθəm pasča vərəza.
+𐬫𐬀𐬛𐬀 𐬐𐬀𐬭𐬵𐬀𐬌 𐬙𐬀𐬥𐬌 𐬨𐬎𐬨𐬐𐬌𐬥 𐬥𐬀 𐬠𐬀𐬱𐬀𐬥𐬛, 𐬎𐬎𐬌𐬗𐬌𐬛𐬀𐬥 𐬎𐬙𐬀 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥 𐬵𐬀𐬥𐬎𐬰 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬥𐬘𐬀𐬨 𐬱𐬎𐬛. [Sort Together](/games/sort-together/) 𐬵𐬌𐬱𐬙𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀 𐬗𐬌𐬙𐬭𐬀 𐬭𐬀 𐬠𐬀 𐬯𐬀𐬠𐬀𐬛𐬵𐬀𐬌 𐬞𐬀𐬗𐬀𐬥𐬀-𐬑𐬀𐬥𐬀 𐬫𐬀 𐬠𐬀𐬖 𐬠𐬀𐬰𐬌𐬟𐬙𐬀𐬥𐬛, 𐬎𐬙𐬀 [Picture Pairs](/games/picture-pairs/) 𐬫𐬀𐬐 𐬥𐬀𐬭𐬆𐬨 𐬠𐬀𐬰𐬌 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬐𐬀𐬭𐬛𐬀𐬥 𐬠𐬀 𐬠𐬎𐬰𐬎𐬭𐬔 𐬗𐬌𐬙𐬭𐬀 𐬎𐬙𐬀 𐬠𐬌 𐬰𐬨𐬀𐬥-𐬯𐬀𐬥𐬘 𐬀𐬯𐬙. [Conversation Cards](/games/conversation-cards/) 𐬠𐬀𐬰 𐬞𐬎𐬭𐬯𐬌𐬱𐬥𐬵𐬀 𐬛𐬀𐬭𐬠𐬀𐬭𐬀 𐬑𐬀𐬥𐬀 𐬎𐬙𐬀 𐬐𐬎𐬎𐬀 𐬛𐬀𐬭𐬀𐬙 𐬐𐬀 𐬞𐬀𐬯 𐬀𐬰 𐬐𐬀𐬭 𐬠𐬀 𐬫𐬀𐬐 𐬞𐬌𐬌𐬀𐬮𐬀 𐬐𐬀𐬵𐬎𐬎𐬀 𐬑𐬎𐬠 𐬵𐬀𐬨-𐬐𐬀𐬭 𐬨𐬀𐬌𐬌𐬀𐬧𐬙.
 
-Ahmāi aojō nmānahe zrū, vaēna ahmākam daxštəm [calm daily routine](/activities/daily-routine/). Pouru ayāuua ahmāi zrū, vaēna [middle-stage activities](/activities/middle-stage/).
+𐬠𐬀𐬭𐬀𐬌 𐬀𐬎𐬎𐬌𐬌𐬀𐬞 𐬛𐬀𐬭 𐬔𐬎𐬥𐬘𐬀𐬥𐬌𐬛𐬀𐬥 𐬐𐬀𐬭𐬀 𐬛𐬀𐬭 𐬭𐬎𐬰, [𐬭𐬀𐬵𐬥𐬀𐬨𐬀 𐬭𐬀𐬊𐬰𐬀 𐬭𐬎𐬰𐬀𐬥𐬀 𐬀𐬭𐬀𐬨](/activities/daily-routine/) 𐬭𐬀 𐬠𐬠𐬌𐬥𐬀𐬙𐬀. 𐬠𐬀𐬭𐬀𐬌 𐬀𐬧𐬛𐬌𐬱𐬀𐬵𐬀𐬌 𐬠𐬌𐬱𐬙𐬀𐬭 𐬠𐬀 𐬀𐬎𐬎𐬀𐬯𐬚𐬀, [𐬎𐬎𐬀𐬰𐬀𐬥𐬀𐬌 𐬨𐬌𐬌𐬀𐬥𐬀 𐬀𐬎𐬎𐬀𐬯𐬚𐬀](/activities/middle-stage/) 𐬭𐬀 𐬠𐬠𐬌𐬥𐬀𐬙𐬀.

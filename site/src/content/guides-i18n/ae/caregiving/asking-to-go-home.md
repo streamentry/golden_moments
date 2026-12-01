@@ -1,36 +1,36 @@
 ---
-title: "yadā martiyō manō-vərəzō nmānem gantum pərəsaiti"
-seoTitle: "nmānem gantum pərəsaiti: cit̰ vaocāma"
-description: "ciθra martiyō nmāne ahmī aipipərəsaiti nmānem gantum, cit̰ vaocāma, vərəzyā rāmayanti, utā yaθa drvō haurvaiti yadā fracaraiti."
+title: "Yaθa maṣ̌iiō xraθβa-vīraxtō dǝmāi jasaiti"
+seoTitle: "Xraθβa-vīraxtō dǝmāi jasaiti: kaθa vāxš"
+description: "Kaθa maṣ̌iiō xraθβa-vīraxtō dǝmāi jasaiti, yaθa hə̄m paiti.vāxš, šāntiia kāriia yāiš upāitīm, uta yaθa hąm.varəta yaθa hāu aēiti."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
-  yadā martiyō yahe manō miθō vərəzyaiti nmānem gantum paiti-pərəsaiti,
-  "nmānem" bawaeiti a-təbaēšahe manō ayāp pairyō-zravā nmānam, nōit̰ katahe asti.
-  mā paiti-ərənauš aēte nmāne santi. manō gərəzanam zānahi, vaoca tvām drvō ahi,
-  pərəsa nmānahe raθwiya, pascaēta nərəbuyō patifracā paiti-cisi, haurvąm fra-vācim,
-  xᵛarəθam, caratam ayāp yāskəm. pərəsa šudəm, taršnam, maēzam ayāp duxram.
-  yezi afrasāxštō pairi-bavaiti, baēšazəm zbayahi.
+  Yaθa maṣ̌iiō xraθβa-vīraxtō dǝmāi jasaiti, “dǝma” bāzuua aṣ̌aiia-šāntīm vā
+  parō-frasnāitiš dǝmąm maēniiaiti, nōit dǝmąm nmānahe. Mā hə̄m paiti.vāxš
+  yat̰ hāu dǝmāi asti. Hə̄m manahīm paiti.zānā, aṣ̌aiiatąm dā, dǝmąm frasā,
+  pasca hə̄m šāntiia paiti.bara: cithrā̊, gāθā̊, xᵛarəθəm, fraša-vāzəm vā
+  hupairīm kāriiąm. Būjəm, apąm, varəzānąm vā dardəm paiti.dī. Yaθa aēša
+  sūra vīspaiti āhiti, hə̄m baēšaząm zbayā.
 keyPoints:
-  - "\"nmānem gantum vasəmi\" bawaeiti \"nōit̰ a-təbaēšo ayāp rāmo ahmi,\" nōit̰ nmānahe gātuš."
-  - "paiti-ərənuiš aēte nmāne santi aipiča a-ramnahe daδāiti. manō-sahvahe paiti-vaoca."
-  - "vaoca aēibyō mrūire nmānahe raθwiya, pascaēta daδāhi patifracā, vācim, xᵛarəθam, caratam ayāp kərənaoiti."
-  - "haurva cišciţ yō vīraozyeiti: šudəm, taršnam, maēzam, sādrā, garəməm ayāp saotəm, xšnaoθrəm, šaocəm."
-  - "yezi aipi-xšafne pairi-bavaiti, raocō-vīkāšahe asti; dašnō daθrō utā uxšan raocō avayeiti."
-  - "drvō haurva yezi bərəjaiti fra-caraiti, utā baēšazəm zbayāhi afrasāxštahe parō-karštō."
+  - "“Azəm dǝmāi jasāmi” bāzuua maēniiaiti “Azəm nōit aṣ̌aiia-šāntō ahmi”, nōit nmānahe aδrəm."
+  - "Paiti.vācəm vā dātūm yat̰ hāu dǝmāi asti bāzuua dušxᵛarəθąm vərəzyeiti. Manahīm paiti.vāxš."
+  - "Frasā yat̰ hāu dǝmąm vaxšaiti, pasca cithrā̊, gāθā̊, xᵛarəθəm, fraša-vāzəm vā hupairīm kāriiąm frabərə."
+  - "Yat̰ vərəzīm aēiti paiti.dī: būjəm, apąm, varəzānąm, dardəm, garəməm vā sarətəm, xšmaēšəm, frašumaitīm."
+  - "Yaθa aēša hama asniia apərə-nmāne āhiti, aēša hušxᵛafna-sundowning bavaiti; stāitiia dātūm uta hu-raocō upāitīm."
+  - "Yaθa hāu aēiti frā, hąm.varəθąm pairi.karš; yaθa vīspaiti vīciθəm, baēšaząm zbayā."
 faq:
-  - q: "ciθra mātā yahe manō miθō vərəzyaiti nmānem gantum paiti-pərəsaiti yadā nmāne ahmī asti?"
-    a: "manō-vərəzō dəmānam xᵛaēpaithyō an-āzātō karanaoti, utā martiyāka aipiča manente aipizrvāne parō-ayānō. \"nmānem\" bawaeiti apərənāyuhe katahva ayāp drvatātam utā a-təbaēšəm manō. ahmāi sahvānē paiti-vacō vaheh asti yaθa aēibyō didašti yaθa ahmī santi."
-  - q: "cit̰ vaocāma yadā aēte pərəsaiti nmānem gantum?"
-    a: "mrūhi \"aδa drvō ahi, utā azəm tvām nipāmi,\" pascaēta \"vaoca mē nmānahe raθwiya.\" srvahi, patifracā ayāp vācim fra-daδāhi, utā xᵛarəθam xᵛastahe ayāp caratam kasukəm daδāhi. pairi-hara \"tvām nmāne ahi\" yaθa arəzānō, yō aēibyō sahyāiti aēte duš-ravanhō santi."
-  - q: "aipi ərəžūm nōit̰-aša mruye ku nmānem pasca aipyeiti?"
-    a: "hazaŋhō utā handāmāna paiti-frasi vīvānante. paoirī ašəm vīspō-rāmam utā vahehim paθam daδente, utā rāmyam a-zrvānam daδente yadā ərəžūm bīməm daδāiti yim martiyō nōit̰ vīraozyeiti. yaθa vasahi, hu-manō utā a-vərəzō bva, utā mā zāxšyąm daδāhi aēšąm haithyāi."
-  - q: "yezi katahe frā-carənti cit̰ kərənava?"
-    a: "ramna bva utā hada aēibyō cara mā aēibya paiti-stāna; carahe kasukō aipiča vasnam rāmāiti. haurvō-daθrəm parō zrvāne nidaδāhi, yaθa nāman-aivi-xšnaoθram, dvarō-avānam, utā patifracā nūnam. yezi vī-merəncite, pasca zbayahi, utā 112 zbayahi yezi 15 zrvā-kasvō nōit̰ vindo, mrūhi martiyō manō-vərəzō asti."
-  - q: "kaδā baēšazəm zbayāma?"
-    a: "baēšazəm aēšąm mošu zbayāhi yezi pərəsano ayāp a-zanditātō afrasāxštō pairi-bavaiti ayāp asnim-zrvāne duš-vərəzō bavaiti, aipiča tapahe, nūna-baēšazahe, ayāp maēza-pahišhe daxštāiš. afrasāxšto duš-manō bavaiti dāman-āpātō yō mošu baēšazəm vaśmi. 112 zbayāhi yezi kascit̰ bīmō-patitō asti."
+  - q: "Kaθa mā̊ mātā xraθβa-vīraxtā hama frasaiti yat̰ dǝmāi jasaiti, yaθa hāu dǝmāi asti?"
+    a: "Xraθβō.vīraxtəm nmānā̊ zānaēibiiō vīspaēibiiō apərə daēδiiaiti, uta maṣ̌iiāka bāzuua parō-frasnāitiš aiβišāitīm manaṇti. “Dǝma” yūš dǝmąm vā aṣ̌aiia-šāntīm maēniiaiti. Aētat̰ manahīm paiti.vācəm vaŋhat̰, nōit yat̰ kuθra asti vaxšaiti."
+  - q: "Kaθa vāxš yaθa hāu dǝmāi jasaiti frasaiti?"
+    a: "Vaxš: “Tūm aṣ̌aiiō ahī aētahmi, uta azəm haθra tūm ahmi”, pasca “Mē dǝmąm vaxš.” Sraoša, cithrąm vā gāθąm vā haṇkərə, uta apąm vā fraša-vāzəm frabərə. Mā “Tūm dǝmāi ahī” vaxš yaθa paiti.vācəm, yat̰ hə̄m aṣ̌auuaŋhəm kərənaoiti."
+  - q: "Šiiaoθanəm asti vā yat̰ vaxšāma “pasca dǝmāi jasāma”?"
+    a: "Xᵛaētuuō uta xraθβa-vīraxtəm hąm.sādarā̊ aētahmi vīciθra. Bauuå aṣ̌auua šāntīm uta vīmānəm paoirīm varəzaṇti, uta aṣ̌auua arazūm yauua yaθa aṣ̌aiia hāu maṣ̌iiəm dušxᵛarəθąm dāiti yąm hāu nōit vīciθaiti. Yat̰ varəzaēši, hušāntō uta stāitō bava, uta hāu daēnąm mā apaxšaiia."
+  - q: "Yaθa hāu nmānāt̰ aēiti frā?"
+    a: "Šāntō bava uta haθra hə̄m vāzā, mā hə̄m paiti.stā. Fraša-vāzō bāzuua aēnąm manahīm šāntaēiti. Paouruua hąm.varəθąm pairi.karš, yaθa ID zasta-bandəm, duuarə-šraoθrąm uta nauuąm cithrąm. Yaθa maṣ̌iiō apaiiata, nazdištā̊ aṣ̌aiia-asahiiō paiti.dī, haθra yat̰ nmatānaēibiiō pāδaēibiiō vā aɱāiia-frasāstīm sūra dāhi. Mā stāitəm xšafnəm paiti.barā yaθa frasāhi."
+  - q: "Kaδa baēšaząm zbayāni?"
+    a: "Hə̄m baēšaząm sūra zbayā yaθa frasnāitiš vā apərə-manahīm sūra vā bauua tarō ahmat̰ vā aiianāt̰ vā auua vərəzyeiti, vispə̄šca yaθa garəməm, nauuąm baēšazəm vā varəzānąm-uruuāθa-dušxᵛarəθahe daēθrā̊. Sūra apərə-manahīm delirium bavaiti, yat̰ aɱāiia-upastąm xšāiiaiti. Yaθa kašcit̰ aēnahe asti, 911 zbayā."
 sources:
   - title: "'I want to go home' - What to say to someone with dementia in care"
     publisher: "Alzheimer's Society"
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -67,87 +70,87 @@ related: [activities/visiting, caregiving/repeated-questions, caregiving/late-da
 health: false
 ---
 
-"nmānem gantum vasəmi." pouru-hazaŋhibyō aēte vāxš saxtō sraomanē asti, aipiča yadā martiyō yim nipāhi xᵛaēpaithye hanjamane āmata asti. vīspā-zrvāne bavaiti ahmī yaēšąm manō miθō vərəzyaiti, utā rāma, hu-kərəta paθā santi yaθa paiti-vaocāma. aēva paitišmarana dašnāiti cit̰ tē vācō sahyante, cit̰ vaocāma, vərəzyā yā ahmī zrvāne avayeiti, utā yaθa drvō haurvaiti.
+“Azəm dǝmāi jasāmi.” Bauuå xᵛaētubiiō aēša mazištəm dušxᵛarəθəm vacō asti sraošanāi, vispə̄šca yaθa maṣ̌iiō yąm tūm upa.barəhi hāu xᵛahe nmāne nišasta. Aēša bāzuua āhiti, aēša vīspešu xraθβō.vīraxtahe raθβōiš āhiti, uta šāntā̊ huparā̊ upāitīš asti paiti.vācāi. Aēša saiti frasnāiti yat̰ aēte vacō bāzuua maēniieṇti, kaθa vāxš, kāriia yāiš nūrąm upāitīm, uta yaθa aṣ̌aiiō bava yaθa hāu aēiti frā.
 
-## ciθra martiyō yahe manō miθō vərəzyaiti nmānem gantum paiti-pərəsaiti?
+## Kaθa maṣ̌iiō xraθβa-vīraxtō hama dǝmāi jasaiti?
 
-paoirī, "nmānem" sahyate sahvanəm nōit̰ aēva katahva. Alzheimer's Society dašnāiti yaθa a-təbaēšəm utā drvatātam, ayāp parō-zrvāhe nmānam, nōit̰ gātuš aēva. manō-vərəzō dəmānam xᵛaēpaithyō an-āzātō karanaoti, utā martiyō aipiča manente aipizrvāne parō-ayānō, yadā nmānem apərənāyuhe katahva bavat̰ ayāp yaθa frazaintīm harire.
+Bāzuua, “dǝma” manahīm asti, nōit asahīm. Alzheimer's Society vaxšaiti yat̰ aēša šāntīm uta aṣ̌aiiatąm maēniiaiti, vā parō-frasnāitiš dǝmąm, nōit nmānəm. Xraθβō.vīraxtəm zānaēibiiō nmānā̊ apərə daēδiiaiti, uta maṣ̌iiō bāzuua parō-aiβišāitīm manaite, yaθa dǝma yūš dǝma vā asti yaθra hāu xᵛahe puθrə̄ vaərəδaiiat.
 
-aēte vācō aipiča dašnente cišcit̰ anyō nūnam dafna asti: šudō, taršno, maēzam vasəmi, sādrāhe asti, hāmō ayāp saoto, šaoco, aēvō-caratō, tarsu, ayāp xšnauθrahe vərəzō. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) sädrā, xšnauθrəm, aēvō-caratam, daθrahe parō-karštəm utā baēšazā paiti a-ramnahe dašnāiti.
+Aēte vacō bāzuua vaēδaiieṇti yat̰ nūrąm aṇiiō dušxᵛarəθəm asti: hāu būjəm vā apąm vā varəzānąm vā xšāiiaiti, dardəm aŋhaiti, garəmō vā sarətō asti, frašumaitō, aēuuō, tarsštō, vā xšmaēša paiti.bastō. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) dardəm, xšmaēšəm, aēuuatąm, dātūm vīciθəm uta baēšazā̊ uxšiieitiš kāranā̊ uxšiieiti.
 
-## cit̰ vaocāma yadā aēte pərəsaiti nmānem gantum?
+## Kaθa vāxš yaθa hāu dǝmāi jasaiti frasaiti?
 
-manō-sahvahe paiti-vaoca, nōit̰ aēva vācim. [Family Caregiver Alliance](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) paiti-sahvāiti mā paiti-ərənauš aēte a-dāta santi: sahyam aēšąm haithīm asti, pascaēta a-təbaēšam utā rāmam daδāhi, pascaēta nərəbuyō vərəzyahi.
+Manahīm paiti.vāxš, nōit vacō. [Family Caregiver Alliance](https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/) upāiti vaxšaiti mā maṣ̌iiaŋhəm paiti.vaxš yat̰ hāu aṣ̌auuō nōit asti: hə̄m manahīm aṣ̌auua asti, aētahmāt̰ paoirīm šāntīm uta aṣ̌aiiatąm dā, pasca šāntiia vīmāna.
 
-vācō yā avayeiti:
+Vacō yāiš bāzuua upāitīm:
 
-- **nāman sahyam.** "sravate yaθa nmānem aivi-pərəsi."
-- **a-təbaēšəm daδāhi.** "aδa drvō ahi, utā azəm tvām nipāmi." [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) kaskəm vācim dašnāiti "aδa drvō ahi."
-- **parō-zrvānam pərəsa.** "vaoca mē nmānahe raθwiya. cit̰ gātava xᵛarəθō-dānahe bavat̰?" pərəsano parō-zrvānahe vaheh asti yaθa nūna-ayānō.
-- **hada kərənava.** "paoirī xᵛarəm hu-xᵛarəθam," ayāp "aipi mām avayahi aēibyō vastraēibyō?"
+- **Manahīm nāmā.** “Sraošāmi yat̰ tūm dǝmąm manaēši.”
+- **Aṣ̌aiiatąm dā.** “Tūm aṣ̌aiiō ahī aētahmi, uta azəm haθra tūm ahmi.” [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/anxiety-agitation) hupairīm vacō “Tūm aṣ̌aiiō ahī aētahmi” upāiti vaxšaiti.
+- **Smarə frasā.** “Mē dǝmąm vaxš. Kaθa tə̄m xᵛarəθa-gātūm āhat?” Parō-frasnāitiš dǝmąm frasnāitiš bāzuua hušāntara asti yat̰ nūrąm frasnāitibiiō.
+- **Haθra kāriiąm frabərə.** “Paouruua haθra caēšąm pīāma”, vā “Māi upāitīm dāhi aētaēšąm vastrā̊?”
 
-garəmō xšnaoθrō utā zasto paiti bāzāu, yezi drafšəm xšnāute, frayō yaθa vācō vaocāiti.
+Hušāntō srāuuō uta zasto bazāuui, yaθa hāu spašəm xšnāuti, bāzuua vacōibiiō bauua vaxšaiti.
 
-## cit̰ pairi-harāma?
+## Kaθa mā varəzaēmi?
 
-- **paiti-ərəno ayāp sahvano.** "aδa nūnam naono ahi" ayāp "aēte nmānem tvām 40 sardō asti" aēibyō pərəsa yō manō-vərəzō saxtō gərəwnāiti, utā sahyāiti aēte duš-ravanhō santi.
-- **paiti-pərəso.** "nōit̰ paitišmarahi?" ayāp "cit̰ asti nāman-gātuš?" bīməm daδāiti.
-- **dvarəm paiti-apayeiti tərəsantō.** yezi aēte bərəjaiti frā-carainti, rāma bva utā hada aēibyō cara. carahe kasukō hada vasnam rāmāiti.
-- **mošu kərənaoiti.** zrvānem aēibyō daδāhi nmānahe mravāi parō yaθa vācim vīraozyahi.
+- **Paiti.vācəm vā vīciθəm.** “Tūm nūrąm aētahmi vaŋhahi” vā “Aēša tə̄m dǝma catura-dasa aiianąm āhat” hə̄m xšāiiaiti yat̰ yat̰ xraθβō.vīraxtəm dušxᵛarəθąm kərənaoiti paiti.zānāiti, uta aēša hə̄m aṣ̌auuaŋhəm kərənaoiti.
+- **Frasnāitiš dužbarā̊.** “Nōit hištaēši?” vā “Kaθa aδrō?” bərəząm daδāiti.
+- **Duuarəm xrōδa paiti.stā.** Yaθa hāu frā aēiti, šāntō bava uta haθra hə̄m vāzā. Fraša-vāzō bāzuua aēnąm manahīm šāntaēiti.
+- **Āsuiia.** Hə̄m xšafnəm dā yat̰ dǝmąm vaxšaiti paouruua yat̰ vīciθəm vīcaiiehi.
 
-## vərəzyā yā ahmī zrvāne avayeiti
+## Kāriia yāiš nūrąm upāitīm
 
-yadā manō-sahvahe paiti-vaocāhi, rāma utā xᵛāstā vərəzyā manō vī-vārayeiti mā apanasyeiti.
+Yaθa tūm manahīm paiti.zānąm, šāntəm zāna kāriiam manahīm vīmānaēiti bē yat̰ hə̄m apaiiaiti.
 
-1. **patifracā nmānahe utā nərąm dīda.** paiti-vərəte vərəzahi utā mrūhi ("dīda aēte pairi-dāza") mā paiti-pərəsa. paiti karana-vastra ayāp daxtō, [Photo pairs](/games/photo-pairs/) xᵛaēpaithyō patifracā rāmō paiti-dānam kəranaoti, utā patifracā ahmī dāštare paitište.
-2. **mrūhi nmānahe raθwiya.** [Conversation cards](/games/conversation-cards/) rāmō-vācim daδāiti nmānahe, xᵛarəθō-dānahe, vīsahe utā rathye, a-yāskahe paiti-vacō.
-3. **srāvaya vācim yim xšnauva.** National Institute on Aging rāmō-vācim ahmī dašnāiti yā a-ramnam paurva-daδāiti. dīda mahyā [music activities](/activities/music/).
-4. **xᵛara xᵛarəθam ayāp xᵛana.** šudō utā taršno a-ramnō sahyāiti. xᵛarəθahe kasukō ayāp hu-xᵛarəθam nmānahe aipicarahe yāskəm asti.
-5. **cara ayāp ahmī raocan-gātu nidaδa.** vərəzō utā hvare-raocō avayeiti, frapairi ahmī zrvāne ayānō.
-6. **daδāhi xᵛāstəm kərəfe.** hām-kərəti vastra, a-duš-daθra kərefe, ayāp urvarąm āpəm daδāhi nmānahe vərəzəm paitišmarayeiti.
-7. **vispəm rāmaya.** a-raoca tivi, kaska xšnauθrəm utā saocəm, utā hada [calm breathing](/games/calm-breathing/) rāmayahi.
+1. **Dǝmahe uta xᵛaētauuā̊ cithrā̊ paiti.dī.** Patā̊ vərəzā, uta vaxš (“Aēnąm varəzānąm paiti.dī”) bē yat̰ frasnāitīš frasāhi. Təlafōne vā tablet paiti, [Cithrā-yugəm](/games/photo-pairs/) tə̄m xᵛaētauuā̊ cithrā̊ šāntəm yuga-kāriiam kərənaoiti, uta cithrā̊ tə̄m yantrə paiti haṇti.
+2. **Dǝmąm vaxš.** [Vāxš-cithrā̊](/games/conversation-cards/) hu-frasnāitīš frabərəṇti dǝmā̊, xᵛarəθa-gātuuā̊, hąm.nmānā̊ uta yāiriiā̊ paiti, bē aṣ̌auua paiti.vāca.
+3. **Gāθā̊ yā̊ hāu xšnāuti srāuuaiia.** National Institute on Aging šāntā̊ gāθā̊ uxšiieitiš šāntaiia upāitīš paiti uxšiieiti. Amā̊ [gāθā-kāriia](/activities/music/) paiti.dī.
+4. **Xᵛarəθəm vā apąm dā.** Būjəm uta taršna bāzuua ašāntiia daēδiieṇti. Caēša vā xšnūtəm xᵛarəθəm dǝmahe hupairīm kāriiam asti.
+5. **Vāzā vā bahištəm nišīdā.** Vāzəm uta raocō upāitīm, vispə̄šca aiianə paouruua.
+6. **Zāna kāriiam dā.** Vastrā̊ ham.barə, karətā̊ vīci, vā varəzā̊ apəm dā; aēša dǝmahe karətara-manahīm paiti.baraiti.
+7. **Vīspəm šāntəm kərə.** TV apā.bərə, xšmaēšəm uta raocō.karətəm nərəfsa, uta haθra [šāntəm frasāni](/games/calm-breathing/) kāriiam varəza.
 
-yezi aēva vərəzyā nōit̰ avayeiti, pasca anyō kərənava. hada a-vacō āmata vaheh aipi-daštəm asti.
+Yaθa aēuua upāitiš nōit upāiti, aṇiiąm pasca varəza. Haθra šāntəm nišastiš hāu vaŋhū asti.
 
-## haurva cim yim vīraozyeiti
+## Kāranəm paiti.dī yąm tūm vərəzīš
 
-| haurva | cit̰ kərənava |
+| Paiti.dī | Kaθa varəza |
 | --- | --- |
-| šudo ayāp taršno | daδāhi xᵛarəna utā xᵛarəθam kasukəm |
-| maēzam vasəmi | maēza-gātum daδāhi, rāma utā an-arəzānō |
-| sādrā ayāp duš-sahvano | dīda daxtəm yaθa kaša, tanum drājayanti ayāp a-maēza, utā baēšazəm zbayāhi |
-| hāmō ayāp saoto | vastram ayāp katahe garəmō vīraozya |
-| xšnauθrō ayāp an-aēvo | para-cara ahmī rāmō-kata, a-raoca tivi |
-| šaoco ayāp a-ramno | āsanhva, katahva raocō nidaδa, rāma-vācim srāvaya |
-| aipi-xšafne | dīda aipi-xšafnahe sarəm parō |
+| Būjəm vā taršna | Apąm uta hupairīm xᵛarəθəm frabərə |
+| Varəzānąm xšāiiaiti | Varəzānāi šāntiia upāiti, bē xšmaēša |
+| Dardəm vā dušxᵛarəθəm | Daēθrā̊ paiti.dī yaθa vīmanahīm, tanuuō hąm.barətīm vā haṇjamnəm, uta baēšazāi vaxš |
+| Garəmō vā sarətō | Vastrəm vā nmānahe garəmąm vīci |
+| Xšmaēšəm vā bauuatąm | Šāntarəm nmānəm jasā, TV apā.bərə |
+| Frašumaitō vā paiti.bastō | Šāiti, nmānəm raocō.nərəfsa, mrədu gāθąm srāuuaiia |
+| Apərə-nmāne | Nīžə sundowning paiti.dī |
 
-Alzheimer's Society dašnāiti paitišmaranahe ni-paθəm kərənava yadā pərəsano pairi-bavaiti, yaθa parō xᵛarəθa, pasca aipicarana, ayāp asnim-zrvāne. daθrahe haurvāiti parō-kərətam hu-vərəzo kəranaoti.
+Alzheimer's Society upāiti vaxšaiti yat̰ hupairīm draγąm vərəzā yaθa frasnāitiš āhiti, yaθa paouruua xᵛarəθahe, pasca jasəṇtā̊, vā hušxᵛafnahe. Dātauuō paouruua pairi.karəṱīm sauuaŋhəṇti.
 
-## aipi ərəžūm nōit̰-aša mruye daθra asti?
+## Arazūm vacō vaxšaiti šiiōθanəm asti?
 
-aēte paiti-frasō haithyō asti, utā vīspō-rāma hazaŋhō vī-vīcitō daδente. Alzheimer's Society dašnāiti aēva vərəzō nōit̰ asti: nōit̰-aša mruye kascit̰ nərəbuyō tarštō kəranaoti, pascaēta vahehim kərəkeranəm aēšąm bva utā an-aipicarə bva. Penn Memory Center sahyāiti ašəm paoirī asti utā rāmyam nōit̰-ašəm daθra asti aēva yadā martiyō aēte ašəm nōit̰ vīraozyeiti, utā mā zāxšyąm daδāhi aēšąm haithyāi.
+Aēša aṣ̌auua vīciθəm asti, uta hušāntā̊ xᵛaētuuō vīspaēšu vīciθra. Alzheimer's Society vaxšaiti yat̰ aēuua aṣ̌auua paiti.vācō nōit asti: arazūm vacō kaēibiiō bauua dušxšnąm kərənaoṇti, aētahmāt̰ yat̰ maṣ̌iiāi vaŋhat̰ vīci, uta stāitō bava. Penn Memory Center paiti, haṇkərətarahe vīciθəm asti yat̰ aṣ̌aiia paoirīm asti uta šāntəm arazūm vacō yauua šiiaoθanəm asti yaθa maṣ̌iiō aēnąm aṣ̌aiiąm nōit vīciθaiti, uta hāu daēnąm mā apaxšaiia.
 
-pouru nipātarō miθō-paθam vindente: ašō a-təbaēšəm utā vahehim paθam paoirī ("aδa ahmī xšafne dārayāma, utā azəm tvām hada ahmi"), mā paiti-ərənauš nmānahe gātuš.
+Bauuå upa.barətārō maδiiamąm paθąm vīnaṇti: aṣ̌auua šāntīm uta vīmānəm paoirīm (“Nūrąm aētahmi nišīdāma, uta azəm aētahmi haθra tūm ahmi”), bē yat̰ kuθra dǝma asti paiti.vaxš.
 
-## yezi aipi-xšafne vispāi pairi-bavaiti?
+## Yaθa aēša hama apərə-nmāne vā xšafne āhiti?
 
-a-ramnō yō aipi-xšafne pairi-bavaiti sundowning sahyate. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) dašnāiti dašnō daθrō, ayānō hvare-raocō utā vərəzyā, kasvō aipi-xšafnahe xvafnō, utā mā garəmō-āp ayāp madəm aipi-xšafne. a-raocan parō asnim-zrvāne aipi avayeiti. mahyā paθā ahmī [calm late-afternoon activities](/caregiving/late-day-restlessness/) pouru dārayaiti.
+Ašāntīm yat̰ apərə-nmāne stārəiti vā auua vərəzyeiti bāzuua sundowning nāma. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning) stāitīm dātūm, hama aiianə huuara-raocō uta kāriiam, apərə xšafnā̊ nərəfsa, uta apərə aiianə kāfē vā maδū mā upāiti. Raocō paouruua hušxᵛafnahe frā.kərə aupā upāitīm. Amā̊ [šāntā̊ apərə-nmāne kāriia](/caregiving/late-day-restlessness/) bauua vaxšaiti.
 
-## drvō haurvaiti yezi bərəjaiti fracaraiti
+## Hąm.varəθəm yaθa hāu aēiti frā
 
-nmānem gantum paiti-pərəsa bərəjaiti frā-caratam daδāiti. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) dašnāiti 6 ahmī 10 martiyāka yaēšąm manō miθō vərəzyaiti aēvavāra frā-carənti.
+Dǝmāi jasaitiš bāzuua vāzəm frā.baraiti. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) hām.vərənaoiti yat̰ xšuuaš maṣ̌iiāka dasa paiti yōi xraθβa-vīraxtā vaŋhaṇti aēuuat̰ vāzəṇti.
 
-**parō-daθra kərənava:**
+**Paouruua pairi.karš:**
 
-- aivi-xšnaoθrahe bāzu-dānahe hada nāman utā aipicara-sraoma, utā vastrahva dāxštā. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and) MedicAlert utā Alzheimer's Association Safe and Found dašnāiti, yō šaēte daδāiti.
-- dvarō-avānəm ayāp xšnauθrəm, utā dvarō-dāna bərəzō ayāp nərəzyō nidaδa. mā aēvō martiyō katahva aipicara.
-- patifracā nūnam dāraya, utā nāman-gātuš yaθa aēte caranti, yaθa parō-nmāna ayāp kərkerana.
-- mrūhi a-duš-vīsahe nərəbuyō, utā aipicara-sraoma daδāhi.
+- ID vā baēšaza-zasta-bandəm haθra hə̄m nāma uta tə̄m təlafōne aδrəm, uta vastrəšu nāmā̊. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and) MedicAlert uta Alzheimer's Association Safe and Found kāriiam uxšiieiti, yat̰ arəθəm xšāiiaiti.
+- Duuarə-šraoθrəm vā aɱāiia-šraoθrəm, uta duuarə-bandā̊ upara vā nīžə. Mā maṣ̌iiaŋhəm aēuuəm apā.bandaiia.
+- Nauuąm nazdištąm cithrąm, uta asahiiō yā̊ hāu jasaiti, yaθa parō-dǝma vā parō-kāriia-asahīm.
+- Zāna hąm.nmānā̊ vaxš, uta tə̄m təlafōne aδrəm dā.
 
-**yezi vī-merəncite:** mošu aipicisi; Alzheimer's Association dašnāiti pouru martiyāka 1.5 pairi-dāzahe vindente. yezi 15 zrvā-kasvō nōit̰ vindo, 112 zbayahi utā mrūhi martiyō manō-vərəzō asti. 112 mošu zbayahi yezi kascit̰ bīmō-patitō asti.
+**Yaθa hāu apaiiata:** nazdištā̊ aṣ̌aiia-asahiiō paiti.dī, haθra yat̰ nmatānaēibiiō pāδaēibiiō vā aɱāiia-frasāstīm sūra dāhi. Mā stāitəm xšafnəm paiti.barā yaθa frasāhi. 2021 [U.S. Department of Justice apaiiata-maṣ̌iiā̊ vīciθa-vaxəδrəm](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) vaxšaiti yat̰ pāδa-dātārō nōit stāitəm paiti.barəšnəm xšāiieṇti; aēša aupā xraθβō.vīraxtahe daēθrā̊ yaθa mazišta-aēna uxšiieiti. Nmatāna frasāsti-dātauuō vīciθra. Paiti.vāxšā̊ vaxš yat̰ maṣ̌iiō xraθβa-vīraxtō asti, apərətəmąm asahīm uta nauuąm cithrąm dā, uta hə̄m daēsąm upāiti. Yaθa aṇiiō upa.barətārō asti, hə̄m təlafōne nazdi nišāδaiia. Mā aēuuō duš-aṣ̌aiia asahīš vīnā.
 
-## kaδā baēšazəm zbayāma?
+## Kaδa baēšaząm zbayāni?
 
-baēšazəm aēšąm mošu zbayāhi yezi pərəsano ayāp a-zanditātō afrasāxštō pairi-bavaiti, ayāp asnim-zrvāne duš-vərəzō bavaiti. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) dašnāiti afrasāxštahe ayāp duš-daθrahe shiti, frapairi pasca yāskəm ayāp nūna-baēšazəm, mošu haurvaiti vaśmi. afrasāxšto duš-manō delirium bavaiti, yim [NHS](https://www.nhs.uk/symptoms/confusion/) dašnāiti mošu baēšazəm vaśmi; maēza-pahišhe yāskō pouru-zrvāne ahmī parō-ayānō asti.
+Hə̄m baēšaząm sūra zbayā yaθa frasnāitiš vā apərə-manahīm sūra vā bauua tarō ahmat̰ vā aiianāt̰ vā auua vərəzyeiti. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and) vaxšaiti yat̰ sūra vā āsuuiia vīciθəm vərəzyeitiš, vispə̄šca pasca uruuāθa-dušxᵛarəθəm vā baēšaza-vīciθəm, sūra paiti.dītəm. Sūra apərə-manahīm delirium bavaiti, yat̰ [NHS](https://www.nhs.uk/symptoms/confusion/) vaxšaiti aɱāiia-upastąm xšāiiaiti; varəzānąm-uruuāθa-dušxᵛarəθā̊ zaraθuštrō.təmā̊ kāranā̊ asti pərənaēšu.
 
-aipiča avayeiti aēte daθrəm mrūire yadā pasca baēšazəm dīdahi, yezi sādrā, duš-manah, xvafnahe yāskō ayāp baēšazahe dafna vərəzyānti.
+Aupā vaŋhat̰ yat̰ stāitīm dātūm apərətəmąm baēšaza-jasnāi vaxš, yat̰ dardəm, dušmanaŋhīm, xšafnō-dušxᵛarəθā̊ vā baēšaza-kāranā̊ aupā aētahmi asti.

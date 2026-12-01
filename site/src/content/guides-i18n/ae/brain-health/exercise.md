@@ -1,32 +1,28 @@
 ---
-title: "Tanu-aiwyāxšti uta Manō-drvatāt: Drvō Fracaraθra"
-seoTitle: "Tanu-fracaraθra uta Vi-manah: Čiš Vaēda Vaēnaite"
-description: "Čiš paiti-sisti vaēnaite tanu-fracaraθra uta vi-manah aṇtarə, uta drvō vərəzyā martiyākaibyo yaēibyō vi-manaiti."
+title: "𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬙𐬀 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙: 𐬫𐬀𐬙 𐬞𐬀𐬭𐬌𐬯𐬀 𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬌𐬙𐬌"
+seoTitle: "𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬙𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎: 𐬫𐬀𐬙 𐬞𐬀𐬭𐬌𐬯𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙"
+description: "𐬫𐬀𐬙 𐬞𐬀𐬭𐬌𐬯𐬀 𐬠𐬀𐬌𐬥𐬙𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁 𐬎𐬙𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁, 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬎𐬙𐬀 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬄𐬨 𐬫𐬋𐬌 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬵𐬀𐬛𐬀 𐬘𐬍𐬎𐬎𐬀𐬌𐬥𐬙𐬌."
 section: brain-health
 order: 6
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Paiti-sistayō aoi-vaēdayeinti tanu-fracaraθrəm aipica nisyātəm vi-manahi aojištəm, uta 2024 Lancet
-  Commission nisyātəm aiwyāxštīm aēva 14 fraspartō bavaiti. Ham-dāti nōit gərəzaite yaθa
-  tanu-fracaraθra vi-manahəm apanayeiti. Fracaraθra aipica aojō, hā-tāšti, manō-hvatā, uta
-  xᵛafnəm upamayeiti, yaθa cārai, gātu-fracaraθra, uta raoxšnā-nātya aēta-dātō aojō. Paiti
-  baēšazam pərəsō paurvō nava karšna.
+  𐬞𐬀𐬭𐬌𐬯𐬁𐬵𐬋 𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬙 𐬵𐬀𐬨-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬠𐬀𐬌𐬥𐬙𐬌 𐬀𐬞𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁, 𐬎𐬙𐬀 2024 𐬯𐬀𐬭𐬆 𐬞𐬀𐬌𐬭𐬌𐬱 𐬎𐬱𐬙𐬀𐬥𐬀 𐬀𐬥-𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬯𐬞𐬀𐬯𐬌𐬌𐬀𐬙 𐬀𐬌𐬎𐬎𐬌 14 𐬎𐬎𐬀𐬭𐬆𐬱𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁 𐬐𐬀𐬭𐬀𐬥𐬄𐬨. 𐬞𐬀𐬭𐬌𐬯𐬁𐬵𐬋 𐬥𐬋𐬌𐬙 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬌𐬀𐬥 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎𐬨 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬌𐬙𐬌. 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬠𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙𐬀𐬌, 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌𐬌𐬁𐬌, 𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀𐬌 𐬎𐬙𐬀 𐬑𐬎𐬎𐬀𐬞𐬥𐬀𐬌, 𐬀𐬙 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀, 𐬔𐬀𐬙𐬎-𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬎𐬙𐬀 𐬥𐬭𐬙𐬀𐬥𐬀 𐬀𐬭𐬆𐬛𐬭𐬀𐬨 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌. 𐬞𐬀𐬌𐬙𐬌 𐬥𐬀𐬎𐬎𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬀𐬭𐬆𐬨𐬀 𐬐𐬀𐬭𐬆𐬙𐬎𐬨, 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬨 𐬞𐬆𐬭𐬆𐬯𐬀.
 keyPoints:
-  - "Tanu-fracarō martiyāka nisyātərəm vi-manahi dārayeinti, aẕi nōit ham-dāti aēwa paurvō vaēda."
-  - "Panca-sarədō tanu-fracaraθra ham-dāti han-jamanō nōit cisti-tarštīm vi-tarayeiti."
-  - "CDC aoi-dāiti martiyākaibyo 65 sarədāibyo vərəzyā aojō uta hā-tāšti paitiš-tasti, uta katāracit fracaraθra vahyō yaθa an-aiwyāxšti."
-  - "Martiyākaibyo yaēibyō vi-manaiti, kəsu-fracaraθra, yaθa yārə cārai ayan-fracaraθra, vahyō bavaiti yaθa arəza."
-  - "Aoi aēva aṇtarə caθru-martiyāka haništō aipica aoi-paraite, aipica hā-tāšti uta drvō paiti-dāta paurvō bavaiti."
+  - "𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬋 𐬫𐬋𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬆𐬥𐬙𐬌 𐬀𐬞𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬨 𐬛𐬀𐬭𐬆𐬥𐬙𐬌, 𐬎𐬙𐬀 𐬀𐬉𐬙𐬀𐬙 𐬟𐬭𐬀𐬌𐬌𐬋 𐬀𐬎𐬎𐬌 𐬛𐬌𐬛𐬀𐬌𐬙𐬌-𐬞𐬀𐬭𐬌𐬯𐬁𐬵𐬋 𐬀𐬌𐬌𐬀𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬀𐬎𐬎𐬌 𐬞𐬀𐬭𐬌𐬯𐬁-𐬐𐬀𐬭𐬀𐬥𐬄𐬨."
+  - "𐬞𐬀𐬥𐬗𐬀-𐬫𐬁𐬭𐬆 𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬞𐬀𐬭𐬌𐬯𐬀 𐬀𐬎𐬎𐬌 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬥𐬋𐬌𐬙 𐬎𐬎𐬌𐬥𐬛𐬀𐬙 𐬀𐬥𐬌𐬌𐬀𐬙𐬆𐬨 𐬎𐬎𐬌𐬛𐬀𐬎𐬎𐬀𐬥𐬀𐬨 𐬎𐬎𐬌𐬗𐬌𐬭𐬀 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀-𐬵𐬎𐬥𐬀𐬭𐬀𐬌𐬱."
+  - "CDC 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬄𐬨 65 𐬫𐬁𐬭𐬆 𐬎𐬙𐬀 𐬎𐬞𐬀𐬭𐬌 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬵𐬎𐬎𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙-𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁, 𐬎𐬙𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬐𐬀𐬗𐬌𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬀𐬯𐬙𐬌 𐬫𐬀𐬚𐬀 𐬥𐬋𐬌𐬙."
+  - "𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬄𐬨 𐬫𐬋𐬌 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬵𐬀𐬛𐬀 𐬘𐬍𐬎𐬎𐬀𐬌𐬥𐬙𐬌, 𐬐𐬀𐬭𐬆𐬰𐬎𐬎𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬫𐬀𐬚𐬀 𐬵𐬀𐬨𐬋-𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬀𐬌𐬎𐬎𐬌 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁 𐬀𐬵𐬎𐬨𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬚𐬀 𐬐𐬀𐬗𐬌𐬙 𐬔𐬀𐬥𐬀𐬐𐬀."
+  - "𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬫𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀 𐬀𐬎𐬎𐬌 𐬗𐬀𐬚𐬎𐬎𐬀𐬭𐬆𐬱 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬵𐬀𐬨-𐬫𐬁𐬭𐬆 𐬞𐬀𐬙𐬀𐬌𐬙𐬌, 𐬀𐬙 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬀𐬯𐬙𐬀𐬥𐬀 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬀𐬌𐬌𐬀𐬥𐬙𐬌."
 faq:
-  - q: "Tanu-fracaraθra vi-manahəm paiti-dārayeiti?"
-    a: "Nōit kas-cit aēta zbaraiti. Pouru paiti-sistayō dārayeinti aipica tanu-fracaraθra nisyātərəm vi-manahi, aẕi ham-dāti nōit vīspō vaēdayeiti. Tanu-fracaraθra pouru anya vərəθra dārayeiti, yaθa spəntō bavaiti."
-  - q: "Drva-tātō martiyākahe yō vi-manaiti tanu-fracaraθra karana?"
-    a: "Āat drvō, paiti-dāiti. National Institute on Aging pərəsaite baēšazəm yōm paiti-harahi paurvō nava karšna, vašaona aoθra vərəzyeiti, āpəm dāite, uta kəsu-zrvānə dārayeiti. Paitiš-ta yaθa martiyāka fra-srustō, an-uši va an-urvāzō bavaiti."
-  - q: "Katārō fracaraθra gātuhe ni-šiδōiti karana?"
-    a: "Gātu-fracaraθra yaθa gātu-āyāsa, gātu-yoga, spənta-gavaza va tano-balō aoi-pāraiti, yašta-draona frapāraiti, kəsu-aspata yaθa xᵛara-draona uta frastərəta-bandi. Aētē vahyō yaθa cārai an-āzāta bavaiti."
-  - q: "Čiš yaθa martiyāka yōm paiti-harahi nōit vasiti fracaraiti?"
-    a: "Nōit aoi-draže. Pasca vərəzyeiti, haca paiti-harahi fracara, xšnaoθra gāθā aipica fradāiti, va karšna yaθa spərəza va āpō-dāiti aoi urvara. Kəsu cārai aoi pōst-dāθra spənta bavaiti, yaθa aipica aṇtara-gātu ham-nišīδaiti."
+  - q: "𐬐𐬎𐬎𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎𐬨 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬌𐬙𐬌?"
+    a: "𐬥𐬋𐬌𐬙 𐬐𐬀𐬱-𐬗𐬌𐬙 𐬀𐬉𐬙𐬀𐬙 𐬎𐬎𐬀𐬊𐬗𐬀𐬌𐬙𐬌 𐬨𐬀𐬌𐬌𐬀𐬙. 𐬠𐬀𐬵𐬎𐬎𐬋 𐬞𐬀𐬭𐬌𐬯𐬁𐬵𐬋 𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬠𐬀𐬌𐬥𐬙𐬌 𐬀𐬞𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁, 𐬎𐬙𐬀 𐬞𐬀𐬭𐬌𐬯𐬁-𐬐𐬀𐬭𐬀𐬥𐬄𐬨 𐬥𐬋𐬌𐬙 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬌𐬀𐬥 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬉𐬙𐬀𐬙 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬌𐬙𐬌. 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬥𐬌𐬌𐬀 𐬠𐬀𐬵𐬎𐬎𐬋 𐬀𐬥𐬌𐬌𐬀 𐬯𐬎𐬛𐬀-𐬞𐬀𐬌𐬙𐬌𐬱 𐬛𐬀𐬭𐬀𐬌𐬙𐬌, 𐬀𐬙 𐬀𐬉𐬙𐬀𐬙 𐬐𐬀𐬭𐬆𐬙𐬎𐬨 𐬀𐬭𐬆𐬛𐬭𐬀𐬨 𐬀𐬯𐬙𐬌."
+  - q: "𐬐𐬎𐬎𐬀 𐬀𐬭𐬆𐬛𐬭𐬀𐬨 𐬀𐬯𐬙𐬌 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬀𐬨 𐬫𐬋 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬵𐬀𐬛𐬀 𐬘𐬍𐬎𐬎𐬀𐬌𐬙𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬐𐬀𐬭𐬆𐬙𐬎𐬨?"
+    a: "𐬠𐬀𐬵𐬎𐬎𐬀 𐬛𐬀𐬉𐬎𐬎𐬀, 𐬵𐬀𐬛𐬀 𐬐𐬀𐬗𐬌𐬙 𐬞𐬀𐬌𐬙𐬌-𐬗𐬌𐬚𐬭𐬀𐬥𐬀. 𐬥𐬀𐬗𐬌𐬌𐬋𐬥𐬀𐬟 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬞𐬀𐬌𐬙𐬌 𐬥𐬀𐬎𐬎𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬀𐬭𐬆𐬨𐬀 𐬐𐬀𐬭𐬆𐬙𐬎𐬨 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬨 𐬞𐬆𐬭𐬆𐬯𐬀, 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬞𐬀𐬥𐬀𐬵𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬀, 𐬀𐬞𐬀𐬨 𐬛𐬀𐬌𐬙𐬀, 𐬎𐬙𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁 𐬐𐬀𐬭𐬆𐬰𐬎𐬎𐬀 𐬛𐬀𐬭𐬆𐬙𐬀. 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬋 𐬟𐬭𐬀𐬯𐬭𐬌𐬙𐬋, 𐬀-𐬯𐬙𐬀𐬌𐬙𐬋 𐬀𐬌𐬎𐬎𐬌 𐬀-𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬋 𐬛𐬌𐬯𐬌𐬌𐬀𐬌𐬙𐬌, 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬀𐬞𐬀-𐬛𐬀𐬭𐬆𐬰."
+  - q: "𐬐𐬀𐬙𐬁𐬭𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬐𐬀𐬭𐬆𐬙𐬎𐬨 𐬱𐬀𐬐𐬌𐬌𐬀𐬥𐬙𐬌?"
+    a: "𐬥𐬌𐬱𐬀𐬯𐬙𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬥𐬙𐬌 𐬔𐬀𐬙𐬎-𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀𐬥𐬀 𐬀𐬌𐬎𐬎𐬌 𐬔𐬀𐬙𐬎-𐬫𐬋𐬔𐬀, 𐬎𐬎𐬁𐬙𐬀-𐬔𐬎𐬎𐬀 𐬀𐬌𐬎𐬎𐬌 𐬨𐬆𐬭𐬆𐬛𐬎 𐬔𐬎𐬎𐬀 𐬎𐬎𐬌𐬟𐬭𐬀𐬯𐬀𐬥𐬀, 𐬠𐬀𐬔𐬀-𐬎𐬎𐬌𐬟𐬭𐬀𐬯𐬀𐬥𐬀, 𐬀𐬞𐬀-𐬐𐬀𐬥𐬀𐬌𐬌𐬁 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀𐬥𐬀-𐬠𐬀𐬥𐬛𐬀 𐬎𐬙𐬀 𐬞𐬁𐬛𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬫𐬀𐬥𐬙𐬭𐬀. 𐬀𐬉𐬙𐬀𐬋 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬵𐬀𐬥𐬙𐬌 𐬫𐬀𐬙 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌."
+  - q: "𐬫𐬀𐬙 𐬐𐬀𐬭𐬆𐬨, 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬋 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬥𐬋𐬌𐬙 𐬎𐬎𐬀𐬯𐬆𐬙𐬌?"
+    a: "𐬨𐬁 𐬰𐬀𐬎𐬎𐬀𐬭𐬆𐬥𐬀. 𐬀𐬞𐬀𐬭𐬀𐬨 𐬞𐬀𐬌𐬙𐬌 𐬀𐬵𐬨𐬌𐬌𐬀𐬙 𐬞𐬀𐬌𐬙𐬌-𐬎𐬫𐬀𐬰, 𐬑𐬎𐬎𐬀 𐬵𐬀𐬛𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬞𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬔𐬁𐬚𐬁 𐬎𐬎𐬌-𐬛𐬀𐬌𐬙𐬀, 𐬀𐬌𐬎𐬎𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬀𐬎𐬎𐬌 𐬐𐬀𐬭𐬀 𐬐𐬀𐬭𐬆𐬙𐬀 𐬫𐬀𐬚𐬀 𐬀𐬯𐬙𐬀𐬥𐬀-𐬎𐬎𐬌𐬛𐬀𐬰𐬀𐬥𐬀 𐬀𐬌𐬎𐬎𐬌 𐬎𐬭𐬎𐬀𐬭𐬀𐬥𐬄𐬨 𐬀𐬞𐬀-𐬛𐬀𐬌𐬙𐬀. 𐬐𐬀𐬭𐬆𐬰𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬙𐬀𐬥𐬀-𐬛𐬎𐬎𐬀𐬭𐬀 𐬔𐬀𐬥𐬀𐬐𐬀 𐬀𐬯𐬙𐬌, 𐬎𐬙𐬀 𐬵𐬀𐬛𐬀 𐬠𐬀𐬵𐬌𐬭𐬌 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬀𐬞𐬌 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬀𐬯𐬙𐬌."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -51,82 +47,82 @@ related: [brain-health/risk-factors, brain-health/can-dementia-be-prevented, act
 health: true
 ---
 
-Fracaraθra tanuye aēva haca vīspō-paiti-sistāibyo aoi uši-drvatāt bavaiti. Paiti-sistayō dārayeinti aipica kəsu-nisyātəm vi-manahi, aẕi nōit ham-dāti paurvō vərəzyeiti yaθa aiwyāxšti vi-manahəm apanayeiti. Čiš vāstram bavaiti yaθa fracaraθra aojō, hā-tāšti, manō-hvatā uta xᵛafnəm aoi vīspā sarəda upamayeiti. Aēva pəzana fravacaite čiš paiti-sisti dārayeiti, čvat fracaraθrəm martiyāka pouru-sarəda cisti, uta drvō paθā yaθa martiyāka yō vi-manaiti haca fracaraiti.
+𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬀𐬎𐬎𐬌 𐬠𐬀𐬵𐬎𐬎𐬀𐬙𐬀𐬭𐬀 𐬞𐬀𐬭𐬌𐬯𐬀𐬌𐬌𐬁 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀-𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙. 𐬞𐬀𐬭𐬌𐬯𐬁𐬵𐬋 𐬀𐬉𐬙𐬀𐬙 𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬌𐬥𐬙𐬌 𐬀𐬞𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁, 𐬎𐬙𐬀 𐬥𐬋𐬌𐬙 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬌𐬀𐬥 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎𐬨 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬌𐬙𐬌. 𐬫𐬀𐬙 𐬀𐬭𐬀𐬱 𐬀𐬯𐬙𐬌, 𐬀𐬉𐬙𐬀𐬙 𐬀𐬯𐬙𐬌 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬠𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙𐬀𐬌, 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌𐬌𐬁𐬌, 𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀𐬌 𐬎𐬙𐬀 𐬑𐬎𐬎𐬀𐬞𐬥𐬀𐬌 𐬀𐬎𐬎𐬌 𐬵𐬀𐬨𐬀 𐬀𐬌𐬌𐬎. 𐬀𐬉𐬙𐬀𐬙 𐬞𐬀𐬙𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬞𐬀𐬭𐬌𐬯𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙, 𐬐𐬎𐬎𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬀𐬭𐬆𐬛𐬭𐬀𐬨 𐬀𐬯𐬙𐬌, 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬛𐬀 𐬨𐬀𐬱𐬌𐬌𐬀𐬨 𐬫𐬋 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬵𐬀𐬛𐬀 𐬘𐬍𐬎𐬎𐬀𐬌𐬙𐬌.
 
-## Tanu-fracaraθra vi-manah-nisyātəm apanayeiti?
+## 𐬐𐬎𐬎𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬨 𐬀𐬞𐬀-𐬐𐬀𐬭𐬀𐬌𐬙𐬌?
 
-Paiti-sistayō aoi-vaēdayeinti yaθa tanu-fracarō martiyāka kəsu-nisyātəm vi-manahi dārayeinti, aẕi vaēda nōit vīspō-vyāxmanəm dārayeiti. [2024 Lancet Commission on dementia](https://doi.org/10.1016/S0140-6736(24)01296-0) an-aiwyāxštīm aēva 14 fraspartō bavaiti. Ham-dāta aētē 14 fraspartō 45% vi-manahəm aoi vīspō ahum vərəzyeinti.
+𐬞𐬀𐬭𐬌𐬯𐬀 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬋 𐬫𐬋𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬆𐬥𐬙𐬌 𐬀𐬞𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁 𐬀𐬞𐬀-𐬛𐬀𐬭𐬆𐬥𐬙𐬌, 𐬎𐬙𐬀 𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀 𐬵𐬀𐬎𐬎𐬀-𐬯𐬍𐬨𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. [2024 𐬯𐬀𐬭𐬆 𐬞𐬀𐬌𐬭𐬌𐬱 𐬎𐬱𐬙𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎](https://doi.org/10.1016/S0140-6736(24)01296-0) 𐬯𐬞𐬀𐬯𐬌𐬌𐬀𐬙 𐬀𐬥-𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬀𐬌𐬎𐬎𐬌 14 𐬎𐬎𐬀𐬭𐬆𐬱𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁 𐬐𐬀𐬭𐬀𐬥𐬄𐬨. 𐬵𐬀𐬨𐬀 𐬀𐬉𐬙𐬀𐬋 14 𐬐𐬀𐬭𐬀𐬥𐬄𐬨 𐬀𐬎𐬎𐬌 𐬀𐬉𐬙𐬀𐬵𐬌𐬌𐬀 𐬨𐬀𐬥𐬀𐬢𐬵𐬀 𐬀𐬯𐬙𐬌 𐬀𐬵𐬎𐬨 45% 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬎𐬎𐬌 𐬎𐬎𐬌𐬯𐬞𐬀 𐬛𐬀𐬵𐬌𐬌𐬎.
 
-Aēta vaēda yaθa vaēnaite:
+𐬀𐬉𐬙𐬀𐬙 𐬀𐬯𐬙𐬌 𐬫𐬀𐬙 𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀 𐬛𐬌𐬯𐬌𐬌𐬀𐬌𐬙𐬌:
 
-- **Paiti-vaēnāiti paiti-sistayō aēva paθa āyeiti.** 58 paiti-sistayō, haca Commission paiti-mravaite, vaēnaiti yaθa tanu-fracarō martiyāka 20% kəsu-nisyātəm dārayeinti. Aojišta vi-taršti aṇtarə martiyāka an-aiwyāxštā uta aētē yaēibyō kəsu-fracaraθra karəna bavaiti.
-- **Han-jamanō du-paθa fracaraiti.** Commission vaēdayeiti yaθa an-aiwyāxšti nisyātəm fra-dāiti. Aipica vi-manah paurva cisti-varəda, ya sarədāibyo paurvō āyeiti, martiyāka an-aiwyāxštō kərənaoiti.
-- **Ham-dāti nōit vīspō raoxšna.** Aēva ham-dāti aṇtarə 945 martiyākahe 78 sarədō dārayeiti panca sarədāibyo du-vārəm ayan-aiwyāxštīm aoi-paiti. Han-jamanō nōit cisti-tarštīm vi-tarayeiti aṇtarə cašmanō. Pouru martiyāka aipica fracarənti, yaθa vaēda arəzānō bavaiti.
+- **𐬛𐬌𐬛𐬀𐬌𐬙𐬌-𐬞𐬀𐬭𐬌𐬯𐬁𐬵𐬋 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬚𐬀𐬨 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬌𐬀𐬥.** 𐬀𐬉𐬎𐬎𐬀 𐬎𐬎𐬌𐬗𐬌𐬭𐬀 58 𐬞𐬀𐬭𐬌𐬯𐬁𐬥𐬄𐬨, 𐬫𐬀𐬙 𐬎𐬱𐬙𐬀𐬥𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙, 𐬎𐬎𐬌𐬥𐬛𐬀𐬙 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬋 𐬀𐬵𐬎𐬨 20% 𐬀𐬞𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬨 𐬛𐬀𐬭𐬆𐬥𐬙𐬌. 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬥𐬌𐬌𐬀𐬙𐬀 𐬀𐬯 𐬨𐬀𐬛𐬌𐬌𐬀 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬄𐬨 𐬫𐬋𐬌 𐬀𐬎𐬎𐬌 𐬥𐬌𐬱𐬙𐬌 𐬀𐬥-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬵𐬀𐬥 𐬎𐬙𐬀 𐬫𐬋𐬌 𐬐𐬀𐬗𐬌𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬆𐬥𐬙𐬌.
+- **𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬥 𐬨𐬀𐬌𐬌𐬀𐬙 𐬛𐬎𐬎𐬀𐬌𐬌𐬀 𐬞𐬀𐬚𐬀 𐬫𐬀𐬰𐬀𐬌𐬙𐬌.** 𐬎𐬱𐬙𐬀𐬥𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬀𐬥-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬨 𐬎𐬯-𐬐𐬀𐬭𐬀𐬌𐬙𐬌. 𐬀𐬞𐬌 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀-𐬎𐬎𐬀𐬭𐬆𐬱𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎, 𐬫𐬋𐬌 𐬫𐬁𐬭𐬆 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌-𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀 𐬀𐬭𐬆𐬨𐬀 𐬀𐬵𐬀𐬥, 𐬨𐬀𐬌𐬌𐬀𐬥 𐬨𐬀𐬱𐬌𐬌𐬁𐬥 𐬀𐬞𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌.
+- **𐬞𐬀𐬭𐬌𐬯𐬁-𐬐𐬀𐬭𐬀𐬥𐬄𐬨 𐬀𐬞𐬀-𐬀𐬭𐬀𐬱 𐬵𐬀𐬥𐬙𐬌.** 𐬀𐬎𐬎𐬌 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬭𐬌𐬯𐬀, 945 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨, 𐬵𐬀𐬛𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬌𐬌𐬎 78 𐬫𐬁𐬭𐬆, 𐬎𐬎𐬌-𐬛𐬁𐬙𐬀 𐬀𐬵𐬀𐬥 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬥𐬗𐬀 𐬫𐬁𐬭𐬆 𐬛𐬎𐬎𐬀-𐬵𐬀𐬞𐬙𐬀 𐬎𐬎𐬌-𐬛𐬀𐬭𐬆𐬱𐬌𐬙𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬌𐬎𐬎𐬌 𐬀𐬥𐬌𐬌𐬀 𐬔𐬀𐬥𐬀. 𐬀𐬞𐬀 𐬀𐬥𐬙𐬀, 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀-𐬵𐬎𐬥𐬀𐬭𐬀𐬌𐬱 𐬥𐬋𐬌𐬙 𐬀𐬭𐬀𐬱 𐬀𐬥𐬌𐬌𐬀𐬙𐬀 𐬀𐬵𐬀𐬥 𐬨𐬀𐬛𐬌𐬌𐬀 𐬔𐬀𐬥𐬀𐬌𐬌𐬁. 𐬠𐬀𐬵𐬎𐬎𐬋 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬋 𐬀𐬎𐬎𐬌 𐬀𐬥𐬌𐬌𐬀 𐬔𐬀𐬥𐬀 𐬀𐬞𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬆𐬥𐬙𐬌, 𐬫𐬀𐬙 𐬀𐬉𐬙𐬀𐬙 𐬞𐬀𐬌𐬙𐬌-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀𐬨 𐬛𐬎𐬱𐬀-𐬞𐬀𐬌𐬙𐬌-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌.
 
-[National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) aēta raoxšna mruye. Nōit raoxšnō paiti-vaēnāite aṇtarə tanu-aiwyāxšti uta Alzheimer apanayeiti, uta nōit arəθra ham-dāti dārayeiti yaθa fracaraθra aēta apanayeiti va tarə-dārayeiti. Tanu-fracaraθra aipica nisyātəm aoi-paraiti, tarō-manah, vərəθra-zīzāna, aojō-vohuni uta fra-srusti kəsuyeiti.
+[𐬥𐬀𐬗𐬌𐬌𐬋𐬥𐬀𐬟 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙 𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) 𐬀𐬭𐬀𐬱 𐬎𐬎𐬀𐬊𐬗𐬀𐬙. 𐬥𐬋𐬌𐬙 𐬀𐬭𐬀𐬱 𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬨 𐬨𐬀𐬛𐬌𐬌𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬙𐬀 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬥𐬀 Alzheimer 𐬛𐬀𐬭𐬆𐬱𐬌𐬙𐬀 𐬀𐬯𐬙𐬌, 𐬎𐬙𐬀 𐬥𐬋𐬌𐬙 𐬞𐬀𐬭𐬌𐬯𐬁-𐬐𐬀𐬭𐬀𐬥𐬄𐬨 𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬉𐬙𐬀𐬙 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬌𐬙𐬌 𐬀𐬌𐬎𐬎𐬌 𐬀𐬞𐬀-𐬨𐬀𐬥𐬌𐬌𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌. 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬞𐬌 𐬀𐬞𐬀-𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬨 𐬞𐬀𐬙𐬀𐬥𐬀, 𐬛𐬎𐬱-𐬨𐬀𐬥𐬀𐬢𐬵𐬀, 𐬛𐬌𐬌𐬀𐬠𐬀𐬌𐬙𐬌𐬱, 𐬎𐬞𐬀𐬭𐬌 𐬎𐬎𐬋𐬵𐬎𐬥𐬌-𐬛𐬀𐬭𐬆𐬰𐬀 𐬎𐬙𐬀 𐬯𐬙𐬭𐬋𐬐𐬀. 𐬐𐬀𐬗𐬌𐬙 𐬀𐬎𐬎𐬌 𐬀𐬉𐬙𐬀𐬵𐬌𐬌𐬀 𐬀𐬎𐬎𐬀𐬯𐬙𐬀𐬥𐬄𐬨 𐬵𐬀𐬎𐬎𐬀𐬌𐬌𐬀𐬥𐬙𐬌 𐬵𐬀𐬛𐬀 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀-𐬀𐬞𐬀-𐬨𐬀𐬥𐬌𐬌𐬀.
 
-Drvo-sasti aēta bavaiti: fracara yaθa tanu uta manō azu drvatāt dārayeiti. Cisti-vərəθra cašmō bavaiti, nōit arəza.
+𐬀𐬭𐬀𐬱 𐬞𐬀𐬌𐬙𐬌-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀 𐬀𐬯𐬙𐬌: 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬙 𐬀𐬉𐬙𐬀𐬙 𐬛𐬀𐬌𐬙𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀 𐬎𐬙𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬐𐬀𐬭𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌. 𐬐𐬀𐬗𐬌𐬙 𐬨𐬀𐬰𐬔𐬀𐬵𐬌𐬌𐬀-𐬯𐬎𐬛𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬯𐬙𐬌 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬌𐬌𐬀𐬙𐬀 𐬛𐬁𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀.
 
-## Čvat fracaraθrəm aoi martiyāka pouru-sarəda cisti?
+## 𐬐𐬎𐬎𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬀𐬭𐬆𐬛𐬭𐬀𐬨 𐬀𐬯𐬙𐬌?
 
-[CDC aoi-dāiti martiyākaibyo 65 sarədāibyo](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) θri paθā fracaraθrahe aoi yārə cisti:
+[CDC 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬄𐬨 65 𐬫𐬁𐬭𐬆 𐬎𐬙𐬀 𐬎𐬞𐬀𐬭𐬌](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬙𐬌 𐬚𐬭𐬌 𐬭𐬀𐬭𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁 𐬵𐬀𐬨-𐬵𐬀𐬞𐬙𐬀:
 
-| Paθa | Yārə čvat | Dāθra |
+| 𐬭𐬀𐬭𐬀 | 𐬵𐬀𐬨-𐬵𐬀𐬞𐬙𐬀 𐬨𐬀𐬥𐬀𐬢𐬵𐬀 | 𐬎𐬛𐬁𐬵𐬀𐬭𐬀𐬥𐬀 |
 | --- | --- | --- |
-| Vāyo-fracaraθra | 150 minūt kəsu-aojō, yaθa 30 minūt aoi 5 ayan | Zū-cārai, nātya, āpō-fracaraθra |
-| Aojō-kərəti | 2 ayan, vīspō tanu-aojō karəna | Draona āyāsa, frastərəta-bandi |
-| Hā-tāšti | Haməša | Paiti-pādəm cārai, gātuhe fra-stayeiti |
+| 𐬵𐬎𐬎𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 | 𐬥𐬌𐬎𐬎𐬀𐬙𐬀𐬨𐬀 150 𐬨𐬌𐬥𐬎𐬙𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬫𐬀𐬚𐬀 30 𐬨𐬌𐬥𐬎𐬙𐬀 𐬀𐬎𐬎𐬌 5 𐬀𐬌𐬌𐬀𐬭𐬆 | 𐬀𐬭𐬆𐬛𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀, 𐬥𐬭𐬙𐬀𐬥𐬀, 𐬀𐬞𐬀-𐬵𐬎𐬎𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 |
+| 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙-𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 | 𐬥𐬌𐬎𐬎𐬀𐬙𐬀𐬨𐬀 2 𐬀𐬌𐬌𐬀𐬭𐬆, 𐬵𐬀𐬨𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙-𐬔𐬀𐬥𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬀 | 𐬀𐬞𐬀-𐬠𐬀𐬭𐬀 𐬀𐬌𐬎𐬎𐬌 𐬀𐬞𐬀-𐬐𐬀𐬥𐬀𐬌𐬌𐬁 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀𐬥𐬀-𐬠𐬀𐬥𐬛𐬀 |
+| 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 | 𐬵𐬀𐬨-𐬫𐬁𐬭𐬆 | 𐬞𐬀𐬱𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬱𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀, 𐬀𐬎𐬎𐬌 𐬔𐬀𐬙𐬎 𐬎𐬯-𐬯𐬙𐬀𐬥𐬀 |
 
-Aētē vərəzyā dāθra bavaiti, nōit tancišta arəza. CDC mruye yaθa nōit aēta kərənaoši, fracara yaθa aojō uta drvatāt tava dārayeiti. Kəsu-fracaraθra vahyō yaθa an-aiwyāxšti bavaiti.
+𐬀𐬉𐬙𐬀𐬋 𐬔𐬀𐬥𐬀𐬐𐬀𐬥𐬄𐬨 𐬵𐬀𐬥𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬀𐬭𐬆𐬨𐬀-𐬀𐬎𐬎𐬀𐬯𐬙𐬀𐬥𐬀. CDC 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬫𐬀𐬙 𐬀𐬉𐬙𐬀𐬥 𐬥𐬋𐬌𐬙 𐬞𐬎𐬭𐬎𐬎𐬀𐬌𐬙𐬌 𐬱𐬀𐬐𐬌𐬌𐬀𐬙𐬌, 𐬫𐬀𐬚𐬀 𐬵𐬎𐬥𐬀𐬭𐬀 𐬎𐬙𐬀 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙 𐬀𐬥𐬎-𐬛𐬀𐬌𐬙𐬀, 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬀. 𐬐𐬀𐬗𐬌𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬀𐬯𐬙𐬌 𐬫𐬀𐬚𐬀 𐬥𐬋𐬌𐬙.
 
-## Spənta fracaraθra martiyākaibyo pouru-sarəda
+## 𐬀𐬭𐬆𐬛𐬭𐬀 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨
 
-- **Haca hadō-cāra.** Ayān-cārai haca yārō, narō va han-jamanō cārai sasti uta drvō paiti-dāta dārayeiti.
-- **Gātu-fracaraθra.** Ni-šiδōiti bāzu-fra-dāiti, pādō-caxra, stāno-gātu uta gātu-yoga aojō dārayeiti an-aoi-paraiti.
-- **Xšnūm-nātya aṇtarə nmana.** Gāθā haca paurva sarədāibyo dārayeiti uta fracara va sraya. Nōit aojō, aipica [gāθā fracaraθra paθa](/activities/music/) vərəzyā dārayeiti.
-- **Nmanō-draona aojō.** Āpō-draona va xᵛara-draona frapāraiti yaθa paiti-vaēnāite gātu-sāwa.
-- **Urvaro-karšti uta nmanō-vərəz.** Āpō aoi urvara, rāka, spərəza uta vastra-han-dāiti vīspō fracarənti. Vaēna [spərəza uta urvara fracaraθra](/activities/outdoor-and-gardening/) uta [nmanahe vərəzyā](/activities/household-tasks/).
-- **Āpō-fracaraθra.** NIA vaēdayeiti āpō-aiwyāxšti paθa aētaibyo martiyākaibyo yaēibyō zāmi-fracaraθra aoi astō karana bavaiti.
+- **𐬵𐬀𐬛𐬀 𐬵𐬀𐬎𐬎𐬀-𐬨𐬀𐬱𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀.** 𐬵𐬀𐬨-𐬀𐬌𐬌𐬀𐬭𐬆 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬵𐬀𐬛𐬀 𐬵𐬀𐬎𐬎𐬀-𐬨𐬀𐬱𐬌𐬌𐬀, 𐬵𐬀𐬨-𐬔𐬭𐬀𐬨𐬀 𐬀𐬌𐬎𐬎𐬌 𐬞𐬀𐬌𐬙𐬌-𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀-𐬔𐬀𐬥𐬀 𐬎𐬎𐬌-𐬛𐬀𐬌𐬙𐬌 𐬵𐬀𐬨-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀𐬙𐬁𐬙.
+- **𐬔𐬀𐬙𐬎-𐬎𐬰𐬎𐬎𐬀𐬥𐬀.** 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬠𐬀𐬰𐬎-𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬞𐬀𐬱𐬥𐬀-𐬗𐬀𐬑𐬭𐬀, 𐬀𐬯𐬙𐬀𐬥𐬀 𐬀𐬎𐬎𐬌 𐬞𐬀𐬌𐬙𐬌-𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬎𐬙𐬀 𐬔𐬀𐬙𐬎-𐬫𐬋𐬔𐬀 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙 𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀𐬌𐬥𐬙𐬌 𐬠𐬆𐬰 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁.
+- **𐬀𐬎𐬎𐬌 𐬞𐬀𐬐𐬀-𐬔𐬭𐬵𐬀 𐬥𐬭𐬙𐬀𐬥𐬀.** 𐬔𐬁𐬚𐬁 𐬀𐬎𐬎𐬌 𐬨𐬀𐬱𐬌𐬌𐬀 𐬫𐬎𐬎𐬀𐬥 𐬎𐬙𐬀 𐬎𐬎𐬍𐬱𐬀𐬙𐬌 𐬫𐬁𐬭𐬆 𐬛𐬀𐬌𐬙𐬀, 𐬎𐬙𐬀 𐬎𐬎𐬌-𐬎𐬰𐬎𐬎𐬀, 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬀𐬌𐬎𐬎𐬌 𐬔𐬀𐬨𐬀 𐬐𐬀𐬭𐬀. 𐬀𐬵𐬨𐬌𐬌𐬀 [𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬔𐬁𐬚𐬁-𐬎𐬰𐬎𐬎𐬀𐬥𐬀](/activities/music/) 𐬛𐬀𐬭𐬀𐬌𐬙𐬌 𐬨𐬀𐬥𐬀𐬢𐬵𐬀𐬥.
+- **𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙 𐬵𐬀𐬛𐬀 𐬔𐬭𐬵𐬀-𐬎𐬞𐬀𐬐𐬀𐬭𐬀𐬥𐬄𐬨.** 𐬞𐬎𐬭𐬥𐬀 𐬀𐬞𐬀-𐬐𐬎𐬞𐬀 𐬀𐬌𐬎𐬎𐬌 𐬀𐬞𐬀-𐬐𐬀𐬥𐬀𐬌𐬌𐬁 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬫𐬀𐬙 𐬞𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀 𐬛𐬌𐬯𐬌𐬌𐬀𐬌𐬙𐬌.
+- **𐬠𐬀𐬔𐬀-𐬐𐬀𐬭𐬀 𐬀𐬌𐬎𐬎𐬌 𐬔𐬭𐬵𐬀-𐬐𐬀𐬭𐬀.** 𐬎𐬭𐬎𐬀𐬭𐬀𐬥𐬄𐬨 𐬀𐬞𐬀-𐬛𐬀𐬌𐬙𐬀, 𐬞𐬀𐬙𐬭𐬀𐬥𐬄𐬨 𐬵𐬀𐬨-𐬐𐬀𐬭𐬀, 𐬀𐬯𐬙𐬀𐬥𐬀-𐬎𐬎𐬌𐬛𐬀𐬰𐬀𐬥𐬀 𐬎𐬙𐬀 𐬎𐬎𐬀𐬯𐬙𐬭𐬀𐬥𐬄𐬨 𐬵𐬀𐬨-𐬐𐬀𐬭𐬀 𐬵𐬀𐬨𐬀 𐬔𐬀𐬥𐬀𐬌𐬌𐬀𐬥𐬙𐬌. 𐬛𐬌𐬛𐬀 [𐬠𐬀𐬵𐬌𐬭𐬌 𐬎𐬙𐬀 𐬠𐬀𐬔𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀](/activities/outdoor-and-gardening/) 𐬎𐬙𐬀 [𐬔𐬭𐬵𐬀-𐬐𐬀𐬭𐬀](/activities/household-tasks/).
+- **𐬀𐬞𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀.** NIA 𐬯𐬞𐬀𐬯𐬌𐬌𐬀𐬙 𐬀𐬞𐬀-𐬵𐬎𐬎𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬛𐬀𐬭𐬆𐬯𐬀𐬥 𐬫𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬁𐬥𐬄𐬨 𐬫𐬋𐬌 𐬀𐬎𐬎𐬌 𐬵𐬎𐬎𐬀 𐬀𐬯𐬙𐬌𐬌𐬁𐬥 𐬵𐬀𐬎𐬭𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬵𐬎𐬎𐬀 𐬀𐬯𐬙𐬌𐬌𐬁 𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀 𐬛𐬌𐬯𐬌𐬌𐬀𐬌𐬙𐬌.
 
-## Yaθa fracarō aipica martiyāka yō vi-manaiti
+## 𐬐𐬎𐬎𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬛𐬀 𐬨𐬀𐬱𐬌𐬌𐬀𐬨 𐬫𐬋 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬵𐬀𐬛𐬀 𐬘𐬍𐬎𐬎𐬀𐬌𐬙𐬌
 
-Martiyākaibyo yaēibyō vi-manaiti, arəza drvō-manah, urvāzman uta ayān-aojō bavaiti, nōit arəza-nəma. NIA vaēdayeiti tanu-fracaraθra aojō, astō uta zərəd martiyākahe yō Alzheimer dārayeiti drvatātəm kərənaoiti, uta urvāzman uta xᵛafnəm upamayeiti. Baēšazam pərəsa paurvō nava karšna. Dāθra haca [NIA paiti-harandō paθa](https://order.nia.nih.gov/sites/default/files/2024-03/caring-for-a-Person-with-alzheimers-disease.pdf):
+𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬀𐬨 𐬫𐬋 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬵𐬀𐬛𐬀 𐬘𐬍𐬎𐬎𐬀𐬌𐬙𐬌, 𐬔𐬀𐬥𐬀𐬐𐬀 𐬀𐬯𐬙𐬌 𐬀𐬭𐬆𐬛𐬭𐬀𐬙𐬁𐬙, 𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨-𐬀𐬌𐬌𐬀𐬭𐬆-𐬵𐬎𐬥𐬀𐬭𐬀𐬌𐬱 𐬛𐬀𐬭𐬆𐬙𐬀𐬥𐬀, 𐬥𐬋𐬌𐬙 𐬞𐬎𐬭𐬎𐬎𐬀𐬥𐬀 𐬔𐬀𐬥𐬀𐬐𐬀. NIA 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬠𐬌𐬌𐬀𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙, 𐬀𐬯𐬙𐬌𐬌𐬁𐬥 𐬎𐬙𐬀 𐬵𐬆𐬭𐬆𐬰𐬀 𐬨𐬀𐬱𐬌𐬌𐬀𐬵𐬌𐬌𐬀 𐬵𐬀𐬛𐬀 Alzheimer 𐬀𐬎𐬎𐬌 𐬎𐬎𐬀𐬵𐬌𐬌𐬀 𐬀𐬎𐬎𐬀𐬯𐬙𐬀, 𐬎𐬙𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬞𐬌 𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀 𐬎𐬙𐬀 𐬑𐬎𐬎𐬀𐬞𐬥𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌. 𐬞𐬀𐬌𐬙𐬌 𐬥𐬀𐬎𐬎𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬀𐬭𐬆𐬨𐬀 𐬐𐬀𐬭𐬆𐬙𐬎𐬨, 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬨 𐬞𐬆𐬭𐬆𐬯𐬀. 𐬨𐬀𐬥𐬀𐬢𐬵𐬀𐬥 𐬀𐬎𐬎𐬌 [NIA 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬌𐬙𐬌-𐬛𐬀𐬭𐬆𐬙𐬀𐬭](https://order.nia.nih.gov/sites/default/files/2024-03/caring-for-a-Person-with-alzheimers-disease.pdf) 𐬵𐬀𐬥𐬙𐬌:
 
-1. **Ham-cāra ayan paiti.** Drvō, xšnūm paθa vərəzya an-antaro-dāiti. Yaθa martiyāka aēvō cārai, nām-banda haca tava frašna-səravah spənta bavaiti.
-2. **Pouru-sarəda cārai-video paiti-vaēna.** Ham-vərəzya, ni-šiδōiti va hištaiti.
-3. **Kəsu-zrvānə dāraya.** Pouru kəsu-fracaraθra vahyō bavaiti yaθa aēva darəga.
-4. **Gāθā paiti-dāta.** Xšnūm gāθā fracaraθrəm vərəzyā kərənaoiti, nōit vərəz-drāža. Nātya yaθa martiyāka vasiti.
-5. **Āpəm uta drvō aoθra dāta.** Āpō va hāoma-dāθra dāta aṇtarə uta pasca, uta vastra uta aoθra spənta vərəzya.
+1. **𐬵𐬀𐬨-𐬀𐬌𐬌𐬀𐬭𐬆 𐬵𐬀𐬛𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀.** 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬙𐬀 𐬞𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬞𐬀𐬚𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀, 𐬠𐬆𐬰 𐬀𐬎𐬎𐬀𐬯𐬙𐬀𐬥𐬄𐬨. 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬋 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌, 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌-𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀-𐬠𐬀𐬥𐬛𐬀 𐬵𐬀𐬛𐬀 𐬚𐬎𐬎𐬀𐬨 𐬛𐬎𐬭𐬀-𐬯𐬭𐬀𐬎𐬎𐬀𐬥𐬀 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬀𐬯𐬙𐬌.
+2. **𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬛𐬌𐬛𐬀𐬌𐬙𐬌 𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬞𐬀𐬌𐬙𐬌-𐬎𐬫𐬀𐬰.** 𐬵𐬀𐬛𐬀 𐬀𐬥𐬎-𐬐𐬀𐬭𐬀, 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬀𐬌𐬎𐬎𐬌 𐬎𐬯-𐬯𐬙𐬀𐬙𐬀.
+3. **𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁 𐬐𐬀𐬭𐬆𐬰𐬎𐬎𐬀 𐬛𐬀𐬭𐬆𐬙𐬀.** 𐬠𐬀𐬵𐬎𐬎𐬋 𐬐𐬀𐬭𐬆𐬰𐬎𐬎𐬀 «𐬨𐬌𐬥𐬌-𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁» 𐬨𐬀𐬌𐬌𐬀𐬥 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬐𐬀𐬭𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬭𐬆𐬖𐬀.
+4. **𐬔𐬁𐬚𐬁 𐬎𐬎𐬌-𐬛𐬀𐬌𐬙𐬀.** 𐬞𐬌𐬌𐬀𐬙𐬀𐬭𐬀 𐬔𐬁𐬚𐬁𐬵𐬋 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬨 𐬫𐬀𐬚𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬥𐬋𐬌𐬙 𐬫𐬀𐬚𐬀 𐬐𐬀𐬭𐬀, 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌. 𐬥𐬭𐬙𐬀𐬥𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬋 𐬀𐬉𐬙𐬀𐬙 𐬵𐬎𐬎𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀𐬌𐬙𐬌.
+5. **𐬀𐬞𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬞𐬀𐬥𐬀𐬵𐬀 𐬛𐬀𐬌𐬙𐬀.** 𐬀𐬞𐬀 𐬀𐬌𐬎𐬎𐬌 𐬭𐬀𐬯𐬀 𐬀𐬎𐬎𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬙𐬀 𐬀𐬞𐬀𐬭𐬀𐬨 𐬛𐬀𐬌𐬙𐬀, 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬞𐬀𐬥𐬀𐬵𐬀 𐬞𐬀𐬌𐬙𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬀.
 
-Yaθa cārai an-āzāta bavaiti, [NIA paθa martiyākahe paiti-haraiti](https://order.nia.nih.gov/sites/default/files/2024-03/caring-for-a-Person-with-alzheimers-disease.pdf) ni-šiδōiti dāθra dārayeiti. Gātu-fracaraθra, gātu-yoga, spənta-gavaza, draona-āyāsa uta frastərəta-bandi. Spərəza uta paiti-dasta aipica fracarənti.
+𐬫𐬀𐬙 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀 𐬀𐬯𐬙𐬌, [NIA 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬌𐬙𐬌-𐬛𐬀𐬭𐬆𐬙𐬀𐬭 𐬨𐬀𐬱𐬌𐬌𐬀𐬵𐬌𐬌𐬀 𐬵𐬀𐬛𐬀 Alzheimer](https://order.nia.nih.gov/sites/default/files/2024-03/caring-for-a-Person-with-alzheimers-disease.pdf) 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬙𐬌 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀. 𐬀𐬉𐬙𐬀𐬋 𐬵𐬀𐬥𐬙𐬌 𐬔𐬀𐬙𐬎-𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬌𐬎𐬎𐬌 𐬫𐬋𐬔𐬀, 𐬠𐬀𐬔𐬀-𐬎𐬎𐬌𐬟𐬭𐬀𐬯𐬀𐬥𐬀, 𐬨𐬆𐬭𐬆𐬛𐬎 𐬔𐬎𐬎𐬀 𐬀𐬌𐬎𐬎𐬌 𐬎𐬎𐬁𐬙𐬀-𐬔𐬎𐬎𐬀 𐬎𐬎𐬌𐬟𐬭𐬀𐬯𐬀𐬥𐬀, 𐬎𐬎𐬌𐬯𐬙𐬀𐬭𐬀𐬥𐬀-𐬠𐬀𐬥𐬛𐬀, 𐬀𐬞𐬀-𐬠𐬀𐬭𐬀 𐬔𐬭𐬵𐬀-𐬎𐬞𐬀𐬐𐬀𐬭𐬀𐬥𐬄𐬨 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬎𐬙𐬀 𐬞𐬁𐬛𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬫𐬀𐬥𐬙𐬭𐬀. 𐬀𐬭𐬆𐬛𐬭𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬚𐬀 𐬀𐬯𐬙𐬀𐬥𐬀-𐬎𐬎𐬌𐬛𐬀𐬰𐬀𐬥𐬀 𐬎𐬙𐬀 𐬛𐬎𐬱𐬙𐬀-𐬎𐬎𐬌𐬛𐬀𐬰𐬀𐬥𐬀 𐬀𐬞𐬌 𐬔𐬀𐬥𐬀𐬌𐬌𐬀𐬥𐬙𐬌.
 
-Drvo-dāiti dāraya čiš fracaraθra kərənaoiti. Lancet Commission nōit vaēnaite yaθa tanu-fracaraθra tarō-šyaoθna apanayeiti. Ham-fracara yaθa urvāzman dārayeiti, nōit yaθa arəza-apanayeiti. Yaθa martiyāka yōm paiti-harahi an-vasnō bavaiti, aēta drvō. Paθa [yaθa nōit mruye](/caregiving/when-they-say-no/) kəsu-paθā dārayeiti. Kəsu zrvānə, va aipica parō nmana ham-ni-šiδaiti spənta bavaiti.
+𐬀𐬭𐬆𐬛𐬭𐬀 𐬠𐬎𐬛 𐬞𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬱𐬀𐬐𐬌𐬌𐬀𐬙𐬌. 𐬞𐬀𐬌𐬭𐬌𐬱 𐬎𐬱𐬙𐬀𐬥𐬀 𐬥𐬋𐬌𐬙 𐬎𐬎𐬌𐬥𐬛𐬀𐬙 𐬛𐬀𐬭𐬆𐬱𐬀𐬥𐬀 𐬫𐬀𐬙 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬀𐬎𐬎𐬀𐬯𐬙𐬀-𐬎𐬎𐬀𐬭𐬆𐬱𐬀 𐬫𐬀𐬚𐬀 𐬀𐬎𐬎𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 𐬀𐬞𐬀-𐬐𐬀𐬭𐬀𐬌𐬙𐬌. 𐬵𐬀𐬛𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬐𐬀𐬭𐬀 𐬫𐬀𐬙 𐬀𐬉𐬙𐬀𐬙 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬫𐬀𐬚𐬀 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬛𐬎𐬱𐬀 𐬀𐬞𐬀𐬭𐬀𐬵𐬥𐬀 𐬀𐬭𐬆𐬛𐬭𐬀𐬨. 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬋 𐬥𐬋𐬌𐬙 𐬎𐬎𐬀𐬊𐬗𐬀𐬙, 𐬀𐬉𐬙𐬀𐬙 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬀𐬯𐬙𐬌. 𐬀𐬵𐬨𐬌𐬌𐬀 [𐬭𐬀𐬌𐬙𐬌𐬱 𐬫𐬀𐬙 𐬀𐬵𐬨𐬌𐬌𐬀 𐬥𐬋𐬌𐬙 𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬙𐬌](/caregiving/when-they-say-no/) 𐬛𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬭𐬆𐬛𐬭𐬀 𐬭𐬀𐬌𐬙𐬌𐬱 𐬞𐬀𐬌𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬨 𐬞𐬀𐬌𐬙𐬌-𐬎𐬫𐬀𐬰𐬀𐬥𐬀. 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬀𐬞𐬀-𐬛𐬀𐬭𐬆𐬰𐬀𐬥𐬀, 𐬀𐬌𐬎𐬎𐬌 𐬵𐬀𐬛𐬀 𐬠𐬀𐬵𐬌𐬭𐬌 𐬥𐬌𐬱𐬀𐬯𐬙𐬀, 𐬀𐬞𐬌 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬞𐬀𐬌𐬙𐬌-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀 𐬀𐬯𐬙𐬌.
 
-Pasca fracaraθra, rāma-zrvānə yaθa [Calm Breathing](/games/calm-breathing/) du-martiyāka rāmāyeiti. Gātuhe bāzu-fracaraθra, [Sort Together](/games/sort-together/) uta [Picture Bingo](/games/picture-bingo/) spəntō bavaiti aoi fratarca.
+𐬀𐬞𐬀𐬭𐬀𐬨 𐬎𐬰𐬎𐬎𐬀𐬥𐬀, 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬎𐬌-𐬯𐬙𐬀𐬌𐬙𐬌 𐬫𐬀𐬚𐬀 [Calm Breathing](/games/calm-breathing/) 𐬨𐬀𐬌𐬌𐬀𐬙 𐬎𐬎𐬀𐬨 𐬎𐬎𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬵𐬀𐬨-𐬯𐬙𐬀𐬌𐬙𐬌𐬨. 𐬞𐬀𐬌𐬙𐬌 𐬥𐬌𐬱𐬀𐬯𐬙𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬛𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬠𐬀𐬰𐬎-𐬎𐬰𐬎𐬎𐬀𐬥𐬀, [Sort Together](/games/sort-together/) 𐬎𐬙𐬀 [Picture Bingo](/games/picture-bingo/) 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬐𐬀𐬭𐬀𐬌𐬥𐬙𐬌 𐬀𐬎𐬎𐬌 𐬨𐬀𐬌𐬰𐬀.
 
-## Hā-tāšti uta drvō aoi-paraiti paiti-dāta
+## 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬞𐬀𐬙𐬀𐬥𐬀-𐬀𐬭𐬆𐬛𐬭𐬀𐬙𐬁𐬙
 
-Aoi-paraiti staoš uta arəθra bavaiti. [CDC vaēdaiti](https://www.cdc.gov/falls/data-research/facts-stats/index.html) aēva haca caθru-martiyāka haništō pouru-sarəda yārə paiti aoi-paraite, aẕi nīm nōit baēšazam pərəsaite. Aēva-aoi-paraiti du-kərəti aoi-paraiti fradāiti. CDC nisyātō-fraspartō dārayeiti:
+𐬞𐬀𐬙𐬀𐬥𐬀𐬥 𐬠𐬀𐬵𐬎𐬎𐬀 𐬎𐬙𐬀 𐬔𐬎𐬭𐬎𐬎𐬀 𐬵𐬀𐬥𐬙𐬌. [CDC 𐬎𐬎𐬀𐬊𐬗𐬀𐬙](https://www.cdc.gov/falls/data-research/facts-stats/index.html) 𐬫𐬀𐬙 𐬎𐬎𐬀𐬵𐬌𐬌𐬋 𐬫𐬀𐬚𐬀 𐬀𐬉𐬎𐬎𐬀 𐬀𐬎𐬎𐬌 𐬗𐬀𐬚𐬎𐬎𐬀𐬭𐬆𐬱 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀𐬥𐬄𐬨 𐬵𐬀𐬨-𐬫𐬁𐬭𐬆 𐬞𐬀𐬙𐬀𐬌𐬙𐬌, 𐬎𐬙𐬀 𐬀𐬞𐬀 𐬀𐬭𐬛𐬀 𐬥𐬋𐬌𐬙 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬌 𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬙𐬌. 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬙𐬀𐬥𐬀 𐬛𐬎𐬎𐬌𐬙𐬌𐬌𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬞𐬀𐬭𐬀𐬨 𐬞𐬀𐬙𐬀𐬥𐬀. 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁-𐬐𐬀𐬭𐬀𐬥𐬄𐬨 𐬫𐬀𐬙 CDC 𐬯𐬞𐬀𐬯𐬌𐬌𐬀𐬙 𐬵𐬀𐬥𐬙𐬌:
 
-- Pādō uta haunca an-aojō
-- Cārai uta hā-tāšti yašna
-- Bāmi daro-baēšaza
-- Cašmanō aoi-tāšti
-- Pādō-duxδa va an-aoθra
-- Nmanō-a-drvō yaθa antaro-vastra uta pəša
+- 𐬀𐬞𐬀-𐬵𐬀𐬎𐬭𐬎𐬎𐬀𐬙𐬁𐬙 𐬀𐬎𐬎𐬌 𐬯𐬭𐬀𐬎𐬥𐬌 𐬎𐬙𐬀 𐬐𐬀𐬙𐬌
+- 𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬎𐬙𐬀 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌
+- 𐬐𐬀𐬗𐬌𐬙 𐬠𐬀𐬉𐬱𐬀𐬰𐬀, 𐬵𐬀𐬛𐬀 𐬑𐬎𐬎𐬀𐬞𐬥𐬀-𐬐𐬀𐬭𐬀 𐬎𐬙𐬀 𐬐𐬀𐬗𐬌𐬙 𐬛𐬎𐬱-𐬨𐬀𐬥𐬀𐬢𐬵𐬀-𐬠𐬀𐬉𐬱𐬀𐬰𐬀
+- 𐬛𐬌𐬛𐬀𐬌𐬙𐬌-𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀
+- 𐬞𐬁𐬛𐬀-𐬛𐬀𐬭𐬆𐬛𐬀 𐬀𐬌𐬎𐬎𐬌 𐬀-𐬎𐬎𐬀𐬵𐬌𐬌𐬀 𐬎𐬞𐬀𐬥𐬀𐬵𐬀
+- 𐬔𐬭𐬵𐬀-𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁 𐬫𐬀𐬚𐬀 𐬀𐬎𐬎𐬀𐬯𐬙𐬀𐬥𐬀, 𐬞𐬀𐬙𐬀𐬥𐬀-𐬔𐬀𐬙𐬎 𐬎𐬙𐬀 𐬎𐬎𐬌-𐬯𐬐𐬀𐬥𐬛𐬀 𐬔𐬀𐬨𐬀𐬥
 
-Yaθa drvō fracarō:
+𐬞𐬀𐬌𐬙𐬌 𐬀𐬭𐬆𐬛𐬭𐬀𐬙𐬀𐬭𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀:
 
-- **Dərənjo gātu vərəzya** an-caxra, uta barasman aoi-dāiti yaθa hištaiti.
-- **Rāma paiti-dāθra** haca antaro-vastra uta a-dāθra paurvō.
-- **Yāhi kəsu-kəsu yaθa hištaiti**, uta paitiš-ta yaθa martiyāka vi-dāra bavaiti.
-- **Dərənjo aoθra vərəzya**, nōit pād-vastra va sləpa.
-- **Hā-tāšti aoi barasman vərəzya.** Gātuhe fra-stayeiti uta paiti-pādəm cārai CDC dāθra bavaiti.
+- **𐬯𐬙𐬀𐬎𐬎𐬀𐬭𐬀 𐬔𐬀𐬙𐬎 𐬎𐬎𐬀𐬭𐬆𐬰𐬀** 𐬠𐬆𐬰 𐬗𐬀𐬑𐬭𐬀, 𐬎𐬙𐬀 𐬔𐬀𐬙𐬎-𐬯𐬙𐬀𐬥𐬀 𐬀𐬌𐬎𐬎𐬌 𐬵𐬀𐬯𐬙𐬀-𐬛𐬀𐬭𐬆𐬰𐬀 𐬥𐬀𐬰𐬛𐬌𐬐𐬀 𐬛𐬀𐬭𐬆𐬙𐬀 𐬞𐬀𐬌𐬙𐬌 𐬎𐬯-𐬯𐬙𐬀𐬥𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀.
+- **𐬀𐬯𐬙𐬀𐬥𐬀 𐬞𐬀𐬎𐬭𐬎𐬎𐬀 𐬎𐬎𐬌-𐬛𐬀𐬌𐬙𐬀** 𐬀𐬎𐬎𐬌 𐬔𐬀𐬙𐬎, 𐬭𐬀𐬯𐬥𐬀 𐬎𐬙𐬀 𐬀𐬎𐬎𐬀𐬯𐬙𐬀𐬥𐬀.
+- **𐬨𐬀𐬥𐬛𐬀 𐬎𐬯-𐬯𐬙𐬀𐬥𐬀 𐬫𐬀𐬙 𐬎𐬯-𐬯𐬙𐬀𐬌𐬙𐬌**, 𐬎𐬙𐬀 𐬀𐬞𐬀-𐬛𐬀𐬭𐬆𐬰 𐬫𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬋 𐬗𐬀𐬑𐬭𐬀-𐬀𐬯𐬙𐬀𐬌𐬙𐬌 𐬀𐬌𐬎𐬎𐬌 𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌.
+- **𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬞𐬀𐬥𐬀𐬵𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀**, 𐬥𐬋𐬌𐬙 𐬞𐬀𐬌𐬙𐬌-𐬎𐬎𐬀𐬯𐬙𐬭𐬀 𐬀𐬌𐬎𐬎𐬌 𐬎𐬎𐬌𐬱𐬌𐬌𐬀 𐬎𐬞𐬀𐬥𐬀𐬵𐬀.
+- **𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌 𐬀𐬞𐬀𐬯 𐬥𐬀𐬰𐬛𐬌𐬐𐬀 𐬀𐬭𐬆𐬛𐬭𐬀 𐬐𐬀𐬭𐬀.** 𐬎𐬯-𐬯𐬙𐬀𐬥𐬀 𐬀𐬎𐬎𐬌 𐬔𐬀𐬙𐬎 𐬎𐬙𐬀 𐬞𐬀𐬱𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬱𐬥𐬀 𐬞𐬀𐬌𐬙𐬌 𐬞𐬀𐬛𐬀𐬌𐬠𐬌𐬌𐬀 𐬵𐬀𐬥𐬙𐬌 CDC 𐬎𐬛𐬁𐬵𐬀𐬭𐬀𐬥𐬀 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌-𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁.
 
-CDC sasti yaθa martiyāka yō aoi-paraite uta vaēγa aoi sarəm dārayeiti, baēšazam zū vaēnaiti.
+CDC 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬫𐬀𐬙 𐬵𐬀𐬥𐬋 𐬰𐬀𐬭𐬀𐬚𐬎𐬱𐬙𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬋 𐬫𐬋 𐬞𐬀𐬙𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬯𐬀𐬭𐬀 𐬀𐬵𐬎𐬨 𐬛𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬠𐬀𐬌𐬌𐬀𐬙 𐬯𐬌𐬌𐬀𐬙 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬨 𐬛𐬌𐬛𐬀𐬌𐬙𐬌, 𐬎𐬎𐬌𐬱𐬆𐬱𐬀 𐬫𐬀𐬙 𐬀𐬵𐬨𐬌𐬌𐬀 𐬎𐬎𐬋𐬵𐬎𐬥𐬌-𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌.
 
-## Baēšazam pərəsaite
+## 𐬵𐬀𐬛𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀
 
-Pərəsō baēšazam paurvō nava fracaraθra, xacit martiyākahe zərəd va vāyo-duxδa, asto-duxδa, hā-tāšti yašna, va vi-manah dārayeiti. Baēšaza spənta fracaraθra vaēdayeiti uta daro-baēšaza hā-tāšti paiti-vaēnaiti. Baēšazam vaēda vīspō aoi-paraiti paiti. Yaθa duxδa va an-urvāz bavaiti aṇtarə fracaraθra, paitiš-ta. Zū zərəd-duxδa, an-vāyō, va zū-vi-manah paiti, zbarō 115.
+𐬞𐬀𐬌𐬙𐬌 𐬥𐬀𐬎𐬎𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬀𐬭𐬆𐬛𐬭𐬀 𐬀𐬭𐬆𐬨𐬀 𐬐𐬀𐬭𐬆𐬙𐬎𐬨, 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬨 𐬞𐬆𐬭𐬆𐬯𐬀, 𐬎𐬎𐬌𐬱𐬆𐬱𐬀 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬱𐬌𐬌𐬀𐬨 𐬫𐬋 𐬵𐬆𐬭𐬆𐬰𐬀 𐬀𐬌𐬎𐬎𐬌 𐬯𐬎𐬱-𐬀𐬎𐬎𐬀𐬯𐬙𐬀𐬥𐬀, 𐬀𐬯𐬙𐬌𐬌𐬁-𐬛𐬀𐬭𐬆𐬛𐬀, 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌-𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀, 𐬀𐬌𐬎𐬎𐬌 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬀𐬌𐬎𐬎𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬵𐬎𐬥𐬀𐬭𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬭𐬆𐬛𐬭𐬀 𐬎𐬰𐬎𐬎𐬀𐬥𐬀𐬌𐬌𐬁 𐬛𐬀𐬭𐬆𐬱𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌-𐬛𐬌𐬛𐬀𐬌𐬙𐬌 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬙 𐬐𐬎𐬎𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬀𐬭𐬆𐬛𐬭𐬀-𐬯𐬙𐬀𐬌𐬙𐬌𐬨 𐬀𐬎𐬎𐬌 𐬐𐬀𐬭𐬀𐬌𐬙𐬌. 𐬠𐬀𐬉𐬱𐬀𐬰𐬀𐬌 𐬎𐬎𐬀𐬊𐬗𐬀 𐬞𐬀𐬌𐬙𐬌 𐬵𐬀𐬨𐬀 𐬞𐬀𐬙𐬀𐬥𐬀, 𐬀𐬞𐬌 𐬫𐬀𐬙 𐬠𐬆𐬰 𐬀𐬥𐬁𐬞𐬀𐬙𐬀 𐬀𐬵𐬀𐬙. 𐬫𐬀𐬙 𐬐𐬀𐬗𐬌𐬙 𐬀𐬎𐬎𐬌 𐬎𐬰𐬎𐬎𐬀𐬥𐬀 𐬛𐬀𐬭𐬆𐬛𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬌𐬎𐬎𐬌 𐬀-𐬀𐬭𐬆𐬛𐬭𐬀 𐬨𐬀𐬥𐬌𐬌𐬀𐬌𐬙𐬌, 𐬀𐬞𐬀-𐬛𐬀𐬭𐬆𐬰. 𐬞𐬀𐬌𐬙𐬌 𐬯𐬌𐬌𐬀𐬙 𐬵𐬆𐬭𐬆𐬰𐬀-𐬛𐬀𐬭𐬆𐬛𐬀, 𐬵𐬎𐬎𐬀-𐬎𐬰𐬎𐬎𐬀𐬥𐬀-𐬛𐬎𐬱𐬀-𐬐𐬀𐬭𐬀, 𐬀𐬌𐬎𐬎𐬌 𐬯𐬌𐬌𐬀𐬙 𐬀-𐬯𐬞𐬀𐬱𐬙𐬀-𐬨𐬀𐬥𐬀𐬢𐬵𐬀, 911 𐬵𐬎𐬎𐬀𐬌𐬙𐬀.
 
-Aēva pəzana pouru-vaēda bavaiti, nōit baēšaza-sasti. Vaēna [baēšaza paiti-dāta](/medical-disclaimer/). Pouru vaēda paiti, paiti-pərəsō [čiš paiti-sisti vaēnaite vi-manah nisyātō](/brain-health/risk-factors/) uta [yaθa vi-manah apanayeite](/brain-health/can-dementia-be-prevented/).
+𐬀𐬉𐬙𐬀𐬙 𐬞𐬀𐬙𐬀 𐬵𐬀𐬨𐬀 𐬛𐬀𐬌𐬙𐬌 𐬀𐬯𐬙𐬌, 𐬥𐬋𐬌𐬙 𐬠𐬀𐬉𐬱𐬀𐬰𐬀-𐬭𐬀𐬌𐬙𐬌𐬱. 𐬛𐬌𐬛𐬀 𐬀𐬵𐬨𐬌𐬌𐬀 [𐬠𐬀𐬉𐬱𐬀𐬰𐬀-𐬀𐬥-𐬎𐬎𐬀𐬊𐬗𐬀𐬥𐬀](/medical-disclaimer/). 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬵𐬌𐬱𐬙𐬀𐬭𐬀 𐬛𐬌𐬛𐬀𐬌𐬙𐬌, 𐬞𐬀𐬌𐬙𐬌-𐬞𐬀𐬚 [𐬫𐬀𐬙 𐬞𐬀𐬭𐬌𐬯𐬀 𐬎𐬎𐬀𐬊𐬗𐬀𐬙 𐬞𐬀𐬌𐬙𐬌 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬀𐬞𐬀𐬌𐬌𐬀𐬙𐬌𐬌𐬁-𐬐𐬀𐬭𐬀𐬥𐬄𐬨](/brain-health/risk-factors/) 𐬎𐬙𐬀 [𐬐𐬎𐬎𐬀 𐬟𐬭𐬀𐬌𐬌𐬁-𐬑𐬭𐬀𐬙𐬎 𐬥𐬌𐬱𐬵𐬀𐬛𐬀𐬌𐬙𐬌 𐬱𐬀𐬐𐬌𐬌𐬀𐬙𐬌](/brain-health/can-dementia-be-prevented/).

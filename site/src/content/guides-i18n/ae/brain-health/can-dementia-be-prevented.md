@@ -1,34 +1,30 @@
 ---
-title: "Mā ciš manō-vīmarəzā paitišmaraiti? Čit̰ parštō"
-seoTitle: "Mā manō-vīmarəzā paitišmaraiti? Čit̰ parštō"
-description: "Čit̰ 2024 Lancet Commission parō-vaēdahe paitišmaranahe manō-vīmarəzayā aojaiti, uta čit̰ bīšazā paitišmaraite."
+title: "𐬐𐬎𐬛𐬁 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀? 𐬫𐬀𐬝 𐬑𐬱𐬎𐬛𐬭𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌"
+seoTitle: "𐬐𐬎𐬛𐬁 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀? 𐬫𐬀𐬝 𐬑𐬱𐬎𐬛𐬭𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌"
+description: "𐬫𐬀𐬝 2024 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬎𐬙𐬀 𐬨𐬀𐬵𐬀𐬙 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬙𐬌، 𐬫𐬀𐬝 𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥، 𐬎𐬙𐬀 𐬐𐬀𐬝𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨."
 section: brain-health
 order: 1
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kascit̰ nōit̰ manō-vīmarəząm apanayeiti. Hā 2024 Lancet Commission vaēdaiti
-  yaϑa nazdya hāva-bāgō aŋhō manō-vīmarəzayā vispəm ahmāi aŋhe yūxta asti 14
-  āraϑrahe caitōibiš yaēibyo vərəzyete, yaϑa vərəz-vohunīm, uši-draosem uta
-  an-arəϑanąm. Parštatahe vaēda dāiti mašyāka yōi vispəm aγā vərəzyāire aipī
-  manō-vīmarəząm vindənti, uta aēša nōit̰ kašcit̰ aēnaŋha.
+  𐬥𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬨𐬌𐬚𐬡𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌. 2024 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬥𐬀𐬉𐬛𐬀 𐬀𐬭𐬛𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬱𐬞𐬀 𐬰𐬀𐬨𐬋 𐬵𐬀𐬨 𐬗𐬀𐬚𐬎𐬀𐬭𐬛𐬀𐬯𐬀 𐬵𐬀𐬰𐬀𐬵 𐬞𐬀𐬌𐬙𐬌 𐬠𐬀𐬧𐬛𐬀𐬌𐬙𐬌، 𐬫𐬀𐬚𐬀 𐬎𐬗𐬗𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀، 𐬯𐬭𐬀𐬊𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬀𐬐𐬀𐬭𐬆𐬱𐬀. 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬐𐬀𐬯𐬎 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬭𐬌 𐬛𐬀𐬉𐬱𐬀𐬌𐬥𐬙𐬌، 𐬥𐬀 𐬐𐬀𐬨 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬛𐬀𐬚𐬀. 𐬠𐬀𐬵𐬎 𐬨𐬀𐬱𐬌𐬌𐬀 𐬫𐬊𐬌 𐬎𐬎𐬌𐬱𐬞𐬀 "𐬀𐬭𐬆𐬰𐬎𐬱" 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌، 𐬀𐬞𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌، 𐬎𐬙𐬀 𐬀𐬉𐬱𐬀 𐬥𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬛𐬊𐬱𐬀 𐬀𐬯𐬙𐬌.
 keyPoints:
-  - "Hā 2024 Lancet Commission aojaiti yaϑa 45% manō-vīmarəzayā yūxta asti 14 āraϑrahe caitōibiš yaēibyo vərəzyete. Aēša aŋho-marəcā asti, nōit̰ yevaēca tōi kašcit̰ paity-āiti."
-  - "Āraϑrahe nītyā aojaiti nītyąm vīspāi damai. Nōit̰ aojaiti yaϑa aēva-martiyō ahmāt̰ vīvaēdaiti."
-  - "Mazā-parštata yaϑa FINGER, US POINTER uta SPRINT MIND mašānąm vīciϑrahe sūnąm vindən, aẟa nōit̰ paitišmarənti manō-vīmarəząm."
-  - "Zaurva asti mazištō āraϑrō Alzheimerhe, yō nōit̰ vərəzyāte. Pouru martiyā drvatō aipī manō-vīmarəząm vindənti."
-  - "Paitīšmaraϑra yaϑa bīšaz-vohunīm, uši-dāθra uta tanu-draosem ahmāi bīšazā pərəsatā, yaϑa haca paiti pouru sūnō aŋhənti."
+  - "2024 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬥𐬀𐬉𐬛𐬀 𐬀𐬭𐬛𐬀 45% 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬱𐬞𐬀 𐬰𐬀𐬨𐬋 𐬵𐬀𐬨 𐬗𐬀𐬚𐬎𐬀𐬭𐬛𐬀𐬯𐬀 𐬵𐬀𐬰𐬀𐬵 𐬞𐬀𐬌𐬙𐬌 𐬠𐬀𐬧𐬛𐬀𐬌𐬙𐬌 𐬫𐬊𐬌 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬱𐬐𐬌𐬌𐬀𐬥𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬨𐬀𐬯𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬯𐬙𐬌، 𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀𐬌 𐬨𐬌𐬚𐬡𐬀."
+  - "𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬨𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬌𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬥𐬀 𐬨𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬎𐬎𐬋 𐬨𐬀𐬱𐬌𐬌𐬋 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌."
+  - "𐬨𐬀𐬵𐬀𐬙 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬫𐬀𐬚𐬀 FINGER، US POINTER 𐬎𐬙𐬀 SPRINT MIND 𐬐𐬀𐬯𐬎 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬭𐬌 𐬥𐬌𐬱𐬀𐬥𐬀𐬌𐬥 𐬛𐬀𐬉𐬱𐬀𐬌𐬥𐬙𐬌، 𐬀𐬞𐬌 𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬚𐬀𐬌𐬙 𐬫𐬀𐬝 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬀𐬵𐬎𐬨𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌."
+  - "𐬀𐬌𐬌𐬎 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬵𐬀𐬰𐬀𐬵 𐬀𐬯𐬙𐬌 𐬫𐬋 𐬠𐬀 𐬀𐬮𐬰𐬵𐬀𐬌𐬨𐬆𐬭 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬀𐬚𐬀𐬌𐬙𐬌، 𐬎𐬙𐬀 𐬀𐬉𐬱𐬀 𐬥𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌. 𐬠𐬀𐬵𐬎 𐬨𐬀𐬱𐬌𐬌𐬀 𐬵𐬎 𐬀𐬵𐬎𐬨𐬀𐬌𐬱 𐬀𐬞𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌."
+  - "𐬫𐬋 𐬞𐬀𐬛𐬀 𐬠𐬀𐬵𐬎 𐬑𐬱𐬎𐬛𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥𐬙𐬌، 𐬫𐬀𐬚𐬀 𐬎𐬗𐬗𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀، 𐬯𐬭𐬀𐬊𐬱𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬎𐬙𐬀 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬵𐬎𐬛𐬀𐬎𐬥𐬀، 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨 𐬀𐬭𐬆𐬚𐬀𐬥𐬙𐬌، 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬀𐬞𐬌 𐬀𐬥𐬌𐬌𐬀 𐬛𐬭𐬎𐬎𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥𐬙𐬌."
 faq:
-  - q: "Mā manō-vīmarəzā paitišmaraiti?"
-    a: "Nōit̰ asti vaēdā yaϑa aēva-martiyāi apanayeiti. Parštatō aojaiti yaϑa nītya vərəz-vohunīm, sarəda uši-draosem uta cigārahe nītyąm kərənavaiti manō-vīmarəzayā cašmaini vīspāi damai."
-  - q: "Čit̰ aojaiti hā 45% Lancet Commission bāgō?"
-    a: "Hā 2024 Lancet Commission aojaiti yaϑa 45% manō-vīmarəzayā yūxta asti 14 āraϑrahe caitōibiš yaēibyo vərəzyete. Aēša vispahe aŋhō asti, nōit̰ aēvahe tōi āraϑrō."
-  - q: "Yezi ma-pitarō vohu drvatātā jvanti, čišta he manō-vīmarəząm vindi?"
-    a: "Zaurva uta zāta-daēna mazištō bāgō darin. Nōit̰ aēnaŋha martiyāhe asti yezi manō-vīmarəzā paitištaiti."
-  - q: "Mā zaurvāi pasča 65 sarəda aŋha parō-draosem zīzanat?"
-    a: "Lancet Commission aojaiti yaϑa nōit̰ yevaēca kasu nōit̰ darəγa asti āraϑrahe nītyāi. Pərəsatā bīšazəm cōit̰ tōi drvatāte vaŋhau."
-  - q: "Mā manahi urvan-bāzīš ayā xᵛarəθa manō-vīmarəząm apanayeiti?"
-    a: "Nōit̰ kašcit̰ bāziš ayā xᵛarəθō paity-aiti yaϑa manō-vīmarəząm apanayeiti. MIND xᵛarəθō uta caitō-bāzaye nōit̰ bīšaz-dāiti vaēdən."
+  - q: "𐬐𐬎𐬛𐬁 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌?"
+    a: "𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬚𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌. 𐬑𐬱𐬎𐬛𐬭𐬀 𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬵𐬌 𐬵𐬀𐬰𐬀𐬵𐬀 𐬫𐬀𐬚𐬀 𐬎𐬗𐬗𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀، 𐬀𐬥𐬎𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬯𐬭𐬀𐬊𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬛𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬱𐬀𐬥𐬀، 𐬨𐬀𐬌𐬌𐬀𐬙 𐬵𐬀𐬰𐬀𐬵 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬐𐬀𐬵𐬌𐬥𐬀𐬎𐬥𐬙𐬌 𐬫𐬀 𐬛𐬆𐬭𐬆𐬰 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌 𐬫𐬀𐬛𐬀 𐬀𐬭𐬆𐬰𐬎 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬀𐬯𐬙𐬌، 𐬥𐬀 𐬨𐬌𐬚𐬡𐬀."
+  - q: "45% 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬐𐬎𐬙 𐬨𐬀𐬥𐬀𐬌𐬙𐬌?"
+    a: "2024 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬥𐬀𐬉𐬛𐬀 45% 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬱𐬞𐬀 𐬰𐬀𐬨𐬋 𐬵𐬀𐬨 𐬗𐬀𐬚𐬎𐬀𐬭𐬛𐬀𐬯𐬀 𐬵𐬀𐬰𐬀𐬵 𐬞𐬀𐬌𐬙𐬌 𐬠𐬀𐬧𐬛𐬀𐬌𐬙𐬌 𐬫𐬊𐬌، 𐬀𐬔𐬀𐬭 𐬀𐬉𐬱𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬱𐬐𐬌𐬌𐬀𐬥𐬙𐬌، 𐬞𐬀𐬌𐬙𐬌 𐬠𐬀𐬧𐬛𐬀𐬌𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬨𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌، 𐬎𐬙𐬀 𐬥𐬌𐬎𐬎𐬌𐬱𐬙𐬀𐬭𐬀 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬉𐬗𐬌𐬙 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬭𐬛𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬀𐬯𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌، 𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀𐬌 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬎𐬎𐬌𐬛𐬀𐬌𐬙𐬌."
+  - q: "𐬀𐬔𐬀𐬭 𐬨𐬀𐬥𐬀 𐬞𐬌𐬙𐬀 𐬫𐬀 𐬨𐬀𐬙𐬀 𐬵𐬎 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙، 𐬐𐬎𐬛𐬁 𐬀𐬉𐬱𐬀𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬝?"
+    a: "𐬀𐬌𐬌𐬎، 𐬛𐬀𐬉𐬥𐬀 𐬎𐬙𐬀 𐬠𐬀𐬵𐬎 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬫𐬊𐬌 𐬥𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬎𐬞𐬀𐬭𐬌 𐬀𐬯𐬙𐬌، 𐬨𐬀𐬵𐬀𐬙 𐬠𐬀𐬵𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬛𐬀𐬭𐬀𐬌𐬥𐬙𐬌. 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬥𐬌𐬎𐬎𐬌𐬱𐬙𐬀𐬭𐬀 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬥𐬀 𐬨𐬌𐬚𐬡𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬎𐬎𐬋 𐬨𐬀𐬱𐬌𐬌𐬋 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬥𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬥𐬌𐬛𐬀𐬥𐬀 𐬥𐬀 𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬯𐬗𐬌𐬙 𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬝."
+  - q: "𐬀𐬌𐬌𐬀 𐬞𐬀𐬯𐬗𐬀 65 𐬀𐬌𐬌𐬎 𐬛𐬆𐬭𐬆𐬰 𐬀𐬯𐬙𐬌 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬠𐬀?"
+    a: "𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬛𐬆𐬭𐬆𐬰 𐬀𐬯𐬙𐬌 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬞𐬀𐬯𐬗𐬀 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬠𐬀، 𐬀𐬔𐬀𐬭𐬗𐬌𐬙 𐬠𐬀𐬵𐬎 𐬛𐬀𐬚𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬌𐬌𐬎 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬀𐬯𐬙𐬌. 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬯𐬭𐬀𐬊𐬱𐬀 𐬎𐬙𐬀 𐬛𐬀𐬉𐬛𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱، 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬵𐬎𐬛𐬀𐬎𐬥𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬨𐬀𐬱𐬌𐬌𐬀𐬌𐬱 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬥𐬌𐬱𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬞𐬀𐬯𐬗𐬀 𐬀𐬌𐬌𐬎 𐬑𐬱𐬎𐬛𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥𐬙𐬌. 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨 𐬫𐬀𐬝 𐬐𐬎𐬙 𐬠𐬀 𐬛𐬭𐬎𐬎𐬀 𐬫𐬎𐬰𐬀𐬌𐬙𐬌."
+  - q: "𐬀𐬌𐬌𐬀 𐬨𐬀𐬥𐬀𐬵 𐬐𐬭𐬆𐬛𐬀 𐬫𐬀 𐬎𐬎𐬌𐬱𐬆𐬱𐬀 𐬑𐬎𐬭𐬀𐬐𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬌?"
+    a: "𐬥𐬀 𐬐𐬭𐬆𐬛𐬀، 𐬥𐬀 𐬑𐬎𐬭𐬀𐬐𐬀، 𐬥𐬀 𐬀𐬎𐬱𐬀𐬛𐬀 𐬎𐬙𐬀 𐬥𐬀 𐬑𐬎𐬭𐬀𐬐𐬀 𐬀𐬵𐬎𐬨𐬀 𐬛𐬀𐬚𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌. 𐬚𐬭𐬌 𐬀𐬌𐬌𐬎 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬮𐬀 MIND 𐬑𐬎𐬭𐬀𐬐𐬀 𐬥𐬀 𐬨𐬀𐬵𐬀𐬙 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬭𐬌 𐬥𐬌𐬱𐬀𐬥𐬀𐬌𐬙، 𐬎𐬙𐬀 𐬎𐬎𐬀𐬞𐬀𐬭𐬀 𐬨𐬀𐬥𐬀𐬵 𐬐𐬭𐬆𐬛𐬀 𐬀𐬞𐬞 𐬥𐬀 𐬛𐬀𐬚𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥𐬀 𐬛𐬀𐬭𐬀𐬌𐬥𐬙𐬌 𐬫𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬑𐬱𐬎𐬛𐬭𐬀 𐬥𐬌𐬱𐬀𐬥𐬀𐬌𐬙."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -62,242 +58,124 @@ related: [brain-health/risk-factors, brain-health/brain-games, brain-health/diet
 health: true
 ---
 
-Yezi tūm martiyəm yō manō-vīmarəzayā jvaiti pāhi, ayā pitarəm ahmāi daēsahe
-vaēnayasi, tūm pərəsahe yezi aēša paitišmarta aŋhat, uta yezi tūm ahmāt̰
-tōi tanuyē vīnaϑayehi. Aēša sravah aojaiti čit̰ parštatahe dāiti gaozaiti,
-frārāϑye vaca. Kasu-paiti: nōit̰ kašcit̰ apanayeiti manō-vīmarəząm, aẟa parštata
-aojaiti yaϑa kēcina āraϑra nīkərənvaiti, uta aēša nītyā vīspāi damai
-fradaϑaiti yaϑa kam-ciš martiyā vīmarəząm vindənti ayā pasča vindənti.
+𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬎𐬞𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬋 𐬵𐬀𐬨 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬙𐬌، 𐬫𐬀 𐬞𐬌𐬙𐬀𐬭𐬆𐬨 𐬫𐬀 𐬨𐬀𐬙𐬀𐬭𐬆𐬨 𐬵𐬀𐬨 𐬀𐬉𐬱𐬀 𐬛𐬌𐬛𐬀𐬭𐬆𐬱𐬀، 𐬨𐬀𐬌𐬌𐬀𐬙 𐬙𐬏𐬨 𐬞𐬆𐬭𐬆𐬯𐬀𐬌𐬙𐬀 𐬫𐬀𐬝 𐬀𐬌𐬌𐬀 𐬀𐬉𐬱𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌، 𐬎𐬙𐬀 𐬀𐬌𐬌𐬀 𐬙𐬏𐬨 𐬑𐬎𐬛 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬠𐬀 𐬙𐬏𐬨 𐬥𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬀𐬌𐬌𐬆𐬨 𐬞𐬀𐬙𐬀𐬌 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬑𐬱𐬎𐬛𐬭𐬀 𐬎𐬎𐬀𐬯𐬙𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌، 𐬠𐬀 𐬯𐬀𐬛𐬀 𐬎𐬎𐬀𐬗𐬀𐬵. 𐬐𐬀𐬯𐬎 𐬞𐬀𐬌𐬙𐬌𐬎𐬑𐬙𐬀: 𐬥𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬨𐬌𐬚𐬡𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌، 𐬀𐬞𐬌 𐬑𐬱𐬎𐬛𐬭𐬀 𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬉𐬗𐬌𐬙 𐬵𐬀𐬰𐬀𐬵𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬱𐬐𐬌𐬌𐬀𐬥𐬙𐬌، 𐬎𐬙𐬀 𐬫𐬀𐬛𐬀 𐬀𐬉𐬱𐬀 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬌𐬥𐬙𐬌، 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌 𐬫𐬀 𐬛𐬆𐬭𐬆𐬰𐬙𐬀𐬭𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌.
 
-Aēša asti hām-vaēdā, nōit̰ bīšaz-haxšāiti. Paitišmarata ahmākam
-[medical disclaimer](/medical-disclaimer/) uta pərəsatā tōm aipī bīšazəm tōi
-tanu-drvatāte.
+𐬀𐬉𐬱𐬀 𐬵𐬀𐬨𐬀 𐬎𐬎𐬌𐬛𐬌𐬱𐬥𐬀 𐬀𐬯𐬙𐬌، 𐬥𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀. 𐬨𐬆𐬵𐬭𐬞𐬀𐬙𐬎𐬨 𐬥𐬀𐬥𐬎𐬨 [𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬀𐬥𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀](/medical-disclaimer/) 𐬞𐬀𐬙𐬀𐬌𐬙𐬀، 𐬎𐬙𐬀 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬫𐬎𐬱 𐬛𐬭𐬎𐬎𐬀.
 
-## Mā manō-vīmarəzā paitišmaraiti?
+## 𐬐𐬎𐬛𐬁 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌?
 
-Nōit̰ asti vaēdā yaϑa aēva-martiyāi apanayeiti. Hā National Institute on Aging
-(NIA) aojaiti yaϑa cōit̰
-[nothing has been proven yet to prevent Alzheimer's](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know),
-parštāra vaēdən vərəz-paϑanąm uta āxsnuvanti čit̰ vərəzyeiti ayā nōit̰ vərəzyeiti.
+𐬥𐬀 𐬀𐬉𐬎𐬎𐬀 𐬞𐬀𐬚𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌. National Institute on Aging (NIA) 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬔𐬀𐬭𐬗𐬌𐬙 [𐬥𐬀 𐬗𐬌𐬱𐬗𐬌𐬙 𐬛𐬀𐬚𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬀𐬮𐬰𐬵𐬀𐬌𐬨𐬆𐬭 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)، 𐬑𐬱𐬎𐬛𐬭𐬀𐬥𐬀 𐬀𐬯𐬞𐬀 𐬞𐬀𐬚𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥𐬙𐬌 𐬎𐬙𐬀 𐬀𐬨𐬎𐬑𐬌𐬌𐬀𐬥𐬙𐬌 𐬫𐬀𐬝 𐬐𐬎𐬙 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌 𐬫𐬀 𐬥𐬀.
 
-Čit̰ parštata *dāiti* aojaiti yaϑa kēcina tanu-dāiti uta dāmrō-vərəza yūxta asti
-mazištāi āraϑrāi manō-vīmarəzayā. Yezi tōi āraϑra nīzyāire vīspāi damai, kam-ciš
-martiyā vīmarəząm vindənti, ayā zaurve vindənti. Aēša nōit̰ asti paity-āiti.
+𐬫𐬀𐬝 𐬑𐬱𐬎𐬛𐬭𐬀 *𐬛𐬀𐬉𐬱𐬀𐬌𐬙𐬌* 𐬀𐬉𐬱𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬉𐬗𐬌𐬙 𐬛𐬭𐬎𐬎𐬀 𐬀𐬎𐬎𐬀𐬯𐬙𐬀 𐬎𐬙𐬀 𐬀𐬵𐬎𐬨𐬀 𐬵𐬀𐬨 𐬨𐬀𐬵𐬀𐬙 𐬵𐬀𐬰𐬀𐬵 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬧𐬛𐬀𐬌𐬥𐬙𐬌. 𐬫𐬀𐬛𐬀 𐬀𐬉𐬱𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬐𐬀𐬨𐬌 𐬀𐬯𐬙𐬌، 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌، 𐬫𐬀 𐬛𐬆𐬭𐬆𐬰𐬙𐬀𐬭𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬥𐬀 𐬨𐬌𐬚𐬡𐬀 𐬀𐬯𐬙𐬌.
 
-Aēva vərəzō: hā 2024 Lancet Commission gaozaiti yaϑa aipī misvānahe vaŋhuš-dāiti
-dax́yunąm, ahmāi US uta UK, bāgō zaurvanąm yōi manō-vīmarəzayā jvanti nītyō asti.
-Parštāra manayente aēša asti haca vaŋhau paity-āiti, vaŋhau bīšaz-dāiti uta kam
-vohunī-raϑō aēnaŋha zrvāne, yaϑa aojaiti
-[University College London's summary of the report](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors).
+𐬀𐬉𐬎𐬎𐬀 𐬀𐬯𐬞𐬀 𐬥𐬌𐬱𐬀𐬥𐬀: 2024 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬠𐬀 𐬐𐬀𐬉𐬗𐬌𐬙 𐬛𐬀𐬉𐬢𐬵𐬎 𐬵𐬎 𐬀𐬌𐬌𐬀𐬞𐬀𐬙𐬌، 𐬵𐬀𐬨 US 𐬎𐬙𐬀 UK، 𐬠𐬀𐬵𐬀 𐬰𐬀𐬭𐬀𐬧𐬙𐬀𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬵𐬀𐬨 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬐𐬀𐬨𐬌 𐬠𐬎𐬙𐬀 𐬀𐬯𐬙𐬌. 𐬥𐬌𐬎𐬎𐬌𐬱𐬙𐬀𐬭𐬀 𐬨𐬀𐬥𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬠𐬀 𐬵𐬎 𐬀𐬨𐬎𐬑𐬙𐬌، 𐬵𐬎 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬎𐬙𐬀 𐬐𐬀𐬨 𐬛𐬭𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌 𐬑𐬎𐬥 𐬭𐬀𐬵𐬀 𐬠𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬠𐬀𐬧𐬛𐬀 𐬀𐬯𐬙𐬌، 𐬫𐬀𐬚𐬀 [University College London 𐬐𐬀𐬯𐬎 𐬨𐬭𐬀𐬊𐬙𐬌](https://www.ucl.ac.uk/news/2024/jul/nearly-half-dementia-cases-could-be-prevented-or-delayed-tackling-14-risk-factors) 𐬨𐬭𐬀𐬊𐬌𐬙𐬌.
 
-## Čit̰ hā 2024 Lancet Commission vaēda?
+## 2024 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬐𐬎𐬙 𐬎𐬞𐬀𐬌𐬌𐬀𐬝?
 
-Hā Lancet Commission paiti manō-vīmarəzahe paitišmaranahe, paiti-dāθrahe uta
-pāθrahe asti hām-dāiti 27 parštāranąm yōi paitišmarənti vaēdąm sarədahe. Hāva
-2024 parō-vaēda namnaiti **14 āraϑrahe caitō** yaēibyo vərəzyete, uta vaēdaiti
-yaϑa hām hē darin **nazdya hāva-bāgō (45%) manō-vīmarəzayā vispəm ahmāi aŋhe**.
-Parštāranąm vaca, aēša cašmaini *paϑā-vaēditi* paitišmarāire ayā pasča aŋhənti yezi
-tōi āraϑra apanasyənti
-([2024 Lancet Commission report](https://doi.org/10.1016/S0140-6736(24)01296-0)).
+𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀، 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬎𐬙𐬀 𐬎𐬞𐬀 𐬐𐬀𐬭𐬀 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬯𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 27 𐬑𐬱𐬎𐬛𐬭𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌، 𐬫𐬊𐬌 𐬵𐬀𐬭 𐬗𐬀𐬧𐬛 𐬀𐬌𐬌𐬎 𐬛𐬀𐬚𐬀 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀𐬌𐬥𐬙𐬌. 𐬀𐬉𐬱𐬀𐬥 2024 𐬨𐬭𐬀𐬊𐬙𐬌 **14 𐬵𐬀𐬰𐬀𐬵** 𐬫𐬊𐬌 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬱𐬐𐬌𐬌𐬀𐬥𐬙𐬌، 𐬎𐬙𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬵𐬀𐬨𐬀 𐬵𐬀𐬨 **𐬥𐬀𐬉𐬛𐬀 𐬀𐬭𐬛𐬀 (𐬥𐬀𐬉𐬛𐬀 45%) 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬱𐬞𐬀 𐬰𐬀𐬨𐬋** 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌. 𐬠𐬀 𐬎𐬎𐬀𐬗𐬀𐬵 𐬥𐬌𐬎𐬎𐬌𐬱𐬙𐬀𐬭𐬀𐬥، 𐬀𐬉𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 *𐬨𐬀𐬥𐬀𐬵𐬀* 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬫𐬀 𐬛𐬆𐬭𐬆𐬰 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌 𐬱𐬐𐬌𐬌𐬀𐬥𐬙𐬌 𐬀𐬔𐬀𐬭 𐬵𐬀𐬰𐬀𐬵𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌 ([2024 Lancet Commission report](https://doi.org/10.1016/S0140-6736(24)01296-0)).
 
-Tōi 14 caitaya, zrvānəm paiti daēsayente:
+14 𐬵𐬀𐬰𐬀𐬵𐬀، 𐬠𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬛𐬀𐬎𐬭𐬀 𐬫𐬀𐬛𐬀 𐬛𐬀𐬚𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬯𐬙𐬌:
 
-- **Auru-jvati:** kam paity-āiti.
-- **Midyāna-jvati (40 haca 65 sarəda):** uši-draosa, bərəz LDL cholesterol,
-  bərəz-mana, sarō-hurva, an-arəϑanąm tanvō, madu-vohunī, cigāra, bərəz-vohunī,
-  maz-tanutā, uta bərəz hurā.
-- **Zaurva-jvati:** aēva-dāiti, vāto-druxti, uta an-bīšaz cašman-draosa.
+- **𐬞𐬎𐬭𐬎𐬎𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀:** 𐬐𐬀𐬨 𐬀𐬨𐬎𐬑𐬙𐬌.
+- **𐬨𐬀𐬛𐬌𐬌𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 (𐬥𐬀𐬉𐬛𐬀 𐬀𐬌𐬌𐬎 40 𐬙𐬀 65):** 𐬯𐬭𐬀𐬊𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌، 𐬎𐬗𐬗𐬀 LDL ("𐬛𐬎𐬱") 𐬗𐬀𐬭𐬠𐬌𐬌𐬀، 𐬛𐬎𐬱𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀، 𐬯𐬀𐬭𐬀 𐬰𐬀𐬑𐬨𐬀، 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬙𐬀𐬥𐬎، 𐬛𐬌𐬌𐬀𐬠𐬆𐬙𐬆𐬯، 𐬛𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬱𐬀𐬥𐬀، 𐬎𐬗𐬗𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀، 𐬀𐬙𐬌 𐬙𐬀𐬥𐬎، 𐬎𐬙𐬀 𐬠𐬀𐬵𐬎 𐬨𐬀𐬛𐬎 𐬥𐬎𐬱𐬀𐬥𐬀.
+- **𐬞𐬀𐬯𐬗𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀:** 𐬵𐬀𐬨𐬀𐬌 𐬛𐬎𐬭𐬌، 𐬎𐬎𐬀𐬌𐬎 𐬀𐬞𐬀𐬎𐬙𐬌، 𐬎𐬙𐬀 𐬀𐬥𐬎𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬀𐬉𐬛𐬀 𐬀𐬞𐬀𐬌𐬙𐬌.
 
-Dva nau caitō 2024 aŋhat bərəz LDL cholesterol uta an-bīšaz cašman-draosa. Tōi
-caitaya yūxta mazištāi bāgāi aŋhat uši-draosa uta bərəz LDL cholesterol (7%
-haca aēvahe), pasča kam paity-āiti uta aēva-dāiti (5% haca aēvahe).
+2024 𐬛𐬎 𐬥𐬀𐬎𐬎𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬎𐬗𐬗𐬀 LDL 𐬗𐬀𐬭𐬠𐬌𐬌𐬀 𐬎𐬙𐬀 𐬀𐬥𐬎𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬀𐬉𐬛𐬀 𐬀𐬞𐬀𐬌𐬙𐬌 𐬠𐬎𐬛𐬀𐬥. 𐬵𐬀𐬰𐬀𐬵𐬀 𐬵𐬀𐬨 𐬨𐬀𐬵𐬀𐬙 𐬠𐬀𐬵𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬯𐬭𐬀𐬊𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬎𐬗𐬗𐬀 LDL 𐬗𐬀𐬭𐬠𐬌𐬌𐬀 𐬠𐬎𐬛𐬀𐬥 (𐬥𐬀𐬉𐬛𐬀 7% 𐬵𐬀𐬭 𐬀𐬉𐬎𐬎𐬀)، 𐬞𐬀𐬯𐬗𐬀 𐬐𐬀𐬨 𐬀𐬨𐬎𐬑𐬙𐬌 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀𐬌 𐬛𐬎𐬭𐬌 (𐬥𐬀𐬉𐬛𐬀 5% 𐬵𐬀𐬭 𐬀𐬉𐬎𐬎𐬀).
 
-Ahmākam [risk factors guide](/brain-health/risk-factors/) vispəm 14 dāθra
-paiti-daēsa, čit̰ parštata yūjeiti uta čit̰ tūm vərəzyehi.
+𐬥𐬀𐬥𐬎𐬨 [𐬵𐬀𐬰𐬀𐬵 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/brain-health/risk-factors/) 𐬵𐬀𐬨𐬀 14 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬯𐬀𐬭𐬆𐬛𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌، 𐬵𐬀𐬨 𐬫𐬀𐬝 𐬑𐬱𐬎𐬛𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬧𐬛𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬐𐬎𐬙 𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌.
 
-### Čit̰ hā 45% marəcā nōit̰ aojaiti
+### 45% 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬐𐬎𐬙 𐬥𐬀 𐬨𐬀𐬥𐬀𐬌𐬙𐬌
 
-Hu-dāiti aēša marəcā duš-vaēditi, aẟa hu-caitō dārō:
+𐬀𐬉𐬱𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬯𐬀𐬥 𐬛𐬎𐬱𐬎𐬎𐬀𐬭𐬆𐬱𐬀 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌، 𐬞𐬀𐬌𐬙𐬌 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬎𐬎𐬀𐬯𐬙𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌:
 
-- **Aēša asti aŋho-marəcā.** Hā dāiti gaozaiti manō-vīmarəząm ahmāi damai, nōit̰
-  tōi aēvahe ayā tōi pitaro āraϑrəm.
-- **Hā dāiti caitō uta aipī-vərəz.** Parštāra aojaiti yaϑa tōi aēva caitaya
-  yūxta aŋhənti vaŋhuš vaēdaiti, aẟa kēcina yūxta kam-ciš caitō aŋhənti. Yaϑa,
-  bərəz-mana zaurve aipī auru-dāsa aŋhat manō-vīmarəzayā, nōit̰ caitō.
-- **Nōit̰ aēva-martiyāi paity-āiti.** UCL aojaiti yaϑa nītya āraϑrahe vərəzyeiti
-  vīspāi damai, uta nōit̰ paitišmaraiti aēvahe martiyāhe manō-vīmarəząm.
-- **Anyō hāva-bāgō nōit̰ haca aēibyo caitōibiš.** Zaurva, zāta-daēna uta
-  an-vaēdita caitaya zrvānəm dārayanti.
+- **𐬀𐬉𐬱𐬀 𐬨𐬀𐬯𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬯𐬙𐬌.** 𐬀𐬉𐬱𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬎𐬎𐬌𐬱𐬞𐬀 𐬰𐬀𐬨𐬋 𐬨𐬭𐬀𐬊𐬌𐬙𐬌، 𐬥𐬀 𐬙𐬎𐬎𐬀 𐬵𐬀𐬰𐬀𐬵 𐬫𐬀 𐬙𐬎𐬎𐬀 𐬞𐬌𐬙𐬀 𐬫𐬀 𐬨𐬀𐬙𐬀 𐬵𐬀𐬰𐬀𐬵.
+- **𐬀𐬉𐬱𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬎𐬙𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬨𐬀𐬥𐬀𐬌𐬙𐬌.** 𐬥𐬌𐬎𐬎𐬌𐬱𐬙𐬀𐬭𐬀 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬎𐬎𐬀𐬭𐬆𐬱𐬀𐬌𐬙𐬀 𐬫𐬊𐬌 𐬛𐬀𐬚𐬀 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬀𐬯𐬙𐬌، 𐬀𐬞𐬌 𐬐𐬀𐬉𐬗𐬌𐬙 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬭𐬛𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬀𐬯𐬙𐬌. 𐬎𐬛𐬀𐬵𐬀𐬭𐬀𐬥𐬀، 𐬛𐬎𐬱𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀 𐬠𐬀 𐬞𐬀𐬯𐬗𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬞𐬎𐬭𐬎𐬎𐬀 𐬥𐬌𐬱𐬀𐬥𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌، 𐬥𐬀 𐬐𐬀𐬭𐬀𐬥𐬀.
+- **𐬀𐬉𐬱𐬀 𐬥𐬀 𐬨𐬌𐬚𐬡𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀.** UCL 𐬐𐬀𐬯𐬎 𐬨𐬭𐬀𐬊𐬙𐬌 𐬫𐬀𐬝 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬎𐬎𐬌𐬱𐬞𐬀 𐬨𐬀𐬯𐬀 𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌، 𐬎𐬙𐬀 𐬥𐬀 𐬨𐬌𐬚𐬡𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬉𐬎𐬎𐬋 𐬨𐬀𐬱𐬌𐬌𐬋 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬥𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌.
+- **𐬀𐬥𐬌𐬌𐬀 𐬀𐬭𐬛𐬀 𐬠𐬀 𐬀𐬉𐬱𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬥𐬀 𐬎𐬎𐬌𐬛𐬌𐬱𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌.** 𐬀𐬌𐬌𐬎، 𐬛𐬀𐬉𐬥𐬀 𐬎𐬙𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬫𐬊𐬌 𐬛𐬀𐬥𐬀𐬎𐬎𐬀𐬥𐬙𐬀 𐬥𐬀 𐬎𐬎𐬌𐬛𐬀𐬌𐬥𐬙𐬌، 𐬀𐬥𐬌𐬌𐬀 𐬀𐬭𐬛𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌.
 
-## Čit̰ asti vīciϑra ahmāi "āraϑrahe nītyā" uta "paitišmaranahe"?
+## "𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀" 𐬎𐬙𐬀 "𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬀" 𐬐𐬎𐬙 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 𐬀𐬯𐬙𐬌?
 
-**Āraϑrahe nītyā** aojaiti nītyąm cašmanahe. Yezi mazō hām-dāiti martiyānąm
-nīkərənvaiti hāva vohunīm, kam-ciš haca aēibyo manō-vīmarəząm vindənti sarədābiš.
-Aẟa kēcina martiyā ahmāt̰ aipī vīmarəząm vindənti.
+**𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀** 𐬨𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬵𐬀𐬰𐬀𐬵 𐬐𐬀𐬨𐬌 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌. 𐬀𐬔𐬀𐬭 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬵𐬀𐬙 𐬛𐬀𐬯𐬙𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬫𐬎𐬱 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀𐬌𐬥𐬙𐬌، 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬀𐬰 𐬀𐬉𐬱𐬀 𐬠𐬀 𐬠𐬀𐬵𐬎 𐬀𐬌𐬌𐬎 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬀𐬥𐬌𐬌𐬀𐬚𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌. 𐬐𐬀𐬉𐬗𐬌𐬙 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬠𐬀 𐬀𐬉𐬱𐬀 𐬛𐬀𐬯𐬙𐬀 𐬀𐬞𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌.
 
-**Paitišmarana** aojaiti apanayahe aipī-vərəzahe vispəm. Manō-vīmarəzāi, nōit̰
-asti ciš parštata tōi paity-aiti nūram.
+**𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬀** 𐬨𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬗𐬌𐬱𐬗𐬌𐬙 𐬵𐬀𐬨𐬀𐬌 𐬥𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀، 𐬀𐬉𐬱𐬀 𐬥𐬀 𐬗𐬌𐬱𐬗𐬌𐬙 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬑𐬱𐬎𐬛𐬭𐬀 𐬀𐬌𐬨𐬀𐬝 𐬠𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬨𐬌𐬚𐬡𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌.
 
-Parštāra aipī aojaiti **pasča-dāθra**. Hā Lancet Commission gaozaiti nau
-vaēdąm yaϑa nītyā āraϑrahe pasča dārō zrvānəm manō-vīmarəzayā uta kam kərənavaiti
-zrvānəm martiyō draoso jvaiti. Pasča-dāθra sarədābiš asti mazištō sūnō ahmāi
-martiyāi uta nmānahe.
+𐬑𐬱𐬎𐬛𐬭𐬀𐬥𐬀 𐬀𐬞𐬌 **𐬛𐬆𐬭𐬆𐬰 𐬐𐬆𐬭𐬆𐬥𐬀𐬥𐬀** 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌. 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬭𐬆𐬰𐬎 𐬛𐬆𐬭𐬆𐬰 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌 𐬎𐬙𐬀 𐬰𐬆𐬨𐬀𐬥𐬀 𐬫𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬵𐬀𐬨 𐬛𐬎𐬱 𐬛𐬭𐬎𐬎𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬙𐬌 𐬐𐬀𐬨𐬌 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌. 𐬀𐬞𐬌 𐬛𐬆𐬭𐬆𐬰 𐬗𐬀𐬧𐬛 𐬀𐬌𐬌𐬎 𐬨𐬀𐬵𐬀𐬙 𐬨𐬀𐬱𐬌𐬌𐬀 𐬎𐬙𐬀 𐬫𐬎𐬱 𐬐𐬎𐬮𐬀 𐬵𐬀𐬨 𐬠𐬀𐬵𐬎 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌.
 
-Ahmāi sravi, vərəzyāma "āraϑrahe nītyā" uta "yūxta asti" frā-manahi. Yezi tūm
-vaēnayasi bāziš, daraoš ayā paϑąm paity-aite "Alzheimerhe apanayana", hu-zraθra
-daēsa. Hā NIA pərəsatā bīšazəm parō parštanahe ciš daraoš ayā bīšazatahe, yaϑa
-aēša an-drvatō ayā zrayō vərəzyeiti.
+𐬠𐬀 𐬀𐬌𐬌𐬆𐬨 𐬞𐬀𐬙𐬀𐬌، 𐬥𐬀𐬥𐬎𐬨 "𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀" 𐬎𐬙𐬀 "𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬧𐬛𐬀𐬌𐬙𐬌" 𐬠𐬀 𐬀𐬌𐬌𐬀𐬛𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬀𐬨. 𐬫𐬀𐬛𐬀 𐬙𐬏𐬨 𐬀𐬎𐬱𐬀𐬛𐬀، 𐬀𐬞𐬞 𐬫𐬀 𐬀𐬵𐬎𐬨𐬀 𐬛𐬌𐬛𐬀𐬭𐬆𐬱𐬀 𐬫𐬀 𐬨𐬌𐬚𐬡𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 "𐬀𐬮𐬰𐬵𐬀𐬌𐬨𐬆𐬭 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌"، 𐬠𐬀 𐬵𐬎𐬱𐬌𐬌𐬀𐬭𐬌 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀. NIA 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬛𐬀𐬛𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬞𐬌𐬱 𐬀𐬰 𐬀𐬉𐬎𐬎𐬀 𐬀𐬎𐬱𐬀𐬛𐬀 𐬫𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬫𐬀 𐬨𐬌𐬚𐬡𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬮𐬰𐬵𐬀𐬌𐬨𐬆𐬭 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌، 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨، 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬀𐬎𐬱𐬀𐬛𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬥𐬀𐬭𐬆𐬚𐬀𐬥، 𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬭𐬀𐬢𐬵𐬀 𐬫𐬀 𐬵𐬀𐬭 𐬛𐬎 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌.
 
-## Čit̰ mazišta parštata vaēdən?
+## 𐬨𐬀𐬵𐬀𐬙 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬐𐬎𐬙 𐬎𐬞𐬀𐬌𐬌𐬀𐬥?
 
-Dāmrō-vaēda (yōi vaēnənti martiyā sarədābiš) yūxta dārayanti. Parštata
-vī-dāiti, yaϑa martiyā dāte ahmāi paϑai ayā anyōi, mazištō parštatō asti.
-Aēša asti čit̰ mazišta parštata vaēdən.
+𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 (𐬫𐬊𐬌 𐬨𐬀𐬱𐬌𐬌𐬀 𐬠𐬀 𐬰𐬆𐬨𐬀𐬥𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬥𐬙𐬌) 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬀𐬉𐬱𐬀𐬌𐬥𐬙𐬌. 𐬵𐬀𐬛𐬀𐬙𐬌 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀، 𐬫𐬀𐬛𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬀𐬵𐬎𐬨𐬀 𐬫𐬀 𐬵𐬀𐬨𐬀𐬧𐬀 𐬛𐬀𐬯𐬙𐬀 𐬠𐬀 𐬵𐬀𐬛𐬀𐬙𐬌 𐬛𐬀𐬛𐬀𐬌𐬥𐬙𐬌، 𐬨𐬀𐬵𐬌𐬱𐬙𐬀𐬭𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬀𐬯𐬙𐬌. 𐬀𐬌𐬙𐬀 𐬫𐬀𐬝 𐬐𐬀𐬉𐬗𐬌𐬙 𐬥𐬀𐬨𐬛𐬀𐬭𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥.
 
-### FINGER (Finland)
+### FINGER (𐬟𐬌𐬥𐬮𐬀𐬧𐬛)
 
-FINGER parštatō 1,260 martiyā sarəda 60 haca 77 yōi mazištāi āraϑrāi
-dārayan. Hāva bāgō 2 sarədahe paϑąm vindən xᵛarəθahe, tanvō, manahi caitō uta
-vohunī-raϑō paitišmarahe; anyō bāgō hām-drvatātā vaēdąm vindən. Paϑahe
-hām-dāiti kam-ciš vaŋhau vərəzyən manahi parštatābiš, kasu vīciϑrahe
-([FINGER trial in The Lancet](https://pubmed.ncbi.nlm.nih.gov/25771249/)).
-Parštatō vaēda parštatahe sūnəm, nōit̰ manō-vīmarəzayā vaēda.
+FINGER 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 1,260 𐬨𐬀𐬱𐬌𐬌𐬀 60 𐬙𐬀 77 𐬀𐬌𐬌𐬎 𐬛𐬀𐬭𐬀𐬌𐬙 𐬫𐬊𐬌 𐬨𐬀𐬵𐬀𐬙 𐬵𐬀𐬰𐬀𐬵 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬛𐬀𐬱𐬙𐬀𐬥. 𐬀𐬭𐬛𐬀 𐬛𐬎 𐬀𐬌𐬌𐬎 𐬀𐬵𐬎𐬨𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥، 𐬀𐬐𐬀𐬭𐬆𐬱𐬀، 𐬐𐬀𐬨𐬞𐬌𐬎𐬙𐬀𐬭 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬙𐬀 𐬵𐬆𐬭𐬆𐬰-𐬑𐬎𐬥 𐬭𐬀𐬵𐬀 𐬛𐬭𐬎𐬎𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥; 𐬀𐬥𐬌𐬌𐬀 𐬀𐬭𐬛𐬀 𐬵𐬀𐬨𐬀 𐬛𐬭𐬎𐬎𐬀 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥. 𐬀𐬵𐬎𐬨𐬀 𐬛𐬀𐬯𐬙𐬀 𐬐𐬀𐬯𐬎 𐬵𐬎𐬙𐬀𐬭𐬀 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬯𐬙𐬀 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬐𐬆𐬭𐬆𐬝، 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬯𐬎 𐬀𐬞𐬌 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 ([FINGER trial in The Lancet](https://pubmed.ncbi.nlm.nih.gov/25771249/)). 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬀𐬞𐬀𐬌𐬙𐬌𐬙، 𐬥𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬥𐬌𐬛𐬀𐬥𐬀.
 
-### US POINTER (United States)
+### US POINTER (𐬎𐬥𐬀𐬌𐬙𐬆𐬛 𐬯𐬙𐬀𐬙𐬆𐬯)
 
-US POINTER 2,111 martiyā sarəda 60 haca 79 yōi an-arəϑan, an-drvatō xᵛarəθan
-uta anya āraϑra dārayan. Vispa hām-dāiti fradaϑan tanu-draosem, manahi
-arəϑanąm, vaŋhu xᵛarəθa, aipī-martiyātā uta vohunī-raϑəm. Aēva bāgō vaŋhu
-paoirya paϑąm vindən; anyō hāva-tanuyē paϑąm vindən. 2 sarəda paiti, manahi
-parštata vaŋhau aŋhat ahmāi **dva-bāgāi**, uta kam-ciš ahmāi paoirya
-([US POINTER trial in JAMA](https://pubmed.ncbi.nlm.nih.gov/40720610/)).
-Parštāra aojaiti pasča-vaēda arəϑe aŋhati yezi aēša vīciϑra jvatāte
-vərəzyeiti. Nōit̰ aŋhat "an-vərəz" bāgō, aẟa parštatō nōit̰ aojaiti ciš
-vīciϑra aŋhat an-vərəzahe.
+US POINTER 2,111 𐬨𐬀𐬱𐬌𐬌𐬀 60 𐬙𐬀 79 𐬀𐬌𐬌𐬎 𐬛𐬀𐬭𐬀𐬌𐬙 𐬫𐬊𐬌 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬥𐬀 𐬠𐬎𐬛𐬀𐬥، 𐬐𐬀𐬨 𐬵𐬎 𐬑𐬎𐬭𐬀𐬐𐬀 𐬛𐬀𐬱𐬙𐬀𐬥 𐬎𐬙𐬀 𐬀𐬥𐬌𐬌𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬛𐬀𐬱𐬙𐬀𐬥. 𐬵𐬀𐬭 𐬛𐬎 𐬛𐬀𐬯𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬫𐬀𐬝 𐬀𐬐𐬀𐬭𐬆𐬱𐬀، 𐬵𐬎 𐬑𐬎𐬭𐬀𐬐𐬀، 𐬵𐬀𐬨𐬀𐬌 𐬎𐬙𐬀 𐬵𐬆𐬭𐬆𐬰 𐬛𐬭𐬎𐬎𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌. 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬯𐬙𐬀 𐬠𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀 𐬀𐬵𐬎𐬨𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥; 𐬀𐬥𐬌𐬌𐬀 𐬛𐬀𐬯𐬙𐬀 𐬑𐬎𐬛 𐬭𐬀𐬵𐬥𐬀𐬨𐬀 𐬐𐬆𐬭𐬆𐬝. 𐬠𐬀 𐬛𐬎 𐬀𐬌𐬌𐬎، 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬠𐬀 **𐬵𐬀𐬭 𐬛𐬎** 𐬛𐬀𐬯𐬙𐬀 𐬵𐬎𐬙𐬀𐬭𐬀 𐬠𐬎𐬛𐬀𐬥، 𐬎𐬙𐬀 𐬐𐬀𐬯𐬎 𐬠𐬀𐬵𐬎𐬙𐬀𐬭𐬀 𐬠𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀 𐬛𐬀𐬯𐬙𐬀 ([US POINTER trial in JAMA](https://pubmed.ncbi.nlm.nih.gov/40720610/)). 𐬥𐬌𐬎𐬎𐬌𐬱𐬙𐬀𐬭𐬀 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬠𐬀𐬵𐬎𐬙𐬀𐬭𐬀 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬀𐬌𐬌𐬀 𐬀𐬉𐬱𐬀 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 𐬠𐬀 𐬵𐬀𐬭 𐬵𐬀𐬨 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. 𐬫𐬀𐬝 "𐬥𐬀 𐬗𐬌𐬱𐬗𐬌𐬙 𐬐𐬀𐬭𐬀" 𐬛𐬀𐬯𐬙𐬀 𐬥𐬀 𐬠𐬎𐬝، 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬥𐬀 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬐𐬎𐬙 𐬀𐬉𐬎𐬎𐬀 𐬀𐬵𐬎𐬨𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬐𐬆𐬭𐬆𐬝 𐬠𐬀 𐬵𐬀𐬨𐬀𐬧𐬀 𐬵𐬀𐬨 𐬥𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀.
 
-### SPRINT MIND (vohunī-bərəzi)
+### SPRINT MIND (𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀)
 
-SPRINT MIND 9,361 US martiyā sarəda 50 uta mazišta yōi bərəz-vohunī dārayan.
-Hē dātan nītyā vohunī-bərəzi (auru 120) ayā daēsa-bərəzi (auru 140). Nītya
-bərəzi vaŋhau nīkərənvaiti **kasu manahi-draosem**, auru-dāsa parō
-manō-vīmarəząm. Ahmāi **paϑā-manō-vīmarəzā**, kam-ciš martiyā aŋhənti nītyāi
-bāgāi, aẟa vīciϑra nōit̰ bīšaz-maz aŋhat. Parštatō auru frā-dāiti uta kam
-manō-vīmarəzayā vindən, aẟa aipī kasu aŋhat
-([SPRINT MIND in JAMA](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
+SPRINT MIND 9,361 US 𐬨𐬀𐬱𐬌𐬌𐬀 50 𐬀𐬌𐬌𐬎 𐬎𐬙𐬀 𐬵𐬎𐬙𐬀𐬭𐬀 𐬵𐬀𐬨 𐬎𐬗𐬗𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬝. 𐬀𐬉𐬱𐬀 𐬠𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 (𐬎𐬞𐬀𐬭𐬌 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬛𐬀𐬌𐬭 120) 𐬫𐬀 𐬵𐬀𐬨𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 (𐬀𐬛𐬀𐬌𐬭 140) 𐬛𐬀𐬛𐬀𐬌𐬥𐬙𐬌. 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬨𐬀𐬵𐬀𐬙 **𐬐𐬀𐬯𐬎 𐬨𐬀𐬥𐬀𐬵 𐬀𐬞𐬀𐬌𐬙𐬌** 𐬐𐬀𐬵𐬌𐬥𐬀𐬝، 𐬀𐬉𐬎𐬎𐬀 𐬛𐬀𐬎𐬭𐬀 𐬨𐬀𐬥𐬀𐬵 𐬎𐬙𐬀 𐬗𐬌𐬥𐬙𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬫𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬞𐬌𐬱 𐬀𐬰 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 **𐬨𐬀𐬥𐬀𐬵 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀**، 𐬠𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬛𐬀𐬯𐬙𐬀 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬠𐬎𐬛𐬀𐬥، 𐬀𐬞𐬌 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 𐬥𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬨𐬀𐬵𐬀𐬙 𐬠𐬎𐬝. 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬛𐬆𐬭𐬆𐬰 𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬧𐬛 𐬠𐬎𐬝 𐬎𐬙𐬀 𐬐𐬀𐬨 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬛𐬀𐬱𐬙𐬀، 𐬞𐬀𐬌𐬙𐬌 𐬨𐬀𐬌𐬌𐬀𐬙 𐬐𐬀𐬯𐬎 𐬠𐬎𐬝 𐬫𐬀𐬝 𐬀𐬉𐬱𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬞𐬀𐬌𐬙𐬌𐬎𐬑𐬙𐬀 𐬛𐬀𐬛𐬀𐬌𐬙𐬌 ([SPRINT MIND in JAMA](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
 
-### Čit̰ vispa vaēdā aojaiti
+### 𐬫𐬀𐬝 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀𐬥 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌
 
-2021 Cochrane vaēdā hām-daēsayən 9 mazišta parštata yōi vərəzyən pouru
-āraϑra zrvāne, ahmāi 18,000 martiyānąm. Aēša kasu sūnəm manahi parštatahe
-vindən, aẟa **nōit̰ spašta vīciϑra čva-ciš martiyā manō-vīmarəząm vindən**
-ahmāi 2 parštatō yōi aēša vaēdən
-([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
+2021 𐬀𐬉𐬎𐬎𐬀 Cochrane 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬥𐬀𐬎𐬎𐬀 𐬨𐬀𐬵𐬀𐬙 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬵𐬀𐬨 𐬀𐬉𐬎𐬎𐬀 𐬐𐬆𐬭𐬆𐬝، 𐬠𐬀 18,000 𐬨𐬀𐬱𐬌𐬌𐬀 𐬵𐬎𐬙𐬀𐬭𐬀. 𐬀𐬉𐬱𐬀 𐬐𐬀𐬯𐬎 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬠𐬀 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥، 𐬀𐬞𐬌 **𐬥𐬀 𐬎𐬎𐬀𐬯𐬙𐬀 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 𐬠𐬀 𐬐𐬎𐬙 𐬨𐬀𐬱𐬌𐬌𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌** 𐬠𐬀 𐬛𐬎 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬫𐬀 𐬀𐬉𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬙 ([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
-2017 vaēdā haca National Academies of Sciences, Engineering, and Medicine,
-yaϑa NIA gaozaiti, vindən "drvatō aẟa an-spašta" vaēdąm 3 paϑanąm: bərəz-vohunī
-pāθra, bərəz tanu-draosem, uta manahi caitō-bāzaye.
+2017 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬀𐬰 National Academies of Sciences, Engineering, and Medicine، 𐬫𐬀 NIA 𐬐𐬀𐬯𐬎 𐬨𐬭𐬀𐬊𐬙𐬌، "𐬀𐬯𐬞𐬀 𐬀𐬞𐬌 𐬥𐬀 𐬞𐬎𐬭𐬥𐬀" 𐬛𐬀𐬚𐬀 𐬠𐬀 𐬚𐬭𐬌 𐬞𐬀𐬚𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥: 𐬎𐬗𐬗𐬀 𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥، 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬙𐬀𐬥𐬎 𐬎𐬙𐬀 𐬨𐬀𐬥𐬀𐬵 𐬀𐬨𐬎𐬑𐬙𐬌.
 
-## Mā zrvānō arəϑe yezi tūm paoirya vərəzyehi?
+## 𐬀𐬌𐬌𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌 𐬐𐬀𐬛𐬀 𐬀𐬭𐬆𐬰𐬎 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌?
 
-Lancet Commission aojaiti āraϑra nīkərənuta yaϑa auru vaŋhau uta darəγa
-zrvānəm dārata: "yaϑa auru, aẟa vaŋhau" uta "yaϑa darəγa, aẟa vaŋhau." Hā aipī
-aojaiti yaϑa nōit̰ yevaēca kasu nōit̰ darəγa asti āraϑrahe nītyāi. Pouru vaēdā
-midyāna-jvati gaozaiti, 40 haca 65 sarəda, aẟa kēcina caitaya, yaϑa
-cašman-draosa uta aēva-dāiti, zaurve arəϑa darin.
+𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬵𐬀𐬰𐬀𐬵𐬀 𐬵𐬀𐬨𐬀 𐬛𐬆𐬭𐬆𐬰 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀 𐬛𐬆𐬭𐬆𐬰 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀: "𐬵𐬀𐬨𐬀 𐬛𐬆𐬭𐬆𐬰، 𐬵𐬀𐬨𐬀 𐬵𐬎𐬙𐬀𐬭𐬀" 𐬎𐬙𐬀 "𐬵𐬀𐬨𐬀 𐬛𐬆𐬭𐬆𐬰، 𐬵𐬀𐬨𐬀 𐬵𐬎𐬙𐬀𐬭𐬀". 𐬀𐬉𐬱𐬀 𐬀𐬞𐬌 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬛𐬆𐬭𐬆𐬰 𐬀𐬯𐬙𐬌 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬞𐬀𐬯𐬗𐬀 𐬵𐬀𐬰𐬀𐬵 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬠𐬀. 𐬠𐬀𐬵𐬎 𐬛𐬀𐬚𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬌𐬌𐬎 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬀𐬯𐬙𐬌، 𐬥𐬀𐬉𐬛𐬀 𐬀𐬌𐬌𐬎 40 𐬙𐬀 65، 𐬀𐬞𐬌 𐬐𐬀𐬉𐬗𐬌𐬙 𐬵𐬀𐬰𐬀𐬵𐬀، 𐬫𐬀𐬚𐬀 𐬛𐬀𐬉𐬛𐬀 𐬀𐬞𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬵𐬀𐬨𐬀𐬌 𐬛𐬎𐬭𐬌، 𐬞𐬀𐬯𐬗𐬀 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬛𐬀 𐬐𐬀𐬭𐬀 𐬀𐬞𐬌 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌.
 
-Hā parō-vaēda gaozaiti yaϑa darəγa zrvāne āraϑra mazištəm aēnaŋha kərənavaiti.
-Yaϑa, madu-vohunī midyāna-jvatāte mazištō aŋhat ahmāt̰ yaϑa madu-vohunī zaurve.
+𐬨𐬭𐬀𐬊𐬙𐬌 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬀𐬌𐬨𐬀𐬝 𐬨𐬀𐬵𐬌𐬱𐬙𐬀𐬭𐬀 𐬛𐬀𐬚𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬛𐬆𐬭𐬆𐬰𐬙𐬀𐬭𐬀 𐬵𐬀𐬰𐬀𐬵 𐬨𐬀𐬵𐬀𐬙 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. 𐬎𐬛𐬀𐬵𐬀𐬭𐬀𐬥𐬀، 𐬛𐬌𐬌𐬀𐬠𐬆𐬙𐬆𐬯 𐬫𐬀 𐬠𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬌𐬌𐬎 𐬀𐬭𐬆𐬰𐬎 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌، 𐬨𐬀𐬵𐬀𐬙 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬛𐬌𐬌𐬀𐬠𐬆𐬙𐬆𐬯 𐬫𐬀 𐬞𐬀𐬯𐬗𐬀 𐬀𐬭𐬆𐬰𐬎 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌.
 
-## Mā manō-vīmarəzahe āraϑrō vīspāi martiyāi hām asti?
+## 𐬀𐬌𐬌𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬵𐬀𐬰𐬀𐬵 𐬵𐬀𐬨𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬀𐬯𐬙𐬌?
 
-Nōit̰. Hā Commission vaēda yaϑa martiyā ahmāi kasu uta midyāna vaŋhu-dāiti
-dax́yunąm, an-mazištāi damai uta kam-išti martiyā darin mazišta āraϑra,
-aẟa manō-vīmarəzā kasu-sarədābiš paitištaiti. Pouru āraϑra aipī jvatāte
-yaēibyo martiyā nōit̰ hām-vərəzyən, yaϑa paity-āiti kəhrpahe, vāto yā jvanti,
-uta vaŋhu xᵛarəθō dūrāi uta mazištahe arəϑahe.
+𐬥𐬀. 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬎𐬞𐬀𐬌𐬌𐬀𐬝 𐬫𐬀𐬝 𐬨𐬀𐬱𐬌𐬌𐬀 𐬠𐬀 𐬥𐬌𐬔𐬀𐬥 𐬎𐬙𐬀 𐬨𐬀𐬛𐬌𐬌𐬀 𐬀𐬌𐬌𐬀𐬞𐬀𐬙𐬌 𐬛𐬀𐬉𐬱𐬀، 𐬨𐬀𐬱𐬌𐬌𐬀 𐬀𐬰 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬛𐬀𐬯𐬙𐬀 𐬎𐬙𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬵𐬀𐬨 𐬐𐬀𐬨 𐬛𐬭𐬀𐬢𐬵𐬀 𐬠𐬀𐬵𐬎 𐬀𐬰 𐬀𐬉𐬱𐬀 𐬵𐬀𐬰𐬀𐬵𐬀 𐬛𐬀𐬭𐬀𐬌𐬥𐬙𐬌، 𐬞𐬀𐬌𐬙𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬠𐬀 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬀𐬌𐬌𐬎 𐬀𐬭𐬆𐬰𐬎 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬠𐬀𐬵𐬎 𐬵𐬀𐬰𐬀𐬵𐬀 𐬵𐬀𐬨 𐬀𐬎𐬎𐬀𐬯𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬧𐬛𐬀𐬌𐬥𐬙𐬌 𐬫𐬊𐬌 𐬨𐬀𐬱𐬌𐬌𐬀 𐬥𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬀𐬥، 𐬫𐬀𐬚𐬀 𐬀𐬨𐬎𐬑𐬙𐬌 𐬐𐬋 𐬠𐬀 𐬐𐬎𐬛𐬀𐬐𐬌 𐬛𐬀𐬱𐬙𐬀𐬥، 𐬎𐬎𐬀𐬌𐬎 𐬫𐬀𐬛𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬥𐬙𐬌، 𐬎𐬙𐬀 𐬀𐬌𐬌𐬀 𐬵𐬎 𐬑𐬎𐬭𐬀𐬐𐬀 𐬀𐬭𐬆𐬰𐬀𐬥 𐬎𐬙𐬀 𐬥𐬀𐬰𐬛𐬌𐬐 𐬀𐬯𐬙𐬌.
 
-Ahmāi-zātō Commission fradaϑaiti dax́yunąm aipī-dāiti yaϑa martiyānąm: vaŋhu
-paity-āiti apərənāyunąm, vāto-dāθra, cigārahe nītyā, kam šakara uta namaka
-xᵛarəθahe ahmāi vāstryābiš, uta uši-dāθra vispāi yōi dāra. Martiyāhe arəϑa
-arəϑaiti, aẟa aŋhō aipī arəϑaiti. Aēša asti paϑā nōit̰ kašcit̰ aēnaŋha
-dāiti yezi manō-vīmarəzā paitištaiti.
+𐬞𐬀𐬌𐬙𐬌 𐬀𐬉𐬱𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬵𐬀𐬨 𐬠𐬀 𐬛𐬀𐬉𐬢𐬵𐬎 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬀𐬯𐬙𐬌: 𐬵𐬎 𐬀𐬨𐬎𐬑𐬙𐬌 𐬠𐬀 𐬵𐬀𐬨𐬀 𐬐𐬎𐬛𐬀𐬐𐬀، 𐬞𐬀𐬎𐬙𐬀𐬭𐬀 𐬎𐬎𐬀𐬌𐬎، 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬐𐬀𐬵𐬌 𐬛𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬱𐬀𐬥𐬀، 𐬐𐬀𐬨 𐬱𐬀𐬐𐬀𐬭 𐬎𐬙𐬀 𐬥𐬀𐬨𐬀𐬐 𐬠𐬀 𐬑𐬎𐬭𐬀𐬐𐬀 𐬫𐬀 𐬠𐬀 𐬛𐬎𐬐𐬀𐬥 𐬎𐬙𐬀 𐬵𐬎𐬭𐬀𐬥𐬀 𐬟𐬭𐬊𐬑𐬙𐬀 𐬱𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌، 𐬎𐬙𐬀 𐬯𐬭𐬀𐬊𐬱𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬠𐬀 𐬵𐬀𐬨𐬀 𐬫𐬊𐬌 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬥𐬙𐬌. 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬐𐬀𐬭𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌، 𐬀𐬞𐬌 𐬎𐬎𐬌𐬱𐬞𐬀 𐬫𐬀𐬛𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬥𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬀𐬥𐬌𐬌𐬀 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬯𐬗𐬌𐬙 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬥𐬌𐬛𐬀𐬥𐬀 𐬛𐬊𐬱𐬀 𐬥𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌.
 
-## Čit̰ asti an-druxta sravō ahmāi parštatahe?
+## 𐬫𐬀 𐬀𐬭𐬀𐬯𐬙𐬀 𐬵𐬀𐬛 𐬀𐬉𐬱𐬀 𐬑𐬱𐬎𐬛𐬭𐬀 𐬐𐬎𐬙 𐬀𐬯𐬙𐬌?
 
-- **Manō-vīmarəzā darəγa zrvāne paitištaiti**, aẟa pouru parštata 2 haca 5
-  sarəda jvanti. Manō-vīmarəzayā vaēdahe mazišta uta darəγa parštata darin.
-- **Pouru parštata manahi parštata vaēnənti.** Kasu vaŋhu parštatahe nōit̰
-  aojaiti yaϑa kam martiyā vīmarəząm vindənti ayā jvati hu-dāiti aŋhati.
-- **Martiyā yōi vərəzyən drvatō aŋhənti** uta vaŋhu paity-āiti dārayanti
-  ahmāt̰ vīspa damā. Lancet Commission aojaiti vaēdā misvānahe dax́yunąm
-  aojaiti uta an-mazištō damā kam aŋhat.
-- **Kēcina āraϑra dva-paϑa jvanti.** Kam-tanu ayā aēva-dāiti auru-dāsa aŋhat
-  manō-vīmarəzayā, nōit̰ aēva caitō.
-- **Xᵛarəθahe parštata nōit̰ mazištō vaēda.** 3 sarəda MIND xᵛarəθō nōit̰
-  vīciϑra manahi vaēda. Vaēnayata ahmākam [diet guide](/brain-health/diet/).
-- **Manahi bāzaye nōit̰ vaēdən apanayanahe.** Vaēnayata ahmākam
-  [brain games and dementia](/brain-health/brain-games/).
-- **An-xᵛarəθa kam vaēda darin martiyāi**, uta draoso aŋhat zaurve.
-  Vaēnayata ahmākam [fasting guide](/brain-health/fasting/).
+- **𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬛𐬀𐬵𐬀𐬐𐬀 𐬀𐬌𐬌𐬎 𐬀𐬭𐬆𐬰𐬎 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌**، 𐬀𐬞𐬌 𐬠𐬀𐬵𐬎 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬛𐬎 𐬙𐬀 𐬞𐬀𐬧𐬘 𐬀𐬌𐬌𐬎 𐬛𐬀𐬎𐬭𐬀𐬥𐬙𐬌. 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬑𐬎𐬛 𐬀𐬞𐬀𐬌𐬙𐬌𐬙، 𐬥𐬀 𐬵𐬀𐬨𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥، 𐬨𐬀𐬵𐬀𐬙 𐬛𐬆𐬭𐬆𐬰 𐬎𐬙𐬀 𐬨𐬀𐬵𐬀𐬙 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬀𐬯𐬙𐬌.
+- **𐬠𐬀𐬵𐬎 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬥𐬙𐬌.** 𐬀𐬉𐬎𐬎𐬀 𐬐𐬀𐬯𐬎 𐬵𐬎𐬙𐬀𐬭𐬀 𐬠𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬨𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌 𐬫𐬀 𐬵𐬀𐬭 𐬵𐬀𐬨 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬀𐬯𐬀𐬥𐬙𐬀𐬭𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌.
+- **𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬵𐬎𐬙𐬀𐬭𐬀 𐬛𐬭𐬎𐬎𐬀 𐬎𐬙𐬀 𐬵𐬎𐬙𐬀𐬭𐬀 𐬀𐬨𐬎𐬑𐬙𐬀 𐬀𐬯𐬙𐬌** 𐬫𐬀𐬝 𐬵𐬀𐬨𐬀 𐬨𐬀𐬯𐬀. 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 𐬠𐬀𐬵𐬎 𐬛𐬀𐬚𐬀 𐬀𐬞𐬌 𐬀𐬰 𐬵𐬎 𐬀𐬌𐬌𐬀𐬞𐬀𐬙𐬌 𐬛𐬀𐬉𐬱𐬀 𐬀𐬌𐬌𐬀𐬌𐬙𐬌 𐬎𐬙𐬀 𐬐𐬀𐬨𐬙𐬀𐬭𐬀 𐬛𐬀𐬯𐬙𐬀 𐬥𐬀 𐬥𐬌𐬨𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌.
+- **𐬐𐬀𐬉𐬗𐬌𐬙 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬵𐬀𐬭 𐬛𐬎 𐬯𐬎𐬌 𐬨𐬭𐬀𐬊𐬌𐬥𐬙𐬌.** 𐬐𐬀𐬨 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬫𐬀 𐬐𐬀𐬨 𐬵𐬀𐬨𐬀𐬌 𐬨𐬀𐬌𐬌𐬀𐬙 𐬞𐬎𐬭𐬎𐬎𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌، 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬐𐬀𐬭𐬀𐬥𐬀.
+- **𐬑𐬎𐬭𐬀𐬐𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬀𐬌𐬨𐬀𐬝 𐬥𐬀 𐬀𐬯𐬞𐬀 𐬠𐬎𐬛𐬀𐬥.** 𐬚𐬭𐬌 𐬀𐬌𐬌𐬎 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬮𐬀 MIND 𐬑𐬎𐬭𐬀𐬐𐬀 𐬥𐬀 𐬨𐬀𐬵𐬀𐬙 𐬎𐬎𐬌𐬙𐬀𐬭𐬀 𐬨𐬀𐬥𐬀𐬵 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬎𐬞𐬀𐬭𐬌 𐬥𐬌𐬱𐬀𐬥𐬀𐬌𐬙. 𐬥𐬀𐬥𐬎𐬨 [𐬑𐬎𐬭𐬀𐬐𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/brain-health/diet/) 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀.
+- **𐬨𐬀𐬥𐬀𐬵 𐬐𐬭𐬆𐬛𐬀 𐬥𐬀 𐬛𐬀𐬚𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌 𐬫𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌.** 𐬥𐬀𐬥𐬎𐬨 𐬭𐬀𐬵𐬥𐬀𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 [𐬨𐬀𐬥𐬀𐬵 𐬐𐬭𐬆𐬛𐬀 𐬎𐬙𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀](/brain-health/brain-games/) 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀.
+- **𐬎𐬞𐬀𐬎𐬀𐬯𐬀 𐬵𐬀𐬨 𐬨𐬀𐬱𐬌𐬌𐬀 𐬛𐬀𐬚𐬀 𐬵𐬀𐬨 𐬐𐬀𐬨 𐬀𐬯𐬙𐬌**، 𐬎𐬙𐬀 𐬠𐬀 𐬰𐬀𐬭𐬀𐬧𐬙𐬀𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬨𐬀𐬌𐬌𐬀𐬙 𐬵𐬀𐬰𐬀𐬵 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. 𐬥𐬀𐬥𐬎𐬨 [𐬎𐬞𐬀𐬎𐬀𐬯𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/brain-health/fasting/) 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀.
 
-## Yezi kašcit̰ vispəm "frārāϑye" vərəzyāt, čišta he manō-vīmarəząm vindi?
+## 𐬀𐬔𐬀𐬭 𐬐𐬀𐬯𐬗𐬌𐬙 𐬵𐬀𐬨𐬀 "𐬀𐬭𐬆𐬰𐬎𐬱" 𐬐𐬆𐬭𐬆𐬝، 𐬐𐬎𐬛𐬁 𐬀𐬞𐬌 𐬀𐬉𐬱𐬀𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬝?
 
-Yaϑa manō-vīmarəzā nōit̰ aēva haca vərəzāhe paitištaiti. Hā NIA aojaiti
-[age is the biggest known risk factor for Alzheimer's](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease),
-uta nōit̰ kašcit̰ aēša vərəzyeiti. Zāta-daēna darin. Uta parštāra nōit̰ vispəm
-āxsnuvanti čit̰ Alzheimerhe paiti pouru martiyā. Yezi vispa 14 āraϑra
-apanasyən, Lancet Commission aojaiti yaϑa mazištō bāgō nōit̰ vaēda.
+𐬫𐬀𐬝 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬵𐬀𐬨𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬥𐬀 𐬀𐬯𐬙𐬌. NIA 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 [𐬀𐬌𐬌𐬎 𐬨𐬀𐬵𐬌𐬱𐬙𐬀 𐬵𐬀𐬰𐬀𐬵 𐬀𐬯𐬙𐬌 𐬫𐬋 𐬠𐬀 𐬀𐬮𐬰𐬵𐬀𐬌𐬨𐬆𐬭 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬀𐬚𐬀𐬌𐬙𐬌](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease)، 𐬎𐬙𐬀 𐬥𐬀 𐬐𐬀𐬯𐬗𐬌𐬙 𐬀𐬉𐬱𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬌𐬙𐬌 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌. 𐬛𐬀𐬉𐬥𐬀 𐬠𐬀𐬵𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌. 𐬎𐬙𐬀 𐬛𐬀𐬥𐬀𐬎𐬎𐬀𐬥𐬙𐬀 𐬀𐬞𐬌 𐬥𐬀 𐬞𐬎𐬭𐬥𐬀 𐬎𐬎𐬌𐬛𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬝 𐬠𐬀 𐬠𐬀𐬵𐬎 𐬨𐬀𐬱𐬌𐬌𐬀 𐬀𐬮𐬰𐬵𐬀𐬌𐬨𐬆𐬭 𐬐𐬎𐬛𐬁 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬀𐬞𐬌 𐬀𐬔𐬀𐬭 𐬵𐬀𐬨𐬀 14 𐬵𐬀𐬰𐬀𐬵𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌، 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬑𐬎𐬛 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬥𐬌𐬱𐬀𐬥𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬠𐬀𐬵𐬎 𐬀𐬰 𐬀𐬭𐬛𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬥𐬀 𐬎𐬎𐬌𐬛𐬌𐬱𐬀𐬌𐬙𐬀 𐬀𐬯𐬙𐬌.
 
-Yezi tūm martiyəm pāhi yō tanu-draosem dāra, vaŋhu xᵛāra, nōit̰ cigāra xᵛāra
-uta aipī manō-vīmarəząm vindi, nōit̰ ciš aēnaŋha ahmāi, nōit̰ tōi. Yezi tūm
-manō-vīmarəzayā jvasi, nōit̰ tōi aēnaŋha. Guilt pouru nmānābiš asti, aẟa nōit̰
-arəϑa. Čit̰ nūram arəϑaiti asti rāma, haxman uta vaŋhu ayara, uta ahmākam
-[activity ideas](/activities/ideas/) uta
-[caregiver self-care guide](/caregiving/caregiver-self-care/) asti vaŋhu paϑā.
+𐬞𐬀𐬌𐬙𐬌 𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬀𐬉𐬎𐬎𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬎𐬞𐬀 𐬐𐬀𐬭𐬀𐬌𐬙𐬌 𐬫𐬋 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬐𐬆𐬭𐬆𐬝، 𐬵𐬎 𐬑𐬎𐬭𐬀𐬐𐬀 𐬑𐬎𐬀𐬭𐬆𐬝، 𐬥𐬀 𐬵𐬀𐬨𐬀𐬌 𐬛𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬱𐬀𐬝 𐬎𐬙𐬀 𐬀𐬞𐬌 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬝، 𐬥𐬀 𐬗𐬌𐬱𐬗𐬌𐬙 𐬛𐬎𐬱 𐬥𐬀 𐬠𐬎𐬝، 𐬥𐬀 𐬠𐬀 𐬀𐬉𐬱𐬀𐬥 𐬛𐬀𐬯𐬙𐬀، 𐬥𐬀 𐬠𐬀 𐬙𐬏𐬨. 𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬑𐬎𐬛 𐬵𐬀𐬨 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬙𐬌، 𐬀𐬉𐬱𐬀 𐬙𐬎𐬎𐬀 𐬛𐬊𐬱𐬀 𐬥𐬀 𐬀𐬯𐬙𐬌. 𐬛𐬊𐬱𐬀 𐬠𐬀 𐬐𐬎𐬮𐬀 𐬵𐬀𐬨𐬀 𐬀𐬯𐬙𐬌، 𐬀𐬞𐬌 𐬥𐬀 𐬀𐬭𐬆𐬰𐬀𐬥 𐬀𐬯𐬙𐬌. 𐬫𐬀𐬝 𐬀𐬌𐬨𐬀𐬝 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬙𐬌 𐬀𐬯𐬀𐬥𐬌، 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬎𐬙𐬀 𐬵𐬎 𐬵𐬀𐬨 𐬵𐬀𐬨 𐬵𐬀𐬨 𐬀𐬯𐬙𐬌، 𐬎𐬙𐬀 𐬥𐬀𐬥𐬎𐬨 [𐬐𐬀𐬭𐬀 𐬀𐬌𐬛𐬆𐬀](/activities/ideas/) 𐬎𐬙𐬀 [𐬎𐬞𐬀 𐬐𐬀𐬭𐬀 𐬑𐬎𐬛 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/caregiving/caregiver-self-care/) 𐬵𐬎 𐬀𐬭𐬆𐬰𐬎 𐬀𐬯𐬙𐬌.
 
-## Čit̰ tūm bīšazā pərəsahe?
+## 𐬐𐬎𐬙 𐬞𐬀𐬛𐬀 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨?
 
-Aēša asti paϑā mazišta parštata. Drvatō aŋhat ahmāi pərəsatā, yaϑa haētum
-zərədō drvatāte, manahi uta hāva-dāθrahe darin, čit̰ paiti manō-vīmarəzayā.
+𐬀𐬉𐬱𐬀 𐬀𐬭𐬆𐬚𐬀𐬥𐬀 𐬀𐬯𐬙𐬌 𐬫𐬊𐬌 𐬠𐬀𐬵𐬎 𐬑𐬱𐬎𐬛𐬭𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬠𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬛𐬀𐬭𐬀𐬌𐬥𐬙𐬌، 𐬫𐬀𐬝 𐬠𐬀𐬵𐬎 𐬀𐬰 𐬀𐬉𐬱𐬀 𐬵𐬆𐬭𐬆𐬰 𐬛𐬭𐬎𐬎𐬀، 𐬨𐬀𐬥𐬀𐬵 𐬎𐬙𐬀 𐬑𐬎𐬛 𐬀𐬯𐬙𐬀𐬥 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌، 𐬵𐬀𐬭 𐬗𐬌𐬱𐬗𐬌𐬙 𐬫𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬠𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬙𐬌.
 
-1. **Vohunī-bərəzi.** Pərəsatā čit̰ tōi marəcā uta čit̰ tōi paϑā. Lancet
-   Commission fradaϑaiti 130 ayā nītya haca 40 sarəda, aẟa zaurve pərəsatā
-   vispa drvatāte.
-2. **Uši-draosa.** Pərəsatā uši-parštanahe, uta yezi uši-dāθra sūnəm dāiti.
-   Ahmākam [hearing guide](/brain-health/hearing/) gaozaiti.
-3. **Cašman-draosa.** Cašman-parštana dārō uta pərəsatā yezi draosa bīšazāte.
-4. **Cholesterol.** Pərəsatā yezi tōi LDL cholesterol paršyāte.
-5. **Madu-vohunī.** Yezi tūm diabetes dāsi, pərəsatā yaϑa hu-pāhi.
-6. **Manahi drvatātā.** Bərəz-mana bīšazāte. Pərəsatā yezi tūm kasu-mana
-   dāsi darəγa zrvāne.
-7. **Cigāra uta hurā.** Pərəsatā paϑąm cigārahe nītyā uta drvatō hurā.
-8. **Tanu-draosem.** Pərəsatā čit̰ tanu-arəϑanąm drvatō asti. Ahmākam
-   [exercise guide](/brain-health/exercise/) sūnō dāiti.
-9. **Sarō-pāθra.** Sarō-kəhrpəm dāraya ahmāi bāzaye, uta pərəsatā fall
-   paitišmarahe.
-10. **Aipī-martiyātā.** Zrvānō anyōi martiyābiš asti drvatāte. Vaēnayata
-    ahmākam [social connection](/brain-health/social-connection/), uta
-    [sleep](/brain-health/sleep/).
+1. **𐬑𐬎𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀.** 𐬞𐬆𐬭𐬆𐬯𐬀 𐬫𐬀𐬝 𐬙𐬎𐬎𐬀 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 𐬐𐬎𐬙 𐬀𐬯𐬙𐬌 𐬎𐬙𐬀 𐬐𐬎𐬙 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬠𐬀 𐬙𐬏𐬨 𐬫𐬎𐬰𐬀𐬌𐬙𐬌. 𐬮𐬀 𐬮𐬀𐬧𐬐𐬆𐬙 𐬐𐬀𐬨𐬌𐬱𐬀𐬥 𐬞𐬀𐬌𐬙𐬌𐬨𐬀𐬥𐬀 𐬛𐬀𐬛𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬎𐬞𐬀𐬭𐬌 𐬀𐬞𐬀𐬭𐬀𐬌𐬙𐬌 130 𐬫𐬀 𐬀𐬛𐬀𐬌𐬭 𐬀𐬰 𐬥𐬀𐬉𐬛𐬀 𐬀𐬌𐬌𐬎 40 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌، 𐬀𐬞𐬌 𐬀𐬭𐬆𐬰𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀𐬥𐬀 𐬠𐬀 𐬰𐬀𐬭𐬀𐬧𐬙𐬀𐬭𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬠𐬀 𐬵𐬀𐬨𐬀 𐬛𐬭𐬎𐬎𐬀 𐬎𐬎𐬀𐬯𐬙𐬀 𐬠𐬀𐬧𐬛𐬀 𐬀𐬯𐬙𐬌.
+2. **𐬯𐬭𐬀𐬊𐬱𐬀.** 𐬯𐬭𐬀𐬊𐬱𐬀 𐬀𐬯𐬞𐬀𐬭𐬆𐬰𐬀 𐬞𐬆𐬭𐬆𐬯𐬀، 𐬎𐬙𐬀 𐬀𐬌𐬌𐬀 𐬯𐬭𐬀𐬊𐬱𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌. 𐬥𐬀𐬥𐬎𐬨 [𐬯𐬭𐬀𐬊𐬱𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/brain-health/hearing/) 𐬑𐬱𐬎𐬛𐬭𐬀 𐬎𐬎𐬌𐬛𐬌𐬱𐬀𐬌𐬙𐬌.
+3. **𐬛𐬀𐬉𐬛𐬀.** 𐬵𐬀𐬨𐬀𐬌 𐬗𐬀𐬱𐬨𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌 𐬎𐬙𐬀 𐬞𐬆𐬭𐬆𐬯𐬀 𐬫𐬀𐬝 𐬀𐬌𐬌𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬫𐬀𐬚𐬀 𐬗𐬀𐬱𐬨𐬀 𐬞𐬀𐬭𐬛𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌.
+4. **𐬗𐬀𐬭𐬠𐬌𐬌𐬀.** 𐬞𐬆𐬭𐬆𐬯𐬀 𐬫𐬀𐬝 𐬀𐬌𐬌𐬀 𐬙𐬎𐬎𐬀 LDL 𐬗𐬀𐬭𐬠𐬌𐬌𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬀𐬯𐬙𐬌 𐬎𐬙𐬀 𐬀𐬌𐬌𐬀 𐬗𐬌𐬱𐬗𐬌𐬙 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬀𐬯𐬙𐬌.
+5. **𐬑𐬎𐬥 𐬱𐬀𐬐𐬀𐬭.** 𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬛𐬌𐬌𐬀𐬠𐬆𐬙𐬆𐬯 𐬛𐬀𐬭𐬀𐬌𐬙𐬌، 𐬞𐬆𐬭𐬆𐬯𐬀 𐬫𐬀𐬝 𐬐𐬎𐬛𐬁 𐬀𐬭𐬆𐬚𐬀𐬥 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌.
+6. **𐬨𐬀𐬥𐬀𐬵.** 𐬛𐬎𐬱𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀 𐬵𐬀𐬨𐬀 𐬀𐬯𐬙𐬌 𐬎𐬙𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬱𐬐𐬌𐬌𐬀𐬌𐬙𐬌. 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬨𐬭𐬀𐬊𐬙𐬎𐬨 𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬠𐬀 𐬛𐬎 𐬵𐬀𐬞𐬙𐬀 𐬵𐬎𐬙𐬀𐬭𐬀 𐬥𐬌𐬔𐬀𐬥𐬵𐬀 𐬵𐬎𐬱𐬌𐬌𐬀𐬭𐬌 𐬫𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬀𐬰 𐬗𐬌𐬱𐬗𐬌𐬙 𐬎𐬟𐬌𐬙𐬀.
+7. **𐬛𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬱𐬀𐬥𐬀 𐬎𐬙𐬀 𐬨𐬀𐬛𐬎.** 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬛𐬎𐬨𐬀𐬥𐬀 𐬐𐬀𐬱𐬀𐬥𐬀 𐬠𐬀𐬧𐬛 𐬐𐬆𐬭𐬆𐬥𐬀𐬥𐬀 𐬞𐬆𐬭𐬆𐬯𐬀، 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬀𐬭𐬆𐬚𐬀𐬥 𐬨𐬀𐬛𐬎 𐬥𐬎𐬱𐬀𐬥𐬀.
+8. **𐬀𐬐𐬀𐬭𐬆𐬱𐬀.** 𐬞𐬆𐬭𐬆𐬯𐬀 𐬫𐬀𐬝 𐬐𐬎𐬙 𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬠𐬀 𐬙𐬏𐬨 𐬀𐬭𐬆𐬚𐬀𐬥 𐬀𐬯𐬙𐬌. 𐬥𐬀𐬥𐬎𐬨 [𐬀𐬐𐬀𐬭𐬆𐬱𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/brain-health/exercise/) 𐬀𐬌𐬛𐬆𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌.
+9. **𐬯𐬀𐬭𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀.** 𐬠𐬀 𐬗𐬀𐬑𐬭𐬀 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬐𐬭𐬆𐬛𐬀 𐬯𐬀𐬭𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀، 𐬎𐬙𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬞𐬀𐬙𐬀𐬥𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬀 𐬞𐬆𐬭𐬆𐬯𐬀.
+10. **𐬵𐬀𐬨𐬀𐬌 𐬵𐬎𐬛𐬀𐬎𐬥𐬀.** 𐬵𐬀𐬨 𐬀𐬥𐬌𐬌𐬀 𐬨𐬀𐬱𐬌𐬌𐬀 𐬰𐬆𐬨𐬀𐬥𐬀 𐬵𐬎 𐬰𐬍𐬎𐬎𐬀𐬥𐬀 𐬠𐬀𐬵𐬀 𐬀𐬯𐬙𐬌. 𐬥𐬀𐬥𐬎𐬨 𐬭𐬀𐬵𐬥𐬀𐬨𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 [𐬵𐬀𐬨𐬀𐬌 𐬞𐬀𐬌𐬙𐬌𐬱𐬀](/brain-health/social-connection/) 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀، 𐬎𐬙𐬀 [𐬑𐬎𐬎𐬀𐬞𐬀](/brain-health/sleep/) 𐬀𐬞𐬌.
 
-Parō vərəzahe daroi, xᵛarəθahe, an-xᵛarəθahe ayā tanu-draosehe, pərəsatā
-tōm bīšazəm paoirya, mazištāi yezi zərədō, diabetes, ayā manō-vīmarəzayā jvasi.
+𐬞𐬌𐬱 𐬀𐬰 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬀𐬎𐬱𐬀𐬛𐬀، 𐬑𐬎𐬭𐬀𐬐𐬀، 𐬀𐬎𐬱𐬀𐬛𐬀 𐬫𐬀 𐬀𐬐𐬀𐬭𐬆𐬱𐬀، 𐬞𐬌𐬱 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨، 𐬎𐬎𐬌𐬱𐬆𐬱𐬀 𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬵𐬆𐬭𐬆𐬰 𐬛𐬭𐬎𐬎𐬀، 𐬛𐬌𐬌𐬀𐬠𐬆𐬙𐬆𐬯، 𐬞𐬀𐬙𐬀𐬥𐬀 𐬀𐬌𐬙𐬌𐬵𐬀𐬯𐬀 𐬛𐬀𐬭𐬀𐬌𐬙𐬌، 𐬫𐬀 𐬀𐬌𐬨𐬀𐬝 𐬵𐬀𐬨 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬰𐬍𐬎𐬎𐬀𐬌𐬙𐬌.
 
-## Bīšazā pərəsatā
+## 𐬠𐬀 𐬠𐬀𐬉𐬱𐬀𐬰𐬀 𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨
 
-Yezi tūm vaēnayasi manahi ayā parštatahe vīciϑra tōi ayā anyōi, bīšazəm pərəsatā.
-NIA aojaiti yaϑa
-[memory problems can have other causes](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging),
-yaϑa daro-draosa, thyroid, bərəz-mana ayā kam vitamin B12, uta aēša
-apanasyənti yezi bīšazənti. Ahmākam
-[warning signs guide](/brain-health/warning-signs/) gaozaiti čit̰ vaēnayahe.
+𐬀𐬔𐬀𐬭 𐬙𐬏𐬨 𐬨𐬀𐬥𐬀𐬵 𐬫𐬀 𐬗𐬌𐬥𐬙𐬀 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬫𐬀 𐬙𐬏𐬨 𐬗𐬌𐬥𐬙𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌، 𐬠𐬀 𐬑𐬎𐬛 𐬫𐬀 𐬀𐬥𐬌𐬌𐬀 𐬨𐬀𐬱𐬌𐬌𐬀، 𐬀𐬉𐬎𐬎𐬀 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬎𐬥𐬙𐬌. NIA 𐬨𐬭𐬀𐬊𐬌𐬙𐬌 𐬫𐬀𐬝 [𐬨𐬀𐬥𐬀𐬵 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬨𐬀𐬌𐬌𐬀𐬙 𐬀𐬥𐬌𐬌𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬛𐬀𐬭𐬀𐬌𐬥𐬙𐬌](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging)، 𐬫𐬀𐬚𐬀 𐬀𐬎𐬱𐬀𐬛𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥، 𐬚𐬀𐬌𐬭𐬀𐬌𐬛 𐬀𐬞𐬀𐬌𐬙𐬌𐬱، 𐬛𐬎𐬱𐬨𐬀𐬥𐬀𐬵𐬌𐬌𐬀 𐬫𐬀 𐬐𐬀𐬨 𐬎𐬎𐬌𐬙𐬀𐬨𐬌𐬥 B12، 𐬎𐬙𐬀 𐬫𐬀𐬝 𐬐𐬀𐬉𐬗𐬌𐬙 𐬀𐬰 𐬀𐬉𐬱𐬀 𐬀𐬞𐬀𐬌𐬙𐬌𐬱 𐬀𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬱𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌 𐬫𐬀𐬛𐬀 𐬐𐬀𐬭𐬀𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬱𐬀𐬎𐬎𐬀𐬌𐬙𐬌. 𐬥𐬀𐬥𐬎𐬨 [𐬵𐬎𐬱𐬌𐬌𐬀𐬭𐬌 𐬥𐬌𐬱𐬀𐬥𐬀 𐬭𐬀𐬵𐬥𐬀𐬨𐬀](/brain-health/warning-signs/) 𐬎𐬎𐬌𐬛𐬌𐬱𐬀𐬌𐬙𐬌 𐬫𐬀𐬝 𐬐𐬎𐬙 𐬥𐬌𐬔𐬀𐬭𐬆𐬱𐬀.
 
-**Tūiri bīšaz-dāiti dārō** zru-vīciϑrāi: zru kasu-mana, nī-tanutā aēva
-kəhrpāi, duš-sravah, ayā mazišta sarō-hurva. Bīšazəm pərəsatā 112.
+**𐬙𐬎𐬭 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬎𐬞𐬀𐬌𐬌𐬀𐬥** 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬙𐬎𐬭 𐬎𐬎𐬀𐬭𐬆𐬰𐬀𐬥𐬀: 𐬙𐬎𐬭 𐬀𐬯𐬞𐬀𐬱𐬙𐬌، 𐬥𐬀𐬰𐬎𐬐 𐬫𐬀 𐬀𐬥𐬎𐬵𐬎𐬱 𐬠𐬀 𐬀𐬉𐬎𐬎𐬀 𐬯𐬎𐬌، 𐬨𐬭𐬀𐬊𐬙𐬎𐬨 𐬛𐬎𐬱𐬎𐬎𐬀𐬭𐬌، 𐬫𐬀 𐬨𐬀𐬵𐬀𐬙 𐬯𐬀𐬭𐬀 𐬛𐬀𐬭𐬛 𐬨𐬀𐬌𐬌𐬀𐬙 𐬥𐬌𐬱𐬀𐬥𐬀 𐬯𐬙𐬭𐬊𐬐 𐬫𐬀 𐬀𐬥𐬌𐬌𐬀 𐬙𐬎𐬭 𐬀𐬎𐬎𐬀𐬯𐬙𐬀 𐬠𐬀𐬎𐬎𐬀𐬌𐬥𐬙𐬌. 911 𐬟𐬭𐬀𐬰𐬀𐬌𐬙𐬀.
 
-## Where Golden Moments fits
+## 𐬫𐬀𐬛𐬀 Golden Moments 𐬛𐬀𐬭𐬀𐬌𐬙𐬌
 
-Golden Moments vərəzyeiti hu-caitō hām-bāzaye, yaϑa
-[conversation cards](/games/conversation-cards/),
-[picture bingo](/games/picture-bingo/) uta
-[calm breathing pause](/games/calm-breathing/). Aēša asti rāmahe uta zrvāne
-hām. Nōit̰ asti bīšaz-dāiti, uta nōit̰ manō-vīmarəząm apanayeiti ayā nīkərənvaiti.
+Golden Moments 𐬯𐬀𐬛𐬀 𐬵𐬀𐬨𐬀𐬌 𐬐𐬀𐬭𐬀 𐬐𐬆𐬭𐬆𐬥𐬀𐬊𐬌𐬙𐬌، 𐬫𐬀𐬚𐬀 [𐬵𐬀𐬨 𐬨𐬭𐬀𐬊𐬙𐬎𐬨 𐬐𐬀𐬭𐬙𐬀](/games/conversation-cards/)، [𐬗𐬌𐬚𐬭𐬀 𐬠𐬌𐬧𐬔𐬋](/games/picture-bingo/) 𐬎𐬙𐬀 [𐬀𐬯𐬀𐬥 𐬵𐬎𐬎𐬀𐬯𐬀 𐬎𐬞𐬀𐬥𐬀](/games/calm-breathing/). 𐬀𐬉𐬱𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀 𐬑𐬎𐬱𐬌 𐬎𐬙𐬀 𐬵𐬀𐬨 𐬵𐬀𐬨 𐬰𐬆𐬨𐬀𐬥𐬀 𐬀𐬯𐬙𐬌. 𐬀𐬉𐬱𐬀 𐬥𐬀 𐬎𐬞𐬀𐬌𐬌𐬀𐬥 𐬀𐬯𐬙𐬌، 𐬎𐬙𐬀 𐬥𐬀 𐬛𐬆𐬨𐬆𐬧𐬙𐬌𐬌𐬀 𐬞𐬀𐬌𐬙𐬌𐬱𐬀𐬥𐬙𐬀 𐬫𐬀 𐬐𐬀𐬵𐬌𐬥𐬀𐬥𐬙𐬀 𐬀𐬯𐬙𐬌.
