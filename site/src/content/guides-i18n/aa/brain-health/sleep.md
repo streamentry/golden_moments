@@ -1,31 +1,33 @@
 ---
-title: "Xinto kee Samadi Caafiyat: Goron Yabtam kee Qokolteem"
-seoTitle: "Xinto kee Kas Daggow: Goron Yabtam"
-description: "Xinto kas daggowuk le xagnut goron yabtam kee idaltit kee dacayri marak diino gexsit qokolta yaaba."
+title: "Xiino kee Kaak Qafiyat: Kusaaqiyyi kee Cattam"
+seoTitle: "Xiino kee Dementia: Kusaaqiyyi Maca Tascasse"
+description: "Xiino kee dementia qawwalayla kusaq macah tascasse, kaak saytut kusaaqiyyi faxxintaah, kee qunxamaarak dacriseynaak xiinoh caaloota."
 section: brain-health
 order: 7
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Tu-gacta baritti daqaara-wadir daggom xiina mara kas daggow geyaanam meqeemit culusak
-  yableen, lab fakkintit xinto samadak caxay saytunnoytam qokoltam tascasse. Ta sumaq fooca-wayti
-  le, 2024 Lancet Commission xinto korsa duudan sababih maysanin. Dalka le diinoh amol koo qokola.
-  Kas daggow le marat diinoh kalaluwa taturteemit daktarak koboxxaanam faxximta.
+  Xeer sanat kusaaqitte qunxah umur adda leca saaqatah xiino dementia qawwalayla naba luk
+  angaaraw leela yascasseenih, kee labot kusaaqiyyi xiino kaak wasaka saytuh cattam dudda
+  akkuk tascasse. Ta kusaq ayyaamah faxxinta. 2024 Lancet Commission xiino milallaagimtam
+  dudda qawwalayla sababaatih maaxigisinnak. Meqe xiinoh caalooti ayro kulli ayro atu
+  mannal ruffutuh koh catta. Dementia addat xiinoh taamaa mango waqdi geytimta, qasiyal
+  yaabeynam faxximta.
 keyPoints:
-  - "UK fakkintit 25 sanatak 8,000 num wadir gexxeedda daqaaral lellec 6 saaqat akke kal xiina mara kas daggowik xagna leemit culsan."
-  - "Diinoh korsa kas daggowih fooca-sumaq akku duudamih sabbatah, sababa kee wadir-garuc meqennal baxsaniim taqabi kinni."
-  - "Xinto samadak beta-amyloid saytunnoytam fakkintit numtinwa le kinnuk, fooca-wayti leeh maggoom kutaatal tekkeem kinni."
-  - "Diinoh san-sullux (sleep apnea) taturteemi, darmanto leeh kas daggowuk xagana leemit culsan; gari-xinto kee carra xiinaanam daktarat taceenim faxximta."
-  - "Diinoh dawwa doktori kak abba hayte kal matatrayina, macidbina, makorsina."
+  - "UK kusaaqih, tamaat sanatih 8,000 numuh kataysak, qunxah umur addat leca saaqatah aki bar xiino dementia qawwalayla naba luk angaaroweh."
+  - "Xiinoh milaagim dementiah qimboh astá tekkem bictah, tokkel sababa kee xalu akke waytam baxxissam gibda."
+  - "Xiino kaak beta-amyloid saytuh kusaq inkih numma laakin faxxinta, mangih qafiyat qandawwak."
+  - "Xiinoh apnea mango waqdi geytimta, daawimtam dudda kee kusaaqitteh dementia luk angaarowte; naba xongolo kee ayro urru ruffu cubbusiyya faxximta."
+  - "Qasiya fanah maxcoh, xiinoh dawa aki dawa wadirsoh, toobbeh, hinnay milaagis."
 faq:
-  - q: "Uma diino Alzheimer sababtaah?"
-    a: "Toh ma-tascasse. Tu-gacta barittooti daggom xiinaanam kas daggowik xagna lem culsan, kinnih immay kas daggow isi nafsi diino kalala, maggo sanoota daktar koboxxak fooca. 2024 Lancet Commission ta sumaq madaq koboxissuh gari-celta aalle kal caben."
-  - q: "Idaltit manna diino faxximtaah?"
-    a: "National Institute on Aging idaltit kalah yan maggo mara celtaah, barta 7 ille 9 saaqat faxximtam yeceen. Maggo idaltit carra xiinaanam kee carra ugutaanaah, toh taturteem kinni."
-  - q: "Kas daggow le num macah carra xiinaah bartat ugtam?"
-    a: "Kas daggow numtinih saaqata kalalta, diino kee ugut waqdi gari-garul taturta. Qandho, buuluma, qoloo kee dawwih radu meqe sababa akku duudan. Ayro-afka, amih gexsit kee caraata dacayri qokolu duuda. Daktar tu-korsiyyah tan sabab gorrisu duuda."
-  - q: "Dacayri kah aba numuh diinoh dawwa acuw waa?"
-    a: "Daktarah fooca yaaba, edde yaxxeceeni dawwa cato luk. National Institute on Aging gari diinoh dawwooti Alzheimer le marat dhiiba, raddo kee kas-hadam gacisam tascasse."
+  - q: "Uma xiinoh Alzheimer’s sabbatah?"
+    a: "Woh mayascasseenin. Kusaaqitte qunxa xiino dementia qawwalayla naba luk angaarowte yascasseenih, laakin dementia isih xiino jacleela, mango waqdi baxxaqsa kah geytimak naharat elle caboh. 2024 Lancet Commission kusaq inkinnah meqe mayaninnak, tokkel xiino milallaagimtam dudda qawwalayla sababaatih maaxigisinnak."
+  - q: "Qunxamaarak magide xiino faxximta?"
+    a: "National Institute on Aging qunxamaarak gersi numu faxxah xiinok inki gedda faxximta, bar elle bagal saaqatah fan, yaabe. Mango qunxamaarak ahak nahar elle caboh urraanam kee ugutaanam barteenit, woh mango waqdi geytimta."
+  - q: "Maca sabbatah dementia luk geytima num ayro xiinaanaah bar kimaana?"
+    a: "Dementia baguh saacat edde yakko duudak, tokkel xiino kee ugut waqdi asgalluk. Lakmi, boora, quuk hinnay dawah exxa cibuuh edde anuk geytimaanam duuda. Ayroh ifu, ayro kulli ayroh taama kee salaamah qibnerih caalata cattem duuda. Qasiya daawimtam dudda sababa cubbusam duuda."
+  - q: "Anu dacrisay numuh xiinoh cata kataay?"
+    a: "Naharat qasiyal yaaba, dawaarik geytimanih inkih. National Institute on Aging Alzheimer’s luk geytima marah xiinoh dawatte mango waqdi kawkaawiyya, kadda kee asgalli qawwalayla osisaanam duudan yaabe."
 sources:
   - title: "Association of sleep duration in middle and old age with incidence of dementia"
     publisher: "Nature Communications"
@@ -56,73 +58,73 @@ related: [caregiving/late-day-restlessness, activities/daily-routine, brain-heal
 health: true
 ---
 
-Xinto kee samadi caafiyat baxsa luk ittat xagnisan, kinnih immay mannal ittal xagnisam wadir-garuk gari-gorrisaanam kinni. Tu-gacta barittooti daggom xiinaanam kas daggowik mangal xaganta lem tascasse. Kas daggow, isi amol, maggo waqdi diino kalala. Ta maxqo fakkintit maani tascassehmey ma-tascassem fahamta, xintoh meqe gexsit taceeh, kas daggow le marat diinoh kalaluwa warrayta. Diinoh dawwih warrayti garcinna ma-taca; ta yaaba doktoral gexxam faxximta.
+Xiino kee kaak qafiyat inkih tanim baxxaqqa le, laakin usun akkemih angaarowen kusaq edde anuk geytimta. Kusaaqitte qunxa xiino dementia qawwalayla naba luk angaaraw leela yascasseenih. Dementia, isih kaa aki gacsal, xiino edde jacleela. Ta gali kusaq maca yascasseeh maca mayascassin qaddoosa, faxximta xiinoh caaloota yascasse, kee dementia addat mango waqdi geytima xiinoh taamaa baxxaqissa. Xiinoh dawak kusaqsa maayyo; woh sarrak qasiya luk yaabeynam faxximta.
 
-## Uma xinto kas daggowulluk xagana liinoh?
+## Uma xiino dementia luk angaarowee?
 
-Tu-gacta dheero fakkintit daggom xiinaanam kas daggowik mangal culsan, kinnih immay sumaq meqe madaq ma-celle.
+Kusaaqitte qunxa xiino dementia qawwalayla naba luk angaaraw leela yascasseenih, laakin kusaq inkinnah diggowewak sinni.
 
-- **25 sanatih UK baritto.** Fakkintoytiit 8,000 num [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2) wadir gexsen. 50 hinnay 60 sanatih lellec 6 saaqat akke kal xiina mara wadir kas daggow geyaanam 7 saaqat xiina marak mangak sugeen. 50, 60 kee 70 sanatal 6 saaqat akke kal xiina mara 30% celta kaxxa xagna leen 7 saaqat dalka luk xiina marak. Tah wagtitto baritto kinni, toh sabbatah xagna tascasse kalah sababa ma-tascasse.
-- **Lancet Commission kobox.** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) xinto 14 korsa duudan sababo lih ma-calsinna. Sumaq ittat ma-celta iyyen. Teetik tii sababa "korsa gacay": kas daggowik samadi korsa daktar koboxxak sanoota fooca tammuttaah diino kalaltu duuda. Kaxxa barittot, dheero diino kee kas daggowik xagna fooca 5 sanata cabeenik kalte.
+- **Tamaat sanatih UK kusaaq.** Kusaqeysitte [Whitehall II kusaaq](https://www.nature.com/articles/s41467-021-22354-2) addat tamaat 8,000 numuh kataysen. 50 hinnay 60 sanat umur addat leca saaqatah aki bar xiinon mari, malcina saaqatah xiinon marak, wadirih dementia qawwalayla naba leeh. 50, 60 kee 70 sanatih leca saaqatah aki bar xiinon mari, malcina saaqatah meqe xiinok marih, tamaat 30% qawwalayla naba leeh. Ta cubbussa kusaaq kinni, tokkel angaaraw yascasse, sababa mayascassin.
+- **Lancet Commission akkal geya.** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) xiino 14 milallaagimtam dudda qawwalayla sababootih maaxigisinnak. Kusaq inkinnah meqe mayaninnak yable. Inki sababa “uduwwubak sababa” kinni: dementiah kaak milaagim baxxaqsa kah geytimak sanatitteh naharat qimbissa, xiinooh jaclem duuda. Inki naba kusaaqih, xeer xiino kee dementia fan angaaraw, naharat koona sanatih katayya kalih, bayte.
 
-Toh sabbatah daggom xiina bar ma-xannasa. Dalka le, meqe xinto koo qokoltam kas geyto, kobox kee amoli caafiyat assagolluh.
+Tokkellel, aki uma bari xiino atu meesituh sababa mayanak. Meqe, digga xiino ayro kulli ayro niyya, feeritte kee nagaynah asaaku cattam faxximta, tokkel woh asaaku ruffa, feeri kee nagaynah catta.
 
-## "Samad saytunnoysa" xiinto fakkintit maani?
+## “Kaak saytu” xiinoh kusaq maca?
 
-Xinto samad "saytunnoytam" tankirriyem akku duudda. Toh numtin fakkintik temeetem kinnih immay, fooca-wayti le.
+Xiino kaak “sayta” akkuk atu tuble tekkek, ta mablo numma kusaqak yemeete, laakin faxxinta.
 
-- **Kutaatal.** 2013 baritto [described by the NIH](https://www.nih.gov/news-events/news-releases/brain-may-flush-out-toxins-during-sleep) kutaata xiinta waqdi samadi caalat caddoyta 60% mangootam geyte. Lee samad addat meqennal tature, fakkintoytiit glymphatic system kah iyyan bagul. Beta-amyloid, Alzheimer-uk xagana le protein, xiinta kutaatih samadak sissikuk kalte.
-- **Marat.** Qunxixxi [2018 study](https://www.pnas.org/doi/10.1073/pnas.1721694115) 20 caafiyat le mara wagitte (22 ille 72 sanata) meqe barik lakat kee diino maleh taturte barik lakat. Diino maleh taturte barik lakat, samadi qasbal beta-amyloid 5% mangotte hippocampus addat, kas-aalluh kaxxa bagu kinniimi. Fakkintoytiit fooca sumaq kah iyyen. Ta korsa narafik lakat keltam hinnay samadak baxa-luk kalteem ma-aaxiginon.
-- **Namma baguk gexxa.** Lancet Commission amyloid mangoom isi amol idaltit xinto kalaltam tascasse.
+- **Qandawwak.** 2013 kusaaqih [NIH qaddosse](https://www.nih.gov/news-events/news-releases/brain-may-flush-out-toxins-during-sleep) qandawwa xiinon waqdi kaak selootih fanat arooca tamaat 60% osak geytimte. Lee kaak addat salacat elle gexa, kusaqeysitte glymphatic system akku yaabam. Beta-amyloid, Alzheimer’s luk angaarowle protein, xiinon qandawwah kaakak sissikuk sayte.
+- **Seehaday.** Qunxah [2018 kusaaqih](https://www.pnas.org/doi/10.1073/pnas.1721694115) 22 illaa 72 sanat umur le 20 qafiyat seehadayti meqe bari xiinok wadirih kee xiino ane wayte barik wadirih kaak scan aben. Xiino ane wayte barik lakal, hippocampus edde anuk geytimta aroocat beta-amyloid scan astá tamaat 5% osak geyte. Kuttube sinniwoh faxxinta kusaq akkuk yaben. Ta milaagim ruffuk wadirih baye waytam, hinnay saytu yaaninam sabbatah aki beta-amyloid ossotinammih sabbatah mayaxiqin.
+- **Namma gacak taama.** Lancet Commission qunxamaarah amyloid osiyya isih xiino jaclem duudak yaabe.
 
-Ta geytooti fakkintoytiit macah xintot meqe kas leenim tascasse. Meqe xinto Alzheimer korsa tekkeem ma-tascasse.
+Ta geytooka kusaqeysitte xiinoh maca sabbatah ascabiyya leeyak celsiisa. Usun meqe xiino Alzheimer’s kalise akkuk mayascassin.
 
-## Annah yan diinoh gexsit qokolu duuda?
+## Xiinoh caaloota maca cattam dudda?
 
-Idaltit 7 ille 9 saaqat barta diino faxximta, kalah yan marah innal, [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults) kah iyyam bagul. Tacee kasis:
+Qunxamaarak bar elle bagal saaqatah xiino faxximta, gersi numuh innah, [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults) akku yaaba. Isi fayitteh edde tan:
 
-- **Dalka le saaqat aalla.** Kulli ayro tii saaqatal xiinaah uguta, aydurti barootat beluk.
-- **Caraata gabat-kobox abisina.** Kitaaba ankiriya, meqe maqaane ankisa hinnay diinoh fooca qariira leet kalisa.
-- **Xiina carqo meqe abina,** kaxxam ma-qaamitaah ma-xabbaaca.
-- **Caffeine carra-wadir caba.** Buna, shaayi, soda kee chocolate koo ugtisu duudan.
-- **Alcohol xabbaasa,** qunxixxiyya teetik beluk, NIA kassissa.
-- **Kaxxa maaqo caba diinoh 2 ille 3 saaqat fooca,** kee kaxxa lee cabaq carraat.
-- **Caxa gexsa, immay diinoh 3 saaqat fooca mabbina.** Ni [exercise guide](/brain-health/exercise/) wagita.
-- **TV kee tilifon carqok kalisa.** NIA TV wagitaanam hinnay tablet carqot aalle waytam qokolta iyye.
-- **Carraat xinto cabina** duuddan tet tekkeek.
+- **Meqe waqdi dacrisa.** Ayro kulli ayro inki waqdi urra, inki waqdi ugut, ayyaamih ayróh inkih.
+- **Salaamah caalata bicissa.** Urraanak nahar kito yaba, salaamah gabat hayis hinnay laqna hammam abe.
+- **Urra arooca ruffa hayisa,** mangoomuk laqnana aki manqaana.
+- **Ayroh carra qaxme sinni caffeine daga.** Bunni, shaahi, soda kee shokolaat atu urruh kalisaanam duudan.
+- **Alkool daga,** qunxa kinnim takkay immay, NIA yaabe.
+- **Urruuk nahar namma hinnay sidoc saaqatah naba maaqo maata,** kee ayroh carra naba lee maaqabinna.
+- **Ayro kulli ayro jismih taama abe, laakin urruuk nahar 3 saaqatah addat hinna.** Ni [jismih taamah maysaxxaga](/brain-health/exercise/) ubla.
+- **Urra aroocak skriinitte kalisa.** NIA TV ubus, kompiiter, telefon hinnay tablet akkel mayabbixin yaabe.
+- **Carra ayroh wakri hinnay ayro wakri xiino daga** atu duudak.
 
-## Kas daggow le marat diinoh kalaluwa
+## Dementia addat xiinoh taamaa
 
-Diinoh korsa kas daggow le marat maggo waqdi tamurruqe. [NIA lists](https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease) kaxxam xiinaanam hinnay daggom xiinaanam, bartat maggo waqdi ugutaanam, kee carra maggoom xiinaanam tascasse. Toh sundowning warrayta: ayro korta waqdi agartiyya, qandho hinnay kas-hadam tamurruqeemi.
+Xiinoh milaagim dementia addat mango waqdi geytimta. [NIA yascasse](https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease) mango xiino hinnay qunxa xiino, bar mango waqdi ugut, kee ayro mango wakri xiino. Amaymih sundowning qaddoosa: ifu daggowa tekkek qimmissa aki osissa ruffu wayti, asgalli hinnay angaaraw daga.
 
-Dacayri marak NIA kasis:
+NIA dacriseynaak fayitteh edde tan:
 
-1. **Ayro-afka kee caraata gexsit aalla.** Carra amol gexa hinnay tagut gari gaxa, ku dacayrik tan num kulli ayro caxa gexsu qokola. Ifo body clock sissikuk gactuh qokolu duuda.
-2. **Kaxxa abto carraat abina.** Carraat kalisaanam hinnay kaxxa maaqo ayro-caddol xagaanam.
-3. **Carraat xinto qunxixxeeh carraat abina.** Carra-wadir xiinaanam kalisa.
-4. **Caraata salaamat abina.** Ifo daggowsa, huuro cabaah meqe maqaane ankisa is taanam kicnah tet tekkeek. Ni [late-day restlessness](/caregiving/late-day-restlessness/) maxqo kalah yan yaaba le.
-5. **Dalka le diinoh abto haysita.** Kulli bar kitaaba tankiriyem tii NIA tacee ceelallo kinni. [steady daily routine](/activities/daily-routine/) meqennal qokola.
-6. **Caffeine kee alcohol kalisa.**
-7. **Bar ifo acuwwa** carqot, daqaral kee lee-qarot.
+1. **Ayroh nahar ifu kee taama gey.** Ayro waqdi iro baah hinnay tukkubaanih adda daffeya, kee num ayro kulli ayro taama abam cata. Ifaytu ifu baguh saacat qagisuh cattam duuda.
+2. **Xiqtam taama ayro nahar waqdi bicissa.** Ayro nahar hammamam gabbata hinnay naba maaqo ayro fanti geyya.
+3. **Wakri xiino qunxah kee nahar hayisa.** Ayroh carra xiino daga.
+4. **Ayroh carra salaamah hayisa.** Ifu daga, xongolo daga, kee num faxak salaamah gabat hayis. Ni [ayroh carra ruffu wayti](/caregiving/late-day-restlessness/) maysaxxagak ossotinah mablo geytimta.
+5. **Meqe urruh caalata dacrisa.** Ayro kulli ayro inki waqdi kita yabiyyi inki NIA ceela. [Meqe ayroh caalata](/activities/daily-routine/) akkah catta.
+6. **Caffeine kee alkool daga.**
+7. **Bar ifitte** urra arooca, gexxa kee hammam arooca xayyoysa.
 
-Bartat ugutuh, NIA-k [home safety tips](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) bar ifo acuwwa, lee-qarot ibi-xabbaco, daqaara-waddir tape kaxxa ifot aallaah, dawwa alifte aracal culsaanam kassiisa.
+Bar ugutak, NIA [arac nagaynah fayitte](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) bar ifitte hinnay isih taama ifu astooti, hammam aroocat ibissam gacsal, sullu cararih bisuh le midiri teep, kee dawaa qufulle aroocat dacrisiyya edde anuk.
 
-Caraatat qunxixxi, salaam le abto numma koo qokola. [Calm Breathing](/games/calm-breathing/) abina hinnay [Conversation Cards](/games/conversation-cards/) wagita. Diinoh garul kaxxa huuro caba, ku dacayrik tan num gaba-kaltam kicnah tekkeek caba.
+Ayroh carra qunxah, salaamah taama sin nammay salaamuh cattam duuda. Salaamah [Calm Breathing](/games/calm-breathing/) wakri hinnay qunxa salaamah [Conversation Cards](/games/conversation-cards/) gabbata. Urruuk xayyow tan taama daga, kee num gactek waqdi elle caboh soolo.
 
-Kalalte diino dacayri mara kaxxam buulussa. Ni [caregiver self-care guide](/caregiving/caregiver-self-care/) naraf kee cato geyaanam tascasse.
+Baxsinte xiino dacriseynaah akkah ruffe. Ni [dacriseyna nagayna dacrisiyya maysaxxaga](/caregiving/caregiver-self-care/) ruffu geyyiyya kee catta mablitte baxxaqissa.
 
-## Xintot fursa xabbacow (sleep apnea) warray?
+## Xiinoh apnea maca?
 
-Sleep apnea xiina waqdi fursa gaba-kalta, maggo waqdi bartat. NIA iyyam teetit darmanto aalle kalenik, dhiibo kaxxa, stroke hinnay kas-baye fan gexxa. Tacee sumaq kaxxa gari-xinto kee carra xiinaanam, maggo mara aaxige kal sugan. Lancet Commission 11 baritto tascasse edde sleep apnea le mara kas daggowik 43% mangal leen. Ta barittootik daggom numtinih dhiibo wagitteh, toh sabbatah xagna numma ma-akkina.
+Xiinoh apnea xiino waqdi qunxah waqdi ufuy soolo sabbisiyya, mango waqdi bar inki addat. NIA daawimtek, kabuk qajaa naba, takkay blood pressure naba, stroke hinnay kasittoh bayiyya sabbatah taamaa duudak yaabe. Astooti naba xongolo kee ayro urru ruffu, kee mango mari sinni luk tanim maaxagin. Lancet Commission taban kee inki kusaaqitteh review yaaba, xiinoh apnea luk mari tamaat 43% dementia qawwalayla naba leeh. Laakin ta kusaaqitteh mangom weqayti maabinnih, tokkel angaaraw diggowewak sinni.
 
-Sleep apnea daktarat koboxxaanam kee darmanto geyaanam duudan. NIA CPAP maashin meqennal qokoltam tascasse. Atu hinnay ku dacayrik tan num kaxxa gari-xinto luk sugeek, xiina waqdi fursa gaba-kaltek, hinnay carra kaxxam xiineek, daktarah ixxica.
+Xiinoh apnea baxxaqsimtam kee daawimtam dudda. NIA CPAP makiina inkinnah gide waqdi cattam yaabe. Atu hinnay atu dacrisay num naba xongolo abek, xiino waqdi ufuy soolok, hinnay ayro kaxxam urruk sugek, qasiyal yaaba.
 
-## Diinoh dawwih warrayti meqe yaaba
+## Xiinoh dawaak kusaqsa
 
-Nanu diinoh dawwooti warraytit kasis ma-naca. NIA diinoh dawwooti qunxixxi waqdih qokoltam kinnih immay insomnia darmanto hinnay iyya. Toh kal, Alzheimer le marah diinoh taceen dawwooti raddo, dhiiba kee kas-hadam gacissam tascasse. Diinoh dawwa ma-tammutina, ma-cabina, ma-korsina doktori hinnay pharmacist-uk yaabak fooca.
+Anu xiinoh dawa hinnay cato kusaqsa mayyo. NIA xiinoh dawatte qunxah waqdi cattam duudan yaabe, laakin insomniah dawa mayanak yaabe. Amaymih, Alzheimer’s luk geytima mari xiinoh akah yaceen dawaa mango waqdi kawkaawiyya, kadda kee asgalli qawwalayla osisaanam duudan yaabe. Qasiya hinnay pharmacist luk yaabem mali, faxe xiinoh dawa, dawaarik geytimanih inkih, toobbeh, hinnay milaagis.
 
-## Doktoral gexa
+## Qasiya luk yaaba
 
-Daktarak yaaba atu hinnay ku dacayrik tan num kulli waqdi buuluk sugeek, xiinah taqabi leek, gari-xinto kaxxa leek, hinnay bartat fursa gaba-kaltek. Kas daggow le marat diinoh kalaluwa sugtay tekkeek, [NIA advises](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/tips-coping-sundowning) daktarak koboxxaanam kassiisa. Daktar qandho, kalah yan diinoh kalaluwa, biyak hinnay dawwih radu geyu duuda. Sissik kas-hadam, hinnay sissik diinoh korsa kas-hadam luk, sissik daktar faxxam kinni. Ni [when to see a doctor](/brain-health/warning-signs/) tankiriya.
+Atu hinnay atu dacrisay num inkinnah quuka, mango bar xiinoh gibdaabek, naba xongolo abek, hinnay bar ufuy soolok, qasiya ubla. Dementia addat xiinoh taamaa soolak, [NIA fayissa](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/tips-coping-sundowning) qasiya kusaqsa gorris. Cubbusiyya lakmi, aki xiinoh taama, biyaakiyya hinnay dawah exxa cibu sababa geyam duuda. Akkuk temeete asgalli, hinnay xiinoh milaagim luk akkuk temeete asgalli, sissikuk qafiyat catta faxxa. [Qasiya mawaqdi uble](/brain-health/warning-signs/) yaba.
 
-Ta maxqo gari caafiyat yaaba kinni, daktar kasis hinna. Ni [medical disclaimer](/medical-disclaimer/) wagita.
+Ta gali amolle kusaq, qasiya kusaqsa mayanak. Ni [qasiya kusaqsah kalti dacayri](/medical-disclaimer/) ubla.

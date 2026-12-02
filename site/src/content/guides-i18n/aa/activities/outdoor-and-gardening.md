@@ -1,34 +1,32 @@
 ---
-title: "Kassis Dambiyyi Lih Yan Marah Qari Derre Taamaama"
-seoTitle: "Kassis Dambi Lih Yan Marah Buqre kee Dera Taama"
-description: "Kassis dambi lih yan marah buqre kee dera taamah meqennuuta: fayya itte buqre, daacoyis, kaxxa qeebi, ayro kee bayissoocisa dacayri meqennuuta."
+title: "Bustaan kee alfe taamoomi dementia leelah"
+seoTitle: "Bustaan kee alfe taamoomi dementia lih marah"
+description: "Bustaan kee alfe taamoomi dementia lih yan marah: qaraakih bustaan, ayroo kee gexxoh dacayrih kallunti luk."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
-  Buqre taamitaanam kee derre yawqeenim kassis dambiyyi lih yan numuh
-  assagoliyya le, kasat taaxago le taama takkem duuda. Caxayti baaxó miyeynaanam,
-  caro le qisbi daacoytat yaburenim, buxaado caylaanam hinnay kobox le dariifal
-  inikih dagoo gedda gacanayim meqe. Fayya iyye buqre hinnay xarre afat hayen
-  tarabeeza fayuukumaanam cinaanamih xiqtam kol ma kalta, laqo le meqeetita kee
-  sun le buqre dambisa, ayró xabbaacitta wakti yawqeenim kee numuk baxxaqih
-  dura maraanam aysuk raqta.
+  Bustaan kee alfe addah yan wakti dementia lih yan numuh maduudan, kaa
+  aaxaguk tan taamoomi. Lee oobis, urug qaraakih addah qanxis, foolool oobis
+  hinnay gexo xexxaar. Qaraakih bustaan hinnay tabal soolisaanam faxximta,
+  qanxisiyta malaayik kee qansariseyna caxxâ cule, ayroh qaraakat alfe gexa,
+  kaadu numuk kalteh gexa.
 keyPoints:
-  - "Xabac le buqre taamaama, wadir miyeynaanam, daacoytat carra yaburenim, carole qisbi suusiseenim kee buxaado caylaanam soluk hinnay dafeyuk aban taamoomi kinni."
-  - "Fayya itte buqre, daacoyit kee amol baxxaabaxxi le tarabeeza buqre qaraarat hayta, kaxxa radimih cindilliyya kalta."
-  - "Laqo le qulaaba, qasara le hinnay qari sussa haa buqre, sun le maxcooc dambisa. Baaxo maaqoh akah massakinnaanam dacrisa."
-  - "Kaxxa qeebi kaxxa mararak kaxxa digir le. Saaku carraay hinnay carra-carra yawqeenim, lee kee daas le arooca gacanayim, warraytah cindilliyya tublek ussul buxah culaanam faxximta."
-  - "Kassis dambiyyi lih yan marak maggo mari teyna wakti bayissoocan. Numuk raqte kal derre yawqeenim kee dagoo wagtih suura kee nagaytih waraaqat gabaal hayya hayyaanam faxximta."
+  - "Bustaanih taamoomi addah tanim, lee oobis, qaraakih addah mexex qanxis, urug urtaay foolool oobis, sooluk hinnay gexxak abtaanam."
+  - "Qaraakih bustaan, danan kee tabal dabooqal tan bustaan, bustaan gabaal xayyos, kaadu gubal rada geytimtaanam xiqqi."
+  - "Qanxisiyta malaayik, qansariseyna hinnay urta le caxxâ kee sumaaq cule. Baaxo maaqo axcuk num able."
+  - "Qaraakih ayro daggoyti marah adab. Saaku hinnay bar gexa, lee kee qaraakih beyto, kaadu adab yekkeenik buxah addah cula."
+  - "Dementia lih yan marih addah gexo mar itta weeloola. Alfe numuk kalteh gexa, kaadu fooli foocaay ID gabaal xayyos."
 faq:
-  - q: "Kassis dambi lih yan num buqrel maay abam duuda?"
-    a: "Buqre lee taceenim, cindii daacoyit addat carra yaburenim, caro le qisbi suusiseenim kee gabaal yaburenim, buxaado caylaanam, xanxooc kee qasbooc caylaanam, gaciseen buxaado dookanat hayya hayyaanam kee git amó haadanaam meqe doorititi kinni. Buxah addal, fadhisa afih aroocal daacoyta hayya hayyaanam hinnay tarabeeza amol baaxó le saxan hayya hayyaanam kaxxa meqe. Taama num numuk duma kaxxa kicnih sugeemit kee ta waqdi gabâ lih abam duudamih addal doora."
-  - q: "Kassis dambi lih yan num kaxxa qeebik mannal dacrisiyyo?"
-    a: "Dera yawqeenimik saaku cawwal hinnay carra-carra aysuk warrayta wakti gacisa, wagti dagoo hayya haya, lee maggo gedda yaceenim faxximta. Daas le arooca doora, xabaca le koofiyya, qasbi le daggoosotta saraay, ayro dacayri kreemi xisa. Kaxxa mari kaxxa qeebih dambiyyal kaxxa radimat yanin, amó-tewqey, kas-garcit hinnay alayta dacayri astooti kinni, toh tubleenik ussul buxah culaay qabbowta aroocal suga."
-  - q: "Num bayissoocat yaadeenik derre mannal yawqennoo?"
-    a: "Kassiisi wagtik numuk baxxaqih dura mara, kobox le dariif hinnay dafee le alfenta le garo doora, num nagaytih saqatta hinnay suura gabaal hayya hayyaanam yallawisiisa. Kassis dagoo suura gabaal cisa. Num bayek, Alzheimer's Association 15 daqiiqat geeweenik ussul amansul maqaaneh (17) seecaanam fayuukuta."
-  - q: "Buqre aalle waynek mannal abennoo?"
-    a: "Buxah afat dagoo daacoyit haytaanam, fadhisa garidit baaxo haytaanam hinnay keeni carrat caro le qisbi le saaxan tarabeezal haytaanam xiqta. Aytil gufne baaxol yan buqre, ummatta buqre hinnay reeda buqreh gacanayim xiqta. Buxah derrel dafeyuk haada cawke aytikalisiyya derah taama kinni."
+  - q: "Dementia lih yan num bustaanih maca taamoomi abta?"
+    a: "Caxxâ lee oobis, qaraakih addah mexex qanxis, urug urtaay gabaal xag, foolool oobis, cusub oobis, foolool xayyos kee gita xiiq, inkih addah tan door. Buxah addah, fenetirah urug qara hinnay tabal dabooqal baaxo geytimta. Taamoomi num wakti faxeemik kee geytimtaanamik door."
+  - q: "Dementia lih yan num qaraakih addah maca dacayrih?"
+    a: "Alfe gexo saaku hinnay bar qaraakat, kaxxa hin ab, kaadu lee kaxxa oobis. Qaraakih beyto, kaxxa qaraakih kofil, laalih sari kee sunscreen door. Daggoyti mari qaraakih biyakih adab kaxxa, kaadu kas edde yan, inti edde yan hinnay qaraakih biyak, wagginaad, kalah buxah addah culaay qaraaka."
+  - q: "Num gexo faxe waqdi maca abna?"
+    a: "Wakti inkih numuk kalteh gexa, gexo gabaal le hinnay bustaan gabaal le, kaadu ID bracelet hinnay ID gabaal xayyos. Folo fooca gabaal xayyos. Num geya waqdi, local police hinnay emergency services sissik xaagita; daqiiqa taban qambaalin. Responders, num dementia lih, kaadu fooca geya arac kee fooca fooca uybul."
+  - q: "Bustaan mantekkeenik maca abna?"
+    a: "Qaraakih addah tan danan, fenetirah danan hinnay maaqô tabal urug geytimta, kaa xiqqi. Park, marih bustaan hinnay community garden gexo. Alfe sooluk haadak yaaboonuh gexo taamoomih addah tanim."
 sources:
   - title: "Dementia-Friendly Gardening Ideas"
     publisher: "Alzheimer's Foundation of America"
@@ -45,6 +43,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -53,103 +54,103 @@ related: [activities/sensory, activities/household-tasks, activities/for-men, ac
 health: false
 ---
 
-Maggo marah buqre kassiisi wagtik kasat taaxago le aroocaak teyna kinni. Baaxó qotowtaanam, lee taceenim kee buxaado caylaanam duma barteenimih taamoomi kinni, derre yawqeenim carole caacee, ayró ifo kee haadoocih maxco bahta. National Institute on Aging caxaytah dacayri abaanam, buxaado kee laaqo yaburenim, kee [caxayti mannal yaburu yan warrayan](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) Alzheimer's lih yan mara kaxxa asgalla ittam kassiisiyya haa. Ta aracal abaanam duudan taamaama, buqre mannal xabbaciseenim kee qeebi, ayró kee bayissok mannal dacrisaanam qaddossa.
+Marih addah bustaan, usun aaxagaan arac kee addah tan arac. Baaxo qanxisiyta, lee oobisiytaay foolool oobisiyta, wakti dabaqal gexxa taamoomi. Alfe gexxan waqdi, hawa, ayroo kee haadak yaabeni geyan. National Institute on Aging, caxxâ qanxisiyta, foolool kee cusub qanxisiytaay, [caxxâ inkih yan inna yabtaanam](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) Alzheimer's lih yan mar faxaan taamoomih addah tanim iyya. Tama kitab, maca abtaanam, bustaan maca xayyossaanaay, ayroo, ayroo kee gexxoh dacayrih innah tanim yabta.
 
-## Qari derre kee buqrel maay meqe taamoomi taamita?
+## Maca alfe kee bustaanih taamoomi maqan?
 
-Aysuk meqe taamaama cindiiy, kasat taaxago ley, soluk hinnay dafeyuk aban taamoomi kinni. Num duma kaxxa kicnih sugeemit gaba hayya haya.
+Taamoomi addah tanim, dabaqal, kaadu sooluk hinnay gexxak abtaanam. Num wakti faxeemik door.
 
-### Buqrel
+### Bustaanih addah
 
-1. **Lee taceenim.** Cindii, xabaca le lee-kora hinnay xabac le laastoogo kee daggowte daacoyit gabal guffa. Lee taceenim qimbó kee gaba-cabbiyya le, madaqit abaanam cindiiy.
-2. **Carra daacoytat yaburenim.** Alzheimer's Foundation of America carra cindii daacoyit addat yaburaanaah [mannal kuraanaah yabarraanam wagan](https://alzfdn.org/dementia-activity-gardening/) fayuukuta. Kaxxa carra, bakkela, ayró buxaado hinnay atar gabat gaba hayya hayyaanam xabbaaciyya le.
-3. **Mule buxaado caylaanam.** Daggowte, qabbowte buxaado gabat daggisaanam xabaca le, giddik giddil aban taama kinni. Qasara kak aneewayta buqre doora.
-4. **Laaqo hinnay qasbooc caylaanam.** Cindii tamaate, baaqila kee qasbooc caylaanam xabbaaciyya le, tammoysaanaah maqaane le. Buxah addal culaanamih saaku-laqol gacisa.
-5. **Caro le qasbooc suusiseenim kee tabisenim.** Rozmaari, naqnaq kee laafander kaxxa maqaane le caro le. Caxayti aytot gabâ farroocit hoxayisaay numuh gaba taca.
-6. **Git amó hinnay dafeena haadanaam.** Xabaca le haadisa qulula, qaxmeeqe aroocal gaba hayya haya, solim digirteek.
-7. **Haadoocih kobox maaqó axagoonuysaanam.** Tohik lakal inikih dafeyak iyya temeetek wagita.
+1. **Lee oobis.** Kaxxa lee oobisiyta hinnay lee oobisiyta kaxxa, kaadu qaraakih addah tan danan. Lee oobis, foocaay gubal le, kaadu kaa geytimtaanam adab.
+2. **Qaraakih addah mexex qanxis.** Alzheimer's Foundation of America, qaraakih addah mexex qanxisiytaay [inkih yan inna able](https://alzfdn.org/dementia-activity-gardening/) iyya. Kaxxa mexex, atu, ayroo fooli hinnay baqla, gabaal xiqqi.
+3. **Foolool oobis.** Foolool gabaal qanxis, wakti dabaqal gexxa taamoomi. Qansariseyna caxxâ door.
+4. **Cusub hinnay urug oobis.** Tamaatim, atu kee urug, oobisiytaay maaqal xiqqi. Buxah addah keenik oobis, saaku maaqo.
+5. **Urug urtaay gabaal xag.** Rosemary, naanaa kee lavender, kaxxa urta le. Caxxâ gabaal xag, kaadu sissik.
+6. **Gita hinnay baaxo xiiq.** Qaraakih addah tan gita, baaxo qaraaral, gexxoh dacayrih.
+7. **Haadak maaqo oobis.** Kalah sooluk, haadak maaqol yan inna able.
 
-### Buxah addal, derre yawqeenim xiqeewayteek
+### Buxah addah, alfe gexxam faxximta waqdi
 
-- **Fadhisa afal caro le qasbi buqre** baasilik, baqdunis hinnay qandoota.
-- **Tarabeeza amol daacoytat taamitaanam.** AFA baaxó elle digirta tarabeeza amol saxan hayya hayyaanam kee cindii finjaanat baaxó gacisaanam aysuk fayuukuta.
-- **Buxaado dookanat hayya hayyaanam** derik hinnay suuqik bahteen buxaado kee caxayti aytok.
-- **Kalaame buxaado** koboxut sugeek lakal kaardit amol qumusa. Warray [arts and crafts](/activities/arts-and-crafts/) addal wagita.
-- **Laafander hinnay wardi kisasooc abaanam**, AFA buqreh suusisa buxah addal tayece meqe meqenno kinni.
+- **Fenetirah addah tan urug bustaan** basil, parsley hinnay chives.
+- **Tabal dabooqal qanxis.** AFA, cafeteria tray baaxo inkih aracal geytimtaay, kaxxa kobbira baaxo beyto iyya.
+- **Foolool xayyos** foolool kee caxxâ bustaanak hinnay maaqô buxaak.
+- **Foolool qanxis** bouquetuk, kalah kartal qanxis. [Arts kee crafts](/activities/arts-and-crafts/) able.
+- **Lavender hinnay rose sachet ab**, AFA fikri, bustaanih urta buxah addah geytimta.
 
-### Derre yawqeenim kee gacanayim
+### Alfe gexxoo kee gexo
 
-- **Cindii gedda** buxah derrel, magaalat hinnay buqre suuqil, xabaca le taatubit dafeena le garil.
-- **Derrel dafeyaanam** carbi amol hinnay kursil haadoocih cawke aytikalisaanaah caacee tammoyseenim. Ta taama isih taama kaxxa meqe.
-- **Ummatta buqrel gacanaanam** saaku warraytah wakti. NHS qari arooca caro le buqre, gabat tabisan caxayti aytoota kee lee le arooca aalle wayta axce waytam tanoome.
-- **Daggooba maaqó yaceenim hinnay haadooc wagitaanam** kobox le leel, leeih cindilliyyak daggowuk maraanam faxximta.
+- **Gexo xexxaar** gita, park hinnay bustaan gexo, soolisaanam le.
+- **Alfe soolo** porch hinnay soolal, haadak yaaboonuh, hawa able. Tama taamoomi isih.
+- **Marih bustaan gexo** wakti qaraaral. NHS, aracal sensory garden, urta le caxxâ, gabaal kee lee le iyya.
+- **Baqal maaqo hinnay haadak able** lee xaqul, lee gubal xaamitak.
 
-## Buqre taamitaanam xabbaacissah mannal abiyyo?
+## Bustaan maca xayyossaana?
 
-Buqre numul baaha, num buqrel gacisaanam aysuk cina.
+Bustaan numuk isih xayyos, num bustaanuk isih hin xayyosin.
 
-- **Fayya itte buqreh arooca** qaraarat guffaah gurrut koromiseenim hinnay dafeyaanam gaba kalta.
-- **Tarabeeza amol yan daacoyit** makina kursi luk yan marah hinnay dafeyaanam kicina marah meqe.
-- **Fidhin, qasbi le gititte** laqo le xeena hinnay laastoogo gital aneewaytam radimih cindilliyya kalta.
-- **Gaba le kursitte kee daas** gital hayya haya, takkelle warrayta dambisaanam dooraanama.
-- **Buxxa, xabaca le gaba le qulaaba** gabat tabisen. Magassiise, qamballoota kee laqo leemik mara.
-- **Kobox le dariif alfenta le garo luk** num kassiisi xabbaacisiyyat gacanayam duuda isin gariil sugak.
+- **Qaraakih bustaan hinnay daggoyti bustaan** gabaal xayyos, gubal rada geytimtaanam xiqqi.
+- **Tabal tan danan** wheelchair geyta hinnay soolo faxa marah.
+- **Gita kaxxaay baaxo** qaraakih onne le, gubal rada geytimtaanam xiqqi.
+- **Soola gabaay qaraakih le** gita addah, soolisaanam wakti inkih.
+- **Gabaal kaxxaay laalih tan malaayik** gabaal xagoonuh. Pruner, kaxxa kee qanxisiyta malaayik cule.
+- **Gexo gabaal le, afa gabaal le** num isih gexo, atu xaqul soolok.
 
-## Maay buqre dambisiyyo?
+## Maca caxxâ cule?
 
-Gabat tabisenim meqem, aysuk tammoysaanaah kas-baye waytam doora. AFA gabá sussa haawam dambisaanam, dambi le qeebi wagitaanam, kee num baaxó maaqot akah xageewaamal dacrisaanaah fayuukuta. NIA buxah dacayri sun le buqre kalanaam hinnay alfan aroocal hayya hayyaanam kassiisiyya haa.
+Caxxâ door, gabaal xagoonuh, kaadu maaqal xagoonuh. AFA, caxxâ gabaal xagoonuh tanim iyya, allergy able, kaadu baaxo maaqo axcuk num able. NIA buxah dacayrih, sumaaq caxxâ qanxis hinnay gabaal qanxis iyya.
 
-- Qasara le wardi, kaaktos, kee xabbacisa caraq sussa haa buqre dambisa.
-- Kas-garcit liton buqre sun dacayri maaqabuh hinnay buqre suuqih cawwaya yabuuraanamik duma.
-- Kasat taaxago le buqre meqe kasat-bahta bahteem duudda. AFA wardi kee Christmas cactus meqennuh gaba hayta. Qasara maleeyta doora.
-- Buqreh maada, diidi kalti sun, kee qasba sun alfenta le aroocal haya, num gabal guffam duuda aroocal ma hayina.
+- Qansariseyna rose, cactus kee urta le caxxâ cule.
+- Caxxâ inkih able, poison control center hinnay bustaan gexo.
+- Rose kee Christmas cactus, AFA iyya. Qansariseyna caxxâ door.
+- Fertilizer, pesticide kee weed killer gabaal qanxis, kaadu num geytimta aracal hin ab.
 
-## Qeebi kee ayrok mannal dacrisiyyo?
+## Ayroo kee qaraakih addah maca dacayrih?
 
-Ayró kee caaceeh wagtit dera yawqeenim meqeysa. NIA kaxxa mari [qeebih dambiyyal](https://www.nia.nih.gov/health/safety/hot-weather-safety-older-adults) kaxxa radimat yanin axce kassiisiyya haa, qarih qaafiyat amó-qeebik dambiyya le daabano kaltaah dawooci amó-qeebi gaba-kalta.
+Alfe gexo wakti qaraaral. NIA, daggoyti mari [qaraakih biyakih](https://www.nia.nih.gov/health/safety/hot-weather-safety-older-adults) adab kaxxa iyya, sabab, gabaal qaraakih wagginaad xiqqi, kaadu dawaan qaraakih gabaal beyto.
 
-- **Saaku carraay hinnay carra-carra ewqa.** Qasbo le saakut barak amol mawqina. Qeebi wagti wagita, dagoo numuk baxxaqih.
-- **Lee maggo gedda yaca.** Num lee faxak innam ma wagitinna. Qeebil khamri kee bun xiba dambisa.
-- **Xabaca le sara sara.** Qaddu, xabaca le sara, kaxxa koofiyya kee ayro kuraabiti.
-- **Ayro dacayri kreemi xisa.** NIA SPF 15 hinnay tohuk fayya iyye doora, saakut giddil giddil xisa iyya.
-- **Daas doora.** Caxaytah daas hinnay daas le aroocal tarabeeza haya.
-- **Wagti cindii haya.** Dera dagoo daqiiqat suguk kaxxa xiqta, kaxxa qasbo le saakut.
-- **Astootik dacrisa.** NIA amó-tewqey, kas-garcit, amó-alala hinnay alayta qeebih dambiyyah astooti kinni axce kassiisiyya haa. Kassis dambi lih yan num dambiyya leem sinah mayacca, aroocal wagita. Buxah cula, lee kee xabbaca le saqqat qabbowsa, ussul qaafiyat maqaane geewaytek dawoyna gaca. Kaxxa qeebih dambi (heat stroke), num bayissoocaah, qulula laqo lih amansul maqaane: 17 seeca.
+- **Saaku hinnay bar gexa.** Ayroh addah qaraakat cule. Heat index able, temperature inkih hin able.
+- **Lee kaxxa oobis.** Num lee faxe iyyaanam hin qambaalin. Qaraakih addah alcohol kee caffeinated lee cule.
+- **Sari qaraaral.** Laalih sari, kaxxa qaraakih kofil kee sunglasses.
+- **Sunscreen gey.** NIA, broad-spectrum SPF 15 hinnay kaa kaxxa iyya, ayroh addah kaa oobis.
+- **Qaraakih beyto door.** Tabal caxxâ hinnay umbrella gubal xayyos.
+- **Kaxxa hin ab.** Alfe wakti xexxaar, ayroh addah kaxxa.
+- **Wagginaad able.** NIA, kas edde yan, inti edde yan hinnay qaraakih biyak, qaraakih biyakih wagginaad iyya. Dementia lih yan num koo hin iyya, kaa foocaay gabaal able. Buxah addah cula, lee kee laalih sari qaraaka, kaadu sissik doctor xaagita. Heat stroke, fainting, kas edde yan hinnay qaraakih sari le, Agat qaxmeqe caagidi xayyos.
 
-Qabboba wagtit dacrisa. Qabbowtit, dera dagoo daqiiqat haya, gaba kee ibitte qabbi kee xiiba aneewaytaamal dacrisa.
+Qaraakih bar kaxxa. Winter, alfe wakti kaxxa hin ab, gabaay iba qaraakaay laalih.
 
-## Derre yawqeenik bayisso mannal dacrisiyyo?
+## Alfe gexxan waqdi gexo maca dacayrih?
 
-Numuk baxxaqih dura mara derre yanin wagti inkih. Alzheimer's Association [10 numuk 6 kassis dambi lih yan mari](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) inki gedda bayissoocan, maggo mari maggo gedda aban axce kassiisiyya haa. Ummaan wagtir abam duudan.
+Alfe numuk kalteh gexa. Alzheimer's Association, [tabanak lix dementia lih yan mar](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) inkih marak gexo, kaadu mari inkih marak kaxxa iyya. Wakti inkih yekke.
 
-NIA [bayisso kee garcit warraytah meqennuuta](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) elle qaddowtam:
+NIA [gexo kee geya arac](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) iyya:
 
-- Num migaq, buxah derri kee bilbil koo le waraaqat hinnay saqatta gabal haawam, hinnay sarak amol kutba hayya hayyaanam yallawisiisa.
-- Dagoo wagtih suura hinnay fiilm numuk hayya haya.
-- Ollah mara num bayissoocam duudaamal kassiisa.
-- Kobox le dariif dafee le alfenta luk diggisa.
-- Bayissooca num dibuk ma kabxina.
+- Num ID hinnay medical bracelet, kaa migaaq, arac kee ku telephone number, hinnay kaa sari qanxis.
+- Num fooli fooca hinnay video gabaal xayyos.
+- Derar, num gexo iyya keenih iyya.
+- Gexo gabaal kee afa gabaal le.
+- Gexo le num isih hin gexin.
 
-Alzheimer's Association buxah adda kee derrel dacayri le arooca dooraanam, kee carra-carra ganoogane kaxxa takke wagtir taama hayya hayyaanam fayuukuta. Kobox le buqrel cindii gacanay carra-carra ganooganek meqe gaba-kalta kinni. Neeh katuk [carra-carra ganooganeh giddu](/caregiving/late-day-restlessness/) wagita.
+Alzheimer's Association, buxah addah kee alfe gexo dacayrih tan arac ab, kaadu wakti gexo faxa taamoomi qanxis iyya. Gexo gabaal le bustaan, late-day restlessness addah tanim. [Late-day restlessness](/caregiving/late-day-restlessness/) able.
 
-Num bayissooceek, Alzheimer's Association ussul buxah derri dooraanam kee 15 daqiiqat geeweenik 17 (booliisih) seecaanam fayuukuta. Booliisih num kassis dambi lem qaddowsa.
+Num geya waqdi, arac dacayrih tan able, kaadu local police hinnay emergency services sissik xaagita. Daqiiqa taban qambaalin. 2021 [U.S. Department of Justice journal article, geya num](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=), law-enforcement, daqiiqa taban qambaalin iyya, kaadu dementia innah tan wagginaad kaxxa iyya. Local reporting adat itta weeloola. Num fooca geya arac, kaa sari kee fooli fooca uybul. Local responders iyya gexa; arac adab isih hin gexin.
 
-## Taamoomi mannal badalsiyyo sissikuk gactek?
+## Bustaan maca xayyossaana, wakti yekkeenih?
 
-| Taama gibiduk gactek | Ah gaba hayya haya |
+| Tama taamoomi adab tekkeenih | Tama ab |
 | --- | --- |
-| Buqre inkih yaburenim | Inki daacoytal inki carra yaburenim |
-| Xaysi kalanaam (xaysi kee buqre baxsisaanam) | Lee taceenim, hinnay mule buxaado caylaanam |
-| Buqre inkih gacanayaanam | Tarabeezal baaxo le saxan kee caxayti gabal dafeyaanam |
-| Derre inkih yawqeenim | Keeni carrat buqre daacoyta, hinnay fakkiite fadhisa afal dafeyaanam |
-| Ummaan taama abaanam | Inikih derrel dafeyaanam, aytikalisaanaah wagitaanam |
+| Bustaan inkih qanxis | Inkih qaraakih addah inkih mexex qanxis |
+| Caxxâ oobis (caxxâ caxxâk able) | Lee oobis, hinnay foolool oobis |
+| Bustaan gexo | Tabal soolo, baaxo kee caxxâ luk |
+| Alfe gexo | Maaqô tabal urug qara, hinnay fenetirah soola |
+| Taamoomi ab | Alfe sooloonuh, yaaboonuh able |
 
-Qari mari isin taamitaan wagitaanam kicina. NIA num wagitaanam kicnek toh kaah xiqtam qaddowta.
+Mari ku taamoomi able faxaan. NIA, num ku taamoomi able faxe waqdi, kaa able iyya.
 
-## Maay wagtir buxah culnoo?
+## Maca waqdi buxah addah culna?
 
-Num tewqey, qeebi, qabboba, ganoogane hinnay gaba-cabbiyya elle tubleenik buxah cula. Cindii meqe 10 daqiiqat kaxxa gibdi carraak aysuk kaxxa meqe. Qimbók gaba-cabbaanam meqe baxxaqisa.
+Num geya, qaraaka, laalih, wagginaad hinnay geytimta waqdi cula. Taban daqiiqa xexxaar, saaku kaxxa wakti adab le yekkeemik maqan. Sissik soolisaanam maqan.
 
-## Buqre amó-skiriinil buxah addal baha
+## Bustaan screenil buxah addah beyto
 
-Roob le saakut, [Sort Together](/games/sort-together/) buqreh kobox suuroocit baxsa, kee [Conversation Cards](/games/conversation-cards/) buqreh warrayta bahta fakkoyti seecoocti luk yan. Qeebik amó-sissikuk temeeteenik, [Calm Breathing](/games/calm-breathing/) xabbaca le, dafee le warrayta sinah tacee. Gabat-tabsi, caro kee maxcoh meqennuutah, neeh [sensory activities guide](/activities/sensory/) addal wagita.
+Rob addah, [Sort Together](/games/sort-together/) bustaan basket fooca xayyossa, kaadu [Conversation Cards](/games/conversation-cards/) bustaanih yab qanxis. Qaraakih addah culte waqdi, [Calm Breathing](/games/calm-breathing/) wakti qaraaral. Gabaal, urta kee haadak taamoomi, [sensory activities guide](/activities/sensory/) able.

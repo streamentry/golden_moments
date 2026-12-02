@@ -1,33 +1,32 @@
 ---
-title: "Dagal Kas Kalantoh Abnitte: Idaltuh Yan Marah Tellemo"
-seoTitle: "Dagal Kas Kalantoh Abnitte: Tellemooti"
-description: "65 liggidik afalat tambulle kas-mawqah abnitte: kobox, awqi, barteemi heertu, kaadu baqeltò kee abboddi xayloh qokol."
+title: "Qimboh Umur Dementia: Taama Giclo"
+seoTitle: "Qimboh Umur Dementia: Taama Giclo"
+description: "65 sanat duma dementia qimbissa wakti taama giclo: caashshaqa, gexxa, qunxaaneyti musiqa, kee faxe maraa kee nabah yan xalay support."
 section: activities
 order: 26
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  Dagal kas kalanto 65 liggida matakkinuk afal edde qimbisinta, usun amâ wakal
-  taamitan, gaari furan hinnay urru gulan wakti kaxxa marak takke. Kaxxa kobox
-  kee katayyo elle sugte gurral tabsa, usun kican awqi doorita, barteemi heertu
-  kee suwara qokoluh heya, kaadu madaara usun meelan gurral xabbacooba.
-  Baqeltò kee abboddi xaylo kaadu qokol faxxan, Alzheimer's Association ken
-  qokolut koboxxitte gaba kaaqisa.
+  Qimboh umur dementia 65 sanat duma qimbisa, mango waqdi numu taamitak,
+  gaari hayyak, hinnay xalay dacrisak suga. Usuk caashshaqaa kee kataysiisi
+  dagna, isi giclo kah yassakakka gexxa door, isi sanatih musiqa kee taswiir
+  xoqoys, kee usuk gexsit dooris. Faxe maraa kee nabah yan xalay support faxximta,
+  Alzheimer's Association kenih uddur gurubitte geytimta.
 keyPoints:
-  - "Dagal kas kalanto 65 liggidik afalat qimbisinta. Mari teetik kobox kee abnitte sinni umrih caglisaanam faxan."
-  - "Dooriti meelat ku gabbataan num meelisa, kobox dooraamak qimbisaak awqi dooraanam fanah."
-  - "Heertu, suwara kee tareeka 20-50 liggidat sugteemik geyan meqe maqaane kaxxa marak dumaak aysuk tatanbule."
-  - "Usun faxan waqdi marâ luk gaba kalitina, kaadu abnitte baxisuk kal sahilti gurrat xabbacosa."
-  - "Qokol mari, xalay kee baqeltó, tirol yan marih koboxxik kaxxa qokol geyan."
+  - "Qimboh umur dementia 65 sanat duma qimbisa. Mango mari sinni umur akke yascasseenih taamitte luk maay sinni."
+  - "Numu dooritteh saaqol taama abiyya hay, anni caashshaqa fakkeenik anni gexxa bicisiyya fanah."
+  - "20s ilaa 50s sanatih musiqa, taswiir kee waado mango waqdi quka sanatih taamitteek raaqa leh."
+  - "Usuk faxa waqdi caddok taama ab kee ayyunti mari luk suga, taama sissik waytam mali, laakin taama kallacit."
+  - "Dacrise mara, baxsa luk faxe maraa kee nabah yan xalay, kataysiisi support gurubitte fayda le."
 faq:
-  - q: "Dagal kas kalanto macaay?"
-    a: "Toh 65 liggida duugaanak afal edde qimbisinta kas kalanto kinni. Alzheimer's Association yessecceh innah, Alzheimer 65 liggidik guba tan numut yimblen waqdi qariiri kas-mawqa yikcin. Dagal kas kalanto wadir kas-mawqak daguk raaqik raqay, tuugubtu hinna; num amâ wakal taamita, gaari fura kaadu urru kulaah yanik gersi gurral gacta."
-  - q: "Dagal kas kalanto le numuh meqe abnitte mannaay?"
-    a: "Idaltu manoh caglitan abnitte kaxxa maqaane le: eedegiteenih yan kobox, kataysih luk gexan gexe, gacsar taama, buxah maaqo bicisaanam, barteemih heertu, hinnay kican baaxoh gexe. Doorit usun aboonay, abnitte baxisuk kal wakti digri kee sinnih luk gexan mara caglisa."
-  - q: "Baqeltó hinnay abboddi xabla mannik qokol geyaanam duddah?"
-    a: "Alzheimer's Association bilqaaxah yan qokol koboxxitte gaba kaaqisa, dagal kas kalanto le mara dacarsan marah tan koboxxitte kaxxa luk. 24/7 bilqâ bilbila 800.272.3900 fanah seecaay koboxxitte kee qokoli addat essaera."
-  - q: "Dagal kas kalanto le num kican abnitte abak raaqaam meqee?"
-    a: "Yeey, nagaynan yanik kaadu usun faxan tekkek meqe. Kobox, diin kee amol koboxxitte, xisne kee agabti kobox kaxxa manoh adda kinni. Araca meqe gurral caglisaay, kataysi sinniluk hayya, dafo bicisaay abnit kaah xannitam tekkek taagisa."
+  - q: "Qimboh umur dementia maca?"
+    a: "65 sanat duma qimbissa dementia. Alzheimer's Association Alzheimer's qunxaaneyti umur dementia kinnim yaabe 65 sanat gubak numuy abte waqdi. Qimboh umur dementia quka umur dementiaek maggo wayta, laakin raaruk wayta mali, kee akeeral gide takkay raaqam baxxa: numu taamitak, gaari haytak, kee xalay dacrisak suga."
+  - q: "Qimboh umur dementia luk numuh anni taamitte fayya?"
+    a: "Usuk naba numih taama luk yassakaxxeenih taamitte fayya le: yaaxige caashshaqa, kataysi luk gexsa, fayya taama, buxah taama, isi qunxaaneyti musiqa, hinnaay usuk kacuwu elle abba baaxo fanah safar. Usuk dooris, kee taama isih sissik, raagta waqdi kee mari ab, taama isih kallacit waytam mali."
+  - q: "Faxe numuy hinnaay nabah yan xalay anke support geyaanama?"
+    a: "Alzheimer's Association dacrise marah mellel support gurubitte geytimta, qunxaaneyti umur dementia luk num dacrise marah gurubitte edde anuk. Ken 24/7 Helpline 800.272.3900 seecak gurubitte kee gadda essera."
+  - q: "Qimboh umur dementia luk numu usuk ruffa taama abiyya hayya?"
+    a: "Yeey, usuk salaamat kee usuk faxa waqdi. Caashshaqitte, diini ayyunti, jismih taama kee ayyunti waqdi inkih nabah yan manoh exxa. Araca sissik, kataata geeh, kee ufuy waqdi bicis, kee taama usuk meqe waytam waqdi soolis."
 sources:
   - title: "Younger-onset dementia caregivers share the importance of support groups"
     publisher: "Alzheimer's Association, West Territory (Alzheimer's and Dementia Blog)"
@@ -46,45 +45,45 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Maggo kas kalantoh xaqut tan xabara mari 70 hinnay 80 liggida le waqdi taaxige. 40 hinnay 50 liggidat a kas-mawqa yuble numuh, ayró-ayró mano baxsaluk gacta. Usun kaadu taama, mayso koboxxitte, buxal yan xabla hinnay dacarsan aytiitoonut gacenik gacan. Abnitte a idaltu mano caglisaanam faxximta. Ah a gide meqe baxaabaxsa, maca bicisaanam duudan, kaadu baqeltò kee abboddi xaylo mannik qokol geyan kaxxa luk tayyarse.
+Mango dementia xaagu numu malciin sanatih gide hinnaay siddeet tabana sanatih gide geytimtam yakkalle. Afrat sanatih gide hinnaay konton sanatih gide caafiyat geytimte numuh, ayro ayroh manoh baxxaaqise. Usuk taama geytimtak suga, buxá maali, qunxaaney xalay buxal hinnaay abbobba dacrisiyya. Taamitte ama naba numih mano oggoliyya. Tama gersi yayse, maca fakkoonuu kee faxe maraa kee nabah yan xalay anke support geyaanam yascasse.
 
-## Dagal kas kalanto macaay?
+## Qimboh umur dementia maca?
 
-Dagal kas kalanto 65 liggidik afalat qimbisinta kas kalanto kinni, kalah qariiri kas-mawqa ittaanam duddan. [Alzheimer's Association's blog](https://www.alzheimersblog.org/2023/11/17/younger-onset-dementia-caregivers-share-the-importance-of-support-groups/) 65 liggidik gubat tan numut yimblen waqdi qariiri kas-mawqa axcuk yesseccenta, kaadu a qariir marak qokol baxsale xiqtó luk yamaateemih taafite. Astooti idaltu manô luk inkiimih raaqak raqay, usun heyaan doorit, kaxxa gabbatu kee marat yaceen mano inkiimih mananna.
+Qimboh umur dementia 65 sanat duma qimbissa dementia, qunxaaneyti umur dementia akkinnan yaabam. [Alzheimer's Association blogi](https://www.alzheimersblog.org/2023/11/17/younger-onset-dementia-caregivers-share-the-importance-of-support-groups/) Alzheimer's 65 sanat gubak numuy abte waqdi qunxaaneyti umur kinnim yaabe, kee ama inki num dacrisiyya "baxsa celtitte" geeh tam yascasse. Astaamitte quka waqdi luk sinni takkay sugaanam duddah, laakin numih qambaala, mas'uuliyya kee ayyunti mano sinni maay.
 
-Toh dagaluk tatanbuleemik ugutak, mari addâ dacari geyaanam fanah derre wakti cabaanam duudan, buxâ mari yaaben num wayyaanam gacan. Gersi mari a gitah addat ken luk yaanim aaxigo kaxxa saami yacee.
+Maggo waytih sabbatah, mari caafiyat geyiyya raagta waqdi sugam duddah, kee buxá mara yab waana num maay sinni yakkalle. Gersi mari ama akeeral geytimtaanama axcuk raaqa kah tagaaqe.
 
-## Idaltu mano abnittet diggisa
+## Naba num taama edde hay
 
-Dagal kas kalanto le idaltu urri innah ken abaanam makican. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) num abam duddaah kican abnittet caagid caglisaanam qokolta. 50 liggidat yan numuh, toh ah akkelem duuda:
+Qimboh umur dementia luk naba mari mango waqdi xalay innah abtam faxa mara. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) taama numu abam duddah kee ruffam faxxa taama luk sissik abtam faylisiyya. Konton sanatih gide geytimte numuh, ama takkay suga:
 
-- **Eedegiteenih yan kobox tabsa,** muka abto, isporti, karti, kitaab kobox hinnay heertu, dagoo qokoluh hinnay xabik yan waktit.
-- **Kataysih luk ibaah hinnay baiskiilit gexa,** meqe gurral yaaxigen gitah amol.
-- **Buxah maaqo bicisa,** ku gabbataan num dudda gaba edde haak.
-- **Sinnih dooran taamat gacsaraaba hinnay qokola,** koboxxa cato hinnay madrasah koboxut qokol haanam innah.
-- **Kican aracak gexe meelisa,** kataysih luk kaadu sahilti madaarat.
-- **Mingooma, kican urrih luk wakti dabsa,** agabuut hinnay taamat sinniluk gaba haak.
+- **Yaaxige caashshaqa dagna,** caxxa taama, cayla, kaarta, kitaab gurubu hinnaay gabay gurubu innah, dagom cato hinnaay xukkusa waqdi luk.
+- **Kataysi luk gexa hinnaay bisikkileet hay,** usuk meqe yaaxige gita fanah.
+- **Buxah maaqo bicis,** numu abam dudda exxa taama ab.
+- **Usuk doorise taama edde fayya hinnaay cato ab,** kinnuk acwa soolo hinnaay barittoh taama edde cato.
+- **Usuk faxximta baaxo fanah safar bicis,** kataata kee sahlan gexsit luk.
+- **Say xalay, xalay xalay hinnaay nabah yan xalay luk waqdi tatur,** digir hinnaay taama inkih abiyya.
 
-Num doorit usun aboonay. "A carra maca abtam kicintaa?" axcuk essero ken doorit meelat kaxxa qadala le.
+Numu dooris. "Acaawa maca abtam faxxa?" essiyya, usuk gide dooriyya akak raaqa kee massakaxxale.
 
-## Ken liggiddik heertu kee suwara heya
+## Isi sanatih musiqa kee kaskasso xoqoys
 
-20, 30 kee 40 liggidat sugen heertu kee suwara ruffe kobox kee sahil yaaba baahaanaah duddan. Ni [heertu abnitte](/activities/music/) heertu bicisan gurra tayyarse, kaadu [dumi suwara kee kobox abnitte](/activities/reminiscence/) suwara kee tareek esserok kal tunkuddubbiyen gurra tascabbate. Idaltuh yan agabuutuk, [yaab kaarditte](/games/conversation-cards/) xabbacooba, taama, gexe, kataysis kee buxâ xalot fakan yaab leeh.
+Numih labaatama sanatih gide, soddomu sanatih gide kee afrat sanatih gide sanatih musiqa kee taswiir meqe ruffa kee sahlan yaaba geyam duddah. Ni [musiqa taamitte](/activities/music/) gersi yayse playlist anni akah bicissam yascasse, kee [kaskasso taamitte](/activities/reminiscence/) essero mali taswiir kee waado anni akah tabisseenim yascasse. Raaqak naba numih digirih, [yaaba kaarta](/games/conversation-cards/) fakku, taama, safar, kataysiisi kee buxá xaaguk faxe essero luk.
 
-Buxah suwarak bicsen suwar-namam kaadu meqe gurral taamita, suwara numuk kaxxa kican mara kee aracat gactaamih taagah. [Suwar-namam](/games/photo-pairs/) a suwara sinni daqabih braawzer addal kalta.
+Buxá taswiirek bicisse taswiir jangaraay edde fayya le, taswiir numuh faxximta maraa kee baaxitte kinnuh. [Photo pairs](/games/photo-pairs/) taswiir ama aalat browser addat dagga.
 
-## Taama, gaari fura kee ayró-ayró mano
+## Taama, gaari hayiyya kee ayro mano
 
-Dagal kas kalanto le mangi mari taamitan, gaari furan hinnay lakqo dacarsan. Ah tamaxxeenimih abnitte hinnay, num dudda gaba tascabbate. Hakimih luk gaari fura kee taamâ nagaynan yaaba, kaadu lakqo hinnay wakti meelat qokol faxaanaam caggoda. Ugtó qadala dacrisak num faxa gurral addat gaba haanam kinni.
+Mango qimboh umur dementia luk mari taamitak, gaari hayyak hinnaay maali lowsisak sugaanam duddah. Taah mango waqdi caadih taama maay, laakin numu maca abam dudda tanam xayyoysa. Gaari hayiyya kee taama salaamat xaaguh usuk daylih essera, kee usuk maali hinnaay waqdi bicisiyya edde cato faxxek yascasse. Elle geytiman massakaxxa dagna kee numu usuk faxxa gedda edde aniyya.
 
-Ayró-ayró madaara kee mano koboxxih taagah, [saalisi ayró-ayró madaara](/activities/daily-routine/) kee [buxâ taamoomi abnitteh innah](/activities/household-tasks/) wagit.
+Ayro caaditte kee caddok taama abiyya xaaguh gersi, [sahlan ayro caado](/activities/daily-routine/) kee [buxah taama taama innah](/activities/household-tasks/) ub.
 
-## Baqeltó kee abboddi xayloh qokol
+## Faxe maraa kee nabah yan xalay support
 
-Baqeltó kee abboddi xaylo xayi kalanto geyaanam duudan. Qokol abto taama kee buxah amol nammeyhaytô taamah cakkuma. Alzheimer's Association bloog afeedenta qokol mari qariir koboxxitte meqe qokol geyaanam yuble, qadaalat bicto kee marat garami axcuk. Kaadu Association bilqaaxah tan qokol koboxxitte gaba kaaqisaam tayyarse, dagal kas kalanto dacarsan marah tan koboxxitte luk, teetik sidiica intarnet amol Talaasa kee Arbaqa koboxxitan.
+Faxe maraa kee nabah yan xalay mango waqdi dubuk sinni yakkalle. Dacrisiyya taama kee buxá daga taama inkih nammay hayto taama innah takkay yassakaxxeenim duddah. Alzheimer's Association blogi qunxaaneyti umur gurubitte dacrise mari sharci bicisiyya innah ammunta caagiditte edde fayda geytimtaana yaabe, kee yamaateenim bicak raaqa kah tagaaqem edde yaabe. Association mellel dacrise marah support gurubitte geytimtam edde yaabe, qunxaaneyti umur dementia luk num dacrise marah gurubitte edde anuk, kee ken sidocox salaasa kee arbaqa geytimta.
 
-Koboxxittet essero hayyaanam faxan tekkek, Association 24/7 bilqâ bilbila 800.272.3900 fanah seeca. Ni [dacarsituh isi dacarsiyyah gide](/caregiving/caregiver-self-care/) dafo, gariida kee daqar astootit yaaba.
+Gurubitte xaaguh essera, Association 24/7 Helpline 800.272.3900 seeca. Ni [dacrise marah isi dacrisiyya gersi yayse](/caregiving/caregiver-self-care/) ufuy, ufuy waqdi kee daabiyya asta edde yascasse.
 
-## Daddos daqor kaxxa xiqto le
+## Weeloh exxa fokkaq yanim faxximta
 
-Num le kas-mawqah daddos daqor qokol madaarisa. Qimbisiyyat, mangi mari sinni abnitte dumi gurral dagoo baxaabaxsah abaanam duudan, ni [dagal daqorih abnitte](/activities/early-stage/) mangi tellemooti luk tan. Wadirat, abnitte sahil kee aagortih gacta, [wadir daqorih abnitte](/activities/late-stage/) tayyarsiyyah innah. Num baxaabaxsam gactam innah abnitte baxsa, usun yaabaanam duddan waqdi maca faxan essera.
+Numih dementia weelo fokkaq maca catanam xayyoysa. Qimbô waqdi, mango mari sinni caadih taama dagom milaagim luk abaanam dudda, kee ni [qimbô weeloh taamitte](/activities/early-stage/) gersi yayse ossotinah giclo le. Wadirrik, taamitte sahlan kee guddunuh yasmiteenim takke, [ellecaboh weeloh taamitte](/activities/late-stage/) edde yascasseem innah. Numu milaagimkeh taama milaagis, kee usuk yaabam dudda waqdi essera.

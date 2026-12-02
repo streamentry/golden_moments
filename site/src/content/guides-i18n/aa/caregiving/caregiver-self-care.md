@@ -1,36 +1,35 @@
 ---
-title: "Dacrisiynek Isi Daccarsiyyi: Sabri kee Daalil Astooti"
-seoTitle: "Kas-Way Dacrisiynek Isi Daccarsiyyi: Sabri kee Qokol"
-description: "Dacrisa marak daalil astooti, sabri kee qokol buttitte geytimtam, US bilash telefoonitte: Alzheimer's Association kee Eldercare Locator."
+title: "Cattoyta Catta: Booha, Cattá kee Daafa Astoota"
+seoTitle: "Dementia Cattoyta Catta: Booha kee Cattá"
+description: "Daafa astoota, booha kee cattá gurubit geya, kee US telefoon lac maleh: Alzheimer's Association 24/7 Helpline kee Eldercare Locator."
 section: caregiving
 order: 7
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kas-maysixxic le num dacrisaanam gibdi taama, kaadu isih daccarsaanam
-  taamâ gabat tanim kinni. Mangoh daalam, kas sissik, xiinam waytam kee
-  kataysiisik kacan aalam innaah tan astooti kas-leek wagita. Baxsa-le qokol
-  essera, sabri daccarsiyyi faydita, kaadu qokol buttal tangallin. US-ih
-  addat bilash qokol geytimaah, woo ganal Alzheimer's Association 24/7
-  Helpline 1-800-272-3900 kee Eldercare Locator 1-800-677-1116 tan.
+  Dementia-le numuh cattam gibdi, atu isih cattam taamaak tu-ley. Daafa,
+  xikmá, xiya-inaan kee kataysittek xagar asaaku wagteh astoota. Qaysoh
+  cattá esser, booha-catta ab, cattá gurub xagte. US-lah cattá lac maleh:
+  Alzheimer's Association 24/7 Helpline 1-800-272-3900 kee Eldercare
+  Locator 1-800-677-1116.
 keyPoints:
-  - "Daalil mangacel mangoh daalam, xayi jibba, xiinam xagortam, rookot kee isi fayyâ daccarsiyyi habaanamal yambillike."
-  - "Sabri daccarsiyyi nabsî sabri koo yeceeh, tu-saaqatak kalah mango alfiitâ fan, burtat hinnay daccarsiyyî caral geytimtam xiqtah."
-  - "Baxsa-le taamoomik qokol essera; mango mari qoklam faxa ikkal mannal qoklaanam ma-yaaxigin."
-  - "Alzheimer's Association 24/7 Helpline (1-800-272-3900) ummaan wakti bilash kee cilli le qokol tacee."
-  - "Eldercare Locator (1-800-677-1116) koo kee dariifâ qokol, tonnaah Area Agency on Aging lem gassoysa."
-  - "Gidbidi xagteh tengek, 988 fan bila hinnay xawfa ruba. Gibdi sissik wakti, 911 fan bila."
+  - "Burnout qayso-qaysoh daafa, xikmá, xiya-inaan, rooká kee isih caafimaad-cattá cabuh yayyaaqe."
+  - "Booha-catta waktih cattá koo xagta: ummuttu saacak ummuttu ayam fan, qarih addat hinnay caafimaad-qarih addat."
+  - "Qaysoh taamoomil cattá esser; mari tuddag cattá faxan, kinnih immay maal aboonuh aaxige waan."
+  - "Alzheimer's Association 24/7 Helpline (1-800-272-3900) waktik inkih cattá lac maleh, qellisiyyah xagta."
+  - "Eldercare Locator (1-800-677-1116) addunyah taamoomil koo xayyisa, Area Agency on Aging dabaalat."
+  - "Qataatak yiggaliwaa innaa, 988 seeca hinnay text taddirise. Qataatak baadik yan innaa, Agat qaxmeqe caagidi xayyos."
 faq:
-  - q: "Dacrisiynek daalil astooti tu-mankinna?"
-    a: "Meqe astootik gaba: gibdi daalil, kas makkootiyyi hinnay baaca, sissikih naqsoonaah hinnay sabri waytam, xiinâ cakkito, rookot hinnay qadaaba, kataysiisik kacan aalam, amo biyaak hinnay nabsî biyaak, kee isi maaqo, nabsî garbaqu hinnay daktarî daccarsiyyi habaanaama. Tamaah tan astooti elle tangeleek, isi daktarak wagit."
-  - q: "Yoh xayi sabri daccarsiyyi mannal geya?"
-    a: "Eldercare Locator (1-800-677-1116 hinnay eldercare.acl.gov) luk qimbis, isi dariifak Area Agency on Aging, ARCH National Respite Locator Service, hinnay Alzheimer's Association Helpline 1-800-272-3900 fan geytimtam. Tonnaah buxâ mara, kataysis kee fidin-abbaasâ mari sabri yaceenim xiqtah."
-  - q: "Medicare sabri daccarsiyyik galto tacee?"
-    a: "Hospice daccarsiyyi geyak yan numuh, Medicare koona ayró sittat kataatak hospitaal addat hinnay daccarsiyyî caral geytimta sabri daccarsiyyik mango galti duumussa, National Institute on Aging yeceeh yan maxcok yabak. Mango siiri-le fayyâ inshuraans sabri ma-duumussa; Medicaid kee derre-waktî daccarsiyyî inshuraans qoklam xiqtah."
-  - q: "Alzheimer's Association Helpline duma-bilash kee barik geytintah?"
-    a: "Yeey. Alzheimer's Association tiysixxigeemih, Helpline 1-800-272-3900 bilash, cilli-le kaadu saaqat 24 ummaan ayró, sanatal 365 ayró taamita marat gacisa, mango afittet qokol geytimaah. 711 bil relay qokoluh."
-  - q: "Daccarsiyyik sabri beetaanam isi-kibirinna?"
-    a: "Maleey. Sabri koo daccarsiyyi wagisiselem koo qokla, kaadu sabri atu dacrisitta numuh kataysis kee taamâ madaq tacee. Mango dacrisa mari sarrah qokol sissikuk esserinninooy axceeniik geytiman."
+  - q: "Cattoyta burnout astooti maal yihin?"
+    a: "Astooti tuddag: daafa, gibda, qambisa, sissikak xikmá hinnay sabri-inaan, xiya-inaan, rooká hinnay qalbi-kal, kataysittek xagar, amo qayso-qaysoh, kee isih nafaqo, isih nafsi-catta hinnay doktoor-cattá cabuh. Astooti qayso-qaysoh tektek, doktoor-ku yabta."
+  - q: "Yi-addal booha-catta maaluk geya?"
+    a: "Eldercare Locator (1-800-677-1116 hinnay eldercare.acl.gov) dabaal, addunyah Area Agency on Aging xagteh; hinnay ARCH National Respite Locator Service; hinnay Alzheimer's Association Helpline 1-800-272-3900. Buxaa, kataysittek kee mutuxxu booha-catta inkih abtam duddan."
+  - q: "Medicare booha-cattak lac bicaa?"
+    a: "Boohá catta (hospice) xagta numuh, National Institute on Aging akáh, Medicare hospital hinnay skilled nursing qarih addat konoy ayroorih gudduk booha-cattak lacak tuddag bica. Lac-le caafimaad insurance tuddag booha-catta mabica; Medicaid kee gaddi-catta insurance qaysoh catta takke."
+  - q: "Alzheimer's Association Helpline bar-ak bar lac maleh xiqqi teetih xagtaa?"
+    a: "Eey. Alzheimer's Association akáh, Helpline 1-800-272-3900 lac maleh, qellisiyyah, sanat 365 ayroh waktik inkih taamitah, affoofa tuddag afal cattá luk. Relay service-l 711 seeca."
+  - q: "Cattamak booha geytam nafsi-ley xiqqi taa?"
+    a: "May. Booha atu cattam gexxam koo xayyisa, booha-catta cattam tan numuh kalah maraa kee kalah taamá inkih xagta. Cattoyti tuddag wadirik duma cattá esserrem faxak sugen ittan."
 sources:
   - title: "Taking Care of Yourself: Tips for Caregivers"
     publisher: "National Institute on Aging"
@@ -67,91 +66,91 @@ related: [caregiving/how-to-play-together, caregiving/late-day-restlessness, car
 health: false
 ---
 
-Atu kas-maysixxic le num dacrisak tengek, ta kitoob bar-leelal, daalak, kaadu ma-taaminniyo taamooma luk akriyak tantaah tankittina. To kaxxa xaafey ma-hinna. Isi nabsih daccarsiyyi abaanam fayu hinnay gabat abte taamoomik galto ma-hinna. Is atu taamat wadirik sugtaamal koo qokoltaam kinni.
+Atu dementia-le numuh cattam tan innaa, ta bar-ak bar, daafuk, kee taamoomuy atu abe waytih tirtóh luk anuk ta kitaaba qabá. Táh inkinnah faxximta. Atu isih cattam, malkit-noonuh hinnay taamoomiy inkih abteeh guddaytih galtoh hinna. Tá atu cattam gexxam dudda koo haytam.
 
-Ta maxco daalil kas-le astooti, baxsal-le sabri mannal geytimta, qokol elle geytima araca, kaadu asak bilash US bilash telefoonitte teetit bilam xiqtan lem cusba.
+Ta káfal burnout dakkih astoota, numuk duudak booha geytam, cattá geytam, kee asaaku seecam duddan US-lah telefoon lac maleh xaagu.
 
-## Dacrisiynek daalil astooti tu-mankinna?
+## Cattoyta burnout astooti maal yihin?
 
-Daalil mangacel sessekuk culaah, toh sabbatah isi kas-le astooti taaxigem meqe qokol kinni. [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers) dacrisa marak daalil astooti tiysixxigeh, tunkuk gaba:
+Burnout qayso-qaysoh cula, tuh awkeh atu umman dakkih astoota taaxigem xiqqi. [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers) cattoyta gibdih astoota bayse, keenik tanim:
 
-- mangoh daalam, kas makkootiyyi hinnay baaca;
-- sissikih naqsoonaah hinnay sabri waytam;
-- kalaluuyiyyi hinnay marak baxsiimah aalam;
-- xiinâ cakkito, hinnay giclo xiina waytam;
-- rookot hinnay qadaaba, hinnay edde yalliciheenimih faxe waytam;
-- amo biyaak, nabsî biyaak hinnay gari nabsî gibdaabina;
-- nabsî garbaqu hinnay meqe maaqo isih abaanamih wakti waytam;
-- kalco dacayri hinnay isi nabsî daccarsiyyi habaanaam;
-- cunkuraaq hinnay dawaari, daktar yecee dawaari gital wayuuk catoonaam.
+- daafaanaah, gibdaanaah hinnay qambisaanaah yiggaliwaa;
+- sissikak xikmáh takke hinnay sabri koo malta;
+- kalah yan marak caggisimteh hinnay ken kee xagar malteh;
+- xiya koo maxagta hinnay xiyat koo malta;
+- rooká hinnay qalbi kak yiggaliwaa, hinnay duma kicnihtih sugteemih faxem koo malta;
+- amo, xagá hinnay kalah qabá qayso-qaysoh koo xagta;
+- isih nafsi-catta hinnay isih nafaqo abtam wakti koo malta;
+- mayyaabim hinnay kalah nafsi-cattá hawweena;
+- khamri hinnay dawá, doktoor-le dawá dabaalat, kaxxa gexxam.
 
-[Alzheimer's Association](https://www.alz.org/help-support/caregiving/caregiver-health/caregiver-stress) gari astooti edde ose, biyak dirkiitot aallam, numul naqabaanam ("usuk gibdi amo kinnah kinni"), sara-waktik baaca, kas essera waytam, kaadu fayyâ gibdaabina nabsil kaxxa xaafey aallam. Tamaah tan astooti elle tangeleek isi daktarak wagittoonaah amri tacee.
+[Alzheimer's Association](https://www.alz.org/help-support/caregiving/caregiver-health/caregiver-stress) kalah astoota osse: dementia inkinnah aaxige waytam, numul xikmá ("usuk hinnay sabri malah"), foocal qambisim, kaxxa fikrih daggo, kee qabá kak nafsi gibda. Atu qayso-qaysoh astooti tektek innaa, doktoor-ku yabta.
 
-NIA koo kassiiseemik gaba, daalil koo qulullusekkah ma-qaabitin. Astooti naharat yableenik, sissikuk taama edde ooba.
+NIA tudag: inkih gibdaanaah yiggaliwaa-innak inkinnah tawakkal. Astoota qayso-qaysoh taaxig, teetik abná.
 
-## Asak konoy daqiiqat addat macah abam xiqaa?
+## Asaaku, konoy daqiiqak addat maal abam duddaa?
 
-Daban-sabri kaxxa meqe gaba le. Tamak teeti daalil ma-yayse ikkal, gibdi carra elle tatiiseenim koo xiqsiissah.
+Ummuttu booha xiqqi. Taamoomi inkih burnout mafixan, kinnih immay qaxa carraayak koo guddisa.
 
-- **Bara fan eweeca.** Num meqeh caral sugelek, badaral gaca hinnay sanduuqâ fan gaca.
-- **Sessekuk fooko.** Gibdi esserô gacsa teceek naharat, daban-le fooko beeta. Kaadu atu dacrisitta num luk [Calm Breathing](/games/calm-breathing/) sabri tabsoonaam xiqtan.
-- **Lee aaqubaay tu akuma.** Isi maaqo hawaawaanam sissikiyik tanim kinni.
-- **Inki kataysah xawfa ruba.** Tu esseruh ma-hinna, esseroysa kinni.
-- **Isih meqe maxco ixxica.** NIA-k [guide to caring for yourself](https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself) qafar maxcok cusbaamal: "Xiqaamih dudda abak aniyo," "Kulliimik dudda maleey, kaadu toh meqe," tonnaah "Salaamatal sittat nani wakti fayda edde geyeyyo."
+- **Addá fan gex.** Num nagaynaah qaraaratak, qarih afat daffe hinnay posta-sanduuqul gex.
+- **Naf qayso-qaysoh ha.** Kaxxa sendoqol esser-innak duma ummuttu naf qayso-qaysoh ha. [Calm Breathing](/games/calm-breathing/) boohá cattam tan numul inkih abtam duddá.
+- **Leé yaqbeey nafaqo oobis.** Isih nafaqo hawweenam xiqqi.
+- **Inkitto kataysal text taddirise.** Waxal esser-innak, xiqqi xagar.
+- **Isil wacaysa yab yab.** NIA [guide to caring for yourself](https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself) akáh yab: "Anu duddak inkih abá," "Anu kamil hinna, tá inkinnah xiqqi," kee "Nabaddi nan xaganaah, tó waqdi kicná."
 
-## Sabri daccarsiyyi macay, mannal teeti geyaa?
+## Booha-catta (respite care) maali, kee maaluk geya?
 
-Sabri daccarsiyyi daban-waktî daccarsiyyi kinni atu dacrisitta numuh, atuk sabri geytuh. NIA-k [page on respite care](https://www.nia.nih.gov/health/caregiving/what-respite-care) edde baxxaqisannal, tu-saaqatak kalah mango alfiitâ fan sugam xiqtaah, dabqal, daktarî caral hinnay kaxxa-marih ayro daccarsiyyî caral geytimtam xiqtah.
+Booha-catta cattam tan numuh waktih cattáy, atu booham kee. NIA [booha-catta káfa](https://www.nia.nih.gov/health/caregiving/what-respite-care) taysem: ummuttu saacak ummuttu ayam fan, qarih addat, caafimaad-qarih addat hinnay kaxxa numuh ayroh qarih addat.
 
-[Alzheimer's Association](https://www.alz.org/help-support/caregiving/care-options/respite-care) meqe aynatitte baxxaqisa:
+[Alzheimer's Association](https://www.alz.org/help-support/caregiving/care-options/respite-care) qaysoh catta bayse:
 
-| Aynat | Toh macay |
+| Catta | Maali |
 | --- | --- |
-| Dabqâ addâ qokol | Kataysa, kaxxa-marak mara, fidin-abbaasâ num hinnay galti luk yan qokolti dabqa yamaate |
-| Kaxxa-marih ayro cara | Malseen taamooma kuulo kee fanni innaah tan buttâ addat; geyso kee maaqo mangacel yaceen |
-| Bar-suwo hinnay daban suwo | Derre-waktî daccarsiyyî buttat bar, tu ayroora hinnay tu alfiita num dacrisan |
+| Qarih cattá | Kataysa, buxa num, mutuxxu hinnay lac-le kataysa hinnay catta-qadó qaril yamaate |
+| Kaxxa numuh ayroh qari | Muusigaa kee fannih taamoomiy qanxisseh, nagayna gurubut; gaari kee nafaqo xiqqi xagta |
+| Bara-catta hinnay gaddih-catta | Gaddi-catta qarí inkitto bar, ummuttu ayroor hinnay ummuttu ayam numuh cattam |
 
-**Iyyi galto tacee?** NIA maxcok, buxâ mara, kataysis hinnay fidin-abbaasâ marak geytimta sabri galto maleek takkem xiqtah. Taamâ qokolti saaqat hinnay ayrók galto essera. Hospice daccarsiyyi geyak yan numuh, Medicare hospitaal addat hinnay daccarsiyyî caral koona ayró sittat kataatak geytimta sabri daccarsiyyik mango galti duumussa. Medicaid qoklam xiqtah. Mango siiri-le fayyâ inshuraans sabri ma-duumussa, ikkal derre-waktî daccarsiyyî inshuraans qoklam xiqtah.
+**Iyye lac bica?** NIA akáh, buxaa, kataysittek hinnay mutuxxuk booha-catta lac maleh takke. Taamoomiy qaysoh saacal hinnay ayrol lac bica. Boohá catta (hospice) xagta numuh, Medicare hospital hinnay skilled nursing qarih addat konoy ayroorih gudduk booha-cattak lacak tuddag bica. Medicaid catta takke. Lac-le caafimaad insurance tuddag booha-catta mabica, kinnih immay gaddi-catta insurance qaysoh catta takke.
 
-**Fayda-le kassiisi:** Alzheimer's Association sabri qokolteyna gibdi sissik mayyu waqdil tabsoonaah kassiiseh, toh sissik qokol faxxiimak tan waqdi tayseelih tanim geytuh.
+**Tudag:** Alzheimer's Association booha-catta taamoomiy qataatak hinnay xagteh abal xayyis, qataatak cattá siinih xagtek, keenih xayyis.
 
-## Yoh xayi qokol mannal geyam xiqaa?
+## Addunyah cattá maaluk geya?
 
-Tu bilash US qokoltiyya koo dariifâ qokol fan gassoysam xiqtah.
+US-lah qaysoh taamoomi lac maleh addunyah cattá siinih xayyisa.
 
-- **Alzheimer's Association 24/7 Helpline: 1-800-272-3900.** [Helpline](https://www.alz.org/help-support/resources/helpline) bilash kaadu cilli leeh, sanatal ummaan ayró saaqat 24 taamita marat gacisa, 200 tirtuk dagal afittet qokol taceeh af-gacsiyne luk yan marat geytima. Relay qokoluh 711 bila. Taama-kacanih madaq, dacrisiynek daalil, sabri garooca, dariifâ porograam kee gariimik walalsitoonum xiqtan, tonnaah daccarsiyyî kassiiseynak derre-waktî walal esseraanam xiqtan. Taamâ mari daktarî amri ma-yacee.
-- **Eldercare Locator: 1-800-677-1116.** [Eldercare Locator](https://eldercare.acl.gov/), Administration for Community Living ummattâ qokol kinniimih, kaxxa-mari kee buxah qokol fan koo gassoysa. Bilam, xawfa rubam, interneetit walalsitam hinnay imaayil rubam xiqtan, hinnay aracal gurumsaanam xiqtan. Toh ku dariifak Area Agency on Aging fan koo gassoysam xiqtah.
-- **ARCH National Respite Locator Service.** [ARCH respite locator](https://archrespite.org/caregiver-resources/respitelocator/) istetit sabri qokolteyna gurumsittan koo qokla, kaadu ku istet lem tekkek State Respite Coalition hinnay Lifespan Respite porograam fan naharat bilaanam kassiiseh. ARCH qokolteyna ma-wagittaay, toh sabbatah ken taamâ caddó kee wadir kitoob isih wagita.
+- **Alzheimer's Association 24/7 Helpline: 1-800-272-3900.** [Helpline](https://www.alz.org/help-support/resources/helpline) lac maleh, qellisiyyah, sanat ayro inkih waktik inkih taamitah, 200-ak tuddag afal cattá luk, af-le taamoomi hinnay af-urru. Relay service-l 711 seeca. Nummah yan waytitte, cattoyta gibda, booha-catta, addunyah taamoomi kee kalah xaagu yabtam duddá, kee care consultant-l wadirik yabtam essertam duddá. Taamoomi dawáh macatan.
+- **Eldercare Locator: 1-800-677-1116.** [Eldercare Locator](https://eldercare.acl.gov/), Administration for Community Living-le qaysoh taamá, kaxxa numaa kee ken buxaah taamoomil koo xayyisa. Seecam, text taddirisem, online chat hinnay email abtam duddá, hinnay addah geytam duddá. Addunyah Area Agency on Aging koo xayyisa.
+- **ARCH National Respite Locator Service.** [ARCH respite locator](https://archrespite.org/caregiver-resources/respitelocator/) state-l booha-catta taamoomil koo geyisa, kee state-l State Respite Coalition hinnay Lifespan Respite program duma xagtem xayyisa, state-lek innaa. ARCH taysem: taamoomi mayaaxiga, tuh awkeh ken taamá kee ken xagar isih wagte.
 
-## Qokol butta mannal geyaa?
+## Cattá gurub maaluk geya?
 
-Helpline essera hinnay interneetit koo xayi buttitte gura. Alzheimer's Association dacrisa mara kee kas-maysixxic le marah [runs support groups](https://www.alz.org/help-support/community/support-groups) taamissa, fooca-foocak kee interneetit, aaxige massoysa-marih gabat. Mango aracoocit baxsa-le buttitte tacee, ceelalloh kaxxa-marih dacrisa maray hinnay qunxaanel Alzheimer le maray naharsi caddol yaniinih. Tonnaah ALZConnected, dacrisa mari kassiisik edde sittat tacee bilash interneet buttah gaba tacee.
+Helpline esser hinnay online addunyah gurub gey. Alzheimer's Association [cattá gurub abta](https://www.alz.org/help-support/community/support-groups) cattoytiikee dementia-le marah, foocat kee online, af-le taamoomi kak gexxa. Addunyah tuddag qaysoh gurub inkih abta, lawqa: kaxxa num cattoyti hinnay younger-onset hinnay early-stage Alzheimer's-le marah. ALZConnected, online gurub lac maleh, cattoyti ken tudag kak xaagisan, inkih abta.
 
-Qokol buttitte may-caddok kalah kas-biyaak edde yayyaaqen arac takkem xiqtah, taama edde oobte marak fayda-le kassiisi geytimaah, kaadu kalaluuyiyyi kas edde dagooysa. Naharsi butta ku fantaaxik tayse wek, garik cula.
+Cattá gurub num yabam duddá, xikmá maleh, taamoomik tudag geytam, kee isih inkinnah caggisimtam. Gurubiy lawqa koo mafaxxek, kalah wagte.
 
-## Buxâ mara kee kataysiisik qokol mannal esseraa?
+## Buxaa kee kataysittek cattá maaluk faxxisa?
 
-Baxxaqsa leeh essera. Mango mari qoklam faxa ikkal macah yaceenim ma-yaaxigin. NIA kassiiseemik gaba:
+Qaysoh yab. Mari tuddag cattá faxan, kinnih immay maal aboonuh aaxige waan. NIA akáh:
 
-- **Kitoob loow** gari mari abam xiqe taamoomik, kaadu mari baxat dooreenih haba.
-- **Qunxumuk qimbisa** esseraanam gibdik tekkek.
-- **Taama nukul massoysa.** Qalî baxay maaqo kaxxa kacanih abay Kamî carra diraac baaha. Wariq aaxige culeyna wariqâ taamat qokla.
-- **Xawfa hinnay imaayil ruba** fooca-foocak esseraanam gibdik tekkek.
-- **Gacsa barita** num tu yacee wakti: "Essertek gassoh. Tah abtam xiqtaam kinni."
-- **Tu gacsiyya qambaala** kaadu toh isi nabsih gibdaabina ma-haysitina.
+- **Kalah yan mari abam duddan taamoomih tirtó hays**, mará inkih ken nammayak bica.
+- **Xiqqiik salis** esseram koo gibdtek.
+- **Taamá numul xayyis.** Qaysoh qari abtam faxa kataysa Khamiis nafaqo bahta. Foomil catta abta kataysa warqat catta.
+- **Text hinnay email** foocat esseram koo gibdtek.
+- **Reply baritto** num cattá koo xagtek: "Cattá koo xagteemih faatite. Tá atu abtam duddá."
+- **Ummuttu ma-yaaxigeeniih** ken nafsi-le inkinnah abal.
 
-Gari kasitte: numuy alfiitat inki carra nukul gaca essera, daban dacarsiinah koo beeta, hinnay yaburuk sittat digir digraanam. Ni [guide to playing together](/caregiving/how-to-play-together/) yabur mara luk kassiisaanam sissikik tanim kinni.
+Kalah fikri: inkitto kataysal ayamak inkitto carraay numul daffeytam esser, hinnay gaddih addá kaxxa gexis, hinnay xagteeh inkih taamá ab. Ni [guide to playing together](/caregiving/how-to-play-together/) xagte maral xiqqi xagar.
 
-## Yoh tu edde tekkek macah abaa?
+## Yiin taamá yekke innaa?
 
-Asaku sissik qokoltiyyâ mala bicisa. NIA buxâ mara hinnay xayi kataysis luk iyyi culelem massoysaanaah kassiiseh, tonnaah bilash telefooni loowo, dawaari, taamita madaq kassiisi, kee kacan taamooma loowtâ kitoob addat aallaanam kassiiseh. Alzheimer's Association kaadu numuk daktarî telefooni kee cusub dawaarî loow geytimtam sissikiyik abaanam kassiiseh.
+Asaaku xiqqi qataatak karó ha. NIA akáh, buxaa hinnay xayyowtittek kalah yan mari maal abá lem essera, kee qataatak telefoon nambar, dawá, astoota kak taamita, kee kicnih taamoomi daftaral hays. Alzheimer's Association numuh doktoor-le telefoon nambar kee dawá tirtó asaaku geytam xiqqi.
 
-## Daktar hinnay sissik qokol ma-wakti geyam faxxiimaa?
+## Maal waqdi doktoor-le hinnay qataatak cattá geya?
 
-Daalil astooti ummaan ayró tangeleek, rookot tekkek hinnay nabsî dudda waytek isi daktarak wagit. Atu dacrisa num kinnim isi daktarak ixxica. NIA kassiiseemik, malo-mari kee hawaa taama-mari gibdi kas-biyaak kee malâ gital qoklam xiqtaah, Medicare, Medicaid kee gari siiri-le fayyâ inshuraans kas-fayyâ galti duumussam xiqtah.
+Doktoor-ku yabta gibdih astooti qayso-qaysoh tektek, hinnay qalbi kak yiggaliwaa, hinnay cattam koo gibdtek. Doktoor-ku cattoyta ta innaa uysub. NIA akáh, counselor kee social worker gibdih nafsii kee karóh catta, kee Medicare, Medicaid kee qaysoh insurance nafsi-caafimaad lacak tuddag bica.
 
-Gidbidi xagteh tengek hinnay isi nabsi kaxxa biyaak abam kasit tekkek, 988 fan bila hinnay xawfa ruba toh [988 Suicide & Crisis Lifeline](https://988lifeline.org/) fan, bilash kaadu saaqat 24/7 geytimaah. Num sissik meqet annekkah gibdi waqdit yanek, 911 fan bila.
+Atu qataatak yiggaliwaa hinnay isil umaanem faxtek, 988 seeca hinnay text taddirise [988 Suicide & Crisis Lifeline](https://988lifeline.org/), lac maleh, 24/7. Num qataatak baadik yan innaa, Agat qaxmeqe caagidi xayyos.
 
-## Sittat aban taamooma yoh sabri yaceenim xiqtaah?
+## Cattá taamoomiy nanot abna booha koo heela?
 
-Tu-wakti. Sittat fantaaxitan sabri taama kuuy kee atu dacrisitta numuk ayrók sabri gabat takkem xiqtah: duma-kuulo aabbatam, suwarit wagitaanam, hinnay [Conversation Cards](/games/conversation-cards/) innaah tan digir duumuma gacsa faxe waytam. Num mara luk suwam fantaaxitek, kaxxa-marih caral hinnay ayro porograamal [Picture Bingo](/games/picture-bingo/) buttal abaanam inki saaqat sabri koo taceem xiqtah. Kasitteh [activities for care home groups](/activities/care-home-groups/) wagita.
+Qaysoh. Atuinaa kee cattam tan num inkih kicinto cattá, ayroh caddó-ley: duma mucuwa yaabbe, taswiir wagte, hinnay [Conversation Cards](/games/conversation-cards/) innaa taamáy qaysoh tirto malah. Num mará kicna innaa, [Picture Bingo](/games/picture-bingo/) gurub kaxxa numuh ayroh qarih addat hinnay kaxxa numuh ayroh taamá addat, inkitto saacat booha siinih xagta. [activities for care home groups](/activities/care-home-groups/) wagte.
