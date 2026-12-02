@@ -60,6 +60,7 @@ Rules:
 - Keep EXACTLY: {placeholders} such as {name}, HTML tags and every href/URL, markdown link targets, the brand "Golden Moments", and the store name "Dementia Games: Golden Moments".
 - Preserve all numeric values from the visible English source. Clock notation may be localized between 12-hour and 24-hour formats, including `:00` for an exact hour, but do not change the time or add nonzero minutes. Keep morning and evening correct: for example, `1:00 p.m.` becomes `13:00`, not `1:00`.
 - Never add digits for a count, age, date, list number, example, or emergency contact.
+- Do not turn worded frequency phrases such as "around the clock" or "every day of the year" into digits; express them naturally in words and do not repeat implied quantities.
 - If English writes a number as a word (for example, "four"), translate it as a word in the target language. Keep the quantity; never turn it into the digit 4 or any other numeral.
 - Do not make a date more specific than English. If English gives only a month and year, do not add a day.
 - Use the language's own punctuation and quotation marks. No emoji, no exclamation-mark praise, no ALL CAPS.
@@ -537,7 +538,7 @@ def translate_guide(lang: dict, rel: str) -> str:
             extras = added_number_values(source_copy, translated_copy)
             if extras:
                 problems += f"; added digit sequence(s): {', '.join(extras)}"
-            problems += '; translate only dates and quantities stated in English; if English writes a number as a word, keep it as a word in your language; do not add a day to a month-and-year date; do not add emergency numbers'
+            problems += '; translate only dates and quantities stated in English; if English writes a number as a word, keep it as a word in your language; do not add a day to a month-and-year date; do not add emergency numbers; do not turn worded frequency phrases like "around the clock" into digits or repeat implied counts'
         tmp.unlink(missing_ok=True)
         last = problems
     raise RuntimeError(f'{code}/{rel}: {last}')

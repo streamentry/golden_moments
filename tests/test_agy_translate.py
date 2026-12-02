@@ -220,6 +220,7 @@ spec.loader.exec_module(module)
         self.assertIn('`1:00 p.m.` becomes `13:00`, not `1:00`', agy_translate.RULES)
         self.assertIn('If English writes a number as a word', agy_translate.RULES)
         self.assertIn('Keep the quantity; never turn it into the digit 4', agy_translate.RULES)
+        self.assertIn('Do not turn worded frequency phrases such as "around the clock"', agy_translate.RULES)
 
     def test_quota_retry_discards_partial_opencode_translation(self) -> None:
         process = FakeProcess(
