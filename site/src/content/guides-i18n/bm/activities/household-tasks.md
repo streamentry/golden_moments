@@ -116,7 +116,7 @@ Maranya bɛ fitinin, kɔrɔ kɛ dumuni la. Nationaal Institute on Aw Ka ɲɛ [so
 - Kaŋa, sɛgɛn ani kɔnɛ dumuniw kɛ, aw ka u bɔ kɔnɔ sɔrɔ.
 - Sɔrɔ-ɲɛ ani kuru kɔrɔ dɔ ka kɛ fɔɲɔ sanɛba.
 - "Ban" walima "Fɔɲɔ kosɛbɛ" bɛ kɛ ka dɔgɔ ni fulu, kɛ ka dɔgɔ ka dɔgɔ ka kɛ fɔɲɔ ye.
-- Ji fɔɲɔ ka kɛ 49°C (120°F) ka dɔgɔ, o bɛ se ka ka fɔɲɔ tɔɔrɔ ka dɔgɔ.
+- Ji fɔɲɔ ka kɛ 120°F ka dɔgɔ, o bɛ se ka ka fɔɲɔ tɔɔrɔ ka dɔgɔ.
 - Fɛn dɔw min bɛ kɛ bolo ye, u ka bɔ, u bɛ se ka kɛ dumuni.
 
 Nin dɔw bɛ dɛmɛ:

@@ -121,7 +121,7 @@ NIA ᒥᓇ ᐃᑌᐤ ᐊᐦᑯᓯᐏᐣ, ᐁ ᒪᐢᑭᐦᐋᑲᒪᑲᐠ ᒥᑌ�
 
 Alzheimer's Association ᐃᑌᐤ ᐁ ᐃᑌᐟ “ᐅᑖ ᑭ ᓇᐦᑲᑌᔨᐦᑕᒥᑎᓈᐣ” ᒥᓇ “ᓂ ᑭᐢᑭᒪᑎᓱᐣ ᐁ ᑭᓯᐚᐦᐃᓯᔭᐣ,” ᒥᓇ ᐚᐢᑲᐦᐃᑫᐤ, ᓇᐦᑲᑌᔨᐦᑕᒧᐤ, ᒥᓇ ᐁᑲ ᒥᐢᑕᐦᐃ ᑭᐢᑫᐃᐧᓇᑲᐠ ᐃᐦᑖᐤ. ᐁᑲ ᑭᐸᐦᐃᐦᐃᐤ, ᐁᑲ ᒥᐢᑕᐦᐃ ᓇᑲᐨ ᐃᐦᑖᐤ, ᐁᑲ ᒥᑎᓀᒧᐤ ᐁᑲ ᐁ ᐘᓂᒋᐦᐃᐟ, ᐊᔭ ᐁᑲ ᓈᐦᑕᐏᐟ.
 
-ᑭᐢᐱᐣ ᐁ ᑭᓯᐚᐦᐃᓯᐟ ᒥᐢᑕᐦᐃ ᐃᐢᐸᐏᐣ, NIA ᐃᑌᐤ ᐗᐦᔭᐤ ᓇᑲᐨ ᐃᑖᐤ ᐁᑲ ᒫᑲ ᐁ ᐴᓂᐠ. ᑭᐢᐱᐣ ᑫᑕᐢᑎᐣ ᐃᐢᐸᔨᐠ, 911 ᐃᑕᐦᑲᒧᐤ ᒥᓇ ᐏᐦᑕᒪᑫᐤ ᐊᐘ ᐊᐧᐃᔭᐢ ᑭᐢᑭᓄᐦᐊᒪᑫᐏᐣ ᐁ ᐊᔭᐟ.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 ᓂᐢᑕᒻ ᐏᐦᑕᒪᑫᐏᓇ [ᐊᔭᒥᐦᒋᐦᐃᐏᐣ](/caregiving/communication-tips/) ᒥᓇ [ᑖᓂᓯ ᐁᑲ ᒫᑲ “ᓇᒨᐘ” ᐁ ᐃᑌᐟ](/caregiving/when-they-say-no/) ᐊᔭᐧᐢᒋ ᓇᐦᑲᑌᔨᐦᑕᒧᐏᐣ ᐱᑭᐢᑿᐏᓇ.
 

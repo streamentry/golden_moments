@@ -1,18 +1,18 @@
 ---
-title: "Koro 20-a Kəla Mana Bəlinro Am Dementia-a Kəlanzənaro"
+title: "Twenty Questions and Conversation Games for People with Dementia"
 seoTitle: "Koro 20-a Kəla Mana Bəlinro Dementia Lan"
-description: "Koro 20-a kəla mana bəlin gade am dementia-a kəlanzənaro, kamdə jawabtə nozanadəro, skor bawo, lokaci bawo, jarabtə bawo."
+description: "Twenty questions and other conversation games for people with dementia, rewritten so the person is the expert, with no score, no timer and no quizzing."
 section: activities
 order: 29
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  Koro 20-a shima kəla mana fəle kəlanzəna-a kuttu ro sadin, kamdə jawabtə
-  nozanadəma shi kənzamburo waljin. Shi awo laa taktə, nyi koro aa-awo
-  koruyin, nduso jarabtənzənyi. Kəla mana gade, misallo «Adə ra, ti ra»-a
-  «Awi kərtənyin?»-a, faltə adəga manajin: raayi-a labar-a cəsayin, bayanna
-  bawo. Kəla adəga kəsa tədin, kamdəga koltəro izin yin, kuru koro adəga
-  ngəwuro kərtənəmmi.
+  Twenty questions can be a gentle, sociable game when the person is the one
+  who knows the answer. They think of something, you ask yes-or-no questions,
+  and nobody is tested. Other conversation games, like "This or that" and
+  "What would you pick?", work the same way: they invite opinions and stories
+  rather than facts. Keep the rounds short, let the person pass, and never
+  count the guesses.
 keyPoints:
   - "Kamdəro awo laa taktəro kolnə, shi kənzamburo jawabtə nozənadəma ro waljo. Nyi koro koruyin, shi aa-awo lan jawabcin."
   - "Koltə, bana, aw yea alama lan fəyartəro izin yin. Skor yikkənəmmi, koro ndawu lan kənasartəga ngəwuro kərtənəmmi."
@@ -20,10 +20,10 @@ keyPoints:
   - "Koro raayibe, misallo «Awi raamma kərtənyin?» aw «Awi lan nəmngəla nzəkkənama?», jawabti diwi bawo."
   - "Kamdə sha kəla adən ngaburo dazənadəga kərtə. Kəla indi aw yaskə ngəla."
 faq:
-  - q: "Koro 20-a am dementia-a kəlanzənaro ngəla wa?"
-    a: "Ngəla waljin, kamdə jawabtə taktənadəma shi kənzamburo walzəna-a nduso jarabtənzənyi də. Amma cidaza ro faidatəya, kamdə awo laa taktəro mbujin də, jarabta gai tədin. Doka adəga fəle-a kuttu-a rotə."
-  - q: "Kamdə awi taktə koro 20 lan?"
-    a: "Awo-a kəratə-a, kamdə nozənadə ngəla: taduwa, dabba, kare cidabe, fure jili laa, kuru aw na shi ngəla nozənadə. Awo takcin bawo, su ambe, aw awo kərwu cədinma kartənəmmi."
+  - q: "Is twenty questions good for people with dementia?"
+    a: "It can be, when the person is the one who thinks of the answer and no one is tested. Used as a quiz, with the caregiver guessing a fact the person must remember, it can feel like a test. Keep the rules open and warm."
+  - q: "What can the person think of in twenty questions?"
+    a: "Simple, familiar things work best: a fruit, an animal, a tool, a type of flower, a piece of furniture, or a place they know well. Avoid abstract ideas, names of people and anything that could cause sadness."
   - q: "Kamdə aa-awo lan jawabcin tədinba də, awi tədin?"
     a: "Alama musko faidatə, misallo musko yaye aw cidiyarambe, aw kəla suro fəlle. Nyi kəmanke awo laa mananum kuru shi musko kəla-a, yimirram-a aw kəla fal lan jawabcinro kolnəmin."
   - q: "Kəla mana bəlin gade am ngəli dementia-a kəlanzənaro mbeji wa?"
@@ -46,7 +46,7 @@ related: [activities/trivia, activities/reminiscence-questions, activities/finis
 health: false
 ---
 
-Yalla ngəwu kəla laa rokura cidiya manazəna gai, jarabta gai bawo. Koro 20-a kəla təmain gade-a ngəla tədin, dalilnzədə doka adəga kəratə kuru mana suro leyin. Awo ngəlamadə, cidatəbe faltəga faltə: kamdə jawabtəga takcin, nyi koro koruyin. Warak adəye futu kəla adəga kəla fəle lan cidabe-a kəla mana bəlintəbe am dementia-a kəlanzənaro kalkalnzəna-a bayanzəgin.
+Many families want a game to play together that feels like conversation, not a test. Twenty questions and similar guessing games can work well, because the rules are simple and the talk can go anywhere. The trick is to reverse the usual roles: the person thinks of the answer, and you ask. This page explains how to run these games gently, and which conversation games suit people with dementia.
 
 ## Ndayin dokabe ngəwunadəga faltəyin?
 
@@ -54,7 +54,7 @@ Jarabta ngəwunadə lan, kam fal korin kuru kam fallan nozəro wajipcin. Adəye 
 
 [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) ye am kərənjəmbero shawari cəna mana kəsa-a kəratə-a faidatəro, sa fal lan koro fal kororo, kuru kəla fəle-a kanadi-a lan. Alama adəga kəla təmain lan ngəla kalkal.
 
-## Futu koro 20-a kəla fəle lan cidabe
+## How to play twenty questions, gently
 
 1. **Awo laa kartə** kamdə ro kərdə-a kənzambun: fado, kullo, dabba aw kəngu cidiyan.
 2. **Shi awo laa taktəro kolnə** kuru kəsəlan mane, aw kəla suro fəlle shi fanəmmiro.

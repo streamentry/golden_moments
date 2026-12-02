@@ -116,12 +116,12 @@ health: false
 
 安全第一，尤其是在厨房里。美国国家老龄化研究所给阿尔茨海默病照护者的[居家安全提示](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips)包括：
 
-- 把清洁用品锁起来或拿走，包括洗衣凝珠，它们看起来可能像糖果。
-- 把刀、剪刀和电动工具存放在上锁的地方。
-- 给炉灶装上安全旋钮和自动断火开关。
-- 在烤箱、烤面包机和熨斗附近放“停”或“很烫”的标志，放的位置要保证它们不会着火。
-- 把热水器的温度设为 120°F（约 49°C），以降低烫伤的风险。
-- 拿走假水果和食物形状的冰箱贴，它们可能看起来能吃。
+- Lock up or remove cleaning products, including laundry detergent pods, which can look like candy.
+- Store knives, scissors and power tools in a locked area.
+- Add safety knobs and an automatic shut-off switch to the stove.
+- Put "Stop" or "Very hot" signs near the oven, toaster and iron, placed so they cannot catch fire.
+- Set the water heater to 120°F to lower the risk of scalding.
+- Remove artificial fruit and food-shaped magnets, which may look edible.
 
 再加上几个实用的习惯：
 

@@ -124,7 +124,7 @@ health: false
 
 Alzheimer's Association ནས་སྤྱོད་ལམ་གྱི་རྟགས་ཡོད་པའི་མི་ཚང་མ་ལ་ཚར་གཅིག་གི་ནད་དཔྱད་ལ་སྟོན། ཁྱད་པར་དུ་མྱུར་དུ་ཤར་བ་ལ། Family Caregiver Alliance ཡང་སྨན་པ་ལ་ཐོག་མར་བརྟག་པ་ཞུ་བ་ཡིན། སྤྱོད་ལམ་གྱི་རྐྱེན་ནད་ལས་ཀྱང་སྐྱེས་ཆོག་པས་ཡིན། སྨན་པ་དང་སྨན་ཁང་པ་ལ་མ་བཤད་པར་སྨན་གང་ཞིག་ཀྱང་མ་འགོ་བཙུགས་ཤིག་མ་བཏང་ཤིག་ཡང་ན་མ་བསྒྱུར་ཤིག།
 
-གནོད་ཉེན་ཡོད་ན་ཡང་ན་ཚེ་ཡོད་པའི་སྐབས་ལ་ནད་ཀྱི་ཉེ་བའི་རྟགས་ཡོད་ན་ཉེ་ཁོངས་ཀྱི་སྐྱབས་ཀྱི་ཨང་བོས་ཅིག། NIA ནས་སྐྱབས་ཀྱི་ལས་བྱེད་པ་ལ་མི་དེ་ལ་བརྗེད་ནོར་ནད་ཡོད་ཅེས་སྨྲ་དགོས་ཞེས་འདེམས།
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## ང་ཚོ་ལས་ཀ་ཅི་ཡང་མ་བྱས་ན་ཆོག་ངམ།
 

@@ -12,7 +12,7 @@ summary: >-
   ལུས་རྩོལ་མི་བྱེད་པ། ཀྲུ་ཤུལ། ཤས་ཀྱི་ཆུ་ཚད་མཐོ་བ། ཁྲག་ཤས་མཐོ་བ། ལུས་ཀྱི་ཆ་ཚད་མང་བ།
   རྒྱ་ཚད་མ་བསྐྱེད་པའི་མི་ཆེན་པོ། སྤྱི་ཚོགས་ནང་མི་མཉམ་བཞུགས་པ། རླུང་གི་ཉེས་གནས་དང་། མིག་ཚའི་ཉེས་པ་ལ་ཁ་ཕར་མ་བྱས་པ། དེ་དག་གིས་ཐུན་མཚམས་སུ་ལོ་འབུམ་ཕྲག་ཉིས་ཀྱི་ནང་ཚན་པ་ཚུན་བརྗེད་ནོར་ནད་ཀྱི་ཚེ་རབས་ནང་མཐུན་པར་བཞག་ཡོད། ཡིན་ནའང་སྒྲིག་ཚུལ་ཅིག་ཀྱང་ཁྱོན་པ་ཡོད་མེད་ཀྱི་གྲུབ་གནས་མེད།
 keyPoints:
-  - "ཉེན་ཁའི་རྒྱུ་རྐྱེན་ 14 ནི་སྐྱེ་བའི་ཚེ་སྐབས་ཡོངས་ལ་ཁྱབ་ཡོད། སྐྱེ་བའི་ཐོག་མ་ཡོད་ཚད་ 1 ནི་ལོ་ལྔ་ཡིན་ན་ལོ་སྔ་མ་ནས་འདིར་ལ། ལོ་ཁ་ཤས་ཡོད་པའི་དུས་ཚོད་ནང་ 10 དང་ཚེ་དགུང་མང་པོའི་ནང་ 3 ཡོད།"
+  - "The 14 factors span a whole life: one in early life, ten in midlife and three in later life."
   - "ཐོས་ཚོར་ཉམས་པ་དང་ལོ་ཁ་ཤས་ཡོད་པའི་ LDL ཁྲག་ཚིལ་མདོག་མཐོ་བ་ཚོ་ནི་ས་གླིང་འདིའི་བརྗེད་ནོར་ནད་ཀྱི་ཁ་ཤས་ 7% ཙམ་ལ་འབྲེལ་བ་ཡོད། གཞན་ཕྱོགས་ཀྱི་ཉེན་ཁ་གཅིག་ཡིན་ན་ཁ་ཆེ་བ་ཡིན།"
   - "དེ་ཚོ་ནི་མི་མང་པོའི་འདེམས་སྒྲུབ་ཡིན་པ་དང་། རྒྱུ་ཁོལ་གྱི་འབྲེལ་བ་ཡོད་པར་བསམ་པའི་ཐ་སྙད་ཅན་ཡིན། འབྲེལ་བ་ཁ་ཤས་ནི་རྒྱུ་མཚན་ཡིན་པ་ཚང་མ་མ་ཡིན།"
   - "དུས་ཚོད་དང་རིགས་རྒྱུད་ལྟ་བུ་ཁྱེད་རང་གིས་བསྒྱུར་མི་ཐུབ་པའི་ཉེན་ཁ་ཆེན་པོ་ཡང་ཡོད། ཉེན་ཁ་ 14 བསྐྱུར་བ་གིས་མི་གང་ཡང་བརྗེད་ནོར་ནད་ལས་སྲུང་ཞེས་ངེས་པ་མེད།"
@@ -55,22 +55,22 @@ health: true
 
 [2024 ལོའི་ལཱན་སེཊ་ཚོགས་འདུ](https://doi.org/10.1016/S0140-6736(24)01296-0)། འདིར་བརྗེད་ནོར་ནད་ཀྱི་མཁས་པ་ 27 ཀྱིས་བྲིས་པ་ཡིན་ཞིང་། ཉེན་ཁའི་རྒྱུ་རྐྱེན་འགྱུར་ཐུབ་པ་ 14 ཚང་མ་ཁྱབ་ཚུལ་གྱིས་ས་གླིང་འདིའི་བརྗེད་ནོར་ནད་ཀྱི་ཁ་ཤས་ 45% ཙམ་ལ་འབྲེལ་བ་ཡོད་པར་བསྒྲུབས་ཡོད། འོག་ཏུ་ཡོད་པའི་རྒྱུ་རྐྱེན་རེ་རེའི་ཚད་ནི་ས་གླིང་འདིའི་ཚེ་རབས་ཀྱི་ནང་ནས་དེ་དང་འབྲེལ་བའི་ཁ་ཤས་ཀྱི་ལྟ་སྟངས་ཡིན་པ་དང་། ཁ་ཤས་ཀྱི་ཐོ་ཡ་དུ་ཡོད་པས་སྡེ་ཚོགས་ནས་ 45% ཀྱི་ནང་ཚུད་ཡོད་པ་ཡིན། ཚང་མ་མཉམ་གྱི་ཁ་ཤས་ཀྱི་འགྲེལ་བ་མ་བྱེད་པའི་ཐོག་ཏུ་མི་ཚོ་ལ་ཉེན་ཁ་ཧ་ཅང་ལུག་མང་བ་ཡོད་པས། ཚད་གཞི་ཚང་མ་ཤར་པ་ནི་མ་ཡིན།
 
-| ཉེན་ཁའི་རྒྱུ་རྐྱེན | སྐྱེ་བའི་རིམ་པ | ཁ་ཤས་ཀྱི་ཚད | ཞིབ་འཇུག་གིས་སྦྲེལ་བ | ཁྱེད་ཀྱིས་བྱེད་ཐུབ་པ |
+| Risk factor | Life stage | Share of cases | What research links | What you can do |
 | --- | --- | --- | --- | --- |
-| ཤེས་ཡོན་ཉུང་བ | སྐྱེ་བའི་ཐོག་མ | 5% | སློབ་ཡོན་ཉུང་བ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། ལོ་ཚད་འགོ་ཚེ་ཤེས་ཡོན་ཉུང་བའི་མི་ཡང་། ལོ་ཁ་ཤས་ཡོད་པའི་དུས་ཚོད་ནང་སེམས་ཀྱི་ལས་ཀ་ལེགས་པོ་བྱས་ན་ཉེན་ཁ་ཉུང་བར་སྣང་། | ལོ་ཚད་ཅི་ཡང་རུང་། དེབ་ཀློག་པ། སྡུག་རྩེད། སློབ་གྲྭ་ལ་ཞུགས་པ་དང་མི་གཞན་དང་རྩེད་མོ་བྱེད་པ་ལྟ་བུ་བྱས་ཀྱང་བཟོ་གྲལ་ཡོད། |
-| ཐོས་ཚོར་ཉམས་པ | ལོ་ཁ་ཤས་ཡོད་པ | 7% | རྒྱུ་མཚན་ཐོས་ཚོར་ཉམས་པ་མ་སོས་པ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། རྗེས་སུ་ཤེས་རྟོགས་བྱེད་པའི་ཞིབ་འཇུག་ལས་ཐོས་ཚོར་ཐོག་པ་བེད་སྤྱོད་བྱེད་པ་ནི་ཉེན་ཁ་ཉུང་བར་འབྲེལ་ཡོད། | ཐོས་ཚོར་བརྟག་དཔྱད་བྱེད། ཐོས་ཚོར་ཐོག་པ་ལ་སྨན་པས་བསྒྲིགས་ན་སྐྱོན་མེད་དམ་ཞེས་དྲིས། སྐད་ཆེན་པོའི་སྒྲ་ལས་རང་ཚུགས་སྲུང་། |
-| LDL ཁྲག་ཚིལ་མདོག་མཐོ་བ | ལོ་ཁ་ཤས་ཡོད་པ (ལོ་བཞི་བཅུ་ཙམ་ནས) | 7% | ལོ་ཁ་ཤས་ཡོད་པའི་ LDL ("ངན་པའི་") ཁྲག་ཚིལ་མདོག་མཐོ་བ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། རྗེས་དཔྱད་ཀྱི་ཞིབ་འཇུག་ལས་སྟ་ཊིན་བེད་སྤྱོད་ཉུང་བར་འབྲེལ་བ་སྣང་ཡང་། ཚེ་དགུང་ཕྱི་མའི་བརྟག་དཔྱད་ལས་འདི་ངེས་པར་མ་སྟོན་པ། | ཁྱེད་ཀྱི་ཁྲག་ཚིལ་བརྟག་དགོས་མེད་དང་། དགོས་ན་ག་དེ་བྱ་དགོས་པ་སྨན་པར་དྲིས། |
-| སེམས་ཁྲལ | ལོ་ཁ་ཤས་ཡོད་པ | 3% | སེམས་ཁྲལ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། ཚེ་དགུང་ཕྱི་མར་སེམས་ཁྲལ་ནི་བརྗེད་ནོར་ནད་ཀྱི་སྔོན་རྟགས་ཡང་ཡིན་ཐུབ། | སེམས་ཁམས་ཉམས་པ་ངོ་མ་འདི་ཉིན་གཅིག་ཡག་ཤོས་ 2 ལས་ལྷག་པ་ན་སྨན་པར་བརྡ་སྤྲོད། སེམས་ཁྲལ་སྨན་གྱིས་ཕན་ཐུབ། |
-| མགོ་བོ་ལ་གནོད་པ | ལོ་ཁ་ཤས་ཡོད་པ | 3% | མགོ་བོ་ལ་ཡུལ་ཚུལ་ཅི་ཡང་རུང་ལས་གནོད་པ་སྲིད་ན་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། རྩེད་མོའི་ཁུ་གུ་ནང་གི་གནོད་པ་ཡང་ཚུད་ཡོད། | རྟ་ཤིང་དང་རྩེད་མོ་ཁྲོལ་བེད་པ་ལ་མགོ་ཟམ་བཏགས། ལྷུང་བ་སྲུང་ཚུལ་ལ་དྲིས། མགོ་བོ་ལ་གནོད་ཕྱིན་ནས་ངལ་གསོ་བྱས་ཏེ་བརྟག་དགོས། |
-| ལུས་རྩོལ་མི་བྱེད་པ | ལོ་ཁ་ཤས་ཡོད་པ | 2% | ལུས་རྩོལ་བྱེད་པ་དང་རྩེད་མོ་ཉམས་ཞིམ་བྱེད་པའི་མི་ཚོ་ནི་བརྗེད་ནོར་ནད་ཐོན་པ་དོགས་སྲིད་ཉུང་། ཞིབ་འཇུག་གི་ཤུགས་ཅི་ཡོད་ཀྱང་ལིམ་ཏོ་ཡོད། | ཁྱེད་ལ་ཉེན་ཁ་མེད་པའི་ལུས་རྩོལ་ག་ཚོད་ཡིན་པ་སྨན་པར་དྲིས། [ལུས་རྩོལ་གྱི་ལམ་སྟོན](/brain-health/exercise/) ལ་བལྟ་རོགས། |
-| ཀྲུ་ཤུལ | ལོ་ཁ་ཤས་ཡོད་པ | 2% | ཀྲུ་ཤུལ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། ཚེ་ལོ་ཡུན་རིང་ཞིག་གི་ནང་ཡོད་ན་ཡང་ཉེན་ཁ་ཆེ་བ། | ཀྲུ་ཤུལ་སེལ་ཐུབ་པའི་རོགས་སྐྱོར་ལ་དྲིས། ཚེ་རབས་ག་དུས་ཡིན་ཀྱང་ཀྲུ་ཤུལ་སྤོངས་ན་ཕན་པ་ཡིན། |
-| ཤས་ཀྱི་ཆུ་ཚད་མཐོ་བ | ལོ་ཁ་ཤས་ཡོད་པ | 2% | ལོ་ཁ་ཤས་ཡོད་པའི་ཤས་ཀྱི་ཆུ་ཚད་མཐོ་བ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། སྨན་ཀྱི་རྗེས་དཔྱད་ཁ་ཤས་ལས་ཆུ་ཚད་མགོ་ཚུད་ཡོད་པས་བརྗེད་ནོར་ནད་ཉུང་བར་འབྲེལ་བ་ཡོད། | ཁྱེད་ཀྱི་གྲངས་ཀ་ཤེས་པ། ཁ་གཞན་ནི་བཅོས་སྒྲིགས་ཀྱི་རྒྱུ་ཆ་ཡོད་ན་ཤེས་པ། སྨན་པར་ཆུ་ཚད་གཏན་འཁེལ་དྲིས། |
-| ཁྲག་ཤས་མཐོ་བ | ལོ་ཁ་ཤས་ཡོད་པ | 2% | ལོ་ཁ་ཤས་ཡོད་པའི་ཁྲག་ཤས་མཐོ་བ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། | ཁྲག་ཤས་བརྟག་དགོས། ཐད་པའི་ནད་ཡོད་ན་སྨན་པའི་སྡེར་ཚུ་དང་ལྷན་ཏེ་ཕན་ཚུན་ལ་འཛིན་ཐུབ་པ་ཡོད། |
-| ལུས་ཀྱི་ཆ་ཚད་མང་བ | ལོ་ཁ་ཤས་ཡོད་པ | 1% | ལོ་ཁ་ཤས་ཡོད་པའི་ལུས་ཀྱི་ཆ་ཚད་མང་བ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། ཐད་པའི་ནད་ཀྱི་ཉེན་ཁ་ཡང་ཡར་སྐྱོད་བྱེད། | ཁྱེད་ལ་ཆ་ཚད་ཞིག་ཡོད་པ་སྨན་པར་དྲིས། རྒྱལ་བ་ལ་ཤོས་ཀྱི་རིམ་པ་བྱས་ན་སྨན་པའི་སྤྱིར་ཡོ་དྲིས་མེད་པར་མི་ཆོག |
-| ཆུ་ཚད་ལས་ལྷག་པ | ལོ་ཁ་ཤས་ཡོད་པ | 1% | ཆུ་ཚད་ལས་ལྷག་པ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། ཆུ་ཚད་ཞུ་བ་ནི་ཉེན་ཁ་ཉུང་བར་འབྲེལ་བ་ཡོད། | ཁྱེད་ལ་ཆུ་ཚད་ཀྱི་ཚད་བཟང་པོ་ག་དུ་ཡིན་པ་སྨན་པར་དྲིས། ཁྱེད་ཀྱི་སྨན་ལ་ཡང་འབྲེལ་བ་ཡོད་པས་གོ་ཞིབ་ཡོད། |
-| སྤྱི་ཚོགས་ནང་མི་མཉམ་བཞུགས་པ | ཚེ་དགུང་ཕྱི་མ | 5% | སྤྱི་ཚོགས་དང་འདྲེན་འབྲེལ་ཉུང་བ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། | ཁྱེད་ལ་དགའ་བའི་ཐབས་ལམ་གྱིས་མི་ཁ་ཤས་དང་འབྲེལ་བ་བརྟན་བཞག། [སྤྱི་ཚོགས་འབྲེལ་བའི་ལམ་སྟོན](/brain-health/social-connection/) ལ་བལྟ་རོགས། |
-| རླུང་གི་ཉེས་གནས | ཚེ་དགུང་ཕྱི་མ | 3% | རླུང་ཉེས་ཆེ་བའི་ས་ཁུལ་ན་བསྡད་པ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། རླུང་སྐྱོང་ཆེ་བ་ནི་ཉེན་ཁ་ཉུང་བར་འབྲེལ་བ་ཡོད། | ཁྲིམས་གཞུང་གི་དོན་གནད་ཆེ་བ་ཡིན། ས་ཁུལ་གྱི་རླུང་ཉེས་ཀྱི་བརྡ་རྟགས་ལ་བལྟ་ཞིང་། རླུང་ཉེས་ཆེན་པོའི་ཉིན་ཚོ་ཕྱི་ཁར་ཡུན་རིང་མི་བསྡད། |
-| མིག་ཚའི་ཉེས་པ་ལ་ཁ་ཕར་མ་བྱས་པ | ཚེ་དགུང་ཕྱི་མ | 2% | མིག་ཚ་ལེགས་པོ་མ་ཡིན་པ་ནི་ཉེན་ཁ་མཐོ་བར་འབྲེལ་བ་ཡིན། ཨ་མེ་རི་ཀའི་ཞིབ་འཇུག་ཆེན་པོ་ཞིག་ལས་མིག་ཁ་ཤུན་བཅོས་པ་ནི་ཉེན་ཁ་ཉུང་བར་འབྲེལ་ཡོད་པར་སྟོན། | མིག་ལྟ་ཚོད་ལྟ་རྣམ་པར་བྱེད། མིག་ཁ་ཤུན་ལ་སོགས་པ་ནད་བཅོས་ཐུབ་མེད་དམ་ཞེས་དྲིས། |
+| Less education | Early life | 5% | Fewer years of schooling is linked with higher risk. Being mentally active in midlife also appears protective, even for people with little schooling. | Keep learning and doing mentally engaging things at any age: reading, hobbies, classes, games with others. |
+| Hearing loss | Midlife | 7% | Untreated hearing loss is linked with higher risk. Studies that follow people over time link hearing aid use with lower risk. | Get your hearing tested. Ask whether hearing aids would help, and wear them if prescribed. Protect ears from loud noise. |
+| High LDL cholesterol | Midlife (from about 40) | 7% | High LDL ("bad") cholesterol in midlife is linked with higher risk. Observational studies link statin use with lower risk, but trials in later life have not shown this. | Ask your doctor whether your cholesterol should be checked and what, if anything, to do about it. |
+| Depression | Midlife | 3% | Depression is linked with higher risk. In later life, depression can also be an early sign of dementia. | Tell a doctor about low mood or loss of interest lasting more than two weeks. Depression is treatable. |
+| Traumatic brain injury | Midlife | 3% | Head injury at any age and from any source, including contact sports, is linked with higher risk. | Wear a helmet for cycling and contact sports. Ask about fall prevention. Rest and get checked after a head injury. |
+| Physical inactivity | Midlife | 2% | People who exercise and play sport are less likely to develop dementia. Trial evidence is still limited. | Ask what activity is safe for you, and find something you enjoy. See our [exercise guide](/brain-health/exercise/). |
+| Diabetes | Midlife | 2% | Diabetes, especially when it starts in midlife or lasts longer, is linked with higher risk. | Get blood sugar checked. If you have diabetes, work with your care team on managing it safely. |
+| Smoking | Midlife | 2% | Smoking is linked with higher risk. Studies find ex-smokers do not carry the same raised risk as people who keep smoking. | Ask about support to stop. It is worth stopping at any age. |
+| High blood pressure | Midlife | 2% | High blood pressure in midlife is linked with higher risk. Trials of blood pressure medicines suggest a modest lower risk of dementia or cognitive impairment. | Know your numbers. The Commission suggests a top number of 130 or lower from about age 40; ask what goal suits you. |
+| Obesity | Midlife | 1% | Obesity in midlife is linked with higher risk, and it also raises the risk of diabetes. | Ask your doctor about a healthy weight for you. Older adults should not diet to lose weight without medical advice. |
+| Excessive alcohol | Midlife | 1% | Heavy drinking is linked with higher risk. Cutting down from heavy drinking is linked with lower risk. | Ask what a safe limit is for you, especially with your medicines. |
+| Social isolation | Later life | 5% | Infrequent social contact is linked with higher risk. | Keep in touch with people in ways you enjoy. See our [social connection guide](/brain-health/social-connection/). |
+| Air pollution | Later life | 3% | Living with more air pollution is linked with higher risk. Studies link cleaner air with lower risk. | Mostly a matter for public policy. Check local air quality alerts and limit time outdoors on very polluted days. |
+| Untreated vision loss | Later life | 2% | Uncorrected vision problems are linked with higher risk. One large US study linked cataract surgery with lower risk. | Have regular eye exams. Ask whether problems such as cataracts can be treated. |
 
 ## ཉེན་ཁའི་ཚད་གྲངས་འདི་ཀློག་བྱ་ཚུལ་ག་དུ་ཡིན།
 

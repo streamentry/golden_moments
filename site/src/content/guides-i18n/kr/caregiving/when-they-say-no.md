@@ -129,7 +129,7 @@ Alamaram adǝ-a kurumminro daktərnzǝ-a bowone:
 
 Alzheimer's Association ye kam ndǝ hal kamdəye-a fǝlezǝna samma, kauye gǝrede badizǝna sa, dondi ye kuru ngǝlaro ruiro shawari cin. Family Caregiver Alliance ye burwon daktər-a kuruwo canna, dalil hal kamdəye-a dalil dondiye mbeji. Daktər au fərmasi-a mananinro kurun bǝlin-a badine, datǝne, au faltǝne.
 
-Kam laa tajirwa-a ro badiyaro au alamaram dondi gǝnatǝbe mbejiya, 112 ga bowone. NIA ye bowobe kamdǝro kamdǝn dementia mbejiro gulzǝro shawari cin.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Awo falma dibaiya ngǝla wa?
 

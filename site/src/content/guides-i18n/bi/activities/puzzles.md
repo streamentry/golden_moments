@@ -1,33 +1,34 @@
 ---
-title: "Puzzle blong Pipol wetem Dementia: Jigsaw mo Wed Puzzle"
-seoTitle: "Puzzle blong Dementia: Jigsaw mo Wed Puzzle"
-description: "Hao blong jusum jigsaw, wed puzzle mo online puzzle blong man we i gat dementia: saes blong pis, ol pikja, rita we i bik, wok togeta, mo taem blong mekem i isi."
+title: "Ol pasol blong ol man we oli stap laef wetem dementia"
+seoTitle: "Ol pasol blong dementia: jigsaw mo wod pasol"
+description: "Olsem wanem blong jusum jigsaw, wod pasol mo pasol long intanet blong man we i stap laef wetem dementia: saes, pikja, bigfala leta, mo mekem tugeta."
 section: activities
 order: 20
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Best puzzle blong man we i gat dementia i wan we hem i save finisim wetem
-  smol help mo we hem i enjoyem long taem blong hem. Jusum jigsaw we i gat
-  fewfala pis we i bigfala mo wan klia pikja blong adult, kipim bokis pikja
-  long ai, mo sotem ol pis long edj fastaem. Wed sed mo kros-wed i gud moa taem
-  rita i bigfala. Isi online puzzle we i gat 4 pis i fitim taem long middle
-  stage. Stop taem i stap fun.
+  Nambawan pasol blong wan man o woman we i stap laef wetem dementia hem i wan
+  we hem i save finisim wetem smol help mo enjoem long taem ya. Jusum ol jigsaw
+  we oli gat moa smol namba blong pis, ol pis we oli bigfala moa, mo wan klia
+  pikja blong adalt, kipim pikja blong bokis i stap long fes, mo putum ol pis
+  blong saed fastaem. Ol wod seaj mo kroswod oli wok gud moa long bigfala leta.
+  Ol isi pasol long intanet we oli gat fo pis oli stret long medel stej. Stop
+  taem i stap fan yet.
 keyPoints:
-  - "Jusum long wanem i save hapen, no long label blong stej: sipos puzzle i feel olsem wok, traem wan we i gat fewfala pis."
-  - "Bigfala, strong pis mo wan klia pikja we i gat ol eria blong kala we i defren i isi moa long smol pis mo bigfala skae."
-  - "Pikja blong adult i impoten. Gaden, kitchen, kar mo animal, no katun."
-  - "Wok togeta i samting we i impoten. Givim pis, sotem edj, kipim bokis lid long ai."
-  - "Wed sed long bigfala rita mo isi online puzzle we i gat 4 o 9 pis i fri long saet ia."
+  - "Jusum folem olsem wanem i go, i no folem wan nem blong stej: sipos wan pasol i fil olsem had wok, traem wan we i gat moa smol namba blong pis."
+  - "Ol bigfala, strong pis mo wan klia pikja we i gat ol defren eria blong kala oli isi moa bitim ol smolsmol pis mo ol bigfala skae."
+  - "Ol pikja blong adalt oli impoten. Ol garen, kijin, trak mo animol, i no ol katun."
+  - "Mekem tugeta hem i stamba tingting. Givim ol pis, putum ol pis blong saed, kipim lid blong bokis i stap long fes."
+  - "Ol wod seaj long bigfala leta mo ol isi pasol long intanet we oli gat 4 o 9 pis oli fri long websaet ia."
 faq:
-  - q: "Hamas pis blong puzzle i gud long man we i gat dementia?"
-    a: "I no gat wan rait namba. Wan man we i bin duim 1,000-pis puzzle i save enjoyem sam handred pis long fastaem, be narafala i gud moa wetem wan dosin bigfala pis. Sipos puzzle i feel olsem wok o i mekem frustre, muvum i go long fewfala pis. Online Picture puzzle blong mifala i gat 4 o 9 pis."
-  - q: "Ol jigsaw puzzle i gud long ol man we oli gat dementia?"
-    a: "Plante oli enjoyem olgeta, espesol sipos oli bin laekem puzzle finis. Wan puzzle i givim han samting blong duim, wan klia gol mo wan pikja blong toktok long hem. I no gat puzzle we i bin prufem blong tritim o slouem dementia, so jusum olgeta blong enjoyment mo kampani."
-  - q: "Wanem mi save duim sipos man i no save manej wan jigsaw moa?"
-    a: "Mekem i smol moa mo yu duim moa long hem: givim wan pis long wan taem, o lego smol nomo ol las pis blong hem. Traem wan 4-pis online puzzle, sotem ol pis long kala, o just lukluk long finis pikja togeta."
-  - q: "Ol kros-wed mo wed faenem i fit long dementia?"
-    a: "Oli save fit long stej fastaem, long rita we i bigfala. Wed faenem we ol wed i stap nomo long saed i go long saed mo i go long dong i isi moa long ol we i gat wed we i go kotwed o go bakwol. Ridim ol klu o list blong wed long ol hai vois mo wok togeta."
+  - q: "Hamas pis blong pasol i bes blong wan man o woman we i stap laef wetem dementia?"
+    a: "I no gat wan stret namba nomo. Wan man o woman we bifo i mekem ol pasol blong 1,000 pis maet i stil enjoem sam handred pis long eli taem, be ol narafala oli hapi moa wetem sam pis nomo we oli bigfala. Sipos wan pasol i fil olsem had wok o i mekem man i harem nogud, muv i go long moa smol namba blong pis. Pasol blong Pikja long intanet blong mifala i gat 4 o 9 pis."
+  - q: "Ol jigsaw pasol oli gud blong ol man mo woman we oli stap laef wetem dementia?"
+    a: "Plante man mo woman oli enjoem olgeta, speseli sipos oli laekem pasol bifo. Wan pasol i givim samting blong han i mekem, wan klia gol, mo wan pikja blong tokbaot. I no gat wan pasol we i soemaot se i save tritim o sloem dementia, so jusum olgeta from enjoemen mo kampani."
+  - q: "Wanem mi save mekem taem wan man o woman i no moa save manejem wan jigsaw?"
+    a: "Mekem i smol moa mo mekem moa pat yu wan: givim wan pis long wan taem, o livim sam las pis nomo blong hem. Traem wan pasol long intanet we i gat 4 pis, putum ol pis folem kala, o jes lukluk long pikja we i finis tugeta."
+  - q: "Ol kroswod mo wod seaj oli stret blong dementia?"
+    a: "Oli save stret long eli stej, long bigfala leta. Ol wod seaj we ol wod oli go raon nomo mo i go daon nomo oli isi moa bitim ol wan we oli gat ol wod we oli go slant o oli go bak. Ridim ol klu o lis blong wod long bigfala vois mo wok long hem tugeta."
 sources:
   - title: "Adapting Activities for People With Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -46,87 +47,87 @@ related: [activities/memory-games, activities/printable, activities/early-stage,
 health: false
 ---
 
-Wan jigsaw we i stap long tebol blong kakae i wan long ol aktiviti we i isi moa blong sherem. Yu save sindaon togeta withaut we yu nidim toktok, pikja i givim yu samting blong toktok long hem, mo taem yu putum las pis i stap, i gat gud fil. Be ol puzzle i nidim blong jenisim taem dementia i jenisim. Puzzle we i hard tumas i save mekem wan kwaet aftanun i kam wan we i mekem hevi. Pej ia i showimaot hao blong jusum mo setemap ol jigsaw, wed puzzle mo ol isi online puzzle, mo wanem blong duim taem oli kam hard.
+Wan jigsaw we i stap open long tebol blong kakae hem i wan long ol isi aktiviti blong serem. Yutufala i save sidaon tugeta we i no nid blong toktok tumas, pikja i givim samting blong tokbaot, mo taem yu putum las pis i go insaed, i mekem yu harem gud. Be ol pasol oli nid blong jenis taem dementia i jenis. Wan pasol we i had tumas i save tanem wan kwaet aftenun i kam wan taem we i mekem man i harem nogud. Pej ia i tokbaot olsem wanem blong jusum mo setemap ol jigsaw, wod pasol mo ol isi pasol long intanet, mo wanem blong mekem taem oli kam had.
 
-## Eniwe ol puzzle i gud long ol man we oli gat dementia?
+## Ol pasol oli gud blong ol man mo woman we oli stap laef wetem dementia?
 
-Plante man oli enjoyem olgeta, espesol ol we oli bin duim puzzle finis. [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) i listim wed faenem, kad gem mo bod gem long ol aktiviti blong stej fastaem, mo [NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) i talem ol gem mo puzzle long tablet olsem wan wei blong kipim man i stap intrested.
+Plante man mo woman oli enjoem olgeta, speseli olgeta we oli bin mekem pasol bifo. [Alzheimer's Foundation of America](https://alzfdn.org/therapeutic-activities-for-3-main-stages-of-alzheimers-disease/) i talem se ol wod faenem, kad gem mo bod gem oli stap long ol aktiviti blong eli stej, mo [NHS](https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/) i tokbaot ol gem mo pasol long intanet long tablet olsem wan rod blong stap bisi.
 
-Puzzle i no wan tritmen. I no gat wan puzzle we i bin prufem blong slouem o stopem dementia; gaed blong mifala long [brain games mo dementia](/brain-health/brain-games/) i eksplenem ol risej. Rison blong duim wan puzzle, i blong i wan aoa we i plesen mo i tekem yu tu long wan aoa tugeta. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) i talem long wan wei: fokas long plesa, no long winim.
+Ol pasol oli no wan tritmen. I no gat wan pasol we i soemaot se i save sloem o stopem dementia; gaed blong mifala long [ol gem blong bren mo dementia](/brain-health/brain-games/) i eksplenem risej. Risen blong mekem wan pasol hem i se i save kam wan naes, kwaet aoa tugeta. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) i talem klia: putum tingting long enjoemen, i no long win o finisim.
 
-## Hao blong jusum jigsaw puzzle blong man we i gat dementia?
+## Olsem wanem blong jusum wan jigsaw pasol blong wan man o woman we i stap laef wetem dementia?
 
-Go long wanem man i laekem mo hao las puzzle i bin goaot, no long label blong stej.
+Folem wanem we man o woman ya i enjoem mo olsem wanem las pasol i bin go, i no folem wan nem blong stej.
 
-### Namba blong pis
+### Namba blong ol pis
 
-I no gat wan rait namba. Wan man we i bin laekem puzzle long laef blong hem i save enjoyem sam handred pis long fastaem, be narafala i hapi moa wetem wan dosin pis. Wan rul we i prektikol: sipos las puzzle i feel olsem wok, jusum wan we i gat abaot haf blong namba ia. Sipos i finis kwik mo oli wantem moa, go antap smol.
+I no gat wan stret namba. Wan man o woman we i bin mekem pasol long ful laef blong hem maet i stil enjoem sam handred pis long eli taem, be narafala man o woman i hapi moa wetem sam pis nomo. Wan simpol rul: sipos las pasol i fil olsem had wok, jusum wan we i gat klosap haf namba blong ol pis. Sipos i finis kwiktaem mo hem i wantem moa, go antap smol.
 
-### Saes blong pis mo filing
+### Saes mo fil blong pis
 
-- **Bigfala pis** oli isi blong luk, pikap mo tanem.
-- **Thik mo strong pis** oli stap ples mo oli no bruk sipos oli foldaon.
-- **Matte finis** i redyusim glea long lamp mo windo.
-- **No yusum smol pis** sipos man i save putum samting long maot, we i save hapen bihaen long dementia.
+- **Ol pis we oli bigfala moa** oli isi moa blong luk, holem mo tanem.
+- **Ol pis we oli tik mo strong** oli stap long ples mo oli no save brok isi taem oli foldaon.
+- **Wan finis we i no saen tumas** i mekem i gat moa smol laet we i glaer aninit long laet mo windo.
+- **No jusum ol smolsmol pis** sipos man o woman ya i maet putum samting long maot, samting ya i save hapen leta long dementia.
 
 ### Pikja
 
-- **Ol subjek blong adult.** Gaden, kitchen, ol ol kar, animal long fam, wan taon long sea, wan spot we hem i laekem. No katun o eni samting we i lukluk olsem toy blong ol pikinini.
-- **Ol eria blong kala we i defren.** Wan red barn, wan blu boat mo wan grin fil oli isi moa long wan skae we i kavremap haf long puzzle.
-- **Familiar mo personol.** Pikja blong wan ples we oli bin stap o wan hobi we oli bin laekem i givim yu plante samting blong toktok. Sam print shop oli save jenisim famli foto i kam wan jigsaw.
+- **Ol sabjek blong adalt.** Ol garen, kijin, ol olfala trak, animol long fam, wan taon klosap long solwota, o wan spot we hem i laekem. I no ol katun o eni samting we i luk olsem toi blong pikinini.
+- **Ol defren eria blong kala.** Wan red ban, wan blu bot mo wan grin fil oli isi moa bitim wan skae we i kavremap haf blong pasol.
+- **Famelia mo pesonal.** Wan pikja blong wan ples we hem i bin stap long hem o wan hobi we hem i bin laekem i givim plante samting blong tokbaot. Sam ples blong printim oli save tanem wan foto blong famle i kam wan jigsaw.
 
-## Hao blong duim wan puzzle togeta?
+## Olsem wanem blong mekem wan pasol tugeta?
 
-Setemap i olsem man i save go kwik i kam long pat we i enjoyable.
+Setemap long wei we man o woman ya i save go stret long pat we i naes.
 
-1. **Jusum wan gud ples.** Gud lait, wan jea we i gat han, mo wan tebol o tre we puzzle i save stap long hem.
-2. **Putum bokis lid** long ples we yu tufala i save lukim.
-3. **Tanem ol pis i fes antap** bifo yu stat.
-4. **Sotem ol edj** yu wan, o duim bodaer fastaem mo lego midol blong hem.
-5. **Grupim ol pis long kala** i go long sam sek o plet.
-6. **Givim wan pis long wan taem** sipos paelo i tumas. "Mi tingting disfala i pat blong barn."
-7. **Toktok long pikja,** no long progres. "Hemia i olsem boat we papa blong mi i bin gat."
-8. **Lego i stap aotsaed.** Kam bak long hem long sam dei. No gat hari.
-9. **Stop long gud pointi,** afta wan pis i go insaed, taem i stap i gud fil.
+1. **Jusum wan gudfala ples.** Gudfala laet, wan jea we i gat han, mo wan tebol o tre we pasol i save stap long hem.
+2. **Putum lid blong bokis i stanap** long ples we yutufala i save luk.
+3. **Tanem ol pis oli fes antap** bifo yutufala i stat.
+4. **Putum ol pis blong saed** yu wan, o mekem boda fastaem mo livim medel blong hem.
+5. **Grupum ol pis folem kala** long sam smol tre o plet we oli no dip.
+6. **Givim wan pis long wan taem** sipos hip blong pis i tumas. "Mi ting se pis ia i pat blong ban."
+7. **Tokbaot pikja,** i no long hamas i finis. "Hemia i luk olsem bot we papa blong mi i bin gat."
+8. **Livim i stap aot.** Kam bak long hem long sam dei. I no gat hariap.
+9. **Stop long wan gudfala taem,** afta we wan pis i go insaed, taem i stap harem gud yet.
 
-[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) i advaesem blong helpem man i stat, lukaotem sipos i frustret, mo letem hem i jes lukluk sipos hem i laekem moa. Lukluk taem yu putum ol pis, mo pointem ples we wan i save go, hemia i stil wan wei blong joen.
+[National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) i givim advaes blong helpem man o woman ya blong stat, wajem sipos hem i stat harem nogud, mo letem hem i jes waj nomo sipos hem i enjoem hemia moa. Taem hem i wajem yu putum ol pis i go insaed, mo i poenem ples we wan pis i maet go, hemia i stil minim se hem i stap tekpat.
 
-## Isi online puzzle
+## Ol isi pasol long intanet
 
-Wan tablet puzzle i gat sam gud samting: no gat pis we i lus, bigfala pikja we i fulap skrin, mo no nidim klia tebol.
+Wan pasol long tablet i gat sam gudfala samting: i no gat ol pis we oli lus, ol bigfala pikja we oli fulumap skrin, mo i no gat tebol blong klinim.
 
-Fri [Picture puzzle](/games/picture-puzzle/) blong mifala i katem wan pikja i go 4 o 9 pis. Tap tu pis blong switsim tugeta kasem pikja i kam hol. Fulap pikja i stap long skrin olsem gaed, no gat taem, mo yu save stop long eni taem. 4 pis i fitim plante man long middle stage sipos wan i sidaon klosap.
+Fri [Pasol blong Pikja](/games/picture-puzzle/) blong mifala i katem wan pikja i kam 4 o 9 pis. Tajem tu pis blong jenisim tufala kasem taem pikja i kam fulwan bakegen. Ful pikja i stap long skrin olsem wan gaed, i no gat taema, mo yu save stop long eni taem. Fo pis i stret long plante man mo woman long medel stej taem wan man o woman i stap sidaon klosap.
 
-Blong wan smol moa sempol pleim, traem [Find the same](/games/find-the-same/), we yu tap pikja we i sem wetem wan long top, o [Sort together](/games/sort-together/), we ol pikja i go long basket olsem kitchen o gaden.
+Blong plei wetem pikja long wei we i isi moa, traem [Faenem semwan](/games/find-the-same/), we yu tajem pikja we i semmak long wan we i stap antap, o [Sotem tugeta](/games/sort-together/), we ol pikja oli go insaed long ol basket olsem kijin o garen.
 
-## Wed puzzle: wed faenem mo kros-wed
+## Ol wod pasol: wod seaj mo kroswod
 
-Wed puzzle i fitim ol man we oli bin enjoyem olgeta, usually long fastaem blong dementia.
+Ol wod pasol oli stret long ol man mo woman we oli bin laekem olgeta oltaem, plante taem long eli taem blong dementia.
 
-- **Wed faenem long bigfala rita.** Fri [Word search](/games/word-search/) blong mifala i yusum bigfala leta mo sam wed nomo, we i go long saed mo go long dong, no go kotwed o go bakwol. Pleim long skrin o prin i kam.
-- **Ridim list long hai vois.** Wan man i ridim wan wed, narafala i lukaotem. Sekel nomo long fes leta i oraet.
-- **Bigfala rita kros-wed** long ol puzzle buk i save wok long fastaem. Ridim ol klu long hai vois, sherem pen mo filim ol ansa togeta. Ol isi kros-wed we i gat wan tema i gud moa winim ol we i gat hard tingting.
-- **Toktok long ol wed.** "Gaden" i save kasem ten minit blong toktok long tomato.
+- **Wod seaj long bigfala leta.** Fri [Wod seaj](/games/word-search/) blong mifala i yusum ol bigfala leta mo samfala wod nomo, we oli go raon mo i go daon nomo, neva slant o i go bak. Plei long skrin o printim.
+- **Ridim lis long bigfala vois.** Wan man o woman i ridim wan wod, narawan i lukaotem. I oraet nomo sipos yu mekem sekol raon long fes leta nomo.
+- **Ol kroswod long bigfala leta** long ol buk blong pasol oli save wok long eli taem. Ridim ol klu long bigfala vois, serem pen mo fulumap ol ansa tugeta. Ol isi kroswod we oli gat wan topik oli gud moa bitim ol hadfala wan.
+- **Tokbaot ol wod.** "Garen" i save lid i go long ten minit blong tokbaot tomato.
 
-Blong moa ol pepa aktiviti mo hao blong prin olsem oli isi blong luk mo holem, lukluk [ol fri prin aktiviti blong dementia](/activities/printable/).
+Blong moa aktiviti long pepa mo olsem wanem blong printim olgeta blong oli isi blong luk mo holem, luk [ol fri aktiviti blong dementia we yu save printim](/activities/printable/).
 
-## Wanem puzzle i fitim long ea stej?
+## Olsem wanem ol pasol oli stret long ol defren stej?
 
-Ol stej oli overlap, mo ol gud dei mo ol hard dei i normal.
+Ol stej oli save miks, mo ol gudfala dei mo ol hadfala dei oli nomol.
 
-| Stej | Puzzle we i oftn i fit | Rol blong yu |
+| Stej | Ol pasol we plante taem oli stret | Rol blong yu |
 | --- | --- | --- |
-| Fastaem | Ol famli jigsaw we i gat fewfala pis moa long bifo, bigfala rita kros-wed mo wed faenem, 9-pis online puzzle | Patna: letem hem i jusum, helpem taem hem i aksem |
-| Middle | Jigsaw we i gat wan dosin bigfala pis, 4-pis online puzzle, wed faenem we oli ridim long hai vois togeta | Setemap, sotem ol pis, givim wan long wan taem |
-| Las | Lukluk long finis pikja togeta, Find the same wetem tu pikja, holem fewfala bigfala pis | Karem i kam long hem; kampani blong yu i wan aktiviti |
+| Eli | Ol jigsaw we oli save finis, we oli gat moa smol namba blong pis bitim bifo, ol kroswod mo wod seaj long bigfala leta, ol pasol long intanet we oli gat 9 pis | Patna: letem hem i jusum, help taem hem i askem |
+| Medel | Ol jigsaw we oli gat sam pis nomo we oli bigfala, ol pasol long intanet we oli gat 4 pis, wod seaj we yutufala i rid tugeta long bigfala vois | Setemap, putum ol pis, givim wan pis long wan taem |
+| Let | Lukluk long wan pikja we i finis tugeta, Faenem semwan wetem tu pikja, holem sam bigfala pis | Karem i kam long hem; kampani blong yu hem i aktiviti |
 
-## Wanem taem blong mekem puzzle isi, o stop?
+## Wanem taem yu mas mekem wan pasol i isi moa, o stop?
 
-Lukaotem sikh, pusum ol pis i go wantaem, repitim "mi no save", o luk we i worri. Ol ia i saen blong jenisim samting, no blong pusum.
+Lukluk sipos hem i pulum win strong, pusum ol pis i go, talem "Mi no save" bakegen mo bakegen, o i luk wari. Ol saen ya oli minim se yu mas jenisim samting, i no blong pusum i go moa.
 
-- **Mekem i smol.** Fewfala pis, o lego smol nomo ol las pis long hem.
-- **Duim moa long hem yu wan** mo askem hem blong helpem long ol isi pat.
-- **Switsim i go long samting klosap:** sotem ol pis long kala, wan 4-pis online puzzle, o [coloring](/games/coloring/).
-- **Stop.** Putum i go saed mo dringem wan kap ti. Yu save kam bak long narafala dei, o no kam bak nating.
+- **Mekem i smol moa.** Moa smol namba blong pis, o livim ol las pis nomo blong hem.
+- **Mekem moa pat yu wan** mo askem hem blong help wetem ol isi pat.
+- **Jenis i go long narafala samting klosap:** putum ol pis folem kala, wan pasol long intanet we i gat 4 pis, o [kala](/games/coloring/).
+- **Stop.** Putum i stap long saed mo tekem wan kap ti. Yutufala i save kam bak narafala dei, o no mekem nating.
 
-Sipos puzzle i stat blong feel olsem wan rimainda blong ol samting we i hard, i oraet blong letem i go. I gat plante narafala wei blong spendem gud taem togeta; [101 aidia blong aktiviti](/activities/ideas/) blong mifala i wan gud ples blong lukluk.
+Sipos ol pasol oli stat blong fil olsem wan rimaenda blong samting we i had, i oraet nomo blong lego olgeta. I gat plante narafala rod blong spenem gudfala taem tugeta; [101 tingting blong aktiviti](/activities/ideas/) blong mifala hem i wan gudfala ples blong luk.

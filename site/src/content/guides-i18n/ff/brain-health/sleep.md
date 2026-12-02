@@ -13,7 +13,7 @@ summary: >-
   geɗe hoolaare baawɗe wayleede. Waɗde ɗaanagol moƴƴol ina walla no mbiy-ɗaa e nder ñalnde
   kala. Caɗeele ɗaanagol e nder nyaw majjere hakkille ena keewi, ina foti yeewteede e doktoor.
 keyPoints:
-  - "Wiɗto UK ndewindoowo ko ɓuri yimɓe 8 000 e nder duuɓi 25 jokkondirii ɗaanagol waktuuji 6 walla ko jaasi e hakkunde nduu e hoolaare nyaw majjere hakkille ɓurnde toowde."
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "Waylooji ɗaanagol kadi ena mbaawi wonde maande adannde nyaw majjere hakkille, ɗum waɗi ina saɗi anndude ko saabii e ko ɗum addi."
   - "Wiɗtooji ko fayti e ɗaanagol laɓɓingol beta-amyloid e hakkille ena goonga, kono ena fuɗɗiima tawo, ko heewi e ko e ɓurguuji."
   - "Heɓɓugol fooftere ɗaanagol (sleep apnea) ena keewi, ina waawi safaareede, ina jokkondiraa e nyaw majjere hakkille e wiɗtooji; xoore tiiɗnde e ɗaanagol e nder ñalawma ina foti ƴeewteede."
@@ -63,8 +63,8 @@ health: true
 
 Wiɗtooji yoga juutɗi njokkii ɗaanagol raɓɓiɗungal e hoolaare nyaw majjere hakkille ɓurnde toowde, kono seedeeji ɗii laaɓaaki haa timmi.
 
-- **Wiɗto UK ndewindoowo duuɓi 25.** Wiɗtooɓe ndewinii ko ɓuri yimɓe mawɓe 8 000 e nder [wiɗto Whitehall II](https://www.nature.com/articles/s41467-021-22354-2). Yimɓe ɗaanoɓe waktuuji 6 walla ko jaasi so ɓe njoginoo duuɓi 50 walla 60 njoginoo hoolaare nyaw majjere hakkille ɓurnde toowde yeeso e ɓeen ɗaanoɓe waktuuji 7. Yimɓe ɗaanoɓe waktuuji 6 walla ko jaasi e duuɓi 50, 60 e 70 njoginoo hoolaare ɓurnde toowde ko ɓuri 30% e ɓeen ɗaanoɓe waktuuji 7 no woowiri. Ɗum wonnoo ko wiɗto ndewindagol tan, ɗum holli jokkondiral, wonaa saababu.
-- **Miijo Dental Lancet.** [Dental Lancet 2024](https://doi.org/10.1016/S0140-6736(24)01296-0) ɓeydaani ɗaanagol e doggol mum geɗe 14 hoolaare baawɗe wayleede. Ɗe yiɗi seedeeji ɗii ngonaa goonga tan. Gooto e sababuuji ko "ruttaade caggal": waylooji hakkille iwɗi e nyaw majjere hakkille ena puɗɗoo duuɓi keewɗi hade anndeede, ina mbaawi kadi bonnude ɗaanagol. E wiɗto mawngo gooto, jokkondiral hakkunde ɗaanagol juutngol e nyaw majjere hakkille majji tuma duuɓi 5 adanɗi ndewindagol ndii ndittaama.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 Ɗuum waɗi jemma gooto mo moƴƴaani wonaa huunde hulbinnde. Ɗaanagol moƴƴol, mo woowiri ina foti etaade sabu ina walla wonde e weytaare, tiiɗal hakkille e kisal hannde.
 
@@ -82,15 +82,15 @@ Aɗa waawi janngude ɗaanagol "ina laɓɓina" hakkille. Ndee miijo ummorii ko wi
 
 Mawɓe ena cokli ko ɓuri waktuuji 7 haa 9 ɗaanagol e jemma, ko nanndi e yimɓe heddiiɓe, wiya [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults). Wasiyaaji mum ena jeyaa heen:
 
-- **Reen sahaa mo woowiri.** Ɗaanodaa e finnodaa e sahaa gooto ñalnde kala, hay so ko aset.
-- **Waɗ waɗde deƴƴere.** Janngu, heɗo jimɗi deƴƴuɗi walla loot e ndiyam ngulɗam hade ɗaanagol.
-- **Waɗ suudu ɗaanagol nde ndeyƴiri,** tawa wonaa wulɗundu walla jaangundu no feewi.
-- **Ustu kafee laaɓtunde ñalawma.** Kafe, saa, soodaa e sokolaa ena mbaawi haɗde ma ɗaanagol.
-- **Reen e njaram,** hay so ko seeɗa, NIA wasiya.
-- **Reen ñaamdu mawndu e nder waktuuji 2 haa 3 hade ɗaanagol,** e njaram mawndam laaɓtunde ñalawma.
-- **Waɗ dille no woowiri, kono wonaa e nder waktuuji 3 hade ɗaanagol.** Yiy [hello amen dille](/brain-health/exercise/).
-- **Reen jaynirɗe e suudu ɗaanagol.** NIA wasiya tawo hollirde tele, walla huutoraade ordinateer, cinndel walla alluwel toon.
-- **Reen ɗaanagol kikiiɗe laaɓtunde ñalawma** so aɗa waawi.
+- **Keep a regular schedule.** Go to bed and get up at the same time each day, even on weekends.
+- **Build a wind-down routine.** Read, listen to soothing music or take a warm bath before bed.
+- **Make the bedroom comfortable,** not too hot or too cold.
+- **Limit caffeine late in the day.** Coffee, tea, soda and chocolate can keep you awake.
+- **Avoid alcohol,** even small amounts, the NIA advises.
+- **Avoid large meals within two to three hours of bedtime,** and large drinks late in the day.
+- **Exercise regularly, but not within 3 hours of bedtime.** See our [exercise guide](/brain-health/exercise/).
+- **Keep screens out of the bedroom.** The NIA suggests not watching TV or using a computer, phone or tablet there.
+- **Avoid late-afternoon or evening naps** if you can.
 
 ## Caɗeele ɗaanagol e nder nyaw majjere hakkille
 

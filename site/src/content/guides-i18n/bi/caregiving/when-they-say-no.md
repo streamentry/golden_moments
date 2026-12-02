@@ -129,7 +129,7 @@ Kontakem doctor blong hem kwik sipos yu lukim:
 
 Alzheimer's Association i ademem wan gud medical jeks blong evri man we i gat fasin blong bihevia, espesali taem oli kam sudden. Family Caregiver Alliance tu i advaesem blong jekem wetem doctor fastaem, from bihevia prablem i save i gat medical cause. No stat, no stopem, no jenisim eni medisin withaot yu talem long doctor o fama.
 
-Sipos eni man i stap long denja o i gat saen blong wan medical emergency, kolem namba blong emergency blong ples. NIA i sajestem blong talem long man we i ansarem kol se man ya i gat dementia.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Ok ia sipos mifala no duim eni samting nomo?
 

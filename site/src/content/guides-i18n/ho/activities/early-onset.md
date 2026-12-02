@@ -46,7 +46,7 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Dementia hereva momo idia laloa taunimanima be ia ena lagani 70 eiava 80 lalonai. Taunimanima ta ia ena lagani 40 eiava 50 lalonai dementia ia abia neganai, dina ta ta edia mauri be idau. Ia gaukara noho diba, ruma davana ia hahedinaraia noho diba, natuna mero idia ruma dekenai, eiava ia tamana eiava sinana ia naria noho diba. Gaukara be una mauri oi laloa be namo. Inai hereva ia hahedinaraia dahaka ia idau, dahaka oi tohohoa diba, bona raru taudia bona natudia edia heduru ede idia davaria diba.
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
 ## Dementia murina gauna be dahaka?
 
@@ -56,7 +56,7 @@ Ia vara momo lasi dainai, taunimanima idia dokta idia itaia nega ia daudau diba,
 
 ## Mauri tauna ia gaukara lalonai oi noho henia
 
-Dementia murina gauna ida mauri taudia momo idia ura lasi idia be natunatu bamona idia karaia. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) ia gwau gaukara oi haidaua taunimanima ia karaia diba bona ia moalelaia gaudia dekenai. Taunimanima ta ia ena lagani 50 lalonai neganai, inai bamona:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **Ia diba gaukara oi noho henia,** hegeregere au gaukara, tauanina, kad, buka duahiduahi grup, eiava ane grup, heduru maragina eiava nega kwadogina ida.
 - **Turana ida oi lao eiava baik oi ka,** dala ia diba namonamo dekenai.
@@ -69,7 +69,7 @@ Taunimanima ia sibona ia abia hidi. "Hari adorahi oi dahaka karaia ura?" oi nana
 
 ## Ane bona laloatao ena lagani amo oi gaukaralaia
 
-Ane bona laulau taunimanima ena 20, 30, bona 40 lagani gauna amo be lalo namodia bona hereva isiaina idia havaraia diba. Emai [ane gaukara](/activities/music/) hereva ia hahedinaraia playlist oi karaia dalana, bona [laloatao gaukara](/activities/reminiscence/) ia hahedinaraia laulau bona sivarai oi hahedinaraia dalana, nanadai lasi. Mauri tauna edia gem totona, [hereva kad](/games/conversation-cards/) oi tohohoa diba, gaukara, lao, turana, bona ruma bese dekenai hereva daudau ida.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Ruma bese edia laulau amo photo pairs danu ia namo diba, badina laulau be taunimanima ia laloa bada taudia bona gabudia. [Photo pairs](/games/photo-pairs/) ia laulau ia noho una masin lalonai browser dekenai.
 

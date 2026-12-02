@@ -121,12 +121,12 @@ Ntease sesa bere ne bere, na ɛbɛyɛ ɛda biara. Alzheimer's Association ka sɛ
 
 Ahobammɔ ne nea edi kan, titiriw wɔ kɔkɔɔ mu. National Institute on Aging [nkɔhwɛ kɔkɔɔ a ɛyɛ Alzheimer's caregivers](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) mu ka sɛ:
 
-- Hyɛ akyi anaa yi nneɛma a wɔde sra ntadeɛ, na ɛhyɛ mu nso nneɛma a wɔde sukuu nso, na ɛwɔ mu nso nneɛma a wɔde sra ntadeɛ a ɛbɛyɛ mmerɛw sɛ nʼadeɛ.
-- Hyɛ nkrante, nkyekyɛ nsɔfo ne nneɛma a wɔde yɛ adwuma a ɛyɛ den wɔ baabi a wɔahyɛ akyi.
-- Fa ahobammɔ nneɛma a wɔde sɔ kɔkɔɔ so, ne nea ɛyɛ akyi a wɔde bɛhyɛ ɔkɔɔ ne ɔkɔɔ anaa akyi.
-- Fa "Gyina" anaa "Ɛyɛ ɔhyew paa" nsɛnkyerɛ bɛhyɛ ɔkɔɔ, ɔkɔɔ anaa nkaa a ɛbɛyɛ ɔkɔɔ no hɔ, na ɛnyɛ ɔkwan a ɛbɛma ɛtɔ ase.
-- Sɛ wɔde ngoan 120°F (49°C) ahyɛ nsuo nkɔhwɛ ahyɛ mu, na ɛbɛtumi ayɛ kɔkɔɔ.
-- Yi ɛfɔ nhwɛ ne nsuo a ɛyɛ nneɛma a ɛte sɛ nneɛma a wɔde di so, na ɛnyɛ nneɛma a wɔde di.
+- Lock up or remove cleaning products, including laundry detergent pods, which can look like candy.
+- Store knives, scissors and power tools in a locked area.
+- Add safety knobs and an automatic shut-off switch to the stove.
+- Put "Stop" or "Very hot" signs near the oven, toaster and iron, placed so they cannot catch fire.
+- Set the water heater to 120°F to lower the risk of scalding.
+- Remove artificial fruit and food-shaped magnets, which may look edible.
 
 Nneɛma foforo a ɛyɛ mmerɛw nso boa:
 

@@ -20,8 +20,8 @@ keyPoints:
   - "Ary ha herencia, ndaikatúiva oñemoambue, avei haʼe umi mbaʼe tuicháva oñembojoajúva kytĩ rehe. Oñemomichĩramo jepe koʼã 14 mbaʼe, ndaikatúi ojeʼe avave ndoguerahamoʼãiha dementia."
   - "Heta mbaʼe ikatúva ojejapo, techapyrã ehajey hag̃ua tuguy, ehendu ha tesa, iporã avei ambue tekove resãi hag̃ua ha iporã oñeñomongeta pohanohára ndive."
 faq:
-  - q: "Mbaʼe mbaʼépa umi 14 mbaʼe ikatúva oñemoambue oñembojoajúva dementia rehe?"
-    a: "Lancet Commission 2024 omombeʼu mboʼe michĩve, ehendu vai, colesterol LDL yvate, ñekoʼõi pyʼaguapy, akã jeharu, jejapoʼỹ, diabetes, pitarã, tuguy yvate, tete tuicháva, kayʼu hetaiterei, jeikoveʼỹ ambue ndive, yvytu ñembyai ha tesa vai oñepohanoʼỹva. Opavave oñembojoaju opa rire 50% rupi umi caso de dementia rehe yvy ape ári."
+  - q: "What are the 14 modifiable risk factors for dementia?"
+    a: "The 2024 Lancet Commission named less education, hearing loss, high LDL cholesterol, depression, traumatic brain injury, physical inactivity, diabetes, smoking, high blood pressure, obesity, excessive alcohol, social isolation, air pollution and untreated vision loss. Together they are linked with nearly half of dementia cases worldwide."
   - q: "Máva mbaʼe oñembojoajúva dementia rehe tuichavéva?"
     a: "Yvypóra aty rehegua, Comisión oimoʼã ehendu vai ha colesterol LDL yvate mitãrusu / kakuaáme oñembojoajuha peteĩteĩ 7% rupi umi caso rehe, upéi mboʼe michĩve ha jeikoveʼỹ ambue ndive 5% rupi peteĩteĩ. Peteĩ tapicha-pe g̃uarã, mbaʼe tuichavéva odepende hese ha itekove rehe, upévare pohanohára haʼe iporãvéva ohechaukáva."
   - q: "Mokõi mbaʼe pyahu oñembojoajúpa 2024-pe?"

@@ -1,5 +1,5 @@
 ---
-title: "Dɔwɔwɔwo na ɖoɖoɣi me gbegblẽ si dze egɔme do ŋgɔ: Aɖaŋuɖoɖo na ame siwo xɔ ƒe siwo me womeɖo 65 o"
+title: "Activities for Early-Onset Dementia: Ideas for Working-Age Adults"
 seoTitle: "Dɔwɔwɔwo na ɖoɖoɣi me gbegblẽ do ŋgɔ"
 description: "Dɔwɔwɔwo na ɖoɖoɣi me gbegblẽ si dze egɔme hafi woaxɔ ƒe 65: lɔlɔ̃nu siwo woɖua dzi, mɔzɔzɔwo, hadzidzi tso woƒe ɖevime, kple kpekpeɖeŋu na srɔ̃wo kple vi tsitsiwo."
 section: activities
@@ -64,7 +64,7 @@ Nàna ame la ŋutɔ natia. Bia be "Nu kae nèdi be yeawɔ fiɛ gbe sia?" la wɔa
 
 ## Zã hadzidzi kple ŋkuɖodzinuwo tso woawo ŋutɔ ƒe ƒeawo me
 
-Hadzidzi kple fotowo tso ame la ƒe ƒe 20, 30 kple 40 me ate ŋu ana wòase le eɖokui me be yele dedie eye ana dzeɖoɖo bɔbɔe nadze. Míaƒe [hadzidzi ƒe dɔwɔwɔwo](/activities/music/) ƒe mɔfiame fia alesi woawɔ hadzidzi ƒe xexlẽdzesi, eye [ŋkuɖodzi ƒe dɔwɔwɔwo](/activities/reminiscence/) fia alesi woama fotowo kple ŋutinya me evɔ womabia biabiawo abe ɖe wole dodokpɔ dzi ene. Na nu fefe si sɔ na ame tsitsiwo wu la, zã [dzeɖoɖo ƒe kaɖiwo](/games/conversation-cards/), siwo me biabia siwo mewɔa du o le tso dɔ, mɔzɔzɔ, xɔlɔ̃wo kple ƒome ŋu.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Fotowo ƒe pair siwo wowɔ tso ƒome ƒe fotowo me hã sɔ nyuie, elabena fotowo nye ame kple teƒe siwo le vevie na ame la tɔ. [Fotowo ƒe pair](/games/photo-pairs/) léa fotowo ɖe mɔ̃ ma dzi le ʋuƒo dzi.
 

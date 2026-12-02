@@ -1,25 +1,29 @@
 ---
-title: "Ɲininkali 20 ni kumakan ɲɔgɔn dementia la mɔgɔw ye"
+title: "Twenty Questions and Conversation Games for People with Dementia"
 seoTitle: "Ɲininkali 20 ni kumakan dementia kɔnɔ"
-description: "Ɲininkali 20 ni kumakan ɲɔgɔn dementia la mɔgɔw ye. A bɛ mɔgɔ kɛ kumakan ɲɔgɔn ye, a tɛ dɔn ni a kɛ kɛlɛ ye, tɛ kɛlɛ ni tɛmɛ ye."
+description: "Twenty questions and other conversation games for people with dementia, rewritten so the person is the expert, with no score, no timer and no quizzing."
 section: activities
 order: 29
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  Ɲininkali 20 bɛ kɛ kumakan dɔ ye ni mɔgɔ ka kɔnɔ ka ɲɛ, ni a ye jatɛ kɔnɔ ni a ye o ye.
-  A bɛ sɛgɛn ka fɔ ka kɛ ɲininkali kɔnɔ: a bɛ dɔ hakili kɔnɔ, aw bɛ ɲininkali ni "ɔwɔ" ni "ɔnɛ" ye, ni mɔgɔ tɛ ɲininkali ni ka ɲɛ. "Ɲɔgɔn ni ɲɔgɔn" ni "Ka a ka sɔrɔ ka fɔ" ye kumakan ɲɔgɔn ye o ye. A bɛ mɔgɔ kɛ ka ɲɛ ka kumakan ta, o tɛ jatɛ ye. Ɲɛnɛ ka kɛ tɛmɛ ni tɛmɛ ye, ka a ka sɛngɛ tɛ ka kɛ ye.
+  Twenty questions can be a gentle, sociable game when the person is the one
+  who knows the answer. They think of something, you ask yes-or-no questions,
+  and nobody is tested. Other conversation games, like "This or that" and
+  "What would you pick?", work the same way: they invite opinions and stories
+  rather than facts. Keep the rounds short, let the person pass, and never
+  count the guesses.
 keyPoints:
   - "Aw ka mɔgɔ ka dɔ wa ka ɲinin ka a hakili kɔnɔ ka kɛ kumakan ɲɔgɔn ye. Aw bɛ ɲininkali fɔ, a bɛ jaabi ni ɔwɔ walima ɔnɛ ye."
   - "A ka kan ka mɔgɔ ka se ka tɛmɛ, ka lakana fɔ, walima ka sɛgɛn ka kɛ. Aw kana kɛ ka lajɛ ni ka ɲininkali ka jaabi jɔfɛn."
   - "Sɛbɛn ni dɔ bɛ kɛ kumakan ɲɔgɔn ye, i ko i ka kɛlɛ ka kɔnɔ: a ka dumuni ni ka hakili kɔnɔ."
   - "Ɲininkali i ko 'I bɛ dɔ fɛ wa?' walima 'Dɔ min bɛ i ka kɛ?' tɛ ka jaabi jɛgɛ ye."
-  - "Kumakan bɛ ban ni mɔgɔ ka hakili bɔra kumakan kan. Kumakan 2 walima 3 bɛ to."
+  - "End when the person loses interest. Two or three rounds is plenty."
 faq:
-  - q: "Ɲininkali 20 bɛ ɲɛ dementia la mɔgɔw ye wa?"
-    a: "A bɛ ɲɛ ni mɔgɔ ye min bɛ jaabi hakili kɔnɔ, ni mɔgɔ si tɛ kɛlɛ ye. Ni a bɛ kɛ kɛlɛ ye, ni dɔnikɛla bɛ kɛ dɔ hakili kɔnɔ min ka kan ka mɔgɔ ka ɲɛ, a bɛ kɛ tɛmɛ ye. Kumakan ka sariya ka kɛ ɲɛnɛ ni ɲɛnɛ ye."
-  - q: "Mɔgɔ bɛ se ka dɔ hakili kɔnɔ ɲininkali 20 la wa?"
-    a: "Dɔ ni dɔ min bɛ dɔnin ni a kɛnɛ, o nɔfɛ: buruburu, sɛgɛ, kɛnɛ dɔ, sɛnɛ dɔ, sun dɔ, walima dugu min a dɔn ka bon. Dɔ min bɛ mɔgɔ ka dusukun bɛn walima mɔgɔ tɔgɔ, o kana kɛ."
+  - q: "Is twenty questions good for people with dementia?"
+    a: "It can be, when the person is the one who thinks of the answer and no one is tested. Used as a quiz, with the caregiver guessing a fact the person must remember, it can feel like a test. Keep the rules open and warm."
+  - q: "What can the person think of in twenty questions?"
+    a: "Simple, familiar things work best: a fruit, an animal, a tool, a type of flower, a piece of furniture, or a place they know well. Avoid abstract ideas, names of people and anything that could cause sadness."
   - q: "O bɛ kɛ cogo di ni mɔgɔ tɛ se ka jaabi 'ɔwɔ' walima 'ɔnɛ' ye?"
     a: "Aw bɛ kɛ sɛgɛn ni kɛ, i ko ka bɔ ɲɔ ka ɲɔ ɲɔ ni kɛ. Aw bɛ ɲininkali fɔ ka kɛ i ka kɔnɔ ye, ka jaabi ni ɲɔ, ni dɛ, walima kuma dɔ."
   - q: "Dementia la mɔgɔ kumakan wɛrɛw bɛ yen wa?"
@@ -50,7 +54,7 @@ Kumakan kɔnɔ, mɔgɔ dɔ bɛ ɲinin ani mɔgɔ dɔ ka kan ka dɔn. O bɛ demen
 
 [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) bɛ ci kɛnɛya kɔrɔw ye ka kuma gɛlɛya tɛ, ka kuma dɔ kɔrɔ fɔ kelen kelen, ka kuma ni hinɛ ni ɲɛnamaya ye. O kɔrɔw bɛ ɲininkali kɛ.
 
-## Ɲininkali 20 cogo di ni hinɛ ye
+## How to play twenty questions, gently
 
 1. **Ka dɔ sugandi** mɔgɔ ka ɲɛnamaya kɔnɔ, i ko dugukolo jɛɲɔgɔnw, sɛnɛ, bagan walima kɔgɔji.
 2. **A ka dɔ hakili kɔnɔ** ka a fɔ jɛkulu, walima ka kɛnɛya dɔ jɛkɛ, i kana a ka kuma ɲini.

@@ -4,8 +4,8 @@ seoTitle: "Dementia i Askem Blong Go Bak Long Haos: Wanem Blong Talem"
 description: "Wanem nao i mekem man we i gat dementia i askem blong go bak long haos, wanem blong talem, ol kwaet aktiviti, mo hao blong keepem hem sef."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Taem wan man we i gat dementia i stap askem blong go bak long haos, "haos" i
   minim wan fílin blong save sef, o wan ples long taem bifo, i no minim wan
@@ -29,7 +29,7 @@ faq:
   - q: "Hem i stret blong talem se bambae yumi go bak long haos bihaen?"
     a: "Ol famli mo ol oganaezesen blong dementia oli no sem long hem. Plante oli stat wetem trutful komfot mo redirection, mo oli save yusum wan gentel tingting we i no tru nomo taem trutful i nomo bambae i mekem man ya i fílin bad we hem i no save wakem. Wanem we yu jusum, yu mas kaen mo stedi, mo yu nomo mas makhaf long fílin blong hem long wok blong hem."
   - q: "Wanem sipos oli traem blong lusum haos?"
-    a: "Stap kwaet mo wakabaot wetem hem, yu no mas blokim hem; wan short wakabaot i save kalmem fílin blong hem. Redim ol stap blong sefti bifo, olsem wan ID bregle, dua bel, mo wan niu klos fotu blong hem. Sipos hem i lus, kisim saes wok long hem tuwe, mo kolem kolem emergency namba sipos yu no save faenem hem insaed long 15 minit, mo talem se man ya i gat dementia."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Taem wea mi save kolem doctor?"
     a: "Kolem doctor blong hem kwik sipos askem o konfiuzen i kamap wantaem, o i kam wosaen tumas long ol aoa o ol dei, namely sipos i gat hot, nyufala medisin, o ol saen blong UTI. Wantaem konfiuzen i save kam from delirium, we i nidim kwik help. Kolem emergency namba sipos eniwan i stap long danger."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Askem blong go bak long haos i save kamap long wakabaot i go nating. [Alzheimer'
 - Wan niu klos fotu blong hem, mo wan lis blong ol ples we hem i save go, olsem wan hom blong bifo o wok ples.
 - Talem ol gud nebe, mo givim ol namba blong yu long olgeta.
 
-**Sipos hem i lus:** stat faenem hem kwik; Alzheimer's Association i talem plante man i save faenem insaed long 1.5 mail. Sipos yu no faenem hem insaed long 15 minit, kolem emergency namba mo talem se man ya i gat dementia. Kolem emergency namba kwik sipos eniwan i stap long danger.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Wanem taem mi save kolem doctor?
 

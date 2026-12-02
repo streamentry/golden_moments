@@ -55,9 +55,9 @@ health: true
 
 Гьарай гIелмуяз гьабулъ гIадин:
 
-- **Наблюдение гьабулел гIелмуяз ахъ рахъарал.** Комиссия бихьулел 58 гIелмуяз, гьарулел инсанзабилъ гьабулел гIадин, физкультура гьабулел инсанзабилъ деменция бугъа гьарулел хатар ахъ 20% кIудиял. Кьуру гьарулъ гIадин гьабулел, гIадин гьабулел инсанзабилъ ва гьабулъ физкультура гьабулел инсанзабилъ.
-- **Гьарай гIелмуяз ахъ тIадаб.** Комиссиялъ гьабулъ гIадин, гьабулъ гIалат гьарулел хатар кIудиял бугел. Деменциялъ гьарулел мозгьалъул гьабулел гIадин цIияб, диагноз рахъарал соналъ гьабулъ, гIадин инсанзабилъ гьабулъ гIалат.
-- **Тестал гьабулъ гIадин гIелмуяз.** Гьарулел тестал гIадин: 945 кIудиял инсан, гьарулел гIадин 78 соналъ, гьабулел 5 соналъ ракьалъ гьабулел физкультура ва гьарулел гIадин хъвагIи гьабулел гьаракъ. Ахирал, гIелмуяз гIадин гьабулъ гIадин, гьабулел инсанзабилъ гьарулъ гьабулел гьаракъ гIелмуяз тIадаб.
+- **Observational studies point one way.** A review of 58 studies, discussed by the Commission, found that physically active people had about a 20% lower risk of dementia. The biggest difference was between people who were almost completely inactive and those who did at least some activity.
+- **The link may run both ways.** The Commission notes that being inactive may raise risk. It also notes that the early brain changes of dementia, which start years before diagnosis, may make people less active.
+- **Trials are less clear.** In one trial, 945 older adults with an average age of 78 were assigned to five years of twice-weekly supervised exercise or to a comparison group. At the end, thinking skills did not differ clearly between the groups. Many people in the comparison group were also active, which makes the result harder to read.
 
 [Национальный институт старения (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) гьабулъ гIадин: физкультура ва Альцгеймерлъ гьарулел хатарал гIелмуяз бихьулъ гьаракъ тIадаб, ва физкультура деменция хъуца рахъарал тIадаб гIелмуяз гьабулъ гIадин. Амма физкультура гьарулел хатарал рекIел: рахъарал, депрессиялъ, диабетал, гIалатлъа давлениялъ ва инсульт гьабулел. Гьарулел гIадамал гьабулел гIадин, гьарулъ гIадин гьарулел хатарал.
 
@@ -65,7 +65,7 @@ health: true
 
 ## КIудиял инсанзабилъ физкультура гьабулъ гIадин?
 
-[CDC-ил гьаракъ 65 соналъ кIудиял инсанзабилъ](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) гьабулел 3 гьарулел физкультура ахъ рекIел:
+The [CDC's guidance for adults 65 and older](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) suggests three kinds of activity each week:
 
 | Гьарулел | Соналъ гьабулел | Мисалал |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ health: true
 
 ## Баланс ва рахъарал безопасность
 
-Рахъарал гIадин ва хатарал. [CDC гьабулъ](https://www.cdc.gov/falls/data-research/facts-stats/index.html): кIудиял инсанзабилъ соналъ кьуру 25% рахъарал, амма 50%-лъ кьуру духтурлъ гьабулъ. Бихьулел рахъарал гьарулъ рахъ гьабулъ 2 гIадин. CDC гьабулел хатарал:
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - Кьуру ва кьуру гьарулел мускулал
 - Гьарулел гIадин ва балансалъ гьабулел тIадаб

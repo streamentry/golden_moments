@@ -79,8 +79,14 @@ health: true
 
 Cochrane ރިވިއުތަކުން، ލިބެން ހުރި އެންމެ ރަނގަޅު ޓްރަޔަލްތައް އެއްކޮށް ބަލައިގެން، މަދުވެގެން 12 ހަފްތާ ދެމިގެން ދިޔަ ކޮމްޕިއުޓަރ ޓްރެއިނިންގ ދިރާސާ ކޮށްފިއެވެ:
 
-- **65 އަހަރުން މަތީގެ ސިއްހީ ބަޔަކު:** 1,183 މީހުން ހިމެނޭ 8 ޓްރަޔަލްއެވެ. ހެއްކުގެ މިންވަރަކީ ދަށް ނުވަތަ ވަރަށް ދަށް މިންވަރެކެވެ. ޓްރެއިނިންގ ނިމުނު ވަގުތުން ވަރަށް ކުޑަ ފައިދާއެއް ލިބިދާނެއެވެ. ނަމަވެސް އެ ފައިދާ ދެމިގެން ދާ ކަމަށް ސާފު ހެއްކެއް ނުފެނުނެވެ ([ސިއްހީ އިސްބޭފުޅުންނާ ބެހޭ Cochrane ރިވިއު](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **މަޑުވަރަށް ވިސްނުމުގެ މައްސަލަ ހުރި މީހުން (mild cognitive impairment):** 660 މީހުން ހިމެނޭ 8 ޓްރަޔަލްއެވެ. އެއްވެސް ޓްރަޔަލެއްގައި މީހުންނަށް ފަހުން ޑިމެންޝިއާ ޖެހުނުތޯ ރިޕޯޓް ކުރެވިފައެއް ނުވެއެވެ. ނިންމުންތަކަށް އައުމަށް ހެއްކު ވަރަށް ދަށްވެއްޖެ ([mild cognitive impairment އާ ބެހޭ Cochrane ރިވިއު](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE ޓްރަޔަލްއިން ކޮން ކަމެއް ފެނުނު؟
 

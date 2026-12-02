@@ -68,11 +68,11 @@ Nea ɛboa ɛne sɛ wohu sɛdeɛ nneɛma sesa. [National Institute on Aging](http
 
 Adwuma a ɛgyina nimdeɛ a wɔasua dedaw so tena so kɔ yiye sen adwuma a ɛhia sɛ wɔsua foforo na wɔkora mu.
 
-- **Nneɛma a wɔayɛ bere tenten.** Alzheimer's Association ka sɛ obi betumi aka nnwom ketewa a ɔsuaa wɔ piano so mfe pii a atwam no. Knitting, sanding wood, shuffling cards, kneading dough ne folding laundry yɛ nneɛma a ɛte saa.
-- **Nnwom a wɔn ho asɛm dɔɔso ne dwom a ɔnim.** Nnipa bebree betumi akae nnwom a wɔyɛɛ wɔ wɔn mmofra mfe ne wɔn mfe 20 mu, nnwom a wɔka wɔ asɔredan ne nnwom a wɔka wɔ wɔn ayebisa da no. Hwɛ [adwuma a ɛfa nnwom ho](/activities/music/).
-- **Adwuma a wɔyɛ fie a ɛwɔ botae.** [NIA](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) kyerɛ nneɛma te sɛ hohoro ahama, sɛ wobɛhyehyɛ aduane, sɛ wobɛhyehyɛ nkɔnsɔnkɔnsɔn ne folding laundry sɛ adwuma a nnipa betumi anya anigye wɔ mu. Sɛ obi yɛ adwuma a ɛboa no, ɛyɛ no nokware.
-- **Ahunu ne ankasa a ɛmfa nkaeɛ nnye.** Sɛ wobɛtwe ntɛmntɛm kyerɛ mfonini a ɛfa ho no ɛyɛ mmerɛ sen sɛ wɔbɛka ne din firi nkaeɛ mu. Ɛno nti mfonini agyinamoa a nneɛma nyinaa wɔ hɔ yɛ papa sen nsɛmmisa.
-- **Nneyɛe a ɛyɛ ahosu.** Nneɛma a wɔbɛtwe, nkaeɛ, ahoɔden, nnuanom ne nnwom betumi aka obi bio wɔ nna a ɛnsɛ. Hwɛ [adwuma a ɛfa nneyɛe ho](/activities/sensory/).
+- **Long-practiced skills.** The Alzheimer's Association notes that a person may still play simple songs learned on the piano years ago. Knitting, sanding wood, shuffling cards, kneading dough and folding laundry are similar.
+- **Old songs and familiar music.** Many people still know every word of songs from their teens and twenties, hymns and the songs from their wedding. See [music activities](/activities/music/).
+- **Everyday jobs with a purpose.** The [NIA](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) lists washing dishes, setting the table, sorting socks and folding laundry among activities people may enjoy. Feeling useful matters.
+- **Recognizing rather than recalling.** Pointing to the matching picture is easier than naming it from memory. That is why picture games with everything in view work better than quizzes.
+- **The senses.** Texture, scent, warmth, taste and sound stay meaningful long after words get hard. See [sensory activities](/activities/sensory/).
 
 Nneɛma a ɛnyɛ yiye: nneɛma a wɔde bere ahyɛ mu, nsɛm foforo a ɛsɛ sɛ wɔsua, anaa nneɛma a ɛwɔ nkyɛnkyɛn pii a ɛsɛ sɛ wɔkae, anaa nsɛmmisa a ɛsɔ nkaeɛ hwɛ, te sɛ "Wokae obi yi?" Saa nneɛma yi de Alzheimer's a ɛyɛ den no bɛba ɛpam.
 

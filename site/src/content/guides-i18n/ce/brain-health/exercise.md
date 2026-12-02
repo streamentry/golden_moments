@@ -17,7 +17,7 @@ keyPoints:
   - "Шо ши шерашан физкультуран исследовани ма-доцча адамаш ду, цхьан сарле а, шен-шен кхетаме хӀорадуш цхьа гӀо кхетам ца хьаьжа."
   - "CDC-н 65 шераш сов адамашна хьаьжа: аэробни, мускулан силан а, балансан а дуьйцу. Цхьа физкультура цхьана ца дуьйцу, хӀора ду."
   - "Деменцин хьаьжа хӀорадуш, дуккха, шен-шен, хӀара ма дуьйцу физкультура, дийнахь ма дуьйцу сев а, ма шайна дуьйцу а хӀора гӀаь."
-  - "Шеран юкъ 65 шераш сов адамаш юкъ дуьйцу ахьа ша, балансан а, безан а хьаьжа гӀо дуьйцу."
+  - "More than one in four older adults falls each year, so balance work and a safe space come first."
 faq:
   - q: "Физкультура деменцин хьаьжа хӀора ма дуьйцу?"
     a: "Иза гӀо дуьйцу ца хьаьжа. Дукха тергамаш физкультуран деменцин хьаьжа хӀора гӀо дуьйцу, амма клиникан исследовани гӀо дуьйцучу, физкультура деменцин хьаьжа дуьйцу. Физкультурин дукха кхин ховш ду, иза цуьнан дӀахьедо."
@@ -106,7 +106,7 @@ health: true
 
 ## Баланс ва кхузан безам
 
-Кхузан дуьйцу дукха. [CDC дуьйцу](https://www.cdc.gov/falls/data-research/facts-stats/index.html): юкъ 1 дийнахь 4 старе адам дуьйцу, амма 2 кхин доктор ма дуьйцу. Цхьа кхузан дуьйцу, кхин дуьйцу. Кхузан дуьйцу:
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - Цанан ҫӀоьпа дуьйцу
 - Ма дуьйцу ва баланс

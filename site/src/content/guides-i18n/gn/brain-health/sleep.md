@@ -115,7 +115,7 @@ Ke ñemondoro omokangy avei oñangarekóvape. Ore [guía oñangarekóva rekoros�
 
 ## ¿Mba'e apytuha apnea rehegua?
 
-Apytuha apnea oheja pytuhẽ sa'i ke aja, hetajey peteĩ pyhare pukukue. NIA he'i noñepohanóiramo ikatu ogueru apañuãi tuguy presión yvate, stroke térã mandu'a ñemboguejy. Umi ta'ãnga apytépe oĩ ikororõ ha oñandu kane'õ ára pukukue, ha hetaiterei tapicha ndoikuaái orekóha. Lancet Commission omombe'u peteĩ jehechajey 11 jehapykueho rehegua, upépe umi tapicha oreko apytuha apnea oreko demencia riesgo tuichave 40% rupi. Heta umi jehapykueho ndohechái pe tuichakue tetekuéra rehegua, upévare pe joajuha ndoikatuvéi oñe'ẽ porã.
+Sleep apnea causes short pauses in breathing during sleep, often many times a night. The NIA says that if it is not treated, it can lead to problems such as high blood pressure, stroke or memory loss. Signs include loud snoring and feeling sleepy during the day, and many people do not know they have it. The Lancet Commission describes a review of 11 studies in which people with sleep apnea had about a 43% higher risk of dementia. Few of those studies accounted for weight, though, so the link is uncertain.
 
 Apytuha apnea ikatu oñemboaje ha oñepohano. NIA he'i peteĩ máquina CPAP oipytyvõ meme. Nde térã pe tapicha reñangarekóva ikororõiterei, opytu'úvo oñembo'y pytuhẽ, térã ikane'õiterei ára pukukue, emombe'u pohanohárape.
 

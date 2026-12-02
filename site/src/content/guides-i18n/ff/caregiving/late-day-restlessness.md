@@ -126,7 +126,7 @@ Heddo jamma, deeyɗin, tee mbaylitaa no newori. NIA ina wasiyaa yewtude e jamma,
 
 Alzheimer’s Association ina wasiyaa konngol wano « A hisii ɗoo » e « Miɗo yoomi sabu a seytike », tee ina wasiyaa ɓeydude annoore, leeltude e ustude geɗe ɓeydooje. Hoto ombiraa, hoto ɓada no feewi, hoto haɗaa neɗɗo on walla yeddondir e makko.
 
-So neɗɗo on fuɗɗii murtude, NIA ina wasiyaa heddoraade woɗɗi haa nde mbaydi ndii dartii. E caɗeele njamndi, noddu limoore njamndi nokkuure maa tee haal wonde neɗɗo on ina wuurdi e dementia.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Koolaaɗe amen dow [jokkondiral](/caregiving/communication-tips/) e [ko waɗaa so o wi’i alaa](/caregiving/when-they-say-no/) ina ngoodi ɓeydaande e konngol deeyngol.
 

@@ -18,7 +18,7 @@ summary: >-
 keyPoints:
   - "Omapekapeko womahongero womomutwe ye raisa kutja ovandu ve tjita nawa imbi mbi ve rihonga, nungwari oumbangi mbu mau raisa kutja ihi tji vatera mehupo randje eyuva arihe ounḓiṱi."
   - "Moruveze rwa ACTIVE, imba mba tjita omahongero womayakiro omahakahana pamwe nomarongerisiro wokuyarukira ko uriri omba va ri nozongaro ozonḓiṱi zondjepo yozondunge moure wozombura 20. Omahongero womayakiro omahakahana nokuhina omarongerisiro wokuyarukira ko, nomahongero wokuzemburuka nokuripura kaa ye raisa ihi."
-  - "Mo 2016, omuungure wa Lumosity wa suta oviṋa vyomayovi 2,000,000 vyoodola okuṱuna oumba mbwa za ku FTC wokutja kaa ri noumbangi mbwa yenene okuvatera omahungiriro wokutjaere ondjepo yozondunge."
+  - "In 2016, Lumosity's maker paid $2 million to settle FTC charges that it lacked the science for claims about delaying dementia."
   - "Kovandu mbe nondjepo yozondunge okaṱiṱi poo yokombanda, omarongerisiro womomutwe motjimbumba ye raisa ouwa ounḓiṱi moure woruveze orusupi mouripure, nouwa mbu ri po oukahu kokuhungira nokukara puna varwe."
   - "Omaṋangero wa Golden Moments owe ri owokunyanda nokukara noruveze puna varwe. Kaye ri omuti nu kaye tjaere poo kaye tjite kutja ondjepo yozondunge i kayende katee."
 faq:
@@ -28,8 +28,8 @@ faq:
     a: "Omapekapeko womombura 2026 ya tuurunga imba mba ri moruveze rwa ACTIVE kozondjivisiro za Medicare moure wozombura 20. Ovandu mba tjita omahongero wokutunguna ouhakahana nokukara norutavi rumwe poo ozengi rwomarongerisiro wokuyarukira ko va ri nongaro ondeu yondjepo yozondunge ndja munikwa okukapita otjimbumba tji tji ha hongererwe. Omahongero womayakiro omahakahana nokuhina omarongerisiro wokuyarukira ko, nomahongero wokuzemburuka poo wokuripura, kaa ye raisa otjiṋa otjinene."
   - q: "Oumize nozomaṋangero vi ri nawa komundu ngu ma hupu nondjepo yozondunge?"
     a: "Mavi yenene okukara nawa, indu omundu tje vi nyanda. Omarongerisiro womomutwe motjimbumba, nga kamburira mo omaṋangero womambo, oumize, ombosiro nohambasaneno, ye raisa ouwa ounḓiṱi moure woruveze orusupi mouripure nouwa mbu ri po oukahu kokuhungira nokukara puna varwe. Okunyanda, nu ha otjizemburukiro tjomakonḓononeno, otji tji sokukara ondando."
-  - q: "Ongwaye Lumosity tja sutisiwa i FTC?"
-    a: "Mo 2016, Federal Trade Commission ya vera Lumos Labs kutja ya tjita omahungiriro ohunga nomaṋangero wayo, nga kamburira mo okurwise oruteu rwezombura nondjepo yozondunge, nokuhina oumbangi mbwa yenene okuyevatera. Ehangano ra itavera okusuta oviṋa vyomayovi 2,000,000 vyoodola nokukara noumbangi mbwa zikama mbu ri po tji matji tjiti omahungiriro otja ingo moruyaveze."
+  - q: "Why was Lumosity fined by the FTC?"
+    a: "In 2016 the Federal Trade Commission charged that Lumos Labs made claims about its games, including delaying age-related decline and dementia, without the science to back them up. The company agreed to pay $2 million and to have reliable scientific evidence before making such claims in the future."
 sources:
   - title: "Impact of cognitive training on claims-based diagnosed dementia over 20 years: evidence from the ACTIVE study"
     publisher: "Alzheimer's & Dementia: Translational Research & Clinical Interventions (via PMC)"
@@ -80,8 +80,14 @@ Omapekapeko omanene womombura 2016 ya konḓonona omakonḓononeno nge ungurisiw
 
 Omakondononeno wa Cochrane, nga wonganisa omarorero omawa nga ri po, ya tara komahongero wokompiuta nge kambura oure wovivike 12 poo kombanda:
 
-- **Ovandu ovakohoke mbe ri moukangure ombwa, nozombura 65 kombanda:** omarorero 8 novandu 1,183. Oumbangi wa ri okanḓiṱi poo okanḓiṱi tjinene momuano. Mape ya pa kara ouwa ounḓiṱi kombunda yomahongero, nokuhina oumbangi mbu ri po oukahu wokutja u kara po ([Omakondononeno wa Cochrane, ovandu ovakuru mbe ri moukangure ombwa](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Ovandu mbe nouzeu ounḓiṱi mouripure:** omarorero 8 novandu 660. Kape nororero rumwe ndwa hungira kutja ovandu va ka muna ondjepo yozondunge, nu oumbangi kaa wa ri ounamasa okumuna oumune ([Omakondononeno wa Cochrane, ouzeu ounḓiṱi mouripure](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## Oruveze rwa ACTIVE rwa muna tjike?
 
@@ -108,7 +114,13 @@ Otjiṋa hi otjinanḓengu tji matji hepa omakonḓononeno warwe. Kaye ri ombang
 
 ## FTC ya tjere tjike ohunga na Lumosity?
 
-Mu Januar 2016, Lumos Labs, omuungure wa Lumosity, wa itavera okusuta oviṋa vyomayovi 2,000,000 vyoodola okuṱuna oumba wa Federal Trade Commission wokutja wa hungira ovizeze. FTC ya tjere kutja ehangano ra hungira, nokuhina oumbangi mbwa yenene, kutja omaṋangero wayo maye yenene okurundurura omuano omundu mu ma ungura poviungura na posikore nokutja maye yenene okurwise oruteu rwezombura, ouzeu ounḓiṱi mouripure, ondjepo yozondunge na Alzheimer's. Etwako ri ningira kutja ehangano ri kare noumbangi mbwa zikama mbu ri po tji matji tjiti omahungiriro otja ingo moruyaveze ([Omahungiriro wa FTC](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)).
+In January 2016, Lumos Labs, the maker of Lumosity, agreed to pay $2 million to
+settle Federal Trade Commission charges of deceptive advertising. The FTC said
+the company claimed, without adequate science, that its games could improve
+performance at work and school and could delay age-related decline, mild
+cognitive impairment, dementia and Alzheimer's. The order requires the company
+to have competent and reliable scientific evidence before making such claims in
+the future ([FTC press release](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)).
 
 Ehongero komaṱunḓu: kara noumune mbu ri nawa komuhoko ngamwa auhe womuṋangero, ouṱeṱu poo orutavi ndu ru kwizika okutjevera omuano mbu u zemburuka poo okutjaera ondjepo yozondunge.
 

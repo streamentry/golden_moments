@@ -129,7 +129,7 @@ health: false
 
 Alzheimer's Association вӧдитӧ тырвыйӧ видлавны дзоньвидзалунсӧ быд мортлы, кодлӧн эм олас мытшӧдъяс, торъя нин кор най лоӧны дзик виччысьтӧг. Family Caregiver Alliance сідзжӧ вӧдитӧ медводз йитчыны докторкӧд, сы вӧсна мый олас мытшӧдъяс вермасны лоны дзоньвидзалун помкаясӧн. Оз ков заводитны, дугдӧдны либӧ вежны пелӧссӧ докторкӧд либӧ фармацевткӧд сёрниттӧг.
 
-Кор кинкӧ лӧсявтӧмӧн либӧ эмась медбур отсӧг колан туйвизьяс, шуйтчӧй 112. NIA вӧдитӧ висьтавны диспетчерлы, мый мортлӧн эм деменция.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Позьӧ-ӧ, кор ми некод удж огӧ вӧчӧй?
 

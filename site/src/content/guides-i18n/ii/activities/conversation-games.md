@@ -13,7 +13,7 @@ keyPoints:
   - "ꈀꎹꌠꉬꀋꉆꌠꀋꄻꌠ、ꁧꇬꄻꌠ、ꀋꎪꌠꄉꑍꄻꌠꄮꌠ。ꌤꊿꀋꁨ，ꃅꐯꈁꌤꀋꁨ。"
   - "ꈀꎹꌠꉬꀋꉆꌠꌊꌠꄜꅔꎹꌠꀋꎪꏢꁱ，ꄆꄉꎆꌠꄿ、ꀋꎪꏢꁱꌤꅺꌠ、ꀋꎪꏢꁱꏃꌠꄉꁱꐥ。"
   - "ꄆꄉ「ꊿꀋꎪꌠꄿꌠ」ꌅꅍ「ꊿꀋꎪꎆꌠ」ꄉꄻꌠꃅꐯ，ꄻꈴꌠꀋꁧꀋꈁ。"
-  - "ꈀꎹꌠꉬꀋꉆꌠꀋꄻꎷꌠꐥꄷ，ꌤꃅꇬꑌꄚꃅꌠ。2 ꌅꅍ 3 ꃅꐯꄮꌠꈁꄿꌠ。"
+  - "End when the person loses interest. Two or three rounds is plenty."
 faq:
   - q: "ꆈꌠꁱꂷꉬꀋꉬꌋꂿꉐꌠꃅꐯꄻꌠꌤꃅꇬꌠꅐ？"
     a: "ꌠꅐ。ꈀꎹꌠꉬꀋꉆꌠꁱꐥꌠꐥ，ꀋꄸꌤꇬꀋꉆꌠꐥꄷ，ꌤꃅꇬꈁꄿꌠ。ꌤꇬꌠꄻꌠꐥꄷ，ꈀꎹꌠꉬꀋꉆꌠꌤꇬꌠꄉꄻꌠꐥ，ꈀꎹꌠꀋꌠꇬꇬꌠꄉꄺꌠ。ꌤꃅꇬꑌꄚꌠꌠꌅꅍꎷꎷꌠꄮꌠ。"
@@ -21,8 +21,8 @@ faq:
     a: "ꌊꌠꄜꅔꎹꌠꀋꎪꏢꁱꈁꄿꌠ：ꎆꌠꄿ、ꇬꊿ、ꀋꎪꏢꁱꌤꅺꌠ、ꇐꄿ、ꑱꀋꎪꏢꁱ、ꌅꅍꈀꎹꌠꁱꐥꌠꏃꌠ。ꀋꎪꏢꁱꀋꁱꐥꌠ、ꉬꀋꉆꃅꌠ、ꌅꅍꈀꎹꌠꉬꀋꉆꌠꀋꌠꇬꇬꌠꀋꎪꏢꁱꀋꁱꐥ。"
   - q: "ꈀꎹꌠꉬꀋꉆꌠ「ꌠꅐ」ꌅꅍ「ꀋꌠ」ꀋꄻꌠꐥꄷ，ꃅꏢꄉꄻꌠ？"
     a: "ꀋꎪꌠꄉꑍꄻꌠ、ꌤꏪꏦꌠꌅꅍꀋꌠꌠꄉꑍꄻꌠ、ꌅꅍꇁꄉꁱꌠꀋꎪꏢꁱꄉꑍꄻꌠꄮꌠ。ꉢꌠꄻꌠꁱꐥ，ꈀꎹꌠꉬꀋꉆꌠꈁꏦꁱꌠ、ꉰꌠ、ꌅꅍꄻꇬꊿꄉꄻꌠꄮꌠ。"
-  - q: "ꆈꌠꁱꂷꉬꀋꉬꌋꂿꉐꌠꃅꐯꄻꌠꌤꃅꇬꌊꏦꀋꁧꈁ？"
-    a: "ꀋꁧ。「ꊿꀋꎪꌠ」ꃅꐯꑌꄚ，2 ꀋꎪꏢꁱꄉꑍ，ꈀꎹꌠꉬꀋꉆꌠꊿꀋꎪꌠꄿꌠꄉꄻ。「ꊿꀋꎪꄿꌠ」ꃅꐯꑌꄚ，ꈀꎹꌠꉬꀋꉆꌠꁱꐥꌠꁧꇬꄻ。Golden Moments ꌠꃅꐯꄻꌠꀨꁱꌤꃅꇬꌠꄜꅔꎹꌠꁧꇬꄻꌠꃅꐯꄉꑍ，ꌤꃅꇬꀋꎪꏢꁱꇁꄉꄉꇬꄮꌠ。"
+  - q: "Are there other conversation games for seniors with dementia?"
+    a: "Yes. 'This or that' asks which of two things they prefer. 'Would you rather' asks for an opinion. A card game with open prompts, such as Golden Moments' conversation cards, invites stories about everyday life."
 sources:
   - title: "Communicating With Someone Who Has Alzheimer's Disease"
     publisher: "National Institute on Aging"
@@ -74,11 +74,11 @@ health: false
 
 ## ꃅꐯꄻꌠꌤꃅꇬꌊꏦ
 
-- **ꊿꀋꎪꌠ。** 2 ꀋꎪꏢꁱꄉꑍ，ꈀꎹꌠꉬꀋꉆꌠꊿꀋꎪꌠꄿꌠꄉꄻ：ꅉꌠꌅꅍꉂꈧ、ꁧꌠꌅꅍꅉꌠ、ꇐꎎꌠꌅꅍꃅꎎꌠ。ꄻꈴꌠꀋꁧꀋꈁ。
-- **ꊿꀋꎪꄿꌠ。** ꌠꌠꌅꅍꎷꎷꌠꃅꐯꄻ：「ꄿꏃꌠꄿꌠꌅꅍꊐꌠꄿꌠꄿꌠ？」
-- **ꃅꐯꌤꇐꄻ。** ꁱꐥꌠꃅꐯꌤꇐꄻꌠ。ꉪꑳꌠ [ꃅꐯꌤꇐꄻꌠꌤꃅꇬ](/activities/finish-the-saying/) ꎭꌠ。
-- **ꏃꌠꃅꌠꄉꀨ。** ꈀꎹꌠꉬꀋꉆꌠꎆꌠꏃꌠ、ꊐꌠ、ꌅꅍꏃꌠꄉꀨ，ꉢꌠꄮꎭꌠ。
-- **ꃅꐯꄻꌠꀨꁱ。** ꉪꑳꌠ [ꃅꐯꄻꌠꀨꁱ](/games/conversation-cards/) ꌠꄜꅔꎹꌠꁧꇬꄻꌠꃅꐯꄉꑍ，ꌤꃅꇬꀋꎪꏢꁱꇁꄉꄉꇬꄮꌠ。
+- **This or that.** Offer two options and ask which they prefer: tea or coffee, the mountains or the sea, a red dress or a blue one. There is no right answer.
+- **Would you rather.** Ask a gentle, light question: "Would you rather have a picnic or a dinner out?"
+- **Finish the saying.** A familiar phrase with the ending left open. Try our [finish-the-saying games](/activities/finish-the-saying/) for a guide.
+- **Name the place.** Ask them to describe a favorite room, town or view, and invite you to picture it too.
+- **Open prompt cards.** Our [conversation cards](/games/conversation-cards/) give open prompts by theme, printable for the table.
 
 ꁱꐥꌠꁧꇬꄻꌠꃅꐯꌊꏦꄿꌠꐥꄷ，[ꁱꐥꌠꁧꇬꄻꌠꃅꐯ](/activities/reminiscence-questions/) ꎭꌠ。ꌤꇬꌠꌤꃅꇬꌠꌠꌅꅍꎷꎷꌠꄉꄻꌠꄿꌠꐥꄷ，[ꆈꌠꁱꂷꉬꀋꉬꌋꂿꀋꂷꏣꌠꌤꇬꌤꃅꇬ](/activities/trivia/) ꎭꌠ，ꊿꌠꁱꐥꌠꄉꑍ，ꌤꊿꀋꁨ。
 

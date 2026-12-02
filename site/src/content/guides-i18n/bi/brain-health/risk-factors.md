@@ -14,7 +14,7 @@ summary: >-
   we nating i kea long hem. Olgeta oli gat konekson wetem abaot 45% long ol kes
   blong dementia long wol, be i no gat garanti long wan man nomo.
 keyPoints:
-  - "Ol 14 factor oli kasem fulfala laef: wan long fastaem laef, 10 long midol laef mo 3 long las laef."
+  - "The 14 factors span a whole life: one in early life, ten in midlife and three in later life."
   - "Lus blong herem mo hae LDL kolesterol long midol laef, eni wan i gat konekson wetem abaot 7% long ol kes blong dementia long wol, hemia ol bigfala ses long ol factor."
   - "Ol presentej ya oli ol estimet blong ol pipol, we oli tingting se wanem i kosem samting i kasem. Sam konekson oli save kosem samting nomo i wan pat."
   - "Ej mo jenes, we nating man i save jenisim, tu oli bigfala risk factor. Taem yu lukaotem 14 risk ya, i no gat garanti se wan man bambae i no kasem dementia."
@@ -112,10 +112,19 @@ From ej mo jin oli gat bigfala paot, plante man we oli no gat eni long 14 risk f
 
 Konekton wan risk factor wetem dementia i no sem wetem pruvum se jenisim risk ya i redyus risk blong dementia. Hemia nomo sam example blong wanem trael evidens i stap long hem:
 
-- **Presa.** Long trael SPRINT MIND, wan lelebet presa goal i redyusim mail cognitive impairment long strong wei. Be i no redyusim probable dementia long strong wei, maet from trael i smol tumas blong soem hemia ([SPRINT MIND long JAMA](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
-- **Masin blong herem.** Lancet Commission i talem wan trael blong masin blong herem we i go 3 ye, we i no soem eni nambawan jenis long tingting, be i gat benefit long wan grup blong ol man we oli gat hae risk. Ol stadi we oli folem ol man long taem oli soem se yusum masin blong herem i gat konekson wetem loe risk. Gaed blong yumi long [herem](/brain-health/hearing/) i gat moa.
-- **Fizikol muvmen.** Nasonol Institiut blong Olfala Man i talem se i no gat enaf klinikol trael evidens blong talem se wok i save stopem o slouem mail cognitive impairment o Alzheimer, be sam stadi i soem se i save helpem long ol jenis we oli kasem ol olfala man.
-  ([NIA long stopem Alzheimer](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)).
+- **Blood pressure.** In the SPRINT MIND trial, a lower blood pressure goal
+  significantly reduced mild cognitive impairment. It did not significantly
+  reduce probable dementia, though the trial may have been too small to show
+  that ([SPRINT MIND in JAMA](https://pubmed.ncbi.nlm.nih.gov/30688979/)).
+- **Hearing aids.** The Lancet Commission describes a three-year hearing aid
+  trial that found no overall effect on thinking, but a benefit in a subgroup of
+  people at higher risk. Studies that follow people over time link hearing aid
+  use with lower risk. Our [hearing guide](/brain-health/hearing/) has more.
+- **Physical activity.** The National Institute on Aging says there is not
+  enough clinical trial evidence to conclude that exercise can prevent or slow
+  mild cognitive impairment or Alzheimer's, though some studies suggest it may
+  help with age-related decline
+  ([NIA on preventing Alzheimer's](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know)).
 
 Ol longfala trael we oli wetem dementia blong kamap, oli slow mo oli kosum plante, so long plante factor, we bambae i kam moa long ol stadi we oli folem ol man long ol ye. Hemia i yusful, be i wik moa long trael.
 

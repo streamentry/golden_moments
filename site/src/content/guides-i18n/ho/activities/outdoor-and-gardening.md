@@ -4,8 +4,8 @@ seoTitle: "Gaden bona Natu Gaudia Dementia Edia"
 description: "Gaden bona natu gaudia lalohadai dementia tauhanidia edia, dala namodia, haumanu herevadia, bona dia mataurai daladia."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Gaden gaukara bona natu ai noho gauna be dementia tau ta mai haheauka
   gaudia diba. Ranu henia, au helai gado ai hadododia, aurore haginia, au
@@ -25,7 +25,7 @@ faq:
   - q: "Edena lau dementia tau ta dina siahu ai naria namonamo?"
     a: "Dabala eiava adorahi dina hadikana ai raka lao, nega maragina noho, bona ranu henia nega momo. Kerukeru, kwara badana, dabua maragina, bona sunscreen gaukaralaia. Tau badadia be dina siahu hahedinaraia diba, bona kwarana auka, mata giro, eiava boka auka be toana diba. Unai gaudia do oi itaia neganai, ruma ai vareai bona tau ia hahadikana."
   - q: "Edena ai natu ai raka lao, bema ia raka heau?"
-    a: "Nega ibounai tau ia ida noho, gaden koukouna ai ikou gauna gaukaralaia, bona tau ia ena ladana, noho gabuna, bona oi emu phone namba ia abia noho totona ID bracelet eiava ID ia abia. Tau ia ena laulau matamata ia abia noho. Bema tau ia do ia boio, Alzheimer's Association ese e gwaumu, bema minute 15 lalonai do ia davaria lasi, 111 boiria."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Bema ai eda gaden lasi?"
     a: "Varanda ai gado toi, windo gado, eiava aniani pata ai aurore gado be namo. Park, public gaden, eiava community gaden ai raka lao diba. Natu ai helai bona manu ena regena kamonai gauna danu be natu gaudia ta."
 sources:
@@ -44,6 +44,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -113,13 +116,13 @@ Natu negana dina herevana itaia. NIA ese e gwaumu, tau badadia be [dina siahu ha
 - **Sunscreen gaukaralaia.** NIA ese e gwaumu, broad-spectrum SPF 15 eiava bada, dina lalonai lou henia.
 - **Kerukeru abia hidi.** Gado gaukara pata au kerukuruna eiava umbrella henunai atoa.
 - **Nega maragina noho.** Dina siahu neganai, natu ai nega maragina be namo.
-- **Toana itaia.** NIA ese e gwaumu, kwara hisihisi, kwarana auka, mata giro, eiava boka auka be dina siahu hahedinaraia toana diba. Dementia tau ta be ia haheauka lasi hereva lasi diba, unai dainai ia ena vairana bona kara itaia. Ruma ai vareai, ranu bona dabua hadikana ai hahadikana, bona bema ia namo lasi haraga, muramura taudia edia heduru abia. Heat stroke, bamona keto, kwarana auka, eiava kopi kaukau bona kakakaka, be haraga gauna: 111 boiria.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Keruma danu be gau badana. Keruma neganai, natu ai nega maragina noho, bona imana aena haheauka bona kaukau noho totona naria.
 
 ## Edena ai natu ai lao neganai raka heau naria?
 
-Natu ai neganai, nega ibounai tau ia ida noho. Alzheimer's Association ese e gwaumu, [dementia tauhanidia 10 amo 6](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) be nega ta ai raka heau, bona momo be nega momo ai karaia. Inai be nega ibounai ai vara diba.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA ena [raka heau bona boio dainai herevadia](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) ai:
 
@@ -131,7 +134,7 @@ NIA ena [raka heau bona boio dainai herevadia](https://www.nia.nih.gov/health/al
 
 Alzheimer's Association ese e gwaumu danu, ruma lalonai bona natu ai raka namonamo gabudia karaia, bona raka heau goada negadia ai gaudia hahegeregerea. Gaden koukouna ai raka maragina be adorahi ai heau lasi noho dalana ta. [Adorahi ai heau lasi noho](/caregiving/late-day-restlessness/) ena pesi itaia.
 
-Bema tau ia boio, Alzheimer's Association ese e gwaumu, kahirakahira gabudia ai tahua haraga, bona bema minute 15 lalonai ia davaria lasi, 111 boiria. Police hamaorodia, tau ia be dementia ia abia.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Edena lau gaden gaukara haidaua negadia idia haidau neganai?
 

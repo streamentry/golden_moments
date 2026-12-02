@@ -127,7 +127,7 @@ Oi noho metauna, oi hagoadaia, bona metauna oi haidaua. NIA e gwaumu, gado metau
 
 Alzheimer's Association e gwaumu hereva hegeregere "Oi be inai ai oi namo" bona "Oi e badu lau kamonai, lau dika," bona e gwaumu diari oi habada, oi raka metauna, bona hekwakwanai oi hahemaraua. Tauna oi koua lasi, oi kahilakahila lasi, oi dogoatao lasi, o ia ida oi heai lasi.
 
-Bema tauna e badu momo, NIA e gwaumu, unai kara e dokona ela bona oi noho daudau. Bema kerere bada, 111 oi boiria bona oi hamaoroa tauna be dementia amo e noho.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Emu hereva totona, oi itaia [hereva namodia](/caregiving/communication-tips/) bona [bema ia "las" e gwaumu](/caregiving/when-they-say-no/).
 

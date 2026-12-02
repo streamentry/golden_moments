@@ -20,8 +20,8 @@ keyPoints:
   - "Хан а, гена а, цхьа адам ца хийца. 14 риск ма-тохар ца хуьлу, цхьа адам деменцех ца кхеташ."
   - "Шерий, сахьт дешна а, ӏаьвен чов а ма-тохар кхочуш лу. Аш доктора хьо ала дӀахоьхьа."
 faq:
-  - q: "Деменцин 14 хийцахь долу риск-фактор цхьаьна ма ю?"
-    a: "2024-чу шарахь Lancet-комиссин цхьаьна: кӏезиг белхан дуьххьара, хьо хьаьста, LDL холестерин, депрессси, кӏуьйгах эшам, физически дохо, шерий, гӏа, юккъера хенан шерий, хьо луьйш, ӏаьвен чов, шерийн тӏехь, социальни сохьталлам, дуьхьал чухьо ма-тохар ӏаьвен. Аш дуккха адамаш дукхаллин дакъа 45% хьо кхеташ."
+  - q: "What are the 14 modifiable risk factors for dementia?"
+    a: "The 2024 Lancet Commission named less education, hearing loss, high LDL cholesterol, depression, traumatic brain injury, physical inactivity, diabetes, smoking, high blood pressure, obesity, excessive alcohol, social isolation, air pollution and untreated vision loss. Together they are linked with nearly half of dementia cases worldwide."
   - q: "Деменцин мила дукха риск-фактор ю?"
     a: "Дуне дуккхачу адамна хьо тӏехь, Lancet-комиссин кхетам: юккъера хенан хьаьста а, LDL холестерин а, 7% хьо кхеташ, тӏаьхьа кӏезиг белхан дуьххьара а, социальни сохьталлам а, 5% хьо кхеташ. Цхьаьна адамна мила дукха ю, аш хан а, дохо а хьо тӏехь. Доктор лаьттан хьо хьо кхетош."
   - q: "2024-чу шарахь кхо риск-фактор ма-тохар ю?"
@@ -67,22 +67,22 @@ health: true
 дуне дуккхачу деменцин дукхаллин 45% хьо кхеташ. Лаьттан фактор процент
 дуккха адамаш кхин риск долуш ю, цуьнан хьо тӏехь 45% хьо кхеташ ма ю.
 
-| Риск-фактор | Жизнан этап | Дукхаллин дакъа | Исследованеш хаам | Шу хан ду |
+| Risk factor | Life stage | Share of cases | What research links | What you can do |
 | --- | --- | --- | --- | --- |
-| Кӏезиг белхан дуьххьара | Шира хенан | 5% | Дешнан шерий дукха ю, риск дукха. Юккъера хенан хьо кхиъ ло, дешнан шерий дӀахьош, аш а хьо хийцахь. | Хан шу кхинчу кхин шу ма дешнан, хобба, курсаш, цхьаьна дохо: дешна, хобба. |
-| Хьо хьаьста | Юккъера хенан | 7% | Ца хьеш хьо хьаьста риск дукха ю. Исследованеш ахь хьо хьаьста хаам ю, риск лахь. | Хьо тӏехь хьаьста шу хьо доктора ала. Хьо хьаьста хьо аьлла, дӀаҳьаьхь. Хьаьстаийн кхин ло ца ло. |
-| LDL холестерин | Юккъера хенан (40 тӀехь) | 7% | Юккъера хенан LDL (ма дукха) холестерин риск дукха ю. Хийцахь ло статин, амма ахар хенан исследованеш аш ца гойтуш. | Доктора ала, шун холестерин хьо тӏехь ма-тохар, цуьнан хьо тӏехь аьлла. |
-| Депрессси | Юккъера хенан | 3% | Депрессси риск дукха ю. Ахар хенан депрессси деменцин цхьа хьелаш ю. | Доктора ала, хан хьо кхеташ хеттараш 2 кӏиранан тӏехь. Депрессси кхочушдан лу. |
-| Цкъа бӏаьрхьа | Юккъера хенан | 3% | Хьо кхеташ цкъа бӏаьрхьа, цхьа адам хан а, хьо а, спорт а, риск дукха ю. | Шлем тӏехь велосипедан, спортан хьо. Хьо бӏаьрхьа тӏехь доктора ала, хьо дӀахьош. |
-| Физически дохо ца дина | Юккъера хенан | 2% | Дохо дина, спорт дина адамаш деменцех ца кхеташ. Исследованеш дукха ца ю. | Хьо кхеташ дохо дика ю, цхьаьна дохо кхочуш. Шу [дохон хаам](/brain-health/exercise/) кхочушде. |
-| Диабет | Юккъера хенан | 2% | Диабет, юккъера хенан дуьххьара хьо кхеташ, риск дукха ю. | Сахьт дешна тӏехь ма-тохар. Диабет хьо бӏаьрхьа, шу доктора ала дӀахоьхьа. |
-| Шерий | Юккъера хенан | 2% | Шерий риск дукха ю. Шерийн дӀахьош адамаш, шерий ца дина адамашна риск ца лу. | Хьо тӏехь, шерий дӀасхьа лу: шу гӏо ма-тохар. Хан дӀасхьа кхочуш. |
-| Юккъера тӏехь ӏаьвен | Юккъера хенан | 2% | Юккъера хенан тӏехь ӏаьвен риск дукха ю. Цхьа гӏо шерий дӀахьош. | Юккъера хенан тӏехь, доктора ала шун хьо тӏехь ма-тохар. Тӏехь хьо тӏехь. |
-| Ӏаьвен чов | Юккъера хенан | 1% | Юккъера хенан ӏаьвен чов риск дукха ю, цуьнан диабет риск дукха ю. | Доктора ала шун тӏехь ӏаьвен дика ю. Кхин ӏаьвен ца дӀахьош, доктора консультаци ца дина. |
-| Дукха алкогол | Юккъера хенан | 1% | Дукха алкогол риск дукха ю. Дукха алкогол ца дӀахьош риск лахь. | Доктора ала, шун дика дукха ю, хьо дохо дукха ю. |
-| Социальни сохьталлам | Ахар хенан | 5% | Адамаш кхин ца хьо риск дукха ю. | Хьо кхин адамашца хан дӀахьош. Шу [социальни сохьталлам хаам](/brain-health/social-connection/) кхочушде. |
-| Ӏаьвен чов | Ахар хенан | 3% | Ӏаьвен чов ма тохар дукха ю, риск дукха ю. Исследованеш ӏаьвен дика ю, риск лахь. | Хьо ма дукха, политике ю. Хьо ӏаьвен чов кхочуш, дукха ӏаьвен дийцинарехь хьо хьаьста. |
-| Ма-тохар ӏаьвен | Ахар хенан | 2% | Ма-тохар ӏаьвен риск дукха ю. Цхьа сакхта исследование ю, катаракт операци риск лахь. | Хан хьо ӏаьвен тӏехь хан. Катаракт хьо кхочуш лу ма-тохар доктора ала. |
+| Less education | Early life | 5% | Fewer years of schooling is linked with higher risk. Being mentally active in midlife also appears protective, even for people with little schooling. | Keep learning and doing mentally engaging things at any age: reading, hobbies, classes, games with others. |
+| Hearing loss | Midlife | 7% | Untreated hearing loss is linked with higher risk. Studies that follow people over time link hearing aid use with lower risk. | Get your hearing tested. Ask whether hearing aids would help, and wear them if prescribed. Protect ears from loud noise. |
+| High LDL cholesterol | Midlife (from about 40) | 7% | High LDL ("bad") cholesterol in midlife is linked with higher risk. Observational studies link statin use with lower risk, but trials in later life have not shown this. | Ask your doctor whether your cholesterol should be checked and what, if anything, to do about it. |
+| Depression | Midlife | 3% | Depression is linked with higher risk. In later life, depression can also be an early sign of dementia. | Tell a doctor about low mood or loss of interest lasting more than two weeks. Depression is treatable. |
+| Traumatic brain injury | Midlife | 3% | Head injury at any age and from any source, including contact sports, is linked with higher risk. | Wear a helmet for cycling and contact sports. Ask about fall prevention. Rest and get checked after a head injury. |
+| Physical inactivity | Midlife | 2% | People who exercise and play sport are less likely to develop dementia. Trial evidence is still limited. | Ask what activity is safe for you, and find something you enjoy. See our [exercise guide](/brain-health/exercise/). |
+| Diabetes | Midlife | 2% | Diabetes, especially when it starts in midlife or lasts longer, is linked with higher risk. | Get blood sugar checked. If you have diabetes, work with your care team on managing it safely. |
+| Smoking | Midlife | 2% | Smoking is linked with higher risk. Studies find ex-smokers do not carry the same raised risk as people who keep smoking. | Ask about support to stop. It is worth stopping at any age. |
+| High blood pressure | Midlife | 2% | High blood pressure in midlife is linked with higher risk. Trials of blood pressure medicines suggest a modest lower risk of dementia or cognitive impairment. | Know your numbers. The Commission suggests a top number of 130 or lower from about age 40; ask what goal suits you. |
+| Obesity | Midlife | 1% | Obesity in midlife is linked with higher risk, and it also raises the risk of diabetes. | Ask your doctor about a healthy weight for you. Older adults should not diet to lose weight without medical advice. |
+| Excessive alcohol | Midlife | 1% | Heavy drinking is linked with higher risk. Cutting down from heavy drinking is linked with lower risk. | Ask what a safe limit is for you, especially with your medicines. |
+| Social isolation | Later life | 5% | Infrequent social contact is linked with higher risk. | Keep in touch with people in ways you enjoy. See our [social connection guide](/brain-health/social-connection/). |
+| Air pollution | Later life | 3% | Living with more air pollution is linked with higher risk. Studies link cleaner air with lower risk. | Mostly a matter for public policy. Check local air quality alerts and limit time outdoors on very polluted days. |
+| Untreated vision loss | Later life | 2% | Uncorrected vision problems are linked with higher risk. One large US study linked cataract surgery with lower risk. | Have regular eye exams. Ask whether problems such as cataracts can be treated. |
 
 ## Проценташ хаам хьо кхетарш ма-тохар?
 

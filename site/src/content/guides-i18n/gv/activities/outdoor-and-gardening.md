@@ -4,8 +4,8 @@ seoTitle: "Gareydys as obbraghyn cheu-mooie son mee-hushtey"
 description: "Earrooyn obbree gareydys as cheu-mooie da sleih ta cummal lesh mee-hushtey, lesh lhiabbeeyn troggit, gareydyn pot, as coyrleyn sauçhey son chiass, grian as shooyl ersooyl."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Foddee gareydys as traa cheu-mooie ve ny obbyr sheeoil, ennagh da’n
   phersoon t’ou kiarail er, ta cummal lesh mee-hushtey. Jean eab er ushtey
@@ -26,7 +26,7 @@ faq:
   - q: "Kys oddym freayll sauchey peiagh lesh mee-hushtey ‘sy chiass?"
     a: "Jean traa cheu-mooie son y voghrey ny’n astyr feayr, cum eh giare, as cur ushtey daue dy mennick. Jean reih scaa, edd mooar, eaddagh aashagh as scammylt-grieney. Ta sleih shinney ayns gaue smoo jeh doghan chiass, as foddee mee-ourys, mearey ny doghan ve nyn gowraghyn, myr shen gow stiagh as lhig daue feayraghey er y chooyl my hee oo ad."
   - q: "Kys oddys mayd goll magh my t’ad cliaghtey shooyl ersooyl?"
-    a: "Fann marish y phersoon ooilley’n traa, jean ymmyd jeh garey fencit lesh giat fo ghlass, as jean shickyr dy vel bracelet enney persoonagh oc ny enney persoonagh maroo. Freill jalloo noa ry-laue. My ta’n persoon ersooyl, ta’n Cheshaght Alzheimer coyrlaghey dy eam 999 mannagh vel ad er nyn geddyn cheusthie jeh 15 minnid."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Cre my ta gyn garey ain?"
     a: "Ta kuse dy photyn er porch, kishtey-uinnag, ny clea rassyn er boayrd y choggyl dy liooar. Foddee oo myrgeddin goll dys pairk, garey theayagh ny garey co-phobble. Ta soie cheu-mooie as geaishtagh rish eeanlee ny obbyr cheu-mooie myrgeddin."
 sources:
@@ -45,6 +45,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -114,7 +117,7 @@ Jean traa cheu-mooie cordail rish yn emshir. Ta’n NIA cur magh dy vel sleih sh
 - **Jean ymmyd jeh scammylt-grieney.** Ta’n NIA coyrlaghey SPF 15 ny syrjey, as eh y chur er reesht ayns y laa.
 - **Jean reih scaa.** Cur y voayrd chuirrey fo villey ny scaa-dorrys.
 - **Cum eh giare.** Foddee tammylt beg cheu-mooie ve dy liooar, er-lheh er laghyn cheh.
-- **Cur tastey da cowraghyn.** Ta’n NIA cur stiagh kione cramp, mee-ourys, mearey ny doghan myr cowraghyn foddee ve jeh doghan chiass. Foddee nagh jean peiagh lesh mee-hushtey ginsh dhyt dy vel ad neu-chesh, myr shen cur tastey da’n eddin as da’n ymmyrkey oc. Gow stiagh, lhig daue feayraghey lesh ushtey as eaddagh feayr, as fow cooney leigh my nagh vel ad ny share dy tappee. Ta builley chiass, lesh cowraghyn lheid as meehene, mee-ourys, ny crackan chirrym, jiarg, ny stayd er-lheh: cur eam da 999.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Ta emshir feayr scanshoil myrgeddin. ‘Sy gheurey, cum traa cheu-mooie giare as jean shickyr dy vel laueyn as cassyn çheh as chirrym.
 
@@ -132,7 +135,7 @@ Ta [coyrleyn yn NIA mychione shooyl ersooyl as goll er stray](https://www.nia.ni
 
 Ta’n Cheshaght Alzheimer coyrlaghey myrgeddin boaylyn cheusthie as cheu-mooie y chroo oddys ve er nyn ronsaghey dy sauchey, as obbraghyn y phleanal son y traa jeh’n laa tra ta mee-veeaynid smoo liklee. Foddee shooyl ayns garey sauchey, fencit ve cooie son mee-veeaynid fastyragh. Jeeagh er nyn giuide mychione [mee-veeaynid fastyragh](/caregiving/late-day-restlessness/).
 
-My ta’n persoon ersooyl, ta’n Cheshaght Alzheimer coyrlaghey dy ronsaghey yn boayl faggys er y chooyl as cur eam da 999 mannagh vel ad er nyn geddyn cheusthie jeh 15 minnid. Insh da ny meoiryn-shee dy vel mee-hushtey er y phersoon.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Kys oddym gareydys y chaghlaa myr ta reddyn caghlaa?
 

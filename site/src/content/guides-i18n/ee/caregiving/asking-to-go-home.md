@@ -4,8 +4,8 @@ seoTitle: "Dementia: Ne Wogblɔna Be Yeayi Aƒeme"
 description: "Nu si tae ame si le agbe nɔm kple dementia gblɔna be yeayi aƒeme, nu si nàgblɔ, nu bɔbɔewo siwo nàte ŋu awɔ, kple ale si nàkpɔ wo ta ne wodi be yewoadzo."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Ne ame si le agbe nɔm kple dementia gblɔna enuenu be yeayi aƒeme la, zi geɖe
   la, «aƒeme» fia dedienɔnɔ ƒe seselelãme alo teƒe aɖe si le tsã, menye xɔ aɖe
@@ -29,7 +29,7 @@ faq:
   - q: "Enyo be magblɔ be míayi aƒeme emegbe a?"
     a: "Ƒomewo kple habɔbɔ siwo kpɔa dementia dzi la ƒe susu to vovo. Geɖe dzea egɔme kple akɔfafanyawo siwo nye nyateƒe kple mɔfiafia bɔbɔe, eye wodzraa aʋatso fafɛ ɖo na ɣeyiɣi siwo me nyateƒea agblẽ nu le ame si ŋu nèle kpɔm ŋu ko. Nu ka ke nètia hã, wɔ nu kple dɔmenyo eye nànɔ anyi ɖe eŋu, eye mègaɖe alɔme le woƒe nukpɔsusu ŋu o."
   - q: "Nuka mawɔ ne wodi be yewoadzo le aƒea me?"
-    a: "Fa tu eye nàzɔ kpli wo ɖeɖe be màxe mɔ na wo o; azɔlizɔzɔ kpui aɖe ɖea dzodzroa dzi zi geɖe. Wɔ dedienɔnɔ ƒe afɔɖeɖewo do ŋgɔ, abe alidziblanu si dzi ŋkɔ kple wò telefon xexlẽdzesi le, ʋɔtru ƒe gbeɖiɖi, kple foto yeye ene. Ne womekpɔ wo o la, dze didi gɔme enumake, eye ne mèkpo wo le aɖabaƒoƒo 15 megbe o la, yɔ 112 eye nàgblɔ be dementia le ame si ŋu nèle kpɔm ŋu."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Ɣekaɣie wòle be mayɔ dɔdala?"
     a: "Yɔ woƒe dɔdala enumake ne biabia alo tɔtɔ dze egɔme kpata alo va le gbegblẽm wu le gaƒoƒo alo ŋkeke ʋɛ aɖewo me, vevietɔ ne dzoxɔxɔ, atike yeye alo adudɔléle ƒe dzesiwo le wo ŋu. Tɔtɔ si dzɔna kpata ate ŋu anye delirium, si hiã beléle kaba. Yɔ 112 ne ame aɖe le afɔku me."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Ne wogblɔ be yewoayi aƒeme la, ate ŋu ana woatsa azɔli ayi teƒe bubu. [Alzh
 - Foto yeye si te ɖe wo ŋu, kple teƒe siwo woate ŋu ayi, abe woƒe tsã aƒe alo dɔwɔƒe ene, ƒe xexlẽdzesi.
 - Gblɔe na aƒelikawo siwo dzi nèka ɖo, eye nàna wò telefon xexlẽdzesi wo.
 
-**Ne womekpɔ wo o:** dze didi gɔme enumake; Alzheimer's Association gblɔ be wokpɔa ame geɖe le kilometa 2.4 me. Ne mèkpo wo le aɖabaƒoƒo 15 megbe o la, yɔ 112 eye nàgblɔ be dementia le ame si ŋu nèle kpɔm ŋu. Yɔ 112 enumake ne ame aɖe le afɔku me.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Ɣekaɣie wòle be mayɔ dɔdala?
 

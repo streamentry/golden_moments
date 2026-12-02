@@ -55,7 +55,7 @@ health: false
 
 ## རྒས་སོའི་མི་དེ་ ལས་རིམ་ནང་ལུ་མུ་མཐུད་བཅའ་མར་གཏོགས།
 
-སྔ་སྐྱེས་འབའ་སྟོང་ཡོད་པའི་རྒས་སོའི་མི་ཚུ་གིས་ བྱིས་པ་བཟུམ་སྦེ་བལྟ་ནི་མི་འདོདཔ་ཨིན། [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) གིས་ མི་དེ་གིས་ད་ལྟོ་ཡང་འབད་ཚུགས་པ་དང་དགའ་མི་ལུ་གཞི་བཞག་སྟེ་ ལས་རིམ་ཚུ་མཐུན་སྒྲིག་འབད་ནིའི་སླབ་སྟོན་འབདཝ་ཨིན། ལོ་ ༥༠ ལྷག་ཙམ་ཡོད་མི་གི་དོན་ལུ་ འདི་ཚུ་འབད་འོང་:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **འཆམས་ཡོད་པའི་དགའ་ཤོས་ལས་རིམ་མུ་མཐུད་འབད།** དཔེར་ན་ ཤིང་ལས་ རྩེདམོ་ ཤོག་བྱང་རྩེ་ནི་ ཀི་དེབ་ཀློག་སྡེ་ ཡང་ན་ གླུ་ཚོགས་ ཉུང་ཙམ་གྱི་རོགས་རམ་དང་དུས་ཡུན་ཐུང་ཀུ་སྦེ་འབད་ནི།
 - **མཉམ་འཁོར་མི་དང་གཅིག་ཁར་འགྲུལ་བཞུད་ཡང་ན་སྐོར་རྒྱག་འབད།** ཁོང་གིས་ལེགས་ཤོམ་སྦེ་ཤེས་པའི་ལམ་ཐིག་ནང་ལུ།
@@ -68,7 +68,7 @@ health: false
 
 ## ཁོང་རང་གི་ལོ་ཚད་ཀྱི་དུས་སྐབས་ཀྱི་གླུ་དབྱངས་དང་དྲན་གསོ་ལག་ལེན་འཐབ།
 
-མི་གི་ ལོ་ ༢༠ དང་ ༣༠ དང་ ༤༠ ཚུན་གྱི་དུས་སྐབས་ཀྱི་གླུ་དབྱངས་དང་པར་རིས་ཚུ་གིས་ བཟང་བའི་ཚོར་སྣང་དང་འཇམ་སམ་གྱི་ཁ་བརྡ་འབད་ནི་ལུ་ཕན་ཐོགས་འབད་ཚུགས། ང་བཅས་ཀྱི་ [གླུ་དབྱངས་ཀྱི་ལས་རིམ་](/activities/music/) གྱི་ལམ་སྟོན་ནང་ གླུ་ཐོ་ག་དེ་སྦེ་བཟོ་ནི་ཨིན་ན་གསལ་བཀོད་འབད་ཡོདཔ་ཨིན། དེ་ལས་ [དྲན་གསོའི་ལས་རིམ་](/activities/reminiscence/) ཚུ་གིས་ དྲི་བ་མ་དྲི་བར་ པར་རིས་དང་ལོ་རྒྱུས་ཚུ་ག་དེ་སྦེ་མཉམ་སྦེ་བཤད་ནི་ཨིན་ན་སྟོནམ་ཨིན། རྒས་སོའི་མི་ལུ་མཐུན་པའི་རྩེདམོ་གི་དོན་ལུ་ ལཱ་ འགྲུལ་བཞུད་ མཛའ་གྲོགས་ དེ་ལས་བཟའ་ཚང་གི་སྐོར་ལས་ཁ་ཕྱེ་བའི་དྲི་བ་ཡོད་པའི་ [ཁ་བརྡའི་ཤོག་བྱང་](/games/conversation-cards/) ཚུ་འབད་བལྟ་བཏུབ།
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 བཟའ་ཚང་གི་པར་རིས་ལས་བཟོ་ཡོད་པའི་པར་རིས་ཆ་མཐུན་རྩེད་ནི་ཡང་ལེགས་ཤོམ་འབད་ཚུགས། ག་ཅི་སྦེ་ཟེར་བ་ཅིན་ པར་རིས་ཚུ་ མི་དེ་ལུ་གལ་ཆེ་བའི་མི་དང་ས་གནས་ཀྱི་ཨིན། [པར་རིས་ཆ་མཐུན་](/games/photo-pairs/) གིས་ པར་རིས་ཚུ་ གློག་འཕྲུལ་དེ་རང་གི་བརྡ་འཚོལ་ལྟེ་ནང་ལུ་བཞགཔ་ཨིན།
 

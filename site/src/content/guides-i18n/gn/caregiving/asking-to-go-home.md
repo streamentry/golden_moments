@@ -4,8 +4,8 @@ seoTitle: "Demencia ha ojerure jeýma ho hag̃ua hógape"
 description: "Mba'érepa peteĩ tapicha oñeñangarekóva demencia reheve ojerure ho hag̃ua hógape, mba'épa eréta, tembiapo omopytũva ha mba'éichapa oñangareko hese."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Peteĩ tapicha demencia reheve ojeruréramo jeýma ho hag̃ua hógape, "hógape"
   ikatu he'ise kyhyje'ỹ ha tekopyta, térã peteĩ tenda ymaguare, ndaha'éi peteĩ
@@ -29,7 +29,7 @@ faq:
   - q: "Iporãpa ja'e ichupe jaháta hógape upe rire?"
     a: "Familia ha aty oñangarekóva demencia rehegua iñirũ hína ko'ápe. Heta oñepyrũ py'apy ha ñemoirũ añetévape, ha oipuru ñe'ẽ mbegue añónte oiméramo añetegua ombyaieterei pe tapicha ndaikatúiva oñeha'ã. Mba'e rejapóramo jepe, ejapo mborayhu ha tekoporãme, ha ani reñe'ẽ vai hendive."
   - q: "Mba'épa ajapóta osẽséramo ógagui?"
-    a: "Epyta py'aguapýpe ha eguata hendive ani hag̃ua ejoko chupe; peteĩ jeguata mbykýva ikatu omopytũ. Eñembosako'i tekorosãrã mboyve, techapyrã peteĩ pulsera ohechaukáva, okẽ tyapu ha peteĩ ta'anga pyahu. Okañýramo, eheka pya'e, ha ehenói 911-pe neretopáiramo 15 aravo'ípe, emombe'u pe tapicha orekoha demencia."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Araka'épa ahenói va'erã pohanohára?"
     a: "Ehenói pya'e pohanohárape oñepyrũramo sapy'aitépe térã oñembohetáramo heta aravo térã ára pukukue, avei oĩramo akãnundu, pohã pyahu térã jehechauka infección urinaria rehegua. Ñemopytũvai sapy'a ikatu hína delirium ha oikotevẽ ñangareko pya'e. Ehenói 911-pe oĩramo oime vaíva tekorosãme."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -136,7 +139,7 @@ Py'apy'ỹ oñepyrũ térã oñembohetáva ka'aru pyahu rire hetave jey ojehero 
 
 ## Tekorosã osẽséramo
 
-Pe jerure ho hag̃ua hógape ikatu ogueraha peteĩ jeguata jeiké'ỹre. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) omombe'u seis peteĩteĩme 10 tapicha oñeñangarekóva demencia reheve oguatáta peteĩ jey jepe.
+Asking to go home can lead to wandering. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) estimates that six in ten people living with dementia will wander at least once.
 
 **Eñembosako'i mboyve:**
 
@@ -145,7 +148,7 @@ Pe jerure ho hag̃ua hógape ikatu ogueraha peteĩ jeguata jeiké'ỹre. [Alzhei
 - Peteĩ ta'anga pyahu hova rehegua, ha peteĩ tysýi tenda ikatúva oho, peteĩ óga térã tembiapo renda ymaguare.
 - Emombe'u ogaykekuéra jeroviáva, ha eme'ẽ chupe ne papapy.
 
-**Okañýramo:** eheka pya'e; Alzheimer's Association omombe'u heta tapicha ojejuhuha 1.5 milla jerére. Neretopáiramo 15 aravo'ípe, ehenói 911-pe ha emombe'u pe tapicha orekoha demencia. Ehenói 911-pe pya'e oĩramo oime vaíva tekorosãme.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Araka'épa ahenói va'erã pohanohára?
 

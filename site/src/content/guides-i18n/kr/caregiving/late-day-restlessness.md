@@ -126,7 +126,7 @@ Hangal kəman dəne, barga də, kuru lele ro faltəne. NIA ye hangal kəman lan 
 
 Alzheimer's Association ye mana adə-a: «Ndə na adə lan naptəro» kuru «Hangal nzakkata nəmma-a ngarəndi», kuru gulzəna kange-a kəlakəlane, lele dəne kuru kəla hangal nzakkata-a gana ro də. Kamdə-a na falro gərtəyin, zaktəyin au rotəyin ba, kuru kəlaŋkəla diyin ba.
 
-Kamdə gərgataa badizəyin ma, NIA ye hangal nzakkata dazəyin ro naptəro na cidiyen dəgə-a shawariro cedin. Kəla tajirwa sa, 112 bowone kuru kamdə dementia-a kərma lan zakkata-a fəletəgəne.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 [Manabe kəla](/caregiving/communication-tips/) kuru [shi «a'a» gulzəyin sa awo diyo](/caregiving/when-they-say-no/) cidiyen mana ngəla-a bayin.
 

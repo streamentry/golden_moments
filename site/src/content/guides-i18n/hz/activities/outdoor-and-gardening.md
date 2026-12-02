@@ -4,8 +4,8 @@ seoTitle: "Okurima nOviungura vyokombanda kDementia"
 description: "Omapangero wokurima nokukara pondje kovandu mbe na dementia, novikando vyokombanda, novikando vyomeva, nomakuma womaheero, eyuva nokuzemburuka."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Okurima nokukara pondje kwa sora okurira otjiungura otjivyoṱe nu tji tji
   tjiwika ku omundu ngu kara na dementia. Kamburira okuyeta omeva, okupanda
@@ -26,7 +26,7 @@ faq:
   - q: "Mbi sora vi okukwizika omundu ngu na dementia momahore?"
     a: "Pangera oruveze rwokukara pondje komuhuka poo kongurova otjihukire, ru kare orupe, nu vanga omeva rukwao. Huyira omuzire, otjipenda otjize, ozombanda ozondeeṋe, nosirafa yeyuva. Ovakururume novakurutje ve ri mondjeverero onene youvere womahore, nokururupuka, okutengerera poo okuhindwa komurungu kwa sora okurira omakuma, eye hi hiti mondjuwo nu huha rukuru tji wa muna omakuma nga."
   - q: "Mbi sora vi okuhita pondje tji tji zemburuka rukwao?"
-    a: "Kara pu omundu oruveze aruhe, tjita otjari ndji ri nomuverukiro poo omuunda u ri nomuvero wokupata, nu vara kutja we ri otjikwatise tjokutjivirisa poo u twere omukanda wokutjivirisa. Kara notjitwa otjape puo. Tji wa zemburuka omundu, oAlzheimer's Association wa tja okurira 10111 tji ve hiya munika mozominute omurongo na tano."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Tji tu hi na omuunda?"
     a: "Ovihande vyomikando kombanda yoranda, otjikando tjovimuti komuano, poo otjikando tjomavu kombanda yeranda yokombongarero kwa yenena. Wa sora rukwao okukaruka kotjari tjovandu, komuunda wovandu aruhe poo komuunda wotjimbumba. Okukara pondje okupuratesa ozonḓera rukwao otjiungura tjopondje."
 sources:
@@ -45,6 +45,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -114,7 +117,7 @@ Pangera oruveze rwopondje otja komahore. NIA wa tja ovakururume novakurutje ve r
 - **Tjita osirafa yeyuva.** NIA wa tja SPF 15 poo kombanda, nu tji patewa rukwao moure weyuva.
 - **Huyira omuzire.** Kamburira eranda rokupanda kehi yomuti poo kehi yotjipenda tjeyuva.
 - **Ru kare orupe.** Oruveze orupe pondje kwa yenena, tjimanga meyuva omahore.
-- **Tara omakuma womahore.** NIA wa tja okuhihira komurungu, okururupuka, okutengerera poo okuhindwa komurungu otja omakuma wouvere womahore. Omundu ngu na dementia kwa hi sora okukuraera kutja wa vera, eye tara komuano nomutjito we. Hiti mondjuwo, huha nomeva nosirafa omuhukire, nu kambura omuvatere wouvere tji a hi kwizike rukuru. Ouvere womahore womasenino, nomakuma otja okukokora, okururupuka poo onyama ndja kukuta, ouvere womberero: isa 10111.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Otjiheero rukwao tji ri nondjeverero. Moihukiro, tjita oruveze rwopondje ru kare orupe nu vara kutja omake nomainya ye kare omahuka nu omakukutu.
 
@@ -132,7 +135,7 @@ Omakuma wa NIA w[okuzemburuka nokuzauruka](https://www.nia.nih.gov/health/alzhei
 
 Alzheimer's Association wa tja rukwao okutjita ovikando vyomondjuwo novyopondje mbi sora okurihongwa moukoto, nokupangera oviungura koruveze rweyuva tji omuhinda u ri tjinene. Okuenda momuunda otjisemba nu u patwa kwa sora okurira otjipango otjiwa kokuhindwa kongurova. Tara emano retu ro[okuhindwa kongurova](/caregiving/late-day-restlessness/).
 
-Tji wa zemburuka omundu, Alzheimer's Association wa tja okukambura popezu rukuru nokurira 10111 tji ve hiya munika mozominute omurongo na tano. Kuraera ovapolisi kutja omundu u na dementia.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Mbi sora vi okukamburisa okurima otja tji vina tji runduruka?
 

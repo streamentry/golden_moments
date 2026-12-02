@@ -79,8 +79,14 @@ health: true
 
 Cochrane пӗтӗмлетӳсем, чи лайӑх тӗпчевсене пухса, 12 эрнерен ытла вӑхӑтра иртнӗ компьютер вӗренӗвне тишкернӗ:
 
-- **65 ҫултан тулли сывлӑхлӑ ҫынсем:** 1,183 ҫын хутшӑннӑ 8 тӗпчев. Фактсен пахалӑхӗ лаша е питӗ лаша пулнӑ. Вӗренӳ хыҫҫӑн пӗчӗк усӑлӑх пулма пултарать, анчах вӑл вӑхӑт иртсен те юлни ҫинчен уҫӑмлӑ факт ҫук ([Cochrane пӗтӗмлетӗвӗ, сывлӑхлӑ ват ҫынсем](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Вӑтамри когнитивлӑ йывӑрлӑхлӑ ҫынсем:** 660 ҫын хутшӑннӑ 8 тӗпчев. Нимӗнле тӗпчев те ҫынсенче деменци пуҫланнӑ-и тесе кӑтартман, фактсем пӗлтерӳ тума ҫителӗксӗр пулнӑ ([Cochrane пӗтӗмлетӗвӗ, вӑтамри когнитивлӑ йывӑрлӑх](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE тӗпчевӗ мӗн тупнӑ?
 

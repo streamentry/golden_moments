@@ -76,12 +76,12 @@ Peteĩteĩva ko'ã ñembosarái ojeike página web-gui oñemboguejy'ỹre. Hetav
 
 ## Mba'éichapa emboheko peteĩ aravo ñembosarái rehegua
 
-1. **Eiporavo peteĩ aravo kirirĩháme** pe tapicha opytu'úramo. Ka'aru puku jave hasyve ikatu heta tapichápe, upévare ehecha raẽ nde peguarã.
-2. **Eipuru pantalla tuichave.** Peteĩ tablet peteĩ yno'õhápe, térã peteĩ computadora navegador oñembotuicháva reheve, ndahasýive ojehecha ha ojejepoko.
-3. **Emboty ambue pestaña ha embogue marandu.** Umi marandu osẽ sapy'áva omondýi ha ikatu omohu'ã peteĩ aravo iporãva.
-4. **Eguapy pe tapicha ykére, ndaha'éi hova gotyo.** Oñondivepa ojehecha jave oñandu porãve ha ndaha'éi peteĩ aranduchauka.
-5. **Eñepyrũ peteĩ ñembosarái añoite, 5 térã 10 aravo'i pukukue.** Eheja pe tapicha topoko pantalla térã tohechauka, peẽ pejopyru jave.
-6. **Emohu'ã porã hag̃uáicha.** Emohu'ã peteĩ jey, upéi eñe'ẽ peteĩ ta'anga rehe térã eñe'ẽ chupe ho'u hag̃ua peteĩ y.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## Ñemigua ha tekorosã tembipuru'i oñondivepurúvape
 

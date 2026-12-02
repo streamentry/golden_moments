@@ -130,7 +130,7 @@ health: false
 
 Alzheimer's Association идараялъ маслигьат кьола хасияталъул гӀаламатал ругез, хасго гьел хабар лъачӀого баккани, тохтурзабазухъ тӀолабго сахлъи хал гьабизе. Family Caregiver Alliance идараялъги маслигьат кьола тӀоцебе тохтурасухъе ине, щай гурелъул хасияталъул захӀматлъабазул медицинаялъулаб гӀилла букӀине бегьула. Тохтурасухъ ялъуни фармацефтасухъ маслигьат гьабичӀого щибниги дару байбихьизе, чӀезабизе ялъуни хисизе бегьуларо.
 
-Чи хӀинкъиялда вугони ялъуни тохтурзабазул хехаб кумек хӀажатаб хӀал баккани, 112 телефоналде ахӀе. NIA идараялъ маслигьат кьола диспетчерасе чиясул деменция букӀин бицине.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Щибниги гьабичӀого тени бегьулищ?
 

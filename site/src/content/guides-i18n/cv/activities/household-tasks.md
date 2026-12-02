@@ -121,12 +121,12 @@ health: false
 
 Хӑрушсӑрлӑх — чи малтанхи япала, уйрӑмах кухньӑра. NIA [Альцгеймер чирӗпе аптаранакан ҫынсем валли килти хӑрушсӑрлӑх сӗнӗвӗсем](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips) ҫапла сӗнеҫҫӗ:
 
-- Таса тӑвас япалисене, ҫав шутра стиральной порошок капсулисӗсене те, ҫӳллӗ хурса хуплӑр е кӑларса пӑрахӑр. Вӗсем конфет пек курӑнма пултараҫҫӗ.
-- Ҫивӗчсене, хайчисене тата вӑйпа ӗҫлекен хатӗрсене ҫакӑннӑ вырӑнта упрӑр.
-- Плита тутӑчӗсем валли хӳтӗлевлӗ витӗмсем тата хӑй тӗллӗн чарӑнакан хатӗр лартӑр.
-- Духовка, тостер тата утюг патӗнче «Чарӑн» е «Питӗ вӗри» пек паллӑсем лартӑр, анчах вӗсем ҫунма пултарайман вырӑнта.
-- Вӗренес хӑрушлӑхне чакарма, шыв 8-мӗш хутӑчӗн температурамне 120°F (тӗрӗс 49 °C) таран лартӑр.
-- Илемлӗ улма-ҫырласене тата апат-ҫимӗҫ евӗрлӗ магнитсене кӑларса пӑрахӑр: вӗсем ҫимелли пек курӑнма пултараҫҫӗ.
+- Lock up or remove cleaning products, including laundry detergent pods, which can look like candy.
+- Store knives, scissors and power tools in a locked area.
+- Add safety knobs and an automatic shut-off switch to the stove.
+- Put "Stop" or "Very hot" signs near the oven, toaster and iron, placed so they cannot catch fire.
+- Set the water heater to 120°F to lower the risk of scalding.
+- Remove artificial fruit and food-shaped magnets, which may look edible.
 
 Ытти практикӑллӑ хӑнӑхусем те пулӑшаҫҫӗ:
 

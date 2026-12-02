@@ -60,7 +60,7 @@ Angĩkorwo mũndũ wendete nĩarĩ na Alzheimer’s, no gũkorwo nĩũmenyete at
 
 ## Hihi Alzheimer’s nĩ ngũrani na mũrimũ wa gũkĩrĩrwo nĩ maũndũ harĩ maũndũ ma gwĩka?
 
-Ti ngũũrani nene. Mũrimũ wa gũkĩrĩrwo nĩ maũndũ nĩ kiugo kĩnene, na mũrimũ wa Alzheimer’s nĩguo ũtũmaga andũ aingĩ makorwo naguo: [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/what-is-alzheimers) yugaga atĩ ũkoragwo ũrĩ gatagatĩ ka gĩcunjĩ kĩa 60 nginya 80 kĩa 100 kĩa andũ arĩa marĩ na mũrimũ wa gũkĩrĩrwo nĩ maũndũ. Ũndũ mũingĩ ũrĩa wandĩkĩtwo ũkoniĩ maũndũ ma gwĩka kũrĩ andũ marĩ na mũrimũ wa gũkĩrĩrwo nĩ maũndũ no ũhũthĩke harĩ Alzheimer’s, hamwe na [mataro maitũ 101 ma maũndũ ma gwĩka](/activities/ideas/).
+Not very. Dementia is the umbrella term, and Alzheimer's disease is the most common cause of it: the [Alzheimer's Association](https://www.alz.org/alzheimers-dementia/what-is-alzheimers) says it accounts for 60 to 80 percent of dementia cases. Almost everything written about activities for dementia applies to Alzheimer's, including our [101 activity ideas](/activities/ideas/).
 
 Ũndũ mwega wa kũmenya nĩ mũtaratara ũrĩa ũtũũgĩte wa kũgarũrũka. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-and-dementia/what-alzheimers-disease) ĩtaaragĩria atĩ Alzheimer’s yambagĩrĩria kũũragia icunjĩ cia thikĩrĩrio iria ikoniĩ kũririkana, na thutha-inĩ ĩkahũthĩra mĩario, ũtaũku na mĩtugo ya gũkomania na andũ angĩ. Alzheimer’s Association yugaga atĩ kĩmenyithia kĩrĩa gĩonekanaga kaingĩ kĩambĩrĩria-inĩ nĩ ũritũ wa kũririkana ũhoro ũrĩa mwerũ mũno. O mũndũ nĩ wa mwanya, na andũ aingĩ no makorwo na itũmi nyingĩ, no mũtaratara ũyũ ũteithagia kũmenya ũrĩa ũkũhoteka gũthiĩ wega.
 

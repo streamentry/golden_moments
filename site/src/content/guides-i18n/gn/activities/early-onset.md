@@ -46,7 +46,7 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Hetaiterei marandu demencia rehegua oimo'ã pe ava orekóva 70 térã 80 ary rupi. Peteĩ ava oñepyrũramo 40 térã 50 ary rupi, ára ha ára iñambue. Ikatu gueteri oreko hembiapo, hepyme'ẽva óga rehegua, mitãrusu ogaygua térã peteĩ sy térã túva oñangareko hag̃ua. Umi tembiapo oñemomba'eguasu va'erã upe hekove kakuaa. Ko guía omyesakã mba'épa iñambue, mba'épa ikatu oñeha'ã, ha moõpa iñirũ ha imembykuéra kakuaáva ikatu ojuhu pytyvõ.
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
 ## Mba'épa demencia oñepyrũva voi?
 
@@ -56,7 +56,7 @@ Sa'ivegui ojehecha, avakuéra ikatu oha'arõ areve ojuhu hag̃ua mba'épa oĩ he
 
 ## Eheja pe ava kakuaáva toĩ pe tembiapópe
 
-Umi ava kakuaáva orekóva demencia oñepyrũva voi hetave jey ndoipotái oñemongy'a mitãnguáicha. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) omombe'u iporãha oñembohasa tembiapo pe ava ikatúva gueteri ojapo ha ovy'áva rehe. Peteĩ ava 50 ary rupi orekóva ikatu:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **Oñongatu peteĩ mba'e ojehayhumeme,** yvyra ñemba'apo, ñembosarái, ñembosarái kuatia rehegua, aranduka aty térã purahéi aty, peteĩ pytyvõ michĩmi térã aravo mbykými reheve.
 - **Oguata térã ohóva vikelétape peteĩ tapicha ndive,** peteĩ tape oikuaámava rehe.
@@ -69,7 +69,7 @@ Eheja pe ava toiporavo. Eporandu hag̃ua "Mba'épa reipota rejapo ko ka'arupytũ
 
 ## Eipuru purahéi ha mandu'a ha'e ára rehegua
 
-Purahéi ha ta'anga peteĩ ava 20, 30 ha 40 ary rupi orekóvagui ikatu ogueru vy'a ha ñomongeta ndahasýiva. Ore guía [tembiapo purahéi rehegua](/activities/music/) omyesakã mba'éichapa ikatu oñembosako'i peteĩ tysýi purahéi rehegua, ha [tembiapo mandu'arã rehegua](/activities/reminiscence/) ohechauka mba'éichapa ikatu oñemoherakuã ta'anga ha tembiasakue ojejaporã'ỹre. Peteĩ ñembosarái kakuaavéva g̃uarã, ikatu eha'ã [ñomongeta kuatia](/games/conversation-cards/), porandu ijuruja reheve tembiapo, jeho, angirũ ha familia rehegua.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Ta'anga joaju oñembohekóva familia ra'angágui ikatu avei iporã, umi ta'anga ohechaukágui ava ha tenda iñimportanteva pe avápe g̃uarã. [Ta'anga joaju](/games/photo-pairs/) oñongatu umi ta'anga pe tembipuru'i kundahárape upe tembipuru'ípe añoite.
 

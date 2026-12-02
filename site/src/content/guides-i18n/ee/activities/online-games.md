@@ -17,8 +17,8 @@ keyPoints:
 faq:
   - q: "Fefe ka woate ŋu awɔ le internet dzi na amesiwo le ŋkuɖɔɖo me evɔ womatia dɔwɔnu aɖeke o?"
     a: "Fefe siwo wozãna kple nɔnɔmetatawo nye esiwo sɔ wu: nɔnɔmetata eve siwo sɔ kple wo nɔewo ƒe ɖekawɔwɔ, nɔnɔmetata ma ke didi le tiatia eve alo ene dome, nuwo memãã ɖe kploewo me, kple nɔnɔmetata si woma ɖe akpa suewo me si woate ŋu aɖɔ ɖo ɖekae. Golden Moments wɔ fefe siawo le nyatakakadzraɖoƒea, evɔ womatia dɔwɔnu alo akɔnta aɖeke o. Dze egɔme kple nɔnɔmetata gã si nàte ŋu akpɔ wu."
-  - q: "Ɖe fefe siwo woyɔna be 'ŋkuɖɔɖo me fefe' la kpena ɖe ame siwo le ŋkuɖɔɖo me ŋua?"
-    a: "Fefe aɖeke meɖee fia be ate ŋu aɖe ŋkuɖɔɖo me nu o, alé fu sia fu ɖe eme o, alo axe mɔ nɛ o. United States dukɔa ƒe asitsatsa dzikpɔha (Federal Trade Commission) wɔ dɔ ɖe fefe aɖewo dzi le ƒe 2016 me le nya siwo wogblɔ be woate ŋu awɔ la ta, esi womeɖo kpe edzi o. Míele fefe siawo wɔm elabena wole bɔbɔe eye woate ŋu awɔ kple amewo, menye be woanye dɔyɔyɔ o."
+  - q: "Do brain games help dementia?"
+    a: "No game has been shown to treat, slow or prevent dementia. The U.S. Federal Trade Commission has taken action against brain-training companies for claims they could not back up. Play these games because they are enjoyable and easy to share, not as therapy."
   - q: "Ɖe fefe le internet dzi le dedie na ame si le ŋkuɖɔɖo mea?"
     a: "Woate ŋu anɔ dedie ne wodzɔ dzi nɛ. Dzra mɔ̃a ɖo ale be ame si ate ŋu adzo kplee la nagate ŋu akpɔe o, tsri nyatakaka siwo dzena le pop-up me kple kadodo siwo kplɔe ɖo yi teƒe bubuwo, eye mèɣle ame sia ɖeɖe ko aɖe asi le mɔ̃a dzi ne biabia aɖe tso ga alo akɔnta ŋuti le dzɔdzɔm o. Kpɔ mɔ̃a ƒe ameŋutinya ŋuti ɖoɖowo hafi nàzã nɔnɔmetatawo."
   - q: "Nukae mawɔ ne ame si nèlé be na la dze dziku le fefe la wɔwɔ mea?"
@@ -70,12 +70,12 @@ Nyaɖoɖi siwo wodia, amadede, kple nɔnɔmetata ƒe bingo hã le abe dɔwɔna s
 
 ## Ale si nàɖo fefe la ɖe ɖoɖo nu
 
-1. **Tia ɣeyiɣi si me ŋutifafa le.** Ne ame la ɖe ɖeɖi le eme la, ele be woawɔe. Ɣe aɖewoɣi la, nuwo sesẽna wu le ɣetrɔ me na ame aɖewo, eyata bu wò ŋutɔ wò agbenɔnɔ me nu gbã.
-2. **Zã ekran gã aɖe.** Tablet si nɔ dzidzɔnu dzi, alo kɔmpiuta si dzi nàdo nyatakakadzraɖoƒea ƒe lolome ɖe dzi la nɔa bɔbɔe wu be woakpɔ kple be woaka asi.
-3. **Tu taɖodzinu bubuwo eye nàtsri nyatakaka siwo dzena le ɣeyiɣi aɖeke me.** Nyatakaka siwo dzena kpata la ate ŋu avɔ̃ ame la eye woate ŋu awu ɣeyiɣi nyui la nu kaba.
-4. **Nɔ ame si nèlé be na la gbɔ, menye le ŋkume nɛ o.** Ne miele gbɔgbɔ ɖeka me kpɔm la, efiana be míele ƒomedodo wɔm, menye be míele dodokpɔ wɔm o.
-5. **Dze egɔme kple fefe ɖeka na miniti 5 va ɖo 10.** Na ame la naka asi mɔ̃a ŋu alo akpɔ kple asi, eye miaɖɔli mia nɔewo.
-6. **Wu enu le dzidzɔ me.** Wu fefe ƒe akpa ɖeka nu, emegbe miaƒo nu tso nɔnɔmetata ɖeka ŋu alo aɖo kplu kɔfi alo tee ɖe ŋgɔ.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## Amedzroƒe nyawo kple dedienɔnɔ le mɔ̃ si woɖoa ame geɖe dzi
 

@@ -76,12 +76,12 @@ health: false
 
 ## ᖃᓄᖅ ᐱᓇᕐᑐᒥᒃ ᐋᖅᑭᒃᓱᐃᕈᓐᓇᖅᐳᑎᑦ
 
-1. **ᓄᓕᐊᖅᑐᒥᒃ ᐱᕕᒃ ᓂᕈᐊᕐᓗᒍ** ᐃᓄᒃ ᐃᖅᑲᓇᐃᔭᖅᐸᑦ ᒪᖕᒪᓂᖃᕐᒪᑦ. ᐅᓐᓄᒃᑯᑦ ᐃᓚᖏᓐᓄᑦ ᐊᔪᕈᓐᓃᙱᓐᓇᖅᑐᖅ, ᐱᓕᕆᐊᖑᔪᑦ ᐃᓕᒃᐱᑦ ᖃᐅᔨᒪᓗᒋᑦ.
-2. **ᐊᖏᓂᖅᓴᐅᔪᒥᒃ ᑕᑯᔭᖅᑐᐃᕕᖕᒥᒃ ᐊᑐᕐᓗᑎᑦ.** ᑕᑕᑎᕆᐊᒃᓴᖅ ᓇᒻᒥᓂᕐᒥ ᐅᕝᕙᓘᓐᓃᑦ ᖃᕋᓴᐅᔭᒃᑯᑦ ᐃᑭᐊᖅᑭᕕᒃ ᐊᖏᓂᖅᑎᑕᐅᓯᒪᔪᖅ ᑕᑯᓂᐊᕐᓂᖅ ᐊᒻᒪ ᐊᒃᑐᐃᓂᖅ ᐊᔪᕈᓐᓃᖅᑐᖅ.
-3. **ᐊᓯᖏᑦ ᐃᒃᓯᕙᐅᑕᐃᑦ ᒪᑐᐃᖅᓯᓗᒋᑦ ᑐᓴᖅᑎᑦᑎᓂᕐᓂᒃ ᓄᖅᖃᑎᑦᑎᓗᒋᑦ.** ᑕᑯᔭᐅᓯᒪᙱᑦᑐᑦ ᓴᖅᑭᔮᖅᑐᑦ ᐅᐱᒍᓱᖕᓂᐅᔪᓐᓇᖅᑐᑦ ᐊᒻᒪ ᐱᐅᔪᒥᒃ ᐱᓇᕐᓂᐅᔪᒥᒃ ᓄᖅᑲᖓᑎᑦᑎᔪᓐᓇᖅᑐᑦ.
-4. **ᐃᓄᐃᑦ ᓴᓂᐊᓂ ᐃᖅᑲᓇᐃᔭᖅᓯᒪᓗᑎᑦ, ᐊᑭᐊᓂ ᐱᙱᑦᑐᖅ.** ᑲᑐᔾᔨᖃᑎᒌᖕᓂᒃ ᑕᑯᓂᖅ ᐃᓚᒋᔭᐅᓂᕐᒧᑦ ᐃᒃᐱᒍᓱᖕᓂᐅᔪᖅ, ᐆᒃᑐᕋᐅᑎᑐᐃᓐᓇᖅ ᐱᙱᑦᑐᖅ.
-5. **ᐊᑕᐅᓯᕐᒥᒃ ᐱᓇᕐᑐᒥᒃ ᐱᒋᐊᖅᑎᓪᓗᑎᑦ 5-10 ᒥᓂᑦᓯᓄᑦ.** ᐃᓄᒃ ᐊᒃᑐᐃᔪᓐᓇᖅᑎᓪᓗᒍ ᑕᑯᔭᖅᑐᐃᕕᒃ ᐅᕝᕙᓘᓐᓃᑦ ᓇᓗᓇᐃᖅᓯᓗᑎᑦ ᐱᓇᕐᑐᑎᒍᑦ ᓵᖓᑐᒃᑯᑦ.
-6. **ᐱᐅᔪᒥᒃ ᓄᖅᑲᖓᑎᓪᓗᒍ.** ᐱᓇᕐᓂᐅᔪᖅ ᐱᔭᕇᖅᑎᓪᓗᒍ, ᑕᐃᒪᐃᓕᓗᒍ ᐊᔾᔨᒌᖏᑦᑐᒥᒃ ᐅᖃᖃᑎᒌᖕᓂᕐᓗᑎᑦ ᐅᕝᕙᓘᓐᓃᑦ ᑎᐅᔪᒥᒃ ᐃᒻᒥᖅᓯᓗᑎᑦ.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## ᓇᓗᓇᐃᖅᓯᒪᓂᖅ ᐊᒻᒪ ᐊᑦᑕᕐᓇᖅᑐᐃᓐᓇᕐᓂᖅ ᐊᑐᖅᑕᐅᔪᓂ ᐱᖁᑎᓂ
 

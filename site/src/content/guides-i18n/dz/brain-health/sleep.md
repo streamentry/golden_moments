@@ -16,7 +16,7 @@ summary: >-
   དྲན་ཤེས་ཉམས་པ་ཡོད་མི་ཚུ་ལུ་ཉལ་གནས་ཀྱི་དཀའ་ངལ་མངམ་སྦེ་འབྱུངམ་ཨིནམ་ལས་
   སྨན་པ་ལུ་སླབ་ནི་འདི་གལ་ཆེ།
 keyPoints:
-  - "མི་སྟོང་ཚད་ 8,000 ལུ་ལོ་ 25 རིང་ལྟ་ཞིབ་འབད་ཡོད་པའི་ཡུ་ཀེ་གི་ཞིབ་འཇུག་ཅིག་གིས། ལོ་བར་མའི་སྐབས་ལུ་ཆུ་ཚོད་ 6 དང་དེ་ལས་ཉུང་སྦེ་ཉལ་མི་ཚུ་ལུ་དྲན་ཤེས་ཉམས་པའི་ཉེན་ཁ་མཐོ་བའི་འབྲེལ་བ་ཡོདཔ་སྟོན་ཡོདཔ།"
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "ཉལ་གནས་ཀྱི་འགྱུར་བ་འདི་དྲན་ཤེས་ཉམས་པའི་སྔོན་འཆར་གྱི་རྟགས་མཚན་ཡང་འོང་སྲིདཔ་ལས། རྒྱུ་རྐྱེན་དང་གྲུབ་འབྲས་ག་ར་ཨིན་ན་གསལ་སྟོན་འབད་ནི་དཀའ།"
   - "ཉལ་གནས་ཀྱིས་ཀླད་པ་ནང་ལས་བེ་ཊ་ཨ་མི་ལོའིཌ་ (beta-amyloid) ཕྱིར་བཏོན་འབདཝ་ཨིན་ཟེར་མི་ཞིབ་འཇུག་འདི་ངོ་མ་ཨིན་རུང་། ད་ལྟོ་གོ་རིམ་འགོ་ཐོག་ལུ་ཡོདཔ་དང་མང་ཤོས་རང་བྱི་ལཱ་ལུ་འབད་ཡོདཔ་ཨིན།"
   - "ཉལ་བའི་སྐབས་དབུགས་འགག་པའི་དཀའ་ངལ་ (sleep apnea) འདི་མངམ་སྦེ་འབྱུངམ་དང་སྨན་བཅོས་འབད་བཏུབ། ཞིབ་འཇུག་ཚུ་ནང་དྲན་ཤེས་ཉམས་པ་དང་ཡང་འབྲེལ་བ་ཡོདཔ་སྟོན་ཡོདཔ་ལས། ཉལ་བའི་སྐབས་སྐད་ཆེན་པོ་སླབ་པ་དང་ཉིནམ་ལུ་ལྷོད་ལྷོད་འཚོར་བ་ཅིན་ཞིབ་དཔྱད་འབད་ནི་གལ་ཆེ།"
@@ -66,8 +66,8 @@ health: true
 
 དུས་ཡུན་རིངམོའི་ཞིབ་འཇུག་ལ་ལོ་ཅིག་གིས་ཉལ་གནས་ཐུང་ཀུ་དང་དྲན་ཤེས་ཉམས་པའི་ཉེན་ཁ་མཐོ་བའི་འབྲེལ་བ་ཡོདཔ་སྟོནམ་ཨིན། དེ་འབདཝ་ད་ སྒྲུབ་བྱེད་འདི་ད་ལྟོ་ངེས་གཏན་མེན།
 
-- **ལོ་ 25 རིང་བའི་ཡུ་ཀེ་གི་ཞིབ་འཇུག།** ཞིབ་འཇུགཔ་ཚུ་གིས་ [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2) ནང་མི་སྟོང་ཚད་ 8,000 ལུ་ལྟ་ཞིབ་འབད་ཡོདཔ་ཨིན། ལོ་ 50 ཡང་ན་ 60 ལུ་ཆུ་ཚོད་ 6 དང་དེ་ལས་ཉུང་སྦེ་ཉལ་མི་ཚུ་ལུ་ཆུ་ཚོད་ 7 ཉལ་མི་ཚུ་ལས་ཤུལ་ལས་དྲན་ཤེས་ཉམས་པའི་ཉེན་ཁ་མཐོ་བ་འབྱུང་ཡོདཔ་ཨིན། ལོ་ 50, 60 དང་ 70 ལུ་ཆུ་ཚོད་ 6 དང་དེ་ལས་ཉུང་སྦེ་ཉལ་མི་ཚུ་ལུ་རྟག་པར་ཆུ་ཚོད་ 7 ཉལ་མི་ཚུ་ལས་ཉེན་ཁ་ 30% ཙམ་མཐོ་བ་འབྱུང་ཡོདཔ་ཨིན། འདི་བལྟ་ཞིབ་ཀྱི་ཞིབ་འཇུག་ཨིནམ་ལས་འབྲེལ་བ་ཙམ་ཅིག་སྟོནམ་ཨིན། རྒྱུ་རྐྱེན་ཨིན་ཟེར་མི་སྟོན།
-- **Lancet Commission གི་བསམ་འཆར།** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) གིས་ཉལ་གནས་འདི་བསྒྱུར་བཅོས་འབད་བཏུབ་པའི་ཉེན་ཁ་ 14 གི་ཐོ་ཡིག་ནང་མ་བཙུགས། སྒྲུབ་བྱེད་ཚུ་མཐུན་སྒྲིག་མེདཔ་སྦེ་བརྩི་ཡོདཔ་ཨིན། རྒྱུ་མཚན་ཅིག་འདི་ «ལོག་པའི་རྒྱུ་རྐྱེན་» (reverse causation) ཨིན། དྲན་ཤེས་ཉམས་པའི་ཀླད་པའི་འགྱུར་བ་ཚུ་ནད་རྟགས་མ་འབྱུང་པའི་ཧེ་མ་ལས་ལོ་གཅིག་གི་སྔོན་ལས་འགོ་བཟུང་སྟེ་ཉལ་གནས་ལུ་སྐྱོན་བཏང་ཚུགས། ཞིབ་འཇུག་ཆེན་པོ་གཅིག་ནང་ཉལ་གནས་རིངམོ་དང་དྲན་ཤེས་ཉམས་པའི་འབྲེལ་བ་འདི་ལྟ་ཞིབ་ཀྱི་ལོ་ཐོག་དང་པོ་ 5 ཕྱིར་བཏོན་འབད་ཞིནམ་ལས་མེདཔ་གུར་སོང་ཡོདཔ་ཨིན།
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 དེ་འབདཝ་ལས་ མཚན་མོ་གཅིག་ཀ་ཙམ་ལེགས་ཤོམ་མ་ཉལ་མི་འདི་གིས་སེམས་ཁྲལ་མི་དགོ། རྟག་པར་སྤུས་ཚད་ལེགས་ཤོམ་སྦེ་ཉལ་ནི་འབད་བ་ཅིན་དེ་རིང་གི་སེམས་ཁམས་དང་། དྲན་ཤེས་གསལ་བ། ཉེན་སྲུང་ཚུ་ལུ་ཕན་ཐོགས་ཡོདཔ་ལས་འབད་ནི་འདི་གལ་ཆེ།
 
@@ -85,15 +85,15 @@ health: true
 
 [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults) གི་དོན་ལུ་ ལོ་ཆེ་བ་ཚུ་ལུ་མི་གཞན་ཚུ་དང་འདྲ་བར་མཚན་མོ་ལུ་ཆུ་ཚོད་ 7 ལས་ 9 གི་བར་ན་ཉལ་དགོཔ་ཨིན། ཁོང་གི་བསླབ་བྱ་ཚུ་ནང་:
 
-- **དུས་ཚོད་རྟག་པར་བཟུང་།** ཉིན་རེ་ཉལ་ནི་དང་ལྡང་ནིའི་དུས་ཚོད་འདྲ་མཉམ་བཟུང་། གཟའ་མཇུག་ལུ་ཡང་འདྲར་བཟུང་།
-- **ཉལ་གོང་གི་ལམ་ལུགས་ཞི་འཇམ་ཅིག་བཟོ།** ཉལ་གོང་ལུ་དཔེ་ཀློག་འབད་ནི། ཞི་འཇམ་གྱི་རོལ་དབྱངས་ཉན་ནི། ཡང་ན་ཁྲུས་ཆུ་དྲོནམོ་ལུ་ཁྲུས་གནང་།
-- **ཉལ་ཁང་འདི་བདེ་ཏོག་ཏོ་སྦེ་བཞག** ཚ་དྲགས་པའམ་གྲང་དྲགསཔ་མེདཔ་བཟོ།
-- **ཉིནམ་གྱི་མཇུག་ལུ་ཀེ་ཕེན་ (caffeine) ཉུང་སུ་བཟོ།** ཀོ་ཕི། ཇ། སོ་ཌ། དང་ཅོག་ལེཊི་ཚུ་གིས་ཉལ་མ་ཚུགསཔ་བཟོ་ཚུགས།
-- **ཆང་གི་ལོ་མ་འཐུང་།** NIA གིས་ཉུང་ཀུ་འཐུང་ཡང་མ་འཐུང་ཟེར་བསླབ་ཨིན།
-- **ཉལ་གོང་གི་ཆུ་ཚོད་ 2 ལས་ 3 གི་ནང་འཁོད་ལུ་ཟས་མངམ་སྦེ་མི་ཟ་དང་།** ཉིནམ་གྱི་མཇུག་ལུ་ཆུ་མངམ་སྦེ་མི་འཐུང་།
-- **རྟག་པར་ལུས་རྩལ་འབད། དེ་འབདཝ་ད་ཉལ་གོང་གི་ཆུ་ཚོད་ 3 གི་ནང་འཁོད་ལུ་མ་འབད།** ང་བཅས་ཀྱི་ [ལུས་རྩལ་གྱི་ལམ་སྟོན་](/brain-health/exercise/) ལྟ་གནང་།
-- **ཉལ་ཁང་ནང་གློག་བརྙན་དང་འཕྲུལ་ཆས་མ་བཞག།** NIA གིས་དེ་ནང་གློག་བརྙན་མི་བལྟ་ནི་དང་གློག་རིག་འཕྲུལ་ཆས། ཁ་པར། ཡང་ན་ཊེབ་ལེཊི་མི་ལག་ལེན་འཐབ་ནི་བསླབ་ཨིན།
-- **ཚུད་ཚུགས་པ་ཅིན་ཕྱི་དྲོ་དང་དགོང་མོ་ཉལ་ཁུག་མི་བཏང་།**
+- **Keep a regular schedule.** Go to bed and get up at the same time each day, even on weekends.
+- **Build a wind-down routine.** Read, listen to soothing music or take a warm bath before bed.
+- **Make the bedroom comfortable,** not too hot or too cold.
+- **Limit caffeine late in the day.** Coffee, tea, soda and chocolate can keep you awake.
+- **Avoid alcohol,** even small amounts, the NIA advises.
+- **Avoid large meals within two to three hours of bedtime,** and large drinks late in the day.
+- **Exercise regularly, but not within 3 hours of bedtime.** See our [exercise guide](/brain-health/exercise/).
+- **Keep screens out of the bedroom.** The NIA suggests not watching TV or using a computer, phone or tablet there.
+- **Avoid late-afternoon or evening naps** if you can.
 
 ## དྲན་ཤེས་ཉམས་པ་ནང་ཉལ་གནས་ཀྱི་དཀའ་ངལ།
 

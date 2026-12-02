@@ -7,11 +7,12 @@ order: 1
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Avave ndaikatúi he’i oñemboykétaha demencia. Lancet Commission 2024 omombe’u
-  opa tetãme demencia oikóva rupi 45 % oñembojoajuha 14 mba’e ikatúva oñemoambue,
-  techapyrã tuguy ojupi, ñahendu vai térã ndojejapói tembiapo. Jehapereka ohechauka
-  michĩmi mba’e oikoha ñeimo’ã rape, ndaha’éi ohechaukaha oĩve hag̃ua sa’ive demencia.
-  Hetaiterei tapicha ojejapóva porã avei ikatu oguereko demencia, ha ndaha’éi avave mba’e.
+  No one can promise to prevent dementia. The 2024 Lancet Commission estimated
+  that nearly half of dementia cases worldwide are linked with 14 risk factors
+  that can potentially be changed, such as high blood pressure, hearing loss and
+  inactivity. Trials show small effects on thinking tests, not proof of fewer
+  dementia cases. Many people who do everything "right" still develop dementia,
+  and it is no one's fault.
 keyPoints:
   - "Lancet Commission 2024 omombe’u opa tetãme demencia oikóva rupi 45 % oñembojoajuha 14 mba’e ikatúva oñemoambue. Upéva ha’e peteĩ jehechami opa tetãme g̃uarã, ndaha’éi peteĩ tapicha añónte g̃uarã."
   - "Oñemboguejy hag̃ua vaíkua he’ise oñemboguejy pe esperánsa opa ava aty apytépe. Ndaha’éi peteĩ tapicha ikatuha oñeñomi demenciagui."

@@ -17,7 +17,7 @@ keyPoints:
   - "Adwuma a wɔyɛɛ mfe ɔpɛpɛ mu wɔ mpanyin mu no nni nkyerɛ a ɛda so sɛ nipa no adwene yɛ papa sen afoforo."
   - "CDC mmara ma nnipa a wɔn mfe ye 65 anaa ɛboro so kyerɛ adwuma a ɛma honam yɛ den, adwuma a ɛma nipadua yɛ den, ne adwuma a ɛboa ma ɔtena yiye, na ɛkyerɛ sɛ adwuma kakra yɛ papa sen sɛ wonyɛ bi."
   - "Ma nnipa a dementia atwa wɔn ho ho, adwuma a ɛyɛ ketewa, ɛyɛ nea wɔn ani gye, ne nea wɔbɛyɛ wɔ abusuafoɔ ntam, te sɛ nantew da biara anaa mmɔ a wɔtena ase, ɛsen ɔhaw biara a wɔbɛhwehwɛ."
-  - "Nnipa a wɔn mfe ye sɛ 65 anaa ɛboro so bi, mpem baanu (1 wɔ 4) biara da mfe biara, na adwuma a ɛboa ma wɔtena yiye ne baabi a ɛyɛ anigye ne nea ɛsɛ kan."
+  - "More than one in four older adults falls each year, so balance work and a safe space come first."
 faq:
   - q: "Adwuma betumi aboa ma dementia nnyina?"
     a: "Obiara nnyɛ bɔhyɛ ma saa. Nhwehwɛmu bebree kyerɛ sɛ nnipa a wɔyɛ adwuma wɔ dementia asiane ketewa, nanso ayaresa nhwehwɛmu nnyɛ kyerɛɛ sɛ adwuma ma dementia nnyina. Adwuma no wɔ mfaso bebree a wɔahwehwɛ ho, enti ɛyɛ papa sɛ wobɛyɛ."
@@ -106,7 +106,7 @@ Wɔ adwuma akyi no, mmɔ ntɛmpɛ a ɛyɛ mmɔ mu te sɛ [Calm Breathing](/games
 
 ## Balance ne akwan a ɛyɛ ahoɔfɛ wɔ ntɔ mu
 
-Ntɔ ho yɛ ɔhaw a ɛyɛ den. [CDC kyerɛ](https://www.cdc.gov/falls/data-research/facts-stats/index.html) sɛ mpanyin a ɛboro mpem baanu (1 wɔ 4) biara ntɔ da mfe biara, nanso ɛyɛ kakra ara a ɛnsoma mpanyin ntɛm kɔ dɔkotafo. Ntɔ baako nso ma ɛyɛ mmaa sɛ ɔbɛtɔ bio. CDC kyerɛ nneyɛe ahorow a ɛma ɔhaw ba:
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - Ɔyare wɔ nan ne ntwɛn mu
 - Ɔhaw wɔ nantew ne tiawa ho

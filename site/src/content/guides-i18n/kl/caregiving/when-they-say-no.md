@@ -124,7 +124,7 @@ Malunnartai uku malugikkukkit, nakorsaq tassanngaannaq saaffiguk:
 
 Alzheimer's Association-p siunnersuuppaa, periaatsinik allannguinernik malunnartoqartut tamarmik nakorsamit misissuiffigineqartariaqartoq, ingammik tassanngaannaq erserpat. Family Caregiver Alliance aamma siunnersuuppaa, siullermik nakorsaq apeqqutigineqartariaqarpoq, periaatsit ajornannginneri nakorsaatit pissutaasinnaammassuk. Nakorsaq imaluunniit nakorsaaneq ilinniartitsisoq oqaloqatiginnagu nakorsaatit nutaat aallartissanngilat, unitsissanngilat imaluunniit allanngortissanngilat.
 
-Inuk ulorianartumiikkuni imaluunniit ulorianartorsiussaq uppernarsagaqarluni, 112-imut sianeruk. NIA-p siunnersuuppaa, sianerfiginninniartoq dementimik naapertuulimmik pillugu saqqummiuk.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Soqutiginngippat, sunilluunniit piginngikkutta ajunnginnerpa?
 

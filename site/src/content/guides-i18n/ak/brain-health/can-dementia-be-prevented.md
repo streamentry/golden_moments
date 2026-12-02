@@ -201,10 +201,10 @@ wɔsusuwee no nnyinaa, enti ebia ɛnyɛ kɛse sɛ ɛbɛtumi abua saa mmisa yi
 
 ### Nea nsɛnkyerɛ ahyɛ
 
-2021 Cochrane nsɛnkyerɛ no hyiaa nhwehwɛmu akɛse 9 a ɛfa nhyehyɛe a ɛtwa
-asiane pii ho ase a ɛbɛtumi aboa, a nnipa a ɛboro 18,000 wɔ mu. Ɛhunuu sɛ
-ɛboa kakra wɔ ntease mmuaeɛ so, nanso **ɛnnyɛ nsonsonoe a ɛda so wɔ nnipa a
-wɔnyaa dementia dodow mu** wɔ nhwehwɛmu abien a wɔhwehwɛɛ saa mmisa no mu
+A 2021 Cochrane review pooled nine large trials of programs that tackle several
+risks at once, with more than 18,000 people. It found a small benefit on
+thinking tests, but **no clear difference in how many people developed
+dementia** in the two trials that measured it
 ([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
 2017 nsɛnkyerɛ a National Academies of Sciences, Engineering, and Medicine yɛe,

@@ -75,12 +75,12 @@ health: false
 
 ## Гьоризе тӏугӏа гьабизе кьолеб мугъ
 
-1. **Цӏияб ккун ккезабизе.** Инсан ккола рекъе бугеб ккун. Гьабизе кьолеб рекъе тӏубе бихьизе.
-2. **Гьабулеб экран кьолеб.** Планшет гьабизе бакьда ва компьютер гьабизе ккола унаб.
-3. **Вкладкиял ва шуле тӏубе.** Хъахъиялаб экран гьабизе ккола ккарав гьабизе.
-4. **Инсандал рекъе гьабизе.** Гьабизе кьолеб рекъе, гьогӏан бакь ва хабар гьабизе ккола унаб.
-5. **Гьоризе тӏугӏа рекъе.** Сад гьоризе тӏугӏа 5-10 минутаб гьабизе, инсан экрал тӏубе ва тилъаз гьабизе.
-6. **Унаб рекъе тӏубе.** Раунд тӏубе, ва сад сурат гьабизе ва чай гьабизе ккола.
+1. **Choose a quiet time** when the person is rested. Late afternoon is often harder for some people, so check your own pattern first.
+2. **Use a larger screen.** A tablet on a stand, or a computer with the browser zoomed in, is easier to see and touch.
+3. **Close other tabs and turn off notifications.** Sudden pop-ups are startling and can end a good session.
+4. **Sit beside the person, not across from them.** Shared viewing feels more like company and less like a test.
+5. **Start with one game for five to ten minutes.** Let the person touch the screen or point while you take turns.
+6. **End on a good note.** Finish a round, then talk about one picture or suggest a cup of tea.
 
 ## Бакьда шуле ва ухъинаб
 

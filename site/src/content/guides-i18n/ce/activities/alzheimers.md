@@ -93,13 +93,13 @@ health: false
 
 Alzheimer's Association боху, юккъера мур дукха хьолахь уггаре еха хуьлу, масех шарахь лаьтта тарло. Дешнаш ийна хила тарло, сиха сингаттаме хила тарло, стагана кхин а гӀо оьшу. Alzheimer's Foundation of America тӀетуху, дукхачарна гӀуллакх доло я дӀадахьа гӀо оьшу. Хьан дакъа хуьлу хӀума кечдан, кхетош ца, гайта, хала долу дакъош тӀеэца.
 
-1. **ДӀасатоьхна хӀуманаш вовшахтоха, къасто, нисде.** Кхачанаш, мозий, у, босца нуьйдарш. Бакъдолу гӀуллакхаш, цхьаьна деш.
-2. **Илли ала, музыкица лела.** Куьгаш детта, кӀеда лела, кухни чохь хелхар. Хьалха ша илли ала волало, цуьнга тӀаккха цхьаьна ала атта хир ду.
-3. **Суьртийн альбомаш хьажа.** Хьо гуш дерг дийца, дийцаре кхайкха: «ХӀара машина хаза ю. Цунах лаьцна дийцийша суна.» Цо муьлха цӀераш лелайо, уьш тӀеэца.
-4. **Атта суьртийн ловзарш ловза.** [Суьртийн шиъ вовшахнисдар](/games/picture-pairs/) — 4 тӀера 6 суьрт а долуш, уьш гоьуш а дуьтуш, я [Цхьатерра сурт каро](/games/find-the-same/) — 2 я 3 харжам а болуш.
-5. **Девзаш долу кицанаш чекхдаха.** «Ӏуьйранна Ӏаж муьлххачу хенахь диина...». Дукха хенахь Ӏамийна кицанаш атта дагадогӀу. Хьажа [Кица чекхдаккха](/games/finish-the-saying/), цигахь муьлхха а чаккхе цхьана хьокхуш гайта мегар ду.
-6. **Ораматашна хи дилла, уьш леладе.** ЦӀахь йолу кузанаш я лекха меттиг, жима лейка а йолуш.
-7. **Доьзалан суьрташца вовшахнисдаран ловзар хӀоттае.** [Суьртийн ловзар](/games/photo-pairs/) шу хаьржина суьрташ леладо, уьш шуьгахь долчу гӀирс тӀехь дуьсу.
+1. **Fold, sort and match.** Towels, socks, silverware, buttons by color. Real jobs, done side by side.
+2. **Sing and move to music.** Clap, sway or dance in the kitchen. Start singing yourself and let them join in.
+3. **Look through photo albums.** Describe what you see and invite stories: "What a car. Tell me about it." Go along with whatever names they use.
+4. **Play simple picture games.** [Picture pairs](/games/picture-pairs/) with four to six tiles and pictures left showing, or [Find the same](/games/find-the-same/) with two or three choices.
+5. **Finish familiar sayings.** "An apple a day keeps the..." Sayings learned long ago often come easily. Try [Finish the saying](/games/finish-the-saying/), where you can show any ending with one tap.
+6. **Water and tend plants.** Indoor pots or a raised bed, with a small watering can.
+7. **Make a matching game from family photos.** [Photo pairs](/games/photo-pairs/) uses pictures you choose on your device, and they never leave it.
 
 Кхин хьехамаш: [юккъерчу муьрера гӀуллакхаш](/activities/middle-stage/).
 

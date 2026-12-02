@@ -128,7 +128,7 @@ Doctor sarañ mayt'añ, jumax uñjasa:
 
 Alzheimer's Association sasaw: jan walt'äwi jaqinakax, wali chiqapar jan ukax chiqpachaw doctor uñjañapa. Family Caregiver Alliance sasaw: doctor yatiyañamawa, jan ukax jan walt'äwi ukax janchi jan walt'äwiw jikxatañ. Janiw ch'amañ mayjt'añamp, jan ukax doctor jan ukax farmaceutico yatiyañ janïr.
 
-Peligro utjaspa jan ukax emergencia numerom jawsañamawa. NIA sasaw: emergencia numerom jawsasa, jupa demencia uñt'aspa sañamawa.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## ¿Janiw kunas lurañ ukax askiwa?
 

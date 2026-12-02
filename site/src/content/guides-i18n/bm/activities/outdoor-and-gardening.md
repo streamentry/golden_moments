@@ -4,8 +4,8 @@ seoTitle: "Nakɔ ni kɛnɛma baaraw hakilijigininw ye"
 description: "Nakɔ ni kɛnɛma baara hakilina minnu bɛ bɛn hakilijigininw ma, ni tabali kɔrɔlenw, kɔnɔntɔn nakɔw ani funteni, tile ni tununni lakana ladilikanw ye."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Nakɔ ni waati kɛli kɛnɛma bɛ se ka kɛ baara lafiyalen ni dɔnnen ye mɔgɔ
   min bɛ ni hakilijigini ye. A ɲini ka jiriw ji la, ka binw bila kɔnɔntɔnw kɔnɔ,
@@ -25,7 +25,7 @@ faq:
   - q: "Ne bɛ se ka hakilijiginin lakana funteni na cogo di?"
     a: "Kɛnɛma waati labɛn nɛnɛ waati la, sɔgɔma joona walima wula fɛ, a ka surun, ani ka ji di a ma tuma caman. Sumaya sugandi, fukulanin belebeleba, fini nɔgɔlen ni ɲɛgɛn, ani tile lakanafura. Mɔgɔkɔrɔbaw ka teli ka sɔrɔ funteni bana bɛ u minɛ, wa ɲagami, ɲɛninjɛ walima kɔnɔnajugu bɛ se ka kɛ lasɔminiya taamasiyɛnw ye. O la, aw ka segin so kɔnɔ joona ani ka nɛnɛ sɔrɔ ni aw y’a ye."
   - q: "An bɛ se ka bɔ kɛnɛma cogo di n’a ka teli ka tunun?"
-    a: "Aw ka to mɔgɔ in fɛ waati bɛɛ, baara kɛ ni nakɔdatugu walima nakɔ datugulen ye min ka da bɛ datugu, ani aw k’a lajɛ ko bɔyɔrɔ bololanɛgɛ bɛ a bolo walima bɔyɔrɔ sɛbɛn bɛ a fɛ. Ka ja kura mara aw fɛ. Ni mɔgɔ in tununna, Alzheimer’s Association b’a fɔ ko aw ka 17 wele ni a ma sɔrɔ miniti 15 kɔnɔ."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "N’an tɛ nakɔ sɔrɔ?"
     a: "Kɔnɔntɔn damadɔ da la, finɛtiri kɔnɔntɔn walima furakɛ jiriw tɔnba kɔgɔjida tabali kan, o bɛ bɛn. Aw bɛ se fana ka taa foroba la, foroba nakɔ la walima sigida nakɔ la. Sigili kɛnɛma ka kɔnɔw lamɛn, o fana ye kɛnɛma baara ye."
 sources:
@@ -44,6 +44,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -113,13 +116,13 @@ Aw ka kɛnɛma waati labɛn ka kɛɲɛ ni waati cogoya ye. NIA b’a ɲɛfɔ ko 
 - **Aw ka baara kɛ ni tile lakanafura ye.** NIA b’a fɔ ko SPF 15 walima a sanfɛ, ka segin k’a kɛ tile kɔnɔ.
 - **Sumaya sugandi.** Aw ka baara tabali bila jiri walima parasol jukɔrɔ.
 - **A ka surun.** Waati surun kɛnɛma bɛ se ka bɛn, kɛrɛnkɛrɛnnenya la funteni donw na.
-- **Aw k’aw janto lasɔminiya taamasiyɛnw la.** NIA bɛ kungolodimi, ɲagami, ɲɛninjɛ walima kɔnɔnajugu fɔ i n’a fɔ funteni bana taamasiyɛn minnu bɛ se ka kɛ. Hakilijiginin tɛ se k’a fɔ aw ye tuma bɛɛ ko a t’a yɛrɛ fɛ ka ɲɛ, o la aw k’a ɲɛda ni a kɛwalew kɔlɔsi. Aw ka segin so kɔnɔ, ka nɛnɛ sɔrɔ ni ji ni fini nɛnɛman ye, ani ka dɔgɔtɔrɔso ɲini ni a ma fisaya joona. Funteni gɛlɛn, ni taamasiyɛnw ye i n’a fɔ kirinni, ɲagami, walima faragwɛ jaalen ni jalen, o ye kɔrɔtɔko ye: aw ka 15 wele.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Nɛnɛ fana nafa b’a la. Samiyɛ waati la, aw ka kɛnɛma waati to surun na, ani aw k’a lajɛ ko bolow ni senw ka nɛnɛ ni jalen to.
 
 ## An bɛ se ka tununni kɛ cogo di ni an bɛ bɔ kɛnɛma?
 
-Aw ka to mɔgɔ in fɛ tuma bɛɛ ni a bɛ kɛnɛma. Alzheimer’s Association b’a fɔ ko [hakilijiginin 10 kɔnɔ mɔgɔ 6](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) bɛna tunun siɲɛ kelen kelen, wa caman bɛ o kɛ siɲɛ caman. A bɛ se ka kɛ baara fan bɛɛ la.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA ka [tununni ni tununni ladilikanw](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) bɛ ninnu kɔnɔ:
 
@@ -131,7 +134,7 @@ NIA ka [tununni ni tununni ladilikanw](https://www.nia.nih.gov/health/alzheimers
 
 Alzheimer’s Association b’a fɔ fana ko aw ka yɔrɔw da so kɔnɔ ni kɛnɛma minnu bɛ se ka yaala lafiya la, ani ka baaraw labɛn tile waati la min na dugukolo kan dusukasi ka teli ka bɔ. Taama nakɔ datugulen ni lafiyalen kɔnɔ bɛ se ka bɛn ni wula fɛ dugukolo kan dusukasi ye. Aw ye an ka ɲɛbilasɛbɛn lajɛ [wula fɛ dugukolo kan dusukasi](/caregiving/late-day-restlessness/) kan.
 
-Ni mɔgɔ in tununna tiɲɛ na, Alzheimer’s Association b’a fɔ ko aw ka ɲini a kɛrɛfɛ joona ani ka 17 wele ni a ma sɔrɔ miniti 15 kɔnɔ. Aw k’a fɔ polisikɛw ye ko hakilijigini bɛ mɔgɔ in na.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Ne bɛ se ka nakɔ ladilan cogo di ni kow bɛ ka Changé?
 

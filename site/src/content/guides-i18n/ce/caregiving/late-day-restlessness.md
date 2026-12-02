@@ -121,7 +121,7 @@ NIA аьлла дӏаяккхар мел хийцаш ду, цуьнан тӏе�
 
 Alzheimer's Association аьлла: «Бертахь хьо дика ю» е «Сан хьоьга гӏаь ду, хьо доьхна ву» иштта дешнаш. Сакъера дегнаш: ларам йолчу адамах ца кхачар, ца дӏатаха, ца хьоьгуш, ца дош-дӏаяккхар.
 
-Адам агрессивни хилча, NIA аьлла: цкъа дийнахь ца кхачар, ахь-лакха кхаьнаш ца дан. Кхин хенахь, 112 кхьашде е аьлла: адам деменци йолу.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Шу [дешан хьостам](/caregiving/communication-tips/) а, [хьо «ца» аьлла хилча мел дан мегар ду](/caregiving/when-they-say-no/) а хьаьжар — хӏинца дешнаш.
 

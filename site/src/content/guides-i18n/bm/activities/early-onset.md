@@ -1,6 +1,6 @@
 ---
-title: "Dementia san 65 ɲɛfɛ: Kɛlɛ Ɲɔgɔn Ka Ɲɛfɛ Mɔgɔ Kɛlɛbaw Ye"
-seoTitle: "Dementia san 65 ɲɛfɛ: Kɛlɛ Ɲɔgɔn"
+title: "Activities for Early-Onset Dementia: Ideas for Working-Age Adults"
+seoTitle: "Activities for Early-Onset Dementia: Ideas"
 description: "Dementia san 65 ɲɛfɛ daminɛna: sɛbɛnnen, sigilen, dɔnkili kɛlɛw ani ɲɛnamaw ka dɔnkili, ani tɛmɛnen ka dɛmɛ muso ni denkɛ-dɔnkili ye."
 section: activities
 order: 26
@@ -19,14 +19,14 @@ keyPoints:
   - "Mɔgɔ bɛ sigi ka kɛ ni a bɛ fɛ, ka a ka kɛlɛ dɔgɔya, kɛlɛ bɛ tɛ bɔ."
   - "Dɛmɛbaw, muso ni denkɛ-dɔnkili kɔnɔ, bɛ dɛmɛ ni ɲɛnamaw ka ɲɛnamaya fɛ."
 faq:
-  - q: "Dementia san 65 ɲɛfɛ ye mun ye?"
-    a: "A ye dementia ye min bɛ daminɛ san 65 ɲɛfɛ. Alzheimer's Association b'a fɔ ko Alzheimer's bɛ kɛ 'san ɲɛfɛ' ye ni a bɛ mɔgɔ min na san 65 ɲɛfɛ. San ɲɛfɛ dementia bɛ kɛ ɲɛnamaya kɔfɛ dementia kɔ, nka a tɛ dɔgɔ tɛ, ani ko bɛ taa yɔrɔ caman na: mɔgɔ bɛ baara kɛ, bɛ fiyɛ ka bɛ den lakana."
-  - q: "Kɛlɛ jumɛn ye dementia san 65 ɲɛfɛ mɔgɔ ye?"
-    a: "Kɛlɛ min bɛ mɔgɔ ka kɛ-ɲɛnamaya ɲɛ, o ye kɛlɛ ɲuman ye: kɛlɛ min bɛ a fɛ kosɛbɛ, tasuma ni teri, kɛlɛ ɲɔgɔn, muso ni den ka dumuni kɛlɛ, a ka sanfɛ dɔnkili, walima yɔrɔ min bɛ a fɛ. A ka kuntigiya to a yɛrɛ ma, ka tɛmɛsira ni mɔgɔ ka lakika dɔgɔya, ka kɛlɛ tɛ dɔgɔya."
+  - q: "What is early-onset dementia?"
+    a: "It is dementia that starts before age 65. The Alzheimer's Association notes that Alzheimer's is considered younger-onset when it affects someone under 65. Early-onset is less common than late-onset dementia, but it is not rare, and the experience often differs: the person may still work, drive and parent."
+  - q: "What activities suit someone with early-onset dementia?"
+    a: "Activities that match their adult life work best: a familiar hobby, a walk with a friend, a volunteer shift, a cooking project for the family, music from their own youth, or a trip to a place they love. Let them choose, and adjust the length and company rather than the activity itself."
   - q: "Muso walima denkɛ-dɔnkili ka dɛmɛ bɛ se ka sɔrɔ min?"
     a: "Alzheimer's Association bɛ dɛmɛ bɛ kɛ, kɔnɔ denkɛ-dɔnkili ɲɛnamaw fana bɛ min, olu ka dɛmɛ bɛ di ni dɔnkili ye ko a ka san tɛ kɛlɛ bɛ kɛ. Aw bɛ se ka wele a ka 24/7 Helpline 800.272.3900 ka ɲɛnamaw ni dɛmɛ ko kan."
-  - q: "Dementia san 65 ɲɛfɛ mɔgɔ ka kɛ ka kɛlɛ min fɛ, o bɛ kɛ wa?"
-    a: "Ɔhɔn, a bɛ se ni a bɛ lafiya ani a bɛ fɛ. Kɛlɛ min fɛ, dɔnkili, lakika ni ɲɛnamaya ɲɛmɔgɔya, olu bɛ ɲɛnamaya fitinin ye. Yɔrɔ ɲuman sugandi, mɔgɔ dɛmɛbaa ɲɔgɔn ka ɲɛfɛ, sɛgɛn waati ka to, ani kɛlɛ ma ɲuman kɔfɛ, a ka ɲɛfɛ."
+  - q: "Should a person with early-onset dementia still do the activities they enjoy?"
+    a: "Yes, as long as they are safe and they want to. Hobbies, faith communities, exercise and social time are all part of a full life. Adjust the setting, bring a companion and plan for rest, and stop when the activity no longer feels good."
 sources:
   - title: "Younger-onset dementia caregivers share the importance of support groups"
     publisher: "Alzheimer's Association, West Territory (Alzheimer's and Dementia Blog)"
@@ -45,17 +45,17 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Dementia kɛlɛ caman bɛ ɲɛfɛ ko mɔgɔ bɛ san 70 walima 80 ye. Mɔgɔ min bɛ dementia sɔrɔ san 40 walima 50 ɲɛfɛ, a ka tile-b-tile kɛlɛ bɛ kɛ kɔrɔ. A bɛ se ka baara kɛ, ka sɔn, ka den caman lakana, walima a ka ɲɛmɔgɔ ka dɛmɛ. Kɛlɛ kɛbaga ka kɛ ni o ye. Nin kalan bɛ ɲɛfɛ ko min bɛ taa, min bɛ kɛ, ani muso ni denkɛ-dɔnkili bɛ se ka dɛmɛ min sɔrɔ.
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
-## Dementia san 65 ɲɛfɛ ye mun ye?
+## What is early-onset dementia?
 
-Dementia san 65 ɲɛfɛ ye dementia ye min bɛ daminɛ san 65 ɲɛfɛ, o bɛ wele fana ko san ɲɛfɛ dementia. [Alzheimer's Association ka blogi](https://www.alzheimersblog.org/2023/11/17/younger-onset-dementia-caregivers-share-the-importance-of-support-groups/) b'a fɔ ko Alzheimer's bɛ kɛ san ɲɛfɛ ye ni a bɛ mɔgɔ san 65 ɲɛfɛ na, ani ko mɔgɔ ɲɛfɛ dɛmɛ "ka kɔlɔsili caman bɛ na." Girinya bɛ kɛ kɛlɛ kɛbaga ye, nka mɔgɔ ka ɲɛnamaya, a ka kuntigiya ani a ka sigi-ɲɔgɔn bɛ taa.
+Early-onset dementia is dementia that begins before age 65, sometimes called younger-onset. The [Alzheimer's Association's blog](https://www.alzheimersblog.org/2023/11/17/younger-onset-dementia-caregivers-share-the-importance-of-support-groups/) describes Alzheimer's as younger-onset when it affects a person under 65, and notes that caring for someone that young "comes with unique challenges." The symptoms can be the same as in later life, but the person's expectations, responsibilities and social life are not.
 
-Dementia san 65 ɲɛfɛ bɛ kɛ dɔgɔ ye, o de kosɔn mɔgɔ bɛ waati caman tɛmɛ ka kɛ sɔn kɛlɛ dɔnniya la, ani muso ni denw bɛ hakili ta ko mɔgɔ tɛ min na ka kuma. Mɔgɔ wɛrɛw bɛ dɔn ko olu fana bɛ kɛlɛ nin ɲɛ, o bɛ dɛmɛ kosɛbɛ.
+Because it is less common, people may wait longer for a diagnosis, and families may feel they have no one to talk to. Knowing that other people share the experience is often a relief.
 
 ## Mɔgɔ ka kɛlɛ ɲɛfɛ
 
-Mɔgɔ min bɛ dementia san 65 ɲɛfɛ sɔrɔ, u tɛ fɛ ka kɛ denw ye. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) b'a fɔ ko kɛlɛ ka kɛ ka ɲɛ mɔgɔ ka se ni a bɛ fɛ, o bɛ kɛ kɛlɛ ɲuman. San 50 ɲɛfɛ mɔgɔ ye, o bɛ se ka kɛ:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **Kɛlɛ min bɛ a fɛ kosɛbɛ ka to,** i ko dugukolo baara, sɔn, karata, kitabu ka sigicɛɲɔgɔnya walima sɛgɛn ka kɔnɔ, dɛmɛ ni kɛlɛ dɔgɔ ye.
 - **Taama walima wuruli ni mɔgɔ ɲɔgɔn,** sira min bɛ a dɔn kosɛbɛ.
@@ -68,19 +68,19 @@ Ka mɔgɔ sugandi. "I fɛ ka kɛ bi tile ni ye jumɛn ye?" ko bɛ ɲuman ni "I b
 
 ## Dɔnkili ni hakili ka sɛbɛnnen ka kɛ kɛlɛ ɲɔgɔn ye
 
-Dɔnkili ani sɛbɛnnen min bɛ mɔgɔ ka san 20, 30 ni 40 ɲɛfɛ, olu bɛ hakili ta ka kɔlɔsi ɲuman ni kuma ɲuman bɛ se ka kɛ. [Music kɛlɛw](/activities/music/) ka lakanani bɛ yɔrɔ min kɛ ka dɔnkili ka tɔɔrɔ kɛ, ani [sɛbɛnnen kɛlɛw](/activities/reminiscence/) bɛ yɔrɔ min kɛ ka sɛbɛnnen ni kuma ka ɲɛfɛ kɛ kɔ ni ɲɛsin tɛ. Kɛlɛ dɔnkili caman ye, [dɔnkili karatawuw](/games/conversation-cards/) ka kɛ, kuma waati ni ɲɛnamaya ni tasuma ni ɲɛmɔgɔ ye.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Muso ni den sɛbɛnnen min bɛ mɔgɔ ye, olu fana bɛ se ka kɛ kɛlɛ ɲuman ye, katugu u bɛ mɔgɔ ni yɔrɔ ye min bɛ hakili ta. [Photo pairs](/games/photo-pairs/) bɛ sɛbɛnnen bɛ ka kɔnɔ browser kɔnɔ, nka o bɛ sigi sɛbɛnnen ɲɛ.
 
 ## Baara, sigi ni ɲɛnamaya ka kɛlɛ
 
-Mɔgɔ caman min bɛ dementia san 65 ɲɛfɛ sɔrɔ, u bɛ baara kɛ walima sigi ka kɛ, walima wari ka lakana. Olu tɛ kɛlɛ ye kɛlɛ ka ɲɛ ko, nka olu bɛ mɔgɔ ka kɛlɛ ɲɛ. Aw ka mɔgɔ ka dokita ni kuma ka sigi ni ka baara kɛ, ani aw ka sɔn ka a ka wari walima ka waati lakana. Ka se ko, ka mɔgɔ dɔgɔya a ka kuntigiya ma, ka a ka ɲɛnamaya ɲɛmɔgɔya ka se ka dɔn ka to.
+Many people with early-onset dementia are still working, driving or managing money. These are not activities in the usual sense, but they shape what the person can do. Talk with their doctor about driving and work safety, and consider whether they want help with finances or appointments. The aim is to protect dignity while keeping the person as involved as they want to be.
 
 Ka kɛlɛ ɲɛnamaya ni ka sigi ka kɛlɛ ɲɔgɔn ɲɛ, aw ka [sigi kɛlɛ ɲuman](/activities/daily-routine/) ni [so baara kɛlɛw](/activities/household-tasks/) ɲɛfɛ.
 
 ## Muso ni denkɛ-dɔnkili ka dɛmɛ
 
-Muso ni denkɛ-dɔnkili bɛ hakili ta ko u bɛ ɲɔgɔn sɔrɔ. Mɔgɔ dɛmɛ bɛ kɛ ko baara kɛ, ko ɲɛnamaya ka baara ye tile-b-tile kɛ. Alzheimer's Association ka blogi b'a fɔ ko denkɛ-dɔnkili ɲɛnamaw ka dɛmɛ bɛ kɛ kɛlɛ ɲuman ye, i ko sariya kɛlɛ ni hakili ka dɔnkili ye. A b'a fɔ fana ko Association bɛ dɛmɛ bɛ kɛ denkɛ-dɔnkili ɲɛnamaw ka ɲɛfɛ, olu ka ɲɛnamaw ka dɛmɛ bɛ kɛ dementia san 65 ɲɛfɛ mɔgɔ ye, ani ɲɛnamaw saba bɛ sigi ni ɲɛnamaya ye Tɛnɛnɛ ni Araba.
+Partners and adult children often feel isolated. Caregiving can feel like a second job on top of work and family. The Alzheimer's Association's blog post reports that caregivers in younger-onset groups found them helpful for practical issues like legal planning, and for simply feeling understood. It also notes that the Association runs free caregiver support groups, including groups for people caring for someone with younger-onset dementia, and three of them meet virtually on Tuesdays and Wednesdays.
 
 Ka kuma ni ɲɛnamaw ɲɛfɛ, aw ka wele Association ka 24/7 Helpline 800.272.3900. [Denkɛ-dɔnkili ka hakili ka kɛ](/caregiving/caregiver-self-care/) ka lakanani bɛ kɛ sɔn, sɛgɛn, ani hakili ka dɛmɛ ko.
 

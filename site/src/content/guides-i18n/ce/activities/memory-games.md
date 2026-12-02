@@ -78,7 +78,7 @@ health: false
 
 ### Сурташ кхеташ (сурташ-кхета)
 
-[Сурташ кхеташ](/games/picture-pairs/) — еха сурташ, 4-12 дегмат. Сурташ-кхета ца, ахь кхета. Хьалха 4 дегмат. Хьалхара чулаца стаг ма-доцу хьехар, «Тоьхна сурташ» кхуьу — шелла ма-хуьлу, сурташ кхеташ дуьйцу.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Муьлхха шена (дош хьехар)
 

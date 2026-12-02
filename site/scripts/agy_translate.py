@@ -464,10 +464,28 @@ def translate_json(kind: str, lang: dict, cats: list[str]) -> Path:
 
 # ---------------------------------------------------------------- guides
 
+_MODEL_COMMENTARY = re.compile(
+    r"(?im)^[ \t]*(?:Wait, I made a mistake\b|The user (?:said|asked)\b|"
+    r"I need to (?:translate|redo)\b|Let me (?:redo|translate)\b|"
+    r"As an AI\b|My previous answer\b)"
+)
+
+
 def guide_body_is_english_copy(source: str, translated: str) -> bool:
-    source_body = source.split('---', 2)[-1].strip()
-    translated_body = translated.split('---', 2)[-1].strip()
-    return translated_body == source_body
+    """Reject unchanged English bodies even when a model appends commentary or a rule."""
+    frontmatter_delimiter = re.compile(r"(?m)^---[ \t]*\r?$")
+
+    def body(text: str) -> str:
+        parts = frontmatter_delimiter.split(text, maxsplit=2)
+        return parts[2].strip() if len(parts) > 2 else text.strip()
+
+    source_body = body(source)
+    translated_body = body(translated)
+    if _MODEL_COMMENTARY.search(translated_body):
+        return True
+    source_normalized = ' '.join(source_body.split())
+    translated_normalized = ' '.join(translated_body.split())
+    return bool(source_normalized) and translated_normalized.startswith(source_normalized)
 
 
 def guide_done(code: str, rel: str) -> bool:
@@ -505,7 +523,7 @@ def translate_guide(lang: dict, rel: str) -> str:
         tmp.write_text(out + '\n')
         rel_slug = rel[:-3]
         if guide_body_is_english_copy(src, out):
-            problems = 'guide body is an unchanged English copy'
+            problems = 'guide body is an unchanged English copy or contains model commentary'
         else:
             problems = '; '.join(checker.check(code, rel_slug, tmp)[0])
         if not problems:

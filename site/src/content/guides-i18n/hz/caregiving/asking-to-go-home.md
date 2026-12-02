@@ -4,8 +4,8 @@ seoTitle: "Otjindjumba tji tja pura okutaura: Ove mo tja vi"
 description: "Omena ratjike omundu ngu ma hupu n’otjindjumba tje mu pura okutaura konganda nandarire tje ri ponganda, oviṋa mbi mo hungire, oviungura vyokuvatera, nokukara mondjeverero."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Omundu ngu ma hupu n’otjindjumba tja pura okutaura konganda, omambo nga “konganda”
   potuingi maye hee ongaro yokuvanga okukara mondjeverero poo oruveze orukuru,
@@ -29,9 +29,9 @@ faq:
   - q: "Ouwa okumutjaera kutja matu kaenda konganda kombunda?"
     a: "Omazumo novitongore vyovandu mbe hupa n’otjindjumba kave hitasana mouṱiṱi. Ovengi ve uta nokuhuhumiṋa nokumuvatera nomuano omupore, nu ve ungurisa omambo nge he ri ouatjiri indu ouatjiri tji mau mu hihamisa uriri nu eye ke nokuyenena okuzuva na wo. Kainatja kutja mo toorora tjike, kara nomutima omuwa nu u rire omuṱakame, nu o nyekerere omuano mbwe ripura."
   - q: "Nu tje rora okuza mondjuwo?"
-    a: "Kara noupore nu kaenda puna ye pendje nokumutjaera; okukaenda ouṱiṱi potuingi ku tjita kutja ondando ndjo i ṱune. Rongerisa ondjeverero komurungu woruveze, otjotjihorera otjiraisiro tjena re nonomora yoye yongodi, ombosiro pozombundi nondjivisiro ndja ningwa oupe. Tje zengi, uta okupaha tjimanga, nu isana 10111 tji u hiya mu muna mozominute 15, nu tja kutja omundu ngo ma hupu n’otjindjumba."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Me sokuisana onganga ruṋe?"
-    a: "Isana onganga ye tjimanga omapuriro poo omahwangatwangatweno tji ya uta tjimanga poo tji ya ririra omavi tjinene moure womahora poo omayuva, tjinene tji pe nombindu, omiti omipe poo oviraisiro vyombandukiro yomeva womomundu. Omahwangatwangatweno nge ya tjimanga mape ya ye hepa ombatero yotjimanga. Isana 10111 tji pe nomundu ngu ri mozombanguriro."
+    a: "Call their doctor promptly if the asking or confusion starts suddenly or gets much worse over hours or days, especially with fever, a new medicine or signs of a urinary tract infection. Sudden confusion can be delirium, which needs urgent care. Call 911 if anyone is in danger."
 sources:
   - title: "'I want to go home' - What to say to someone with dementia in care"
     publisher: "Alzheimer's Society"
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Okupura okutaura konganda mape ya aku eta okukaenda nokuhina okuyandjera. [Alzhe
 - Ondjivisiro yomurungu ndja ningwa oupe, noruteto rworuveze ku ma yenene okutaura, otjotjihorera ondjuwo yavo onakuru poo oruveze rwoviungura.
 - Raera ovakwao mu mu lineekera, nu ve pa onomora yoye yongodi.
 
-**Tje zengi:** uta okupaha tjimanga; Alzheimer's Association i tja ovengi ve munika moure wozomaero 1.5. Tji u hiya mu muna mozominute 15, isana 10111 nu tja kutja omundu ngo ma hupu n’otjindjumba. Isana 10111 tjimanga tji pe nomundu ngu ri mozombanguriro.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Me sokuisana onganga ruṋe?
 

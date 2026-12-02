@@ -4,8 +4,8 @@ seoTitle: "ޑިމެންޝިއާ އާއެކު ބަގީޗާ ހަރަކާތްތައ
 description: "ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހުންނަށް ބަގީޗާއާ ބޭރުގެ ހަރަކާތްތަކާއި، ހޫނާއި އިރުޝަމްސާއި ދުރަށް ދިއުމުގެ ރައްކާތެރިކަމުގެ އިރުޝާދުތައް."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   ބަގީޗާގައި މަސައްކަތް ކުރުމާއި ބޭރުގައި ވަގުތު ހޭދަ ކުރުން ޑިމެންޝިއާ އާއެކު
   ދިރިއުޅޭ މީހަކަށް ހަމަޖެހޭ، އާދަކޮށްފައިވާ ހަރަކާތެއް ކަމަށް ވެދާނެ. ގަސްތަކަށް
@@ -26,7 +26,7 @@ faq:
   - q: "ހޫނު ގަދަ ވަގުތުތަކުގައި ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހަކު ރައްކާތެރިކޮށް ބަހައްޓާނީ ކިހިނެއް؟"
     a: "ބޭރުގެ ވަގުތު ހެނދުނު އެންމެ ފިނި ވަގުތު، ދެމެހެއްޓެން ހެނދުނު ކުރީގައި ނުވަތަ ހަވީރު ފަހަތަށް ކަނޑައަޅާށެވެ، ކުރު ވަގުތެއް ބޭރުގައި ހުންނާށެވެ، އަދި އާންމުކޮށް ފެން ދެއްވާށެވެ. ހިޔަނި، ފުޅާ ތޮޕިއެއް، ފަރުދާ ފާޅު ފޭރާމެއް، އަދި ސަންސްކްރީން ހޮވާށެވެ. މުސްކުޅި މީހުންނަށް ހޫނުގެ ބަލިތަކަށް ގާތްވުމުގެ ނުރައްކާ މަތީވެދާނެ، އަދި ވަރުބަލިވުން، މޫނު ބުރުވުން ނުވަތަ އުޅަނދުފަހަރު ނުރައްކާ އަލާމާތްތަކަށް ވެދާނެ. އެހެން ކަމެއް ފެންނަނަމަ އެތެރެއަށް ގެންގޮސް ފިނިކޮށްލާށެވެ."
   - q: "އެ މީހާ ދުރަށް ދާން އާދަކުރާ ނަމަ ބޭރަށް ދާނީ ކިހިނެއް؟"
-    a: "ބޭރުގައި ހުރި ހުރިހާ ވަގުތެއްގައި ތިޔަ ބެލެހެއްޓެވޭ މީހާއާ އެކު ހުންނާށެވެ. ތަޅު އެޅޭ ބަންދު ގޯތިއެއް ނުވަތަ ބަގީޗާއެއް ބޭނުން ކުރާށެވެ. އައިޑީ ކާޑެއް ނުވަތަ އައިޑީ ބްރޭސްލެޓެއް އަޅައިދީ ހުންނަން ބެލުމަށް ފަހު އެންމެ ފަހުގެ ފޮޓޯއެއް އަތުގައި ބަހައްޓާށެވެ. އެ މީހާ ނުފެނިގެން ދިޔައިރު، Alzheimer's Association ގެ އިރުޝާދުގައި 15 މިނެޓު ތެރޭގައި ނުފެނިއްޖެ ނަމަ 119 (ފުލުހުން) އަށް ގުޅުމަށް ބުނެއެވެ."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "ބަގީޗާއެއް ނެތް ނަމަ ކީއް ކުރެވޭނެ؟"
     a: "ފާލަމުގައި މަގޫ ދެތިނެއް، ޖަނެލި ބޮކްސްއެއް، ނުވަތަ ބަދިގޭގެ މޭޒުމަތީގައި ހަބަރު ގަހާގެހި ޓްރޭއެއް ވެސް ފުދޭނެ. ޕާކަކަށް، އާންމު ބަގީޗާއަކަށް، ނުވަތަ ކޮމިއުނިޓީ ބަގީޗާއަކަށް ދިޔުމަކީ ވެސް ރަނގަޅު ގޮތެކެވެ. ބޭރުގައި އިށީނދެލައިގެން ދޫނިތަކުގެ އަޑު އަޑުއެހުން ވެސް ބޭރުގެ ހަރަކާތެއް ކަމުގައި ހިމެނޭ."
 sources:
@@ -45,6 +45,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -114,13 +117,13 @@ health: false
 - **ސަންސްކްރީން ބޭނުން ކުރާށެވެ.** NIA އިރުޝާދު ދެނީ ބްރޯޑް-ސްޕެކްޓްރަމް SPF 15 ނުވަތަ އެއަށް ވުރެ މަތި، ދުވަހުގެ ތެރޭގައި އަލުން ޖަހަން އެވެ.
 - **ހިޔަނި ހޮވާށެވެ.** މަގޫ އިންދާ މޭޒު ގަހެއްގެ ތިރީގައި ނުވަތަ ޗެޓްރީއެއްގެ ތިރީގައި ބަހައްޓާށެވެ.
 - **ކުރު ވަގުތެއް ހުންނާށެވެ.** ހާސްކޮށް ހޫނު ދުވަސްވަރު، ކުރު ވަގުތެއް ބޭރުގައި ހުރުމުން ވެސް ފުދޭނެ.
-- **ނުރައްކާ އަލާމާތްތަކަށް ސަމާލުވާށެވެ.** NIA ގެ ލިސްޓުގައި ބޯލަން ރިހުން، ވަރުބަލިވުން، މޫނު ބުރުވުން ނުވަތަ އުޅަނދުފަހަރު ހޫނުގެ ބަލިއެއްގެ އަލާމާތްތަކަށް ވެދާނެ ކަމަށް ބުނެއެވެ. ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ މީހަކަށް ހާލު ރަނގަޅު ނޫން ކަން ބުނެވުން މަދުވެދާނެ، އެހެންކަމުން މޫނާއި އުޅުމަށް ސަމާލުވާށެވެ. އެތެރެއަށް ގެންގޮސް، ފެނާއި ފިނި ފޮތިއެއްގެ އެހީގައި ފިނިކޮށްލާށެވެ. އަވަހަކަށް ހާލު ރަނގަޅު ނުވެއްޖެ ނަމަ ޑޮކްޓަރުންގެ އެހީ ހޯދާށެވެ. ބޭހުން ވެއްޓުން، ވަރުބަލިވުން، ނުވަތަ ހިކި، ރަތް ހަން ފަދަ އަލާމާތްތަކާ އެކު ހީޓް ސްޓްރޯކަކީ އެންމެ އަވަހަށް ފަރުވާ ބޭނުންވާ ޙާލަތެކެވެ: 102 (އެމްބިއުލެންސް) އަށް ގުޅާށެވެ.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 ފިނި މޫސުމް ވެސް މުހިންމެވެ. ވިއްސާރަ ދުވަސްވަރު ބޭރުގެ ވަގުތު ކުރުކޮށް، އަތާއި ފައިން ހޫނާއި ހިކިކޮށް ބަހައްޓާށެވެ.
 
 ## ބޭރަށް ދާއިރު ދުރަށް ދިއުމާ ކުރިމަތިލާނީ ކިހިނެއް؟
 
-ތިޔަ ބެލެހެއްޓެވޭ މީހާ ބޭރުގައި ހުރި ހުރިހާ ވަގުތެއްގައި އެއާ އެކު ހުންނާށެވެ. Alzheimer's Association ބުނަނީ [ޑިމެންޝިއާ އާއެކު ދިރިއުޅޭ 10 މީހުންގެ ތެރެއިން 6 މީހުން](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) މަދުވެގެން އެއްފަހަރު ދުރަށް ދާނެ ކަމަށާއި، ގިނަ ފަހަރަށް އެކަން ވެދާނެ ކަމަށެވެ. މިކަން ކޮންމެ ފިޔަވަޅެއްގައި ވެސް ވެދާނެ.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA ގެ [ދުރަށް ދިއުމާއި މަގުފުރެދުމާ ބެހޭ އިރުޝާދުތަކުގައި](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) މިކަންކަން ހިމެނެއެވެ:
 
@@ -132,7 +135,7 @@ NIA ގެ [ދުރަށް ދިއުމާއި މަގުފުރެދުމާ ބެހޭ އިރ
 
 Alzheimer's Association އިތުރަށް އިރުޝާދު ދެނީ ރައްކާތެރިކޮށް އުޅެވޭ ގޭތެރޭގެ އަދި ބޭރުގެ ސަރަހައްދުތައް ހެދުމަށާއި، އެންމެ ގިނައިން ހަމަނުޖެހޭ ވަގުތަށް ހަރަކާތްތައް ކަނޑައަޅުމަށެވެ. ރައްކާތެރި، ބަންދު ބަގީޗާއެއްގައި ހިނގާލުމަކީ ހަވީރު ފަހުގެ ހަމަނުޖެހުމަށް ރަނގަޅު ގޮތެއް ކަމަށް ވެދާނެ. އަޅުގަނޑުމެންގެ [ހަވީރު ފަހުގެ ހަމަނުޖެހުމާ ބެހޭ އިރުޝާދު](/caregiving/late-day-restlessness/) ވެސް ބައްލަވާށެވެ.
 
-ތިޔަ ބެލެހެއްޓެވޭ މީހާ ނުފެނިގެން ދިޔައިރު، Alzheimer's Association އިރުޝާދު ދެނީ އެތެރެ ކައިރީގައި ހޯދަން ފަށާށެވެ، އަދި 15 މިނެޓު ތެރޭގައި ނުފެނިއްޖެ ނަމަ 119 (ފުލުހުން) އަށް ގުޅާށެވެ. އެ މީހާއަށް ޑިމެންޝިއާ ހުރި ކަން ފުލުހުންނަށް އަންގާށެވެ.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## ޙާލަތު ބަދަލުވާ ގޮތަށް ބަގީޗާގެ މަސައްކަތް ބަދަލު ކުރާނީ ކިހިނެއް؟
 
@@ -148,7 +151,7 @@ Alzheimer's Association އިތުރަށް އިރުޝާދު ދެނީ ރައްކާ�
 
 ## އެތެރެއަށް ވަންނަން ޖެހޭނީ ކޮން އިރަކުން؟
 
-ތިޔަ ބެލެހެއްޓެވޭ މީހާ ހަރުވެފައި، ހޫނުގަދަވެފައި، ފިނިވެފައި، ހިތް ހަމަނުޖެހިފައި، ނުވަތަ ނިންމަން ބޭނުންވާ ކަމުގެ އިހުސާސް ކުރާ ކަމުގެ އަލާމާތް ފެންނަ ވަގުތުން އެތެރެއަށް ވަންނާށެވެ. ދިގު މެންދުރެއް ދަތިވެ ނިންމުމަށް ވުރެ، ކުރު، ރަނގަޅު 10 މިނެޓެއް އެންމެ ރަނގަޅެވެ. ކުރިން ނިންމައިލުމަކީ ރަނގަޅު ނަތީޖާއެކެވެ.
+Go in when the person looks tired, hot, cold, uneasy or ready to be done. A short, pleasant ten minutes is better than a long afternoon that ends in distress. Stopping early is a good outcome.
 
 ## ބަގީޗާގެ ހިތްވަރު ސްކްރީނުން ގޭތެރެއަށް
 

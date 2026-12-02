@@ -4,8 +4,8 @@ seoTitle: "डिमेंशिया खातिर बगइचा आ ब�
 description: "डिमेंशिया के साथ जीयत लोग खातिर बगइचा आ बाहर के गतिविधि के सुझाव। ऊँचा क्यारी, गमला वाला बगइचा आ गरमी, धूप आ भटके के खतरा से बचे के उपाय भी बा।"
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   डिमेंशिया के साथ जीयत लोग खातिर बगइचा आ समय बाहर बितावल एगो शांत आ जानल-पहचानल काम हो सकेला। पानी देहल, जड़ी-बूटी गमला में लगावल, सूखल फूल तोड़ल, या घेरल आंगन में थोड़ दूर टहलल आजमाईं। ऊँचा क्यारी या टेबुल इस्तेमाल करीं ताकि केहू के घुटना ना टेके पड़े, तेज औजार आ जहरीला पौधा से बचीं, ठंडा समय में बाहर जाईं, आ हमेशा जेकर देखभाल रउआ करत बानी ओकरा साथे रहीं।
 keyPoints:
@@ -20,7 +20,7 @@ faq:
   - q: "गरमी में डिमेंशिया वाला व्यक्ति के कइसे सुरक्षित रखल जाव?"
     a: "बाहर के समय ठंडा भोर या शाम खातिर रखीं, छोट रखीं, आ बार-बार पानी दीं। छाँह, चउड़ा किनारी वाला टोपी, हल्का ढीला कपड़ा आ सनस्क्रीन चुनीं। बुजुर्ग लोग के गरमी से बीमारी के खतरा जादा होला। उलझन, चक्कर या मतली दिखे त ई चेतावनी हो सकेला, त तुरंत भीतर जाईं आ ठंडा होखे दीं।"
   - q: "अगर उनका भटके के आदत बा त बाहर कइसे जाईं?"
-    a: "हर घड़ी ओकरा साथे रहीं, फाटक में कुंडी वाला घेरल आंगन या बगइचा इस्तेमाल करीं, आ पक्का करीं कि ऊ पहचान के बैंड पहिने या पहचान पत्र साथे रखे। हाल के फोटो पास राखीं। अगर व्यक्ति गायब हो जाव त Alzheimer's Association के सलाह बा कि 15 मिनट में ना मिले त 112 पर फोन करीं।"
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "बगइचा ना होखे त?"
     a: "बरामदा पर कुछ गमला, खिड़की के डिब्बा, या रसोई के टेबुल पर जड़ी-बूटी के ट्रे भी काफी बा। पार्क, सार्वजनिक बगइचा या सामुदायिक बगइचा भी जा सकत बानी। बाहर बइठ के चिरई के आवाज सुनल भी बाहर के गतिविधि ही गिनल जाई।"
 sources:
@@ -39,6 +39,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -108,7 +111,7 @@ health: false
 - **सनस्क्रीन लगाईं।** NIA broad-spectrum SPF 15 या ओकरा से ऊपर के सलाह देला, दिन में फेर से लगावल।
 - **छाँह चुनीं।** टेबुल पेड़ या छाता के नीचे लगाईं।
 - **छोट रखीं।** कुछ देर बाहर भी काफी हो सकेला, खासकर गरम दिन में।
-- **चेतावनी के निशानी पर नजर रखीं।** NIA सिर दर्द, उलझन, चक्कर या मतली के गरमी से बीमारी के संभावित निशानी बतावेला। डिमेंशिया वाला व्यक्ति शायद ना बताई कि ऊ ठीक नइखे, त ओकर चेहरा आ व्यवहार पर ध्यान दीं। भीतर जाईं, पानी आ ठंडा कपड़ा से ठंडा कराईं, आ जल्दी सुधार ना होखे त डॉक्टरी मदद लीं। लू (heat stroke) में बेहोशी, उलझन, या सूखल, लाल चमड़ी जइसन निशानी होला, ई डॉक्टरी आपात स्थिति ह: 112 पर फोन करीं।
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 ठंड भी मायने रखेला। जाड़ा में बाहर के समय छोट रखीं आ पक्का करीं कि हाथ-गोड़ गरम आ सूखल रहे।
 
@@ -126,7 +129,7 @@ NIA के [भटके आ रास्ता भुलाए पर सला
 
 Alzheimer's Association ई भी सुझाव देला कि घर के भीतर आ बाहर सुरक्षित रूप से घूमे लायक जगह बनावल जाव, आ गतिविधि ओह समय के हिसाब से तय कइल जाव जब बेचैनी सबसे जादा होखेला। घेरल, सुरक्षित बगइचा में टहल शाम के बेचैनी खातिर ठीक हो सकेला। [शाम के बेचैनी](/caregiving/late-day-restlessness/) पर हमार गाइड देखीं।
 
-अगर व्यक्ति सच में गायब हो जाव, त Alzheimer's Association के सलाह बा कि तुरंत आस-पास खोजीं आ 15 मिनट में ना मिले त 112 पर फोन करीं। पुलिस के बताईं कि व्यक्ति के डिमेंशिया बा।
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## बदलाव के साथे बगइचा कइसे ढालीं?
 

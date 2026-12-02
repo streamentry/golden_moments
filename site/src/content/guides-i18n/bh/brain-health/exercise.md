@@ -67,11 +67,11 @@ health: true
 
 [65 आ ओकरा से बेसी उमिर के लोग खातिर सीडीसी के सलाह](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) हर हफ्ता तीन किसिम के गतिविधि के सुझाव देला:
 
-| प्रकार | हफ्ता के हिसाब | उदाहरण |
+| Type | Weekly amount | Examples |
 | --- | --- | --- |
-| एरोबिक | कम से कम 150 मिनट मध्यम गतिविधि, जइसे 5 दिन 30-30 मिनट | तेज चाल से टहलल, नाचल, पानी में कसरत |
-| मांसपेशी मजबूत कइल | कम से कम 2 दिन, शरीर के मुख्य मांसपेशियन खातिर | हलुक वजन भा सूप के डिब्बा उठावल, खिंचाव वाला बैंड |
-| संतुलन | नियमित रूप से | एड़ी से पंजा सटा के चलल, कुर्सी से खड़ा होखल |
+| Aerobic | At least 150 minutes of moderate activity, such as 30 minutes on 5 days | Brisk walking, dancing, water aerobics |
+| Muscle-strengthening | At least 2 days, working all major muscle groups | Lifting light weights or soup cans, stretching bands |
+| Balance | Regularly | Walking heel to toe, standing up from a chair |
 
 ई सब लक्ष्य हवें, कवनो अनिवार्य शर्त ना। सीडीसी कहेला कि अगर रउआ ई पूरा नइखीं क पावत, त जेतना रउआ क्षमता आ सेहत इजाजत देवे, ओतने सक्रिय रहीं। कुछू ना करे से तनी-मनी कइल भी बहुत बेहतर बा।
 

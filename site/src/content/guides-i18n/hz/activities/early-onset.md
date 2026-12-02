@@ -70,7 +70,7 @@ Yandjera omundu a toorore. Okupura „Mo vanga okutjita tjike omutenya mbwi?“ 
 
 ## Ungurisa omuimbu nomerizemburukiro wozombura zawo
 
-Omuimbu nomafano wozombura zomundu 20, 30 no 40 vi yenena okuraisa omahaka omawa nomahungi omapupu. Omuhunga wetu ohunga [noviungura vyomuimbu](/activities/music/) u kahurura omuano wokutunga oruteto rwomuimbu, nu [oviungura vyomerizemburukiro](/activities/reminiscence/) vi raisa omuano wokuhana omafano nomahungi nokuhina okupura omapuriro omakukutu. Kotjipiriko tjovakurundu, rora [conversation cards](/games/conversation-cards/), nomapuriro omapaturuke ohunga noviungura, omayenda, omapanga neṱunḓu.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Photo pairs ndja ungurwa komafano weṱunḓu wina mai yenene okuungura nawa, mena rokutja omafano nge ri ovandu noruveze ndu ri nombango komundu. [Photo pairs](/games/photo-pairs/) i kara nomafano motjiyandjewa tjomerizemburukiro tjomutjito mbwo pehi ya tjiwa.
 

@@ -10,10 +10,10 @@ summary: >-
   Sɛbɛnw b'a jira ko sɔgɔsɔgɔ ka ɲɛ ni dimansi ka yɛrɛyɛrɛ ye, ani Lancet Commission ka 2024 kalan b'a jira ko sɔgɔsɔgɔ tɛ ka kɛ 14 ka yɛrɛ ye min bɛ se ka dɔn ka ɲɛfɛ. Kalan kɔrɔw ma dimansi ka ɲɛfɛ sɔgɔsɔgɔ ye. Sɔgɔsɔgɔ b'a dɛmɛ ka ɲɛnɛmaya, ka sigi, ka hinɛ ani ka dɔrɔn ka sɔgɔ, o de y'a to tala ka kɛ, ka taa, ka sigi ka kɛ kɛnɛ ni ɲɛnɛ ani ka dansa. Aw ka sɔgɔsɔgɔ kura ka taa ɲɛ ni dɔktɔrɛ ye sani aw bɛ se ka kɛ a kɔ.
 keyPoints:
   - "Mɔgɔ min bɛ sɔgɔsɔgɔ ka kan, o bɛ dimansi ka yɛrɛyɛrɛ ka dɔgɛ kosɔn, nka o bɛ bɔ sɛbɛnw kɔnɔ, tɛ kalan kɔnɔ."
-  - "Ɲɔgɔn sɔgɔsɔgɔ kalan min bɛ kɛ mɔgɔ kɔrɔw bɛɛ ye san 5 ka kɔnɔ, a ma jira ko hakilina ka yɛrɛyɛrɛ bɛ kɛ sɔrɔ ka dɔgɛ."
+  - "A five-year exercise trial in older adults found no clear difference in thinking skills between groups."
   - "CDC ka kuma mɔgɔ kɔrɔw ye, min bɛ san 65 kɔrɔ, b'a jira ko sɔgɔsɔgɔ min bɛ kɛ sɔgɔ ni sigi ye, ani ko sɔgɔsɔgɔ dɔ bɛ ɲɛ ko sɔgɔsɔgɔ tɛ yen."
   - "Dimansi ka mɔgɔw kosɔn, sɔgɔsɔgɔ dɔgɔ, nɔgɔn ni dɔnkili ye, i ko taa ka kɛ don o don ni sɔgɔsɔgɔ, i ko taa tɛrɛ kɔrɔ ka kɛ kɛnɛ ni ɲɛnɛ, o bɛ ɲɛ ka tɛmɛ ka ɲɛfɛ ni hakilina."
-  - "Mɔgɔ ni san 4 ka kɔnɔ bɛ bɔ mɔgɔ 1 kɔnɔ ka sɔgɔ, o de kosɔn sigi ni jɔ min bɛ se ka dɔn, o bɛ kɛ kɔfɛ."
+  - "More than one in four older adults falls each year, so balance work and a safe space come first."
 faq:
   - q: "Sɔgɔsɔgɔ bɛ se ka dimansi ka ɲɛ?"
     a: "Mɔgɔ tɛ se ka o da. Sɛbɛn caman b'a jira ko sɔgɔsɔgɔ ka ɲɛ ni dimansi ka yɛrɛyɛrɛ ye, nka dɔktɔrɛ kɛlɛ tɛ jira ko sɔgɔsɔgɔ bɛ ka ɲɛ. Sɔgɔsɔgɔ bɛ ɲɛnɛmaya caman dɛmɛ, o de kosɔn a ka ɲɛ ka kɛ."
@@ -56,15 +56,15 @@ Sɛbɛnw b'a jira ko mɔgɔ min bɛ sɔgɔsɔgɔ, o tɛ dimansi ka ɲɛ caman, n
 
 Nin ye sɛbɛnw ka jatigɛ ye:
 
-- **Sɛbɛn min tɛ kɛ kalan ye, u bɛ jira kɛnɛ kɔfɛ.** Sɛbɛn 58 ka kuma min Commission ye kalan, o b'a jira ko mɔgɔ min bɛ sɔgɔsɔgɔ, o bɛ dimansi ka yɛrɛyɛrɛ ka dɔgɛ 20% ka kɔ. Kɛlɛ bɔ mɔgɔ min tɛ sɔgɔsɔgɔ kosɛbɛ ni mɔgɔ min bɛ sɔgɔsɔgɔ dɔ bɛ kɛ, o de ye kɛlɛ ka bon ka ca.
-- **Sɔgɔsɔgɔ tɛ ka bɛn kɛnɛ kan ɲɛ kelen.** Commission b'a fɔ ko mɔgɔ min tɛ sɔgɔsɔgɔ, o bɛ se ka dimansi sɔrɔ. A b'a fɔ fosɔ ko dimansi ka hakili ka yɛrɛyɛrɛ fɔlɔfɔlɔ, min bɛ kɛ san caman ɲɔgɔn na sani a bɛ jaabi, o bɛ se ka mɔgɔ ka sɔgɔsɔgɔ ka dɔgɛ.
-- **Kalan kɔrɔw tɛ ɲɛ kosɛbɛ.** Kalan kelen kɔnɔ, mɔgɔ 945 min bɛ san 78 kɔrɔ, u y'a kan sɔgɔsɔgɔ min bɛ kɛ dɔ-dɔ-dɔ kalan ye san 5 kɔnɔ, walima u y'a kan mɔgɔ kɔrɔw ye. San 5 tɛmɛnen na, hakili ka yɛrɛyɛrɛ tɛ ɲɛ kosɛbɛ u ce. Mɔgɔ caman min bɛ mɔgɔ kɔrɔw ye, u bɛ sɔgɔsɔgɔ fosɔ, o de kosɔn kalan in tɛ dɔn ka fɛn.
+- **Observational studies point one way.** A review of 58 studies, discussed by the Commission, found that physically active people had about a 20% lower risk of dementia. The biggest difference was between people who were almost completely inactive and those who did at least some activity.
+- **The link may run both ways.** The Commission notes that being inactive may raise risk. It also notes that the early brain changes of dementia, which start years before diagnosis, may make people less active.
+- **Trials are less clear.** In one trial, 945 older adults with an average age of 78 were assigned to five years of twice-weekly supervised exercise or to a comparison group. At the end, thinking skills did not differ clearly between the groups. Many people in the comparison group were also active, which makes the result harder to read.
 
 [Amerikɛ ka Hakilina Ka Kalan Kɔnɔ Kɔnɔtigi (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) b'a fɔ kɔrɔfɛ ye. Sɔgɔsɔgɔ ni Alzheimer ka ɲɛfɛ ka kan, tɛ jirali sɔrɔ kɛlɛ kɔnɔ, ani kalan kɔrɔw tɛ to ko sɔgɔsɔgɔ bɛ dimansi ka ɲɛfɛ walima ka dɔgɛ. Nka sɔgɔsɔgɔ bɛ kɛ ɲɛnɛmaya ka ɲɛ ko sɔrɔ, ko ba, ko sukari, ko tansiyɔn, ani ko sɛnɛ kɔfɛ. Ɲɛnɛmaya nin dɔw bɛ ka ɲɛ ni hakilina ka yɛrɛyɛrɛ ye.
 
 Kɔrɔfɛ ye nin ye: sɔgɔsɔgɔ ka kɛ aw ka ɲɛnɛmaya bonya bi, ka aw ka kɛ ka ɲɛ. Hakili ka ɲɛnɛmaya dɔ bɛ se ka kɛ ɲɛnɛmaya dɔ ye, nka tɛ ɲɛdɔn.
 
-## Mun ye sɔgɔsɔgɔ ka jɛya san 65 kɔrɔ mɔgɔ kɔrɔw ye?
+## How much activity do older adults need?
 
 [CDC ka kɔrɔfɔ san 65 kɔrɔ mɔgɔ kɔrɔw ye](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) b'a fɔ ko sɔgɔsɔgɔ ni ɲɛ sɔgɔsɔgɔ ye sɔgɔsɔgɔ saba ye dɔrɔn dɔ kɔnɔ kɔ dɔ:
 
@@ -103,7 +103,7 @@ Sɔgɔsɔgɔ kɔfɛ, sɛgɛn ɲɔgɔn ye, i ko [Calm Breathing](/games/calm-brea
 
 ## Sɔgɔsɔgɔ ni sigi ka labɛnni
 
-Bɔ bɛ kɛ caman, ani bɛ kɛ kɛlɛ. [CDC ka kalan](https://www.cdc.gov/falls/data-research/facts-stats/index.html) b'a jira ko san kelen kɔnɔ, san 65 kɔrɔ mɔgɔ dɔ bɛ bɔ, nka mɔgɔ tɛ caman bɛ dɔktɔrɛ fɔ. Bɔ kelen bɛ kɛ ka mɔgɔ bɔ kɔfɛ tɔ. Sababu kɔrɔw min CDC y'a fɔ:
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - Ɲɛ ni kɔnɔ fanga ka dɔgɛ
 - Tɛrɛ ni sigi ka kɛlɛ
@@ -124,6 +124,6 @@ CDC b'a fɔ ko mɔgɔ min bɔ ka ka kɔnɔ kɛ, o bɛ kɛ dɔktɔrɛ ye ka taa �
 
 ## Dɔktɔrɛ ni kumaw
 
-Aw ka dɔktɔrɛ ye sɔgɔsɔgɔ kura ka taa ɲɛ, kɔrɔfɛ ni mɔgɔ min bɛ dusukun walima ŋɔnɔ ka bana, walima ɲɛ bɛ ka kɛlɛ, walima sigi ka kɛlɛ, walima dimansi ka mɔgɔ ye. Dɔktɔrɛ walima sɔgɔsɔgɔ dɔktɔrɛ bɛ se ka sɔgɔsɔgɔ ka jɛya kɔfɛ fɔ, ka a jaabi ni dawolo bɛ sigi ka kɛlɛ wa. Ka bɔ kɛ bɔ, hali ni a tɛ kɛ kɔlɔsi ye, o kan ka aw ka dɔktɔrɛ fɔ. Ni sɔgɔsɔgɔ kɔnɔ fɛn dɔ bɛ kɛ kɔlɔsi walima ka kɛlɛ, ka sɔgɔsɔgɔ ka tɛ. Ni kɔnɔ kɛ kɛnɛ dɔgɔ ka kɛ, ni sɛgɛ ka kɛlɛ ka kɛ, walima hakili ka kɛlɛ ka kɛ kɛnɛ, wele 15.
+Check with a doctor before starting a new exercise routine, especially for someone who has heart or lung problems, joint pain, balance problems, or dementia. A doctor or physical therapist can suggest safe activities and check whether medicines affect balance. Tell the doctor about any fall, even one without injury. If something hurts or feels wrong during exercise, stop. For sudden chest pain, trouble breathing, or sudden confusion, call 911.
 
 Nin kɔrɔfɔ ye kumakan kɔrɔ ye, tɛ dɔktɔrɛ ka kuma ye. A kɔnɔ [ka kɔrɔfɔ ka ɲɛ ye ɲɛnɛ](/medical-disclaimer/) ɲɛ. Ni aw b'a fɛ ka kɔrɔfɛ ka ɲɛ kɔnɔ, aw ka [sɛbɛn min b'a fɔ ko dimansi ka ɲɛfɛnw bɛ kɛ cogo di](/brain-health/risk-factors/) ni [dimansi bɛ se ka dɔgɛ wa](/brain-health/can-dementia-be-prevented/) ka kalan.

@@ -1,7 +1,7 @@
 ---
 title: "Aulahaatiniq Timim Iḷisimaraksraŋanun: Ilitchuġutit"
 seoTitle: "Aulahaatiniq Dementia-lu: Ilitchuġutit"
-description: "Qanuq aulahaatiniq dementia-risk-mun atautchikun, qanuq-lu inupiat 60-nik ukiulikłuat dementia-liḷḷu savaqatigiigñiqsaġlutiglu aulahaaqtaġniaqput."
+description: "What research links between physical activity and dementia risk, plus safe, enjoyable ways for older adults and people with dementia to move."
 section: brain-health
 order: 6
 updated: 2026-10-25
@@ -15,10 +15,10 @@ summary: >-
   pigiaqtinŋagu taaktiq apiqsruġlugu.
 keyPoints:
   - "Aulahaaqtuat iñuich dementia-risk-ŋat ikitchuummaġaluaġaa, aglaan ilitchuġutinit pisuktuq, qimilġuuġutinñiġñanŋi."
-  - "Tallimanik ukiuni qimilġuuġunmi, 60-nik ukiulikłuat iḷisimaraksraŋat nalaunŋił̣ḷuaq allatqiunŋił̣ḷu."
-  - "CDC-m maligunŋat 60-nik ukiulikłuanun uqaqtut timimun, sanasuqł̣utimun, nakuunmun-lu aulahaaqtuġniġmik, ikitqurraqlu aulahaatiniq nakuuruq piŋił̣ḷ̣uŋanit."
+  - "A five-year exercise trial in older adults found no clear difference in thinking skills between groups."
+  - "CDC guidance for adults 65 and older covers aerobic, muscle-strengthening and balance activities, and says some activity is better than none."
   - "Iñuŋnun dementia-liġñun, naittuġnaq, ilisaq, savaqatigivlugu-lu aulahaatiniq, uvlaakun pisuktuq, kisitchiññiq taŋŋiqsraunani."
-  - "Sisamanit atauhuniq 60-nik ukiulikłuaq ukiuq tamaat katakkumiñaqtuq, taimainnaq nakuulluni iñiq savaaqługu."
+  - "More than one in four older adults falls each year, so balance work and a safe space come first."
 faq:
   - q: "Aulahaatiniq dementia-mik paqitchiġniqauva?"
     a: "Kina nalunaiqsuŋitchuq. Ilitchuġutit ammalat uqautaiġaat aulahaatiniq dementia-risk-mik ikitchuummaġaluaqtuq, aglaan qimilġuuġutit nalunaiqsuŋił̣ḷuat paqitchiġniġmun. Aulahaatiniq allat ikayuqtuaqaqtuq, taimainnaq pisuksrauruuq."
@@ -52,7 +52,7 @@ related: [brain-health/risk-factors, brain-health/can-dementia-be-prevented, act
 health: true
 ---
 
-Aulahaatiniq ilitchuġutaunaniqsuq timim iḷisimaraksraŋani. Ilitchuġutit uqautaiġaat aulahaatiniq dementia-risk-mik atautchikun ikitchuummaġaluaqtuq, aglaan nalunaiqsuŋił̣ḷuat aulahaatiniq dementia-mik paqitchiġniġmun. Nalupqisuktuq: aulahaatiniq ikayuutauniaqtuq sanasuqł̣utimun, nakuunmun, quviasuunmun, siniktuunmun-lu ukiuq naliŋni. Una makpiġaaq uqaqtuq ilitchuġutit qanuq uqausiŋiḷḷu, qanutun 60-nik ukiulikłuat aulahaaqtaġniaqput, qanuq-lu iñuŋmun dementia-liġmun akkuunaiqługu aulahaaqtaġniaqsi.
+Being active is one of the most studied habits in brain health research. Studies link it with a lower risk of dementia, but they have not proven that exercise prevents dementia. What is clear is that movement helps with strength, balance, mood and sleep at any age. This page covers what the research says, how much activity older adults are advised to get, and gentle ways to move with someone living with dementia.
 
 ## Aulahaatiniq dementia-risk-mik ikitchuġniqauva?
 
@@ -68,9 +68,9 @@ Ilitchuġutit imaiññaqtut:
 
 Nalupqisuktuq isuma: aulahaaqtuq uvlumi nakuulluni ikayuutauniaqtuq. Timim iḷisimaraksraŋanun ikayuutauŋasugniaqtuq, aglaan nalunaiqsuŋił̣ḷ̣uaq.
 
-## Qanutun 60-nik ukiulikłuat aulahaaqtaġniaqpat?
+## How much activity do older adults need?
 
-[CDC-m maligunŋat 60-nik ukiulikłuanun](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) piŋasut aulahaaqtuutit ataasiqsiññiqsaqługit kingulliq tamaat:
+The [CDC's guidance for adults 65 and older](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html) suggests three kinds of activity each week:
 
 | Qanuq | Qanutun sivisuuġutigilugu | Uuktuutit |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ Nalupqisuktuq isuma: aulahaaqtuq uvlumi nakuulluni ikayuutauniaqtuq. Timim iḷi
 
 Ukua kisitchiñiich, pigiaqtitñiġñaitchut. CDC uqaqtuq nalunaiġuvigit, savaaqsraŋnikun anniviaqsraŋnikun-lu aulahaaqtuŋarutin. Ikitqurraqlu aulahaatiniq piŋił̣ḷ̣uŋanit nakuuruq.
 
-## Akkuunaiq aulahaaqtuutit inupiat 60-nik ukiulikłuanun
+## Gentle ways to move for older adults
 
 - **Iḷagilugu pisuktuq.** Uvlaakun piqatigivlugu pisuktuq uqaqatigiigñiq, nakuunmun-lu ikayuutauniaqtuq.
 - **Aquvit-mi aulahaatiniq.** Aquvit-mi taliq saŋŋiqługu, isigaq aullaqtillugu, pisuktuuraq aquvit-mi, aquvit-mi uqumaitjutiñiq-lu sanasuqł̣utiniq ikayuutauniaqtuq nakuŋił̣ł̣uni.
@@ -93,11 +93,11 @@ Ukua kisitchiñiich, pigiaqtitñiġñaitchut. CDC uqaqtuq nalunaiġuvigit, savaa
 
 Iñuŋmun dementia-liġmun, sivuniqpauruq nakuun, quviasuun, uvlaakun savaaqsraŋiḷḷu, kisitchiñiq taŋŋiqsraunani. NIA uqaqtuq aulahaatiniq ikayuutauniaqtuq sanani, iḷagani, uummanmi-lu, quviasuunmun siniktuunmun-lu. Nutaaq aulahaatiniq pigiaqtinŋagu taaktiŋan apiqsruġlugu. [NIA-m ikayuqtuanik makpiġaaŋani](https://order.nia.nih.gov/sites/default/files/2024-03/caring-for-a-Person-with-alzheimers-disease.pdf) maliguagaksrat:
 
-1. **Uvlaakun savaqatigiigñiq pisuktuq.** Ilisaq, nakuuniaqtuq apqut atuqługu. Iñuk kisiŋmi pisukpata, atqa uqsruqtuaq taiguagaksaq uŋasiktuum taiguŋagun nakuuruq.
-2. **60-nik ukiulikłuanun aulahaatiniq tautuktuaq atuqługu.** Savaqatigiigñiq aquvit-mi uvaluunniit niŋŋaglusi.
-3. **Sivituniŋił̣ł̣ugu.** Ikitqurat aulahaaqtuutit sivisuŋanit atausiŋanit nakuurraaqtut.
-4. **Atuġaksraq iḷaliutillugu.** Atuqtuat atuġaksrat aulahaatiniq quviasuġniqsuq. Uullaaġniq piukpata.
-5. **Imiq kamiksuŋillu nakuut aitchuutiqługit.** Imiq aitchuutiqługu aulahaaqtilaaŋani kinguani-lu, atillu kamiksuŋillu nakuut atuqługit.
+1. **Walk together each day.** Choose a safe, familiar path clear of obstacles. If the person walks alone, an ID bracelet with your phone number is a good idea.
+2. **Try exercise videos for older adults.** Follow along together, seated or standing.
+3. **Keep sessions short.** Several short "mini-workouts" may work better than one long one.
+4. **Add music.** Familiar songs make movement feel like an activity, not a task. Dance if the person enjoys it.
+5. **Offer water and comfortable shoes.** Offer water or juice during and after, and choose comfortable clothes and well-fitting shoes made for exercise.
 
 Pisuktuksraunani, [NIA-m makpiġaaŋani](https://order.nia.nih.gov/sites/default/files/2024-03/caring-for-a-Person-with-alzheimers-disease.pdf) aquvit-mi uuktuutit atuqtaŋniaqtut. Aquvit-mi aulahaatiniq uqumaitjutiñiq-lu, niutaqtuġvik miḷuqtuq, puktuuyaaq qiḷamikun milugviñiq, aŋuyaqtit, ikitchuat saŋniqsuqł̣utit, aulahaaqtuġvik aquvit-mi-lu. Sanikuaqłuni aniqsaaq sanikuaqłunilu savaaŋaruk.
 
@@ -107,7 +107,7 @@ Aulahaamiñi, nutqaqtitaaq [Calm Breathing](/games/calm-breathing/) nakuunmun ik
 
 ## Nakuulluni katakkumiññiq paqitchiġniq
 
-Katakkumiññiq aktuuġivluniqsuq. [CDC-m uqautaa](https://www.cdc.gov/falls/data-research/facts-stats/index.html) sisamanit atauhuniq 60-nik ukiulikłuaq ukiuq tamaat katakkumiñaqtuq, aglaan avguqtaŋat taaktiq uqautigitchaat. Atausiq katakkumiññiq alla katakkumiññiq annaullasaaqtuq. CDC-m uqautai:
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - Isigaġni kanakni-lu sanasuŋił̣ł̣uniñiq
 - Pisuktuksraunani nakuŋił̣ł̣uni-lu
@@ -124,7 +124,7 @@ Nakuulluni aulahaaqtuġniq:
 - **Kamiksuŋit nakuut atuqługit**, aliksiaġnaitchutin.
 - **Nakuun suli aulahaaġlugu.** Aquviññiññiq niŋŋaglugu, itiġagniŋni pisuktuq-lu CDC-m uuktuutai.
 
-CDC uqaqtuq 60-nik ukiulikłuaq kataguni niaquŋani aniqpata taaktiq tautuksraaqługu, taamnaun aunniq nutqaqtitit atuqpagik.
+The CDC advises that an older person who falls and hits their head should see a doctor right away, especially if they take blood thinners.
 
 ## Taaktiq uqaqatigiiglugu
 

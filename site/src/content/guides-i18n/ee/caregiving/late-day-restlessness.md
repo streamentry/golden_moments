@@ -126,7 +126,7 @@ Fa tu, na kakaɖedzi, eye nàfia mɔ bɔbɔe. NIA ɖoa aɖaŋu be nàƒo nu faf�
 
 Alzheimer's Association ɖoa aɖaŋu be woagblɔ nya abe “Èle dedie le afi sia” kple “Eveam ŋutɔ be wò le veve sem” ene, eye wòɖoa aɖaŋu be woatsɔ kekeli akpe ɖe eŋu, aɖe ʋuʋu dzi akpɔtɔ, eye woaɖe nu siwo ʋãa ame dzi akpɔtɔ. Mègade ame la go, nàƒo ƒu ɖe eŋu, alée alo awɔ dzre kplii o.
 
-Ne ame la va le nu wɔm vevie la, NIA ɖoa aɖaŋu be nànɔ adzɔge si le dedie va se ɖe esime nuwɔnawo natɔ te. Ne nya la sesẽ kpata la, yɔ 112 eye nàɖe eme be ŋkuɖoɖodɔ le ame si dzi nèle kpɔm ŋu.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Míaƒe mɔfiamewo le [dzeɖoɖo](/caregiving/communication-tips/) kple [nusi nawɔ ne wògblɔ be ao](/caregiving/when-they-say-no/) me naa nya fafɛ bubuwo.
 

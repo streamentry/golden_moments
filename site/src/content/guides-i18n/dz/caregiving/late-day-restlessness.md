@@ -121,7 +121,7 @@ NIA གིས་ མི་བདེ་བ་ཡར་རྒྱས་འགྱོ
 
 Alzheimer's Association གིས་ “ཁྱོད་ནཱ་ལུ་ཉེན་ཁ་མེད” དང་ “ཁྱོད་སེམས་ཁྲལ་འཐོམ་མི་འདི་ང་ལུ་ཡང་སེམས་ཁྲལ་ཚུགས་སོ་ཡོད” བཟུམ་གྱི་ཚིག་ཚུ་ལག་ལེན་འཐབ་ནི་ལུ་སླབ་ཨིན། དེ་ལས་ གློག་འོད་ཁ་སྐོང་འབད་པ། དལཝ་སྦེ་འབད་པ། དེ་ལས་བརྩོན་ཤུགས་ཉུང་བཅུག་པ་ཚུ་ལུ་ཡང་སླབ་ཨིན། ཁོང་ལུ་ཐད་ཀར་དུ་བཀག་ནི། མཐའ་འཁོར་ལུ་མི་མང་དྲགས་པ་བཟོ་ནི། འཛིན་ནི། ཡང་ན་རྩོད་པ་མི་བརྩོད།
 
-གལ་སྲིད་ ཁོང་ཁོང་ཁྲོ་ཚ་བའི་སྒོ་ལས་སྤེལ་འགྱོ་བ་ཅིན་ NIA གིས་ སྤེལ་སྟངས་དེ་མཇུག་མ་བསྡུ་ཚུན་ཚོད་ ཉེན་ཁ་མེད་པའི་རྒྱང་ཚད་ཅིག་ལུ་སྡོད་ནི་ལུ་སླབ་ཨིན། ཛ་དྲག་གི་གནས་སྟངས་ཅིག་ནང་ འབྲོག་ཁྱབ་ཉེན་སྲུང་ཨང་ **112** ལུ་འབོད་ཞིནམ་ལས་ ཁོང་ལུ་དྲན་ཤེས་ཉམས་པ་ཡོད་ཟེར་གསལ་བཤད་འབད།
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 ཁ་རྒྱབ་ཀྱི་ཚིག་གི་སྐོར་ལུ་ ང་བཅས་ཀྱི་ [གླེང་མོལ་གྱི་བསླབ་བྱ་](/caregiving/communication-tips/) དང་ [ཁོང་གིས་མི་འབད་ཟེར་སླབ་པའི་སྐབས་ག་ཅི་འབད་དགོ་པའི་སྐོར་](/caregiving/when-they-say-no/) བལྟ།
 
