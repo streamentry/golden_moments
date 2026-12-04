@@ -7,13 +7,12 @@ order: 1
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Kape nomundu ngu ma yenene okutya omutjise wokuzemba mau tjindwa. Lancet
-  Commission 2024 ya varere kutja oviṋa vyomutjise wokuzemba mouye auhe mbi ri
-  kombanda ya 45% vi ṱuna koumba 14 mbu mau yenene okurundururwa, tjimuna
-  ombinḓu ndji ri kombanda, ouṱiṱi wokuzuva nouharupu. Omakonḓononeno ya raisa
-  ouṋa ouṱiṱi momarorero womazemburukiro, posi ya kayeno ouhatoi wokutja ovandu
-  veṱiṱi mave verwa i yomutjise wokuzemba. Ovandu ovengi mbe tjita oviṋa avihe
-  “nawa” wina mave verwa i yomutjise wokuzemba, nu kape nondjo yomundu.
+  No one can promise to prevent dementia. The 2024 Lancet Commission estimated
+  that nearly half of dementia cases worldwide are linked with 14 risk factors
+  that can potentially be changed, such as high blood pressure, hearing loss and
+  inactivity. Trials show small effects on thinking tests, not proof of fewer
+  dementia cases. Many people who do everything "right" still develop dementia,
+  and it is no one's fault.
 keyPoints:
   - "Lancet Commission 2024 ya ṱuna oviṋa vyomutjise wokuzemba mouye auhe mbi ri kombanda ya 45% koumba 14 mbu mau yenene okurundururwa. Ihi otjivarero tjovandu ovengi, katjiṋa tji tji kwizikira omundu umwe."
   - "Okuyarura oumba ku heya okuyarura omiano vyokukambura omutjise movandu ovengi. Kaku hee kutja omundu umwe ma yenene okuhina okutjindwa i yomutjise wokuzemba."
@@ -180,7 +179,9 @@ Ngunda au hiya rundurura omiti, ovikurya, omiti vyokuwedisa, okuritjaera ovikury
 
 Tji wa munu omarundurukiro womazemburukiro poo womazemburukiro nge ku ṋiṋika, move poo momundu warwe, ninga eyuva rokuyenda konganga. NIA mai tja [omauzeu womazemburukiro ye yenena okukara nozondando zarwe](https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/memory-problems-forgetfulness-and-aging), tjimuna omihihamo vyomiti, omauzeu wehoro rotjiuru (thyroid), omuhihamo womomutima poo ouviṱi wa vitamin B12, nokutja omauzeu tjiva ye yanda tji ondando ya munika ya verurwa. [Omuhunga wetu woviraisiro vyokutjevera](/brain-health/warning-signs/) u kahurura imbi mbi sokutarerwa.
 
-**Paha ombatero tjimanga** komarundurukiro nge ya tjimanga: omapitarero nge ya tjimanga, oungundi poo okutja pe hi nokuzuva korupa rumwe rorutu, ouzeu wokuhungira, poo otjipiriko otjinamasa tjotjiuru mavi yenene okukara oviraisiro vyombinḓu ndja pandjara mondjira yotjiuru (stroke) poo ouzeu warwe mbu hepa ombatero tjimanga. Ringera 10111.
+**Get urgent help** for sudden changes: sudden confusion, weakness or numbness
+on one side, trouble speaking, or a severe headache can be signs of a stroke or
+another emergency. Call 911.
 
 ## Golden Moments i kara pi
 

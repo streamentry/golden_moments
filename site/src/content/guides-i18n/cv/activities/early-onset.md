@@ -1,6 +1,6 @@
 ---
-title: "65 çул тултариччен пуçланакан деменци: ĕçлеме вăй илнĕ çынсем валли"
-seoTitle: "65 çул тултариччен пуçланакан деменци"
+title: "Activities for Early-Onset Dementia: Ideas for Working-Age Adults"
+seoTitle: "Activities for Early-Onset Dementia: Ideas"
 description: "65 çул тултариччен пуçланакан деменци вăхăтĕнчи ĕç-хĕл: хăйсене кăмăлла ĕçсем, çÿревсем, çамрăклăх юррисем тата юлташсем валли пулăшу."
 section: activities
 order: 26
@@ -14,20 +14,20 @@ summary: >-
   тăракан çынсем, сăмахран, мăшăрĕ е пысăк ачасем, пулăшу илме пултараççĕ.
   Alzheimer's Association вĕсем валли ушкăнсем ирттерет.
 keyPoints:
-  - "65 çул тултариччен пуçланакан деменци 65 çул тултариччен пуçланать. Çынсем хăйсен вăйне сĕннĕ ĕç-хĕлсем хăйсене тур килменнине туйма пултараççĕ."
+  - "Early-onset dementia starts before 65. People often feel their age is out of step with the activities offered."
   - "Суйлавсене, мĕнле ĕç туса пăхасран пуçласа мĕнле çÿрев планласси таран, çын хăй тăвăр."
   - "Унăн 20–50 çулти вăхăтĕнчи юррăсем, сăнÿкерчĕксем тата аса илÿсем нумай чухне каярах вăхăт ĕçĕсенчен ытларах пĕлтерĕшлĕ пулма пултараççĕ."
   - "Ун кăмăл пур чухне хускатуллă тата туслăхра пулăр, анчах ĕçе улăштармасăр темпне лайăхлатăр."
   - "Пăхса тăракан çынсем, уйрăмах мăшăрсемпе пысăк ачасем, пĕр-пĕрин пулăшăвĕпе усă курма пултараççĕ."
 faq:
-  - q: "65 çул тултариччен пуçланакан деменци — мĕн вăл?"
-    a: "Ку 65 çул тултариччен пуçланакан деменци. Alzheimer's Association Асăннипа çыхăннă пуçламăш 65 çул тулман çын патĕнче пулсан унăн çамрăк вăхăтра пуçланнă тесе шутланнине палăртать. Ку каярах вăхăтра пуçланакан деменцирен сахалрах тĕл пулать, анчах çăмăл мар. Туйăм нумай чухне урăхла: çын халĕ те ĕçлеме, машина çÿретме тата ачасем пăхма пултарать."
-  - q: "65 çул тултариччен пуçланакан деменципе пурăнакан çын валли мĕнле ĕç-хĕлсем лайăх?"
-    a: "Унăн пурнăçĕпе килĕшÿллĕ ĕçсем чи лайăх ĕçлеççĕ: паллă хобби, туспа çÿрев, унăн суйланă пулăшуллă ĕç, çемье валли апат хатĕрлесси, çамрăклăх вăхăтĕнчи юррăсем е ун юратнă вырăн патне çÿрев. Суйлама çын хăйне парăр, ĕçе улăштармасăр вăхăта тата компанине лайăхлатăр."
+  - q: "What is early-onset dementia?"
+    a: "It is dementia that starts before age 65. The Alzheimer's Association notes that Alzheimer's is considered younger-onset when it affects someone under 65. Early-onset is less common than late-onset dementia, but it is not rare, and the experience often differs: the person may still work, drive and parent."
+  - q: "What activities suit someone with early-onset dementia?"
+    a: "Activities that match their adult life work best: a familiar hobby, a walk with a friend, a volunteer shift, a cooking project for the family, music from their own youth, or a trip to a place they love. Let them choose, and adjust the length and company rather than the activity itself."
   - q: "Мăшăрĕ е пысăк ачисем ăçтан пулăшу тупма пултараççĕ?"
     a: "Alzheimer's Association пăхса тăракан çынсем валли тÿлевсĕр пулăшăв ушкăнĕсем парать, вĕсен хушшинче çамрăк вăхăтра пуçланнă деменципе пурăнакан çын пăхса тăракансем валли те пур. Ушкăнсемпе ресурссем çинчен ыйтма унăн 800.272.3900 номерлă 24/7 Пулăшу линине шăнкăравлама пулать."
-  - q: "65 çул тултариччен пуçланакан деменципе пурăнакан çын хăй кăмăлла ĕçсене малалла тумаллă-и?"
-    a: "Ку хăрушсăр пулсан тата ун кăмăл пур пулсан — çапла. Хоббисем, тĕн ушкăнĕсем, хускатусем тата туслăх тулли пурнăç пайĕсем. Лару-тăрăва лайăхлатăр, юлташ йыхравласа илĕр, канма вăхăт лартăр, ĕç ырă кăмăл памасан чарăнăр."
+  - q: "Should a person with early-onset dementia still do the activities they enjoy?"
+    a: "Yes, as long as they are safe and they want to. Hobbies, faith communities, exercise and social time are all part of a full life. Adjust the setting, bring a companion and plan for rest, and stop when the activity no longer feels good."
 sources:
   - title: "Younger-onset dementia caregivers share the importance of support groups"
     publisher: "Alzheimer's Association, West Territory (Alzheimer's and Dementia Blog)"
@@ -46,17 +46,17 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Деменци çинчен информаци нумай чухне çын 70 е 80 çулта тесе шутлать. 40 е 50 çулта диагноз илнĕ çын валли кулленхи пурнăç урăхла курăнать. Унăн ĕçĕ, ипотека, çемьере тинĕс çынсем е пăхмалăх ашшĕ-амăшĕ пулин те пулма пултарать. Ĕç-хĕлсем çав пысăк çын пурнăçне шута илмелле. Ку пулăшу страници мĕн улшăннине, мĕне туса пăхма пултарнине тата мăшăрсемпе пысăк ачасем ăçтан пулăшу тупма пултарнине ăнлантарать.
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
-## 65 çул тултариччен пуçланакан деменци — мĕн вăл?
+## What is early-onset dementia?
 
-65 çул тултариччен пуçланакан деменци — ку 65 çул тултариччен пуçланакан деменци. Ăна хăш чухне çамрăк вăхăтра пуçланакан деменци те теççĕ. [Alzheimer's Association блогĕ](https://www.alzheimersblog.org/2023/11/17/younger-onset-dementia-caregivers-share-the-importance-of-support-groups/) Асăннипа çыхăннă пуçламăш 65 çул тулман çын патĕнче пулсан унăн çамрăк вăхăтра пуçланнă тенипе, çавăн пек çын пăхни «хăйне евĕрлĕ йывăрлăхсемпе килет» тенипе палăртать. Паллăсем каярах вăхăтри пекех пулин те пултараççĕ, анчах çын кĕтекен япаласем, ывăл-хĕрсемпе çыхăннă ĕçсем тата туслăх пурнăçĕ урăхла.
+Early-onset dementia is dementia that begins before age 65, sometimes called younger-onset. The [Alzheimer's Association's blog](https://www.alzheimersblog.org/2023/11/17/younger-onset-dementia-caregivers-share-the-importance-of-support-groups/) describes Alzheimer's as younger-onset when it affects a person under 65, and notes that caring for someone that young "comes with unique challenges." The symptoms can be the same as in later life, but the person's expectations, responsibilities and social life are not.
 
 Ку тĕл сахалрах пулнă май, çынсем диагнозшăн ытларах кĕтме пултараççĕ, çемьесем вара калаçма çын çуккăн туйма пултараççĕ. Ыттисем те çавăн пек туйăмра пуррине пĕлни нумай чухне çăмăлтатать.
 
 ## Пысăк çынна ĕçре хăварăр
 
-65 çул тултариччен пуçланакан деменципе пурăнакан пысăк çынсем нумай чухне хăйсене ачасем пек тытассине кăмăлламасççĕ. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) ĕç-хĕлсене çын мĕн тума пултарать тата мĕн ĕçе кăмăлпа тăвать çине кура лайăхлатма сĕнет. 50 çулти çын валли ку çапла пулин те пултарать:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **Паллă хоббине малалла ирттерĕр:** вăрман ĕçĕ, спорт, карта, вулав ушкăнĕ е хор, пĕчĕк пулăшупа е кĕскерех вăхăтпа.
 - **Юлташпа çÿрĕр е велосипедпа çÿрĕр,** лайăх паллă çулпа.
@@ -69,13 +69,13 @@ health: false
 
 ## Унăн çамрăклăх вăхăтĕнчи юррăсемпе аса илÿсем
 
-Çынăн 20, 30 тата 40 çулти вăхăтĕнчи юррăсемпе сăнÿкерчĕксем ăшă кăмăлсене тата çăмăл калаçăва уçма пултараççĕ. [Юррăпа ĕç-хĕл](/activities/music/) страницăра мĕнле плейлист туса пултарнине ăнлантарнă, [аса илÿ ĕç-хĕлĕсем](/activities/reminiscence/) вара сăнÿкерчĕксемпе калавсене ыйтусемпе ытармасăр мĕнле паянлама пултарнине кăтартать. Пысăк çын валли лайăхрах вăйă кăмăл пур пулсан, ĕç, çÿрев, туссем тата çемье çинчен уçă ыйтуллă [калаçу карчĕкĕсемпе](/games/conversation-cards/) туса пăхăр.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Çемье сăнÿкерчĕкĕсенчен тунă Photo pairs те лайăх ĕçлеме пултарать, мĕншĕн тесен унта çын валли пĕлтерĕшлĕ çынсемпе вырăнсем пур. [Photo pairs](/games/photo-pairs/) сăнÿкерчĕксене çав хатĕр браузерта упрать.
 
 ## Ĕç, машина çÿревĕ тата кулленхи пурнăç
 
-65 çул тултариччен пуçланакан деменципе пурăнакан çынсем нумай чухне халĕ те ĕçлеççĕ, машина çÿреççĕ е укçа ĕçĕсене тытса пыраççĕ. Ку паллă ĕç-хĕлсем мар пулин те, çын мĕн тума пултарнине витĕм кÿрет. Машина çÿревĕпе ĕç хăрушсăрлăхĕ çинчен унăн врачĕпе калаçăр, укçа е тĕллевсем çинчен пулăшу кирлĕ-и тесе шухăшласа пăхăр. Тĕллев — çынăн хисепне упраса, вăл хăй хутшăнма кăмăлланă чухне хутшăнма май пар.
+Many people with early-onset dementia are still working, driving or managing money. These are not activities in the usual sense, but they shape what the person can do. Talk with their doctor about driving and work safety, and consider whether they want help with finances or appointments. The aim is to protect dignity while keeping the person as involved as they want to be.
 
 Кулленхи режим тата хускатуллă пурнăç çинчен ытларах [çăмăл кулленхи режим](/activities/daily-routine/) тата [килти ĕçсем — ĕç-хĕлсем пек](/activities/household-tasks/) страницăсенче пур.
 

@@ -4,8 +4,8 @@ seoTitle: "Деменция и просьбы идти домой: что ска
 description: "Почему человек с деменцией просит идти домой, даже находясь дома, что ему можно сказать, какие спокойные занятия помогут и как обезопасить его, если он попытается уйти."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Когда человек с деменцией снова и снова просит пойти домой, слово «дом»
   часто означает чувство безопасности или место из прошлого, а не здание.
@@ -29,7 +29,7 @@ faq:
   - q: "Можно ли сказать, что мы пойдем домой позже?"
     a: "Семьи и организации, работающие с деменцией, по-разному относятся к этому. Многие начинают с честного утешения и мягкого переключения внимания и используют мягкую неправду только тогда, когда правда лишь причинит боль, с которой человек не сможет справиться. Что бы вы ни выбрали, будьте добры и последовательны и никогда не высмеивайте его восприятие реальности."
   - q: "Что делать, если он пытается выйти из дома?"
-    a: "Сохраняйте спокойствие и идите рядом с ним, а не преграждайте путь; короткая прогулка часто снимает желание уйти. Заранее примите меры безопасности, например браслет с данными, звонок на двери и свежую фотографию. Если он пропал, сразу начинайте поиски, а если не нашли его в течение 15 минут, звоните по номеру 112 и сообщите, что у человека деменция."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Когда нужно звонить врачу?"
     a: "Звоните врачу без промедления, если просьбы или спутанность сознания начались внезапно или резко усилились за часы или дни, особенно при температуре, новом лекарстве или признаках инфекции мочевыводящих путей. Внезапная спутанность может быть делирием, который требует срочной помощи. Звоните по номеру 112, если кто-то в опасности."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Alzheimer's Society советует вести короткую запись: �
 - Свежая фотография крупным планом и список мест, куда он может пойти, например прежний дом или работа.
 - Предупредите надежных соседей и оставьте им свой номер.
 
-**Если он пропал:** сразу начинайте поиски; Alzheimer's Association отмечает, что многих находят в радиусе 1,5 мили. Если вы не нашли его в течение 15 минут, звоните по номеру 112 и сообщите, что у человека деменция. Звоните по номеру 112 немедленно, если кто-то в опасности.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Когда звонить врачу?
 

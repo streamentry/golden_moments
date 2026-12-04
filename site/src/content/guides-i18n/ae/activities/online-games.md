@@ -79,7 +79,7 @@ Vāca-vi-vāsa, raoca-kərəti uta patikara bingo asti yaϑa māraya kərəti. V
 2. **Dāraya masanəm paiticarəmnəm.** Tablet stūna paiti, ayāp computer hada maziya antar-vaēdya, hva-vaēna uta hva-dasta asti.
 3. **Aipi-bərə annya tabs uta vi-bərə aipi-framanā.** A-dāta pop-ups tarana kərənvanti uta rāma gātūm vi-bərənti.
 4. **Ni-šida hada martiyāi, nōit paitiš.** Ham-vaēna saocayeiti yaϑa rāma-haša, nōit cistō-vaēda.
-5. **Frayaza hada aēva urvāzman paiti 5 ayāp 10 miniti.** Dāta martiyāi dasta-dāiti paiticarəmnəm ayāp aipi-daēsayiti yat vi-bārayeiti.
+5. **Frayaza hada aēva urvāzman paiti 𐬞𐬀𐬧𐬗𐬀 𐬵𐬀𐬗𐬀 𐬛𐬀𐬯𐬀 𐬨𐬌𐬧𐬎𐬙𐬀𐬥𐬄𐬨.** Dāta martiyāi dasta-dāiti paiticarəmnəm ayāp aipi-daēsayiti yat vi-bārayeiti.
 6. **Aipi-dāraya hada vaŋhu manaŋha.** Vī-saoca raunda, pasca saoca aēva patikaram ayāp paitišmara cup of tea.
 
 ## Gūzra-dāta uta a-dvaya ahmya ham-dāta aodra-gātūi

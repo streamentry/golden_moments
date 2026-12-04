@@ -1,35 +1,37 @@
 ---
-title: "Sef-kea blong Lukaotem: Ret Taem mo Sapot"
-seoTitle: "Sef-kea blong Lukaot Dementia: Ret Taem mo Sapot"
-description: "Ol saen blong bon-aot long lukaotem man o woman we i gat dementia, fasin blong faenem ret taem mo grup blong sapot, mo ol fri helpeline long US."
+title: "Look Afta YuSelf: Respite, Saponget na Sain blong Tir-out"
+seoTitle: "Dementia Keagiva: Look Afta YuSelf, Respite na Saponget"
+description: "Sain blong ol keagiva tir wantaim, hau yu find respite na saponget grup, na fre helpline blong US, Alzheimer's Association 24/7 Helpline na Eldercare Locator."
 section: caregiving
 order: 7
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Lukaotem man o woman we i gat dementia i hard, mo lukaotem yu wetem i wan pat
-  blong waka ya. Lukaotem ol saen olsem tair tumas, kros, slip no gud mo lusim
-  ol fren. Askem sapot long ol samting we yu nid, yusum ret taem keya, mo joen
-  wan grup blong sapot. Fri sapot long US i gat Alzheimer's Association 24/7
-  Helpline long 1-800-272-3900 mo Eldercare Locator long 1-800-677-1116.
+  Olsem yu lukaut fo ol wea ol lif long demensia, hemi hevi, na lukaut yaufala
+  ya hemi part blong ol woka. Lukaut ya go long ol sain olsem se yu tir
+  wantaim, yu gat angri, yu no slip gud, na yu slip wea go from ol fraind blong
+  yu. Askim sampeting wea yu mas mekem, meksesem ol respite, na jainem wan
+  saponget grup. Ol fre help wea ol i gat long US i inumum ol Alzheimer's
+  Association 24/7 Helpline ia 1-800-272-3900 na ol Eldercare Locator ia
+  1-800-677-1116.
 keyPoints:
-  - "Bon-aot i kamaot olsem tair tumas, kros, slip no gud, sed mo yu no kea long helt blong yu wetem."
-  - "Ret taem keya i givim yu wan brek, from fyuaseri aoa to sam wik, long hom o long wan fasiliti blong keya."
-  - "Askem sapot long ol spesifik wok; plante man oli wantem helpem be oli no save wat blong duim."
-  - "Alzheimer's Association 24/7 Helpline (1-800-272-3900) i givim fri mo konfidensol sapot long eni taem."
-  - "Eldercare Locator (1-800-677-1116) i konektem yu wetem ol lokol sevis, including Area Agency on Aging blong yu."
-  - "Sipos yu filim yu stap long wan hevi taem, kolem o tekstem 988. Long wan emergensi, kolem namba emergensi blong ples blong yu."
+  - "Tir-out i save kama olsem se yu tir wantaim, yu gat angri, yu no slip gud, yu sad, na yu no lukaut yaufala heltek."
+  - "Respite i giv yu wan brek, from samt awa go we olsem se wik, long yaotabeta o long wan ples wea ol lukaut."
+  - "Askim help fo ol samting wea yu mas mekem; ol man i want fo helpem, but ol no save hau."
+  - "Ol Alzheimer's Association 24/7 Helpline (1-800-272-3900) i giv fre na secratep saponget evri taem."
+  - "Ol Eldercare Locator (1-800-677-1116) i kamyunitim yu wantaim ol lokal servis, i inumum ol Area Agency on Aging blong yu."
+  - "Olsem yu gat olsem se yu gat kriseis, kol o teskem 988. Long wan emajensi, kol 911."
 faq:
-  - q: "Wanem ol saen blong bon-aot long lukaotem?"
-    a: "Ol komon saen i tru tumas tair, filim hevi o wari, isi kros o no gat patiens, hard blong slip, filim sad o no gat hop, lusim ol fren, hed-pen o pen long bodi we i kamap oltaem, mo miss kakae, wok blong bodi o trit blong helt blong yu. Sipos ol saen olsem i kamap oltaem, toktok wetem dokta blong yu."
-  - q: "Hao nao mi save faenem ret taem keya klosap long mi?"
-    a: "Stat wetem Eldercare Locator (1-800-677-1116 o eldercare.acl.gov) blong kasem Area Agency on Aging long ples blong yu, ARCH National Respite Locator Service, o Alzheimer's Association Helpline long 1-800-272-3900. Famili, fren mo ol volantia tu oli save givim ret taem."
-  - q: "Eni Medicare i pemen ret taem keya?"
-    a: "Long man o woman we i stap resivim hospice keya, Medicare i kavremem plante long kost blong ret taem keya i go kasem faev dei we i stap kontinu long wan hospital o wan skilled nursing facility, olsem we National Institute on Aging i talem. Plante private helt insurance i no kavremem ret taem; Medicaid mo sam long-term care insurance plan i save helpem."
-  - q: "Ol Alzheimer's Association Helpline i fri mo i opem long naet tu?"
-    a: "Yes. Alzheimer's Association i talem se Helpline long 1-800-272-3900 i fri, konfidensol mo i gat ol man i wok long 24 haoa, 365 dei long wan yia, wetem sapot long plante langwis. Dialem 711 blong relay sevis."
-  - q: "Eniwe i rong blong tekem brek long lukaotem?"
-    a: "Nogat. Ret i helpem yu blong yu kontinu blong lukaotem, mo ret taem i save givim man o woman we yu lukaotem wan jenis blong ol fren mo wan jenis wok tu. Plante man o woman we oli lukaotem oli talem afterwards se oli wis oli bin askem sapot kwiktaem."
+  - q: "Olsem wanem sain blong ol keagiva tir-out?"
+    a: "Ol sain wea ol i kamon olsem se: yu tir wantaim, yu gat olsem se yu no save mekem sampeting, yu gat wery, yu gat angri tasol, yu no save slip, yu sad tasol, yu slip wea go from ol fraind, yu gat heded pein o pein olgeta, na yu no lukaut yaufala ol fud, ol spesol woka, o ol heltek samting blong ya. Olsem ol sain ol i kama evri taem, taliumim ol dokta blong ya."
+  - q: "Hau yu save findim respite wea ol i stap wantaim ya?"
+    a: "Statem long ol Eldercare Locator (1-800-677-1116 o eldercare.acl.gov) so as yu reachem ol Area Agency on Aging blong ya, ol ARCH National Respite Locator Service, o ol Alzheimer's Association Helpline ia 1-800-272-3900. Ol faemli, ol fraind na ol votia i save giv yu respite tasol."
+  - q: "Ol Medicare i peym ol respite?"
+    a: "Long ol wea ol i gat hospis kea, ol Medicare i kavemol mani blong olsem faev ded tugeta wea ol lukautem respite long wan haspital o long wan skilled nursing facility, olsem ol National Institute on Aging i tok. Ol mani olgeta privet heltek insurance i no kavemol respite; ol Medicaid na som ting blong langtaem kea insurance i save helpem."
+  - q: "Ol Alzheimer's Association Helpline i tru olsem se i fre na i sekaev evri nait?"
+    a: "Iyes. Ol Alzheimer's Association i tok olsem ol Helpline blong olgeta ia 1-800-272-3900 i fre, i secratep, na ol woka i stap evri-taem, 365 ded long ol yia, na ol i giv help long ol mani langwej. Mekem 711 so as yu gat relay servis."
+  - q: "Olsem yu tekem wan brek from ol lukaut, hemi olsem yu no ting fo olgeta?"
+    a: "Nogats. Ol rest i helpem yu keep lukaut, na respite i save giv ol wea yu lukautem wan olsem se ol gat ol man wantaim na ol samting ol mekem tasol. Ol man keagiva bihain i tok olsem ol want fo askim help wea ol i mas askim longtaem pinis."
 sources:
   - title: "Taking Care of Yourself: Tips for Caregivers"
     publisher: "National Institute on Aging"
@@ -66,91 +68,91 @@ related: [caregiving/how-to-play-together, caregiving/late-day-restlessness, car
 health: false
 ---
 
-Sipos yu stap lukaotem man o woman we i gat dementia, yu prapaly i stap ridim dis long taem we ileit, yu i taed, mo i gat ol samting we yu no yet duim. Dat i nomol. Lukaotem yu wetem i no wan lukseri o wan presen we yu gat afta long finisim evri samting. Hemi samting we i mekem yu save kontinu.
+Olsem yu lukaut fo ol wea ol lif long demensia, yu save ridim ol samting ia wea long nait pinis, yu tir wantaim, na yu gat ol list blong ol samting wea yu no done yet. Hem normal. Lukaut yaufala ya, hemi no sampeting wea yu mas mekem so as yu gat wan award; hemi samting wea i giv yu strong fo keep go wea.
 
-Dis pej i talem ol warning saen blong bon-aot, hao nao yu save gat wan ret we i tru, ples we yu save faenem sapot, mo ol fri helpline long US we yu save kolem tede.
+Ol samting ia i save talem yu ol sain blong tir-out, hau yu gat wan brek wea i tru, ples wea yu save findim saponget, na ol fre helpline long US wea yu save kol wantaim taem ia.
 
-## Wanem ol saen blong bon-aot long lukaotem?
+## Olsem wanem sain blong ol keagiva tir-out?
 
-Bon-aot i kamap slo, so i gud blong save ol warning saen blong yu. [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers) i lisimap ol saen blong stret long lukaotem, olsem:
+Tir-out i save kama wantaim olgeta tasol tasol, so hemi gud yu save ol sain blong yaufala ya. Ol [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers) i listim ol sain blong ol keagiva, i inumum:
 
-- filim tair, hevi o wari;
-- isi kros o no gat patiens;
-- filim lonli o yu no konekted wetem narafala man;
-- hard blong slip, o yu no slip gud;
-- filim sad o no gat hop, o yu no intres long ol samting we yu bin laekem;
-- hed-pen, pen o ol narafala bodi trabol we i kamap oltaem;
-- no gat taem blong wakabaot o blong mekem kakae we i gud long yu;
-- yu lusim ol samting blong bodi blong yu, olsem wasem;
-- yu yusum alkol o ol drag wrong, inkludim ol medisin we dokta i givim.
+- yu tir wantaim, yu gat olsem se yu no save mekem sampeting, o yu gat wery;
+- yu gat angri tasol o yu no save wait;
+- yu gat olsem se yu no gat fraind, o yu slip wea go from ol narafala;
+- yu no save slip, o yu no slip nufis;
+- yu sad tasol, o yu gat olsem se yu no gat hoptaem, na yu no want sampeting wea yu yustap laefem;
+- ol heded pein, pein, o ol arafala samting wea i stap long yaotabeta;
+- yu no gat taem fo mekem spesol na mekem gudfud blong ya;
+- yu no badil tasol, o yu no lukaut yaufala olgeta;
+- yu mekem olgeta ol kava o ol drags, i inumum ol medisen wea ol dokta i giv ya.
 
-[Alzheimer's Association](https://www.alz.org/help-support/caregiving/caregiver-health/caregiver-stress) i addim ol saen olsem yu no wantem bilif long disiz, kros long man we yu lukaotem ("hemi jes stubborn"), wari long fiuja, hard blong tingting gud, mo ol helt trabol we i tekem plante strong long yu. Hemi talem se yu mas toktok wetem dokta blong yu sipos ol saen olsem i kamap oltaem.
+Ol [Alzheimer's Association](https://www.alz.org/help-support/caregiving/caregiver-health/caregiver-stress) i addim ol sain olgeta olsem olsem ol no want fo aksept olgeta se ol i gat demensia, yu gat angri long ol man ("ol i stubborn tasol"), yu gat wery long ol samting wea i kama bihain, yu no save keep yu tingting, na ol heltek samting i giv ya trabel. Ol i tok olsem se olsem yu gat ol sain olgeta evri taem, taliumim ol dokta blong ya.
 
-NIA i talem se yu no mas wet kasem taem we yu fulap long hevi. Luk ol saen blong yu long ol stej blong hem, mo mekem samting long hem.
+Ol NIA i tok olsem se yu no mas wait go wea yu gat olsem se yu no save mekem. Lukaut ol sain blong ya wea long taem na mekem samting.
 
-## Wanem samting mi save duim tede, long faev minit?
+## Olsem wanem samting yu save mekem long faev minit wantaim taem ia?
 
-Ol smol brek i gat valiu. Nogat long ol ya i save rimuvum bon-aot, be oli save helpem yu blong yu pasem wan hard aftenun.
+Ol samting wea i liklik, ol i mekem samting. Ningwan long olgeta i no fixim tir-out, but ol i save helpem yu go wea long ol samting wea i hevi long aftermi-n.
 
-- **Go aotsaet.** Sidaon long vefanda o wakabaot i go long mailbox taem man o woman we yu lukaotem i stap seif mo i stap kwaet.
-- **Bretem slo.** Bretem sam taem slo-slo bifo yu ansarem wan hard kwestin. Yu save sharem wan [Calm Breathing](/games/calm-breathing/) brek wetem man o woman we yu lukaotem, tu.
-- **Dring wota mo kakae samting.** Hemi isi blong fogetem ol kakae blong yu.
-- **Tekstem wan fren.** No blong askem nating, jes blong konekt.
-- **Talem wan gud samting long yu seleva.** [Gaed blong NIA long lukaotem yu seleva](https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself) i sagest ol tok olsem "Mi duim wanem mi save duim," "Mi no perfect, mo hemi oraet," mo "Mi bae enjoyem ol taem we mifala stap wetem long pis."
+- **Go wea.** Sit long yaotabeta o wok go long boloboksa wea ol wea ol gat demensia i stap saef na stap gud.
+- **Brefem wantaim olgeta.** Samt bref wea ol i go olgeta before yu ansarem wan samting wea i hevi. Yu save sharem wan [Calm Breathing](/games/calm-breathing/) brek wantaim ol wea yu lukautem tasol.
+- **Dringem sam wota na kem samfud.** Hemi esem yu save forget yaufala ol fud wea yu mas katem.
+- **Teskem wan fraind.** Mekem no so as yu askim sampeting, hemi so as yu keep wantaim.
+- **Tokples gud blong yaufala ya.** Ol [gudfaed blong lukaut yaufala](https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself) blong ol NIA i tok olsem se ol fraes olsem "Aoa, mi givem evri samting mi gat", "Mi no gud wantaim, na hemi okey", na "Mi enjoyim ol taem wea olgeta i stap wantaim long gud."
 
-## Wanem ret taem keya, mo hao nao mi save kasem hem?
+## Olsem wanem respite, na hau yu save gatim?
 
-Ret taem keya hemi keya blong sotfala taem long man o woman we yu lukaotem, blong yu save ret. Pej blong NIA [long ret taem keya](https://www.nia.nih.gov/health/caregiving/what-respite-care) i eksplenem se hemi save stap from sam aoa to sam wik, mo hemi save kamap long hom, long wan helt keya fasiliti o long wan adult day care senta.
+Respite i olsem wan taem lukaut wea yu giv ol wea yu lukautem, so as yu restem. Ol [ples blong ol NIA long respite](https://www.nia.nih.gov/health/caregiving/what-respite-care) i tok olsem se ol i save stap from samt awa go we olsem se wik, na ol i save kama long yaotabeta, long wan heltek ples, o long wan adult day kea senta.
 
-[Alzheimer's Association](https://www.alz.org/help-support/caregiving/care-options/respite-care) i diskraesem ol komon kaen:
+Ol [Alzheimer's Association](https://www.alz.org/help-support/caregiving/care-options/respite-care) i tokem ol tip wea ol i kamon:
 
-| Kaen | Wanem hemi |
+| Tip | Olsem wanem |
 | --- | --- |
-| Help long hom | Wan fren, relativ, volantia o wan pei companion o aide i kam long hom |
-| Adult day senta | Ol plan blong aktiviti olsem musik mo at long wan seif grup; transpot mo kakae oli ofen givim |
-| Naet o sotfala stei | Wan long-term keya komuniti i lukaotem man o woman long wan naet, sam dei o sam wik |
+| Ol wea i kama long yaotabeta | Wan fraind, wan relati, wan votia, o wan man wea ol peym fo helpem i kama long yaotabeta |
+| Adult day senta | Ol samting wea ol i planim olsem muzik na at long wan saef gruop; ol i save giv ol karem na ol fud |
+| Stap long nait o langtaem | Ol ples wea ol i lukaut fo langtaem i lukaut ol man long wan nait, olsem se ded, o olsem se wik |
 
-**Hu i peim?** Olsem NIA i talem, ret blong famili, fren o volantia i save no kostem nating. Ol professinal sevis oli jajem long aoa o dei. Long man o woman we i stap resivim hospice keya, Medicare i kavremem plante long kost blong faev dei we i stap kontinu blong ret long wan hospital o wan skilled nursing facility. Medicaid i save helpem. Plante private helt insurance i no kavremem ret, be sam long-term care insurance plan i save.
+**Olsem wanem i peym?** Olsem ol NIA i tok, respite wea ol faemli, ol fraind o ol votia i giv yu, i save no kostim yu moni. Ol profesional servis i peym olgeta long awa o ded. Long ol wea ol i gat hospis kea, ol Medicare i kavemol mani blong olsem faev ded tugeta wea ol lukautem respite long wan haspital o long wan skilled nursing facility. Ol Medicaid i save helpem. Ol mani olgeta privet heltek insurance i no kavemol respite, but som ting blong langtaem kea insurance i kavemol.
 
-**Tip:** Alzheimer's Association i sagest se yu traem ol ret provaeda long taem we i no wan emergensi, blong oli redi sipos yu nid helpem long wan kwiktaem.
+**Savis:** Ol Alzheimer's Association i tok olsem se olsem yu tryim ol respite provider long ol samting wea no emajensi, so as ol i redi olsem yu gat olsem se yu mas askim help wantaim so.
 
-## Wea nao mi save faenem helpem klosap long mi?
+## Ples wea yu save findim help wantaim ya?
 
-Plante fri sevis long US i save pointem yu long ol lokol helpem.
+Ol mani servis wea ol i fre long US i save pointim yu go long ol help wea ol i stap long ya.
 
-- **Alzheimer's Association 24/7 Helpline: 1-800-272-3900.** [Helpline](https://www.alz.org/help-support/resources/helpline) i fri mo konfidensol, i gat ol man i wok long 24 haoa evri dei long wan yia, wetem helpem long moa we 200 langwis, tru long ol staff we i save tu langwis o long ol interpreter. Dialem 711 blong relay sevis. Yu save toktok long ol jenis long bihevia, stress blong keya, ret opsen, ol lokol program mo moa, mo askem blong gat wan longfala toktok wetem wan care konsaltant. Ol staff oli no givim medikol adveis.
-- **Eldercare Locator: 1-800-677-1116.** [Eldercare Locator](https://eldercare.acl.gov/), wan pablik sevis blong Administration for Community Living, i konektem yu wetem sevis blong ol olfala man mo woman mo famili blong olgeta. Yu save kolem, tekstem, jat long ol-lain o imel ol trenem staff, o sej long ples. Hemi save pointem yu long Area Agency on Aging blong yu.
-- **ARCH National Respite Locator Service.** [ARCH respite locator](https://archrespite.org/caregiver-resources/respitelocator/) i helpem yu blong faenem ret provaeda long stet, mo i sagest blong kontakem State Respite Coalition o Lifespan Respite program blong stet blong yu fastaem sipos stet blong yu i gat hem. ARCH i talem se hemi no jekem provaeda, so yu mas jekem seleva ol eksperiens mo bakgraon blong olgeta.
+- **Ol Alzheimer's Association 24/7 Helpline: 1-800-272-3900.** Ol [Helpline](https://www.alz.org/help-support/resources/helpline) i fre na i secratep, ol woka i stap evri-taem evri ded long ol yia, na ol i giv help long olsem 200 langwej wantaim ol bilingual woka o ol intapreta. Mekem 711 so as yu gat relay servis. Yu save talim ol samting olsem ol behavia i chenjem, ol keagiva saponget, ol respite wea yu save mekem, ol lokal program na moa, na askim se yu want fo gat langtaem talium wantaim wan kea konsulta. Ol woka i no giv medikal avais.
+- **Ol Eldercare Locator: 1-800-677-1116.** Ol [Eldercare Locator](https://eldercare.acl.gov/), wea hemi wan publik servis blong Administration for Community Living, i kamyunitim yu wantaim ol servis blong ol olgen na ol faemli blong olgeta. Yu save kol, teskem, chatem long inlaitn o imel ol woka wea ol i trainim, o yu save searcem from ol ples. Ol i save pointim yu go long ol Area Agency on Aging blong ya.
+- **Ol ARCH National Respite Locator Service.** Ol [ARCH respite locator](https://archrespite.org/caregiver-resources/respitelocator/) i helpem yu findim ol respite provider from ol stet, na i tok olsem se olsem yu gat stet, first yu mas kantaktem ol State Respite Coalition o ol Lifespan Respite program. ARCH i tok olsem se ol i no chekem ol provider, so olsem yu save lukim ol samting wea ol i bin mekem na ol samting wea ol i gat olgeta yaufala tasol.
 
-## Hao nao mi save faenem wan grup blong sapot?
+## Hau yu save findim wan saponget grup?
 
-Askem long Helpline o lukim long internet ol grup klosap long yu. Alzheimer's Association [i ranem ol grup blong sapot](https://www.alz.org/help-support/community/support-groups) blong ol man we i lukaotem mo ol man o woman we i gat dementia, long fes-tufes mo long laen, we ol trenem fasilitetea i lidim. Plante ples oli givim tu ol spesel grup, olsem blong ol adult keyga mo blong ol man o woman we i gat younger-onset o early-stage Alzheimer's. Hemi tu i ranem ALZConnected, wan fri komuniti long laen we ol keyga i sherem advaes.
+Askim ol Helpline o yu save searcem long inlaitn fo ol grup wea ol i stap wantaim ya. Ol Alzheimer's Association [i runim ol saponget grup](https://www.alz.org/help-support/community/support-groups) fo ol keagiva na ol wea ol lif long demensia, long ol ples na long inlaitn, na ol i go long olgeta wantaim ol man wea ol i trainim. Ol mani ples i gat ol grup wea ol i spesael, olsem fo ol adult keagiva o fo ol wea ol i gat demensia wea i kama wea olgeta i yaon. Ol i gat ALZConnected tasol, wan fre inlaitn gruop wea ol keagiva i sharem ol gudfaed.
 
-Ol grup blong sapot i save kamap wan ples blong talem bigfala hevi wetem no jajem, kasem praktikal tips from ol man we oli bin stap long sem sitiueson, mo filim yu no stap lonli. Sipos fas grup i no fit long yu, traem narafala.
+Ol saponget grup i save become wan ples wea yu save tok wea olgeta i no save jedge yu, yu save gat ol gudfaed praktikal from ol man wea ol i bin go wea, na yu gat olsem se yu no wan tasol. Olsem ol grup fes tasol i no fitim ya, tryim wan narafala.
 
-## Hao nao mi askem famili mo fren blong helpem?
+## Hau yu askim ol faemli na ol fraind fo help?
 
-Talem klia wanem yu nid. Plante man oli wantem helpem be oli no save wanem blong ofarem. NIA i sagest:
+Tokples wea ol i save. Ol man i want fo helpem but ol no save olsem wanem ol i mas giv. Ol NIA i tok:
 
-- **Mekem wan lis** blong ol wok we ol narafala man i save tekem, mo letem man oli jusum.
-- **Stat smol** sipos askem i hard long yu.
-- **Mekem wok i fit wetem man.** Kasin we i laekem kukum i save brengem dinna long Tosde, neigba we i gud long fom i helpem long pepa wok.
-- **Tekstem o imelem** sipos i hard blong askem fes long fes.
-- **Praktisim wan ansa** long taem we sam man i ofarem: "Tangkyu long askem mi. Hemi ol samting we yu save duim."
-- **Expektem sam nogat** mo traem no tekem hemi tumas long yu.
+- **Keepim ol list** blong ol samting ol arafala i save mekem, na litem ol man pikim.
+- **Statim ol liklik** olsem askim i save hevi.
+- **Fitem ol samting wea yu mas mekem wantaim ol man.** Ol kozin wea ol i laefim kem na ol i bringim dina long Tosde. Ol nabe wea ol i save mekem ol papia i helpem long ol papia.
+- **Teskem o imel** olsem askim long fes-tu-fes i no gud wantaim ya.
+- **Saisem wan ansa** olsem wan man i tok olsem ol want fo help: "Tanks blong askim. Ol samting wea yu save mekem ia."
+- **Mekem yu redi fo ol nogats** na traim no tekem ol wantaim ya.
 
-Ol narafala aedia: askem wan man blong stap wetem man o woman we yu lukaotem wan aftenun long wan wik, tekem hem long wan smol trip, o visitim mo pleim wan gem togeta. [Gaed blong pleim togeta](/caregiving/how-to-play-together/) hemi isi blong sherem wetem ol visita.
+Ol arafala ting: askim samwan fo stap wantaim ol man long wan aftermi-n evri wik, karem olgeta go long wan liklik trip, o visitim na playem wan gem tugeta. Ol [gudfaed blong playem tugeta](/caregiving/how-to-play-together/) blong yumi i esem yu sharem wantaim ol wea i kama visit.
 
-## Wanem sapos wan samting i hapen long mi?
+## Olsem wanem olsem wan samting i kama wantaim ya?
 
-Mekem wan smol bakap plan naoia. NIA i sagest blong disaed wetem famili o klos fren we bae i stap blong lukaotem, mo blong kipim wan buk we i gat ol emergensi namba, medisin, tips blong bihevia we i wok, mo ol aktiviti we i fevrit. Alzheimer's Association i sagest tu blong kipim ol medikol kontakt blong man o woman we yu lukaotem mo wan medisin lis we i stap rait i isi blong faenem.
+Mekem wan liklik plan blong pelet wantaim taem ia. Ol NIA i tok olsem se ol faemli o ol fraind wea ol i stap klosep na yu toktok wantaim olgeta se olsem wanem ol i mas kama long yu, na keepim wan bok wea ol i gat ol nomba blong emajensi, ol medisen, ol gudfaed blong behavia wea ol i wok, na ol samting wea ol i enjoyim. Ol Alzheimer's Association i tok olsem se yu mas keepim ol kontak blong heltek blong ol man na ol list blong medisen wea ol i apdetet so as yu save findim olgeta esem.
 
-## Wanem taem mi mas kasem professinal o emergensi helpem?
+## Olsem wanem taem yu mas askim profesional o askim help wea i hevi?
 
-Toktok wetem dokta blong yu sipos ol stres saen i kamap oltaem, sipos yu filim yu sed, o sipos yu stap hard blong kavremem. Talem long dokta blong yu se yu wan keyga. NIA i talem se ol kawnsela mo ol sosol woka oli save helpem long ol hevi filing mo long plan, mo se Medicare, Medicaid mo sam private insurance i save kavremem sam kost blong helt blong tingting.
+Taliumim ol dokta blong ya olsem ol sain blong saponget i kama evri taem, olsem yu gat olsem se yu sad wantaim, o olsem yu no save mekem ol samting. Taliumim ol dokta blong ya se yu wan keagiva. Ol NIA i tok olsem ol konsela na ol sorkaol woka i save helpem wantaim ol samting wea i hevi na ol plan, na ol Medicare, Medicaid na som privet insurance i save kavemol mani blong ol samting blong yaufala tingting.
 
-Sipos yu filim yu stap long wan hevi taem o yu gat tingting blong skaremaot yu seleva, kolem o tekstem 988 blong kasem [988 Suicide & Crisis Lifeline](https://988lifeline.org/), i fri mo i opem 24/7. Sipos eniwan i stap long wan danger we i kam kwiktaem, kolem namba emergensi blong ples blong yu.
+Olsem yu gat olsem se yu gat kriseis, o yu tingting fo hurtim yaufala, kol o teskem 988 so as yu reachem ol [988 Suicide & Crisis Lifeline](https://988lifeline.org/), wea i fre na i gat evri-taem 24/7. Olsem wan man i gat olsem se ol i gat wea ol i save pelem olgeta wantaim so, kol 911.
 
-## Ken ol samting we yufala i sheremap i givim mi brek tu?
+## Ol samting wea olgeta i mekem tugeta i save giv yu wan brek tasol?
 
-Sam taem, yes. Wan kwaet aktiviti we yufala both i laekem i save kamap wan naesfala pat blong dei long yu olsem long man o woman we yu lukaotem: listenem ol olfala song, lukim ol fotu, o pleim wan gem olsem [Conversation Cards](/games/conversation-cards/) we i no nidim ol rait ansa. Sipos man o woman we yu lukaotem i laekem kampani, wan grup sesen wetem [Picture Bingo](/games/picture-bingo/) long wan senior senta o wan adult day program i save givim yu wan aua blong ret. Lukim [ol aktiviti blong care home grup](/activities/care-home-groups/) blong ol aedia.
+Ol taem. Wan samting wea olgeta i laefim, wea i gud, i save become wan liklik gudfala samting long ol taem blong ya wantaim ol wea yu lukautem tasol: lisinem ol samting wea ol i yustap sing, lukim ol piksa, o wan gem olsem [Conversation Cards](/games/conversation-cards/) wea ol i no mas gat ol korek ansa. Olsem ol man i enjoyim ol man i stap wantaim olgeta, wan gruop sesen wea ol i mekem wantaim [Picture Bingo](/games/picture-bingo/) long wan senior senta o long wan adult day program i save giv yu wan awa blong respite. Lukim [ol samting blong ol gruop long kea yaotabeta](/activities/care-home-groups/) fo ol aidia.

@@ -1,16 +1,18 @@
 ---
-title: "Omepulo 20 nomahokololo pamwe novanhu ve na oulunde womadiladilo"
+title: "Twenty Questions and Conversation Games for People with Dementia"
 seoTitle: "Omepulo 20 nomahokololo novanhu ve na oulunde womadiladilo"
-description: "Omepulo 20 nomahokololo makwao novanhu ve na oulunde womadiladilo, a shangwa opo omunhu a kale omunongo, ehe na omayeleko, efimbo ile ondjabi."
+description: "Twenty questions and other conversation games for people with dementia, rewritten so the person is the expert, with no score, no timer and no quizzing."
 section: activities
 order: 29
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  Omepulo 20 otau dulu okukala ehololo liwa li li pokati ngeenge omunhu oo to mu file oshisho oye ta diladila
-  oshinima. Oye ta diladila sha, ove to mu pula omapulo taa nyamukulwa naaye ile ahawe, ndele kape na oo ta yelekwa.
-  Omahokololo makwao ngaashi "Eshi ile shinya" ile "Owa hala shike?", oo haa longo ngaashi oo: otaa hafifa omalinyengo nomahokololo
-  ponhele yomaulongwe. Kaleni nomahokololo mafupi, efa omunhu a dapo ngeenge a hala, ndele inamu valula omapulo ile omanyamukulo.
+  Twenty questions can be a gentle, sociable game when the person is the one
+  who knows the answer. They think of something, you ask yes-or-no questions,
+  and nobody is tested. Other conversation games, like "This or that" and
+  "What would you pick?", work the same way: they invite opinions and stories
+  rather than facts. Keep the rounds short, let the person pass, and never
+  count the guesses.
 keyPoints:
   - "Efa omunhu oo to mu file oshisho a diladile oshinima ile oshinamwenyo, opo a kale omunongo. Ove to mu pula omapulo, ndele oye ta nyamukula naaye ile ahawe."
   - "Efa a dapo, a pewe ekwafo ile a longife omakende. Inamu valula omayeleko ile omuvalulo womapulo."
@@ -18,10 +20,10 @@ keyPoints:
   - "Omapulo e na ko nasha nomalinyengo, ngaashi 'Owa hala tuu...?' ile 'Oshike ho hokwa unene?', kae na omanyamukulo a puka."
   - "Xulifa ngeenge omunhu a kanifa ohokwe. Omafimbo avali ile atatu aa wanenwa nawa."
 faq:
-  - q: "Omepulo 20 owa wapalela tuu ovanhu ve na oulunde womadiladilo?"
-    a: "Otau dulu, ngeenge omunhu oo to mu file oshisho oye ta diladile omanyamukulo, ndele inamu mu yeleka. Ngeenge tamu longifwa ngaashi epulo louladi, oko ou ta pula ndele omunhu oo to mu file oshisho e na okukala e shii, otashi dulu oku mu ningifa a kale e udite a yelekwa. Kaleni nomilandu a yeuluka na ouwa."
-  - q: "Omunhu ta dulu okudiladila shike momapulo 20?"
-    a: "Oinima i li oludi lwa yadi, ya li po efimbo lile oi na ouwa unene: oiimati, oshinamwenyo, oshoongifo, oshiimati shomikunino, oipala yonhumba ile onhele ye shii nawa. Henuka omaano, omadina ovanhu nosho yo oinima tai dulu oku mu udifa nai."
+  - q: "Is twenty questions good for people with dementia?"
+    a: "It can be, when the person is the one who thinks of the answer and no one is tested. Used as a quiz, with the caregiver guessing a fact the person must remember, it can feel like a test. Keep the rules open and warm."
+  - q: "What can the person think of in twenty questions?"
+    a: "Simple, familiar things work best: a fruit, an animal, a tool, a type of flower, a piece of furniture, or a place they know well. Avoid abstract ideas, names of people and anything that could cause sadness."
   - q: "Ngeenge omunhu ita dulu okunyamukula naaye ile ahawe?"
     a: "Longifeni omakende, ekende tali ulike kombada ile pedu, ile mu ulikile efano. Tameni yo okumonena po omanyamukulo nomukumo nomu efa a nyamukule ngeenge a peva omutwe, a nyamifa ile ta popi."
   - q: "Openi omahokololo makwao ovanhu ve na oulunde womadiladilo?"
@@ -44,7 +46,7 @@ related: [activities/trivia, activities/reminiscence-questions, activities/finis
 health: false
 ---
 
-Omaumbo mahapu ohaa kongo ehololo lokukala pamwe, hali fa omakundafano, haali fa epulo louladi. Omepulo 20 nomaudano oo haa shikula otashi dulu okuhamba nawa, molwaashi omilandu oipupi nonda yeuluka nomakundafano otashi dulu okuya kese apa. Oshinima sha fimana oshokulundulula omaukwatya: omunhu oo to mu file oshisho oye ta diladile omanyamukulo, ndele ove to mu pula. Epandja eli otali ku kwafele u longe omaudano aa nouwa, nokutya omaudano elipi e li wapala ovanhu ve na oulunde womadiladilo.
+Many families want a game to play together that feels like conversation, not a test. Twenty questions and similar guessing games can work well, because the rules are simple and the talk can go anywhere. The trick is to reverse the usual roles: the person thinks of the answer, and you ask. This page explains how to run these games gently, and which conversation games suit people with dementia.
 
 ## Omolwashike tu na okulundulula omilandu?
 
@@ -52,7 +54,7 @@ Mepulo louladi lopaushitwe, umwe oha pula nomukwao e na okwiitavela. Osho otashi
 
 [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) oya popya kutya ovali oshisho va longife eendjovo dipupi, da yela, omapulo umwe pauxupi, nonda hafa noudiinini. Omakwafo aa a wapala unene komaudano okudiladila.
 
-## Ngaashi to dulu okudana omepulo 20 nouwa
+## How to play twenty questions, gently
 
 1. **Hoololeni oshilongwa** shi li momwenyo womunhu oo to mu file oshisho, ngaashi okwoongela, oshikunino, oinamwenyo ile okafudepo keku.
 2. **Efa a diladile sha** noku shi popya pamwe naye, ile a ulikile kefano, opo inamu pumbwa oku shi uda mohole.

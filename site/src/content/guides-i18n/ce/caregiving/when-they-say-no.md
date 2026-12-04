@@ -129,7 +129,7 @@ health: false
 
 Alzheimer's Association дуьйцу: дог хиллехь дукха доктор тIе ахь дуьйцу. Family Caregiver Alliance дуьйцу: доктор тIе ахь дуьйцу, хьо дуьйцу дог дуьйцу. Хьо дуьйцу, хьо кхин ца дуьйцу, я кхин дуьйцу, дуьхьа доктор я аптекарь тIе дуьйцу.
 
-Хьо хьехам я дуьхьа, дуьйцу 112. NIA дуьйцу: дуьйцу хьо, шу хьо дуьйцу.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Хьо дуьйцу ца дуьйцу, дика ду?
 

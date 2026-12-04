@@ -17,7 +17,7 @@ keyPoints:
   - "Phisqa maranak irnaqañ yatiyañ jaqinakan, amuyu chiqanakan janiw jan ukax chiqpach mayjt'ayañ jan utjkiti."
   - "CDC yatiyañax 65 maranak sipan jaqinakataki, taqi uruw irnaqañ, ch'amañchañ ukat jark'añ sarañ yatiyi, ukat sapa irnaqañax janiw utjkiti sipan sum utjaraki."
   - "Demencia utjirinakataki, sapa uru sarañ jan ukax silla ukan jamasañ sum uñt'ayi, ukat wali chiqapar sarañ."
-  - "Phaxsi 65 maranak sipan jaqinakan kimsa tunka jan ukax ukat lunthata jaqix jark'ataraki, ukatwa jark'añ yatiñ ukat jan ch'ankha uñt'ayaña nayrat utjaraki."
+  - "More than one in four older adults falls each year, so balance work and a safe space come first."
 faq:
   - q: "¿Irnaqañax demencia jan utjañ ch'amañchapxtixa?"
     a: "Janiw ukax jaqix arsuñ puedi. Walja yatiñanakax irnaqir jaqinakax demencia jan lup'ayañ ch'amañ uñjapxi, ukampisa clinica yatiñanakax janiw uñjapkiti irnaqañax jan utjañataki. Irnaqañax walja maynit sum lurawinakaw utjaraki, ukatwa irnaqaña wali sum."
@@ -81,12 +81,12 @@ Akanakax amtanakawa, janiw mantañ wakiskiti. CDC yatiyi jan ukhamaraki utjan, m
 
 ## Machaq jaqinakan sum irnaqañ sarnaqañanakax
 
-- **Jupanakampi sarañ.** Uru uru amigo, vecino jan ukax sarañ grupo jupanakampi sarañax parlañ ukat jark'añ sum utjaraki.
-- **Silla ukan irnaqañanakax.** Silla ukan amparanakar jaytaña, tobillo ch'iqhañ, chakiwa lup'iña ukat silla ukan yoga ch'amañchi.
-- **Uta ukan tusuña.** Jaqi ch'ik yatiyatap, 15 ukat 20 maranakan uñjañapa sum, tusuña jan ukax lupiña. [Musica uñjañanakax](/activities/music/) walja ideanakaniwa.
-- **Uta ukan lunthatañ.** Yaku nayrat jan ukax sopa latanak alzaña, jupanakaru uñjañapa uñt'ayañ.
-- **Qullaqanak lurañ jan ukax uta lurañanakax.** Qullaqanak yaku umayaña, rastrillo, escoba ukat isi qhatuña, taqi kunapachatix irnaqañaw jiwasataki. Uñjañanakax: [uta ukat qullaqa irnaqañanakax](/activities/outdoor-and-gardening/) ukat [uta lurañanakax](/activities/household-tasks/).
-- **Yaku ukan irnaqañ.** NIA yatiyi yaku aerobico, jupanakataki ch'ankha jan ukax mayjt'a irnaqañ sum uñt'ayañatakix.
+- **Walk with company.** A daily walk with a friend, neighbor or walking group adds conversation and safety.
+- **Chair exercises.** Seated arm raises, ankle circles, marching in place and chair yoga build strength without balance risk.
+- **Dance in the kitchen.** Put on music from the person's teens and twenties and sway, tap or step. Our [music activities guide](/activities/music/) has ideas.
+- **Strength with household items.** Lift filled water bottles or soup cans while watching a favorite show.
+- **Garden or do chores.** Watering plants, raking, sweeping and folding laundry all count. See [outdoor and gardening activities](/activities/outdoor-and-gardening/) and [household tasks](/activities/household-tasks/).
+- **Water exercise.** The NIA lists water aerobics classes as one option for people who find land exercise hard on their joints.
 
 ## Kunjamsa demencia utjir jaqi irnaqañ
 
@@ -106,7 +106,7 @@ Irnaqañat qhepat, [Calm Breathing](/games/calm-breathing/) sum samayaña yanapa
 
 ## Jark'añ ukat jan ch'ankha uñt'ayaña
 
-Jark'añax walja ukat wali chiqapa. [CDC yatiyi](https://www.cdc.gov/falls/data-research/facts-stats/index.html) phaxsi 65 maranak sipan jaqinakax kimsa tunka jan ukax ukat lunthata jark'apxi, ukampisa phisqa tunka jupanakax doctor yatiyapkiti. Sapa jark'añax jupa jark'añ mayni chiqa jark'añ ch'amañchi. CDC lista:
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - Kayunakan ch'iqhañ
 - Sarañ ukat amuyu ch'amanakan ch'iqhañ

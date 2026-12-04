@@ -127,7 +127,7 @@ Kala wa ngungumana, mu pameka, nokumulundulula kanini. NIA otai ti popya nombili
 
 Alzheimer's Association otai ladipike oitya ngaashi „Ove ou li meameno apa“ na „Ondi udite nai eshi wa udifwa nai,“ notai ti wedela ouyelele, ende kanini nokushunifa pedu omapiyaaneko. Ino mu idilila, ino mu fininika ile oku mu kwata neenghono, ile okutwa eemhata naye.
 
-Ngeenge omunhu ota kala e na ehandu linene, NIA otai ti kala kokule sha wana fiyo oshinima sha xula po. Meenghalo doiponga, ifana 10111 ile 112 nokuyelifa kutya omunhu oo oku na oudu wokudimbwa.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Omauyelele etu kombinga yo [eenghundafana](/caregiving/communication-tips/) nosho yo [osho u na okuninga ngeenge ta ti aawe](/caregiving/when-they-say-no/) oku na omaetepo mahapu e na sha neendjovo da ngungumana.
 

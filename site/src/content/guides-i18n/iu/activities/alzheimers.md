@@ -92,13 +92,13 @@ health: false
 
 Alzheimer's Association ᐅᖃᖅᑐᖅ ᕿᑎᖓ ᐊᑭᓪᓕᒃᑲᒥᒃ ᑕᑭᓂᖅᓴᐅᔪᖅ, ᐊᒻᒪ ᐊᕐᕌᒍᑕᒫᑦ ᐊᒥᓱᑦ ᑕᑭᔪᓐᓇᖅᑐᖅ. ᐅᖃᐅᓯᑦ ᐊᑯᓐᓂᖃᑦᑎᐊᖅᑐᑦ, ᐊᓪᓚᖑᓂᖅ ᑐᐃᓐᓇᖅ ᐱᔪᓐᓇᖅᑐᖅ, ᐊᒻᒪ ᐃᓄᒃ ᐃᑲᔪᖅᑕᐅᔪᓐᓇᕐᓂᖃᑦᑎᐊᖅᑐᖅ. Alzheimer's Foundation of America ᐅᖃᖅᑐᖅ ᐊᒥᓱᑦ ᐃᓄᑦ ᐃᑲᔪᖅᑕᐅᔪᓐᓇᖅᑐᑦ ᐱᓕᕆᐊᓂᒃ ᐱᒋᐊᕐᓂᕐᒧᑦ ᑲᔪᓯᓂᕐᒧᓪᓗ. ᐱᓕᕆᕆᐊᖃᕋᓱᒋᑦ ᓴᖅᑭᑎᑦᑎᓂᖅ, ᑕᑯᒃᓴᐅᑎᑦᑎᓂᖅ ᐅᖃᐅᓯᖃᙱᓪᓗᑎᑦ, ᐊᒻᒪ ᐊᔪᕈᓐᓃᖅᑐᑦ ᐃᓚᖏᑦ ᐱᓕᕆᓂᖅ.
 
-1. **ᐃᒣᑦᑎᓂᖅ, ᐊᕕᒃᑐᖅᓯᓂᖅ ᐊᒻᒪ ᓇᓕᒧᒌᖅᑎᑦᑎᓂᖅ.** ᐃᒪᕐᓗᐃᑦ, ᐊᓪᓕᒋᔭᐃᑦ, ᓴᕕᕋᔭᐃᑦ ᓂᕆᓂᕐᒧᑦ, ᓇᕿᑦᑕᐃᑦ ᖃᓄᐃᑦᑑᓂᖏᓐᓄᑦ. ᐱᔭᕆᐊᖃᖅᑐᑦ ᐱᓕᕆᐊᑦ, ᑲᑐᔾᔨᖃᑎᒌᒍᑎᒃ ᐱᓕᕆᔭᐅᔪᑦ.
-2. **ᐃᙱᖅᓯᓂᖅ ᐊᒻᒪ ᐃᙱᖅᑐᓄᑦ ᐊᐅᓚᓂᖅ.** ᐊᓪᒡᒍᑎᒃ ᐸᑎᖅᑎᓂᖅ, ᐊᐅᓚᓂᖅ ᐅᕝᕙᓘᓐᓃᑦ ᒧᒥᖅᓯᓂᖅ ᓂᕿᓂᕐᒥ. ᐃᕝᕕᑦ ᐃᙱᕐᓗᑎᑦ ᐃᓚᐅᔪᓐᓇᖁᓪᓗᒍ.
-3. **ᐊᔾᔨᙳᐊᓄᑦ ᑕᑯᓂᖅ.** ᑕᑯᓯᒪᔪᓂᒃ ᐅᖃᐅᓯᕆᓗᑎᑦ ᐊᒻᒪ ᐅᓂᒃᑳᒧᑦ ᑲᐃᔪᓯᓗᑎᑦ: «ᑕᒪᓐᓇ ᐊᖅᑯᑎᖅ ᐱᐅᔪᖅ. ᐅᓂᒃᑲᐅᑎᒋᓗᖓ.» ᐊᑎᖏᑦ ᐊᑐᖅᑕᖏᑦ ᓇᓗᒐᕐᓗᒋᑦ.
-4. **ᐊᔪᕈᓐᓃᖅᑐᑦ ᐊᔾᔨᙳᐊᓄᑦ ᐱᙳᐊᕈᑎᑦ.** [Picture pairs](/games/picture-pairs/) 4-ᒥᑦ 6-ᒧᑦ ᐊᔾᔨᙳᐊᓂᒃ ᑕᑯᔭᐅᔪᓐᓇᖅᑐᓂᒃ, ᐅᕝᕙᓘᓐᓃᑦ [Find the same](/games/find-the-same/) 2-ᓂᒃ 3-ᓄᓪᓗ ᓂᕈᐊᕈᑎᓂᒃ.
-5. **ᓇᓗᓇᐃᔭᖅᓯᒪᔪᓂᒃ ᐅᖃᐅᓯᓂᒃ ᐱᐊᕆᓗᒋᑦ.** «ᐋᐳ ᐊᑕᐅᓯᖅ ᐅᓪᓗᑕᒫᑦ…» ᐅᖓᑖᓂ ᐃᓕᓐᓂᐊᖅᑕᐅᓯᒪᔪᑦ ᐅᖃᐅᓯᑦ ᐊᔪᕈᓐᓃᖅᐸᑦᑐᑦ. ᐆᒃᑐᕋᕐᓗᒍ [Finish the saying](/games/finish-the-saying/), ᑕᒪᓐᓇ ᑭᖑᓪᓕᖅᐹᖅ ᐅᖃᐅᓯᖅ ᑕᑯᒃᓴᐅᑎᑦᑎᔪᓐᓇᖅᑐᖅ ᐊᑕᐅᓯᕐᒥᒃ ᓇᕿᓪᓗᒍ.
-6. **ᐱᕈᕐᓰᑦ ᐃᒥᕐᓗᒋᑦ ᒪᒥᖅᓯᓗᒋᑦᓗ.** ᐃᓪᓗᒥ ᐱᕈᕐᓰᑦ ᐅᕝᕙᓘᓐᓃᑦ ᖁᑦᑎᖕᓂᖅᑐᑦ ᐱᕈᕐᓰᕕᑦ, ᒥᑭᓂᒃ ᐃᒥᕐᓗᑎᒃ.
-7. **ᐃᓚᒋᔭᓯ ᐊᔾᔨᙳᐊᓂᒃ ᓇᓕᒧᒌᖅᑎᑦᑎᓂᕐᒧᑦ ᐱᙳᐊᕈᑎᒃ.** [Photo pairs](/games/photo-pairs/) ᐊᑐᖅᑐᖅ ᐊᔾᔨᙳᐊᓂᒃ ᓂᕈᐊᖅᑕᓂ ᐱᖁᑎᕐᒥ, ᐊᒻᒪ ᐱᖁᑎᕐᒥ ᐃᓂᖃᕐᓱᐃᖏᑦᑐᑦ.
+1. **Fold, sort and match.** Towels, socks, silverware, buttons by color. Real jobs, done side by side.
+2. **Sing and move to music.** Clap, sway or dance in the kitchen. Start singing yourself and let them join in.
+3. **Look through photo albums.** Describe what you see and invite stories: "What a car. Tell me about it." Go along with whatever names they use.
+4. **Play simple picture games.** [Picture pairs](/games/picture-pairs/) with four to six tiles and pictures left showing, or [Find the same](/games/find-the-same/) with two or three choices.
+5. **Finish familiar sayings.** "An apple a day keeps the..." Sayings learned long ago often come easily. Try [Finish the saying](/games/finish-the-saying/), where you can show any ending with one tap.
+6. **Water and tend plants.** Indoor pots or a raised bed, with a small watering can.
+7. **Make a matching game from family photos.** [Photo pairs](/games/photo-pairs/) uses pictures you choose on your device, and they never leave it.
 
 ᐃᓱᒪᒋᔭᐅᔪᑦ ᐱᓕᕆᐊᑦ: [ᕿᑎᕐᒧᑦ ᐱᓕᕆᐊᑦ](/activities/middle-stage/).
 

@@ -41,7 +41,7 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-བརྗེད་ནོར་ནད་ཀྱི་ཆ་འཕྲིན་མང་པོ་ནི་མི་དེ་ལོ་70 ཡང་ན་80 ལ་ཡོད་པ་ལ་གཞིགས་ཏེ་བྲིས་ཡོད། ལོ་40 ཡང་ན་50 ལ་རྟགས་ཤོག་པའི་མི་ཞིག་གི་ཉིན་རེའི་ཐོན་སྣང་ནི་གཞན་ཡིན། ཁོང་ལས་ཀ་ཡོད་པ། ཁྱིམ་གྱི་ཁྲལ་དངུལ་ཡོད་པ། བུ་ཆུང་ཁྱིམ་ན་ཡོད་པ། ཡང་ན་ཕ་མ་ལ་སྐྱོང་དགོས་པ་སོགས་ཡོད་པས། ལས་ཀ་ནི་མི་ཚེ་ཆེན་པོའི་ཆ་ཤས་ལ་བལྟ་དགོས། ཡིག་ཆ་འདིས་ཅི་འགྱུར་བ་དང་། ཅི་ཉམས་སུ་ལེན་ཐུབ་པ། དེ་བཞིན་ཕྱིན་ཆད་གྲོགས་པོ་ལ་ཡོད་ས་རྣམས་བསྟན་པ་ཡིན།
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
 ## ཆུང་ཚེའི་བརྗེད་ནོར་ནད་ཅི་ཡིན།
 
@@ -51,7 +51,7 @@ health: false
 
 ## མི་ཚེ་ཆེན་པོའི་ལས་ཀ་ལ་ཐོན་སྣང་བཞག་ཅིག
 
-ཆུང་ཚེའི་བརྗེད་ནོར་ནད་ཀྱི་མི་ཚོ་རང་རང་གི་ལོ་ཚེ་ལ་སྐད་ཆ་མེད་པའི་ཁོངས་སུ་བཟུང་བ་མི་འདོད། [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) ཡིས་མི་དེ་ལ་ཁྱད་པར་དུ་ཡོད་པ་དང་། དགའ་ཆ་ཕན་ཐོགས་ཡོད་པའི་ལས་ཀ་ལ་བཟོ་བཅོས་བྱེད་པར་བཤད་ཡོད། ལོ་50 ཙམ་ཡོད་པའི་མི་ལ་དཔེར་ན་ཁྱོད་ཀྱིས་འདི་ལྟ་བུ་རྣམས་བྱེད་ཆོག
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **རང་གི་དགའ་ཆའི་ལས་ཀ་ཞིག་སྐྱོང་བ།** དཔེར་ན་ཤིང་ལས། རྩེད་མོ། ཤོག་ཤོས། ཤོག་ཁང་ཚོགས་སྡེ། ཡང་ན་གླུ་ཚོགས་ཀྱི་ལས་ཀ་སོགས་ལ་རོགས་རམ་ཆུང་ཐུང་དང་བཅས་པ།
 - **གྲོགས་པོ་ཞིག་དང་འགྲོ་བ་ཡང་ན་འཁྱོར་བ།** མི་དེ་ཤེས་པའི་ལམ་ཞིག་ཏུ།
@@ -64,7 +64,7 @@ health: false
 
 ## མི་ཚེའི་ཕྱི་མ་ནས་རོལ་མོ་དང་དྲན་ཤེས་ལ་བེད་སྤྱོད་བྱེད་པ།
 
-མི་དེའི་ལོ་20 ནས་40 བར་གྱི་རོལ་མོ་དང་ཤོག་ཤོས་ཀྱིས་དགའ་སྐྱིད་དང་བཤད་གླེང་བདེ་པོ་ཞིག་ཐོན་ཐུབ། [ལོ་ཆུང་གི་རོལ་མོ་ལས་ཀ་](/activities/music/) ལ་ཐོན་པའི་ཆ་ཤས་ལ་ཡིག་ཆ་ཁ་གསལ་ཡོད། [དྲན་ཤེས་ཀྱི་ལས་ཀ་](/activities/reminiscence/) ལ་ནི་ཤོག་ཤོས་དང་གླེང་གཞི་ཅི་ཡང་བརྡ་དཔྱད་མེད་པར་མཉམ་སྤྲོད་ཐབས་ཡོད། མི་ཆེ་ཤོས་ཀྱི་ཕྱོགས་སུ་ལ་ནི། [ཁ་བརྡའི་ཤོག་བུ་](/games/conversation-cards/) ལ་ཡིག་ཆ་ཁུངས་ཀྱི་གླེང་གཞི་ཀུན་ནས་ཁྱོད་ཀྱིས་སྤྱོད་ཆོག ལས་ཀ། ཁྱིམ་ཚོགས། གྲོགས་པོ། འཁྱམ་སྐྱོད་སོགས་ཡིན།
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 ཁྱིམ་ཚང་གི་ཤོག་ཤོས་ལས་བཟོས་པའི་[ཤོག་ཤོས་གཅིག་གཅིག་འབྲེལ་བ་](/games/photo-pairs/) ཡང་ཡག་པོ་ཡོད། ཤོག་རྣམས་ནི་མི་དང་ས་ཆ་གང་ཡིན་ཡང་མི་དེར་ལ་གལ་ཆེ་བ་ཡིན་པས། ཤོག་རྣམས་བརྟེན་པ་སྤྱོད་མཁན་ལ་ཤོག་ཤོས་ལ་ཡོད་ཡོད།
 

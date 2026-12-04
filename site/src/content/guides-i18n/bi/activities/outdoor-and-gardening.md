@@ -4,8 +4,8 @@ seoTitle: "Garden mo aotdoa aktiviti long dementia"
 description: "Ol aktiviti long garden mo aotdoa blong ol man we oli gat dementia, wetem ol bed we oli hae, ol pot, mo tips blong seftiwan long hit, san mo taem we oli waka aroun nomo."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Garden mo taem long aotdoa i save kasem wan man we i gat dementia long wan
   kalmmm mo fababa wei. Traem wota plant, potem ol plant long kaontena, kilim
@@ -25,7 +25,7 @@ faq:
   - q: "Hao blong mi save protektem man we i gat dementia long hit?"
     a: "Planem taem blong aotdoa long moning we i kol, o long aftanun, mo mekem i no longfala. Givim wota plente taem. Jusum ples we i gat seed, wan hat we i gat bigfala brim, klos we i lus mo i no hot tumas, mo sanskrin. Ol olfala oli moa stret long risk blong sik from hit, mo sik long hed, kanfiuz, dizi o spak oli save olsem fas saen. Sipos yu lukim ol saen ya, karem man ya insaed kwik mo kolem daon."
   - q: "Yumi save go aot olsem wei sipos hem i save waka aroun nomo?"
-    a: "Stap wetem man ya taem olgeta long aotdoa, yusum wan yad o garden we i gat fens mo get we i gat lok, mo sure hem i wearem wan ID bracelet o karem ID. Karem wan niu fota long yu. Sipos man ya i lusum rod, Alzheimer's Association i advaesem blong kolem emergency namba blong ples ya sipos ol i no faendem hem insaed long 15 minit."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Wanem sipos yumi no gat garden?"
     a: "Sam pot long vefanda, wan box blong plant long windo, o wan tre blong herb long kitchen tebol i stret finis. Yu save go long wan pak, wan pablik garden o wan community garden tu. Sidaon aotdoa mo lisin long ol pisin, i kaontem olsem wan aktiviti aotdoa tu."
 sources:
@@ -44,6 +44,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -113,7 +116,7 @@ Planem taem blong aotdoa aroun long wetta. NIA i eksplenem se ol olfala oli moa 
 - **Yusum sanskrin.** NIA i rikomendem broad-spectrum SPF 15 o moa, mo putum bakegen long taem blong de.
 - **Jusum seil.** Setemap tebol blong potem anda long tre o umbrela.
 - **Mekem i no longfala.** Wan smol taem aotdoa i inaf, espesol long hot de.
-- **Lukaotem ol saen blong danis.** NIA i lisim hed, kanfiuz, dizi o spak olsem ol saen we i save minim sik from hit. Man we i gat dementia i save no talem yu se hem i no fil gud, so lukluk long fes mo tingting blong hem. Karem hem i go insaed, kolem daon wetem wota mo wan kol klos, mo kasem medikol help sipos hem i no save gud kwik. Heat stroke, wetem saen olsem fainting, kanfiuz, o dray mo redfes skin, i wan medikol emergency: kolem emergency namba blong ples ya.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Kol taem tu i impoten. Long winta, mekem taem aotdoa i sot mo lukaotem se han mo lek oli stap wom mo drae.
 
@@ -131,7 +134,7 @@ Ol [tips blong waka aroun mo lusum rod](https://www.nia.nih.gov/health/alzheimer
 
 Alzheimer's Association i advaesem tu blong mekem ol ples insaed mo aotdoa we man i save wakabaot seif long hem, mo blong planem ol aktiviti long taem we i moa kaen blong hem i save gat restlesnes. Wan wok long wan seif, endosd garden i save gud long late-day restlessness. Lukim gaed blong mifala long [late-day restlessness](/caregiving/late-day-restlessness/).
 
-Sipos man ya i lusum rod, Alzheimer's Association i advaesem blong raet kwik sem long ples we i klosap mo kolem emergency namba blong ples ya sipos ol i no faendem hem insaed long 15 minit. Tellem ol polis se man ya i gat dementia.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Hao blong jenjem garden taem ol samting i jenis?
 

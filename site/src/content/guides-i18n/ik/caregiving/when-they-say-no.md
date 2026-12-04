@@ -131,7 +131,7 @@ Taiguqti qimilguuġlugu qiñiġuvich:
 
 Alzheimer's Association uqautiqaqtuq taiguqtimun qiñiñiqsraqaqtuq iñuŋnun allaŋŋuutinik nalunaiġniaqtunun, aullaqtillugu taimuŋa piḷḷiqpata. Family Caregiver Alliance uqautiqaaġmiuq taiguqti sivulliqpaaq apiqsriñiaġlugu, allaŋŋuut timigun piġusaaqtuat. Taiguuti nutaaq aullaqtitniaŋitkik, nutqaqtitniaŋitkik, allaŋŋuqtitniaŋiḷḷu taiguqti uvvaluunniit taiguutinik ilisimaruaq apiqsriŋił̣ugu.
 
-Iñuk anniqsuutimi iḷḷiguuruq, 911-mi ququuġiniaqsi. NIA uqautiqaqtuq ququuġniqti uqautilugu iñuum dementiaqaqtuq.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Savaaqpiŋił̣łuta nakuuruva?
 

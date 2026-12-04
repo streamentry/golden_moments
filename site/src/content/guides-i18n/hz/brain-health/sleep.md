@@ -14,7 +14,7 @@ summary: >-
   omiwa vyokurara vi ku vatera kutja u kare nawa eyuva arihe. Omapanga mozombata momutjise
   wokuzemba ye tjitwa tjinene nu ove mo sokuraera onganga.
 keyPoints:
-  - "Omakonḓononeno mo UK nga kongorera ovandu ape 8,000 oure wozombura 25 ya muna kutja okurara oure wouyere 6 poo kehi yao pokati kozombura ku tuurunga noumba ounene wokukara nomutjise wokuzemba."
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "Omarundurukiro mozombata wina mape ya ye rire otjiraisiro tjorutenga tjomutjise wokuzemba, ku nao ouzeu okutjiwa kutja tjike tji tji eta tjiṋa."
   - "Omakonḓononeno wokutja ozombata ze kohorora beta-amyloid motjiuru oweṱe, posi ya ye ri rukuru nu tjinene ya tjitwa moombe."
   - "Oupanga wokusuva ozombata (sleep apnea) u tjitwa tjinene, u verwa nu u tuurunga nomutjise wokuzemba momakonḓononeno; okutoora tjinene nokuzepa omutenya vi sokukonḓononwa."
@@ -64,8 +64,8 @@ Ozombata nondjolowele yotjiuru vi tuurunga oukahu, posi omuano mu vi tuurunga ma
 
 Omakonḓononeno tjiva omare ye tuurunga ozombata ozosure noumba ounene wokukara nomutjise wokuzemba, posi oumbangi kau ya zikama.
 
-- **Omakonḓononeno mo UK wozombura 25.** Ovakonḓonone va kongorera ovandu ape 8,000 motjirongwa tja [Whitehall II](https://www.nature.com/articles/s41467-021-22354-2). Ovandu mba rara oure wouyere 6 poo kehi yao pozombura 50 poo 60 va ri noumba ounene wokukara nomutjise wokuzemba kombunda okukapita imba mba rara ouyere 7. Ovandu mba rara ouyere 6 poo kehi yao pozombura 50, 60 na 70 va ri noumba mbu ri kombanda ape 30% okukapita imba mba rara ouyere 7 aruhe. Ihi tja ri otjirongwa tjokutara, ku nao tji raisa orutuurunge, katji raisa kutja ihi otjo tji tji eta.
-- **Omuhunga wOtjira tjOvakonḓononone tja Lancet.** [Otjira tjOvakonḓononone tja Lancet tja 2024](https://doi.org/10.1016/S0140-6736(24)01296-0) katja twa ozombata moruteto rwavyo rwovipute 14 mbi mavi yenene okurundururwa. Tja muna kutja oumbangi kau ṱeki nawa. Epu rimwe orokutja omarundurukiro motjiuru okuza komutjise wokuzemba ye uta ozombura ozengi komurungu wokutjiwa nu mape ya ye pange ozombata. Motjirongwa tjimwe otjinene, orutuurunge pokati kozombata ozonde nokukara nomutjise wokuzemba rwa zenga indu ozombura 5 ozondenga zondjenderezo tji za isapewa.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 Ku nao, ouṱuku umwe omuvi povikando kawe sokukutjita u rikendere. Okukondja okurara nawa aruhe otjiṋa otjiwa, mena rokutja tji vatera omutima woye, okukara omupaturuke nongarero ndji ri nawa ndino.
 
@@ -83,15 +83,15 @@ Omapekapeko nga ye vatera okuhungira kutja ongwaye ovakonḓonone tji ve nonḓe
 
 Ovandu ovanene ve hepa oure wouyere 7 nga ku 9 wokurara ouṱuku, tjimuna ovandu ovakwao, otja ku [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/sleep/sleep-and-older-adults). Omaziriro wayo ye kambura mo:
 
-- **Kara noruveze rumwe aruhe.** Rara nu penduka poruveze rumwe eyuva arihe, nandarire omaandero wotjivike.
-- **Ungura omukaro wokuripora komurungu wokurara.** Resa, puratena komizumbi omipore poo okaṋa komeva omapyu komurungu wokurara.
-- **Tjita kutja ondjuwo yoye yokurara i kare nawa,** kai pyu tjinene poo okuṱarara tjinene.
-- **Punguhisa caffeine kombunda yomutenya.** Okofi, otee, omanuwa nge nosoda notjokolate mavi yenene okukutjita u ha rare.
-- **Ritjaera omanuwa omatarazu,** nandarire omatiti, NIA mai tunduuza.
-- **Ritjaera ovikurya ovingi moure wouyere 2 nga ku 3 komurungu wokurara,** nomanuwa omengi kombunda.
-- **Ungura oviungura vyorutu aruhe, posi ka moure wouyere 3 komurungu wokurara.** Tara [omuhunga wetu woviungura vyorutu](/brain-health/exercise/).
-- **Tjita kutja ovitjitarero vi kare pendje nondjuwo yokurara.** NIA mai tunduuza kutja o ha tarere TV poo okuungurisa okompiuta, ongeama poo otjipangure mu yo.
-- **Ritjaera okurara ouṱuku omutenya kombunda** tji mo yenene.
+- **Keep a regular schedule.** Go to bed and get up at the same time each day, even on weekends.
+- **Build a wind-down routine.** Read, listen to soothing music or take a warm bath before bed.
+- **Make the bedroom comfortable,** not too hot or too cold.
+- **Limit caffeine late in the day.** Coffee, tea, soda and chocolate can keep you awake.
+- **Avoid alcohol,** even small amounts, the NIA advises.
+- **Avoid large meals within two to three hours of bedtime,** and large drinks late in the day.
+- **Exercise regularly, but not within 3 hours of bedtime.** See our [exercise guide](/brain-health/exercise/).
+- **Keep screens out of the bedroom.** The NIA suggests not watching TV or using a computer, phone or tablet there.
+- **Avoid late-afternoon or evening naps** if you can.
 
 ## Omapanga mozombata momutjise wokuzemba
 

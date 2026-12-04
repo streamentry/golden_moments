@@ -28,8 +28,8 @@ faq:
     a: "ལོ་ན་ རིགས་རྒྱུད་ དེ་ལས་ མི་གིས་ཚད་འཛིན་འབད་མ་ཚུགས་པའི་རྒྱུ་རྐྱེན་མང་ཤོས་ཅིག་གིས་ དྲན་ཤེས་ཉམས་པ་ནང་ལུ་མཉམ་ཞུགས་ཆེན་པོ་འབདཝ་ཨིན། Lancet ལས་དོན་ཚོགས་ཀྱི་རྩོམ་པ་པོ་ཚུ་གིས་ མི་ཁག་ནང་ཉེན་ཁ་ཉུང་བཟོ་བ་ཅིན་ མི་རེ་རེ་ལུ་དྲན་ཤེས་ཉམས་པ་ལས་ཟུར་ཚུགས་ཟེར་ཁས་མི་ལེན་ཟེར་སླབ་ཡི། ནད་རྟགས་འདི་ འགའ་ཤས་ཀྱིས་མ་ལེགས་པ་ཅིག་འབད་ཡོདཔ་སྦེའི་རྟགས་མེན།"
   - q: "ལོ་ ༦༥ ལས་རྗེས་ལུ་ཉེན་ཁ་ཉུང་བཟོ་ནིའི་དུས་ཚོད་རྫོགས་ཡི་ག?"
     a: "Lancet ལས་དོན་ཚོགས་ཀྱིས་ ཉེན་ཁ་ཉུང་བཟོ་ནིའི་དོན་ལུ་ སྔ་དྲགས་ཟེར་མེད་ ཕྱི་དྲགས་ཟེར་ཡང་མེད་ཟེར་སླབ་ཡི། སྒྲུབ་བྱེད་མང་ཤོས་ཅིག་ལོ་བར་མའི་སྐོར་ཨིན་རུང་། གོ་ཐོས་དང་མཐོང་ཤེས་ཀྱི་དཀའ་ངལ་སྨན་བཅོས་འབད་ནི་ ལུས་སྦྱོང་འབད་ནི་ མི་གཞན་དང་འབྲེལ་བ་བཞག་ནི་ཚུ་ ཕྱིས་ལོའི་ནང་ཞིབ་འཇུག་འབད་ཡོད་པའི་གོ་རིམ་ཨིན། ཁྱོད་ཀྱི་འཕྲོད་བསྟེན་དང་མཐུན་པའི་སྐོར་སྨན་པ་དང་གཅིག་ཁར་བློ་འཆར་འབད་གནང་།"
-  - q: "ཀླད་པའི་རྩེདམོ་ཡང་ན་དམིགས་བསལ་ཟས་རིགས་ཀྱིས་དྲན་ཤེས་ཉམས་པ་ལས་སྲུང་ཚུགས་ག?"
-    a: "རྩེདམོ་ ཟས་ ཟས་ཁུ་ཡང་ན་ཟས་རིགས་གང་རུང་གིས་ དྲན་ཤེས་ཉམས་པ་ལས་སྲུང་ཚུགས་ཟེར་སྒྲུབ་མ་འབད་བས། MIND ཟས་རིགས་ཀྱི་ལོ་ ༣ གི་ཞིབ་འཇུག་ནང་ ཚད་འཛིན་ཟས་རིགས་དང་བསྡུར་བ་ཅིན་ བསམ་བློའི་ནང་ཁྱད་པར་གསལ་ཁ་མ་མཐོང་། ཚོང་ལས་ཀྱི་ཀླད་པའི་སྦྱོང་བརྡར་མཉེན་ཆས་ཚུ་གིས་ ཞིབ་འཇུག་ནང་མཐོང་མི་བཟུམ་མའི་ཕན་ནུས་ཡོདཔ་སྦེ་སྒྲུབ་མ་འབད་བས།"
+  - q: "Do brain games or special diets prevent dementia?"
+    a: "No game, food, supplement or diet has been proven to prevent dementia. A three-year trial of the MIND diet found no significant difference in thinking compared with a control diet, and commercial brain-training apps have not been shown to have the effects seen in research trials."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -114,11 +114,26 @@ Lancet ལས་དོན་ཚོགས་འདི་ དྲན་ཤེས་
 
 ### FINGER (ཕིན་ལེནཌི)
 
-FINGER ཞིབ་འཇུག་ནང་ དྲན་ཤེས་ཉམས་པའི་ཉེན་ཁ་མཐོ་བའི་ལོ་ ༦༠ ལས་ ༧༧ བར་གྱི་མི་ ༡,༢༦༠ མཉམ་ཞུགས་འབད་ཡི། ཕྱེད་ཀ་ཅིག་ལུ་ ཟས་རིགས་ཀྱི་སླབ་སྟོན་ ལུས་སྦྱོང་ གློག་རིག་ཀྱི་ཀླད་པའི་ལས་རིམ་ དེ་ལས་ སྙིང་དང་ཁྲག་རྩའི་འཕྲོད་བསྟེན་ཞིབ་དཔྱད་ཀྱི་ལོ་ ༢ གི་ལས་རིམ་བྱིན་ ཕྱེད་ཀ་ཅིག་ལུ་སྤྱིར་བཏང་གི་འཕྲོད་བསྟེན་སླབ་སྟོན་བྱིན་ཡི། ལས་རིམ་ཚོགས་པ་འདི་ བསམ་བློའི་ཞིབ་དཔྱད་ནང་ཅུང་ཏོག་ཏོ་ལེགས་ཤོམ་བྱུང་ཡི་ ཆུང་ཀུ་རུང་གྲངས་ཀྱི་ཐོག་ལས་གལ་ཅན་གྱི་ཁྱད་པར་ཅིག་ཨིན་མས། ([The Lancet ནང་གི་ FINGER ཞིབ་འཇུག་](https://pubmed.ncbi.nlm.nih.gov/25771249/))། ཞིབ་འཇུག་འདི་གིས་ ཞིབ་དཔྱད་ཀྱི་གྲུབ་འབྲས་ཚད་འཇལ་འབད་ཡི་ དྲན་ཤེས་ཉམས་པའི་ནད་རྟགས་མེན།
+The FINGER trial enrolled 1,260 adults aged 60 to 77 who were at higher risk of
+dementia. Half received a two-year program of diet advice, exercise, computer
+brain exercises and checks on heart and blood vessel health; the other half
+received general health advice. The program group did slightly better on a set
+of thinking tests, a small but statistically significant difference
+([FINGER trial in The Lancet](https://pubmed.ncbi.nlm.nih.gov/25771249/)). The
+trial measured test results, not dementia diagnoses.
 
 ### US POINTER (ཨ་རི)
 
-US POINTER ནང་ ལུས་སྦྱོང་ཉུང་བ་ ཟས་རིགས་ལེགས་ཤོམ་མེད་པ་ དེ་ལས་ཉེན་ཁའི་རྒྱུ་རྐྱེན་གཞན་ཡོད་པའི་ལོ་ ༦༠ ལས་ ༧༩ བར་གྱི་མི་ ༢,༡༡༡ མཉམ་ཞུགས་འབད་ཡི། ཚོགས་པ་གཉིས་ཆ་ར་ལུ་ ལུས་སྦྱོང་དང་བསམ་བློ་ཤུགས་ཅན་བཟོ་ནི་ ཟས་ལེགས་ཤོམ་ཟ་ནི་ མི་ཚོགས་དང་མཉམ་དུ་འཚོ་ནི་ སྙིང་གི་འཕྲོད་བསྟེན་ལྟ་རྟོག་འབད་ནིའི་སླབ་སྟོན་བྱིན་ཡི། ཚོགས་པ་གཅིག་ལུ་གྲུབ་སྟངས་ཅན་གྱི་སླབ་སྟོན་ལས་རིམ་བྱིན་ ཚོགས་པ་གཅིག་གིས་རང་གིས་ལམ་སྟོན་འབད་ཡི། ལོ་ ༢ གི་ནང་ བསམ་བློའི་ཞིབ་དཔྱད་ཀྱི་གྲུབ་འབྲས་ **ཚོགས་པ་གཉིས་ཆ་ར་**ནང་ཡར་དྲགས་སོང་ཡི་ གྲུབ་སྟངས་ཅན་གྱི་ཚོགས་པ་ནང་ཅུང་ཏོག་ཏོ་མངམ་སོང་ཡི། ([JAMA ནང་གི་ US POINTER ཞིབ་འཇུག་](https://pubmed.ncbi.nlm.nih.gov/40720610/))། རྩོམ་པ་པོ་ཚུ་གིས་ ཁྱད་པར་འདི་ཉིན་རེའི་མི་ཚེ་ནང་གལ་ཅན་ཨིན་ན་མེན་ཤེས་ནི་ལུ་ རྗེས་འཇུག་དེ་ལས་དགོ་ཟེར་སླབ་ཡི། “ག་ཅི་ཡང་མི་འབད་” ཟེར་བའི་ཚོགས་པ་མེདཔ་ལས་ ལས་རིམ་གང་རུང་གིས་འགྱུར་བ་མེད་པ་ལས་ག་དེ་ཅིག་ཕན་ཐོགས་བྱུང་ཡི་ག་སླབ་མི་ཚུགས།
+US POINTER enrolled 2,111 adults aged 60 to 79 who were inactive, had a less
+healthy diet and had other risk factors. Both groups were encouraged to be more
+physically and mentally active, eat better, stay social and monitor heart
+health. One group got a structured, coached program; the other guided itself.
+Over two years, thinking test results improved in **both** groups, and slightly
+more in the structured group
+([US POINTER trial in JAMA](https://pubmed.ncbi.nlm.nih.gov/40720610/)). The
+authors say more follow-up is needed to know whether the difference matters in
+daily life. Because there was no "do nothing" group, the trial cannot say how
+much either program helped compared with no change at all.
 
 ### SPRINT MIND (ཁྲག་ཤུགས)
 
@@ -126,7 +141,11 @@ SPRINT MIND གིས་ ཁྲག་ཤུགས་མཐོ་བ་ཡོད�
 
 ### བསྐྱར་ཞིབ་ཚུ་གིས་ག་ཅི་སླབ?
 
-༢༠༢༡ གི་ Cochrane བསྐྱར་ཞིབ་ཀྱིས་ ཉེན་ཁ་མང་པོ་ལུ་ལཱ་འབད་མིའི་ལས་རིམ་གྱི་ཞིབ་འཇུག་ཆེན་མོ་ ༩ མཉམ་བསྡོམས་འབད་ཡི་ མི་ ༡༨,༠༠༠ ལས་ལྷགཔ་མཉམ་ཞུགས་འབད་ཡི། དེ་གིས་ བསམ་བློའི་ཞིབ་དཔྱད་ནང་ཕན་ནུས་ཆུང་ཀུ་ཅིག་མཐོང་ཡི་ དེ་འབདཝ་ད་ ཚད་འཇལ་འབད་ཡོད་པའི་ཞིབ་འཇུག་གཉིས་ནང་ **དྲན་ཤེས་ཉམས་པ་འབྱུང་མིའི་གྲངས་ཀ་ནང་གསལ་ཁའི་ཁྱད་པར་མ་**མཐོང་། ([Cochrane བསྐྱར་ཞིབ་](https://pubmed.ncbi.nlm.nih.gov/34748207/))།
+A 2021 Cochrane review pooled nine large trials of programs that tackle several
+risks at once, with more than 18,000 people. It found a small benefit on
+thinking tests, but **no clear difference in how many people developed
+dementia** in the two trials that measured it
+([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
 ༢༠༡༧ ལུ་ National Academies of Sciences, Engineering, and Medicine གི་བསྐྱར་ཞིབ་ (NIA གིས་བཅུད་བསྡུས་འབད་ཡོད་) ཀྱིས་ ཐབས་ལམ་གསུམ་གྱི་དོན་ལུ་ “རེ་བ་ཡོད་རུང་མཇུག་མ་བསྡུ་བའི་” སྒྲུབ་བྱེད་མཐོང་ཡི: ཁྲག་ཤུགས་མཐོ་བ་འཛིན་སྐྱོང་འབད་ནི་ ལུས་སྦྱོང་ཡར་དྲགས་གཏང་ནི་ དེ་ལས་ བསམ་བློའི་སྦྱོང་བརྡར།
 
@@ -144,13 +163,24 @@ Lancet ལས་དོན་ཚོགས་ཀྱི་སླབ་སྟོན�
 
 ## ཞིབ་འཇུག་འདིའི་ཚད་བཀག་དྲང་པོ་ག་ཅི་སྨོ?
 
-- **དྲན་ཤེས་ཉམས་པ་འདི་ལོ་བརྒྱའི་ནང་འགྱུར་བ་འགྱོ་མི་ཨིན་** དེ་འབདཝ་ད་ ཞིབ་འཇུག་མང་ཤོས་ཅིག་ལོ་ ༢ ལས་ ༥ ཙམ་རིང་མཇུག་བསྡུཝ་ཨིན། ཞིབ་དཔྱད་ཀྱི་གྲུབ་འབྲས་རྐྱངམ་ཅིག་མེན་པར་ དྲན་ཤེས་ཉམས་པ་རང་ཉིད་ཚད་འཇལ་འབད་ནི་ལུ་ ཡུན་རིང་དང་ཆེ་བའི་ཞིབ་འཇུག་དགོཔ་ཨིན།
-- **ཞིབ་འཇུག་མང་ཤོས་ཅིག་གིས་བསམ་བློའི་ཞིབ་དཔྱད་ཚད་འཇལ་འབདཝ་ཨིན།** ཞིབ་དཔྱད་ནང་ཡར་དྲགས་ཆུང་ཀུ་ཅིག་བྱུང་བ་ཅིན་ དྲན་ཤེས་ཉམས་པ་འབྱུང་མི་ཉུང་དུ་འགྱོ་ནི་ ཡང་ན་ ཉིན་རེའི་མི་ཚེ་སྟབས་བདེ་འགྱོ་ནི་ཟེར་མི་མེན།
-- **ཞིབ་འཇུག་ནང་མཉམ་ཞུགས་འབད་མི་ཚུ་** སྤྱིར་བཏང་གི་མི་ལས་འཕྲོད་བསྟེན་ལེགས་ཤོམ་དང་ཤེས་ཡོན་ཡོད་མི་མང་སྲིད། Lancet ལས་དོན་ཚོགས་ཀྱིས་ སྒྲུབ་བྱེད་མང་ཤོས་ཅིག་རྒྱལ་ཁབ་འབྱོར་པོ་ལས་འོང་མི་དང་ མི་རིགས་ཉུང་ཤོས་ཀྱི་ཚོགས་པ་ཉུངམ་སྦེ་མཉམ་ཞུགས་འབད་ཡོདཔ་སྦེ་སླབ་ཡི།
-- **འབྲེལ་བ་ལ་ལོ་ཅིག་ཕྱོགས་གཉིས་ལས་འགྱོ་སྲིད།** ལུས་སྦྱོང་ཉུང་བ་ཡང་ན་མི་ཚོགས་དང་མཉམ་འབྲེལ་ཉུང་བ་འདི་ དྲན་ཤེས་ཉམས་པའི་སྔོན་གྱི་འབྲས་བུ་ཨིན་སྲིད་ རྒྱུ་རྐྱེན་རྐྱངམ་ཅིག་མེན་སྲིད།
-- **ཟས་རིགས་ཀྱི་ཞིབ་འཇུག་ཚུ་ད་ལྟོ་རེ་བ་བཞིན་མ་བྱུང་།** MIND ཟས་རིགས་ཀྱི་ལོ་ ༣ གི་ཞིབ་འཇུག་ནང་ ཚད་འཛིན་ཟས་རིགས་དང་བསྡུར་བ་ཅིན་ བསམ་བློའི་ནང་ཁྱད་པར་གསལ་ཁ་མ་མཐོང་། ང་བཅས་ཀྱི་ [ཟས་རིགས་ཀྱི་ལམ་སྟོན་](/brain-health/diet/) ལྷག་གནང་།
-- **ཀླད་པའི་རྩེདམོ་གིས་དྲན་ཤེས་ཉམས་པ་ལས་སྲུང་ཚུགས་ཟེར་སྒྲུབ་མ་འབད་བས།** [ཀླད་པའི་རྩེདམོ་དང་དྲན་ཤེས་ཉམས་པའི་ལམ་སྟོན་](/brain-health/brain-games/) ལྷག་གནང་།
-- **ཟས་མཚམས་བཞག་ནི་ལུ་མིའི་སྒྲུབ་བྱེད་ཚད་བཀག་ཅན་ཡོདཔ་དང་** རྒས་མི་ལུ་ཉེན་ཁ་ཡོད་སྲིད། ང་བཅས་ཀྱི་ [ཟས་མཚམས་ཀྱི་ལམ་སྟོན་](/brain-health/fasting/) ལྷག་གནང་།
+- **Dementia takes decades to develop**, but most trials last two to five years.
+  Measuring dementia itself, not just test results, needs very long and very
+  large studies.
+- **Most trials measure thinking tests.** A small improvement on a test does not
+  necessarily mean fewer people will develop dementia or that daily life will be
+  easier.
+- **Volunteers are often healthier** and more educated than the general public.
+  The Lancet Commission notes that most evidence still comes from high-income
+  countries and that minority groups are under-represented.
+- **Some links run both ways.** Being less active or less social can be an early
+  effect of dementia, not only a cause.
+- **Diet trials have been disappointing so far.** A three-year trial of the
+  MIND diet found no significant difference in thinking compared with a control
+  diet. See our [diet guide](/brain-health/diet/).
+- **Brain games are not proven to prevent dementia.** See our guide to
+  [brain games and dementia](/brain-health/brain-games/).
+- **Fasting has very limited human evidence**, and it can be risky for older
+  adults. See our [fasting guide](/brain-health/fasting/).
 
 ## ག་ཅི་འབད་རུང་“ལེགས་ཤོམ”་སྦེ་འབད་མི་ལུ་ཡང་དྲན་ཤེས་ཉམས་པ་ཅིའི་ཕྱིར་འབྱུང་ཡི?
 

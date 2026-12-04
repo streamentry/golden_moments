@@ -7,11 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Fijirɗe teskorde wonannde yimɓe e majjere hakkille ɓuri moƴƴude so ɗe
-  fawii e teskorde. Fijiree fijirɗe jokkondirgol tawa nate ɗee ina e yeeso,
-  huutoro tile 4 haa 6, fijiree e dental, tee oppu limtol ngol. Heɓtude natal
-  ina weeɓi e siftorde ngal, nden suɓo fijirɗe ɗe kala huunde heddotoo e
-  yeeso. Welwelo, wonaa njeñtudi, woni faandaare nden.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "Fijirɗe teskorde gaadoraaɗe ɗee ina cuuɗa karte ɗee, ɗum ina ƴeewa ko majjere hakkille saɗtinta. Woppu nate ɗee e yeeso."
   - "Geɗe seeɗa, nate mawɗe e suɓaade gootel laawol gootol ina mbaɗa fijirde ndee ina wela."
@@ -19,8 +19,8 @@ keyPoints:
   - "Alaa fijirde teskorde holliraande ina ñawnda, ina neɗɗina walla ina dartina majjere hakkille. Fijiree sabu ko waktu moƴƴo wonndude."
   - "Dartu tawa ina weli tawo. Haalaade e nate ɗee ko njeñtudi moƴƴiri."
 faq:
-  - q: "Hol fijirde teskorde moƴƴiri wonannde neɗɗo wonɗo e majjere hakkille?"
-    a: "Fijirde jokkondirgol jogiinde nate mawɗe, anndaaɗe, baawɗe heddude e yeeso, wano Picture pairs teeltiraaɗo e tile 4 walla 6. Yiytude nanndo natal ngal aɗa yiya ina weli tawa teskorde seeɗa ndee ƴeewaaka. Find the same ina weeɓi haa ɓuri, e natal gootol jokkondirteeɗo e cuɓe 2 haa 4."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "Fijirɗe teskorde ina mballa e majjere hakkille naa?"
     a: "Alaa fijirde teskorde holliraande ina ñawnda, ina neɗɗina walla ina dartina majjere hakkille; ƴeewndo Cochrane yiyii dalillaaji dow kuutoragol hakkille e ordinateer ina famɗi no feewi ngam wi’de ina haɗa majjere hakkille walla alaa. Kono fijirɗe ina mbaawi wonde feere moƴƴere ngam wuurde waktu e nder ngurndan. Suɓo ɗe ngam welwelo e wonndude."
   - q: "Miɗo foti fijirde Concentration gaadoraande e neɗɗo wonɗo e majjere hakkille naa?"
@@ -79,11 +79,11 @@ Baylitte ɗee ina golla e fijirɗe karte, fijirɗe taabal e fijirɗe e yaynirde.
 
 ### Picture pairs (jokkondirgol e nate e yeeso)
 
-[Picture pairs](/games/picture-pairs/) ko fijirde jokkondirgol jogiinde nate mawɗe e tile 4 haa 12. Nate ɗee ina mbaawi heddude e yeeso, nden ko yiytude nannduɓe, wonaa teskorde nokku ɗe ngonnoo. Fuɗɗo e tile 4. Wonannde neɗɗo e tolno adanngo mo yiɗi caɗeele seeɗa, aɗa mbaawi waylude e **Hidden pictures**, kono artu e hollirde nate ɗee nde tawnoo alaa weltaade.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
-[Find the same](/games/find-the-same/) ina hollira natal gootol dow tee cuɓe 2 haa 4 les. Tappu ko nanndi e mayre. Ko fijirde jokkondirgol ɓurnde weeɓde e lowre ndee tee ina moƴƴani yimɓe yiyɓe natirde timmunde ina heewi geɗe, kañum e heewɓe e tolnooji cakkitiiɗi tawa woni e maɓɓe sara.
+[Find the same](/games/find-the-same/) shows one picture at the top and two to four choices below. Tap the one that matches. It is the simplest matching game on the site and suits people who find a full grid too busy, including many in the later stages with someone beside them.
 
 ### Photo pairs (fijirde teskorde e nate ɓesngu)
 

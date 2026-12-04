@@ -7,11 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Ŋkuɖodzife fefewo wɔa dɔ nyuie wu na ame tsitsi siwo ŋkuɖodzinu le gbegblẽm
-  ne womehiã ŋkuɖoɖo o. Fee nɔnɔmetata ƒe sɔsɔmefefewo kple nɔnɔmetatawo le
-  ŋgɔgbea, zã nɔnɔmetata 4 va ɖo 6, mifee abe ƒuƒoƒo ene eye migabu dzesi o.
-  Nɔnɔmetata dzedze le bɔbɔe wu eŋkuɖoɖo, eya ta tia fefewo siwo me nusianu
-  nɔa ŋgɔgbea. Dzidzɔkpɔkpɔ, menye emetsonu o, ye nye taɖodzinu la.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "Ŋkuɖodzife fefewo xɔasiwo ɣlaa karatawo, si doa nu si dementia nana wòsesẽna la kpɔ. Gblẽ nɔnɔmetatawo ɖe ŋgɔgbea boŋ."
   - "Nu ʋɛ aɖewo, nɔnɔmetata gãwo kple tiatia ɖeka ɣesiaɣi nana fefe la vivina."
@@ -19,8 +19,8 @@ keyPoints:
   - "Womeɖee fia be ŋkuɖodzife fefe aɖe daa dɔ, ɖea dzi kpɔtɔna, alo tɔa te dementia o. Mifee elabena enye ɣeyiɣi vivi siwo miano kple mia nɔewo."
   - "Midzudzɔ esime wòganɔ dzɔ dzi ko. Nuƒoƒo tso nɔnɔmetataawo ŋu nye nu nyui aɖe."
 faq:
-  - q: "Ŋkuɖodzife fefe kae nyo na ame si ŋkuɖodzinu le gbegblẽm?"
-    a: "Nɔnɔmetata ƒe sɔsɔmefefe si me nɔnɔmetata gã siwo wònya la le, siwo woate ŋu agblẽ ɖe ŋgɔgbea, abe Picture pairs si woɖo ɖe nɔnɔmetata 4 alo 6 dzi ene. Nɔnɔmetata si nèkpɔna ƒe evelia didi naa dzidzɔ evɔ womedoa wò ŋkuɖoɖo kpɔ o. Find the same le bɔbɔe wu, si naa nɔnɔmetata ɖeka nàtsɔ asɔ kple tiatia 2 va ɖo 4."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "Ðe ŋkuɖodzife fefewo kpena ɖe dementia ŋua?"
     a: "Womeɖee fia be ŋkuɖodzife fefe aɖe daa dɔ, ɖea dzi kpɔtɔna, alo tɔa te dementia o; Cochrane ƒe numekuku aɖe gblɔ be kpeɖodzi siwo le kɔmpiuta dzi ŋkuɖodzinu hehexɔxɔ ŋu mesɔ gbɔ be woagblɔ be exea mɔ na dementia o. Gake fefewo ate ŋu anye mɔ nyui aɖe si dzi miato ano ɣeyiɣi kple mia nɔewo le dzidzɔ me. Mitia wo le dzidzɔkpɔkpɔ kple hadede ta."
   - q: "Ðe wòle be mafee Concentration xɔasia kple ame si ŋkuɖodzinu le gbegblẽma?"
@@ -79,11 +79,11 @@ Tɔtrɔ siawo wɔa dɔ na karatafefewo, board game-wo kple fefewo le screen dzi.
 
 ### Picture pairs (sɔsɔmedidi kple nɔnɔmetata siwo le ŋgɔgbea)
 
-[Picture pairs](/games/picture-pairs/) nye sɔsɔmefefe si me nɔnɔmetata gãwo kple nɔnɔmetata 4 va ɖo 12 le. Nɔnɔmetataawo ate ŋu anɔ anyi akpɔ, eya ta eƒe taɖodzinue nye be nàdi eveawo, menye be nàɖo ŋku afi si wole dzi o. Dze egɔme kple nɔnɔmetata 4. Na ame si le gɔmedzedze ƒe akpa me eye wòdi kuxi sue aɖe wu la, àte ŋu atrɔ ɖe **Nɔnɔmetata siwo woɣla** ŋu, gake trɔ yi nɔnɔmetatawo ɖeɖefia gbɔ enumake ne meganyo o.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
-[Find the same](/games/find-the-same/) ɖea nɔnɔmetata ɖeka fiana le etame eye tiatia 2 va ɖo 4 le ete. Zi esi sɔ kplii la dzi. Enye sɔsɔmefefe si le bɔbɔe wu le axa sia dzi eye wòsɔ na ame siwo kpɔa grid blibo la abe nu si me nu sɔ gbɔ ene, siwo dome ame geɖe siwo le akpa siwo va emegbe la le, ne ame aɖe nɔ wo xa.
+[Find the same](/games/find-the-same/) shows one picture at the top and two to four choices below. Tap the one that matches. It is the simplest matching game on the site and suits people who find a full grid too busy, including many in the later stages with someone beside them.
 
 ### Photo pairs (ƒometɔwo ƒe fotowo ƒe ŋkuɖodzife fefe)
 
@@ -115,7 +115,7 @@ Akpawo nye ŋkɔ bɔbɔewo ko. Wɔ ɖe nu si ame la kpɔa dzidzɔ le eŋu egbea 
 
 Womeɖee fia be ŋkuɖodzife fefe aɖe daa dɔ, ɖea dzi kpɔtɔna, alo tɔa te dementia o. [Cochrane ƒe numekuku](https://pubmed.ncbi.nlm.nih.gov/30864747/) aɖe si ku ɖe kɔmpiuta dzi ŋkuɖodzinu hehexɔxɔ ŋu na ame siwo ƒe ŋkuɖodzinu le gbegblẽm vie la gblɔ be kpeɖodziwo mesɔ gbɔ be woagblɔ be exea mɔ na dementia o. Míaƒe mɔfiame si ku ɖe [ŋkuɖodzife fefewo kple dementia](/brain-health/brain-games/) ŋu ɖe nu si numekukuwo ɖe fia kple nu si womeɖe fia o me.
 
-Esia menye susu be woagafee fefewo o. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) ɖoa aɖaŋu be woaƒo susu ɖe dzidzɔkpɔkpɔ ŋu, menye nuwɔwɔ dzi ɖuɖu o. Aɖabaƒoƒo 10 siwo woatsɔ asɔ nɔnɔmetatawo kple dzeɖoɖo tso wo ŋu ate ŋu anye akpa nyui aɖe ŋutɔ le ŋkekea me.
+That is not a reason to skip games. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) advises focusing on enjoyment, not achievement. Ten minutes of matching pictures and talking about them can be a genuinely good part of the day.
 
 ## Aleke wòle le ŋkuɖodzife fefewo ŋu na ame tsitsi siwo ŋkuɖodzinu mele gbegblẽm o?
 

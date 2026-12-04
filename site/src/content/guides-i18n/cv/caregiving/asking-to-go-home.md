@@ -4,8 +4,8 @@ seoTitle: "Деменциллӗ ҫын киле кайма ыйнать: мӗн 
 description: "Деменципе пурӑнакан ҫын хӑйӗн килӗнче пулсан та мӗншӗн киле кайма ыйнать, мӗн каламалла, лӑплантарас ӗҫсемпе хӑрушсӑрлӑха мӗнле упрамалла."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Деменциллӗ ҫын киле кайма ыйнӑ чух, «кил» тесе хӑрушсӑрлӑх туйӑмне е
   иртнӗ вӑхӑтри вырӑна калаҫма пултарать, ҫуртра мар. Ҫын килӗнче пулнине
@@ -29,7 +29,7 @@ faq:
   - q: "«Каялла эпир киле кайӑпӑр» тесе калани юрӑхлӑ-и?"
     a: "Ҫемьесемпе деменци пирки ӗҫлекен организацийӗсен шухӑшӗ пӗр-пӗринпе пӗрешкел мар. Нумайӑшӗ чӑнлӑха лӑплантарса каласа тытӑннипе пуҫланаҫҫӗ, чӑнлӑх ҫын тӳрлетеймен хуйхӑра кӑна куҫарать тесе шутланӑ чух ҫемҫе улталаҫнине усӑ кураҫҫӗ. Мӗн суйласан та, ырӑ кӑмӑлпа та йӗркеллӗ пулӑр, ҫынӑн туйӑмӗпе нихӑҫан та ан кулӑр."
   - q: "Ҫын ҫуртран тухма тӑрӑшнӑ чух мӗн тӑвас?"
-    a: "Лӑпкӑ пулӑр та унӑн урлӑ чарӑнса тӑнинчен, унпа пӗрле уҫӑлса ҫӳрӗр; кӗске ҫӳрени час-часах шухӑша лӑплантарать. Малтанах хӑрушсӑрлӑх валли паллӑ браслет, алӑк чӑнӗ тата нумай пулман сӑнӳкерчӗк хатӗрлӗр. Ҫын ҫухалнӑ пулсан, тӳрех шырама пуҫлӑр; 15 минут хушшинче тупман пулсан, ҫынпа деменци пуррине каласа, 112 номерӗпа шӑнкӑравлӑр."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Хӑҫан врачне шӑнкӑравламалла?"
     a: "Киле кайма ыйни е пӗлтерӳлӗхпе йӑнӑшни йӑнӑшсӑр пуҫланнӑ е сехетсенче-кунсенче чылай йывӑрланнӑ пулсан, сӑвай манӑн темпӗратури, ҫӗнӗ эмел е шӑк инфекцийӗн паллисӗсем пур чух, врача хӑвӑртрах шӑнкӑравлӑр. Йӑнӑшсӑр пуҫланнӑ пӗлтерӳлӗх делирий пулма пултарать, вӑл хӑвӑрт пулӑшу ыйтать. Тахӑшӗ те хӑрушлӑхра пулсан, 112 номерӗпа шӑнкӑравлӑр."
 sources:
@@ -51,6 +51,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -145,7 +148,7 @@ Alzheimer's Society киле кайма ыйни хӑҫан пуҫланнине
 - Нумай пулман ҫӑнӳкерчӗк тата ҫын кайма пултаракан вырӑнсен списокӗ, сӑмахран, малтанхи килӗ е ӗҫ вырӑнӗ.
 - Шанчӑклӑ сусӗдсене пӗлтерӗр, вӗсене хӑвӑрӑн номерне парӑр.
 
-**Ҫын ҫухалнӑ пулсан:** тӳрех шырама пуҫлӑр; Alzheimer's Association ҫынсене чылайӑшне 2,4 км (1,5 милӗ) хушшинче тупнине палӑртать. 15 минут хушшинче тупман пулсан, ҫынпа деменци пуррине каласа, 112 номерӗпа шӑнкӑравлӑр. Тахӑшӗ те хӑрушлӑхра пулсан, 112 номерӗпе тӳрех шӑнкӑравлӑр.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Хӑҫан врачне шӑнкӑравламалла?
 

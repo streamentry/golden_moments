@@ -131,7 +131,7 @@ Eñeʼẽ pohanohára ndive pyaʼe rehecháramo:
 
 Alzheimer's Association heʼi iporãha ojehechauka porãve pohanohárape oimeraẽ tapicha oguerekóva koʼã mbaʼe reko rehegua, koʼỹte oiko sapyʼáramo. Family Caregiver Alliance avei heʼi oñeporandu hag̃ua raẽ pohanohárape, pe reko ikatu oguereko peteĩ mbaʼe tasy rehegua. Ani reñepyrũ, ani remboyke térã ani remoambue mbaʼeve pohã eñeʼẽʼỹre pohanohára térã pohã ñemohendaha ndive.
 
-Oĩrõ peteĩ tapicha oñemohendáva vai térã oĩrõ tekotevẽ ñepytyvõ pyaʼe rehegua techaukaha, ehenói 911. NIA heʼi ikatuha eremi pe oñembohováiva rehe pe tapicha oguerekoha demencia.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Iporãpa ndajajapóiramo mbaʼeve?
 

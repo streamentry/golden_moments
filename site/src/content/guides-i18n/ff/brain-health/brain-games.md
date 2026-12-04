@@ -79,12 +79,24 @@ So a gollortike e golle, a ɓurata heen heewde. Wiɗtooɓe ina noddira ɗum batt
 
 Ƴeewte Cochrane, renndinooje wiɗtooji ɓurɗi moƴƴude, ƴeewii elto e ordinateer juutngo yontere 12 walla ɓurnde:
 
-- **Yimɓe celluɓe duuɓi 65 e dow:** wiɗtooji 8 e yimɓe 1 183. Hollirde nde laatinoo famɗunde walla famɗunde no feewi. Ena gasa ina woodi nafo pamaro caggal elto, kono alaa hollirde laaɓnde wonde ina duumoo ([Ƴeewndo Cochrane, mawɓe celluɓe](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Yimɓe jogiiɓe ustagol teskagol pamaro:** wiɗtooji 8 e yimɓe 660. Hay wiɗto gooto haalanaani so yimɓe ɓe njaltiri e yeebre hakkille, tee hollirde nde laatinoo lo'unde no feewi ngam jokkude e pellital ([Ƴeewndo Cochrane, ustagol teskagol pamaro](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## Hol ko wiɗto ACTIVE yiyti?
 
-ACTIVE ko wiɗto mawngo Ameriknaajo fuɗɗiiɗo e hitaande 1998 e yimɓe 2 802 duuɓi 65 e dow ɓe nguurdi e hoore mum en tawa alaa caɗeele mawɗe e teskagol walla miijagol. Yimɓe ɓe mbaɗaa e muuyre e fedde wootere e pelle elto tati (yaawngo jaɓgol kabaruuji, teskagol, walla miijagol) walla e fedde nde jokkondiraaka. Elto ngoo laatinoo jonte haa 10 e nder yontere 5 haa 6. Yoga e yimɓe ɓe timminnoo jonte keewɗe kadi mbaɗaa e muuyre ngam heɓde **jonte wallitde** ko ɓooyii hitaande wootere e tati caggal mum.
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 Elto yaawngo keeringo ngoo wonnoo ko yiytude e jaɓde kabaruuji yi'ete e nder sahaa seeɗa seeɗa, e tolno mo waylotoo no mo teskata ɓeydirta.
 
@@ -121,7 +133,10 @@ Ena mbaawi ɓeydaade e ñalawma moƴƴo, tee ɗum ina himmi no feewi. Feere nde 
 - **ƴellitaare teskinnde e jokkondiral e wondude e woɗɓe** (hollirde toownde, iwrunde e wiɗtooji seeɗa);
 - **nafooji pamarɗi** wonande ngonka nguurndam, mettinde e jikku.
 
-Nafooji ɗii ɓetaa ko heewi ko caggal eɓɓooje ko ina tolnoo e yontere 10, tee wiɗtooji seeɗa tan ƴeewii so ɗi nduumii. Ƴellitgol hakkille ko eɓɓoore fedde teeltaaɗo, ɗum waɗi njaltudi ndii waawataa huutoreede e hoore mum e neɗɗo fijotooɗo e tablett o gooto.
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 Komisiyoŋ Lancet 2024 ina wi'a kadi wonde eɓɓooji golle ina himmi wonande yimɓe nguurndiiɓe e yeebre hakkille, ngam hisnude weltaare e faandaare ([Komisiyoŋ Lancet](https://doi.org/10.1016/S0140-6736(24)01296-0)).
 

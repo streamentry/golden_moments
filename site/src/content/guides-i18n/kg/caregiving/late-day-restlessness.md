@@ -127,7 +127,7 @@ Vanda pima, pesa kikesa, mpi soba malembe na kisalu ya nkaka. NIA ke lomba kutub
 
 Alzheimer's Association ke lomba kutuba mambu bonso «Nge kele na kizunu awa» mpi «Mono ke wa mawa nde nge kele ti makasi», mpi ke lomba kuyika mwinda, kusala malembe mpi kufiotuna mambu yina ke pesaka kiyungisi. Kukanga muntu na kisika mosi ve, kumfinama mingi ve, kumsimba na makasi ve, mpi kuswana ti yandi ve.
 
-Kana muntu me kuma ti makasi mingi, NIA ke lomba kuvanda mwa ntama na kizunu tii mutindu yina kumanaka. Kana mpasi ya nswalu me bwila, binga 112 mpi tubila nde muntu yina kele ti mavimpi ya mabanza.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Balutiti na beto ya [kutuba ti muntu na mutindu ya mbote](/caregiving/communication-tips/) mpi [inki kusala ntangu yandi ke tuba nde ve](/caregiving/when-they-say-no/) kele ti mabanza ya nkaka ya kutuba na pima.
 

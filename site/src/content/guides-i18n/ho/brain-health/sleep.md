@@ -7,14 +7,12 @@ order: 7
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Lagani momo stadi haida ia gwauraia, taunimanima edia lagani namonamo lalonai mahuta kwadogi
-  (hour 6 eiava ma kwadogi) be dementia risk ia bada. Lab stadi haida ia gwauraia, mahuta be
-  kwalimu ia hagoevaia diba momokani idia noho. Inai stadi be ia matamata, bona 2024 Lancet
-  Commission ese mahuta ia abia lasi modifiable risk factor ai. Mahuta dalana namodia be dina
-  ta ta ai oi namo. Dementia lalonai mahuta hekwakwanai be ia vara momo, bona dokta dekenai oi
-  gwauraia be namo.
+  Some long-term studies link short sleep in midlife with a higher risk of dementia, and lab
+  research suggests sleep may help the brain clear waste. This evidence is still early, and the
+  2024 Lancet Commission did not list sleep as a modifiable risk factor. Regular sleep habits help
+  how you feel day to day. Sleep problems in dementia are common and worth raising with a doctor.
 keyPoints:
-  - "UK stadi ta ese taunimanima 8,000 bamona ia dibaia lagani 25 lalonai, bona ia gwauraia lagani namonamo ai hour 6 eiava ma kwadogi mahuta be dementia risk ia bada."
+  - "A UK study following about 8,000 people for 25 years linked sleeping six hours or less in midlife with a higher dementia risk."
   - "Mahuta idauidau be dementia ena matamata toana diba, unai dainai dahaka ese dahaka ia havaraia be ia auka."
   - "Mahuta ese kwalimu amo beta-amyloid ia hagoevaia stadi be momokani, to ia matamata, momo be mouse lalonai."
   - "Sleep apnea be ia vara momo, ia namo diba, bona stadi haida ai dementia ida ia hebou; gururu badana bona dina ai mahuta be dokta ese ia itaia be namo."
@@ -64,8 +62,8 @@ Mahuta bona kwalimu kerere edia hebou be ia maoro, to edia hebou dalana be stadi
 
 Stadi momo lagani ai ia gwauraia, mahuta kwadogi be dementia risk ia bada, to stadi be ia heto lasi.
 
-- **UK lagani 25 stadi.** Stadi taudia ese taunimanima 8,000 bamona idia dibaia [Whitehall II stadi](https://www.nature.com/articles/s41467-021-22354-2) lalonai. Taunimanima edia lagani 50 eiava 60 ai hour 6 eiava ma kwadogi idia mahuta, idia be dementia risk ia bada, hour 7 idia mahuta taudia ida oi hahegeregerea. Taunimanima edia lagani 50, 60 bona 70 ai hour 6 eiava ma kwadogi idia mahuta, idia be 30% bamona risk ia bada, nega momo hour 7 idia mahuta taudia ida oi hahegeregerea. Inai be observational stadi, unai dainai ia hebou ia hahedinaraia, to badina ia hahedinaraia lasi.
-- **Lancet Commission ena lalo.** [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) ese mahuta ia abia lasi ena 14 modifiable risk factors lalonai. Ia gwauraia stadi be ia hegeregere lasi. Badina ta be «reverse causation»: dementia ena kwalimu idauidau be diagnosis ia vara lasi neganai lagani haida ia matamaia, bona mahuta ia hadikaia diba. Stadi badana ta ai, mahuta daudau bona dementia edia hebou be ia ore, murinai dibaia lagani 5 matamatadia idia kokia.
+- **A 25-year UK study.** Researchers followed about 8,000 adults in the [Whitehall II study](https://www.nature.com/articles/s41467-021-22354-2). People who slept six hours or less at age 50 or 60 had a higher risk of dementia later than those who slept seven hours. People who slept six hours or less at 50, 60 and 70 had about a 30% higher risk than those who regularly slept seven hours. This was an observational study, so it shows a link, not a cause.
+- **The Lancet Commission's view.** The [2024 Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0) did not add sleep to its list of 14 modifiable risk factors. It judged the evidence not consistent enough. One reason is "reverse causation": brain changes from dementia begin years before diagnosis and can disturb sleep. In one large study, a link between long sleep and dementia disappeared once the first five years of follow-up were set aside.
 
 Unai dainai, hanuaboi ta ai mahuta namo lasi be dagedage badina lasi. Nega momo mahuta namo oi tahua be namo, badina be dina harihari ai oi lalo namo, oi mata karaia, bona oi namo.
 

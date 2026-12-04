@@ -45,7 +45,7 @@ related: [activities/early-stage, activities/music, activities/reminiscence, act
 health: false
 ---
 
-Ol infomeson blong dementia i tingting se man i stap long 70 o 80 yia. Long wan man we oli faenem hem long 40 o 50 yia, laef i defren. Hem i save gat wok, det, pikinini we oli stap long haos, o wan papa o mama we hem i mas lukaotem. Ol aktiviti oli mas soem se man ia i stap bigfala yet. Gaed ya i talemaot wanem nao i jenis, wanem nao yu save traem, mo ware ol partner mo ol pikinini we oli bigfala finis oli save painim sapot.
+Most dementia information assumes the person is in their seventies or eighties. For someone diagnosed in their forties or fifties, the day-to-day picture is different. They may still have a job, a mortgage, teenagers at home or a parent to look after. Activities should acknowledge that adult life. This guide covers what changes, what to try, and where partners and adult children can find support.
 
 ## Wanem nao early-onset dementia?
 
@@ -55,7 +55,7 @@ From se i no seraen tumas, ol man oli save wetem longfala taem blong kasem wan d
 
 ## Lukaotem man ia i stap wan adalt long aktiviti
 
-Ol adalt we oli gat early-onset dementia oli no laekem fasin blong trit olgeta olsem ol pikinini. [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) i advaesem blong jenisem ol aktiviti long samting we man ia i save mekem mo i laekem. Long man we i stap long 50 yia, ol samting ia i save minim:
+Adults with early-onset dementia usually do not want to be treated like children. The [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease) advises adapting activities to what a person can still do and enjoy. For someone in their fifties, that might mean:
 
 - **Kipim wan hobi we hem i save,** olsem woodwak, sport, kadgem, wan klab blong buk, o wan kwaea, wetem sam help o wan sot sesen.
 - **Wokabaot o raedem baesikol wetem wan fren,** long rod we hem i save gud.
@@ -68,7 +68,7 @@ Letem man ia i jusum. Askem "Wanem nao yu wantem mekem long afternun?" i gud moa
 
 ## Yusum miusik mo ol memori blong ol yia blong hem
 
-Miusik mo ol piksa blong yia blong hem long 20, 30 mo 40 yia save bringim ol gud filing mo tok we i isi. [Ol aktiviti blong miusik](/activities/music/) gaed i eksplenem hao blong mekem wan playlist, mo [ol aktiviti blong rimemba](/activities/reminiscence/) i soem hao blong sherem ol piksa mo stori wetem wan kwestin. Sipos yu wantem wan gem blong adalt moa, traem [conversation cards](/games/conversation-cards/), we i gat ol opin kwestin long wok, trip, ol fren mo famli.
+Music and photos from a person's twenties, thirties and forties can bring up warm feelings and easy talk. Our [music activities](/activities/music/) guide explains how to build a playlist, and [reminiscence activities](/activities/reminiscence/) show how to share photos and stories without quizzing. For a more adult game, try [conversation cards](/games/conversation-cards/), with open prompts about work, travel, friends and family.
 
 Ol photo pairs we oli mekem long ol piksa blong famli tu save gud, from ol piksa oli blong ol man mo ol ples we i impoten long man ia. [Photo pairs](/games/photo-pairs/) i kipim ol piksa long browser long divaes ya nomo.
 

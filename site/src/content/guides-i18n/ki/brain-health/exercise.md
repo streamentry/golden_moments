@@ -123,6 +123,6 @@ CDC ĩtaanaga atĩ mũndũ mũkũrũ angĩgũa na agongʼonde mũtwe, aagĩrĩir
 
 ## Arĩria ndagĩtarĩ
 
-Arĩria ndagĩtarĩ mbere ya kwambĩrĩria mũtugo mwerũ wa kwĩnyihia mwĩrĩ, makĩria kũrĩ mũndũ ũrĩ na mathĩna ma ngoro kana mahũri, kũrũra kwa magũrũ, thĩna wa kwĩrũgamĩrĩra wega, kana ndwari ya kĩeha gĩa kwĩririkana. Ndagĩtarĩ kana mũtabibu wa mazoezi ma mwĩrĩ no ataarie mazoezi mega na arorage kana dawa nĩ ihũtĩtie kwĩrũgamĩrĩra wega. Ĩra ndagĩtarĩ ũhoro wa kũgũa o guothe, o na gutarĩ na kĩgũnda. Kĩndũ o gĩothe kĩngĩrũra kana kĩoneka gĩtarĩ wega hĩndĩ ya kwĩnyihia mwĩrĩ, tiga. Nĩ ũndũ wa kũrũra kwa ngoro kwa narua, thĩna wa kũhuhĩria, kana kũrigiica kwa narua, hũra thimũ 999 kana 112.
+Check with a doctor before starting a new exercise routine, especially for someone who has heart or lung problems, joint pain, balance problems, or dementia. A doctor or physical therapist can suggest safe activities and check whether medicines affect balance. Tell the doctor about any fall, even one without injury. If something hurts or feels wrong during exercise, stop. For sudden chest pain, trouble breathing, or sudden confusion, call 911.
 
 Karatathi gaka nĩ ka ũhoro wa kũmenyithania, ti ũtaaro wa ndagĩtarĩ. Rora [kĩmenyithia giitũ kĩa ũrigani wa ndagĩtarĩ](/medical-disclaimer/). Nĩ ũndũ wa kũmenya makĩria, thoma [ũrĩa ũthuthuria uugaga igũrũ rĩa maũndũ marĩa mongeragia ũgwati wa ndwari ya kĩeha gĩa kwĩririkana](/brain-health/risk-factors/) na [kana ndwari ya kĩeha gĩa kwĩririkana no ĩgirĩrĩrio](/brain-health/can-dementia-be-prevented/).

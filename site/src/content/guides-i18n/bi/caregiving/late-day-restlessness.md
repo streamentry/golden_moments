@@ -126,7 +126,7 @@ Stap kam, givim tingting blong gudfala, mo jenisim gentel. NIA i sajestem toktok
 
 Alzheimer's Association i sajestem ol toktok olsem "Yu seif long hia" mo "Mi sore we yu i kros", mo i advaesem blong putum moa lait, slowem ol samting mo limitem ol samting we i mekem man i fíling tumas. No kornerem, no pusum, no holem man strong, o ragumenem hem.
 
-Sipos man i kam strong nogud, NIA i advaesem blong stap long wan seif distans kasem hevi i stopem. Long wan emergensi, kolem namba blong emergensi long ples blong yu mo talem se man ya i gat dementia.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Ol gaed blong [kominiketem](/caregiving/communication-tips/) mo [wanem blong mekem taem oli talem no](/caregiving/when-they-say-no/) i gat moa samting long ol toktok we i kiaremap.
 

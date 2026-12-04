@@ -4,8 +4,8 @@ seoTitle: "Ñemitỹ ha tembiapo okahápe dementiagua ndive"
 description: "Ñe'ẽporã ñemitỹ ha tembiapo okahápe rehegua ava oñeñangarekóva dementiagua ndive, yvyjera yvate, ñana ñembyaty ha tekorosãrã aku, kuarahy ha jeikove'ỹ rehegua."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Ñemitỹ ha ára jeporu oka gotyo ikatu oiko tembiapo py'aguapy ha ojekuaáva peteĩ
   tapicha oñeñangarekóva dementiagua-pe g̃uarã. Eñeha'ã emongaru ka'avo y reheve,
@@ -25,7 +25,7 @@ faq:
   - q: "Mba'éichapa añangarekóta peteĩ tapicha oñeñangarekóva dementiagua rehe aku aja?"
     a: "Emohenda ára okahápe g̃uarã korãitépe térã ka'arupytũme, ára ro'ysãvévape, embojave mbyky, ha eme'ẽ y jepi. Eiporavo kuarahy'ã, akã'ã ipypukúva, ao vevúi ha ijokuaáva ha kuarahy'ã pohã. Kakuaa yvypóra itujavéva oguereko riesgo tuichaveva hasy aku rehegua, ha iñakãñandu vai, akãnundu térã py'ajere ikatu ohechauka mba'e vai, upévare eike ógape ha eñemo'ỹ pya'e ehecha vove."
   - q: "Mba'éichapa ikatu roho okápe ha'e oguata okañýrõ jepi?"
-    a: "Eime pe tapicha ndive opa ára pukukue, eipuru peteĩ korapy térã ka'aguy ijokapypyre ha okẽ ijokapyrépe, ha ehecháke oguereko peteĩ pulsera jehechakuaáre térã ogueraha jehechakuaa. Ereko peteĩ ta'anga pyahu hi'aguĩva. Pe tapicha okañýrõ, Alzheimer's Association omombe'u ehenói hag̃ua 911 ndojejuhúiramo 15 aravo'i rire."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Mba'e jajapóta ndajaipóriramo ka'aguy?"
     a: "Mbohapy ñana'ỹ peteĩ korapýpe, peteĩ ovetã ñana'ỹ, térã ka'avo peteĩ bandejápe tembi'u renda mesápe iporãma. Ikatu avei rejeho peteĩ yvotyty, peteĩ ka'aguy opavave g̃uarã térã peteĩ ka'aguy tavayguakuérape g̃uarã. Oguapy okahápe ha ehendu guyra pu ikatu avei ha'e tembiapo okahápe g̃uarã."
 sources:
@@ -44,6 +44,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -113,13 +116,13 @@ Emohenda ára okahápe g̃uarã ára rehehápe. NIA omyesakã kakuaa yvypóra it
 - **Eipuru kuarahy'ã pohã.** NIA omombe'u eipuru hag̃ua ipypukúva kuarahy opaichagua rehe, SPF 15 térã hetave, ha ejapo jey ára pukukue.
 - **Eiporavo kuarahy'ã.** Emoĩ mesa ñembyaty hag̃ua yvyra térã paraguasúpe.
 - **Embojave mbyky.** Peteĩ jehasami mbyky okahápe ikatu iporãma, ára hakúvape.
-- **Emaña kyhyjerã rehe.** NIA omombe'u akãrasy, iñakãñandu vai, akãnundu térã py'ajere ikatuha ha'e kyhyjerã hasy aku rehegua. Peteĩ tapicha oñeñangarekóva dementiagua rehe ikatu noñe'ẽi ndéve oñandu vaiha, upévare emaña hova ha heko rehe. Eike ógape, eñemo'ỹ y reheve ha ao ro'ysã reheve, ha eheka pytyvõ pohanohára ndopytu porã pya'e vove. Golpe de calor, kyhyjerã reheve ha'éva ka'aru, iñakãñandu vai térã pire itĩ ha pytã, ha'e peteĩ mba'e vai pya'e oñeñangarekova'erã: ehenói 911.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Ára ro'y avei tuichamba'e. Araro'ýpe, embojave mbyky okahápe ha ehecháke ipo ha ipy opytu ha itĩ.
 
 ## Mba'éichapa añangarekóta jeikove'ỹ rehe roho jave okápe?
 
-Eime pe tapicha ndive opa ára osẽramo okápe. Alzheimer's Association omombe'u [poteĩ 10 tapichágui 6 oñeñangarekóva dementiagua rehe](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) oguata okañy taha'e peteĩ jeýpe, ha heta ojapo hetajey. Ikatu oiko opa etapa aja.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA [ñe'ẽporã jeikove'ỹ ha okañy rehegua](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) omoinge:
 
@@ -131,7 +134,7 @@ NIA [ñe'ẽporã jeikove'ỹ ha okañy rehegua](https://www.nia.nih.gov/health/
 
 Alzheimer's Association omombe'u avei ejapo hag̃ua tenda ógape ha okahápe ikatúva ojeikundaha tekorosãme, ha emohenda tembiapo ára pehẽngue pe tapicha oñandu'ỹve hag̃ua. Peteĩ jeguata peteĩ ka'aguy tekorosãme ha ijokapypyrépe ikatu iporã ka'arupytũ jave oñandu'ỹve hag̃ua. Ehecha ore kuatiarogue [ka'arupytũ jave oñandu'ỹve rehegua](/caregiving/late-day-restlessness/).
 
-Pe tapicha okañýramo, Alzheimer's Association omombe'u eheka hag̃ua hi'aguĩ pya'e ha ehenói hag̃ua 911 ndojejuhúiramo 15 aravo'i rire. Emombe'u policía-pe pe tapicha oñeñangarekóva dementiagua rehe.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Mba'éichapa amohenda ñemitỹ oñemoambue jave mba'e?
 

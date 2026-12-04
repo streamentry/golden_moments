@@ -23,7 +23,7 @@ faq:
   - q: "我應該試著說服他嗎？"
     a: "不要。逼長輩去做失智症讓他覺得困難的事，是已知會引發躁動的原因。接受他說的不，換個話題，晚一點或用不同的方式再提議。"
   - q: "行為改變什麼時候是緊急情況？"
-    a: "如果有人處於危險之中，或出現醫療緊急狀況的徵兆，請撥打 119（美國為 911）。如果是突然的意識混亂，或行為在幾小時、幾天內快速改變，特別是伴隨發燒、感染或新藥，請立刻聯絡他的醫師。"
+    a: "Call 911 if someone is in danger or has signs of a medical emergency. For sudden confusion or behavior that changes quickly over hours or days, especially with fever, infection or a new medicine, contact their doctor right away."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -125,7 +125,7 @@ health: false
 
 美國阿茲海默症協會建議，任何有行為症狀的人都要做徹底的健康檢查，特別是症狀突然出現的時候。美國家庭照顧者聯盟也建議先請教醫師，因為行為問題可能有醫療上的原因。沒有和醫師或藥師談過，請不要自行開始、停止或更改任何藥物。
 
-如果有人處於危險之中，或出現醫療緊急狀況的徵兆，請撥打 119（美國為 911）。NIA 建議告訴接線人員，這個人有失智症。
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## 如果我們什麼都不做，也可以嗎？
 

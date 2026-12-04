@@ -126,7 +126,7 @@ Eime pyʼaguapýpe, emokyreʼỹ, ha embohape kirirĩhápe ambue mbaʼépe. NIA 
 
 Alzheimerʼs Association omomorã ñeʼẽ “Nde reime tekorosãme ápe” ha “Che ñañandu nde reñekoʼõi hag̃ua”, ha heʼi embohetave hag̃ua tesape, embeguejy ha saʼive mbaʼe omokyreʼỹva. Ani remokañy, ani rehẽngue hiʼaguĩ térã ani reñorairõ hendive.
 
-Pe ava oñekoʼõiramo, NIA heʼi eime mombyry tekorosãme pe teko opá peve. Oĩramo peteĩ mbaʼe pyaʼe, ehenói pe número de emergencia oĩva ne tendápe ha emombeʼu pe ava oikovéva demencia ndive.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Ore guataha [ñemongeta rehegua](/caregiving/communication-tips/) ha [mbaʼépa ajapo vaʼerã heʼíramo nahániri](/caregiving/when-they-say-no/) omeʼẽ hetave ñeʼẽporã ñemoag̃ui hag̃ua.
 

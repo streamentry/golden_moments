@@ -86,13 +86,13 @@ health: false
 
 Alzheimer's Association ꈁꌠ，ꌤꊿꄉꈌꋋꈨꆏꁧꋍꌠ，ꑭꆏꋋꈨꆏꀋꉆ。ꇁꀨꌠꀋꄸꌋꄉ，ꀋꎭꀋꉆꌋꆀꀋꄸꄮꈉ，ꁱꐥꂷꉢꈲꋋꈨꆏꀋꑋꀋꉆ。Alzheimer's Foundation of America ꈁꌠ，ꁱꐥꂷꋋꈨꆏꌺꇬꄹꁨꌠꄻꌠꀋꉬꅉꌋꆀꇬꄹꅉꌋꆀꇬꉢꈲꀋꑋꀋꉆ。ꆹꌠꌋꆀꅉꌋꆀꈌ：ꌋꆀꃅꄻꎷ，ꌌꌬꀋꉆꄹꊐꉆ，ꀋꎭꀋꉆꌋꆀꆹꌠꅉꌋꆀ。
 
-1. **ꈴꃀ，ꎭꌠ，ꄹꌋꆀꅇ。** ꊂꇁ，ꅝꌺ，ꌤꅪꌋꆀ，ꈎꇁꄻꌠ，ꌋꄉꅉꅉꌋꆀ。
-2. **ꀕꏦꊿꄹꀕꏦꇬꌧꅪꌺꇬ。** ꇐꌺꇬ，ꌧꅪꌺꇬ，ꄹꊄꈴꌤꇬꌺꇬ。ꆹꌠꀋꉬꀊ，ꁱꐥꂷꇬꅇꀋꉆ。
-3. **ꐛꌠꌧꅪꊐꉆ。** ꆹꌠꊐꉆꌋꆀꌌꌬ，ꄹꌋꆀꑍꌠꈲ："ꌤꇁꌋꆀꀋꎭ。ꆹꌠꌋꆀꌌꌬꀋ？" ꁱꐥꂷꀨꌠꀨꇬꅇ。
-4. **ꆹꌠꌺꇬꄹꁨꌠꄻꌠꀋꎭꌠꌺꇬ。** [Picture pairs](/games/picture-pairs/) ꆹꌠ 4 ꇬ 6 ꌋꆀꄹꆹꌠꃅꊿꌠ，ꄹ [Find the same](/games/find-the-same/) ꅉꌋꆀ 2 ꄹ 3 ꌋꆀ。
-5. **ꀋꄸꀊꌠꇁꀨꌋꆀꄷꎷ。** "ꀋꑍꀋꎭ..." ꀋꄸꁧꋍꀊꌠꇁꀨꀋꎭꀋꉆ。 [Finish the saying](/games/finish-the-saying/) ꌺꇬ，ꆹꌠꀋꉬꇐꌺꇬꄹꌋꆀꊐꉆꀋꉆ。
-6. **ꌧꅪꇬꆹꄻꌠꄹꊐꉆ。** ꌤꇬꌠꌧꅪꄹꀋꑍꎭꌠꌧꅪ，ꀋꑍꀋꎭꌠꆹꄻꌠꌋꆀ。
-7. **ꁱꐥꂷꌠꐛꌠꇬꌺꇬꄹꁨꌠꄻꌠꅉꌋꆀ。** [Photo pairs](/games/photo-pairs/) ꆹꌠꁱꐥꂷꀋꑋꌠꐛꌠꇬꅉꌋꆀ，ꄹꐛꌠꌋꆀꆹꌠꌠꌋꆀꇬꀋꉆ。
+1. **Fold, sort and match.** Towels, socks, silverware, buttons by color. Real jobs, done side by side.
+2. **Sing and move to music.** Clap, sway or dance in the kitchen. Start singing yourself and let them join in.
+3. **Look through photo albums.** Describe what you see and invite stories: "What a car. Tell me about it." Go along with whatever names they use.
+4. **Play simple picture games.** [Picture pairs](/games/picture-pairs/) with four to six tiles and pictures left showing, or [Find the same](/games/find-the-same/) with two or three choices.
+5. **Finish familiar sayings.** "An apple a day keeps the..." Sayings learned long ago often come easily. Try [Finish the saying](/games/finish-the-saying/), where you can show any ending with one tap.
+6. **Water and tend plants.** Indoor pots or a raised bed, with a small watering can.
+7. **Make a matching game from family photos.** [Photo pairs](/games/photo-pairs/) uses pictures you choose on your device, and they never leave it.
 
 ꌋꆀꋋꈨꆏ：[ꌤꊿꄉꌠꌺꇬꄹꁨꌠꄻꌠ](/activities/middle-stage/)。
 

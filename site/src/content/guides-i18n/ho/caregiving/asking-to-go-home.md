@@ -4,8 +4,8 @@ seoTitle: "Dementia tauna ia ura ruma lao: Dahaka oi gwauraia"
 description: "Dahaka dainai dementia tauna ia ura ruma dekenai lao, ena be ia ruma ai. Dahaka oi gwauraia, heduru gaukara, bona ia lao tohoa neganai namonamo dalana."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Dementia tauna ia ura ruma dekenai lao hanaihanai neganai, "ruma" anina be
   namonamo bona noinoi namona lalona, to ruma ta lasi. Oi ia hadikaia lasi, ia
@@ -28,7 +28,7 @@ faq:
   - q: "Ia namo be \"Ita gabeai ruma dekenai ita lao\" ita gwauraia?"
     a: "Ruma bese taudia bona dementia hebou taudia edia lalo be idau. Bada herea idia hamatamaia be momokani heduru bona hakaua dalana ai, bona momokani lasi hereva maragimaragi be tauna ia auka bada ia abia diba lasi neganai sibona idia gaukaralaia. Oi dahaka oi abia hidi, oi hebogahisi bona dala tamona ai oi karaia, bona ena lalona oi kirikirilaia lasi."
   - q: "Ia ura ruma lalonai ia lao neganai, dahaka lau karaia?"
-    a: "Oi noia noho, ia oi koua lasi; ia danu oi raka neganai, raka kwadogi ta ia hanamoa. Gunalaia ai namonamo dalana oi hegaegae, hegeregere ID gimai, dua regerege, bona laulau matamata ta. Ia boio neganai, harihari oi tahua, bona miniti 15 lalonai oi davaria lasi neganai 111 oi boiria, oi gwauraia tauna ia mai dementia."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Edana negai lau dokta lau boiria?"
     a: "Nanadai eiava laloa kerere ia hamatamaia harihari eiava ia dika bada hora eiava dina haida lalonai neganai, dokta oi boiria haraga. Siahu gorerena, muramura matamata, eiava urinary tract infection toana ia vara neganai, harihari oi karaia. Laloa kerere harihari be delirium dainai, mauri heduru harihari ia ura. Taunimanima ta ia auka ai neganai, 111 oi boiria."
 sources:
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -135,7 +138,7 @@ Adorahi lalonai auka eiava raka raka ia bada neganai, idia gwauraia sundowning. 
 
 ## Ia lao tohoa neganai namonamo dalana
 
-Ruma dekenai lao ura ia havaraia ia lao boio (wandering). [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) ia laloa dementia taudia 10 lalonai 6 be nega ta ai idia lao boio.
+Asking to go home can lead to wandering. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) estimates that six in ten people living with dementia will wander at least once.
 
 **Ginigunai oi hegaegae:**
 
@@ -144,7 +147,7 @@ Ruma dekenai lao ura ia havaraia ia lao boio (wandering). [Alzheimer's Associati
 - Laulau matamata ta, bona ia lao diba gabudia edia lista, hegeregere ena gunalaia ruma eiava gaukara gabuna.
 - Kahana taudia oi abidadama henidia oi hamaorodia, bona emu namba oi henidia.
 
-**Ia boio neganai:** harihari oi tahua; Alzheimer's Association ia gwauraia taudia momo be maila 1.5 lalonai idia davaridia. Miniti 15 lalonai oi davaria lasi neganai, 111 oi boiria bona oi gwauraia tauna ia mai dementia. Taunimanima ta ia auka ai neganai, harihari 111 oi boiria.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Edana negai lau dokta lau boiria?
 

@@ -28,8 +28,8 @@ faq:
     a: "Sɛgɛnsɛgɛ, fa-ka-bɔ, ani fɛn caman min tɛ mɔgɔ ye ɲɛ, o bɛɛ bɛ dimansi kɛ dɔ ye ka ca. Lancet Commission ka sɛbɛnkɛlaw b'a fɔ ko kɔnɔnin dunniya kɔnɔ ka kɛlɛ dɔgɔyali tɛ ko mɔgɔ kelen bɛ dimansi ban. Dimansi sɔrɔli tɛ ko mɔgɔ tɔɔrɔ ye."
   - q: "Ni sanu 65 tɔ, a bɛ kɛ ka ɲɛ ka kɛlɛ dɔgɔya wa?"
     a: "Lancet Commission b'a fɔ ko kɛlɛ dɔgɔyali tɛ ka kɔrɔ ni tɔgɔ bɛ se ka kɛ ka ɲɛ, nka sɛbɛnw ka ca b'a sɔrɔ ni sɛgɛ-ɲɛ ye. Sɛgɛn-ɲɛ ni sɛgɛ-tulu dɛmɛni, dɔnkili ka tɛ kɛ, ani mɔgɔw ni ɲɛnamaya kɔnɔ ni ɲɛdɔnnikɛli ye, o ye ɲɛnamaya kɔfɛ fɛn min sɛbɛnnen bɛ. Kuma ni dɔkita ye ka kɔrɔ ka ɲɛ."
-  - q: "Hakili ladonni wa dɛgɛ-cɛ wa fɛn wɛrɛ bɛ dimansi kɔsɔn?"
-    a: "Ko tɛ kɛ: fɛn si, dɛgɛ si, fɛnɲuman si walima fɛn wɛrɛ si tɛ dimansi kɔsɔn ka ɲɛfɔ ye. Mɔgɔ 3 ka kɛlɛ MIND dɛgɛ ye dɔrɔn kɛra, ka hakili ɲɛfɔ tɛ ɲɛ ni dɛgɛ wɛrɛ ye. Hakili ladonni apps ni fɛn wɛrɛw tɛ ɲɛsin ko u ka sɔrɔ kɛlɛ bɔnnen ye."
+  - q: "Do brain games or special diets prevent dementia?"
+    a: "No game, food, supplement or diet has been proven to prevent dementia. A three-year trial of the MIND diet found no significant difference in thinking compared with a control diet, and commercial brain-training apps have not been shown to have the effects seen in research trials."
 sources:
   - title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
     publisher: "The Lancet"
@@ -77,7 +77,13 @@ Fɛn min sɛbɛnw bɛ *jira*, o ye ko kɛlɛ dɔw ni ɲɛnamaya ɲuman dɔw bɛ 
 
 ## 2024 Lancet Commission ye min sɔrɔ?
 
-Lancet Commission ka dimansi kɛlɛ, kɛlɛ ni dɛmɛ ka kɔnɔ ye mɔgɔw ka kɔnɔ min ye sɛbɛnkɛlaw 27 ye, u bɛ ɲɛfɔ dimansi ka sɛbɛnw sɔrɔ wagati dɔw kɔfɛ. U ka 2024 sɛbɛn ye **fɛn 14** ɲɛsin min bɛ se ka yɛlɛ, ani u ye ɲɛsin ko u bɛɛ ye **dimansi kɛlɛ 45% (ni ɲɛ 45) tɛmɛnen bɛ dunniya kɔnɔ** ka bɔ. Sɛbɛnkɛlaw ka kuma la, nin kɛlɛ bɛ se ka kɔsɔn walima ka kɔrɔ-ka-taa ni gɛlɛya ninnu bɛɛ yɛlɛra ([2024 Lancet Commission sɛbɛn](https://doi.org/10.1016/S0140-6736(24)01296-0)).
+The Lancet Commission on dementia prevention, intervention and care is a group
+of 27 dementia researchers who review the evidence every few years. Their 2024
+report named **14 risk factors** that can potentially be changed, and estimated
+that together they account for **nearly half (about 45%) of dementia cases
+worldwide**. In the authors' words, these cases could *theoretically* be
+prevented or delayed if the risks were removed
+([2024 Lancet Commission report](https://doi.org/10.1016/S0140-6736(24)01296-0)).
 
 Fɛn 14 ninnu, ka tɛmɛ ka ɲɛnamaya wagati min kɔnɔ sɛbɛnw ka dɔnniya ka gɛlɛn ye:
 
@@ -85,7 +91,10 @@ Fɛn 14 ninnu, ka tɛmɛ ka ɲɛnamaya wagati min kɔnɔ sɛbɛnw ka dɔnniya ka
 - **Ɲɛnamaya kɔnɔ (sanu 40 ni 65 ɲɛ):** kuma ye mɛn tɛ, LDL ("ɲɛ tɛ") nɛnɛ mɛn bɛ kɛ, dusu ɲɛnamaya, ɲɛ-jigi-ɲɛnabɔ, dɔ ɲɛ kɔrɔ, fa-ka-bɔ, tabaki min bɛ juɲɔgɔn, sukari ka gɛlɛya, tabaki-minɛ, nɛnɛ jɛgɛn, ani dɔlɔ min caman bɛ min.
 - **Ɲɛnamaya kɔfɛ:** mɔgɔw ka ɲɛnamaya kɔnɔ tɛ ɲɛfɔlen, dunniya kɔnɔ ka nɛnɛ-dɔw, ani ɲɛ ka ɲɛfɛ min tɛ dɔkita ka kɛlɛ.
 
-Sɛbɛn 2024 kɔnɔ fɛn kɛsɛ ye LDL ɲɛ-tɔgɔ ani ɲɛ ka ɲɛfɛ min tɛ dɔkita ka kɛlɛ. Fɛn min bɛ dimansi kɛlɛ caman sɔrɔ, o ye ɲɛ-jigi-ɲɛnabɔ ani LDL nɛnɛ mɛn ye (kɛlɛ 7% kɔrɔ, u bɛɛ ye 7% ye), ka tɔ kalan dɔgɔ ani mɔgɔw ka kɔnɔ tɛ kɛ (kɛlɛ 5% kɔrɔ, u bɛɛ ye 5% ye).
+The two newest additions in 2024 were high LDL cholesterol and untreated vision
+loss. The factors linked with the largest share of cases were hearing loss and
+high LDL cholesterol (about 7% each), followed by less education and social
+isolation (about 5% each).
 
 An ka [kɛlɛ ka kumakan](/brain-health/risk-factors/) bɛ fɛn 14 bɛɛ ɲɛsin kɛlɛ dɔ kɔnɔ, ni fɛn min sɛbɛnnen bɛ ni o fɛn ka ɲɛfɔ min bɛ se ka kɛ.
 
@@ -126,7 +135,11 @@ SPRINT MIND ye mɔgɔ 9 361 Amerikɛ ka mɔgɔw sɔrɔ, u ka sanu 50 ni kɔrɔ y
 
 ### Sɛbɛnw ka kuma bɛɛ ka jɛnɛ
 
-2021 Cochrane sɛbɛn ye tilala 9 ka kalan ka sɛbɛn kɛ, u ye ɲɛfɛ tilala caman bɛ fɛn caman tuma kelen na, mɔgɔ 18 000 kɔrɔ bɛ u kɔnɔ. A b'a jira ko hakili ka sɛbɛnw kɔnɔ fɛn dɔrɔn bɛ sɔrɔ, nka **mɔgɔ dimansi sɔrɔli ka dɔgɔ tɛ jɛnɛ sɛbɛn fila kɔnɔ min ye o ɲɛfɔ** ([Cochrane sɛbɛn ka kɛlɛ caman ye](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
+A 2021 Cochrane review pooled nine large trials of programs that tackle several
+risks at once, with more than 18,000 people. It found a small benefit on
+thinking tests, but **no clear difference in how many people developed
+dementia** in the two trials that measured it
+([Cochrane review of multi-domain interventions](https://pubmed.ncbi.nlm.nih.gov/34748207/)).
 
 Amerikɛ Jamanaw ka Sɛbɛnkɛlaw, Fɛnw ka Ɲɛfɔlaw, ani Dɔkitɔrɔw Ciden ka 2017 sɛbɛn, NIA ka ɲɛfɔ min kɔnɔ, ye "ka ɲɛ ka kɛ, nka dɔgɔ tɛ" sɔrɔ kɛlɛ saba kɔnɔ: dusu ɲɛnamaya kɔrɔ ka kɛlɛ, ɲɛ ka kɛ, ani hakili ka ladonni.
 
@@ -144,13 +157,24 @@ O de kosɔn Commission ka ɲɛfɔ bɛ ka dɔgɔ ka kɛ jamanaw ka mɔgɔw ye, an
 
 ## Sɛbɛnw ka ɲɛfɔ tilali ye jɔ?
 
-- **Dimansi bɛ kɛ ka caya ni san caman ka wati kɔnɔ**, nka sɛbɛn caman bɛ kɛ san fila ni duuru ka wati kɔnɔ. Dimansi yɛrɛ ka ɲɛfɔ bɛ kɛ sɛbɛn ka ca ni ka ɲɛ fɛ, hakili ka sɛbɛnw ɲɛfɛ tɛ.
-- **Sɛbɛn caman bɛ hakili ka sɛbɛnw ɲɛfɛ.** Hakili ka sɛbɛn ɲɛ kɛlɛ dɔ tɛ ko dimansi tɛ sɔrɔ, walima ko ɲɛnamaya tɛ ka ɲɛ.
-- **Sɛbɛn ka mɔgɔw bɛ kɛ ɲɛnamaya-ɲuman ni kalan caman.** Lancet Commission b'a fɔ ko sɛbɛn caman bɛ kɛ jamanaw kɔnɔ min ka wari ka bon, ani mɔgɔ tilalen tɛ sɛbɛn kɔnɔ.
-- **Fɛn dɔw bɛ kɛ fila.** Ka bɔ ka ɲɛ ka dɔgɔ, walima ka mɔgɔw ka ɲɛ ka dɔgɔ, o bɛ se ka kɛ dimansi fɔlɔ kɔrɔ ka sɔrɔ, tɛ dɔrɔn ka kɛ kɛlɛ.
-- **Dɛgɛ sɛbɛnw ka ɲɛfɔ tɛ ɲɛ.** Sɛbɛn sanu 3 kɔnɔ min kɛra MIND dɛgɛ ye, o ye hakili ɲɛfɔ tɛ ɲɛ ni dɛgɛ wɛrɛ ye. An ka [dɛgɛ kumakan](/brain-health/diet/) ye.
-- **Hakili ladonni dɔ tɛ dimansi kɔsɔn ka ɲɛfɔ.** An ka [hakili ladonni ni dimansi kumakan](/brain-health/brain-games/) ye.
-- **Kɔrɔ ka dɛgɛ-tɛ ka kɔnɔ bɛ kɛ mɔgɔw kɔnɔ ni sɛbɛn tɛ caman.** Sanu kɔrɔ mɔgɔw ka dɛgɛ-tɛ bɛ kɛ gɛlɛya ye. An ka [dɛgɛ-tɛ kumakan](/brain-health/fasting/) ye.
+- **Dementia takes decades to develop**, but most trials last two to five years.
+  Measuring dementia itself, not just test results, needs very long and very
+  large studies.
+- **Most trials measure thinking tests.** A small improvement on a test does not
+  necessarily mean fewer people will develop dementia or that daily life will be
+  easier.
+- **Volunteers are often healthier** and more educated than the general public.
+  The Lancet Commission notes that most evidence still comes from high-income
+  countries and that minority groups are under-represented.
+- **Some links run both ways.** Being less active or less social can be an early
+  effect of dementia, not only a cause.
+- **Diet trials have been disappointing so far.** A three-year trial of the
+  MIND diet found no significant difference in thinking compared with a control
+  diet. See our [diet guide](/brain-health/diet/).
+- **Brain games are not proven to prevent dementia.** See our guide to
+  [brain games and dementia](/brain-health/brain-games/).
+- **Fasting has very limited human evidence**, and it can be risky for older
+  adults. See our [fasting guide](/brain-health/fasting/).
 
 ## Ni mɔgɔ ye fɛn ɲuman bɛɛ kɛ, mun na a ka dimansi sɔrɔ?
 

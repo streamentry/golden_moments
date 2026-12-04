@@ -172,7 +172,6 @@ yenene okutoora oruteto ndwi nu u pure:
 - Oungure wandje womutu omusemba nu u yenene kwami?
 - Pe nomiti vyandje mbi mavi yenene okuṱuna kombango poo komeripura?
 
-Ngunda au hiya rundurura omiti, ovikurya, okuripandjara ondjandje nokuhinokurya,
-okuungura nomutu poo ovitjangwa vyokuwedzera, hungira kuna ndokotera rutenga.
-Tji ove poo omundu ngu mo tjevere ma munu omapirukiro wombango tjimanga,
-oungundi morupa rumwe rwomutu, poo ouzeu wokuhungira, isana 10111.
+Before changing medicines, diet, fasting, exercise or supplements, talk with a
+doctor first. If you or someone you care for has sudden confusion, weakness on
+one side, or trouble speaking, call 911.

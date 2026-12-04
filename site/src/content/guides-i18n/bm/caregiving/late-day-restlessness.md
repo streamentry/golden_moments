@@ -126,7 +126,7 @@ Hakili sabati, kɔrɔ dɔ, ka sɛgɛn ka kɔrɔ. NIA bɛ fɔ ko ka kuma ka sɛg�
 
 Alzheimer's Association bɛ fɔ kuma dɔw: "I bɛ ɲɛ yan" ani "N bɛ ɲɛ ko i bɛ dimi." A bɛ fɔ ko lanpɛ, sɛgɛn ni kɛlɛ dɔgɔ kɛ. Aw kɛ ka mɔgɔ ka kɛ kɔnɔ ni ka mɔgɔ ka kɛ kɛlɛ dɔgɔ tɛ.
 
-Ni mɔgɔ bɛ kɛ ka ɲɛ kɛ hɛrɛ kɔrɔ, NIA bɛ fɔ ko i ka tɛmɛ ni a bɛ sigi ka ɲɛ ka ban. Hɛrɛ kɔnɔ, i ka wele dɛmɛ nimɔrɔ min bɛ i ka siraba la, ka a fɔ ko mɔgɔ min bɛ dimi dementia ye.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 I ka [kuma ka kɛlɛ](/caregiving/communication-tips/) ni [a ka kɛ ko ɔn-ɔn fɔ](/caregiving/when-they-say-no/) kɔnɔ, ka kuma caman sɔrɔ.
 

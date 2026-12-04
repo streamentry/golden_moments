@@ -4,8 +4,8 @@ seoTitle: "Гуо а, гӏатӏан а кеманаш деменцина"
 description: "Деменци долу адамашна гуо а, гӏатӏан а кеманаш: тӏаьхьа гуо, контейнеран гуо, стоьмаша а, гӏаьттана а, сийсаза а дагахь ларйан хийцамаш."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Гуо а, тайна дешхаш а деменци долу адамашна сийсаза, хьаьнара кеманаш хила
   мегаш ду. Цхьаьна тӏаьхьа, садехь кеманаш лард: кӏаьнкаш тӏаьхьа, цветаш
@@ -24,7 +24,7 @@ faq:
   - q: "Деменци долу адам мохк а, гуо а, сийсаза а хила ма дӏа?"
     a: "Гуо а, гӏатӏан а дукха тӏаьхьа, сан, цӏаьнна гуо а дӏа ма ло. Гуо, хьаьнара кеманаш, дохкуш ца дӏахьа. Гуо адамаш, сийн а, мохк а йоккхуш ду, оьгӏ а, гӏаьттана дӏахьа ма ло. Хьаьнара дуьхьа ма дӏа, сийсаза чхьа ма дӏа, сина а, оьгӏ а, ойла а йоккхуш вуьйцу."
   - q: "Тӏаьхьа вуьйцу дагахь, садехь вуьйцу адам гуйре хилош муха дӏадоккхуш ду?"
-    a: "Адам кхечу хьоьгӏ хилийна бу, тӏаьхьа тӏаьхьа гуо, тӏаьхьа хьаьнара цунах ID ма, ма а, цхьаьна дӏахьа. Тӏаьхьа фото хьоьгӏ ма дӏа. Адам дӏахьа ма ло, Alzheimer's Association кхиамца 112 дахь, 15 минутан чулуьне ца ло хьо тӏаьхьа."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Гуо вац хьо хьоьгӏ ма дӏа?"
     a: "Порчехь, окно кечдан тӏаьхьа цӏаьнна кӏаьнкаш а, кӏаьнкаш кхиан а, кӏаьнкаш дохкуш ду. Парк, гуо тӏаьхьа а, садехь гуо дӏа ма ло. Тӏаьхьа хилийна, хьаьнара тӏаьхьа ма дӏа, гуйре дукха дукхахь ца дӏахьа ма а, гуо ма ло."
 sources:
@@ -43,6 +43,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -112,13 +115,13 @@ health: false
 - **Солнцезащитный крем.** NIA кхиам деш ду SPF 15 а, йоккхуш, дукха тӏаьхьа.
 - **Гуйре.** Гуо тӏаьхьа дарех, дарех, эмал ма.
 - **Жима.** Жима, гуйре тӏаьхьа, сийн дукха дукхахь.
-- **Тӏаьхьа хьоьгӏ.** NIA кхиам деш ду: юк, ойла, гуйре, ма. Деменци долу адам ца хьоьгӏ, хьо тӏаьхьа. Ша тӏаьхьа, гуо а, гуйре чӏогӏа. Ойла, гуйре тӏаьхьа, дагахь ца дӏахьа, медицинан тӏаьхьа — **112**.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Гуйре, дукха тӏаьхьа гуйре ма. Гуйре, жима кечдан, кӏаьнкаш а, гуйре ма.
 
 ## Гуо дӏа муха дӏа, адам гуйре хилош?
 
-Адам гуо тӏаьхьа хьо тӏаьхьа хилар.Alzheimer's Association кхиам деш ду: [деменци долу адамаш 10-гӏан 6](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) гуйре хилош ду, дукха кхин кхин.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 NIA [гуйре хилар а, дагахь ца а](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) кхиам:
 
@@ -130,7 +133,7 @@ NIA [гуйре хилар а, дагахь ца а](https://www.nia.nih.gov/hea
 
 Alzheimer's Association кхиам деш ду, гуо тӏаьхьа гуо а, гуйре тайна шира кечдан, ойла ма дӏа. Хьо тӏаьхьа гуо гуйре а, дукха тӏаьхьа хилар. См. наш гайд [о вечерней беспокойности](/caregiving/late-day-restlessness/).
 
-Адам гуйре ца хилош дарех, гуо тӏаьхьа дӏа, 15 минутан чулуьне ца хилош, **112** дахь. Полици тӏаьхьа, адам деменци долу ду.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Гуо хийцамаш муха дӏа?
 

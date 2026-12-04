@@ -12,7 +12,7 @@ keyPoints:
   - "Lancet Commission bu sɛ tie nkwa de dementia abɛyɛ about 7% wɔ wiase, na ɛyɛ nea ɛkɔ anim wɔ factors 14 no mu."
   - "Wɔ ACHIEVE nhwehwɛmu mu, nnipa 977 a wɔyɛ mmofra, tie aboa nsesaa nneɛma a ɛfa adwene kɔ so no wɔ mfe abiɛsa mu."
   - "Wɔ nnipa kakraa a wɔwɔ kyinkyin kɛse mu wɔ ACHIEVE mu no, adwene nsɛ yɛɛ 48% brɛoo sɛ wɔde tie aboa wɔ; eyi hia sɛ wobɛsisi no."
-  - "Wɔ October 2022 fi, wɔ United States no, tie nkwa a ɛyɛ kakraa kɔ akyɛre kɔ so no mma nnipa a wɔwɔ mfe 18 kɔ soro tumi tɔ tie aboa wɔ dwumadie so san nsɛ ɔdokota kyerɛ."
+  - "Since October 2022, US adults with perceived mild to moderate hearing loss can buy FDA-regulated hearing aids over the counter."
   - "Wɔ 2024 no, wɔde ahuhuru a wonhwɛ ho yie ka dementia kyinkyin ho, enti nhwɛso ho nso hia."
 faq:
   - q: "Tie aboa tumi ban dementia a?"

@@ -79,14 +79,24 @@ Sanni 2016 la, kɛlɛ ɲɛnajɛ dɔ kɛra, o ye sɛbɛnw ɲɛnajɛ min ye hakili
 
 Cochrane ɲɛnajɛ kɔnɔjɛw, o ye ɲɛnajɛ ɲɔgɔn fara ka kɛ, ka ɲɛnajɛ ɲɛnajɛ min bɛ kɛ ka ɲɛ, olu sɛbɛn bɛ kɛ ka ɲɛ. Olu ye ordinatɛri hakili ɲɛnajɛ ye min tun ka ɲɛ ka kɔn sɛgɛsɛgɛ 12 walima ka ɲɛ:
 
-- **Mɔgɔ dɛɛmanw min ka kɔrɔ ye 65 ye:** ɲɛnajɛ 8 ni mɔgɔ 1,183. Sɛbɛn ka kɛlɛ dɔgɔ ani dɔgɔ kosɛn. Ɲɛnajɛ kɔ, o bɛ ɲɛ ka kɛ tuma dɔ la, nka tuma min tɔ ye, o tɛ dɔn.
-  ([Cochrane ɲɛnajɛ kɔnɔjɛ, mɔgɔ dɛɛmanw](https://pubmed.ncbi.nlm.nih.gov/32104914/))
-- **Mɔgɔ min ka hakili bɛ dɔgɔya dɔrɔn:** ɲɛnajɛ 8 ni mɔgɔ 660. Ɲɛnajɛ kelen tɛ min jira ko olu bɛ hakili tɔɔrɔ sɔrɔ, ani sɛbɛn tɛ ka se ka kɛ kɛlɛ ye.
-  ([Cochrane ɲɛnajɛ kɔnɔjɛ, hakili bɛ dɔgɔya dɔrɔn](https://pubmed.ncbi.nlm.nih.gov/30864747/))
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE ɲɛnajɛ kɔnɔ mun na ɲɛnajɛ kɛra?
 
-ACTIVE ye ɲɛnajɛ ye min bɛ kɛ Ameriki la, o daminɛra sanni 1998 la. Mɔgɔ 2,802, min ka kɔrɔ ye 65 walima ka ɲɛ, o tun bɛ sigi yɔrɔ kelen na ani hakili ni ɲɛnajɛ kɔnɔ kɛlɛ tun tɛ olu la. Olu ka kɔnɔ, mɔgɔ dɔw tun bɛ sɔrɔ ɲɛnajɛ ka sɛgɛsɛgɛ kelen, ɲɛnajɛ ka hakili ɲɛnajɛ ni dɔnkili ɲɛnajɛ kelen, walima tɔ, mɔgɔ tɛ ɲɛnajɛ kɔnɔ. Ɲɛnajɛ kelen tun ye sɛgɛsɛgɛ 10 ye, ani sɛgɛsɛgɛ bɛ kɛ tile 5 ni 6 kɔnɔ. Mɔgɔ dɔw min ye sɛgɛsɛgɛ ɲɔgɔn ka bon, olu tun bɛ sɔrɔ **sɛgɛsɛgɛ ka ɲɛnajɛ ka kɛlɛ** tile 1 ni tile 3 kɔfɛ.
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 Sɛgɛsɛgɛ ka ɲɛnajɛ kɔnɔ, mɔgɔ tun bɛ ɲɛ ka ɲɛnajɛ yɛlɛma ni ɲɛnajɛ dɔ ye min bɛ ka ɲɛnajɛ ka ɲɛ.
 
@@ -122,7 +132,10 @@ Olu bɛ se ka kɛ tile ɲɛ dɔ ka nafa ye. O bɛ nafa ka bon. Ɲɛnajɛ min ka 
 - **Kumakan ni mɔgɔ ɲɔgɔn ka ɲɛmɔgɔya ka ɲɛ, o bɛ kɛ ka ɲɛ kosɛn** (sɛbɛn ka kɛlɛ kosɛn, ɲɛnajɛ dɔgɔ kɔnɔ);
 - **Ɲɛnamaya ka ɲɛ, dusukun ni kɛwale ka ɲɛ dɔgɔ dɔgɔ** ka ɲɛ.
 
-Nafa dɔrɔn ka ɲɛnajɛ kɔnɔ, o bɛ ɲɛnajɛ ni sɛgɛsɛgɛ kɔ, sɛgɛsɛgɛ 10 bɛ kɛ kɔnɔ, o kɔfɛ tile dɔw kɔnɔ. Ɲɛnajɛ dɔw tɛ fɔ ko nafa bɛ tɛmɛn. Hakili ɲɛnajɛ, mɔgɔ dɔ ka kɔnɔ ɲɛnajɛ ni sɛgɛsɛgɛ ye, o tɛ kɛ ko kelen ye ka ɲɛ ni mɔgɔ min bɛ ɲɛnajɛ kɛ kelen-kelen ni tabulɛti kɔnɔ, o ye ko wɛrɛ ye.
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 Sanni 2024 Lancet Commission ko, ɲɛnajɛ kɔnɔ min bɛ kɛ ka ɲɛ, o ka nafa bɛ ɲɛnajɛ ka kɛlɛ ye mɔgɔ min ka hakili tɔɔrɔ bɛ ye, ka ɲɛnajɛ ka kɛlɛ ni ɲɛnajɛ ka nafa ma. ([Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0))
 

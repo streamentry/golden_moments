@@ -21,8 +21,8 @@ keyPoints:
   - "Yusum miuzik we i kwaet blong mekem hem i kwaet, mo miuzik we i gat laef blong mekem hem i hapi, mo lukaotem hao man ya i rispondem."
   - "Ol risej long ol sesin blong miuzik we oli plan i no stap moa; mifala i talemaot se miuzik i samting we i plesen blong sherem, i no trit."
 faq:
-  - q: "Wanem kaen miuzik i moa gud long man o woman we i gat dementia?"
-    a: "Miuzik we man ya i save long hem i lelebet taem, we oli bin laekem long taem blong yangfala, oftenas long taem we hem i gat 13 ko 20 krismas. Sipos i gat hem, letem hem i jusum. Lukluk long fes mo bodi blong hem blong save wanem hem i laekem, mo lusim wanem we i mekem hem i sore."
+  - q: "What kind of music is best for someone with dementia?"
+    a: "Music the person has known and loved for a long time, often from their teens and twenties, along with music from their faith, culture and family celebrations. If possible, let them choose. Watch their face and body to learn what they enjoy, and drop anything that seems to upset them."
   - q: "Eniwe mi shud yusum hedfon?"
     a: "Sam man oli laekem hedfon from i blokem ol noes, be ol narafala oli no fil gud long hem o oli no save. Traem spika fastaem blong yufala i ken lisin tugeta. Sipos yu yusum hedfon, holem volum i isi mo stap klosap."
   - q: "Miuzik i ken helpem long restlesnes o long sore?"

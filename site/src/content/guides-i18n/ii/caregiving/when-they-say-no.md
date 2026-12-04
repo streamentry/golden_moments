@@ -23,7 +23,7 @@ faq:
   - q: "ꉢꌠꃅꏢꌋꄿꌠꄚꌋ？"
     a: "ꀋꄚꌋ。ꀋꉬꀋꌠꇬꀕꇬꈴꄉꋍꊨꏦꌋꃅꇏꀋꇬꌋꆀꌋꃅꏢꌋꄿ，ꐧꋦꃅꇁꌠꃅꉙꄐꄮꇬ。ꀧꌋꅉꌋꌠꅪꑌꄚ，ꌠꑲꊿꋌꀉꌋꌋꆀ，ꄷꀋꁨꃀꀋꎻꌠꏦꌋꃅꐥꌠꋌꀉꌋꀋꉬꄻꄿꌠꌋꆀ。"
   - q: "ꋍꊨꏦꌋꃅꇬꎭꀋꄉꊂꌋꄿ，ꈁꐥꇁꑌꇩꌠꑍꇬ？"
-    a: "ꀋꉬꈁꐥꇁꃅꐥꌠꄉꊂꌋꄿꌠꑌꇩꇬꎭ，120 ꃅꐥꌠ 110 ꄸꄉ。ꀋꉬꃅꇬꎭꀋꄉꊂꌋꄿ，ꅍꐥꇁꃅꐥꌠꁱꐥꇁꋌꀉꌋꄿꇬꂓꀋꑍꀋꑍꄿꃅꐥꌠꄷꀋꁨꃀꇬꎭ，ꄉꊂꌋꄿꅍꐥꇁꇬꎭ。"
+    a: "Call 911 if someone is in danger or has signs of a medical emergency. For sudden confusion or behavior that changes quickly over hours or days, especially with fever, infection or a new medicine, contact their doctor right away."
 sources:
   - title: "Activities"
     publisher: "Alzheimer's Association"
@@ -124,7 +124,7 @@ health: false
 
 Alzheimer's Association ꅉꌋ，ꋍꊨꏦꌋꃅꇬꎭꌠꀋꉬꌋꆀꌋꅍꐥꇁꌌꇁꌋꆀ，ꑍꇩꀋꄉꊂꌋꄿꌠꅪ。Family Caregiver Alliance ꅉꌋ，ꅍꐥꇁꄷꀋꁨꃀꌤꌋꇬꎭ，ꋍꃅꇬꎭꌠꐥꇁꌠꃅꉙꄐꄮꇬ。ꅍꐥꇁꃅꐥꌠꁱꐥꇁꀋꉬꌋꆀꌋꀋꂓꊯꌠꅪ，ꁱꐥꇁꌋꐨ，ꊨꏦꈀꎹꌋꐨ，ꋌꀉꌋꌋꐨ。
 
-ꀋꉬꈁꐥꇁꃅꐥꌠꄉꊂꌋꄿꌠꑌꇩꇬꎭ，120 ꃅꐥꌠ 110 ꄸꄉ。NIA ꅉꌋ，ꄸꄉꌠꅪꀋꉬꀋꌠꇬꀕꇬꈴꌠꂓꊯꌋꆀ。
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## ꀋꉬꋍꊨꏦꌋꂷꀋꑍꀋꑍꅉꌋꀋꄻꌋ，ꄚꌋ？
 

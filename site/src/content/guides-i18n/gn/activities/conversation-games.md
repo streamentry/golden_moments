@@ -1,19 +1,18 @@
 ---
-title: "20 porandu ha ñembosarái demencia ndive"
+title: "Twenty Questions and Conversation Games for People with Dementia"
 seoTitle: "20 porandu ha ñemongeta demencia ndive"
-description: "20 porandu ha ambue ñemongeta ñembosarái umi tapicha oikovéva demencia reheve ndive guarã, oñemoĩva ikatu hag̃uáicha ha'e he'i porãve, jehekapyʼỹre."
+description: "Twenty questions and other conversation games for people with dementia, rewritten so the person is the expert, with no score, no timer and no quizzing."
 section: activities
 order: 29
 updated: 2026-11-08
 translatedFrom: 2026-11-08
 summary: >-
-  20 porandu ikatu peteĩ ñembosarái pyʼaguapy ha oñondiveguáva, pe tapicha
-  oikuaávo mbaʼépa pe mbohovái. Haʼe oimoʼã peteĩ mbaʼe rehe, nde reporandu
-  heẽ térã nahániri rehegua, ha avave ndojehechái. Ambue ñemongeta ñembosarái,
-  “Kóva térã péva” ha “Mbaʼépa reiporavóta”, ojejapo avei péicha: oipepirũ
-  jeʼe temimoʼã ha tembiasakue rehe, ndahaʼéi mbaʼekuaarã rehe. Eñembosarái
-  mbykymi, eheja hag̃ua upe tapicha oheja, ha ani arakaʼeve reipapa umi
-  ñehaʼã.
+  Twenty questions can be a gentle, sociable game when the person is the one
+  who knows the answer. They think of something, you ask yes-or-no questions,
+  and nobody is tested. Other conversation games, like "This or that" and
+  "What would you pick?", work the same way: they invite opinions and stories
+  rather than facts. Keep the rounds short, let the person pass, and never
+  count the guesses.
 keyPoints:
   - "Eheja pe tapicha oimoʼã hag̃ua mbaʼe térã mymba rehe, ikatu hag̃uáicha haʼe oikuaa porãve. Nde reporandu, ha haʼe ombohovái heẽ térã nahániri."
   - "Eheja hag̃ua ojehasa, ojehechauka térã oñeñeʼẽ tẽĩme. Ani arakaʼeve reipapa térã rejepapa mboýpa porandu oikotevẽkuri."
@@ -21,10 +20,10 @@ keyPoints:
   - "Porandu temimoʼã rehegua, “Mbaʼépa reiporavove...” térã “Mbaʼépa rehoryvéva”, ndorekói mbohovái vai."
   - "Eheja oñembosarái pe tapicha ndaipotavéiramo. Mokõi térã mbohapy jey añónte iporãma."
 faq:
-  - q: "¿Iporãpa 20 porandu umi tapicha oikovéva demencia reheve ndive guarã?"
-    a: "Ikatu iporã, pe tapicha oimoʼãvo mbaʼépa pe mbohovái ha avave ndojehechái ramo. Oñembojeporúramo jehekapy ramo, pe oñangarekóva ohaʼãrõvo peteĩ mbaʼekuaarã pe tapicha tekotevẽva imanduʼa, ikatu oñandu jehekapy ramo. Eheja pe tekorã ijurujáva ha pyʼaguapýva."
-  - q: "¿Mbaʼépa rehe ikatu oimoʼã pe tapicha 20 porandu-pe?"
-    a: "Mbaʼe hasyʼỹva ha ojekuaáva oiko porãve: peteĩ yva, peteĩ mymba, peteĩ tembiporu, peteĩ yvoty renda, peteĩ mbaʼyru oga rehegua térã peteĩ tenda haʼe oikuaaporãva. Aníke reiporavo mbaʼe hasyʼỹvaʼỹre iñeʼẽ, tapicha réra térã oimeraẽva mbaʼe ikatúva ombyasy."
+  - q: "Is twenty questions good for people with dementia?"
+    a: "It can be, when the person is the one who thinks of the answer and no one is tested. Used as a quiz, with the caregiver guessing a fact the person must remember, it can feel like a test. Keep the rules open and warm."
+  - q: "What can the person think of in twenty questions?"
+    a: "Simple, familiar things work best: a fruit, an animal, a tool, a type of flower, a piece of furniture, or a place they know well. Avoid abstract ideas, names of people and anything that could cause sadness."
   - q: "¿Mbaʼépa ojejapóta pe tapicha ndaikatúiramo ombohovái heẽ térã nahániri?"
     a: "Eipuru tẽi ñeʼẽʼỹ, peteĩ kuãme yvate térã yvy gotyo, térã ehechauka peteĩ taʼanga kuatia. Ikatu avei rehaʼã reʼe hatã ha eheja hag̃ua ombohovái iñakã rupive, ipukavy térã peteĩ ñeʼẽ rupive."
   - q: "¿Oĩpa ambue ñemongeta ñembosarái kakuaáva demencia reheve ndive guarã?"
@@ -47,7 +46,7 @@ related: [activities/trivia, activities/reminiscence-questions, activities/finis
 health: false
 ---
 
-Heta familia oipota oñembosarái oñondive, oñandúva ñemongeta ramo, ndahaʼéi jehekapy ramo. 20 porandu ha ambue ñembosarái haʼã rehegua ikatu oiko porã, pe tekorã ndahasyiete ha ñemongeta ikatu oho oimeraẽ tenda gotyo. Pe mbaʼe tenondegua haʼe emoambue pe papapy jepivegua: pe tapicha oimoʼã pe mbohovái rehe, ha nde reporandu. Ko kuatiarogue omyesakã mbaʼéichapa eñembosarái pyʼaguapy hag̃uáicha, ha mbaʼe ñemongeta ñembosarái oikóva umi tapicha oikovéva demencia reheve ndive.
+Many families want a game to play together that feels like conversation, not a test. Twenty questions and similar guessing games can work well, because the rules are simple and the talk can go anywhere. The trick is to reverse the usual roles: the person thinks of the answer, and you ask. This page explains how to run these games gently, and which conversation games suit people with dementia.
 
 ## Mbaʼérepa iporã emoambue pe tekorã jepivegua?
 
@@ -55,7 +54,7 @@ Peteĩ jehekapy jepiveguápe, peteĩ tapicha oporandu ha ambue tekotevẽ oikuaa
 
 [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers) heʼi umi oñangarekóvape oipuru hag̃ua ñeʼẽjoaju mbyky ha hasyʼỹva, peteĩ porandu peteĩ jave, ha ñeʼẽ pyʼaguapy ha pyʼaguasúva. Koʼã tembiapo ojogua porã ñembosarái haʼã reheguápe.
 
-## Mbaʼéichapa eñembosarái 20 porandu, pyʼaguapy hag̃uáicha
+## How to play twenty questions, gently
 
 1. **Eiporavo peteĩ téma** pe tapicha rekovegua, techapyrã kosina, yvotyty, mymba térã y rembeʼy.
 2. **Eheja hag̃ua oimoʼã peteĩ mbaʼe rehe** ha heʼi kirirĩháme, térã ohechauka peteĩ taʼanga kuatia ikatu hag̃uáicha natekotevẽi rehendu.

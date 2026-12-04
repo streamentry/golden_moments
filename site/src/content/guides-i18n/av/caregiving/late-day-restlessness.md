@@ -126,7 +126,7 @@ NIA гьабулеб: дарман, кьеда гьабулел ё гьабул�
 
 Alzheimer's Association гьабулеб: «Вуго бакӀалда рахъ» ва «Вуго рахъ-кӀалъ гьабулеб» кӀолъаялъ. Гьабулеб лампа, кӀицӀ гьабулеб ва гьабулел кьеда. Инсанасе бакӀал гьабулел, гьабулел харъ, гьабулел кьеда.
 
-Инсан тӀалъа гьабулеб бакӀалда, NIA гьабулеб: гьабулеб дистанция, ругӀун гьабулел. ГӀарай гьабулеб, 112 гьабулеб, инсанасе деменция бугебулел.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 [Гьабулел харъ](/caregiving/communication-tips/) ва [ракӀалъ дицӀарал харъ](/caregiving/when-they-say-no/) гьабулел.
 

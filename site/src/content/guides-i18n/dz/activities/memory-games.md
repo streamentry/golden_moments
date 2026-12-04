@@ -7,12 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  དྲན་ཤེས་ཉམས་ཆག་དང་མཉམ་དུ་འཚོ་བཞིན་པའི་མི་རྒས་པ་ཚུ་གི་དོན་ལུ་ དྲན་ཤེས་རྩེདམོ་ཚུ་
-  དྲན་ཤེས་ལུ་མ་བརྟེན་པར་རྩེ་བ་ཅིན་ ལེགས་ཤོམ་འབདཝ་ཨིན། པར་རིས་ཚུ་གནམ་ལུ་བཀྲམ་སྟེ་
-  མཐུན་སྒྲིག་རྩེདམོ་རྩེ། ཊ་ཡིལ་༤་ལས་༦་ཚུན་ལག་ལེན་འཐབ། མཉམ་རུབ་སྦེ་རྩེ་ཞིནམ་ལས་
-  གྲངས་ཐོ་བཞག་ནི་མེདཔ་བཟོ། པར་རིས་ཅིག་དྲན་ནི་ལས་ མཐོང་ཚུགས་པའི་པར་རིས་ཅིག་ངོས་འཛིན་འབད་ནི་
-  ལས་སླ་བའི་དོན་ལས་ ག་ཅི་ར་མཐོང་ཚུགས་པར་བཞག། དམིགས་ཡུལ་འདི་ གྲུབ་འབྲས་མེན་པར་
-  སྐད་ཆ་བཤད་སྟེ་སྤྲོ་བ་ཚོར་ནི་ཨིན།
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "སྤྱིར་བཏང་གི་དྲན་ཤེས་རྩེདམོ་ཚུ་གིས་ཤོག་བྱང་ཚུ་སྦ་སྟེ་ དྲན་ཤེས་ཉམས་ཆག་གིས་དཀའ་བ་བཟོ་མི་དེ་ར་འཚོལ་ཞིབ་འབདཝ་ཨིན། དེ་གི་ཚབ་ལུ་པར་རིས་ཚུ་གནམ་ལུ་བཀྲམ་སྟེ་བཞག།"
   - "རྩེདམོ་གྲུ་ཆུང་ཀུ་དང་ པར་རིས་ཆེ་བ་ ཚར་གཅིག་ལུ་གདམ་ཁ་གཅིག་རྐྱངམ་ཅིག་བཟོ་བ་ཅིན་ རྩེདམོ་འདི་སྤྲོ་ཏོག་ཏོ་སྦེ་འབད་ཚུགས།"
@@ -20,8 +19,8 @@ keyPoints:
   - "དྲན་ཤེས་རྩེདམོ་ག་ཅི་གིས་ཡང་ དྲན་ཤེས་ཉམས་ཆག་སྨན་བཅོས་འབད་ཚུགསཔ་ ལྷོད་ཚུགསཔ་ ཡང་ན་བཀག་འཛིན་འབད་ཚུགསཔ་སྦེ་ སྟོན་མི་འདུག། མཉམ་དུ་སྐད་ཆ་བཤད་སྟེ་སྤྲོ་བ་ཚོར་ནིའི་དོན་ལུ་རྩེ།"
   - "སྤྲོ་བ་ཡོད་པའི་སྐབས་ལུ་བཀག། པར་རིས་ཚུ་གི་སྐོར་ལས་སྐད་ཆ་བཤད་ནི་འདི་ཡང་ལེགས་ཤོམ་གྱི་གྲུབ་འབྲས་ཅིག་ཨིན།"
 faq:
-  - q: "དྲན་ཤེས་ཉམས་ཆག་དང་མཉམ་དུ་འཚོ་བཞིན་པའི་མི་གི་དོན་ལུ་དྲན་ཤེས་རྩེདམོ་ག་ཅི་འབད་བ་ཅིན་ལེགས་ག?"
-    a: "པར་རིས་ཆེ་བ་དང་རྒྱུས་མངའ་ཡོད་པའི་པར་རིས་ཚུ་དང་གཅིག་ཁར་ གནམ་ལུ་བཀྲམ་སྟེ་བཞག་ཚུགས་པའི་མཐུན་སྒྲིག་རྩེདམོ་ཅིག་ དཔེར་ན་ Picture pairs ཊ་ཡིལ་༤་ཡང་ན་༦་ལུ་སྒྲིག་མི། མཐོང་ཚུགས་པའི་པར་རིས་ཀྱི་འདྲ་མཉམ་འཚོལ་ནི་འདི་གིས་ ཐུང་ཀུའི་དྲན་ཤེས་འཚོལ་ཞིབ་མེད་པར་སྤྲོ་བ་བྱིནམ་ཨིན། Find the same འདི་ གདམ་ཁ་༢་ལས་༤་ཚུན་ནང་ལས་མཐུན་པ་འཚོལ་ནི་ཨིནམ་ལས་ དེ་ལས་ཡང་ལས་སླ།"
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "དྲན་ཤེས་རྩེདམོ་ཚུ་གིས་དྲན་ཤེས་ཉམས་ཆག་ལུ་ཕན་ཐོགས་འབད་ཚུགས་ག?"
     a: "དྲན་ཤེས་རྩེདམོ་ག་ཅི་གིས་ཡང་ དྲན་ཤེས་ཉམས་ཆག་སྨན་བཅོས་འབད་ཚུགསཔ་ ལྷོད་ཚུགསཔ་ ཡང་ན་བཀག་འཛིན་འབད་ཚུགསཔ་སྦེ་ སྟོན་མི་འདུག། Cochrane ཞིབ་དཔྱད་ཅིག་གིས་ གློག་རིག་ཀླད་པའི་སྦྱོང་བརྡར་གྱིས་ དྲན་ཤེས་ཉམས་ཆག་བཀག་འཛིན་འབད་ཚུགས་ག་མི་ཚུགས་ག་སླབ་ནི་ལུ་ སྟོན་རྟགས་ཚུ་ཉུང་དྲགས་ཡོདཔ་སྦེ་མཐོང་ཡོད། དེ་འབདཝ་ད་ རྩེདམོ་ཚུ་ མཉམ་དུ་དུས་ཚོད་སྤྲོ་ཏོག་ཏོ་སྦེ་སྤྱོད་ནིའི་ཐབས་ལམ་ལེགས་ཤོམ་ཅིག་ཨིན་བཏུབ། སྤྲོ་བ་དང་མཉམ་འབྲེལ་གྱི་དོན་ལུ་གདམ།"
   - q: "དྲན་ཤེས་ཉམས་ཆག་ཡོད་མི་དང་གཅིག་ཁར་ སྤྱིར་བཏང་གི་ Concentration རྩེ་དགོཔ་ཨིན་ན?"
@@ -80,11 +79,11 @@ health: false
 
 ### Picture pairs (པར་རིས་སྟོན་སྟེ་མཐུན་སྒྲིག་འབད་ནི)
 
-[Picture pairs](/games/picture-pairs/) འདི་ པར་རིས་ཆེ་བ་དང་ ཊ་ཡིལ་༤་ལས་༡༢་ཚུན་ཡོད་པའི་མཐུན་སྒྲིག་རྩེདམོ་ཅིག་ཨིན། པར་རིས་ཚུ་མཐོང་སྟེ་བཞག་ཚུགསཔ་ལས་ འདི་གིས་ག་པར་ཡོད་མི་དྲན་ནི་མེན་པར་ འདྲ་མཉམ་འཚོལ་ནི་ལུ་གཙོ་བོར་བཏོནམ་ཨིན། ཊ་ཡིལ་༤་ལས་འགོ་བཙུགས། འགོ་ཐོག་གི་རིམ་པ་ནང་ཡོད་མི་གིས་ དཀའ་ངལ་ཏོག་ཏོ་ཅིག་འདོད་པ་ཅིན་ **Hidden pictures** ལུ་བསྒྱུར་ཚུགས། དེ་འབདཝ་ད་ སྤྲོ་བ་མེདཔ་འགྱོ་བའི་སྐབས་ལུ་ ལོག་སྟེ་པར་རིས་སྟོན་ནི་ལུ་བསྒྱུར།
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
-[Find the same](/games/find-the-same/) གིས་ མགོ་ལུ་པར་རིས་གཅིག་དང་ འོག་ལུ་གདམ་ཁ་༢་ལས་༤་སྟོནམ་ཨིན། མཐུན་པ་དེ་ལུ་ཨེབ། འདི་ས་ཁོངས་འདི་ནང་གི་མཐུན་སྒྲིག་རྩེདམོ་ལས་སླ་ཤོས་ཅིག་ཨིནམ་ལས་ ཊ་ཡིལ་མང་པོ་ཅིག་མང་དྲགས་སྦེ་མཐོང་མི་ ལྷག་པར་དུ་ཤུལ་མའི་རིམ་པ་ནང་ཡོད་མི་ཚུ་དང་ གཞན་ཅིག་མཉམ་དུ་ཡོད་པའི་སྐབས་ལུ་འོས་ཤོམ་སྦེ་ཡོད།
+[Find the same](/games/find-the-same/) shows one picture at the top and two to four choices below. Tap the one that matches. It is the simplest matching game on the site and suits people who find a full grid too busy, including many in the later stages with someone beside them.
 
 ### Photo pairs (ནང་མིའི་པར་རིས་དྲན་ཤེས་རྩེདམོ)
 

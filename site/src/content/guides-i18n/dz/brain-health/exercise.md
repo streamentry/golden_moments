@@ -16,7 +16,7 @@ summary: >-
   སྨན་པ་དང་གཅིག་ཁར་ གྲོས་བསྡུར་འབད་གནང་།
 keyPoints:
   - "ལུས་རྩལ་སྤེལ་མི་ཚུ་ལུ་ དྲན་ཤེས་ཉམས་ཆག་ཉེན་ཁ་ཉུང་སྲིད་དེ་ འདི་ལྟོས་བལྟའི་ཞིབ་འཇུག་ལས་མང་ཤོས་རག་ཡོདཔ་ཨིན།"
-  - "ལོ་ཆེ་བ་ཚུ་ལུ་ ལོ་ ༥ རིང་ལུས་རྩལ་ཚོད་ལྟ་འབད་བ་ཅིན་ བསམ་ཤེས་ནུས་པ་ལུ་གསལ་ཏོག་ཏོ་སེ་ཁྱད་པར་མ་མཐོང་།"
+  - "A five-year exercise trial in older adults found no clear difference in thinking skills between groups."
   - "ལོ་ ༦༥ ལས་ལྷག་པའི་མི་ཚུ་ལུ་ CDC གི་ལམ་སྟོན་ནང་ ཤུགས་སྣོན་ ཤ་སྟོབས་ དང་མཉམ་འཇོག་ལུས་སྦྱོང་ཚུ་འོང་ནི་ཨིན་ལུ་ ཉུང་ཙམ་ཡང་འབད་མི་དེ་མེད་པ་ལས་ལེགས་ཤོམ་ཨིན་ཟེར་སླབ་ཡོད།"
   - "དྲན་ཤེས་ཉམས་ཆག་དང་བཅས་པའི་མི་ཚུ་ལུ་ ཉིན་རེའི་འགྲུལ་འཕྲིན་ཡང་ན་སྡོད་སྟེ་རྩེདམོ་བཟུམ་མའི་ ཐུང་ཀུ་དང་མཁས་པའི་ མཉམ་ལུས་སྦྱོང་འདི་ དམིགས་ཚད་ག་ཅི་ལས་གལ་ཆེ་བ་ཨིན།"
   - "ལོ་ཆེ་བ་ བཞི་གཅིག་ལས་ལྷག་པ་ཅིག་ལུ་ ལོ་རེ་ལུ་འབྱེན་འཇིགས་ཡོདཔ་ལས་ མཉམ་འཇོག་ལཱ་དང་ཉེན་སྲུང་ས་ཁོངས་འདི་ སྔོན་ལས་གལ་ཆེ།"
@@ -61,9 +61,9 @@ health: true
 
 དཔྱད་ཞིབ་ཀྱི་གནས་སྟངས་འདི་བཟུམ་སྦེ་ཡོད།
 
-- **ལྟོས་བལྟའི་ཞིབ་འཇུག་ཚུ་གིས་ཕྱོགས་གཅིག་སྟོནམ་ཨིན།** ལས་སྡེ་གིས་བཀོད་ཡོད་པའི་ཞིབ་འཇུག་ ༥༨ གི་བསྐྱར་ཞིབ་ནང་ ལུས་རྩལ་སྤེལ་མི་ཚུ་ལུ་དྲན་ཤེས་ཉམས་ཆག་ཉེན་ཁ་ བརྒྱ་ཆ་ ༢༠ ཙམ་ཉུང་སྲིདཔ་སྦེ་མཐོང་ཡོད། ཁྱད་པར་ཆེ་ཤོས་འདི་ ལུས་རྩལ་ཕལ་ཆེར་མ་སྤེལ་མི་དང་ ཉུང་ཙམ་ཡང་སྤེལ་མི་གི་བར་ན་མཐོང་ཡོད།
-- **མཐུད་མཚམས་འདི་ཕྱོགས་གཉིས་ལས་འབྱུང་སྲིད།** ལས་སྡེ་གིས་ ལུས་རྩལ་མ་སྤེལ་མི་འདི་གིས་ཉེན་ཁ་ཡར་སེང་འབད་སྲིདཔ་སྦེ་སླབ་ཡོད། དེ་མ་ཚད་ དྲན་ཤེས་ཉམས་ཆག་གི་ཀླད་པའི་འགྱུར་བ་འདི་ ངོས་འཛིན་མ་འབད་བའི་ཧེ་མ་ལས་ལོ་མང་ཤོས་རང་འགོ་བཙུགསཔ་ལས་ མི་ཚུ་ལུས་རྩལ་ཉུང་སུ་འགྱོ་བའི་རྒྱུ་མཚན་ཡང་ཆགས་སྲིདཔ་སྦེ་སླབ་ཡོད།
-- **ཚོད་ལྟ་ཚུ་ནང་གསལ་ཏོག་ཏོ་མེད།** ཚོད་ལྟ་གཅིག་ནང་ ཆ་སྙོམས་ལོ་ ༧༨ ཡོད་པའི་ལོ་ཆེ་བ་ ༩༤༥ ལུ་ ལོ་ ༥ རིང་བདུན་ཕྲག་རེ་ལུ་ཚོད་འཛིན་འོག་ལུས་རྩལ་ཐེངས་གཉིས་དང་ བསྡུར་ཚོགས་གཅིག་ལུ་བགོ་ཡོད། མཇུག་ལུ་ ཚོགས་གཉིས་ཀྱི་བར་ན་ བསམ་ཤེས་ནུས་པ་ལུ་གསལ་ཏོག་ཏོ་སེ་ཁྱད་པར་མ་མཐོང་། བསྡུར་ཚོགས་ནང་གི་མི་མང་ཤོས་ཀྱིས་ཡང་ལུས་རྩལ་སྤེལ་དེ་ཡོདཔ་ལས་ གྲུབ་འབྲས་ལྷག་གནང་འབད་ནི་ལུ་དཀའ་བ་ཅིག་བཟོ་ཡོད།
+- **Observational studies point one way.** A review of 58 studies, discussed by the Commission, found that physically active people had about a 20% lower risk of dementia. The biggest difference was between people who were almost completely inactive and those who did at least some activity.
+- **The link may run both ways.** The Commission notes that being inactive may raise risk. It also notes that the early brain changes of dementia, which start years before diagnosis, may make people less active.
+- **Trials are less clear.** In one trial, 945 older adults with an average age of 78 were assigned to five years of twice-weekly supervised exercise or to a comparison group. At the end, thinking skills did not differ clearly between the groups. Many people in the comparison group were also active, which makes the result harder to read.
 
 [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) གིས་ གསལ་པོ་སྦེ་སླབ་མི་ནང་ ལུས་རྩལ་དང་ Alzheimer's སྔོན་བཀག་གི་བར་ན་གསལ་ཏོག་ཏོའི་མཐུད་མཚམས་མ་མཐོང་། ལུས་རྩལ་གྱིས་འདི་སྔོན་བཀག་ ཡང་ན་དལ་དུ་འགྱོ་བཅུགཔ་ཨིན་ཟེར་བཤད་ནི་ལུ་ ཚོད་ལྟའི་དཔྱད་ཞིབ་ལངམ་སྦེ་མེད། དེ་འབདར་སྟེ་ཡང་ ལུས་རྩལ་གྱིས་ འབྱེན་འཇིགས་ སེམས་གཏང་ཉམས་ཆག་ མཁྲིས་ནད་ གནོད་ཁྲག་ཤུགས་མཐོ་བ་ དང་ཀླད་སྟོབས་ཆད་ནི་ཚུ་གི་ཉེན་ཁ་ཉུང་བཀོདཔ་ཨིན། གནད་དོན་འདི་ཚུ་ལ་ལོ་ཅིག་ བསམ་ཤེས་ཉམས་ཆག་དང་མཐུད་མཚམས་ཡོདཔ་སྦེ་ཤེས་ཡོད།
 

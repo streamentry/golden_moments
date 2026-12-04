@@ -115,12 +115,12 @@ health: false
 
 安全第一，尤其在廚房。美國國家老化研究院的[阿茲海默症照顧者居家安全小提醒](https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips)包括：
 
-- 把清潔用品鎖起來或移走，包括看起來像糖果的洗衣膠囊。
-- 把刀子、剪刀和電動工具存放在上鎖的地方。
-- 為爐子加裝安全旋鈕和自動斷火開關。
-- 在烤箱、烤麵包機和熨斗附近，放「停」或「非常燙」的標示，並放在不會著火的位置。
-- 把熱水器設定在華氏 120 度（約攝氏 49 度），以降低燙傷的風險。
-- 移走人造水果和食物造型的磁鐵，因為它們可能看起來可以吃。
+- Lock up or remove cleaning products, including laundry detergent pods, which can look like candy.
+- Store knives, scissors and power tools in a locked area.
+- Add safety knobs and an automatic shut-off switch to the stove.
+- Put "Stop" or "Very hot" signs near the oven, toaster and iron, placed so they cannot catch fire.
+- Set the water heater to 120°F to lower the risk of scalding.
+- Remove artificial fruit and food-shaped magnets, which may look edible.
 
 還有一些實用的習慣會有幫助：
 

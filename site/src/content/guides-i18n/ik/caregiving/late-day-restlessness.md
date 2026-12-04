@@ -126,7 +126,7 @@ Nutqaqtillutit, tutqiunaiġlutin, sukatuġlutin allaksaġlugu. NIA uqaqtuq nutqa
 
 Alzheimer's Association uqaqtuq “Uvani nakuuruq” “Aliasuuġiga qaitchiruviñ,” qaummaġilugilu, sukatuġlugilu, nipiqsaaġlugilu. Iñuk saŋŋiqsimaŋŋił̣ł̣ugu, saŋŋiŋŋił̣ł̣ugu, uvluunniit akiḷḷiuŋŋił̣ł̣ugu.
 
-Iñuk qaitchiruq aŋalatchimi, NIA uqaqtuq aullaqsimaŋŋił̣ł̣ugu nakuuruq iñiqpaŋŋitquvlugu. Tuquŋniqpaurumi, qilġuġlugu 911 uqautilugulu iñuk puqiktuq.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Makpiġaat [uqaqatigiiksraq](/caregiving/communication-tips/) [qanuq piġñiaqpa “naumi” uqaqtuq](/caregiving/when-they-say-no/) ikayuġniaqtuat nutqaq uqausiŋnik.
 

@@ -130,7 +130,7 @@ Jokkondir e safroowo makko ko yaawi so a teskiima:
 
 Alzheimer's Association wasiyii ƴeewndugol cellal timmungol kala neɗɗo jogiiɗo maande jikku, tentinii so ɗe peeñii ko jaawi. Family Caregiver Alliance kadi wasiyii ƴeewtaade safroowo tawo, sabu caɗeele jikku ena mbaawi jogde sabu cellal. Woto fuɗɗo, woto dartin walla woto waylu lekki tawa a haalanaaki safroowo walla sarɗo lekki.
 
-So won e caɗeele walla ina woodi maande kisal jaawɗo, noddu limoore kisal nokku maa. NIA wasiyii wiyde jaabotooɗo oo wonde neɗɗo oo ina nguurdi e majjere hakkil.
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## Ena moƴƴi so en mbaɗaani hay huunde?
 

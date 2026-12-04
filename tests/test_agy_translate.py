@@ -205,12 +205,22 @@ spec.loader.exec_module(module)
             checker.check.assert_not_called()
             self.assertEqual(target_path.read_text(encoding='utf-8'), previous)
 
+    def test_guide_copy_guard_rejects_english_body_followed_by_model_commentary(self) -> None:
+        source = '---\nupdated: 2026-11-18\n---\nEnglish source body.\n'
+        candidate = (
+            '---\nupdated: 2026-11-18\ntranslatedFrom: 2026-11-18\n'
+            '---\nEnglish source body.\n\n---\n'
+            'Wait, I made a mistake. The user said to translate the whole body.\n'
+        )
+        self.assertTrue(agy_translate.guide_body_is_english_copy(source, candidate))
+
     def test_translation_rules_preserve_source_number_format(self) -> None:
         self.assertIn('Preserve all numeric values from the visible English source.', agy_translate.RULES)
         self.assertIn('Clock notation may be localized between 12-hour and 24-hour formats', agy_translate.RULES)
         self.assertIn('`1:00 p.m.` becomes `13:00`, not `1:00`', agy_translate.RULES)
         self.assertIn('If English writes a number as a word', agy_translate.RULES)
         self.assertIn('Keep the quantity; never turn it into the digit 4', agy_translate.RULES)
+        self.assertIn('Do not turn worded frequency phrases such as "around the clock"', agy_translate.RULES)
 
     def test_quota_retry_discards_partial_opencode_translation(self) -> None:
         process = FakeProcess(

@@ -130,7 +130,7 @@ Eqqissisillutit, reassuring, aammalu unitsitsilluni ilitsersuillutit. NIA inners
 
 Alzheimer's Association oqaatsinik siunnersuuteqarpoq soorlu "Maani isumannaatsutit" aammalu "Eqqissisitsilluni ilungersuuteqarneq iluarusuppara," aammalu qaammaqqiffiusinnaassuseq, sukkasuumik ingerlarnaveersassuk aammalu malunnartumik annikillisitsigit. Inuk killilersornaveeruk, akunnerminniittarnaveeruk imaluunniit sakkortuumik tigusarnagu, akerliunaveerlu.
 
-Inuk kamannerulersorpat, NIA innersuussutigaa isumannaatsumik ungasissorsinnaalluni utaqqillutit kamannera naammassinnagu. Pisoqanngitsumik ajornartorsiuteqarpat, 112-imut sianeruk aammalu inuk pujoralaarnermik eqqarsaateqarnissamut ajornartorsiuteqartoq nassuiaarlugu.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Uagut siunnersuutivut [oqaloqatigiinneq](/caregiving/communication-tips/) aammalu [sooq naaggaannarpat](/caregiving/when-they-say-no/) pillugit amerlanerit eqqarsaatersuutigaarput.
 

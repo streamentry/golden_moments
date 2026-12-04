@@ -126,7 +126,7 @@ Gyina ahomeka, ka asɛm a ɛma wo ho yɛ komm, na kɔ so ka asɛm a ɛyɛ ntɛm.
 
 Alzheimer's Association kyerɛ nsɛm te sɛ "Wowɔ ahobammɔ wɔ ha" ne "Me ani nnye sɛ wo ho yɛ komm," na ɛka sɛ wɔde hann, ntɛm nantew ne nneɛma a ɛnyɛ kɛse ka ho. Nyɛ obi ɔkwan kɔ fam, nni ne mu anaa ma ɔnnyina, na nkasa nkɔ ne ho.
 
-Sɛ obi yɛ ɔbɔnefo, NIA ka sɛ ɛsɛ sɛ wo ne no tena ahobammɔ kɔsi sɛ ɔhyɛ no nsow. Wɔ ahohiahia mu, frɛ 112 na ka sɛ obi no wɔ dementia.
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 Yɛn akwankyerɛ a ɛfa [communication](/caregiving/communication-tips/) ne [what to do when they say no](/caregiving/when-they-say-no/) wɔ asɛmfua a ɛma ahomeka ho nsɛm pii.
 

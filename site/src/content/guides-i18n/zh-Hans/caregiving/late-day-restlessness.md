@@ -121,7 +121,7 @@ NIA 还补充了更一般的躁动原因，包括疼痛、抑郁或压力、休�
 
 美国阿尔茨海默病协会建议说“您在这儿很安全”和“看到您难过，我很抱歉”这样的话，并建议增加光线、放慢节奏、限制刺激。不要把对方逼到角落、围住对方、约束对方，也不要和对方争辩。
 
-如果对方变得有攻击性，NIA 建议保持安全距离，直到这种行为停止。遇到紧急情况，请拨打当地急救电话（例如 120 或 110），并说明对方有认知症。
+If the person becomes aggressive, the NIA advises staying at a safe distance until the behavior stops. In an emergency, call 911 and explain that the person has dementia. Our [guide to responding to anger and aggression](/caregiving/when-anger-becomes-aggression-with-dementia/) covers immediate safety and what to do afterward.
 
 我们关于[沟通](/caregiving/communication-tips/)和[当对方说“不”时该怎么办](/caregiving/when-they-say-no/)的指南里，有更多让人平静下来的说法。
 

@@ -123,6 +123,6 @@ CDC 建議，年長者如果跌倒並撞到頭，應立刻就醫，尤其是正�
 
 ## 請和醫師談談
 
-開始新的運動習慣前，請先問過醫師，特別是有心臟或肺部問題、關節疼痛、平衡問題或失智症的人。醫師或物理治療師可以建議安全的活動，也可以檢查藥物是否會影響平衡。任何一次跌倒都請告訴醫師，即使沒有受傷。如果運動時哪裡痛或覺得不對勁，請停下來。如果突然胸痛、呼吸困難或突然意識混亂，請撥打 119（美國為 911）。
+Check with a doctor before starting a new exercise routine, especially for someone who has heart or lung problems, joint pain, balance problems, or dementia. A doctor or physical therapist can suggest safe activities and check whether medicines affect balance. Tell the doctor about any fall, even one without injury. If something hurts or feels wrong during exercise, stop. For sudden chest pain, trouble breathing, or sudden confusion, call 911.
 
 這一頁是一般性資訊，不是醫療建議。請參閱我們的[醫療免責聲明](/medical-disclaimer/)。想了解更大的全貌，請閱讀[研究怎麼說失智症的風險因子](/brain-health/risk-factors/)，以及[失智症能預防嗎](/brain-health/can-dementia-be-prevented/)。

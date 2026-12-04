@@ -4,8 +4,8 @@ seoTitle: "डिमेंशिया में घरे जाए के र�
 description: "घरे रहला पर भी डिमेंशिया से जूझत लोग काहें घरे जाए के कहेला, का कहल ठीक रही, मन शांत करे वाला काम आ बाहर जाए पर सुरक्षा के उपाय।"
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   जब डिमेंशिया से जूझत रउआ आपन केहू बेर-बेर घरे जाए के कहे, त "घर" के मतलब अक्सर
   कवनो मकान ना, बलुक सुरक्षा के अहसास भा बीतल समय के कवनो जगह होला। उनुका से ई
@@ -28,7 +28,7 @@ faq:
   - q: "का ई कहल ठीक बा कि हमनी के बाद में घरे चलल जाई?"
     a: "परिवारन आ डिमेंशिया संस्था सभ के एह पर अलग-अलग राय बा। बहुते लोग साँच तसल्ली आ मन बझवला से सुरू करेला, आ कवनो मीठ झूठ के खाली ओइसन घड़ी खातिर राखेला जब साँच कहल से खाली परेशानी बढ़ी जवना के उहाँ लोग संभाल ना सके। रउआ जवन भी चुनीं, मयालू आ एकरस रहीं, आ उनुका नजरिया के कबो मजाक मत उड़ाईं।"
   - q: "अगर उहाँ लोग घर से बाहर निकले के कोसिस करे त का करीं?"
-    a: "शांत रहीं आ रस्ता रोके के जगह उनुका साथे-साथे टहलीं; तनिक देर टहलला से अक्सर ई बेचैनी शांत हो जाला। पहिले से सुरक्षा के इंतजाम राखीं, जइसे कि नाम-पता वाला ब्रेसलेट, दरवाजा पर घंटी आ एगो हाल के फोटो। अगर उहाँ लोग कहीं निकस जाव, त तुरंत खोजल सुरू करीं, आ 15 मिनट में ना मिलला पर 112 पर फोन करीं आ बताईं कि उहाँ डिमेंशिया से जूझ रहल बानी।"
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "डॉक्टर के कब फोन करे के चाहीं?"
     a: "अगर ई रट भा उलझन अचानक सुरू हो जाव भा कुछ घंटा भा दिन में बहुते बढ़ जाव, त तुरंत डॉक्टर से बात करीं, खास तौर पर अगर बुखार, कवनो नया दवाई भा पेशाब के इन्फेक्शन के लच्छन होखे। अचानक भइल उलझन डेलिरियम हो सकेला, जवना में तुरंत डॉक्टरी मदद चाहीं। अगर केहू खतरा में होखे त तुरंत 112 पर फोन करीं।"
 sources:
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -144,7 +147,7 @@ Alzheimer's Society ई सुझाव देला कि ई रट कब �
 - एगो हाल के साफ फोटो, आ अइसन जगहन के लिस्ट जहाँ उहाँ जा सकेनी, जइसे कि पुरान घर भा काम करे के जगह।
 - भरोसा वाला पड़ोसियन के बता के राखीं, आ उनुका के आपन फोन नंबर दीं।
 
-**अगर उहाँ लोग गुम हो जाव:** तुरंत खोजल सुरू करीं; Alzheimer's Association बतावेला कि बहुते लोग 1.5 मील के दायरा में मिल जाला। अगर 15 मिनट के भीतर ना मिल पावत होखीं, त 112 पर फोन करीं आ बताईं कि उहाँ डिमेंशिया से जूझ रहल बानी। अगर केहू पर खतरा होखे त तुरंत 112 पर फोन करीं।
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## डॉक्टर के कब फोन करे के चाहीं?
 

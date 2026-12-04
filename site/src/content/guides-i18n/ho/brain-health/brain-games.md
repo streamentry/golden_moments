@@ -95,18 +95,24 @@ momo edia dala be kerere, una dainai hereva maorona e gwaurai diba lasi
 Cochrane review, idia be stadia namodia e haboua, ese computerized training
 wiki 12 eiava momo e itaia:
 
-- **Lagani 65 eiava momo, namo tau taudia:** stadia 8, tau 1,183. Davana be
-  low eiava very low quality. Haheitalai murinai maragimaragi namo diba e noho,
-  to e noho daudau, una davana maorona e lasi
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
   ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Mild cognitive impairment ida tau taudia:** stadia 8, tau 660. Stadia ta
-  ese tau taudia gabeai dementia e abia, a lasi, una e herevalaia lasi. Davana
-  be goada lasi, hereva maorona e gwaurai diba lasi
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
   ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE trial ese dahaka e davaria?
 
-ACTIVE be USstadia badana, 1998 ai e matamaia, tau 2,802, lagani 65 eiava momo, idia sibodia e nohova bona lalohadai eiava lalohadai kerere badana e lasi. Tau taudia e abia hidi group training toi lalonai ta (speed of processing, memory, eiava reasoning) eiava contact lasi group. Training be session 10 eiava maragi, wiki 5 eiava 6 lalonai. Session momo e gwauraia taudia haida ese **booster sessions** e abia diba, lagani ta bona toi murinai.
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 Speed training lalonai, tau taudia ese lalohadai gauna e itaia bona e haheitalai, nega maragimaragi lalonai, idia e namo neganai e auka.
 
@@ -120,10 +126,16 @@ Idia e davaria gaudia be inai:
 
 ### Inai davana ena daudau
 
-- Una be **speed training ta, naria tauna ida bona booster sessions**, una sibona dekenai e lao, brain games ibounai dekenai lasi.
-- Resultat maorona be **subgroup ta** amo (session ginigunadia e gwauraia bona boosters e abia diba taudia) e mai, speed group ibounai amo lasi.
-- Dementia e gwauraia **Medicare claims lalonai dainosis code** amo, tau ta ta e itaia lasi. Ginigunadia participants be 25% kahirakahira e rakaia, idia be Medicare Advantage lalonai, una dainai claims records ibounai e lasi.
-- Participants ese e matamaia neganai lalohadai kerere badana e lasi. Inai resultat ese **dementia ida e nohova tau taudia** edia games dekenai dahaka e gwaurai lasi.
+- It applies to **one specific kind of supervised speed training with booster
+  sessions**, not to brain games in general.
+- The significant result came from a **subgroup** (people who finished most of
+  the first sessions and were offered boosters), not from the whole speed group.
+- Dementia was measured using **diagnosis codes in Medicare claims**, not by
+  examining each person. About a quarter of the original participants were
+  left out because they were enrolled in Medicare Advantage, which lacks full
+  claims records.
+- Participants had no significant thinking problems when they started. The
+  results say nothing about games for people **already living with dementia**.
 
 Inai be davana namona, stadia ma haida e abia be namo. To app ta ese dementia e taravatua, una davana lasi.
 
@@ -144,7 +156,10 @@ Idia ese dina namona e habadaia diba, una be gau badana. Stadia momo e itaia dal
 - **hereva bona hebou dekenai namo maorona** (high-quality davana, stadia maragi amo);
 - quality of life, laloa bona kara dekenai **maragimaragi namo**.
 
-Namo gaudia e gwauraia be program wiki 10 kahirakahira murinai, bona stadia momo ese e noho daudau, a lasi, una e itaia lasi. Cognitive stimulation be group program, una dainai inai resultat be tau ta ese tablet ai sibona e gadaraia, una dekenai e lao diba lasi.
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 2024 Lancet Commission danu e gwauraiava, dementia ida e nohova tau taudia totona activity programs be badina, moale bona dalana e abia noho totona
 ([Lancet Commission](https://doi.org/10.1016/S0140-6736(24)01296-0)).

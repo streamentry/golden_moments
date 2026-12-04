@@ -1,19 +1,18 @@
 ---
 title: "Мозгъан ловзарш деменцех дозалла дан хуьлу?"
 seoTitle: "Мозгъан ловзарш деменцех дозалла: кхетам"
-description: "Изледованийн хаам мозгъан ловзарш деменцин ц1ахь: когнитивни стимуляци, компьютеран мозгъан тренинг, ACTIVE опыт, FTC-н Lumosity дело, сацо дешаман."
+description: "What research says about brain games and dementia: cognitive stimulation, computer brain training, the ACTIVE trial and the FTC Lumosity case, explained plainly."
 section: brain-health
 order: 3
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Цхьа мозгъан ловзар а деменцех дозалла дан хьа дакъа ца хуьлу. Компьютеран
-  мозгъан тренинг, в1аьлла, кхин тайина дукха хьарадерзар дукха. ACTIVE
-  опытан цхьа изледован гойтуш, цхьа тайина скоростан тренинг, цул тера
-  "бустер" сессиш 20 шарахь деменцин диагнозаш дукха ца хуьлу. Деменцин
-  бахьна кхеташ адамаш 4ах хиллачу групповой когнитивни стимуляци гойтуш,
-  жима, сацо дахана хьарадерзар. Ловзарш цхьаьна даха, я садоьцуш вовшах
-  хуьлу.
+  No brain game has been shown to prevent dementia. Computer brain training
+  mostly improves the tasks people practice. One study from the ACTIVE trial
+  linked a specific speed training plus booster sessions with fewer dementia
+  diagnoses over 20 years, a narrow finding. For people already living with
+  dementia, group cognitive stimulation shows small, short-term benefits.
+  Games are best enjoyed for fun and company.
 keyPoints:
   - "Мозгъан тренингийн изледованаш гойтуш, адамаш дахаран ловзарш дукха хьаьжна, амма ди кхин дахаран дакъашца ца дагуш."
   - "ACTIVE опыте, цхьа тайина скоростан тренинг а, бустер сессиш а йолу адамаш 20 шарахь деменцин диагнозаш дукха ца хилла. Бустеран йоцу скоростан тренинг, дагадар а, кхетам а тренинг бен ца гойтуш."
@@ -93,21 +92,24 @@ health: true
 Cochrane опыташ, цхьа мелла изледованаш яздеш, 12 шарахь я дукха дохкуш
 компьютеран тренинг хьалха дийцинарш:
 
-- **Сацо адамаш 65 шарахь я дукха:** 8 изледован, 1 183 адам. Кхетам
-  жима я дукха жима. Тренингийн хьалха жима хьарадерзар хуьлу, амма кхетам
-  ца хуьлу, цхьа шира ду я ца ду
-  ([Cochrane опыт, сацо адамаш](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
-- **Жима когнитивни ца дехар (MCI):** 8 изледован, 660 адам. Цхьа изледован
-  ца гойтуш, адамаш деменци дуьйцуш ду я ца ду, кхетам жима ю, цхьа
-  бечар дукха ца ю ([Cochrane опыт, MCI](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
+- **Healthy adults 65 and older:** eight trials with 1,183 people. The evidence
+  was low or very low quality. There may be a slight benefit right after
+  training, with no clear evidence that it lasts
+  ([Cochrane review, healthy older adults](https://pubmed.ncbi.nlm.nih.gov/32104914/)).
+- **People with mild cognitive impairment:** eight trials with 660 people. No
+  trial reported whether people went on to develop dementia, and the evidence
+  was too weak to draw conclusions
+  ([Cochrane review, mild cognitive impairment](https://pubmed.ncbi.nlm.nih.gov/30864747/)).
 
 ## ACTIVE изледован мила гойтуш?
 
-ACTIVE — АЦШ-н дукха изледован, 1998 шарахь хьалха лаьцна, 2 802 адам 65
-шарахь я дукха, цу чохь адамаш шен дахаран, дагадар, я кхетам дагадеш
-ца хилла. Адамаш дийцина гIанах, цхьа хьо группа тренинг: скорост (processing),
-дагадар я кхетам, я контрол группа, цуьнан кхин тренинг ца хилла. Тренинг 5-6
-ишарехь 10 сессиш дукха.
+ACTIVE is a large US trial that began in 1998 with 2,802 adults aged 65 and
+older who lived independently and did not have significant memory or thinking
+problems. People were randomly assigned to one of three
+types of small-group training (speed of processing, memory, or reasoning) or to
+a no-contact group. Training was up to ten sessions over five to six weeks. Some
+people who finished most sessions were also randomly offered **booster
+sessions** about one and three years later.
 
 Цу тренингах хьакхарна, даймахкахь ду, даймахкахь эхь ду, дагадар ду — адамаш
 хьалха хьаьжна, хан ца хуьлу.
@@ -166,10 +168,10 @@ ACTIVE — АЦШ-н дукха изледован, 1998 шарахь хьалх
   жима изледованаш);
 - жима хьарадерзар дахан хилар, садоьцуш я хийцам чохь.
 
-Хьарадерзар хьаьжна 10 кӏирас дукха программан хьалхара, жима изледованаш
-цуьнан дукха хилла ца дийцина. Когнитивни стимуляци структурированный
-группан программа ю, цу хаам ца ду, адам планшетехь цхьа ловзар дохкуш
-хилча.
+Benefits were measured mostly right after programs of about ten weeks, and few
+studies checked whether they lasted. Cognitive stimulation is a structured
+group program, so these results do not automatically apply to a person playing
+a game alone on a tablet.
 
 2024 шарахь Lancet Commission аьлла, деменци долу адамаш ловзарш даха
 дукха мила ю, садоьцуш а, маьнах а хилар яхь.

@@ -129,7 +129,7 @@ health: false
 
 Alzheimer's Association बेवहार संबंधी लक्षण वाला हर व्यक्ति खातिर गहन डॉक्टरी जाँच के सलाह देवेला, खास क के जब ई अचानक लउके। Family Caregiver Alliance भी सलाह देवेला कि पहिले डॉक्टर से सलाह लीं, काहे कि बेवहार के समस्या के पाछे कौनों चिकित्सीय कारण हो सकेला। डॉक्टर भा फार्मासिस्ट से बात कइले बिना कौनों दवाई शुरू, बंद भा बदलल ना चाहीं।
 
-अगर केहू खतरा में होखे भा कौनों मेडिकल इमरजेंसी के लक्षण होखे, त 112 पर फोन करीं। NIA सलाह देवेला कि फोन उठावे वाला के बतावल जाव कि व्यक्ति के डिमेंशिया बा।
+If anyone is in danger or there are signs of a medical emergency, call 911. The NIA suggests telling the dispatcher that the person has dementia. For immediate safety steps when anger becomes physical, see our [guide to anger and aggression in dementia](/caregiving/when-anger-becomes-aggression-with-dementia/).
 
 ## का हमनी के कुछूओ ना करीं त ठीक बा?
 

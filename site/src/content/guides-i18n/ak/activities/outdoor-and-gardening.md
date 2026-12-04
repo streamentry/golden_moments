@@ -4,8 +4,8 @@ seoTitle: "Afuw ne Nsase so Adwuma ma Dementia"
 description: "Afuw ne nsase so adwuma nhyehyɛeɛ ma dementia nnipa, wɔ mpɔn a wɔde nkaeɛ, mpɔn a wɔyɛ, ne nkwagyeɛ a ɛfa owia, hyew ne ɔhwehwɛ dwo ho."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Afuw adwuma ne nsase so bere nyinaa betumi aba dwodwo a ɛyɛ nea wɔn a wɔwɔ
   dementia ani wɔ ho ahu no hwehwɛ. Sɔ nsuo, tu nkwadaa a ɛyɛ aduro, twa
@@ -24,7 +24,7 @@ faq:
   - q: "Ɔkwan bɛn na mɛfa so ahwɛ obi a wɔwɔ dementia ma ne ho ahoma wɔ owia hyew mu?"
     a: "Fa nsase so bere a ɛyɛ anɔpa anaa anadwo, di so ntɛm, na ma nsuo bɛba daa daa. Fa mpɔn anaa ntoma a ɛyɛ dwo ahyia ho, fa ntoma a ɛyɛ tẽ ne ntoma a ɛyɛ nnyɛ wɔ ho. Nkɔsoɔ no betumi ayɛ wɔ owia hyew mu, na ɛberɛ a wɔn ho bɔ mmɔden anaa ne ho yɛ mmerɛ anaa ɛyɛ wɔn ahosu no, kɔ fie na yɛ wɔn ho hyew ntɛm."
   - q: "Sɛnea yɛbɛkɔ nsase so sɛ wɔpɛ sɛ wɔtu kwan a?"
-    a: "Tena obi no ne wo bere nyinaa, fa afuw anaa atɔ a ɛwɔ afuw a wɔatwa ho ahyia ne ɔpon a wɔde ahyɛ, na hwɛ sɛ wɔde ID kɔkɔbɔ anaa ID a wɔde hyɛ wɔn ho. Fa ɔfoto a ɛyɛ foforo ka ho. Sɛ obi no kɔ ne ho a, Alzheimer's Association kyerɛ sɛ, sɛ wɔrennya no wɔ mmɔnsɔ 15 mu a, frɛ 112."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Dɛn na ɛbɛyɛ sɛ yɛnni afuw?"
     a: "Nnua kakra wɔ mpɔn so, abɔtɔ ketewa, anaa ɔdan ketewa a ɛwɔ nnua ne nhwiren ho no ase ayɛ. Wobetumi nso akɔ sɛ wobɛhyɛ afuw a ɛwɔ mmusua mu, afuw a nnipa dodow fa di dwuma, anaa afuw a wɔne nnipa mmɔ hyia ayɛ. Sɛ wotena nsase so na wotie mmoa a wɔtoto nnwom no nso yɛ adwuma a wɔde di nsase so."
 sources:
@@ -43,6 +43,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -112,7 +115,7 @@ Hwɛ owia ho ansa na woreyɛ adwuma. NIA kyerɛ sɛ nkɔsoɔ no betumi anya [ɔy
 - **Fa sunscreen.** NIA kyerɛ sɛ wɔfa SPF 15 anaa ɔsoro, na wɔsan de sɛ ɛyɛ bere a ɛbɛyɛ.
 - **Paw ntenaeɛ a ɛsɔ.** Fa tebu a wɔde dua nnuaa ahyɛ ase wɔ dua anaa ntɔ so.
 - **Ma ɛnyɛ tenten.** Ɛberɛ ketewa a wɔde kɔ nsase so betumi ayɛ ma, titiriw bere a owia yɛ hyew.
-- **Hwɛ ɔkɔm nkrasɛm.** NIA kyerɛ sɛ ɔyareɛ a owia hyew de ba betumi ada no adi sɛ tire yɛ mmerɛ, ɔhwehwɛ dwo a ɛnyɛ yiye, nkyɛn dwo, anaa nnwoɔ. Obi a wɔwɔ dementia nnka nnɛ sɛ ɔyɛ ɔyareɛ, enti hwɛ ne ɔhyɛ ne ne tebea. Kɔ fie, fa nsuo ne asaase a ɛyɛ mmerɛ nhyɛ ne ho, na sɛ ɛnyɛ yie ntɛm a, hwehwɛ ayaresa. Sɛ owia hyew ayɛ den anaa ɔhwehwɛ dwo, ɔhyɛn anaa ne nhwɛ ayɛ fɛ, a ɛyɛ ayaresa ahohia, frɛ 112.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Owia a ɛyɛ dwo nso ka ho. Wɔ ahweaseɛ mu no, ma nsase so bere nyɛ tenten, na hwɛ sɛ wo nsa ne nan yɛ hyew na ɛnyɛ nsuo.
 
@@ -130,7 +133,7 @@ NIA [afotuo a ɛfa tu kwan ne ɔkwan a obi bɛyera](https://www.nia.nih.gov/heal
 
 Alzheimer's Association nso ka sɛ wɔmfa baabi a wobetumi akɔ hwehwɛ wɔ fie mu ne sɛ wɔ nsase so nso, ne sɛ wobɛhyehyɛ adwuma wɔ bere a obi bɛyɛ ahoɔden anaa ɔnnwene ankasa. Afuw a ɛwɔ ɔdan a wɔayɛ ho ban no betumi ayɛ nhyehyɛe a ɛfata ɛberɛ a anadwo rebɛba ho. Hwɛ yɛn [afotuo a ɛfa ahoɔden a ɛba anadwo ho](/caregiving/late-day-restlessness/).
 
-Sɛ obi no kɔ ne ho a, Alzheimer's Association kyerɛ sɛ wɔhwehwɛ mpɔtam nkyɛn ntɛm, na sɛ wɔrennya no wɔ mmɔnsɔ 15 mu a, frɛ 112. Ka kyerɛ ɔpolisifo sɛ obi no wɔ dementia.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Sɛnea yɛbɛsesa afuw adwuma sɛ nneɛma resesa a?
 

@@ -7,10 +7,11 @@ order: 18
 updated: 2026-10-25
 translatedFrom: 2026-10-25
 summary: >-
-  Dementia tauadia edia memori geimu be namo herea bema memori do idia ura
-  lasi. Match geimu oi gaukara, laulau ibounai oi hahedinaraia, tile 4 eiava 6
-  oi gaukaralaia, tamona ai oi gaukara, bona maki oi rakaia. Laulau itaia be
-  auka lasi, laloatao be auka. Moale be gau badana, diba lasi.
+  Memory games for seniors with dementia work best when they do not depend on
+  memory. Play matching games with the pictures face up, use four to six tiles,
+  play as a team and skip the score. Recognizing a picture is easier than
+  recalling one, so choose games where everything stays in view. Enjoyment,
+  not a result, is the goal.
 keyPoints:
   - "Memori geimu gunadia be kadi idia hunia, unai be dementia ia haauka gauna. Laulau ibounai oi hahedinaraia."
   - "Gau maragi, laulau badadia, bona tamona abia hidi be geimu ia namo."
@@ -18,8 +19,8 @@ keyPoints:
   - "Memori geimu ta ese dementia ia hanamoa, ia hakau, eiava ia hadokoa lasi, unai be hahedinaraia lasi. Moale bona hebou dalana dainai oi gaukara."
   - "Moale ia noho neganai oi dokona. Laulau dekenai hereva be namo gauna."
 faq:
-  - q: "Dementia tau ta dekena memori geimu dahaka be namo?"
-    a: "Laulau badadia, diba gaudia ida match geimu, [Picture pairs](/games/picture-pairs/) tile 4 eiava 6 ida. Oi itaia laulau ena rua oi davaria, unai be moale, memori testa lasi. [Find the same](/games/find-the-same/) be auka herea, laulau tamona bona abia hidi rua eiava hani."
+  - q: "What is a good memory game for someone with dementia?"
+    a: "A matching game with large, familiar pictures that can stay face up, such as Picture pairs set to four or six tiles. Finding the twin of a picture you can see is satisfying without testing short-term memory. Find the same is even simpler, with one picture to match from two to four choices."
   - q: "Memori geimu ese dementia ia durua, a?"
     a: "Memori geimu ta ese dementia ia hanamoa, ia hakau, eiava ia hadokoa lasi. Cochrane riviu ta ese ia gwau, komputa kwarana geimu ena diba be maragi, dementia ia taravatua eiava lasi unai do ita gwau lasi. Geimu be hebou negana namona ia henia diba. Moale bona hebou dainai oi abia hidi."
   - q: "Dementia tau ta ida Concentration geimu gunana ita gaukara be namo, a?"
@@ -78,7 +79,7 @@ Inai haidaua be kadi geimu, teibol geimu, bona skrin geimu dekenai idia gaukara.
 
 ### Picture pairs (laulau hedinarai ida)
 
-[Picture pairs](/games/picture-pairs/) be match geimu, laulau badadia ida, tile 4 ela 12. Laulau be hedinarai diba, unai dainai rua davaria be gau badana, gabuna laloatao lasi. Tile 4 oi hamatamaia. Ginigunana neganai tau ta be haheauka maragi ia ura bema, **Hidden pictures** oi gaukaralaia diba, to moale ia ore neganai, hedinarai dekenai oi giroa lou.
+[Picture pairs](/games/picture-pairs/) is a matching game with large pictures and 4 to 12 tiles. The pictures can stay visible, so it is about finding twins, not remembering where they were. Start with four tiles. For someone in the early stage who enjoys a bit more challenge, you can switch to **Hidden pictures**, but go back to showing pictures the moment it stops being fun.
 
 ### Find the same
 
@@ -114,7 +115,7 @@ Negana ladadia be hetohu maragi. Hari dina oi naria tauna ia moale gauna oi badi
 
 Memori geimu ta ese dementia ia hanamoa, ia hakau, eiava ia hadokoa lasi. [Cochrane riviu](https://pubmed.ncbi.nlm.nih.gov/30864747/) ta, mild cognitive impairment tauadia edia komputa kwarana geimu dekenai, ia gwau diba be maragi, dementia ia taravatua eiava lasi do ita gwau lasi. Emai [kwarana geimu bona dementia](/brain-health/brain-games/) rau ese stadia idia hahedinaraia bona idia hahedinaraia lasi gaudia ia herevalaia.
 
-Unai be geimu rakaia dalana lasi. [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) ia gwau, moale oi badinaia, kwalimu lasi. Minute 10 laulau match bona hereva be dina lalonai negana namona ta.
+That is not a reason to skip games. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/daily-care/activities) advises focusing on enjoyment, not achievement. Ten minutes of matching pictures and talking about them can be a genuinely good part of the day.
 
 ## Dementia lasi tau badadia edia memori geimu be ede?
 

@@ -4,8 +4,8 @@ seoTitle: "Majjere hakkille: o duumiima wi’aade yahde suudu"
 description: "Ko saabii neɗɗo wuurɗo e majjere hakkille wi’aade yahde suudu hay so omo suudu mum, ko mbi’ataa, kuugal deeyngal, e no reenaa mo so o etiima yaltude."
 section: caregiving
 order: 8
-updated: 2026-10-31
-translatedFrom: 2026-10-31
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   So neɗɗo wuurɗo e majjere hakkille duumiima wi’aade yahde suudu, «suudu» ena
   waawi firtude ɓuttu kisal walla nokku gila ɓooyɗo, wonaa tan galle. Taa yeddondir
@@ -28,7 +28,7 @@ faq:
   - q: "Ena moƴƴi wi’de maa min njah suudu yeeso?"
     a: "Galleeji e fedde wallooje yimɓe wuurɓe e majjere hakkille ena ceertu e ɗuum. Heewɓe ena puɗɗora ɓuttal goonga e nawrugol hakkille, tee ena cuɓa fenaande deeynde tan so goonga on waɗat mettel tan mo neɗɗo on waawataa faamde. Ko cuɓ-ɗaa fof, wonu moƴƴo tee nduumo, hoto njalu miijo makko fii ko woni goonga."
   - q: "Hol ko waɗmi so o etiima yaltude suudu?"
-    a: "Heddo, yaadu e makko, hoto haɗu mo e tikke; yaaduye seeɗa ena heewi deeynin’de ɗuum. Heɓ feere kisal law, wano baŋngal innitol, dinde dambugal, e natal makko kesol. So o majjii, fuɗɗo ɗaɓɓude mo kisa, tee noddu 112 so a heɓaani mo caggal hojomaaji 15, wi’a wonde neɗɗo on ena wuurdi e majjere hakkille."
+    a: "Stay calm and walk with them rather than blocking them; a short walk often settles the urge. Put safety steps in place ahead of time, such as an ID bracelet, door chimes and a recent photo. If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting."
   - q: "Hol nde noddat-mi safroojo?"
     a: "Noddu safroojo makko kisa so naamnal ngal walla jiigol hakkille fuɗɗiima kisan walla ɓeydiima no feewi e nder waktuuji walla balɗe seeɗa, tentinii so nguleendi ina woodi, lekki keso walla maale ñawu baafal. Jiigol hakkille kesol ena waawi wonde delirium, ɗum ena sokli ballal kisal. Noddu 112 so hay gooto ina e caɗeele."
 sources:
@@ -50,6 +50,9 @@ sources:
   - title: "Coping With Alzheimer's Behaviors: Wandering and Getting Lost"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
     publisher: "National Institute on Aging"
     url: "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning"
@@ -135,7 +138,7 @@ Mettel fuɗɗotooɗo walla ɓeydoowo kikiiɗe ena heewi wi’eede sundowning. [N
 
 ## No heddortoo e kisal so o etiima yaltude
 
-Wi’aade yahde suudu ena waawi nabde yaltugol. [Alzheimer’s Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) ena hiisaade wonde yimɓe 6 e nder 10 wuurɓe e majjere hakkille maa njalto sahaa gooto.
+Asking to go home can lead to wandering. The [Alzheimer's Association](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) estimates that six in ten people living with dementia will wander at least once.
 
 **Heɓ feere law:**
 
@@ -144,7 +147,7 @@ Wi’aade yahde suudu ena waawi nabde yaltugol. [Alzheimer’s Association](http
 - Natal makko kesol ɓadiiɗo, e doggol nokkuuji ɗi o waawi yahde, wano suudu makko ɓooyɗo walla nokku golle makko.
 - Haalan ɓadiiɓe hoolaaɓe, tee hokku ɓe tonngoode maa.
 
-**So o majjii:** fuɗɗo ɗaɓɓude mo kisa; Alzheimer’s Association ena wi’a heewɓe ena keɓee e nder maayle 1,5. So a heɓaani mo caggal hojomaaji 15, noddu 112 tee wi’a wonde neɗɗo on ena wuurdi e majjere hakkille. Noddu 112 kisa so hay gooto ina e caɗeele.
+**If they go missing:** check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a set waiting period; it also lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Tell responders the person has dementia, share the last known location and a recent photo, and follow their directions. If another helper is available, ask them to stay by the phone. Do not search unsafe places alone.
 
 ## Hol nde noddat-mi safroojo?
 

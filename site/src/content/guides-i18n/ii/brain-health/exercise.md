@@ -13,7 +13,7 @@ keyPoints:
   - "ꊨꇴꐨꅪꌠꐯꌠꉬꌬꇙꄿꌠꑞꏢꊿꎭꇬ，ꌷꌊꌠꐨꅪꄉꀋꌷꌊꌠꐨꅪꃅꑌꌠꆹꌠꇬꌌꀋꉬꄿꀋꑍ。"
   - "CDC 65 ꈎꌠꆹꄉꐛꌠꊨꇴꐨꅪꌠꌬꇙꋩꅍꇬ，ꌬꇙꌠꑞꏢ、ꌷꌊꌠꌬꇙꄉꌬꇙꄿꌠꄿꋍꌠꇬꊿꎭꇬ，ꀋꊿꌠꌬꇙꀋꉬꌋꀋꌬꇙꆏꋌꀋꑍꈌꄚ。"
   - "ꃅꑌꀋꉬꐨꅪꌠꌬꇙꇬ，ꑍꉬꌠꉢꌠ、ꀋꊿꌠꇬꄉꌷꌊꌠꌬꇙ，ꀋꆏꈁꌺꌠꌬꇙꆏꑍꇩꌠꋩꅍꆏꌋꆀꑍ。"
-  - "ꑍꈎꊿꎭꇬ 4 ꐨꅪꊿꎭ 1 ꐨꅪꆏꌌꇬꀋꉬ，ꉢꌠꌬꇙꄿꌠꄿꋍꄉꌺꌬꇙꄿꌠꋩꅍꀋꉆꌠꇬꃄꊿꎭꇬ。"
+  - "More than one in four older adults falls each year, so balance work and a safe space come first."
 faq:
   - q: "ꌬꇙꄿꌠꃅꑌꀋꉬꌠꀋꉆꌦꇬꀋꉬꄿꐥ？"
     a: "ꀋꊿꐨꅪꋍꊂꄉꀋꉬꄿꀋꑍ。ꑞꏢꉬꀋꊿꆏꌠꇬꈌꄚ，ꌬꇙꄿꐨꅪꃅꑌꀋꉬꌠꀋꉆꇬꋌꀋꑍ，ꋍꑞꏢꉬꀋꊿꆏꌠꇬꌬꇙꄿꌠꃅꑌꀋꉬꌠꀋꉆꌦꇬꀋꉬꅉꀋꈌꄚꄿꐥ。ꌬꇙꄿꌠꇬꀋꊿꌠꄜꋊꀋꑍ，ꉢꌠꌬꇙꄿꌠꇬꋌꀋꑍ。"
@@ -55,9 +55,9 @@ health: true
 
 ꑞꏢꉬꀋꊿꆏꌠꇬꋍꊂꀋꆏ：
 
-- **ꈍꑞꏢꉬꀋꊿꆏꌠꇬꋌꀋꑍꈌꄚ。** Commission ꊿꎭꇬꌠ 58 ꑞꏢꉬꀋꊿꆏꌠꇬꈌꄚ，ꌷꇈꌬꇙꄿꐨꅪꃅꑌꀋꉬꌠꀋꉆꇬ 20% ꋌꀋꑍ。ꌌꀋꉬꄿꌠꇬꌬꇙꀋꑍꐨꅪꄉꀋꊿꌠꌬꇙꄿꐨꅪꌠꊿꎭꇬꈁꌺꌠꌌꀋꉬ。
-- **ꋍꊂꇬꌷꌊꌠꇬꌌꀋꉬꄿꀋꑍ。** Commission ꈌꄚ，ꌬꇙꀋꑍꌠꇬꀋꉆꇬꌋꆀꀋꑍ，ꃅꑌꀋꉬꌠꃄꀋꉬꂴꇬꌠꃅꑌꌠꆹꌠꎭꌠꌠꇬꌋꐨꅪꇬꌬꇙꀋꑍꎭꀋꑍ。
-- **ꑞꏢꉬꀋꊿꆏꌠꇬꀋꉬꈌꄚꀋꑍ。** ꑞꏢꊿꎭꇬ，78 ꈎꌠꊨꇴꐨꅪ 945 ꐨꅪꇬꐯꌠ 5 ꈎ，ꑍꉬꌠ 2 ꑍꌬꇙꄿꌠꐨꅪꄉꀋꌷꌊꌠꐨꅪꇬꌌꀋꉬ。ꋒꌠꇬ，ꌷꌊꌠꐨꅪꃅꑌꌠꆹꌠꇬꌌꀋꉬꄿꀋꑍ。ꀋꌷꌊꌠꐨꅪꊿꎭꇬꌠꐨꅪꌋꌬꇙꄿꌠ，ꉢꌠꋍꊂꇬꌌꀋꉬꄿꀋꑍ。
+- **Observational studies point one way.** A review of 58 studies, discussed by the Commission, found that physically active people had about a 20% lower risk of dementia. The biggest difference was between people who were almost completely inactive and those who did at least some activity.
+- **The link may run both ways.** The Commission notes that being inactive may raise risk. It also notes that the early brain changes of dementia, which start years before diagnosis, may make people less active.
+- **Trials are less clear.** In one trial, 945 older adults with an average age of 78 were assigned to five years of twice-weekly supervised exercise or to a comparison group. At the end, thinking skills did not differ clearly between the groups. Many people in the comparison group were also active, which makes the result harder to read.
 
 [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know) ꈌꄚ，ꌬꇙꄿꌠꄉꃅꑌꀋꉬꌠꀋꉆꌦꇬꌠꇬꀋꉬꈌꄚꄿꐥ，ꌬꇙꄿꌠꃅꑌꀋꉬꌠꀋꉆꌦꇬꆏꋌꀋꑍꎭꀋꉬꅉꌠꑞꏢꉬꀋꊿꆏꌠꇬꀋꑍ。ꌬꇙꄿꌠꇬꌌꇬꀋꉬ、ꃅꊐꀋꉬ、ꃅꌠꀋꉆ、ꌋꀋꉬꌠꆹꌠꀋꉆꄉꃅꑌꌠꀋꉆꇬꋌꀋꑍ。ꋍꊂꀋꉆꊿꎭꇬꃅꑌꌠꆹꌠꀋꉬꌠꇬꌋꆀꀋꑍ。
 
@@ -102,7 +102,7 @@ health: true
 
 ## ꌬꇙꄿꌠꄿꋍꄉꌌꇬꀋꉬꌠꌺꌬꇙ
 
-ꌌꇬꀋꉬꌠꇬꈁꌺꌠꇬꄉꀋꉆꌠꇬ。 [CDC ꈌꄚ](https://www.cdc.gov/falls/data-research/facts-stats/index.html)，ꑍꈎꊿꎭꇬ 4 ꐨꅪꊿꎭ 1 ꐨꅪꆏꌌꇬꀋꉬ，ꋍꀋꊿꌠꐨꅪꈀꎹꂷꊨꇴꄉꀋꈌꄚ。ꀋꑍꌌꇬꀋꉬꌠꇬꌌꄜꇬꌌꇬꀋꉬꌠꀋꉆꇬꌷꌊꌠꇬꌋꆀꀋꑍ。CDC ꈌꄚꌠꀋꉆꌠꇬ：
+Falls are common and serious. The [CDC reports](https://www.cdc.gov/falls/data-research/facts-stats/index.html) that more than one in four older adults falls each year, but fewer than half tell their doctor. Falling once doubles the chance of falling again. Risk factors the CDC lists include:
 
 - ꌬꇙꌠꄉꌬꇙꌠꀋꑞꏢ
 - ꉢꌠꌬꇙꄉꌬꇙꄿꌠꄿꋍꀋꉬ
@@ -123,6 +123,6 @@ CDC ꈌꄚ，ꊨꇴꐨꅪꌌꇬꀋꉬꄉꃅꑌꌠꀋꉆꀋꆏꎭꇬ，ꈀꎹꂷ�
 
 ## ꈀꎹꂷꊨꇴꄉꀋꄐꎭꄉ
 
-ꀋꊿꌠꌬꇙꃄꀋꉬꂴꇬ，ꈀꎹꂷꊨꇴꄉꀋꄐꎭꄉꇬ，ꃅꑌꌠꀋꉆ、ꌬꇙꌠꀋꉆ、ꌬꇙꌠꀋꉆ、ꌬꇙꄿꌠꄿꋍꀋꉆꆏꃅꑌꀋꉬꐨꅪꇬꃄꊿꎭꇬ。ꈀꎹꂷꊨꇴꆏꌬꇙꄿꌠꊨꇴꌺꌬꇙꄿꌠꌬꇙꋩꅍꇬꊿꎭꄉ，ꌺꏮꌬꇙꄿꌠꄿꋍꇬꀋꉆꎭꀋꉬꌠꇬꊿꎭꀋꑍ。ꌌꇬꀋꉬꌠꇬꀋꉆꀋꉬꌋꈀꎹꂷꊨꇴꄉꈌꄚ，ꀋꊿꌠꌌꇬꀋꉬꌋꈌꄚꇬꄜꋊꀋꑍ。ꌬꇙꄿꌠꇬꀋꉆ、ꀋꉬꌠꇬꎭꀋꆏꎭꇬ，ꇈꀋꌬꇙ。ꃅꑌꌠꇈꀋꉆ、ꌬꇙꀋꉬꆏꃅꑌꌠꆹꌠꇈꀋꎭꌠꀋꆏꎭꇬ，120 ꇩꌠꄉꇈꀋꄐꎭꄉ。
+Check with a doctor before starting a new exercise routine, especially for someone who has heart or lung problems, joint pain, balance problems, or dementia. A doctor or physical therapist can suggest safe activities and check whether medicines affect balance. Tell the doctor about any fall, even one without injury. If something hurts or feels wrong during exercise, stop. For sudden chest pain, trouble breathing, or sudden confusion, call 911.
 
 ꋍꐛꌠꐥꌠꇬꈁꌺꌠꋩꅍ，ꈀꎹꂷꋩꅍꀋꑍ。ꌺꌠ [ꈀꎹꂷꌌꀋꉬꌠꋩꅍ](/medical-disclaimer/) ꊿꎭ。ꀋꊿꌠꇬꌌꀋꉬꄿꌠꇬ， [ꃅꑌꀋꉬꌠꀋꉆꌠꑞꏢꉬꀋꊿꆏꌠꇬ](/brain-health/risk-factors/) ꄉ [ꃅꑌꀋꉬꌠꀋꉆꌦꇬꀋꉬꄿꐥ](/brain-health/can-dementia-be-prevented/) ꊿꎭ。

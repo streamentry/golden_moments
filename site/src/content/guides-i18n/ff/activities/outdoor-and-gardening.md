@@ -4,8 +4,8 @@ seoTitle: "Ngesa e golle yaasin ngam majjere hakkille"
 description: "Miijooji ngaluuji ngesa e yaasin ngam yimɓe nguurɗi e majjere hakkille, e leɗɗe dow, leɗɗe e korje, e laawol kisal e nguleeki, naange e majjugol."
 section: activities
 order: 10
-updated: 2026-10-25
-translatedFrom: 2026-10-25
+updated: 2026-11-11
+translatedFrom: 2026-11-11
 summary: >-
   Ngesa e loowdi yaasin ena mbaawi wonde gollal deeyngal, anndaangal ngam mo
   toppitiiɗaa jogiiɗo majjere hakkille. Eto ndiyugol leɗɗe, remugol leɗɗe
@@ -25,7 +25,7 @@ faq:
   - q: "Hol no mi kisnira mo jogiiɗo majjere hakkille e nguleeki?"
     a: "Teelto saanga yaasin e subaka law walla kikiiɗe, waɗ ɗum juutataa, tee hokku ndiyam sahaa kala. Suɓo dowdi, kofneeru yaaju ndu, conci ɓuuɓɗi hoyɗi e diineere naange. Mawɓe ena ɓuri heɓude caɗeele nguleeki, tee jiiɓru, hunƴagol walla teeŋtugol ena mbaawi wonde maandeeji, wadde naat e suudu ngam ɓuuɓnude ɗoon e ɗoon so a yiʼii ɗum."
   - q: "Hol no min njaha yaasin so o ena heewi majjugol?"
-    a: "Wondu e neɗɗo oo sahaa fof, huutoro ngaluuji heddinaaɗi jogiiɗi damal sokiraaɗo, tee mbaɗaa o ɓornaa kartal innitol walla o jogoo innitol. Jogoraa natal makko kesal. So neɗɗo oo majjii, Alzheimer’s Association ena wasiyaa noddugol limo mballa jaawɗo nokku maa so o yiytaaka e nder hojomaaji 15."
+    a: "Stay with the person the whole time, use a fenced yard or garden with a latched gate, and make sure they wear an ID bracelet or carry ID. Keep a recent photo on hand. If the person goes missing, contact local police or emergency services promptly; do not wait a fixed number of minutes. Tell responders the person has dementia, where they were last seen and provide a recent photo."
   - q: "Hol so min alaa ngaluuji?"
     a: "Korje seeɗa e tataaje, henorde walla leɗɗe uraaɗe e taabal kisinirɗo ena yonata. Aɗa waawi kadi yillaade park, ngaluuji renndo walla ngaluuji ɓe yimɓe fof. Jooɗagol yaasin e heɗagol colli ena woni kadi gollal yaasin."
 sources:
@@ -44,6 +44,9 @@ sources:
   - title: "Wandering"
     publisher: "Alzheimer's Association"
     url: "https://www.alz.org/help-support/caregiving/stages-behaviors/wandering"
+  - title: "Living in a Cruel Limbo: A Guide to Investigating Cold Missing Person Cases"
+    publisher: "U.S. Department of Justice"
+    url: "https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline="
   - title: "Activities for dementia"
     publisher: "NHS"
     url: "https://www.nhs.uk/conditions/dementia/living-with-dementia/activities/"
@@ -113,13 +116,13 @@ Teelto saanga yaasin fawaade e weeyo. NIA ena ƴellita wonde mawɓe ena ɓuri he
 - **Huutoro diineere naange.** NIA ena wasiyaa diineere naange SPF 15 walla ɓurnde, nde waɗtitee kadi e nder ñalawma.
 - **Suɓo dowdi.** Waɗ taabal remugol les lekki walla les parasol.
 - **Waɗ ɗum juutataa.** Wakkati seeɗa yaasin ena yonata, tentinii e ñalaaɗe ɓuuɓɗe.
-- **Reento maandeeji.** NIA ena limta hoore muusu, jiiɓru, hunƴagol walla teeŋtugol ko maandeeji caɗeele nguleeki. Mo jogiiɗo majjere hakkille ena waawi wiyaani ma o sellaani, wadde ndaaraa yeeso makko e jikku makko. Naat e suudu, ɓuuɓnaa e ndiyam e lesdi ɓuuɓndi, tee ɗaɓɓu ballal safara so o sellaani ko yaawi. Njangu nguleeki, e maandeeji hono mayyere seeɗa, jiiɓru walla ɓalndu yoorndi, wulniindi, ko caɗeele mballa jaawɗo: noddu limo mballa jaawɗo nokku maa.
+- **Watch for warning signs.** The NIA lists headache, confusion, dizziness or nausea as possible signs of heat illness. A person with dementia may not tell you they feel unwell, so watch their face and behavior. Go inside, cool down with water and a cool cloth, and get medical help if they do not improve quickly. Heat stroke, with signs such as fainting, confusion, or dry, flushed skin, is a medical emergency: call 911.
 
 Jaangol ena himmi kadi. E ndungu, waɗ saanga yaasin yo juut, tee mbaɗaa juuɗe e koyɗe ena ɓuuɓi, ena njoori.
 
 ## Hol no mi waɗira e majjugol so min njahi yaasin?
 
-Wondu e neɗɗo oo sahaa kala nde o woni yaasin. Alzheimer's Association ena wiya [yimɓe 6 e nder 10 nguurɓe e majjere hakkille](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) maa majju seeɗa laawol gootol, tee heewɓe ena waɗa ɗum goɗngol. Ɗum ena waawi heɓaade e kala tolno.
+Stay with the person whenever they are outdoors. The Alzheimer's Association says [six in 10 people living with dementia](https://www.alz.org/help-support/caregiving/stages-behaviors/wandering) will wander at least once, and many do so more than once. It can happen at any stage.
 
 [Wasiyaaji NIA ngam majjugol e majjugol laawol](https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/wandering-and-alzheimers-disease) ena jeyaa heen:
 
@@ -131,7 +134,7 @@ Wondu e neɗɗo oo sahaa kala nde o woni yaasin. Alzheimer's Association ena wiy
 
 Alzheimer’s Association ena wasiyaa kadi waɗugol nokkuuji nder suudu e yaasin ɗi mbaawaa wejjitaade e kisal, e teeltagol golle e saanga ñalawma nde jaabgol ɓuri heewde. Yaawugol e ngaluuji kisɗi, heddinaaɗi ena waawi moƴƴude wonande jaabgol kikiiɗe. Yiy deftere amen [jaabgol kikiiɗe](/caregiving/late-day-restlessness/).
 
-So neɗɗo oo majjii, Alzheimer's Association ena wasiyaa ɗaɓɓude nokku ɓadɗo oo ɗoon e ɗoon tee noddude limo mballa jaawɗo nokku maa so o yiytaaka e nder hojomaaji 15. Haalan polis wonde neɗɗo oo ena jogii majjere hakkille.
+If the person goes missing, check nearby safe places while contacting local police or emergency services promptly. Do not wait a fixed number of minutes before reporting. A 2021 [U.S. Department of Justice journal article on missing-person investigations](https://www.justice.gov/usdoj-media/usao/media/1134031/dl?inline=) says law-enforcement agencies should not require a fixed waiting period and lists dementia-like symptoms as a high-risk concern. Local reporting procedures vary. Share when and where the person was last seen, what they are wearing and a recent photo. Follow local responders' directions; do not search unsafe places alone.
 
 ## Hol no mi waylitira ngaluuji so geɗe mbaylii?
 
