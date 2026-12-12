@@ -6,13 +6,12 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
-import 'package:golden_moments/features/reminders/presentation/reminder_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
@@ -246,8 +245,14 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
               title: l10n.momentsReminders,
               leadingIcon: GmMIcon.bell,
               value: _reminders == null ? null : onOff(_reminders!),
-              onTap: () =>
-                  unawaited(_open(ReminderPage(native: widget.native))),
+              onTap: () => unawaited(
+                _open(
+                  MomentsRemindersPage(
+                    native: widget.native,
+                    store: widget.reminderStore,
+                  ),
+                ),
+              ),
             ),
         ],
       ),
@@ -261,7 +266,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
           MomentsCarerRow(
             title: l10n.momentsHelpAndContact,
             leadingIcon: GmMIcon.help,
-            onTap: () => unawaited(_open(const HelpPrivacyPage())),
+            onTap: () => unawaited(_open(const MomentsHelpPage())),
           ),
           MomentsCarerRow(
             title: l10n.momentsShareApp,

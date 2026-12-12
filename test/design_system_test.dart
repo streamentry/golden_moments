@@ -1007,6 +1007,7 @@ void main() {
         'moments-tablet-tile-max-landscape': gmMTabletTileMaxLandscape,
         'moments-carer-list-width': gmMCarerListWidth,
         'moments-theme-more-max-width': gmMThemeMoreMaxWidth,
+        'moments-carer-nav-height': gmMCarerNavHeight,
         'moments-choice-min-height': gmMChoiceMinHeight,
         'moments-choice-figure': gmMChoiceFigure,
         'moments-interest-photo': gmMInterestPhoto,

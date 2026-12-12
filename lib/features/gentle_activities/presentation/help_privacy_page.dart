@@ -43,6 +43,32 @@ Future<bool> openStorePage(String url) async {
   }
 }
 
+/// The words that report what happened to a share.
+String helpShareStatusText(AppLocalizations l10n, ShareOutcome outcome) =>
+    switch (outcome) {
+      ShareOutcome.shared => l10n.helpStatusShared,
+      ShareOutcome.dismissed => l10n.helpStatusDismissed,
+      ShareOutcome.unknown => l10n.helpStatusUnknown,
+    };
+
+/// Asks for a note, shown exactly as it will be shared. Null when cancelled
+/// or empty.
+Future<String?> askForHelpNote(BuildContext context) async {
+  final note = await showDialog<String>(
+    context: context,
+    builder: (context) => const HelpNoteDialog(),
+  );
+  if (note == null || note.trim().isEmpty) return null;
+  return note;
+}
+
+/// Asks which problem to report. Null when cancelled.
+Future<ProblemKind?> askForHelpProblem(BuildContext context) =>
+    showDialog<ProblemKind>(
+      context: context,
+      builder: (context) => const HelpProblemDialog(),
+    );
+
 /// Offline help, privacy and support (GM-031, GM-034). Everything here is
 /// local text. Nothing leaves the app unless the person reviews it and
 /// chooses a destination in the system share sheet; reaching support is
@@ -71,21 +97,12 @@ class _HelpPrivacyPageState extends State<HelpPrivacyPage> {
     final outcome = await widget.sharer(text, subject);
     if (!mounted) return;
     final l10n = context.l10n;
-    setState(
-      () => _status = switch (outcome) {
-        ShareOutcome.shared => l10n.helpStatusShared,
-        ShareOutcome.dismissed => l10n.helpStatusDismissed,
-        ShareOutcome.unknown => l10n.helpStatusUnknown,
-      },
-    );
+    setState(() => _status = helpShareStatusText(l10n, outcome));
   }
 
   Future<void> _writeNote() async {
-    final note = await showDialog<String>(
-      context: context,
-      builder: (context) => const _NoteDialog(),
-    );
-    if (note == null || note.trim().isEmpty || !mounted) return;
+    final note = await askForHelpNote(context);
+    if (note == null || !mounted) return;
     await _send(feedbackMessage(note), context.l10n.helpNoteSubject);
   }
 
@@ -96,10 +113,7 @@ class _HelpPrivacyPageState extends State<HelpPrivacyPage> {
   }
 
   Future<void> _reportProblem() async {
-    final kind = await showDialog<ProblemKind>(
-      context: context,
-      builder: (context) => const _ProblemDialog(),
-    );
+    final kind = await askForHelpProblem(context);
     if (kind == null || !mounted) return;
     await _send(
       diagnosticSummary(kind, context.l10n),
@@ -210,14 +224,14 @@ class _HelpPrivacyPageState extends State<HelpPrivacyPage> {
 }
 
 /// The person reads the exact words before choosing where they go.
-class _NoteDialog extends StatefulWidget {
-  const new();
+class HelpNoteDialog extends StatefulWidget {
+  const new({super.key});
 
   @override
-  State<_NoteDialog> createState() => _NoteDialogState();
+  State<HelpNoteDialog> createState() => _HelpNoteDialogState();
 }
 
-class _NoteDialogState extends State<_NoteDialog> {
+class _HelpNoteDialogState extends State<HelpNoteDialog> {
   final _controller = TextEditingController();
 
   @override
@@ -275,14 +289,14 @@ class _NoteDialogState extends State<_NoteDialog> {
   }
 }
 
-class _ProblemDialog extends StatefulWidget {
-  const new();
+class HelpProblemDialog extends StatefulWidget {
+  const new({super.key});
 
   @override
-  State<_ProblemDialog> createState() => _ProblemDialogState();
+  State<HelpProblemDialog> createState() => _HelpProblemDialogState();
 }
 
-class _ProblemDialogState extends State<_ProblemDialog> {
+class _HelpProblemDialogState extends State<HelpProblemDialog> {
   ProblemKind _kind = ProblemKind.somethingElse;
 
   @override

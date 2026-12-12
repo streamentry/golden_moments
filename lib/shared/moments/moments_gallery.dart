@@ -4,7 +4,7 @@ import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Developer gallery for the Moments redesign: every shared widget and state
-/// and all 26 icons, in the player and carer areas, with a high-contrast
+/// and all 27 icons, in the player and carer areas, with a high-contrast
 /// switch.
 ///
 /// Shown only in a build with both `GM_REDESIGN` and `GM_GALLERY` set. Its
@@ -43,7 +43,7 @@ class _MomentsGalleryState extends State<MomentsGallery> {
                     MomentsCarerRow(
                       title: 'High contrast',
                       leadingIcon: GmMIcon.eye,
-                      trailing: Switch(
+                      trailing: Switch.adaptive(
                         value: _highContrast,
                         onChanged: (value) =>
                             setState(() => _highContrast = value),
@@ -227,7 +227,7 @@ class _CarerSamples extends StatelessWidget {
             ),
             MomentsCarerRow(
               title: 'Fade other pictures after a while',
-              trailing: Switch(value: true, onChanged: (_) {}),
+              trailing: Switch.adaptive(value: true, onChanged: (_) {}),
             ),
           ],
         ),

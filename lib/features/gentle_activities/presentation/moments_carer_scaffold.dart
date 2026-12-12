@@ -30,6 +30,7 @@ class MomentsCarerScaffold extends StatelessWidget {
     required this.children,
     super.key,
     this.back = false,
+    this.backLabel,
     this.topEnd,
     this.topStart,
     this.intro,
@@ -40,8 +41,12 @@ class MomentsCarerScaffold extends StatelessWidget {
   final String title;
   final List<Widget> children;
 
-  /// Show the back link to the carer area.
+  /// Show the back link.
   final bool back;
+
+  /// The page the back link returns to, as the hi-fi names it ("Settings"
+  /// under Language · Display · Privacy). Defaults to the carer area.
+  final String? backLabel;
 
   /// Plain text at the top start instead of the back link ("Step 1 of 3").
   final Widget? topStart;
@@ -100,7 +105,7 @@ class MomentsCarerScaffold extends StatelessWidget {
                             : MainAxisAlignment.end,
                         children: [
                           if (showBack)
-                            const Flexible(child: _BackToCarerArea()),
+                            Flexible(child: _Back(label: backLabel)),
                           if (topStart != null) Flexible(child: topStart!),
                           if (topEnd != null)
                             Flexible(
@@ -127,14 +132,7 @@ class MomentsCarerScaffold extends StatelessWidget {
             ),
             if (intro != null) ...[
               const SizedBox(height: gmMStackTight),
-              MomentsCappedText(
-                intro!,
-                carer: true,
-                style: theme.textTheme.bodyLarge?.copyWith(
-                  color: scheme.onSurfaceVariant,
-                ),
-                cap: gmMCapBody,
-              ),
+              MomentsCarerNote(intro!),
             ],
             const SizedBox(height: gmMSheetInset),
             ...children,
@@ -194,12 +192,50 @@ class MomentsCarerScaffold extends StatelessWidget {
               ),
             );
           }
+          // Carer pages sit closer to the screen edges and the top than the
+          // first run's steps, as in the hi-fi (16 at the sides, the top row
+          // right under the status bar).
+          // The page scrolls under the home indicator, so a long list ends
+          // at the screen's edge, not on a hard line above it; its end is
+          // padded clear of the indicator.
+          final safeBottom = bottom == null
+              ? MediaQuery.paddingOf(context).bottom
+              : 0.0;
           final page = SingleChildScrollView(
-            padding: const EdgeInsets.all(gmMSheetInset),
+            padding: form
+                ? EdgeInsets.fromLTRB(
+                    gmMSheetInset,
+                    gmMSheetInset,
+                    gmMSheetInset,
+                    gmMSheetInset + safeBottom,
+                  )
+                : EdgeInsets.fromLTRB(
+                    gmMBoxInset,
+                    0,
+                    gmMBoxInset,
+                    gmMSheetInset + safeBottom,
+                  ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                ?topRow,
+                // As the hi-fi: a 60 bar right under the status bar with the
+                // link centred in it, then the title 8 below.
+                if (topRow != null && form)
+                  topRow
+                else if (topRow != null)
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(
+                      minHeight: gmMCarerNavHeight,
+                    ),
+                    child: Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: topRow,
+                    ),
+                  )
+                // In the iPad's right pane the hi-fi keeps the bar, its Back
+                // hidden, so the page title lines up with "Carer area".
+                else if (inPane && !form)
+                  const SizedBox(height: gmMCarerNavHeight),
                 const SizedBox(height: gmMStackTight),
                 ...content,
               ],
@@ -209,6 +245,7 @@ class MomentsCarerScaffold extends StatelessWidget {
           return Scaffold(
             backgroundColor: theme.scaffoldBackgroundColor,
             body: SafeArea(
+              bottom: false,
               // Top, not centre: a short page must not float down the screen.
               child: Align(
                 alignment: inPane
@@ -226,11 +263,14 @@ class MomentsCarerScaffold extends StatelessWidget {
                             ColoredBox(
                               color: theme.scaffoldBackgroundColor,
                               child: Padding(
-                                padding: const EdgeInsets.fromLTRB(
+                                // The bar keeps clear of the home indicator,
+                                // as before the page scrolled under it.
+                                padding: EdgeInsets.fromLTRB(
                                   gmMSheetInset,
                                   gmMStackTight,
                                   gmMSheetInset,
-                                  gmMSheetInset,
+                                  gmMSheetInset +
+                                      MediaQuery.paddingOf(context).bottom,
                                 ),
                                 child: bar,
                               ),
@@ -263,7 +303,7 @@ class MomentsCarerTextButton extends StatelessWidget {
     return TextButton(
       style: TextButton.styleFrom(
         minimumSize: const Size(gmTargetMin, gmTargetPrimary),
-        padding: const EdgeInsets.symmetric(horizontal: gmMStack),
+        padding: const EdgeInsets.symmetric(horizontal: gmMStackTight),
         foregroundColor: color,
       ),
       onPressed: onTap,
@@ -278,7 +318,7 @@ class MomentsCarerTextButton extends StatelessWidget {
             child: MomentsCappedText(
               label,
               carer: true,
-              style: theme.textTheme.labelLarge?.copyWith(color: color),
+              style: theme.textTheme.labelMedium?.copyWith(color: color),
               cap: gmMCapButton,
             ),
           ),
@@ -288,23 +328,55 @@ class MomentsCarerTextButton extends StatelessWidget {
   }
 }
 
-class _BackToCarerArea extends StatelessWidget {
-  const new();
+class _Back extends StatelessWidget {
+  const new({this.label});
+
+  final String? label;
 
   @override
   Widget build(BuildContext context) => MomentsCarerTextButton(
-    label: context.l10n.momentsCarerArea,
-    icon: GmMIcon.arrowLeft,
+    label: label ?? context.l10n.momentsCarerArea,
+    icon: GmMIcon.chevronLeft,
     onTap: () => Navigator.of(context).maybePop(),
   );
 }
 
-/// A group heading, a card of rows and the space below it: 8 / 24 / 16.
+/// The small grey note of a carer page: the line under the title and the
+/// footnote under a group. 17 regular, the text floor, as the hi-fi's notes.
+class MomentsCarerNote extends StatelessWidget {
+  const new(this.text, {super.key});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return MomentsCappedText(
+      text,
+      carer: true,
+      // The small size is bold in the theme; Atkinson is a variable font, so
+      // the weight is set on its axis too.
+      style: theme.textTheme.bodySmall?.copyWith(
+        fontWeight: FontWeight.w400,
+        fontVariations: const [FontVariation.weight(400)],
+        height: theme.textTheme.bodyLarge?.height,
+        color: theme.colorScheme.onSurfaceVariant,
+      ),
+      cap: gmMCapSmall,
+    );
+  }
+}
+
+/// A group heading, a card of rows, its notes and the space below it.
 class MomentsCarerGroup extends StatelessWidget {
-  const new({required this.rows, super.key, this.label});
+  const new({required this.rows, super.key, this.label, this.notes = const []});
 
   final String? label;
   final List<Widget> rows;
+
+  /// Small notes right under the card (8 apart), as the hi-fi's footnotes;
+  /// the next group still starts 24 below.
+  final List<Widget> notes;
 
   @override
   Widget build(BuildContext context) {
@@ -315,8 +387,34 @@ class MomentsCarerGroup extends StatelessWidget {
         children: [
           if (label != null) MomentsCarerGroupLabel(label!),
           MomentsCarerCard(rows: rows),
+          for (final note in notes) ...[
+            const SizedBox(height: gmMStackTight),
+            note,
+          ],
         ],
       ),
+    );
+  }
+}
+
+/// The carer switch, as in the hi-fi: the platform's own switch on iOS with a
+/// green track when on and the resting border colour when off (the iOS light
+/// grey is under 3:1 on white), and a white knob.
+class MomentsCarerSwitch extends StatelessWidget {
+  const new({required this.value, required this.onChanged, super.key});
+
+  final bool value;
+  final ValueChanged<bool>? onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Switch.adaptive(
+      value: value,
+      onChanged: onChanged,
+      activeTrackColor: scheme.primary,
+      inactiveTrackColor: scheme.outline,
+      thumbColor: WidgetStatePropertyAll(scheme.surface),
     );
   }
 }

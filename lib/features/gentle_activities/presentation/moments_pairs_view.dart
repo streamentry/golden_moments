@@ -138,12 +138,16 @@ class MomentsPairsView extends StatelessWidget {
             );
             final boardWidget = _Board(view: this, metrics: metrics);
             final List<Widget> content;
+            Widget? dockedIdea;
             if (!tablet) {
               content = [
                 heading,
                 const SizedBox(height: gmMSheetInset),
                 boardWidget,
-                if (ideaBox != null) ...[
+                // A finished board hands the room under it to the end
+                // buttons; the idea comes back on the picture moment. Kept,
+                // the pinned buttons cut it in half.
+                if (ideaBox != null && finish == null) ...[
                   const SizedBox(height: gmMSheetInset),
                   ideaBox,
                 ],
@@ -159,15 +163,18 @@ class MomentsPairsView extends StatelessWidget {
                         heading,
                         const SizedBox(height: gmMSheetInset),
                         boardWidget,
-                        if (ideaBox != null) ...[
-                          const SizedBox(height: gmMSheetInset),
-                          ideaBox,
-                        ],
                       ],
                     ),
                   ),
                 ),
               ];
+              // As the hi-fi: the idea sits at the bottom of the sheet and
+              // the board is centred in the room above it.
+              if (ideaBox != null && finish == null) {
+                dockedIdea = Center(
+                  child: SizedBox(width: metrics.width, child: ideaBox),
+                );
+              }
             } else {
               final column = ideaBox != null && ideaOpen;
               final groupWidth =
@@ -232,7 +239,6 @@ class MomentsPairsView extends StatelessWidget {
                   ),
               ];
             }
-            final bottom = MediaQuery.paddingOf(context).bottom;
             // The top bar and the end buttons are pinned outside the scroll
             // area: when the board is finished nothing above it moves, and
             // at large text the way to stop stays on screen.
@@ -242,7 +248,15 @@ class MomentsPairsView extends StatelessWidget {
                   child: SizedBox(
                     width: width,
                     child: Padding(
-                      padding: const EdgeInsets.all(gmMBoxInset),
+                      // As the hi-fi: just under the status bar, the sheet
+                      // a little further below.
+                      // On iPad the hi-fi keeps 24 from the sides.
+                      padding: EdgeInsets.fromLTRB(
+                        tablet ? gmMSheetInset : gmMBoxInset,
+                        gmMStackTight,
+                        tablet ? gmMSheetInset : gmMBoxInset,
+                        gmMSheetInset,
+                      ),
                       child: _topRow(l10n),
                     ),
                   ),
@@ -261,29 +275,58 @@ class MomentsPairsView extends StatelessWidget {
                         child: Column(
                           children: [
                             Expanded(
-                              child: SingleChildScrollView(
-                                padding: EdgeInsets.fromLTRB(
-                                  gmMSheetInset,
-                                  gmMSheetInset,
-                                  gmMSheetInset,
-                                  finish == null
-                                      ? gmMSheetInset + bottom
-                                      : gmMSheetInset,
-                                ),
-                                child: Column(
-                                  crossAxisAlignment:
-                                      CrossAxisAlignment.stretch,
-                                  children: content,
-                                ),
+                              child: LayoutBuilder(
+                                builder: (context, area) =>
+                                    SingleChildScrollView(
+                                      padding: const EdgeInsets.all(
+                                        gmMSheetInset,
+                                      ),
+                                      child: dockedIdea == null
+                                          ? Column(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.stretch,
+                                              children: content,
+                                            )
+                                          : ConstrainedBox(
+                                              constraints: BoxConstraints(
+                                                minHeight: max(
+                                                  0,
+                                                  area.maxHeight -
+                                                      gmMSheetInset * 2,
+                                                ),
+                                              ),
+                                              // The board sits centred above
+                                              // the idea, which keeps to the
+                                              // bottom.
+                                              child: Column(
+                                                mainAxisAlignment:
+                                                    MainAxisAlignment
+                                                        .spaceBetween,
+                                                crossAxisAlignment:
+                                                    CrossAxisAlignment.stretch,
+                                                children: [
+                                                  const SizedBox.shrink(),
+                                                  ...content,
+                                                  Padding(
+                                                    padding:
+                                                        const EdgeInsets.only(
+                                                          top: gmMSheetInset,
+                                                        ),
+                                                    child: dockedIdea,
+                                                  ),
+                                                ],
+                                              ),
+                                            ),
+                                    ),
                               ),
                             ),
                             if (finish != null)
                               Padding(
-                                padding: EdgeInsets.fromLTRB(
+                                padding: const EdgeInsets.fromLTRB(
                                   gmMSheetInset,
                                   0,
                                   gmMSheetInset,
-                                  gmMSheetInset + bottom,
+                                  gmMSheetInset,
                                 ),
                                 child: Center(
                                   child: SizedBox(
@@ -403,8 +446,7 @@ class MomentsPairsView extends StatelessWidget {
         heading.reduce(max) +
         // The gap above the idea box goes with it.
         gmMSheetInset * (below ? 2 : 1) +
-        ideaBox +
-        MediaQuery.paddingOf(context).bottom;
+        ideaBox;
   }
 }
 

@@ -21,8 +21,8 @@ from gen_moments_icons import (  # noqa: E402
 
 
 class TestIconOrder(unittest.TestCase):
-    def test_has_26_entries(self):
-        self.assertEqual(len(ICON_ORDER), 26)
+    def test_has_27_entries(self):
+        self.assertEqual(len(ICON_ORDER), 27)
 
     def test_no_duplicate_svg_names(self):
         svg_names = [svg for svg, _ in ICON_ORDER]
@@ -204,7 +204,7 @@ class TestGenerateMatchesCheckedIn(unittest.TestCase):
             )
 
     def test_no_svg_uses_unsupported_command(self):
-        """All 26 SVGs parse without ValueError (no C, Q, S, etc.)."""
+        """All 27 SVGs parse without ValueError (no C, Q, S, etc.)."""
         generate(ROOT)  # raises ValueError on unsupported command
 
 

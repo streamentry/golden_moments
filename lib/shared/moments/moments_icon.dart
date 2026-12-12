@@ -82,6 +82,7 @@ enum GmMIcon {
   // Move group
   arrowLeft,
   arrowRight,
+  chevronLeft,
   chevronRight,
   close,
   plus,

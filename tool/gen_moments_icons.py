@@ -28,6 +28,7 @@ ICON_ORDER = [
     # Move
     ("arrow-left",   "arrowLeft"),
     ("arrow-right",  "arrowRight"),
+    ("chevron-left", "chevronLeft"),
     ("chevron-right","chevronRight"),
     ("close",        "close"),
     ("plus",         "plus"),
