@@ -66,10 +66,7 @@ Future<void> _pump(
 }
 
 Finder get _scene => find.byWidgetPredicate(
-  (w) =>
-      w is DecoratedBox &&
-      w.decoration is BoxDecoration &&
-      (w.decoration as BoxDecoration).image?.image == momentsHomeScene,
+  (w) => w is MomentsSceneImage && w.image == momentsHomeScene,
 );
 
 void main() {
@@ -214,10 +211,14 @@ void main() {
 
     testWidgets('fit and paper colour reach the picture', (tester) async {
       await pumpWith(tester);
-      final decoration =
-          tester.widget<DecoratedBox>(_scene).decoration as BoxDecoration;
-      expect(decoration.image?.fit, BoxFit.contain);
-      expect(decoration.color, gmMPlayerTextSecondary);
+      expect(tester.widget<MomentsSceneImage>(_scene).fit, BoxFit.contain);
+      final behind = tester.widget<DecoratedBox>(
+        find.ancestor(of: _scene, matching: find.byType(DecoratedBox)).first,
+      );
+      expect(
+        (behind.decoration as BoxDecoration).color,
+        gmMPlayerTextSecondary,
+      );
     });
 
     testWidgets('a label names the picture; without one it is silent', (

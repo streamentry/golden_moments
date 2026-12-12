@@ -112,26 +112,33 @@ class MomentsSceneImage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final paper = Theme.of(context).colorScheme.surfaceContainerLowest;
+    // Positioned.fill: the picture fills its place but adds no size of its
+    // own, so it never stretches an IntrinsicHeight around it.
     return ExcludeSemantics(
-      child: Image(
-        image: image,
-        fit: fit,
-        alignment: alignment,
-        width: double.infinity,
-        height: double.infinity,
-        opacity: opacity == 1 ? null : AlwaysStoppedAnimation(opacity),
-        gaplessPlayback: true,
-        frameBuilder: (context, child, frame, synchronous) {
-          if (synchronous) return child;
-          return _SceneFade(
-            paper: paper,
-            dots: placeholderDots,
-            loaded: frame != null,
-            child: child,
-          );
-        },
-        // A scene that cannot be read stays calm green paper.
-        errorBuilder: (_, _, _) => ColoredBox(color: paper),
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          Positioned.fill(
+            child: Image(
+              image: image,
+              fit: fit,
+              alignment: alignment,
+              opacity: opacity == 1 ? null : AlwaysStoppedAnimation(opacity),
+              gaplessPlayback: true,
+              frameBuilder: (context, child, frame, synchronous) {
+                if (synchronous) return child;
+                return _SceneFade(
+                  paper: paper,
+                  dots: placeholderDots,
+                  loaded: frame != null,
+                  child: child,
+                );
+              },
+              // A scene that cannot be read stays calm green paper.
+              errorBuilder: (_, _, _) => ColoredBox(color: paper),
+            ),
+          ),
+        ],
       ),
     );
   }
