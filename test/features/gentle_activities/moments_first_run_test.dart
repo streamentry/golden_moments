@@ -485,7 +485,10 @@ void main() {
           expect(button.left, greaterThanOrEqualTo(590));
           expect(button.width, lessThanOrEqualTo(gmMTabletSideColumn));
         } else {
-          expect(button.width, gmMTabletSheetWidth);
+          expect(
+            tester.getRect(find.byType(MomentsSheet)).width,
+            gmMTabletSheetWidth,
+          );
           expect(button.center.dx, closeTo(410, 1));
         }
       });

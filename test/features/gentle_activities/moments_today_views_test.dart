@@ -199,7 +199,9 @@ void main() {
     ) async {
       await _pumpHome(tester, _moment, size: const Size(820, 1180));
       var button = tester.getRect(find.byType(MomentsPrimaryButton));
-      expect(button.width, gmMTabletSheetWidth);
+      final sheet = tester.getRect(find.byType(MomentsSheet));
+      expect(sheet.width, gmMTabletSheetWidth);
+      expect(sheet.center.dx, closeTo(410, 1));
       expect(button.center.dx, closeTo(410, 1));
       // Take a break stays on the picture, at its bottom end.
       var corner = tester.getRect(find.byType(MomentsRoundIconButton));

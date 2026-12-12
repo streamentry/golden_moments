@@ -16,8 +16,10 @@ const double momentsSceneMinFraction = 0.35;
 /// the screen short, the whole page scrolls instead of overflowing. On a
 /// wide screen the content is centred at most [gmMSheetMaxWidth] wide.
 ///
-/// On an iPad held upright the content is centred at most
-/// [gmMTabletSheetWidth] wide at the bottom. On an iPad on its side the
+/// On an iPad held upright the picture fills the whole screen behind and the
+/// content is a rounded sheet [gmMTabletSheetWidth] wide, docked at the
+/// bottom centre (the picture is shown whole, on [sceneBackground], above the
+/// sheet when [sceneFit] is not cover). On an iPad on its side the
 /// screen splits 50/50: the picture on the start half, the content on the
 /// sheet colour on the other half in a column at most
 /// [gmMTabletSideColumn] wide, centred in that half. Back and the corner
@@ -76,17 +78,25 @@ class MomentsSceneLayout extends StatelessWidget {
     final form = MomentsFormFactor.from(context);
     return Scaffold(
       backgroundColor: scheme.surface,
-      body: form.isLandscape ? _split(context) : _stacked(context, form),
+      body: switch (form) {
+        MomentsFormFactor.tabletLandscape => _split(context),
+        MomentsFormFactor.tabletPortrait => _docked(context),
+        MomentsFormFactor.phone => _stacked(context),
+      },
     );
   }
 
   /// The picture's Back button and corner actions, laid over it.
-  Widget _pictureStack(BuildContext context, {required bool rounded}) {
+  Widget _pictureStack(
+    BuildContext context, {
+    required bool rounded,
+    bool withPicture = true,
+  }) {
     final topInset = MediaQuery.paddingOf(context).top;
     return Stack(
       fit: StackFit.expand,
       children: [
-        _picture(rounded: rounded),
+        if (withPicture) _picture(rounded: rounded),
         if (onBack != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
@@ -111,10 +121,69 @@ class MomentsSceneLayout extends StatelessWidget {
     );
   }
 
-  /// Phone and iPad upright: the picture on top, the content below.
-  Widget _stacked(BuildContext context, MomentsFormFactor form) {
+  /// iPad upright: the picture behind everything, the content on a sheet
+  /// docked at the bottom centre. Back and the corner actions sit on the
+  /// picture above the sheet. Too little room scrolls the page.
+  Widget _docked(BuildContext context) {
+    final padding = MediaQuery.paddingOf(context);
+    final whole = sceneFit != BoxFit.cover;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        if (!whole)
+          _picture(rounded: false)
+        else if (sceneBackground != null)
+          ColoredBox(color: sceneBackground!),
+        LayoutBuilder(
+          builder: (context, viewport) => SingleChildScrollView(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: viewport.maxHeight),
+              child: IntrinsicHeight(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(
+                          minHeight:
+                              viewport.maxHeight * momentsSceneMinFraction,
+                        ),
+                        child: _pictureStack(
+                          context,
+                          rounded: false,
+                          withPicture: whole,
+                        ),
+                      ),
+                    ),
+                    Padding(
+                      padding: EdgeInsets.fromLTRB(
+                        gmMSheetMargin,
+                        gmMSection,
+                        gmMSheetMargin,
+                        gmMSheetInset + padding.bottom,
+                      ),
+                      child: Center(
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(
+                            maxWidth: gmMTabletSheetWidth,
+                          ),
+                          child: MomentsSheet(children: children),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+
+  /// Phone: the picture on top, the content below.
+  Widget _stacked(BuildContext context) {
     final bottomInset = MediaQuery.paddingOf(context).bottom;
-    final maxWidth = form.isTablet ? gmMTabletSheetWidth : gmMSheetMaxWidth;
     return LayoutBuilder(
       builder: (context, viewport) => SingleChildScrollView(
         child: ConstrainedBox(
@@ -142,7 +211,9 @@ class MomentsSceneLayout extends StatelessWidget {
                   ),
                   child: Center(
                     child: ConstrainedBox(
-                      constraints: BoxConstraints(maxWidth: maxWidth),
+                      constraints: const BoxConstraints(
+                        maxWidth: gmMSheetMaxWidth,
+                      ),
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
                         crossAxisAlignment: CrossAxisAlignment.stretch,

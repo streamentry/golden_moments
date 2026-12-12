@@ -286,6 +286,12 @@ void main() {
       expect(next.center.dx, greaterThan(410));
       final back = tester.getRect(find.byType(MomentsRoundIconButton));
       expect(back.left, lessThan(40));
+      // A 560 sheet docked at the bottom centre; the picture above it.
+      final sheet = tester.getRect(find.byType(MomentsSheet));
+      expect(sheet.width, gmMTabletSheetWidth);
+      expect(sheet.center.dx, closeTo(410, 1));
+      expect(sheet.bottom, greaterThan(1180 - 40));
+      expect(back.bottom, lessThan(sheet.top));
     });
 
     testWidgets('on its side: picture left, the same content right', (

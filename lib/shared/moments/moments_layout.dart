@@ -28,9 +28,10 @@ enum MomentsFormFactor {
   /// [size] (before the sheet's own inset is taken off each side).
   static double sceneContentWidth(Size size) => switch (of(size)) {
     phone => math.min(size.width - 2 * gmMSheetInset, gmMSheetMaxWidth),
+    // The sheet is 560 wide including its own inset.
     tabletPortrait => math.min(
       size.width - 2 * gmMSheetInset,
-      gmMTabletSheetWidth,
+      gmMTabletSheetWidth - 2 * gmMSheetInset,
     ),
     tabletLandscape => math.min(
       size.width / 2 - 2 * gmMSheetInset,

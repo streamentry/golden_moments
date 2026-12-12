@@ -144,10 +144,14 @@ void main() {
       tester,
     ) async {
       await _pump(tester, size: const Size(820, 1180));
+      final sheet = tester.getRect(find.byType(MomentsSheet));
+      expect(sheet.width, gmMTabletSheetWidth);
+      expect(sheet.center.dx, closeTo(410, 1));
+      // Docked at the bottom, the picture fills the whole screen behind it.
+      expect(sheet.bottom, greaterThan(1180 - 40));
+      expect(tester.getRect(_scene), const Rect.fromLTWH(0, 0, 820, 1180));
       final button = tester.getRect(find.byType(MomentsOutlineButton));
-      expect(button.width, gmMTabletSheetWidth);
-      expect(button.center.dx, closeTo(410, 1));
-      expect(tester.getRect(_scene).width, 820);
+      expect(button.width, gmMTabletSheetWidth - 2 * gmMSheetInset);
     });
 
     testWidgets('iPad on its side: picture left half, content right half', (
