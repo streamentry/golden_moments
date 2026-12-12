@@ -38,6 +38,7 @@ Future<bool> showMomentsCarerGate(BuildContext context) async {
   if (MomentsFormFactor.from(context).isTablet) {
     final opened = await showDialog<bool>(
       context: context,
+      barrierColor: theme.colorScheme.scrim.withValues(alpha: gmMScrimOpacity),
       builder: (_) => Theme(
         data: theme,
         child: Dialog(

@@ -164,6 +164,19 @@ void main() {
       });
     }
 
+    for (final size in const [Size(820, 1180), Size(1180, 820)]) {
+      testWidgets('one strong barrier covers the whole screen at $size', (
+        tester,
+      ) async {
+        await _openGate(tester, size: size);
+        final barrier = tester
+            .widgetList<ModalBarrier>(find.byType(ModalBarrier))
+            .singleWhere((b) => b.color != null);
+        expect(tester.getRect(find.byWidget(barrier)), Offset.zero & size);
+        expect(barrier.color!.a, closeTo(gmMScrimOpacity, 0.01));
+      });
+    }
+
     testWidgets('holding opens it and Cancel closes it', (tester) async {
       await _openGate(tester, size: const Size(820, 1180));
       final gesture = await tester.startGesture(

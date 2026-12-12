@@ -1015,6 +1015,9 @@ const double gmMCarerListWidth = 380;
 const double gmMThemeMoreMaxWidth = 400;
 // Shade over the top of a scene so the status bar and chips stay legible.
 const double gmMSceneShadeOpacity = 0.6;
+// The barrier behind a centred card (the iPad carer gate) dims the whole
+// screen, picture included, by this much.
+const double gmMScrimOpacity = 0.6;
 
 // ── Radii ──────────────────────────────────────────────────────────────────
 const double gmMRadiusSheet = 48;
