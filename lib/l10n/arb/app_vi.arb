@@ -519,5 +519,9 @@
   "momentsTakeABreak": "Nghỉ một chút",
   "momentsConversationIdea": "Gợi ý trò chuyện",
   "momentsShow": "Hiện",
-  "momentsHide": "Ẩn"
+  "momentsHide": "Ẩn",
+  "momentsBreakTitle": "Mình nghỉ một chút nhé.",
+  "momentsBreakSaved": "Chỗ đang chơi đã được lưu.",
+  "momentsCarryOn": "Chơi tiếp",
+  "momentsGoHome": "Về trang chính"
 }

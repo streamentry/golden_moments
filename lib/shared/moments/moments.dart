@@ -7,6 +7,8 @@ library;
 
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
+export 'moments_scene_layout.dart'
+    show MomentsSceneLayout, momentsSceneMinFraction;
 export 'moments_widgets.dart'
     show
         MomentsActivityTile,
