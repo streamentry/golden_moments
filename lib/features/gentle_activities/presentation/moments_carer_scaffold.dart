@@ -20,6 +20,7 @@ class MomentsCarerScaffold extends StatelessWidget {
     this.topStart,
     this.intro,
     this.bottom,
+    this.form = false,
   });
 
   final String title;
@@ -41,6 +42,12 @@ class MomentsCarerScaffold extends StatelessWidget {
   /// One line under the title.
   final String? intro;
 
+  /// A first-run form. On an iPad its column is at most [gmMFormMaxWidth]
+  /// wide and centred both ways (it scrolls when it does not fit), the top
+  /// row stays at the screen's top corners, and [bottom] sits under the
+  /// children at the column's width instead of pinned.
+  final bool form;
+
   @override
   Widget build(BuildContext context) {
     return momentsCarerTheme(
@@ -49,51 +56,127 @@ class MomentsCarerScaffold extends StatelessWidget {
         builder: (context) {
           final theme = Theme.of(context);
           final scheme = theme.colorScheme;
+          final tabletForm = form && MomentsFormFactor.from(context).isTablet;
+          final topRow = back || topStart != null || topEnd != null
+              ? tabletForm
+                    // On an iPad the start text keeps its own width and the
+                    // end action fills the rest of the line, so it sits in
+                    // the screen's corner.
+                    ? Row(
+                        children: [
+                          ?topStart,
+                          Expanded(
+                            child: Align(
+                              alignment: AlignmentDirectional.centerEnd,
+                              child: topEnd,
+                            ),
+                          ),
+                        ],
+                      )
+                    : Row(
+                        children: [
+                          if (back) const Flexible(child: _BackToCarerArea()),
+                          if (topStart != null) Flexible(child: topStart!),
+                          const Spacer(),
+                          // Pinned to the end: a loose Flexible alone
+                          // would leave "Done" floating mid-row.
+                          if (topEnd != null)
+                            Flexible(
+                              child: Align(
+                                alignment: AlignmentDirectional.centerEnd,
+                                child: topEnd,
+                              ),
+                            ),
+                        ],
+                      )
+              : null;
+          final content = <Widget>[
+            Semantics(
+              header: true,
+              child: MomentsCappedText(
+                title,
+                style: theme.textTheme.titleLarge?.copyWith(
+                  color: scheme.onSurface,
+                ),
+                cap: gmMCapTitle,
+              ),
+            ),
+            if (intro != null) ...[
+              const SizedBox(height: gmMStackTight),
+              MomentsCappedText(
+                intro!,
+                style: theme.textTheme.bodyLarge?.copyWith(
+                  color: scheme.onSurfaceVariant,
+                ),
+                cap: gmMCapBody,
+              ),
+            ],
+            const SizedBox(height: gmMSheetInset),
+            ...children,
+          ];
+          if (tabletForm) {
+            return Scaffold(
+              backgroundColor: theme.scaffoldBackgroundColor,
+              body: SafeArea(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (topRow != null)
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(
+                          gmMSheetInset,
+                          gmMSheetInset,
+                          gmMSheetInset,
+                          0,
+                        ),
+                        child: topRow,
+                      ),
+                    Expanded(
+                      child: LayoutBuilder(
+                        builder: (context, viewport) => SingleChildScrollView(
+                          child: ConstrainedBox(
+                            constraints: BoxConstraints(
+                              minHeight: viewport.maxHeight,
+                            ),
+                            child: Center(
+                              child: Padding(
+                                padding: const EdgeInsets.all(gmMSheetInset),
+                                child: ConstrainedBox(
+                                  constraints: const BoxConstraints(
+                                    maxWidth: gmMFormMaxWidth,
+                                  ),
+                                  child: Column(
+                                    mainAxisSize: MainAxisSize.min,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.stretch,
+                                    children: [
+                                      ...content,
+                                      if (bottom != null) ...[
+                                        const SizedBox(height: gmMSheetInset),
+                                        bottom!,
+                                      ],
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            );
+          }
           final page = SingleChildScrollView(
             padding: const EdgeInsets.all(gmMSheetInset),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (back || topStart != null || topEnd != null)
-                  Row(
-                    children: [
-                      if (back) const Flexible(child: _BackToCarerArea()),
-                      if (topStart != null) Flexible(child: topStart!),
-                      const Spacer(),
-                      // Pinned to the end: a loose Flexible alone
-                      // would leave "Done" floating mid-row.
-                      if (topEnd != null)
-                        Flexible(
-                          child: Align(
-                            alignment: AlignmentDirectional.centerEnd,
-                            child: topEnd,
-                          ),
-                        ),
-                    ],
-                  ),
+                ?topRow,
                 const SizedBox(height: gmMStackTight),
-                Semantics(
-                  header: true,
-                  child: MomentsCappedText(
-                    title,
-                    style: theme.textTheme.titleLarge?.copyWith(
-                      color: scheme.onSurface,
-                    ),
-                    cap: gmMCapTitle,
-                  ),
-                ),
-                if (intro != null) ...[
-                  const SizedBox(height: gmMStackTight),
-                  MomentsCappedText(
-                    intro!,
-                    style: theme.textTheme.bodyLarge?.copyWith(
-                      color: scheme.onSurfaceVariant,
-                    ),
-                    cap: gmMCapBody,
-                  ),
-                ],
-                const SizedBox(height: gmMSheetInset),
-                ...children,
+                ...content,
               ],
             ),
           );

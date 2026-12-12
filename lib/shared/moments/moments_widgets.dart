@@ -1136,6 +1136,7 @@ class MomentsChoiceCard extends StatelessWidget {
     required this.illustration,
     required this.onTap,
     super.key,
+    this.stacked = false,
   });
 
   final String label;
@@ -1143,10 +1144,15 @@ class MomentsChoiceCard extends StatelessWidget {
   final ImageProvider illustration;
   final VoidCallback? onTap;
 
+  /// Words on top and the picture under them, the person standing on the
+  /// card's bottom edge (iPad grid), instead of the picture beside the words.
+  final bool stacked;
+
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
+    if (stacked) return _stackedCard(context, text, scheme);
     return _Pressable(
       fill: scheme.surface,
       pressedFill: scheme.primaryContainer,
@@ -1223,6 +1229,70 @@ class MomentsChoiceCard extends StatelessWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+extension on MomentsChoiceCard {
+  Widget _stackedCard(
+    BuildContext context,
+    TextTheme text,
+    ColorScheme scheme,
+  ) {
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      edge: scheme.outlineVariant,
+      outline: scheme.outlineVariant,
+      onTap: onTap,
+      radius: gmMRadiusBox,
+      minHeight: gmMTileMin,
+      semanticsLabel: '$label, $line',
+      excludeChildSemantics: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(gmMBoxInset),
+            child: Column(
+              children: [
+                MomentsCappedText(
+                  label,
+                  textAlign: TextAlign.center,
+                  style: text.titleMedium?.copyWith(color: scheme.onSurface),
+                  cap: gmMCapLabel,
+                ),
+                const SizedBox(height: gmMLedge),
+                MomentsCappedText(
+                  line,
+                  textAlign: TextAlign.center,
+                  style: text.bodyLarge?.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                  cap: gmMCapBody,
+                ),
+              ],
+            ),
+          ),
+          Expanded(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: gmMTileMin),
+              child: ClipRRect(
+                borderRadius: const BorderRadius.vertical(
+                  bottom: Radius.circular(gmMRadiusBox),
+                ),
+                child: Image(
+                  image: illustration,
+                  fit: BoxFit.cover,
+                  alignment: Alignment.bottomCenter,
+                  excludeFromSemantics: true,
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

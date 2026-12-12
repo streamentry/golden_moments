@@ -9,6 +9,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/gentle_ho
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -63,6 +64,12 @@ Future<void> _toStep2(WidgetTester tester) async {
 /// Taps through to step 3 by skipping steps 1 and 2.
 Future<void> _toStep3(WidgetTester tester) async {
   await _toStep2(tester);
+  await _tap(tester, 'Skip');
+}
+
+Future<void> _toStep3Sized(WidgetTester tester, Size size) async {
+  await _pump(tester, size: size);
+  await _tap(tester, 'Skip');
   await _tap(tester, 'Skip');
 }
 
@@ -379,6 +386,131 @@ void main() {
       }
     });
   });
+
+  group('on an iPad', () {
+    const portrait = Size(820, 1180);
+    const landscape = Size(1180, 820);
+
+    for (final size in [portrait, landscape]) {
+      testWidgets('step 1 is a centred 2 × 2 grid at $size', (tester) async {
+        await _pump(tester, size: size);
+        final cards = [
+          for (final name in [
+            'Mum or Dad',
+            'Grandparent',
+            'Husband or wife',
+            'Someone else',
+          ])
+            tester.getRect(find.text(name)),
+        ];
+        expect(cards[0].top, closeTo(cards[1].top, 1));
+        expect(cards[2].top, closeTo(cards[3].top, 1));
+        expect(cards[2].top, greaterThan(cards[0].bottom));
+        expect(cards[1].left, greaterThan(cards[0].right));
+        // The column is at most 600 wide and centred on the screen.
+        final all = cards.reduce((a, b) => a.expandToInclude(b));
+        expect(all.center.dx, closeTo(size.width / 2, 40));
+        final card = tester.getRect(find.byType(MomentsChoiceCard).first);
+        expect(card.width, lessThan(gmMFormMaxWidth / 2));
+        final column = tester
+            .getRect(find.byType(MomentsChoiceCard).first)
+            .expandToInclude(
+              tester.getRect(find.byType(MomentsChoiceCard).last),
+            );
+        expect(column.width, lessThanOrEqualTo(gmMFormMaxWidth));
+        // Centred top to bottom, with Step 1 and Skip at the top corners.
+        // (On its side the column is taller than the screen and scrolls.)
+        if (size == portrait) {
+          expect(column.center.dy, closeTo(size.height / 2, 80));
+        }
+        final step = tester.getRect(find.text('Step 1 of 3'));
+        final skip = tester.getRect(find.text('Skip'));
+        expect(step.left, lessThan(60));
+        expect(skip.right, greaterThan(size.width - 60));
+        expect(step.top, lessThan(80));
+      });
+
+      testWidgets('step 2 has 3 columns and Continue under the grid at $size', (
+        tester,
+      ) async {
+        await _pump(tester, size: size);
+        await _tap(tester, 'Skip');
+        final tops = <double>{};
+        for (final id in [
+          'animals',
+          'garden',
+          'kitchen',
+          'travel',
+          'music',
+          'home',
+        ]) {
+          final finder = find.byKey(ValueKey('interest-$id'));
+          if (finder.evaluate().isEmpty) continue;
+          tops.add(tester.getRect(finder).top);
+        }
+        expect(tops.length, lessThanOrEqualTo(2));
+        final tiles = [
+          for (final e in find.byType(MomentsInterestTile).evaluate())
+            tester.getRect(find.byWidget(e.widget)),
+        ];
+        expect(tiles.length, 6);
+        expect(tiles.where((r) => r.top == tiles.first.top).length, 3);
+        final grid = tiles.reduce((a, b) => a.expandToInclude(b));
+        final cont = tester.getRect(find.byType(MomentsCarerButton));
+        expect(cont.top, greaterThan(grid.bottom));
+        expect(cont.width, closeTo(grid.width, 1));
+        expect(grid.width, lessThanOrEqualTo(gmMFormMaxWidth));
+        expect(find.text('Skip'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('step 3 is a split picture screen at $size', (tester) async {
+        await _toStep3Sized(tester, size);
+        final button = tester.getRect(find.byType(MomentsPrimaryButton));
+        if (size == landscape) {
+          expect(button.left, greaterThanOrEqualTo(590));
+          expect(button.width, lessThanOrEqualTo(gmMTabletSideColumn));
+        } else {
+          expect(button.width, gmMTabletSheetWidth);
+          expect(button.center.dx, closeTo(410, 1));
+        }
+      });
+    }
+
+    testWidgets('a form that does not fit scrolls at 200% text', (
+      tester,
+    ) async {
+      await _pump(tester, size: landscape, textScale: 2);
+      expect(tester.takeException(), isNull);
+      final scroll = tester.state<ScrollableState>(
+        find.byType(Scrollable).first,
+      );
+      await tester.ensureVisible(find.text('Someone else'));
+      await tester.pump();
+      expect(find.text('Someone else').hitTestable(), findsOneWidget);
+      expect(scroll.position.maxScrollExtent, greaterThanOrEqualTo(0));
+    });
+
+    for (final size in const [
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(507, 1180),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        for (final step in [1, 2, 3]) {
+          testWidgets('step $step at $size and ${scale * 100}% text', (
+            tester,
+          ) async {
+            await _pump(tester, size: size, textScale: scale);
+            if (step > 1) await _tap(tester, 'Skip');
+            if (step > 2) await _tap(tester, 'Skip');
+            expect(tester.takeException(), isNull);
+            expectNoAllCapsText(tester);
+          });
+        }
+      }
+    }
+  }, skip: !gmRedesign);
 
   testWidgets('GentleHomePage hands over to the Today session', (tester) async {
     await pumpCarer(tester, const GentleHomePage());
