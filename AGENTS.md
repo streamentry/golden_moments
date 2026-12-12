@@ -73,6 +73,7 @@ instead of silently treating any one of these as proof of the others.
 - **Legacy** (default build): text ≥16 scaling 100–200% (`gmTextScaleBuilder`); buttons ≥56, controls ≥48×48, tiles ≥64; bright gold (`gmGold600`) never text or the only outline.
 - **Moments** (`--dart-define=GM_REDESIGN=true`, replaces legacy when complete): player area (forest green, gold `#FFD86C` actions) and carer area (paper `#FBF7E7`, green actions), each with a high-contrast variant; system theme stays light. Atkinson Hyperlegible Next for all UI text, Charis SIL Bold for display/scene titles only. Text floor 17; Dynamic Type caps per role (`DESIGN.md`), body ≥200%, titles/buttons capped so play screens need not scroll, nothing truncates. Controls ≥56, player primary 64, tiles ≥120 (iPad ≥100). Gold only as fill, badge or focus, never text. Fades only (150/200 ms). Idle hints are optional support, never a time limit.
 - Validate: `npx --yes @google/design.md@0.4.0 lint DESIGN.md` (0/0) and `flutter test test/design_system_test.dart` (drift, WCAG contrast, floors, tap targets, text scale).
+- `lib/shared/moments/` — Moments shared widgets (`moments_widgets.dart`), 26-icon set (`moments_icon.dart` + generated `moments_icons.g.dart`), and developer gallery (`moments_gallery.dart`); regenerate the icon file with `python3 tool/gen_moments_icons.py` after any SVG change in `assets/icons/moments/`.
 
 ## Working loop
 
