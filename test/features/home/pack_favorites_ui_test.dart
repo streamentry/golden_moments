@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -13,6 +12,7 @@ import 'package:golden_moments/features/pack/presentation/screens/pack_page.dart
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/widgets/category_card.dart';
 import 'package:golden_moments/shared/widgets/pack_card.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'pack_fixtures.dart';

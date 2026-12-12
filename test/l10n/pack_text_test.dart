@@ -2,7 +2,6 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart' show SynchronousFuture;
-import 'package:flutter/material.dart' hide Image;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/data/models/category.dart';
@@ -15,6 +14,7 @@ import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/pack_text.dart';
 import 'package:golden_moments/shared/widgets/category_card.dart';
 import 'package:golden_moments/shared/widgets/pack_card.dart';
+import 'package:material_ui/material_ui.dart' hide Image;
 
 const _icon = 'assets/images/catalog/defe68445f56c7f448b228be.jpg';
 
