@@ -2256,5 +2256,29 @@
   "nudgeL2": "The notes stop here so they never pile up. The pictures stay.",
   "@nudgeL2": {
     "description": "Reminder notification text and Home line. The final note before reminders stop by themselves."
+  },
+  "momentsForCarers": "For carers",
+  "@momentsForCarers": {
+    "description": "Moments redesign. Player Home chip that leads the carer to settings and help. Plain, short."
+  },
+  "momentsStart": "Start",
+  "@momentsStart": {
+    "description": "Moments redesign. The one main action on the player Home screen."
+  },
+  "momentsPicturePairs": "Picture pairs",
+  "@momentsPicturePairs": {
+    "description": "Moments redesign. Activity name: find two pictures that match. Not a test or a game of skill."
+  },
+  "momentsGreetingMorning": "Good morning · Today",
+  "@momentsGreetingMorning": {
+    "description": "Moments redesign. Small line above the Home title, before noon."
+  },
+  "momentsGreetingAfternoon": "Good afternoon · Today",
+  "@momentsGreetingAfternoon": {
+    "description": "Moments redesign. Small line above the Home title, noon to 6 pm."
+  },
+  "momentsGreetingEvening": "Good evening · Today",
+  "@momentsGreetingEvening": {
+    "description": "Moments redesign. Small line above the Home title, from 6 pm and at night."
   }
 }

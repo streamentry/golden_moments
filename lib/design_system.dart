@@ -990,6 +990,10 @@ const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
 const double gmMDimmedOpacity = 0.45;
 // Buttons never stretch past this width on iPad.
 const double gmMButtonMaxWidth = 400;
+// The player sheet never grows wider than this on iPad.
+const double gmMSheetMaxWidth = 640;
+// Shade over the top of a scene so the status bar and chips stay legible.
+const double gmMSceneShadeOpacity = 0.6;
 
 // ── Radii ──────────────────────────────────────────────────────────────────
 const double gmMRadiusSheet = 48;

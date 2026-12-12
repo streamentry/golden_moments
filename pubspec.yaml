@@ -84,6 +84,8 @@ flutter:
     - assets/images/pictures/
     # More drawings in the same style, made with the Codex CLI image tool.
     - assets/images/illustrations/
+    # Moments redesign scenes (docs/specs/asset-provenance.json).
+    - assets/images/moments/
     - assets/sounds/
 
 flutter_launcher_icons:

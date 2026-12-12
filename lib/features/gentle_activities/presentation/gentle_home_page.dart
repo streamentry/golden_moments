@@ -14,6 +14,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/photo_col
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/features/habits/presentation/habits_page.dart';
+import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/features/language/presentation/language_page.dart';
 import 'package:golden_moments/features/legal/presentation/legal_info_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
@@ -241,6 +242,20 @@ class _GentleHomePageState extends State<GentleHomePage>
 
   @override
   Widget build(BuildContext context) {
+    // Moments redesign: same behaviour, new player screen. Start opens the
+    // gentle game until the Today session exists; "For carers" opens the
+    // menu until the carer area exists.
+    if (gmRedesign) {
+      return MomentsHomeView(
+        onStart: () =>
+            _open(const GentleGamePage(pictures: ActivityPicture.samples)),
+        onPicturePairs: () =>
+            _open(const GentleGamePage(pictures: ActivityPicture.samples)),
+        onLookTogether: () =>
+            _open(const PhotoTogetherPage(pictures: ActivityPicture.samples)),
+        onForCarers: () => unawaited(_openMenu()),
+      );
+    }
     final theme = Theme.of(context);
     const heroSize = Size.fromHeight(gmTargetHero);
     final largeText = MediaQuery.textScalerOf(context).scale(16) / 16 > 1.5;

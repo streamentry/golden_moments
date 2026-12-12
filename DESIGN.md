@@ -254,6 +254,7 @@ spacing:
   moments-ledge: 4px
   moments-button-gap: 10px
   moments-button-max-width: 400px
+  moments-sheet-max-width: 640px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
