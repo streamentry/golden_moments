@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -140,9 +138,8 @@ class MomentsSessionEndView extends StatelessWidget {
     // Three cards side by side only while every name fits on one line in
     // its card; otherwise each card is a row of its own, so a name never
     // breaks inside a word ("Vegetable-s").
-    final content = math.min(
-      MediaQuery.sizeOf(context).width - 2 * gmMSheetInset,
-      gmMSheetMaxWidth,
+    final content = MomentsFormFactor.sceneContentWidth(
+      MediaQuery.sizeOf(context),
     );
     final labelRoom = (content - 2 * gmMTileGap) / 3 - 2 * gmMTileInset;
     final scaler = MediaQuery.textScalerOf(context);

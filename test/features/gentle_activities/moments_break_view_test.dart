@@ -186,4 +186,37 @@ void main() {
       expect(find.text('Go to home').hitTestable(), findsOneWidget);
     });
   });
+
+  group('on an iPad', () {
+    testWidgets('upright: buttons are 560 wide and centred', (tester) async {
+      await _pump(tester, size: const Size(820, 1180));
+      final carryOn = tester.getRect(find.byType(MomentsPrimaryButton));
+      expect(carryOn.width, gmMTabletSheetWidth);
+      expect(carryOn.center.dx, closeTo(410, 1));
+    });
+
+    testWidgets('on its side: the buttons are in the right half', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(1180, 820));
+      final carryOn = tester.getRect(find.byType(MomentsPrimaryButton));
+      expect(carryOn.left, greaterThanOrEqualTo(590));
+      expect(carryOn.width, lessThanOrEqualTo(gmMTabletSideColumn));
+      final title = tester.getRect(find.text('Let’s rest a while.'));
+      expect(title.bottom, lessThan(carryOn.top));
+    });
+
+    for (final size in const [
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(507, 1180),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('$size at ${scale * 100}% text', (tester) async {
+          await _pump(tester, size: size, textScale: scale);
+          expect(tester.takeException(), isNull);
+        });
+      }
+    }
+  });
 }

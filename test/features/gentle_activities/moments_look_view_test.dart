@@ -274,6 +274,59 @@ void main() {
     );
   });
 
+  group('on an iPad', () {
+    testWidgets('upright: the 560 sheet is centred under the picture', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(820, 1180));
+      final next = tester.getRect(find.byType(MomentsPrimaryButton));
+      final prompt = tester.getRect(find.byType(MomentsPromptBox));
+      expect(prompt.width, lessThanOrEqualTo(gmMTabletSheetWidth));
+      expect(prompt.center.dx, closeTo(410, 1));
+      expect(next.center.dx, greaterThan(410));
+      final back = tester.getRect(find.byType(MomentsRoundIconButton));
+      expect(back.left, lessThan(40));
+    });
+
+    testWidgets('on its side: picture left, the same content right', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(1180, 820));
+      final back = tester.getRect(find.byType(MomentsRoundIconButton));
+      expect(back.left, lessThan(40));
+      expect(back.right, lessThan(590));
+      final prompt = tester.getRect(find.byType(MomentsPromptBox));
+      expect(prompt.left, greaterThanOrEqualTo(590));
+      expect(prompt.width, lessThanOrEqualTo(gmMTabletSideColumn));
+      // Same order as on a phone: count, idea, then Previous and Next.
+      final count = tester.getRect(find.textContaining('1 of 3'));
+      final previous = tester.getRect(find.text('Previous'));
+      expect(count.top, lessThan(prompt.top));
+      expect(previous.top, greaterThan(prompt.bottom));
+      // Next works from the right half.
+      await tester.tap(find.text('Next'));
+      await tester.pump();
+      expect(find.textContaining('2 of 3'), findsOneWidget);
+    });
+
+    for (final size in const [
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(507, 1180),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('$size at ${scale * 100}% text, picture and end', (
+          tester,
+        ) async {
+          await _pump(tester, size: size, textScale: scale);
+          expect(tester.takeException(), isNull);
+          await _toEnd(tester);
+          expect(tester.takeException(), isNull);
+        });
+      }
+    }
+  });
+
   group('fits every screen', () {
     for (final size in const [
       Size(320, 568),

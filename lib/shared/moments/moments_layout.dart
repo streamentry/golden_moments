@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -21,4 +23,18 @@ enum MomentsFormFactor {
 
   bool get isTablet => this != phone;
   bool get isLandscape => this == tabletLandscape;
+
+  /// How wide the content of a `MomentsSceneLayout` is on a screen of
+  /// [size] (before the sheet's own inset is taken off each side).
+  static double sceneContentWidth(Size size) => switch (of(size)) {
+    phone => math.min(size.width - 2 * gmMSheetInset, gmMSheetMaxWidth),
+    tabletPortrait => math.min(
+      size.width - 2 * gmMSheetInset,
+      gmMTabletSheetWidth,
+    ),
+    tabletLandscape => math.min(
+      size.width / 2 - 2 * gmMSheetInset,
+      gmMTabletSideColumn,
+    ),
+  };
 }
