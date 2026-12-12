@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/language_names.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Chooses the app's language. The first choice follows this device; any

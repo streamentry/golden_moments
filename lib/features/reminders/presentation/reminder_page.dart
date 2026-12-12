@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
@@ -9,6 +8,7 @@ import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Optional, caregiver-chosen reminders (GM-038, approved 2026-10-30). Off
 /// by default; the system permission question appears only after "Turn on

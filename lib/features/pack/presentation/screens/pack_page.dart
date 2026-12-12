@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:golden_moments/data/models/pack.dart';
 import 'package:golden_moments/data/services/sound_service.dart';
@@ -13,6 +12,7 @@ import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/pack_text.dart';
 import 'package:golden_moments/shared/widgets/pack_card.dart';
 import 'package:golden_moments/shared/widgets/pack_grid.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Page to display all packs for a given category.
 ///

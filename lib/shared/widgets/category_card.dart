@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:golden_moments/data/models/category.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/pack/presentation/screens/pack_page.dart';
@@ -7,6 +6,7 @@ import 'package:golden_moments/l10n/pack_text.dart';
 import 'package:golden_moments/shared/widgets/download_progress_card.dart';
 import 'package:golden_moments/shared/widgets/gm_mounted_picture.dart';
 import 'package:golden_moments/shared/widgets/pressable.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Card widget for displaying a game pack
 class CategoryCard extends StatelessWidget {
