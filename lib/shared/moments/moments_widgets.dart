@@ -19,6 +19,12 @@ bool _isPlayer(BuildContext context) =>
 
 /// Text that follows the system text size up to its role's Dynamic Type cap
 /// (`gmMCap…`). It never truncates: long text wraps and the parent grows.
+///
+/// With [carer] the text follows the carer-area policy instead: every role
+/// scales as far as body text does ([gmMCarerTextScaleMax]), so a title is
+/// never smaller than the rows under it, but never so far that one of its
+/// words would not fit the line, so a word is never split in the middle. It
+/// measures its width, so it cannot sit in an intrinsic-size parent.
 class MomentsCappedText extends StatelessWidget {
   const new(
     this.data, {
@@ -26,24 +32,74 @@ class MomentsCappedText extends StatelessWidget {
     required this.style,
     required this.cap,
     this.textAlign,
+    this.carer = false,
   });
 
   final String data;
   final TextStyle? style;
   final double cap;
   final TextAlign? textAlign;
+  final bool carer;
 
   @override
   Widget build(BuildContext context) {
     final size = style?.fontSize ?? gmMCapSmall;
-    return Text(
-      data,
-      style: style,
-      textAlign: textAlign,
-      textScaler: MediaQuery.textScalerOf(context)
-          .clamp(maxScaleFactor: cap / size),
+    final base = cap / size;
+    if (!carer) {
+      return Text(
+        data,
+        style: style,
+        textAlign: textAlign,
+        textScaler: MediaQuery.textScalerOf(context)
+            .clamp(maxScaleFactor: base),
+      );
+    }
+    final policy = math.max(base, gmMCarerTextScaleMax);
+    return LayoutBuilder(
+      builder: (context, box) {
+        var factor = policy;
+        if (box.hasBoundedWidth) {
+          final fit = _wholeWordFactor(
+            data,
+            style,
+            box.maxWidth,
+            Directionality.of(context),
+          );
+          factor = math.min(factor, math.max(1, fit));
+        }
+        return Text(
+          data,
+          style: style,
+          textAlign: textAlign,
+          textScaler: MediaQuery.textScalerOf(context)
+              .clamp(maxScaleFactor: factor),
+        );
+      },
     );
   }
+}
+
+/// How many times larger than its natural size the longest word of [text]
+/// can be drawn and still fit [width].
+double _wholeWordFactor(
+  String text,
+  TextStyle? style,
+  double width,
+  TextDirection direction,
+) {
+  var widest = 1.0;
+  for (final word in text.split(RegExp(r'\s+'))) {
+    if (word.isEmpty) continue;
+    final painter = TextPainter(
+      text: TextSpan(text: word, style: style),
+      textDirection: direction,
+      textScaler: TextScaler.noScaling,
+    )..layout();
+    widest = math.max(widest, painter.width);
+    painter.dispose();
+  }
+  // A little room, so a word that only just fits is never split by rounding.
+  return width / widest * 0.96;
 }
 
 /// One pressable block: fill, optional 4 pt solid ledge, optional outline,
@@ -1040,6 +1096,13 @@ class MomentsCarerRow extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     final tap = disabled ? null : onTap;
+    // At large text the value goes under the title, so neither is squeezed
+    // into half a line and a word is never split.
+    final stacked =
+        value != null &&
+        trailing == null &&
+        selected == null &&
+        MediaQuery.textScalerOf(context).scale(19) / 19 >= gmMCarerStackedScale;
     final Widget? trailingWidget;
     if (trailing != null) {
       trailingWidget = trailing;
@@ -1051,6 +1114,10 @@ class MomentsCarerRow extends StatelessWidget {
             ? MomentsIcon(GmMIcon.check, color: scheme.primary)
             : null,
       );
+    } else if (stacked) {
+      trailingWidget = tap == null
+          ? null
+          : MomentsIcon(GmMIcon.chevronRight, color: scheme.onSurfaceVariant);
     } else if (value != null || tap != null) {
       trailingWidget = Row(
         mainAxisSize: MainAxisSize.min,
@@ -1059,6 +1126,7 @@ class MomentsCarerRow extends StatelessWidget {
             Flexible(
               child: MomentsCappedText(
                 value!,
+                carer: true,
                 style: text.bodyLarge?.copyWith(
                   color: scheme.onSurfaceVariant,
                   fontWeight: FontWeight.w400,
@@ -1077,51 +1145,96 @@ class MomentsCarerRow extends StatelessWidget {
     } else {
       trailingWidget = null;
     }
-    final content = Row(
-      children: [
-        if (leadingIcon != null) ...[
-          MomentsIcon(leadingIcon!, color: scheme.primary),
-          const SizedBox(width: gmMStack),
-        ],
-        Expanded(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              MomentsCappedText(
-                title,
-                style: text.bodyLarge?.copyWith(
-                  color: scheme.onSurface,
-                  fontWeight: current ? FontWeight.w700 : null,
-                  fontVariations: current
-                      ? const [FontVariation.weight(700)]
-                      : null,
-                ),
-                cap: gmMCapBody,
-              ),
-              if (subtitle != null)
-                MomentsCappedText(
-                  subtitle!,
-                  style: text.bodySmall?.copyWith(
-                    color: scheme.onSurfaceVariant,
-                    fontWeight: FontWeight.w400,
-                    fontVariations: const [FontVariation.weight(400)],
-                  ),
-                  cap: gmMCapSmall,
-                ),
-            ],
-          ),
-        ),
-        if (trailingWidget != null) ...[
-          const SizedBox(width: gmMStack),
-          // At most half the line, so a long value wraps beside its title.
-          ConstrainedBox(
-            constraints: BoxConstraints(maxWidth: maxTrailing),
-            child: trailingWidget,
-          ),
-        ],
-      ],
+    final titleText = MomentsCappedText(
+      title,
+      carer: true,
+      style: text.bodyLarge?.copyWith(
+        color: scheme.onSurface,
+        fontWeight: current ? FontWeight.w700 : null,
+        fontVariations: current ? const [FontVariation.weight(700)] : null,
+      ),
+      cap: gmMCapBody,
     );
+    final subtitleText = subtitle == null
+        ? null
+        : MomentsCappedText(
+            subtitle!,
+            carer: true,
+            style: text.bodySmall?.copyWith(
+              color: scheme.onSurfaceVariant,
+              fontWeight: FontWeight.w400,
+              fontVariations: const [FontVariation.weight(400)],
+            ),
+            cap: gmMCapSmall,
+          );
+    final valueText = !stacked
+        ? null
+        : MomentsCappedText(
+            value!,
+            carer: true,
+            style: text.bodyLarge?.copyWith(
+              color: scheme.onSurfaceVariant,
+              fontWeight: FontWeight.w400,
+              fontVariations: const [FontVariation.weight(400)],
+            ),
+            cap: gmMCapBody,
+          );
+    final Widget content;
+    if (stacked) {
+      content = Row(
+        children: [
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // The icon and the title share the first line.
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (leadingIcon != null) ...[
+                      MomentsIcon(leadingIcon!, color: scheme.primary),
+                      const SizedBox(width: gmMStack),
+                    ],
+                    Expanded(child: titleText),
+                  ],
+                ),
+                ?subtitleText,
+                ?valueText,
+              ],
+            ),
+          ),
+          if (trailingWidget != null) ...[
+            const SizedBox(width: gmMStack),
+            trailingWidget,
+          ],
+        ],
+      );
+    } else {
+      content = Row(
+        children: [
+          if (leadingIcon != null) ...[
+            MomentsIcon(leadingIcon!, color: scheme.primary),
+            const SizedBox(width: gmMStack),
+          ],
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [titleText, ?subtitleText],
+            ),
+          ),
+          if (trailingWidget != null) ...[
+            const SizedBox(width: gmMStack),
+            // At most half the line, so a long value wraps beside its title.
+            ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: maxTrailing),
+              child: trailingWidget,
+            ),
+          ],
+        ],
+      );
+    }
     const padding = EdgeInsets.symmetric(
       horizontal: gmMBoxInset,
       vertical: gmMStackTight,
@@ -1178,6 +1291,7 @@ class MomentsCarerGroupLabel extends StatelessWidget {
         header: true,
         child: MomentsCappedText(
           label,
+          carer: true,
           style: Theme.of(context).textTheme.labelSmall
               ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),
           cap: gmMCapSmall,

@@ -935,6 +935,13 @@ cap (59 pt) to aid legibility; titles and buttons are capped so controls stay
 on-screen at 200%. Caps are `gmMCap*` constants; apply by clamping
 `MediaQuery.textScaler` per role at the widget level.
 
+**Carer area.** Every role (titles, group labels, the back link, row text)
+scales as far as body text does (`gmMCarerTextScaleMax` = 59 / 19, about 3.1×),
+so a page title is never smaller than the rows under it. Where one word would
+not fit the line, the text stops at the size where it does, so a word is never
+split in the middle. From a text scale of 1.3 (`gmMCarerStackedScale`) a row
+puts its value on its own line under the title, with the chevron at the end.
+
 ### Controls
 
 - All interactive controls: ≥48×48 (same as legacy).

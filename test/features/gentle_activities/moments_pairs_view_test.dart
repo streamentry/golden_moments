@@ -594,7 +594,7 @@ void main() {
     testWidgets('tiles fill the sheet and ignore the idea length', (
       tester,
     ) async {
-      await _pump(tester, _board(), idea: _idea);
+      await _pump(tester, _board());
       final short = _tileRects(tester);
       await _pump(tester, _board(), idea: '$_idea ' * 12);
       expect(_tileRects(tester), short);

@@ -907,6 +907,12 @@ const double gmMCapButton = 29;
 const double gmMCapLabel = 26;
 const double gmMCapBody = 59; // body scales freely to aid legibility
 const double gmMCapSmall = 23;
+// Carer area: every role scales as far as body text does (59 / 19), so a title
+// is never smaller than the rows under it. Where one word would not fit the
+// line, the text stops at the size that fits it (never split mid-word).
+const double gmMCarerTextScaleMax = gmMCapBody / 19;
+// From this text scale a carer row puts its value under its title.
+const double gmMCarerStackedScale = 1.3;
 
 // ── Player area – standard ─────────────────────────────────────────────────
 const gmMPlayerSceneFade = Color(0xFF13422C); // page/scene background

@@ -112,6 +112,7 @@ class MomentsCarerScaffold extends StatelessWidget {
               header: true,
               child: MomentsCappedText(
                 title,
+                carer: true,
                 style: theme.textTheme.titleLarge?.copyWith(
                   color: scheme.onSurface,
                 ),
@@ -122,6 +123,7 @@ class MomentsCarerScaffold extends StatelessWidget {
               const SizedBox(height: gmMStackTight),
               MomentsCappedText(
                 intro!,
+                carer: true,
                 style: theme.textTheme.bodyLarge?.copyWith(
                   color: scheme.onSurfaceVariant,
                 ),
@@ -269,6 +271,7 @@ class MomentsCarerTextButton extends StatelessWidget {
           Flexible(
             child: MomentsCappedText(
               label,
+              carer: true,
               style: theme.textTheme.labelLarge?.copyWith(color: color),
               cap: gmMCapButton,
             ),
