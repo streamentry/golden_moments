@@ -671,6 +671,8 @@ class MomentsThemeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final labelStyle = Theme.of(context).textTheme.titleMedium
+        ?.copyWith(color: scheme.onSurface);
     return _Pressable(
       fill: scheme.surfaceContainerHighest,
       pressedFill: scheme.surfaceContainerHigh,
@@ -704,12 +706,29 @@ class MomentsThemeCard extends StatelessWidget {
             ),
           ),
           const SizedBox(height: gmMStackTight),
-          MomentsCappedText(
-            label,
-            style: Theme.of(context).textTheme.titleMedium
-                ?.copyWith(color: scheme.onSurface),
-            cap: gmMCapLabel,
-            textAlign: TextAlign.center,
+          // Room for two lines is always kept, so a short name and a
+          // wrapping one give cards of the same height and a picker that
+          // swaps its themes never shifts.
+          Stack(
+            alignment: AlignmentDirectional.topCenter,
+            children: [
+              Opacity(
+                opacity: 0,
+                child: ExcludeSemantics(
+                  child: MomentsCappedText(
+                    '\n',
+                    style: labelStyle,
+                    cap: gmMCapLabel,
+                  ),
+                ),
+              ),
+              MomentsCappedText(
+                label,
+                style: labelStyle,
+                cap: gmMCapLabel,
+                textAlign: TextAlign.center,
+              ),
+            ],
           ),
         ],
       ),
