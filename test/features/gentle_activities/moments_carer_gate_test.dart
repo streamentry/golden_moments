@@ -1,5 +1,6 @@
 import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -141,6 +142,68 @@ void main() {
     await tester.pumpAndSettle();
     expect(_result, isFalse);
     expect(find.text('Press and hold for 2 seconds'), findsNothing);
+  });
+
+  group('on an iPad', () {
+    for (final size in const [Size(820, 1180), Size(1180, 820)]) {
+      testWidgets('is a centred card, not a bottom sheet at $size', (
+        tester,
+      ) async {
+        await _openGate(tester, size: size);
+        expect(find.byType(BottomSheet), findsNothing);
+        final card = tester.getRect(find.byType(MomentsCarerGateSheet));
+        expect(card.center.dx, closeTo(size.width / 2, 1));
+        expect(card.center.dy, closeTo(size.height / 2, 1));
+        expect(card.width, lessThanOrEqualTo(gmMTabletSideColumn));
+        // The same contents as on a phone.
+        expect(find.text('For carers'), findsOneWidget);
+        expect(find.text('Press and hold for 2 seconds'), findsOneWidget);
+        expect(find.text('Hold'), findsOneWidget);
+        expect(find.text('Cancel'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    testWidgets('holding opens it and Cancel closes it', (tester) async {
+      await _openGate(tester, size: const Size(820, 1180));
+      final gesture = await tester.startGesture(
+        tester.getCenter(find.text('Hold')),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 2100));
+      await gesture.up();
+      await tester.pumpAndSettle();
+      expect(_result, isTrue);
+      expect(find.byType(Dialog), findsNothing);
+
+      await _openGate(tester, size: const Size(820, 1180));
+      await tester.tap(find.text('Cancel'));
+      await tester.pumpAndSettle();
+      expect(_result, isFalse);
+    });
+
+    for (final size in const [
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(820, 1180),
+      Size(1180, 820),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('no overflow at $size and ${scale * 100}% text', (
+          tester,
+        ) async {
+          await _openGate(tester, size: size, textScale: scale);
+          expect(tester.takeException(), isNull);
+          expectNoAllCapsText(tester);
+        });
+      }
+    }
+
+    testWidgets('a phone keeps the bottom sheet', (tester) async {
+      await _openGate(tester);
+      expect(find.byType(BottomSheet), findsOneWidget);
+      expect(find.byType(Dialog), findsNothing);
+    });
   });
 
   testWidgets('Vietnamese copy is used', (tester) async {

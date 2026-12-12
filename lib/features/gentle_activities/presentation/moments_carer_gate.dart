@@ -26,12 +26,34 @@ Widget momentsCarerTheme(BuildContext context, Widget child) {
 
 /// Opens the hold-to-open gate over the current screen (`GM_REDESIGN`).
 /// Completes with true once the gate has been opened, false when cancelled.
+///
+/// A bottom sheet on a phone; on an iPad a card centred on the screen, so
+/// the Hold button is within reach of either hand.
 Future<bool> showMomentsCarerGate(BuildContext context) async {
   final highContrast = context.read<HighContrastSetting?>()?.enabled ?? false;
   final theme = gmBuildMomentsTheme(
     highContrast: highContrast,
     area: GmMomentsArea.carer,
   );
+  if (MomentsFormFactor.from(context).isTablet) {
+    final opened = await showDialog<bool>(
+      context: context,
+      builder: (_) => Theme(
+        data: theme,
+        child: Dialog(
+          backgroundColor: theme.colorScheme.surfaceContainerLowest,
+          shape: const RoundedRectangleBorder(
+            borderRadius: BorderRadius.all(Radius.circular(gmMRadiusSheet)),
+          ),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: gmMTabletSideColumn),
+            child: const MomentsCarerGateSheet(),
+          ),
+        ),
+      ),
+    );
+    return opened ?? false;
+  }
   final opened = await showModalBottomSheet<bool>(
     context: context,
     isScrollControlled: true,
