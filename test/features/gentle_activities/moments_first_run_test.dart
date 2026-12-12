@@ -546,6 +546,28 @@ void main() {
     expect(find.text('For carers'), findsOneWidget);
   }, skip: !gmRedesign);
 
+  testWidgets('after the hand-over, a break and Go to home show Continue', (
+    tester,
+  ) async {
+    await pumpCarer(tester, const GentleHomePage());
+    await _tap(tester, 'Skip');
+    await _tap(tester, 'Skip');
+    await _tap(tester, 'Start playing');
+    expect(find.byType(TodaySessionPage), findsOneWidget);
+    // One picture turned over, so the board has a place to keep.
+    await tester.tap(find.byType(MomentsPictureTile).first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.bySemanticsLabel('Take a break'));
+    await tester.pumpAndSettle();
+    expect(find.text('Your place is saved.'), findsOneWidget);
+    await _tap(tester, 'Go to home');
+    expect(find.byType(TodaySessionPage), findsNothing);
+    // Home is back with the unfinished session, not the fresh Start state.
+    expect(find.text('Continue'), findsOneWidget);
+    expect(find.text('Start today again'), findsOneWidget);
+    expect(find.text('Start'), findsNothing);
+  }, skip: !gmRedesign);
+
   testWidgets('GentleHomePage shows no first run in the default build', (
     tester,
   ) async {
