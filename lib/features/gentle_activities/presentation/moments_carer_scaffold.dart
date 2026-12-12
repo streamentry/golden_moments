@@ -111,14 +111,19 @@ class MomentsCarerScaffold extends StatelessWidget {
                       : Column(
                           children: [
                             Expanded(child: page),
-                            Padding(
-                              padding: const EdgeInsets.fromLTRB(
-                                gmMSheetInset,
-                                0,
-                                gmMSheetInset,
-                                gmMSheetInset,
+                            // Paper behind the bar, so tiles scrolling under it
+                            // never show beside the button.
+                            ColoredBox(
+                              color: theme.scaffoldBackgroundColor,
+                              child: Padding(
+                                padding: const EdgeInsets.fromLTRB(
+                                  gmMSheetInset,
+                                  gmMStackTight,
+                                  gmMSheetInset,
+                                  gmMSheetInset,
+                                ),
+                                child: bar,
                               ),
-                              child: bar,
                             ),
                           ],
                         ),
