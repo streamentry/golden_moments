@@ -1,0 +1,82 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'moments_carer_harness.dart';
+
+void main() {
+  setUpAll(loadMomentsFonts);
+
+  Widget page({String? backLabel}) => MomentsCarerScaffold(
+    title: 'Reminders',
+    back: true,
+    backLabel: backLabel,
+    intro: 'A gentle notification on this phone.',
+    children: const [
+      MomentsCarerGroup(rows: [MomentsCarerRow(title: 'Time')]),
+      MomentsCarerNote('A footnote.'),
+    ],
+  );
+
+  testWidgets('the back link names the carer area by default, with a '
+      'chevron', (tester) async {
+    await pumpCarer(tester, page());
+    expect(find.text('Carer area'), findsOneWidget);
+    final icon = tester.widget<MomentsIcon>(
+      find.descendant(
+        of: find.byType(MomentsCarerTextButton),
+        matching: find.byType(MomentsIcon),
+      ),
+    );
+    expect(icon.icon, GmMIcon.chevronLeft);
+  });
+
+  testWidgets('the back link names the page it returns to', (tester) async {
+    await pumpCarer(tester, page(backLabel: 'Settings'));
+    expect(find.text('Settings'), findsOneWidget);
+    expect(find.text('Carer area'), findsNothing);
+  });
+
+  testWidgets('Display returns to Settings, as in the hi-fi', (tester) async {
+    await pumpCarer(tester, const MomentsDisplayPage());
+    expect(find.text('Settings'), findsOneWidget);
+  });
+
+  testWidgets('the top link is 19 bold, not the 22 of a main button', (
+    tester,
+  ) async {
+    await pumpCarer(tester, page());
+    final style = tester.widget<Text>(find.text('Carer area')).style!;
+    expect(style.fontSize, 19);
+    expect(style.fontWeight, FontWeight.w700);
+  });
+
+  testWidgets('a carer page is 16 from the screen sides and its top row sits '
+      'right under the top edge', (tester) async {
+    await pumpCarer(tester, page());
+    final card = tester.getRect(find.byType(MomentsCarerGroup));
+    expect(card.left, gmMBoxInset);
+    expect(card.right, 390 - gmMBoxInset);
+    final back = tester.getRect(find.byType(MomentsCarerTextButton));
+    expect(back.top, gmMStackTight);
+  });
+
+  testWidgets('the intro and the footnote are 17 regular grey', (tester) async {
+    await pumpCarer(tester, page());
+    final scheme = Theme.of(tester.element(find.byType(MomentsCarerGroup)))
+        .colorScheme;
+    for (final text in [
+      'A gentle notification on this phone.',
+      'A footnote.',
+    ]) {
+      final style = tester.widget<Text>(find.text(text)).style!;
+      expect(style.fontSize, 17, reason: text);
+      expect(style.fontWeight, FontWeight.w400, reason: text);
+      expect(style.fontVariations, const [FontVariation.weight(400)]);
+      expect(style.color, scheme.onSurfaceVariant, reason: text);
+    }
+  });
+}

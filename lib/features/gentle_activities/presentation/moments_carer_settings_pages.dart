@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
@@ -181,15 +180,7 @@ class _MomentsConversationIdeasPageState
               ),
             ],
           ),
-          Builder(
-            builder: (context) => MomentsCappedText(
-              l10n.momentsIdeasIntro,
-              style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                color: Theme.of(context).colorScheme.onSurfaceVariant,
-              ),
-              cap: gmMCapBody,
-            ),
-          ),
+          MomentsCarerNote(l10n.momentsIdeasIntro),
         ],
       ],
     );
@@ -357,6 +348,7 @@ class _MomentsDisplayPageState extends State<MomentsDisplayPage> {
     return MomentsCarerScaffold(
       title: l10n.momentsDisplay,
       back: true,
+      backLabel: l10n.commonSettings,
       children: [
         if (prefs != null)
           MomentsCarerGroup(

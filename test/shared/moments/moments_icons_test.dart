@@ -10,8 +10,8 @@ Widget _wrap(Widget child) => MaterialApp(
 
 void main() {
   group('GmMIcon', () {
-    test('has 26 values', () {
-      expect(GmMIcon.values.length, 26);
+    test('has 27 values', () {
+      expect(GmMIcon.values.length, 27);
     });
 
     test('all expected icon names are present', () {
@@ -28,6 +28,7 @@ void main() {
         'refresh',
         'eye',
         'arrowLeft',
+        'chevronLeft',
         'arrowRight',
         'chevronRight',
         'close',

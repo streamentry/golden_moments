@@ -30,6 +30,7 @@ class MomentsCarerScaffold extends StatelessWidget {
     required this.children,
     super.key,
     this.back = false,
+    this.backLabel,
     this.topEnd,
     this.topStart,
     this.intro,
@@ -40,8 +41,12 @@ class MomentsCarerScaffold extends StatelessWidget {
   final String title;
   final List<Widget> children;
 
-  /// Show the back link to the carer area.
+  /// Show the back link.
   final bool back;
+
+  /// The page the back link returns to, as the hi-fi names it ("Settings"
+  /// under Language · Display · Privacy). Defaults to the carer area.
+  final String? backLabel;
 
   /// Plain text at the top start instead of the back link ("Step 1 of 3").
   final Widget? topStart;
@@ -100,7 +105,7 @@ class MomentsCarerScaffold extends StatelessWidget {
                             : MainAxisAlignment.end,
                         children: [
                           if (showBack)
-                            const Flexible(child: _BackToCarerArea()),
+                            Flexible(child: _Back(label: backLabel)),
                           if (topStart != null) Flexible(child: topStart!),
                           if (topEnd != null)
                             Flexible(
@@ -127,14 +132,7 @@ class MomentsCarerScaffold extends StatelessWidget {
             ),
             if (intro != null) ...[
               const SizedBox(height: gmMStackTight),
-              MomentsCappedText(
-                intro!,
-                carer: true,
-                style: theme.textTheme.bodyLarge?.copyWith(
-                  color: scheme.onSurfaceVariant,
-                ),
-                cap: gmMCapBody,
-              ),
+              MomentsCarerNote(intro!),
             ],
             const SizedBox(height: gmMSheetInset),
             ...children,
@@ -194,8 +192,18 @@ class MomentsCarerScaffold extends StatelessWidget {
               ),
             );
           }
+          // Carer pages sit closer to the screen edges and the top than the
+          // first run's steps, as in the hi-fi (16 at the sides, the top row
+          // right under the status bar).
           final page = SingleChildScrollView(
-            padding: const EdgeInsets.all(gmMSheetInset),
+            padding: form
+                ? const EdgeInsets.all(gmMSheetInset)
+                : const EdgeInsets.fromLTRB(
+                    gmMBoxInset,
+                    gmMStackTight,
+                    gmMBoxInset,
+                    gmMSheetInset,
+                  ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -263,7 +271,7 @@ class MomentsCarerTextButton extends StatelessWidget {
     return TextButton(
       style: TextButton.styleFrom(
         minimumSize: const Size(gmTargetMin, gmTargetPrimary),
-        padding: const EdgeInsets.symmetric(horizontal: gmMStack),
+        padding: const EdgeInsets.symmetric(horizontal: gmMStackTight),
         foregroundColor: color,
       ),
       onPressed: onTap,
@@ -278,7 +286,7 @@ class MomentsCarerTextButton extends StatelessWidget {
             child: MomentsCappedText(
               label,
               carer: true,
-              style: theme.textTheme.labelLarge?.copyWith(color: color),
+              style: theme.textTheme.labelMedium?.copyWith(color: color),
               cap: gmMCapButton,
             ),
           ),
@@ -288,15 +296,43 @@ class MomentsCarerTextButton extends StatelessWidget {
   }
 }
 
-class _BackToCarerArea extends StatelessWidget {
-  const new();
+class _Back extends StatelessWidget {
+  const new({this.label});
+
+  final String? label;
 
   @override
   Widget build(BuildContext context) => MomentsCarerTextButton(
-    label: context.l10n.momentsCarerArea,
-    icon: GmMIcon.arrowLeft,
+    label: label ?? context.l10n.momentsCarerArea,
+    icon: GmMIcon.chevronLeft,
     onTap: () => Navigator.of(context).maybePop(),
   );
+}
+
+/// The small grey note of a carer page: the line under the title and the
+/// footnote under a group. 17 regular, the text floor, as the hi-fi's notes.
+class MomentsCarerNote extends StatelessWidget {
+  const new(this.text, {super.key});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return MomentsCappedText(
+      text,
+      carer: true,
+      // The small size is bold in the theme; Atkinson is a variable font, so
+      // the weight is set on its axis too.
+      style: theme.textTheme.bodySmall?.copyWith(
+        fontWeight: FontWeight.w400,
+        fontVariations: const [FontVariation.weight(400)],
+        height: theme.textTheme.bodyLarge?.height,
+        color: theme.colorScheme.onSurfaceVariant,
+      ),
+      cap: gmMCapSmall,
+    );
+  }
 }
 
 /// A group heading, a card of rows and the space below it: 8 / 24 / 16.
