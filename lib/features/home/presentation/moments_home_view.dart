@@ -338,8 +338,8 @@ class _MiniCard extends StatelessWidget {
   }
 }
 
-/// Three small dots and the words "Round 2 of 3": filled dots are rounds
-/// done. The dots are decoration; the words carry the meaning, so colour is
+/// Three small dots and the words "Round 2 of 3": a filled dot is a round
+/// finished or the one the person is on ("● ● ○"). The dots are decoration; the words carry the meaning, so colour is
 /// never the only signal.
 class _RoundDots extends StatelessWidget {
   const new({required this.round});
@@ -363,9 +363,9 @@ class _RoundDots extends StatelessWidget {
                 DecoratedBox(
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: i < round - 1 ? scheme.primary : null,
+                    color: i < round ? scheme.primary : null,
                     border: Border.all(
-                      color: i < round - 1
+                      color: i < round
                           ? scheme.primary
                           : scheme.onSurfaceVariant,
                       width: gmMStrokeControl,
