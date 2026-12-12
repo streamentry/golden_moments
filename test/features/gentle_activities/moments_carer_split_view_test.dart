@@ -3,7 +3,7 @@ import 'dart:ui' show Tristate;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/l10n/app_language.dart';
@@ -155,13 +155,13 @@ void main() {
         expect(find.text('2 · 6 face up'), findsOneWidget);
       });
 
-      testWidgets('rows for old pages keep pushing or calling out', (
+      testWidgets('rows for pushed pages keep pushing or calling out', (
         tester,
       ) async {
         await _pump(tester, size: size);
         await tester.tap(find.text('Help and contact'));
         await _settle(tester);
-        expect(find.byType(HelpPrivacyPage), findsOneWidget);
+        expect(find.byType(MomentsHelpPage), findsOneWidget);
         tester.state<NavigatorState>(find.byType(Navigator).first).pop();
         await _settle(tester);
         await tester.tap(find.text('Language · Display · Privacy'));

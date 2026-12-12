@@ -6,10 +6,9 @@ import 'package:golden_moments/features/gentle_activities/data/high_contrast_set
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_interests.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
-import 'package:golden_moments/features/language/presentation/language_page.dart';
-import 'package:golden_moments/features/legal/presentation/legal_info_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/language_names.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -276,7 +275,7 @@ class MomentsSettingsGroupPage extends StatelessWidget {
               title: l10n.languageTitle,
               leadingIcon: GmMIcon.globe,
               value: language,
-              onTap: () => _open(context, const LanguagePage()),
+              onTap: () => _open(context, const MomentsLanguagePage()),
             ),
             MomentsCarerRow(
               title: l10n.momentsDisplay,
@@ -289,7 +288,7 @@ class MomentsSettingsGroupPage extends StatelessWidget {
             MomentsCarerRow(
               title: l10n.momentsPrivacy,
               leadingIcon: GmMIcon.lock,
-              onTap: () => _open(context, const LegalInfoPage()),
+              onTap: () => _open(context, const MomentsPrivacyPage()),
             ),
           ],
         ),
