@@ -31,7 +31,6 @@ class _Home extends StatelessWidget {
         MaterialPageRoute<void>(
           builder: (_) => MomentsCarerAreaPage(
             showReminder: true,
-            onOtherActivities: () => _calls.add('other'),
             countPhotos: () async => 3,
             photoDirectory: () async => _photoDir,
             sharer: (_) async {
@@ -171,9 +170,8 @@ void main() {
         tester.state<NavigatorState>(find.byType(Navigator).first).pop();
         await _settle(tester);
         await tester.tap(find.text('Share the app'));
-        await tester.tap(find.text('Other activities'));
         await tester.pump();
-        expect(_calls, ['share', 'other']);
+        expect(_calls, ['share']);
       });
     });
   }

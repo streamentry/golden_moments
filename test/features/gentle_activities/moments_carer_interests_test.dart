@@ -12,8 +12,7 @@ import 'moments_carer_harness.dart';
 
 const _store = MomentsFirstRunStore();
 
-Widget _area() =>
-    MomentsCarerAreaPage(onOtherActivities: () {}, countPhotos: () async => 0);
+Widget _area() => MomentsCarerAreaPage(countPhotos: () async => 0);
 
 Future<void> _pumpPage(
   WidgetTester tester, {

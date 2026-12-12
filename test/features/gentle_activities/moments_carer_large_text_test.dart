@@ -97,7 +97,6 @@ double _drawnSize(WidgetTester tester, Finder finder) {
 
 Widget _area() => MomentsCarerAreaPage(
   showReminder: true,
-  onOtherActivities: () {},
   countPhotos: () async => 12,
   photoDirectory: () async => _photoDir,
   sharer: (_) async => true,

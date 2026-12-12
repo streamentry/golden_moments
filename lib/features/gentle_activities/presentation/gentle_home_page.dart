@@ -167,9 +167,8 @@ class _GentleHomePageState extends State<GentleHomePage>
     ),
   });
 
-  /// Moments redesign: a hold gate, then the carer area. "Other activities"
-  /// there opens the same menu as before, over the carer area, so Back from a
-  /// page returns to it and Done returns to Home.
+  /// Moments redesign: a hold gate, then the carer area. Done returns to
+  /// Home. The old menu is not reachable in the redesign.
   Future<void> _openCarerArea() async {
     if (!await showMomentsCarerGate(context) || !mounted) return;
     await Navigator.of(context).push(
@@ -178,7 +177,6 @@ class _GentleHomePageState extends State<GentleHomePage>
           showReminder: widget.native.isSupported,
           native: widget.native,
           preferencesStore: widget.preferencesStore,
-          onOtherActivities: () => unawaited(_openMenu()),
         ),
       ),
     );
