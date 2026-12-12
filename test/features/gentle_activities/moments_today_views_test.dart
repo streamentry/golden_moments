@@ -193,6 +193,58 @@ void main() {
     }
   });
 
+  group('on an iPad', () {
+    testWidgets('the photo moment: 560 sheet upright, split on its side', (
+      tester,
+    ) async {
+      await _pumpHome(tester, _moment, size: const Size(820, 1180));
+      var button = tester.getRect(find.byType(MomentsPrimaryButton));
+      final sheet = tester.getRect(find.byType(MomentsSheet));
+      expect(sheet.width, gmMTabletSheetWidth);
+      expect(sheet.center.dx, closeTo(410, 1));
+      expect(button.center.dx, closeTo(410, 1));
+      // Take a break stays on the picture, at its bottom end.
+      var corner = tester.getRect(find.byType(MomentsRoundIconButton));
+      expect(corner.right, greaterThan(820 - 40));
+      expect(corner.bottom, lessThan(button.top));
+
+      await _pumpHome(tester, _moment, size: const Size(1180, 820));
+      button = tester.getRect(find.byType(MomentsPrimaryButton));
+      expect(button.left, greaterThanOrEqualTo(590));
+      expect(button.width, lessThanOrEqualTo(gmMTabletSideColumn));
+      corner = tester.getRect(find.byType(MomentsRoundIconButton));
+      expect(corner.right, lessThanOrEqualTo(590));
+      expect(corner.right, greaterThan(590 - 40));
+      expect(corner.bottom, greaterThan(820 - 40));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the session end: three cards fit the iPad column', (
+      tester,
+    ) async {
+      await _pumpHome(tester, _end, size: const Size(1180, 820));
+      expect(find.text('Roses'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    for (final size in const [
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(507, 1180),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('every screen at $size and ${scale * 100}% text', (
+          tester,
+        ) async {
+          for (final view in [_moment, _look, _end]) {
+            await _pumpHome(tester, view, size: size, textScale: scale);
+            expect(tester.takeException(), isNull);
+          }
+        });
+      }
+    }
+  });
+
   group('session end', () {
     testWidgets('shows the sentence, three pictures and two actions', (
       tester,

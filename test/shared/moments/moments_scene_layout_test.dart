@@ -118,11 +118,17 @@ void main() {
           expect(tester.takeException(), isNull);
           // The picture keeps at least its minimum share and full width.
           final picture = tester.getRect(_scene);
-          expect(picture.width, size.width);
-          expect(
-            picture.height,
-            greaterThanOrEqualTo(size.height * momentsSceneMinFraction - 0.5),
-          );
+          if (size.width > size.height && size.shortestSide >= 600) {
+            // iPad on its side: the picture is the start half, full height.
+            expect(picture.width, size.width / 2);
+            expect(picture.height, size.height);
+          } else {
+            expect(picture.width, size.width);
+            expect(
+              picture.height,
+              greaterThanOrEqualTo(size.height * momentsSceneMinFraction - 0.5),
+            );
+          }
           // Everything stays reachable, by scrolling if it must.
           await tester.scrollUntilVisible(
             find.text('Last'),
@@ -134,20 +140,45 @@ void main() {
       }
     }
 
-    testWidgets('the content stays at most 640 wide on iPad', (tester) async {
+    testWidgets('iPad upright: the content is 560 wide and centred', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(820, 1180));
+      final sheet = tester.getRect(find.byType(MomentsSheet));
+      expect(sheet.width, gmMTabletSheetWidth);
+      expect(sheet.center.dx, closeTo(410, 1));
+      // Docked at the bottom, the picture fills the whole screen behind it.
+      expect(sheet.bottom, greaterThan(1180 - 40));
+      expect(tester.getRect(_scene), const Rect.fromLTWH(0, 0, 820, 1180));
+      final button = tester.getRect(find.byType(MomentsOutlineButton));
+      expect(button.width, gmMTabletSheetWidth - 2 * gmMSheetInset);
+    });
+
+    testWidgets('iPad on its side: picture left half, content right half', (
+      tester,
+    ) async {
       await _pump(tester, size: const Size(1180, 820));
+      final picture = tester.getRect(_scene);
+      expect(picture, const Rect.fromLTWH(0, 0, 590, 820));
+      final button = tester.getRect(find.byType(MomentsOutlineButton));
+      expect(button.width, lessThanOrEqualTo(gmMTabletSideColumn));
+      expect(button.left, greaterThanOrEqualTo(590));
+      expect(button.center.dx, closeTo(590 + 295, 1));
+      // The column is centred in the half, top to bottom.
+      final content = tester.getRect(find.byKey(_content));
+      final last = button;
       expect(
-        tester.getSize(find.byKey(_content)).width,
-        lessThanOrEqualTo(gmMSheetMaxWidth),
+        (content.top + last.bottom) / 2,
+        closeTo(410, 20),
+        reason: 'the column is centred vertically',
       );
-      expect(
-        tester.getSize(find.byType(MomentsOutlineButton)).width,
-        lessThanOrEqualTo(gmMSheetMaxWidth),
-      );
-      // The content is centred under the full-width picture.
-      final content = tester.getRect(find.byType(MomentsOutlineButton));
-      expect(content.center.dx, closeTo(1180 / 2, 1));
-      expect(tester.getRect(_scene).width, 1180);
+    });
+
+    testWidgets('a Split View window 507 wide keeps the phone layout', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(507, 1180));
+      expect(tester.getRect(_scene).width, 507);
     });
   });
 

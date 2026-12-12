@@ -988,12 +988,36 @@ const double gmMLedge = 4; // hard bottom edge on every Moments pressable block
 const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
 // Idle-hint fade for the other tiles: still clearly visible and tappable.
 const double gmMDimmedOpacity = 0.45;
-// Buttons never stretch past this width on iPad.
+// The player's main button never stretches past this on a wide phone; on an
+// iPad every button is the full width of its (already narrow) column.
 const double gmMButtonMaxWidth = 400;
 // The player sheet never grows wider than this on iPad.
 const double gmMSheetMaxWidth = 640;
+
+// ── iPad layouts ───────────────────────────────────────────────────────────
+// A screen whose shortest side is at least this is a tablet.
+const double gmMTabletShortestSide = 600;
+// The carer area shows a list and a page side by side from this width.
+const double gmMSplitMinWidth = 820;
+// Portrait: the picture screens' sheet, centred at the bottom.
+const double gmMTabletSheetWidth = 560;
+// Landscape: the column on the right half of a picture screen.
+const double gmMTabletSideColumn = 480;
+// First-run form column.
+const double gmMFormMaxWidth = 600;
+// Landscape play: the conversation idea beside the board.
+const double gmMIdeaColumn = 340;
+const double gmMTabletTileMaxPortrait = 320;
+const double gmMTabletTileMaxLandscape = 280;
+// Carer area: the list pane of the split view.
+const double gmMCarerListWidth = 380;
+// "More themes" never stretches past this.
+const double gmMThemeMoreMaxWidth = 400;
 // Shade over the top of a scene so the status bar and chips stay legible.
 const double gmMSceneShadeOpacity = 0.6;
+// The barrier behind a centred card (the iPad carer gate) dims the whole
+// screen, picture included, by this much.
+const double gmMScrimOpacity = 0.6;
 
 // ── Radii ──────────────────────────────────────────────────────────────────
 const double gmMRadiusSheet = 48;

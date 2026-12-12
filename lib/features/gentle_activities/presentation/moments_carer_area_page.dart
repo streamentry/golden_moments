@@ -1,11 +1,13 @@
 import 'dart:async';
 import 'dart:io';
 
+import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
@@ -60,7 +62,11 @@ class MomentsCarerAreaPage extends StatefulWidget {
   State<MomentsCarerAreaPage> createState() => _MomentsCarerAreaPageState();
 }
 
+/// The Moments pages that open in the right pane of the iPad split view.
+enum _Pane { supportLevel, conversationIdeas, interests }
+
 class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
+  _Pane _pane = _Pane.supportLevel;
   GentlePreferences? _prefs;
   bool? _ideas;
   List<String>? _interests;
@@ -114,99 +120,165 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final prefs = _prefs;
-    final photos = _photos;
-    final interests = _interests;
-    String onOff(bool on) => on ? l10n.momentsOn : l10n.momentsOff;
-    return MomentsCarerScaffold(
+    // A list and a page side by side from 820 wide on a tablet; a phone and a
+    // narrow Split View window push each page as before.
+    final split =
+        MomentsFormFactor.from(context).isTablet &&
+        MediaQuery.sizeOf(context).width >= gmMSplitMinWidth;
+    final list = MomentsCarerScaffold(
       title: l10n.momentsCarerArea,
       topEnd: MomentsCarerTextButton(
         label: l10n.commonDone,
         onTap: () => Navigator.of(context).maybePop(),
       ),
-      children: [
-        MomentsCarerGroup(
-          label: l10n.momentsGroupPlay,
-          rows: [
-            MomentsCarerRow(
-              title: l10n.momentsSupportLevel,
-              leadingIcon: GmMIcon.sliders,
-              value: prefs == null ? null : momentsLevelValue(l10n, prefs),
-              onTap: () => unawaited(_open(const MomentsSupportLevelPage())),
-            ),
-            MomentsCarerRow(
-              title: l10n.momentsConversationIdeas,
-              leadingIcon: GmMIcon.chat,
-              value: _ideas == null ? null : onOff(_ideas!),
-              onTap: () =>
-                  unawaited(_open(const MomentsConversationIdeasPage())),
-            ),
-            MomentsCarerRow(
-              title: l10n.momentsTheirInterests,
-              leadingIcon: GmMIcon.eye,
-              value: interests == null
-                  ? null
-                  : interests.isEmpty
-                  ? l10n.momentsNone
-                  : l10n.momentsChosenCount(interests.length),
-              onTap: () => unawaited(
-                _open(MomentsInterestsPage(store: widget.firstRunStore)),
-              ),
-            ),
-          ],
-        ),
-        MomentsCarerGroup(
-          label: l10n.momentsGroupAboutThem,
-          rows: [
-            MomentsCarerRow(
-              title: l10n.momentsFamilyPhotos,
-              leadingIcon: GmMIcon.photo,
-              value: photos == null
-                  ? null
-                  : photos == 0
-                  ? l10n.momentsNone
-                  : '$photos',
-              onTap: () => unawaited(
-                _open(
-                  PhotoCollectionPage(directoryProvider: widget.photoDirectory),
-                ),
-              ),
-            ),
-            if (widget.showReminder)
-              MomentsCarerRow(
-                title: l10n.momentsReminders,
-                leadingIcon: GmMIcon.bell,
-                value: _reminders == null ? null : onOff(_reminders!),
-                onTap: () =>
-                    unawaited(_open(ReminderPage(native: widget.native))),
-              ),
-          ],
-        ),
-        MomentsCarerGroup(
-          rows: [
-            MomentsCarerRow(
-              title: l10n.momentsSettingsGroup,
-              leadingIcon: GmMIcon.globe,
-              onTap: () => unawaited(_open(const MomentsSettingsGroupPage())),
-            ),
-            MomentsCarerRow(
-              title: l10n.momentsHelpAndContact,
-              leadingIcon: GmMIcon.help,
-              onTap: () => unawaited(_open(const HelpPrivacyPage())),
-            ),
-            MomentsCarerRow(
-              title: l10n.momentsShareApp,
-              leadingIcon: GmMIcon.share,
-              onTap: () => unawaited(widget.sharer(l10n)),
-            ),
-            MomentsCarerRow(
-              title: l10n.momentsOtherActivities,
-              leadingIcon: GmMIcon.plus,
-              onTap: widget.onOtherActivities,
-            ),
-          ],
-        ),
-      ],
+      children: _groups(l10n, split: split),
     );
+    if (!split) return list;
+    return momentsCarerTheme(
+      context,
+      Builder(
+        builder: (context) => Row(
+          children: [
+            SizedBox(width: gmMCarerListWidth, child: list),
+            VerticalDivider(
+              width: gmMStrokeHairline,
+              thickness: gmMStrokeHairline,
+              color: Theme.of(context).colorScheme.outlineVariant,
+            ),
+            Expanded(
+              child: MomentsCarerPaneScope(
+                child: KeyedSubtree(key: ValueKey(_pane), child: _page()),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _page() => switch (_pane) {
+    _Pane.supportLevel => MomentsSupportLevelPage(
+      onChanged: () => unawaited(_load()),
+    ),
+    _Pane.conversationIdeas => MomentsConversationIdeasPage(
+      onChanged: () => unawaited(_load()),
+    ),
+    _Pane.interests => MomentsInterestsPage(
+      store: widget.firstRunStore,
+      onChanged: () => unawaited(_load()),
+    ),
+  };
+
+  /// Opens a Moments page: in the right pane of the split view, or pushed.
+  VoidCallback _show(
+    _Pane pane,
+    Widget Function() page, {
+    required bool split,
+  }) {
+    return split
+        ? () => setState(() => _pane = pane)
+        : () => unawaited(_open(page()));
+  }
+
+  List<Widget> _groups(AppLocalizations l10n, {required bool split}) {
+    final prefs = _prefs;
+    final photos = _photos;
+    final interests = _interests;
+    String onOff(bool on) => on ? l10n.momentsOn : l10n.momentsOff;
+    return [
+      MomentsCarerGroup(
+        label: l10n.momentsGroupPlay,
+        rows: [
+          MomentsCarerRow(
+            title: l10n.momentsSupportLevel,
+            leadingIcon: GmMIcon.sliders,
+            value: prefs == null ? null : momentsLevelValue(l10n, prefs),
+            current: split && _pane == _Pane.supportLevel,
+            onTap: _show(
+              _Pane.supportLevel,
+              () => const MomentsSupportLevelPage(),
+              split: split,
+            ),
+          ),
+          MomentsCarerRow(
+            title: l10n.momentsConversationIdeas,
+            leadingIcon: GmMIcon.chat,
+            value: _ideas == null ? null : onOff(_ideas!),
+            current: split && _pane == _Pane.conversationIdeas,
+            onTap: _show(
+              _Pane.conversationIdeas,
+              () => const MomentsConversationIdeasPage(),
+              split: split,
+            ),
+          ),
+          MomentsCarerRow(
+            title: l10n.momentsTheirInterests,
+            leadingIcon: GmMIcon.eye,
+            value: interests == null
+                ? null
+                : interests.isEmpty
+                ? l10n.momentsNone
+                : l10n.momentsChosenCount(interests.length),
+            current: split && _pane == _Pane.interests,
+            onTap: _show(
+              _Pane.interests,
+              () => MomentsInterestsPage(store: widget.firstRunStore),
+              split: split,
+            ),
+          ),
+        ],
+      ),
+      MomentsCarerGroup(
+        label: l10n.momentsGroupAboutThem,
+        rows: [
+          MomentsCarerRow(
+            title: l10n.momentsFamilyPhotos,
+            leadingIcon: GmMIcon.photo,
+            value: photos == null
+                ? null
+                : photos == 0
+                ? l10n.momentsNone
+                : '$photos',
+            onTap: () => unawaited(
+              _open(
+                PhotoCollectionPage(directoryProvider: widget.photoDirectory),
+              ),
+            ),
+          ),
+          if (widget.showReminder)
+            MomentsCarerRow(
+              title: l10n.momentsReminders,
+              leadingIcon: GmMIcon.bell,
+              value: _reminders == null ? null : onOff(_reminders!),
+              onTap: () =>
+                  unawaited(_open(ReminderPage(native: widget.native))),
+            ),
+        ],
+      ),
+      MomentsCarerGroup(
+        rows: [
+          MomentsCarerRow(
+            title: l10n.momentsSettingsGroup,
+            leadingIcon: GmMIcon.globe,
+            onTap: () => unawaited(_open(const MomentsSettingsGroupPage())),
+          ),
+          MomentsCarerRow(
+            title: l10n.momentsHelpAndContact,
+            leadingIcon: GmMIcon.help,
+            onTap: () => unawaited(_open(const HelpPrivacyPage())),
+          ),
+          MomentsCarerRow(
+            title: l10n.momentsShareApp,
+            leadingIcon: GmMIcon.share,
+            onTap: () => unawaited(widget.sharer(l10n)),
+          ),
+          MomentsCarerRow(
+            title: l10n.momentsOtherActivities,
+            leadingIcon: GmMIcon.plus,
+            onTap: widget.onOtherActivities,
+          ),
+        ],
+      ),
+    ];
   }
 }

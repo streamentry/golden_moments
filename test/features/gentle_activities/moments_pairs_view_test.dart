@@ -287,6 +287,173 @@ void main() {
     });
   });
 
+  group('on an iPad', () {
+    const portrait = Size(820, 1180);
+    const landscape = Size(1180, 820);
+
+    List<Rect> columnsOf(WidgetTester tester) => _tileRects(tester);
+
+    testWidgets('upright: four tiles up to 320, idea under the board', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), size: portrait);
+      final tiles = columnsOf(tester);
+      for (final r in tiles) {
+        expect(r.width, gmMTabletTileMaxPortrait);
+      }
+      final board = tiles.fold<Rect>(
+        tiles.first,
+        (a, b) => a.expandToInclude(b),
+      );
+      expect(board.width, 2 * gmMTabletTileMaxPortrait + gmMTileGap);
+      expect(board.center.dx, closeTo(410, 1));
+      // Heading, board and idea share the board's column.
+      final heading = tester.getRect(find.text('Find the two that match'));
+      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      expect(heading.left, closeTo(board.left, 1));
+      expect(idea.left, closeTo(board.left, 1));
+      expect(idea.width, closeTo(board.width, 1));
+      expect(idea.top, greaterThan(board.bottom));
+    });
+
+    testWidgets('upright: 12 tiles are 4 × 3, 8 tiles 4 × 2', (tester) async {
+      for (final (pairs, rows) in [(6, 3), (4, 2)]) {
+        await _pump(tester, _board(pairs), size: portrait);
+        final tops = <double, int>{};
+        for (final r in _tileRects(tester)) {
+          tops.update(r.top, (n) => n + 1, ifAbsent: () => 1);
+        }
+        expect(tops.length, rows, reason: '${pairs * 2} tiles');
+        expect(tops.values.toSet(), {4});
+      }
+      // Level 5 keeps the size of level 6's tiles at the same width.
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('on its side: the idea is a 340 column beside the board', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), size: landscape);
+      final tiles = _tileRects(tester);
+      for (final r in tiles) {
+        expect(r.width, lessThanOrEqualTo(gmMTabletTileMaxLandscape));
+      }
+      final board = tiles.fold<Rect>(
+        tiles.first,
+        (a, b) => a.expandToInclude(b),
+      );
+      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      expect(idea.width, gmMIdeaColumn);
+      expect(idea.left, greaterThan(board.right));
+      expect(idea.top, closeTo(board.top, 1));
+      // The idea hugs its content rather than stretching to the board.
+      expect(idea.height, lessThan(board.height));
+    });
+
+    testWidgets('on its side: hiding the idea folds the column away', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), size: landscape);
+      final open = _tileRects(tester);
+      await _pump(tester, _board(), size: landscape, ideaOpen: false);
+      final folded = _tileRects(tester);
+      expect(folded.first.width, open.first.width);
+      final board = folded.fold<Rect>(
+        folded.first,
+        (a, b) => a.expandToInclude(b),
+      );
+      expect(board.center.dx, closeTo(590, 1));
+      expect(find.text('Show'), findsOneWidget);
+      // Show is on screen without scrolling, where the column was: right of
+      // the board, level with its top.
+      expect(find.text('Show').hitTestable(), findsOneWidget);
+      final show = tester.getRect(find.byType(MomentsOutlineButton));
+      expect(show.bottom, lessThanOrEqualTo(820));
+      expect(show.left, greaterThan(board.right));
+      expect(show.top, closeTo(board.top, 1));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('Take a break and the Round chip stay on the top row', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        _board(),
+        size: landscape,
+        roundLabel: 'Round 1 of 3',
+      );
+      final top = tester.getRect(find.text('Take a break'));
+      final chip = tester.getRect(find.text('Round 1 of 3'));
+      expect(top.top, lessThan(80));
+      expect(chip.right, greaterThan(1100));
+      expect(chip.top, lessThan(80));
+    });
+
+    for (final size in const [
+      Size(820, 1180),
+      Size(1180, 820),
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(507, 1180),
+    ]) {
+      for (final pairs in [2, 4, 6]) {
+        for (final scale in [1.0, 2.0]) {
+          testWidgets('$size, ${pairs * 2} tiles, ${scale * 100}% text: '
+              'no overflow', (tester) async {
+            await _pump(tester, _board(pairs), size: size, textScale: scale);
+            expect(tester.takeException(), isNull);
+            for (final r in _tileRects(tester)) {
+              expect(r.width, greaterThanOrEqualTo(gmMTileMin));
+            }
+            expect(find.text('Find the two that match'), findsOneWidget);
+          });
+        }
+      }
+    }
+
+    testWidgets('a Split View window 507 wide keeps the phone layout', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), size: const Size(507, 1180));
+      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      final board = _tileRects(tester).fold<Rect>(
+        Rect.zero,
+        (a, b) => a == Rect.zero ? b : a.expandToInclude(b),
+      );
+      expect(idea.top, greaterThan(board.bottom));
+      expect(idea.width, lessThan(507));
+    });
+
+    testWidgets('rotating keeps the same tiles in the same order', (
+      tester,
+    ) async {
+      final board = _board(3);
+      final first = board.cards.first;
+      board.tap(0);
+      await _pump(tester, board, size: portrait);
+      final before = [
+        for (final e in find.byType(MomentsPictureTile).evaluate())
+          (e.widget as MomentsPictureTile).label,
+      ];
+      await _pump(tester, board, size: landscape);
+      final after = [
+        for (final e in find.byType(MomentsPictureTile).evaluate())
+          (e.widget as MomentsPictureTile).label,
+      ];
+      expect(after, before);
+      expect(board.cards.first, first);
+      expect(board.isSelected(0), isTrue);
+      expect(
+        [
+          for (final e in find.byType(MomentsPictureTile).evaluate())
+            (e.widget as MomentsPictureTile).state,
+        ].first,
+        MomentsTileState.selected,
+      );
+    });
+  });
+
   group('a Today round', () {
     GentleBoard finished() {
       final board = _board();

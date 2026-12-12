@@ -65,20 +65,41 @@ class MomentsWhoPlaysView extends StatelessWidget {
         'people_friend.png',
       ),
     ];
+    final tablet = MomentsFormFactor.from(context).isTablet;
+    Widget card((MomentsWhoPlays, String, String, String) c) =>
+        MomentsChoiceCard(
+          label: c.$2,
+          line: c.$3,
+          illustration: AssetImage('assets/images/moments/${c.$4}'),
+          stacked: tablet,
+          onTap: () => onChoose(c.$1),
+        );
     return MomentsCarerScaffold(
       title: l10n.momentsWhoPlays,
+      form: true,
       topStart: const _StepLabel(1),
       topEnd: MomentsCarerTextButton(label: l10n.momentsSkip, onTap: onSkip),
       children: [
-        for (final (who, label, line, file) in cards) ...[
-          MomentsChoiceCard(
-            label: label,
-            line: line,
-            illustration: AssetImage('assets/images/moments/$file'),
-            onTap: () => onChoose(who),
-          ),
-          const SizedBox(height: gmMBoxInset),
-        ],
+        if (tablet)
+          // Two by two: words on top, the person on the card's bottom edge.
+          for (var i = 0; i < cards.length; i += 2) ...[
+            if (i > 0) const SizedBox(height: gmMTileGap),
+            IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Expanded(child: card(cards[i])),
+                  const SizedBox(width: gmMTileGap),
+                  Expanded(child: card(cards[i + 1])),
+                ],
+              ),
+            ),
+          ]
+        else
+          for (final c in cards) ...[
+            card(c),
+            const SizedBox(height: gmMBoxInset),
+          ],
       ],
     );
   }
@@ -87,11 +108,19 @@ class MomentsWhoPlaysView extends StatelessWidget {
 /// The six interest tiles in a 2 × 3 grid. Each is a switch: tapping it adds
 /// or removes its theme in [selected]. Used by step 2 and by the carer area.
 class MomentsInterestGrid extends StatelessWidget {
-  const new({required this.selected, required this.onToggle, super.key});
+  const new({
+    required this.selected,
+    required this.onToggle,
+    super.key,
+    this.columns = 2,
+  });
 
   /// Theme ids currently chosen.
   final List<String> selected;
   final ValueChanged<String> onToggle;
+
+  /// Tiles per row: 2 on a phone, 3 on an iPad's first-run step.
+  final int columns;
 
   @override
   Widget build(BuildContext context) {
@@ -108,18 +137,19 @@ class MomentsInterestGrid extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        for (var i = 0; i < momentsInterests.length; i += 2) ...[
+        for (var i = 0; i < momentsInterests.length; i += columns) ...[
           if (i > 0) const SizedBox(height: gmMTileGap),
           IntrinsicHeight(
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                tile(momentsInterests[i]),
-                const SizedBox(width: gmMTileGap),
-                if (i + 1 < momentsInterests.length)
-                  tile(momentsInterests[i + 1])
-                else
-                  const Spacer(),
+                for (var j = i; j < i + columns; j++) ...[
+                  if (j > i) const SizedBox(width: gmMTileGap),
+                  if (j < momentsInterests.length)
+                    tile(momentsInterests[j])
+                  else
+                    const Spacer(),
+                ],
               ],
             ),
           ),
@@ -148,27 +178,36 @@ class MomentsInterestsView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final tablet = MomentsFormFactor.from(context).isTablet;
+    final button = MomentsCarerButton(
+      label: selected.isEmpty
+          ? l10n.commonContinue
+          : l10n.momentsContinueChosen(selected.length),
+      onTap: onContinue,
+    );
     return MomentsCarerScaffold(
       title: l10n.momentsWhatEnjoy,
+      form: true,
       intro: l10n.momentsWhatEnjoyLine,
       topStart: const _StepLabel(2),
       topEnd: MomentsCarerTextButton(label: l10n.momentsSkip, onTap: onSkip),
-      bottom: Center(
-        heightFactor: 1,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
-          child: SizedBox(
-            width: double.infinity,
-            child: MomentsCarerButton(
-              label: selected.isEmpty
-                  ? l10n.commonContinue
-                  : l10n.momentsContinueChosen(selected.length),
-              onTap: onContinue,
+      bottom: tablet
+          // Under the grid at the column's width.
+          ? button
+          : Center(
+              heightFactor: 1,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
+                child: SizedBox(width: double.infinity, child: button),
+              ),
             ),
-          ),
+      children: [
+        MomentsInterestGrid(
+          selected: selected,
+          onToggle: onToggle,
+          columns: tablet ? 3 : 2,
         ),
-      ),
-      children: [MomentsInterestGrid(selected: selected, onToggle: onToggle)],
+      ],
     );
   }
 }
