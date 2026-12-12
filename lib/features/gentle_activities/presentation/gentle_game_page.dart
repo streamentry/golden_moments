@@ -5,15 +5,18 @@ import 'package:flutter/rendering.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
+import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
 import 'package:golden_moments/shared/sharing/share_invitation.dart';
 import 'package:golden_moments/shared/widgets/gm_bottom_bar.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
 
 /// The matching activity: the board comes first, "Done for now" is always
 /// visible, and comfort settings open only on request (GM-001/002/003/005).
@@ -49,6 +52,14 @@ class _GentleGamePageState extends State<GentleGamePage> {
 
   /// "All pairs together.", above the board unless the text is very large.
   final GlobalKey _headingKey = GlobalKey();
+
+  /// Moments redesign: whether the conversation idea is open (null: the
+  /// default, open while the board is small) and which idea is shown.
+  bool? _ideaOpen;
+  int _idea = 0;
+
+  /// Play again, brought into view when the last pair is found.
+  final GlobalKey _playAgainKey = GlobalKey();
 
   /// False until a saved board has been offered (or ruled out). Until then
   /// taps are not saved, so an earlier unfinished board is never overwritten
@@ -191,7 +202,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
     _persist();
     if (!wasComplete && board.complete) {
       unawaited(_recordCompletion());
-      _revealFinish();
+      if (gmRedesign) {
+        _revealPlayAgain();
+      } else {
+        _revealFinish();
+      }
     }
   }
 
@@ -238,6 +253,24 @@ class _GentleGamePageState extends State<GentleGamePage> {
     });
   }
 
+  /// Moments redesign: the end buttons appear under the idea; scroll them
+  /// into view when the page is taller than the screen.
+  void _revealPlayAgain() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final target = _playAgainKey.currentContext;
+      if (!mounted || target == null) return;
+
+      Scrollable.ensureVisible(
+        target,
+        alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+        duration: MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
+    });
+  }
+
   Future<void> _recordCompletion() async {
     bool invite;
     try {
@@ -280,8 +313,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
       _board = null;
       return;
     }
-    final choices = List<ActivityPicture>.of(widget.pictures)
-      ..shuffle(Random());
+    final random = Random();
+    _idea = random.nextInt(2);
+    final choices = List<ActivityPicture>.of(widget.pictures)..shuffle(random);
     _board = GentleBoard(choices.take(pairs).map((p) => p.id).toList());
   }
 
@@ -427,9 +461,39 @@ class _GentleGamePageState extends State<GentleGamePage> {
     );
   }
 
+  /// Moments redesign: same board, saving and resuming, new player screen.
+  /// Help and comfort settings move to the carer area in a later change.
+  Widget _buildMoments(BuildContext context, GentleBoard board) {
+    final l10n = context.l10n;
+    final highContrast = context.watch<HighContrastSetting?>()?.enabled;
+    // Open questions about what is on screen; never a recall question.
+    final ideas = [l10n.togetherPromptCatchesEye, l10n.togetherPromptLike];
+    final ideaOpen = _ideaOpen ?? board.cards.length <= 4;
+    return Theme(
+      data: gmBuildMomentsTheme(
+        highContrast: highContrast ?? false,
+        area: GmMomentsArea.player,
+      ),
+      child: MomentsPairsView(
+        board: board,
+        pictures: {for (final p in widget.pictures) p.id: p},
+        keepVisible: _prefs.keepVisible,
+        idea: ideas[_idea % ideas.length],
+        ideaOpen: ideaOpen,
+        finishKey: _playAgainKey,
+        onTile: _tap,
+        onTakeBreak: () => Navigator.of(context).maybePop(),
+        onToggleIdea: () => setState(() => _ideaOpen = !ideaOpen),
+        onPlayAgain: _restart,
+        onDone: () => Navigator.of(context).maybePop(),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final board = _board;
+    if (gmRedesign && board != null) return _buildMoments(context, board);
     final theme = Theme.of(context);
     final scale = MediaQuery.textScalerOf(context).scale(16) / 16;
     final l10n = context.l10n;

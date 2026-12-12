@@ -513,5 +513,11 @@
   "momentsPicturePairs": "Ghép tranh",
   "momentsGreetingMorning": "Chào buổi sáng · Hôm nay",
   "momentsGreetingAfternoon": "Chào buổi chiều · Hôm nay",
-  "momentsGreetingEvening": "Chào buổi tối · Hôm nay"
+  "momentsGreetingEvening": "Chào buổi tối · Hôm nay",
+  "momentsPairsTitle": "Tìm hai hình giống nhau",
+  "momentsPairsLookAgain": "Mình nhìn lại nhé.",
+  "momentsTakeABreak": "Nghỉ một chút",
+  "momentsConversationIdea": "Gợi ý trò chuyện",
+  "momentsShow": "Hiện",
+  "momentsHide": "Ẩn"
 }
