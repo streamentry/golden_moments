@@ -255,6 +255,17 @@ spacing:
   moments-button-gap: 10px
   moments-button-max-width: 400px
   moments-sheet-max-width: 640px
+  # ── Moments iPad layouts ───────────────────────────────────────────────
+  moments-tablet-min: 600px
+  moments-split-min: 820px
+  moments-tablet-sheet-width: 560px
+  moments-tablet-side-column: 480px
+  moments-form-max-width: 600px
+  moments-idea-column: 340px
+  moments-tablet-tile-max-portrait: 320px
+  moments-tablet-tile-max-landscape: 280px
+  moments-carer-list-width: 380px
+  moments-theme-more-max-width: 400px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"

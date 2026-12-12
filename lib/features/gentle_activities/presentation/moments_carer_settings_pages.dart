@@ -17,9 +17,6 @@ import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-/// Phones show at most 6 tiles; the larger levels are for tablets.
-const _tabletShortestSide = 600.0;
-
 /// The spoken and shown text of a level, as one row of the picker.
 String momentsLevelLabel(AppLocalizations l10n, SupportLevel level) =>
     switch (level.keepVisible) {
@@ -91,8 +88,7 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
     final l10n = context.l10n;
     final prefs = _prefs;
     final tablet =
-        widget.tabletOverride ??
-        MediaQuery.sizeOf(context).shortestSide >= _tabletShortestSide;
+        widget.tabletOverride ?? MomentsFormFactor.from(context).isTablet;
     final chosen = prefs == null ? null : SupportLevel.of(prefs);
     return MomentsCarerScaffold(
       title: l10n.momentsSupportLevel,

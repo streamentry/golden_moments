@@ -980,5 +980,33 @@ void main() {
         );
       },
     );
+
+    test('iPad layout tokens match DESIGN.md', () {
+      final text = File('DESIGN.md').readAsStringSync();
+      final front = text.split(RegExp(r'^---\s*$', multiLine: true))[1];
+      double? sp(String key) {
+        final m = RegExp(
+          '^  $key: (\\d+(?:\\.\\d+)?)px',
+          multiLine: true,
+        ).firstMatch(front);
+        return m == null ? null : double.parse(m.group(1)!);
+      }
+
+      final expected = {
+        'moments-tablet-min': gmMTabletShortestSide,
+        'moments-split-min': gmMSplitMinWidth,
+        'moments-tablet-sheet-width': gmMTabletSheetWidth,
+        'moments-tablet-side-column': gmMTabletSideColumn,
+        'moments-form-max-width': gmMFormMaxWidth,
+        'moments-idea-column': gmMIdeaColumn,
+        'moments-tablet-tile-max-portrait': gmMTabletTileMaxPortrait,
+        'moments-tablet-tile-max-landscape': gmMTabletTileMaxLandscape,
+        'moments-carer-list-width': gmMCarerListWidth,
+        'moments-theme-more-max-width': gmMThemeMoreMaxWidth,
+      };
+      for (final MapEntry(:key, :value) in expected.entries) {
+        expect(sp(key), value, reason: '$key drifted from its Dart constant');
+      }
+    });
   });
 }
