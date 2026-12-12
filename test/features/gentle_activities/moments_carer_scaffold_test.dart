@@ -16,7 +16,10 @@ void main() {
     backLabel: backLabel,
     intro: 'A gentle notification on this phone.',
     children: const [
-      MomentsCarerGroup(rows: [MomentsCarerRow(title: 'Time')]),
+      MomentsCarerGroup(
+        label: 'When',
+        rows: [MomentsCarerRow(title: 'Time')],
+      ),
       MomentsCarerNote('A footnote.'),
     ],
   );
@@ -57,9 +60,11 @@ void main() {
   testWidgets('a carer page is 16 from the screen sides and its top row sits '
       'right under the top edge', (tester) async {
     await pumpCarer(tester, page());
-    final card = tester.getRect(find.byType(MomentsCarerGroup));
+    final card = tester.getRect(find.byType(MomentsCarerRow));
     expect(card.left, gmMBoxInset);
     expect(card.right, 390 - gmMBoxInset);
+    // The group heading is flush with the card, as in the hi-fi.
+    expect(tester.getRect(find.text('When')).left, gmMBoxInset);
     final back = tester.getRect(find.byType(MomentsCarerTextButton));
     expect(back.top, gmMStackTight);
   });
