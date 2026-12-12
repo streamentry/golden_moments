@@ -214,6 +214,20 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
+    testWidgets('iPad on its side: the block is centred in the right half', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(1180, 820));
+      final tiles = tester.getRect(find.text('Look together')).bottom;
+      // Roughly the same room above the greeting and below the tiles.
+      final greeting = tester.getRect(find.textContaining('Good afternoon'));
+      final above = greeting.top;
+      final below = 820 - tiles;
+      expect((above - below).abs(), lessThan(60));
+      // For carers stays at the top end.
+      expect(tester.getRect(find.text('For carers')).top, lessThan(80));
+    });
+
     testWidgets('a phone keeps the 390 wide phone sheet', (tester) async {
       await _pump(tester);
       expect(tester.getRect(find.byType(MomentsSheet)).width, 390 - 16);

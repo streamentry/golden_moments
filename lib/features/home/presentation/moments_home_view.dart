@@ -239,32 +239,43 @@ class MomentsHomeView extends StatelessWidget {
                 builder: (context, viewport) => SingleChildScrollView(
                   child: ConstrainedBox(
                     constraints: BoxConstraints(minHeight: viewport.maxHeight),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                    // The block is centred in the half; room is kept above
+                    // and below in equal measure for the chip, which sits
+                    // at the top end.
+                    child: Stack(
                       children: [
-                        Padding(
-                          padding: const EdgeInsets.all(gmMBoxInset),
-                          child: Align(
-                            alignment: AlignmentDirectional.centerEnd,
-                            child: carers,
+                        ConstrainedBox(
+                          constraints: BoxConstraints(
+                            minHeight: viewport.maxHeight,
                           ),
-                        ),
-                        Center(
-                          child: Padding(
-                            padding: const EdgeInsets.all(gmMSheetInset),
-                            child: ConstrainedBox(
-                              constraints: const BoxConstraints(
-                                maxWidth: gmMTabletSideColumn,
+                          child: Center(
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: gmMSheetInset,
+                                vertical: gmMBoxInset * 2 + gmTargetPrimary,
                               ),
-                              child: Column(
-                                mainAxisSize: MainAxisSize.min,
-                                crossAxisAlignment: CrossAxisAlignment.stretch,
-                                children: content,
+                              child: ConstrainedBox(
+                                constraints: const BoxConstraints(
+                                  maxWidth: gmMTabletSideColumn,
+                                ),
+                                child: Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  crossAxisAlignment:
+                                      CrossAxisAlignment.stretch,
+                                  children: content,
+                                ),
                               ),
                             ),
                           ),
                         ),
-                        const SizedBox(height: gmMSheetInset),
+                        PositionedDirectional(
+                          top: 0,
+                          end: 0,
+                          child: Padding(
+                            padding: const EdgeInsets.all(gmMBoxInset),
+                            child: carers,
+                          ),
+                        ),
                       ],
                     ),
                   ),
