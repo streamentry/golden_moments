@@ -2682,7 +2682,7 @@
   },
   "momentsWhatEnjoy": "What do they enjoy?",
   "@momentsWhatEnjoy": {
-    "description": "Moments redesign. First run step 2 title; also the title of the carer page Their interests."
+    "description": "Moments redesign. First run step 2 title."
   },
   "momentsWhatEnjoyLine": "Choose any. Their themes come first.",
   "@momentsWhatEnjoyLine": {
@@ -2727,7 +2727,7 @@
   },
   "momentsTheirInterests": "Their interests",
   "@momentsTheirInterests": {
-    "description": "Moments redesign. Carer area: row (and page title) for the themes they enjoy."
+    "description": "Moments redesign. Carer area: row and page title for the themes they enjoy."
   },
   "momentsChosenCount": "{count} chosen",
   "@momentsChosenCount": {
