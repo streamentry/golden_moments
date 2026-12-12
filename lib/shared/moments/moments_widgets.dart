@@ -653,6 +653,70 @@ class MomentsActivityTile extends StatelessWidget {
   }
 }
 
+/// A theme card on the theme picker: dark tile with a ledge, the theme's
+/// scene picture cover-cropped in a rounded frame and its name below, which
+/// wraps rather than truncating. Announced as a button named by [label].
+class MomentsThemeCard extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.image,
+    required this.onTap,
+    super.key,
+  });
+
+  final String label;
+  final ImageProvider image;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surfaceContainerHighest,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      padding: const EdgeInsets.all(gmMTileInset),
+      semanticsLabel: label,
+      excludeChildSemantics: true,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          AspectRatio(
+            aspectRatio: 1,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: ColoredBox(
+                color: scheme.surfaceContainerHigh,
+                child: Image(
+                  image: image,
+                  fit: BoxFit.cover,
+                  excludeFromSemantics: true,
+                  // A missing picture leaves a plain frame, never a broken
+                  // image.
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: gmMStackTight),
+          MomentsCappedText(
+            label,
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: scheme.onSurface),
+            cap: gmMCapLabel,
+            textAlign: TextAlign.center,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 /// The "Conversation idea" box beside a board or picture.
 ///
 /// Raised green, radius 24. A header with the chat icon, a title and an

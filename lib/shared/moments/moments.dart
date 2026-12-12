@@ -24,4 +24,5 @@ export 'moments_widgets.dart'
         MomentsPromptBox,
         MomentsSecondaryButton,
         MomentsSheet,
+        MomentsThemeCard,
         MomentsTileState;
