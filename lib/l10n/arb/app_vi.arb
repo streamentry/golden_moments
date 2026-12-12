@@ -523,5 +523,19 @@
   "momentsBreakTitle": "Mình nghỉ một chút nhé.",
   "momentsBreakSaved": "Chỗ đang chơi đã được lưu.",
   "momentsCarryOn": "Chơi tiếp",
-  "momentsGoHome": "Về trang chính"
+  "momentsGoHome": "Về trang chính",
+  "momentsChooseTheme": "Chọn một chủ đề",
+  "momentsMoreThemes": "Chủ đề khác",
+  "momentsThemeGarden": "Trong vườn",
+  "momentsThemeKitchen": "Nhà bếp",
+  "momentsThemeSeaside": "Bên bờ biển",
+  "momentsThemeMusic": "Âm nhạc",
+  "momentsThemeAnimals": "Con vật",
+  "momentsThemeTravel": "Xe cộ và du lịch",
+  "momentsThemeHomeLife": "Đời sống trong nhà",
+  "momentsThemeWork": "Công việc và nghề",
+  "momentsLookCount": "{theme} · {current} trên {total}",
+  "momentsThemeEnd": "Đã xem hết chủ đề này.",
+  "momentsLookAgain": "Xem lại",
+  "momentsChooseAnotherTheme": "Chọn chủ đề khác"
 }

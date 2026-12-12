@@ -10,6 +10,8 @@ import 'package:golden_moments/features/gentle_activities/presentation/gentle_co
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_picker_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
@@ -242,17 +244,24 @@ class _GentleHomePageState extends State<GentleHomePage>
 
   @override
   Widget build(BuildContext context) {
-    // Moments redesign: same behaviour, new player screen. Start opens the
-    // gentle game until the Today session exists; "For carers" opens the
-    // menu until the carer area exists.
+    // Moments redesign: same behaviour, new player screen. The two
+    // activities choose a theme first; Start opens the game until the
+    // Today session exists; "For carers" opens the menu until the carer
+    // area exists.
     if (gmRedesign) {
       return MomentsHomeView(
         onStart: () =>
             _open(const GentleGamePage(pictures: ActivityPicture.samples)),
-        onPicturePairs: () =>
-            _open(const GentleGamePage(pictures: ActivityPicture.samples)),
-        onLookTogether: () =>
-            _open(const PhotoTogetherPage(pictures: ActivityPicture.samples)),
+        onPicturePairs: () => _open(
+          const MomentsThemePickerPage(
+            activity: MomentsThemeActivity.picturePairs,
+          ),
+        ),
+        onLookTogether: () => _open(
+          const MomentsThemePickerPage(
+            activity: MomentsThemeActivity.lookTogether,
+          ),
+        ),
         onForCarers: () => unawaited(_openMenu()),
       );
     }
