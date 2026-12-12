@@ -507,5 +507,6 @@
   "nudgeR2": "Yangilik yoʻq, va bu aynan shunday boʻlishi kerak. Oʻsha xotirjam rasmlar.",
   "nudgeR3": "Hali ham shu yerda, hali ham oddiy. Qulay boʻlganda bitta rasm.",
   "nudgeL1": "Hozircha bu oxirgi eslatma. Ilovani istalgan vaqt oching, ular yana boshlanadi.",
-  "nudgeL2": "Eslatmalar shu yerda toʻxtaydi, toʻplanib qolmasin uchun. Rasmlar qoladi."
+  "nudgeL2": "Eslatmalar shu yerda toʻxtaydi, toʻplanib qolmasin uchun. Rasmlar qoladi.",
+  "momentsLoadingLine": "Bugun tayyorlanmoqda"
 }

@@ -638,5 +638,6 @@
   "momentsIdeaThemeWork2": "Hỏi: “Bác thích tự tay làm gì?”",
   "momentsIdeaThemeWork3": "Hỏi: “Ai chỉ cho bác cách sửa đồ?”",
   "momentsThemesRange": "{activity} · {first}–{last} trên {total}",
-  "momentsFamilyPhotosLead": "Thêm ảnh để cùng xem."
+  "momentsFamilyPhotosLead": "Thêm ảnh để cùng xem.",
+  "momentsLoadingLine": "Đang chuẩn bị cho hôm nay"
 }

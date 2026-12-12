@@ -69,6 +69,29 @@ class _GentleHomePageState extends State<GentleHomePage>
   /// Moments redesign: the unfinished Today session, if one is saved.
   TodayProgress? _today;
 
+  /// Moments redesign: Home is ready once the saved Today session is read
+  /// and the scene is decoded; the loading screen shows until then.
+  bool _todayLoaded = false;
+  bool _sceneReady = false;
+  bool _sceneRequested = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (gmRedesign && !_sceneRequested) {
+      _sceneRequested = true;
+      // Whether it decodes or not, Home must not wait for it forever.
+      unawaited(
+        precacheImage(
+          momentsHomeScene,
+          context,
+        ).catchError((Object _) {}).whenComplete(() {
+          if (mounted) setState(() => _sceneReady = true);
+        }),
+      );
+    }
+  }
+
   @override
   void initState() {
     super.initState();
@@ -144,7 +167,10 @@ class _GentleHomePageState extends State<GentleHomePage>
     }
     if (!mounted) return;
     final unfinished = progress != null && progress.unfinished;
-    setState(() => _today = unfinished ? progress : null);
+    setState(() {
+      _today = unfinished ? progress : null;
+      _todayLoaded = true;
+    });
   }
 
   /// Start and Continue open the Today session at the saved step.
@@ -314,8 +340,10 @@ class _GentleHomePageState extends State<GentleHomePage>
       // playing" there opens the Today session on top of Home (the saved
       // step when one is unfinished, so nothing already saved is lost).
       return MomentsFirstRunGate(
+        homeReady: _todayLoaded && _sceneReady,
         onStartPlaying: () => _openToday(_today?.step ?? TodayStep.round1),
         home: MomentsHomeView(
+          riseIn: true,
           onStart: _openToday,
           todayRound: _today?.step.round,
           onContinue: () => _openToday(_today?.step ?? TodayStep.round1),

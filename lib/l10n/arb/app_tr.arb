@@ -507,5 +507,6 @@
   "nudgeR2": "Burada yeni bir haber yok, zaten amaç da bu. Aynı sakin resimler.",
   "nudgeR3": "Hâlâ buradayız, hâlâ sade. Uygun olduğunda bir resim.",
   "nudgeL1": "Şimdilik bu son not. Uygulamayı istediğiniz zaman açın, bildirimler yeniden başlar.",
-  "nudgeL2": "Notlar burada duruyor ki hiç birikmesin. Resimler yerinde kalıyor."
+  "nudgeL2": "Notlar burada duruyor ki hiç birikmesin. Resimler yerinde kalıyor.",
+  "momentsLoadingLine": "Bugün hazırlanıyor"
 }

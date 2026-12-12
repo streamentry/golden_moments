@@ -275,6 +275,14 @@ spacing:
   moments-choice-min-height: 128px
   moments-choice-figure: 148px
   moments-interest-photo: 104px
+  # ── Moments loading screen ─────────────────────────────────────────────
+  moments-loading-mark-phone: 104px
+  moments-loading-mark-tablet-portrait: 136px
+  moments-loading-mark-tablet-landscape: 120px
+  moments-loading-bottom-phone: 88px
+  moments-loading-bottom-tablet-portrait: 120px
+  moments-loading-bottom-tablet-landscape: 72px
+  moments-pulse-dot: 8px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
@@ -986,7 +994,24 @@ puts its value on its own line under the title, with the chevron at the end.
 - Feedback: 150 ms, `Cubic(0.2, 0, 0, 1)` (`gmMDurationFeedback`, `gmMCurve`).
 - Transition: 200 ms, same curve (`gmMDurationTransition`).
 - Reduced motion: 0 ms, fades only. No translate/scale/flip/rotate.
-- Nothing animates on a timer or loop. No confetti, streaks, countdowns, stars.
+- Nothing animates on a timer or loop, except the three loading dots (below). No confetti, streaks, countdowns, stars.
+
+### Loading screen
+
+The app opens offline in about a second, so loading is one calm screen: the Home
+scene (same image, fit and alignment as Home, so nothing jumps), fading into
+green at the bottom, and one column docked bottom centre: the mark, "Golden
+Moments" (`moments-display`, 48 on iPad), "Getting today ready" (`moments-body`,
+20 on iPad, secondary text colour) and three dots. Mark and bottom gap per form
+factor: 104 / 88 (iPhone), 136 / 120 (iPad portrait), 120 / 72 (iPad landscape).
+The dots are paper coloured, 8 px, and their opacity (1 / .55 / .25) rotates on a
+1.6 s ease-in-out loop; with Reduce Motion they stay still. No spinner, no
+percentage, no countdown, no artificial delay. When Home is ready its sheet slides
+up over the same scene (a fade with Reduce Motion). The column reads "Golden
+Moments. Getting today ready." once; the dots are excluded from semantics.
+
+A scene picture that is not decoded yet shows green paper (the scene fade colour)
+with the same three dots, then the picture fades in over 200 ms.
 
 ### Idle hints
 

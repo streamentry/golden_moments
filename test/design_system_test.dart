@@ -1011,6 +1011,15 @@ void main() {
         'moments-choice-min-height': gmMChoiceMinHeight,
         'moments-choice-figure': gmMChoiceFigure,
         'moments-interest-photo': gmMInterestPhoto,
+        'moments-loading-mark-phone': gmMLoadingMarkPhone,
+        'moments-loading-mark-tablet-portrait': gmMLoadingMarkTabletPortrait,
+        'moments-loading-mark-tablet-landscape': gmMLoadingMarkTabletLandscape,
+        'moments-loading-bottom-phone': gmMLoadingBottomPhone,
+        'moments-loading-bottom-tablet-portrait':
+            gmMLoadingBottomTabletPortrait,
+        'moments-loading-bottom-tablet-landscape':
+            gmMLoadingBottomTabletLandscape,
+        'moments-pulse-dot': gmMPulseDotSize,
       };
       for (final MapEntry(:key, :value) in expected.entries) {
         expect(sp(key), value, reason: '$key drifted from its Dart constant');

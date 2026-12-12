@@ -497,5 +497,6 @@
   "nudgeR2": "Jaunumu nav, un tā ir doma. Tie paši mierīgie attēli.",
   "nudgeR3": "Joprojām te, joprojām vienkārši. Viens attēls, kad vien jums ērti.",
   "nudgeL1": "Šī ir pēdējā piezīme pagaidām. Atveriet lietotni jebkurā laikā, un tās sāksies no jauna.",
-  "nudgeL2": "Piezīmes beidzas šeit, lai nesakrātos. Attēli paliek."
+  "nudgeL2": "Piezīmes beidzas šeit, lai nesakrātos. Attēli paliek.",
+  "momentsLoadingLine": "Gatavojam šodienu"
 }

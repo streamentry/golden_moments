@@ -507,5 +507,6 @@
   "nudgeR2": "Ei uutisia, ja juuri se on tarkoitus. Samat rauhalliset kuvat.",
   "nudgeR3": "Yhä täällä, yhä yksinkertaista. Yksi kuva, milloin sopii.",
   "nudgeL1": "Tämä on toistaiseksi viimeinen viesti. Avaa sovellus milloin tahansa, niin ne alkavat taas.",
-  "nudgeL2": "Viestit loppuvat tähän, ettei niitä kerry. Kuvat jäävät."
+  "nudgeL2": "Viestit loppuvat tähän, ettei niitä kerry. Kuvat jäävät.",
+  "momentsLoadingLine": "Valmistellaan päivää"
 }

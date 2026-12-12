@@ -497,5 +497,6 @@
   "nudgeR2": "Gun naidheachd an seo, agus sin am beachd. Na dealbhan sàmhach ceudna.",
   "nudgeR3": "Fhathast an seo, fhathast sìmplidh. Aon dealbh nuair a bhios e freagarrach dhut.",
   "nudgeL1": "Is e seo an nota mu dheireadh airson nis. Fosgail an aplacaid àm sam bith agus tòisichidh iad a-rithist.",
-  "nudgeL2": "Stadaidh na notaichean an seo gus nach cruinnich iad. Fanaidh na dealbhan."
+  "nudgeL2": "Stadaidh na notaichean an seo gus nach cruinnich iad. Fanaidh na dealbhan.",
+  "momentsLoadingLine": "A’ ullachadh an latha an-diugh"
 }

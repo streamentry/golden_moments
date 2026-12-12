@@ -1041,6 +1041,35 @@ const double gmMSceneShadeOpacity = 0.6;
 // screen, picture included, by this much.
 const double gmMScrimOpacity = 0.6;
 
+// ── Loading screen ─────────────────────────────────────────────────────────
+// The mark above the name, and the gap under the dots to the screen's bottom
+// edge, per form factor (phone / iPad portrait / iPad landscape).
+const double gmMLoadingMarkPhone = 104;
+const double gmMLoadingMarkTabletPortrait = 136;
+const double gmMLoadingMarkTabletLandscape = 120;
+const double gmMLoadingBottomPhone = 88;
+const double gmMLoadingBottomTabletPortrait = 120;
+const double gmMLoadingBottomTabletLandscape = 72;
+// The scene fades into green over this share of the screen's height (from
+// the first to the second value); on iPad landscape it starts higher.
+const double gmMLoadingFadeStart = 0.5;
+const double gmMLoadingFadeEnd = 0.78;
+const double gmMLoadingFadeStartLandscape = 0.4;
+const double gmMLoadingFadeEndLandscape = 0.7;
+// iPad sizes of the two text roles on this screen (DESIGN.md type roles).
+const double gmMTabletDisplaySize = 48;
+const double gmMTabletBodySize = 20;
+// Three pulsing dots: size, and the opacity of the lead, middle and last dot.
+// The brightness moves along them on a 1.6 s ease-in-out loop.
+const double gmMPulseDotSize = 8;
+const List<double> gmMPulseDotOpacities = [1, 0.55, 0.25];
+const int gmMPulseLoopMs = 1600;
+// Home's sheet slides up this far (a share of its own height) as it arrives.
+const double gmMSheetRiseOffset = 0.2;
+// Where the dots sit on a scene that is still being decoded: this far down
+// the picture, as an Alignment y (-1 top, 1 bottom).
+const double gmMScenePlaceholderDotsY = -0.5;
+
 // ── Radii ──────────────────────────────────────────────────────────────────
 const double gmMRadiusSheet = 48;
 const double gmMRadiusTile = 28;
