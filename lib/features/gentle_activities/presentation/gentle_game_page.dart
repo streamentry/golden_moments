@@ -495,11 +495,19 @@ class _GentleGamePageState extends State<GentleGamePage> {
   /// it. Carry on returns to this very board; Go to home leaves the game.
   Future<void> _takeBreak() async {
     final board = _board;
-    // Exactly when _persist writes the board, so the screen never claims a
-    // save that did not happen.
-    final saved =
-        _resumeSettled && board != null && board.hasProgress && !board.complete;
-    _persist();
+    // The screen says the place is saved only once the write has succeeded;
+    // a board with nothing to keep is simply left as it is.
+    var saved = false;
+    if (_resumeSettled &&
+        board != null &&
+        board.hasProgress &&
+        !board.complete) {
+      saved = await widget.sessionStore.save(
+        widget.sessionKey,
+        GentleSession.fromBoard(board),
+      );
+      if (!mounted) return;
+    }
     await Navigator.of(context).push<void>(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: gmMDurationTransition),
