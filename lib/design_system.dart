@@ -1012,10 +1012,13 @@ const Curve gmMCurve = Cubic(0.2, 0, 0, 1);
 
 // ── Text theme helper ──────────────────────────────────────────────────────
 TextTheme _gmMTextTheme(Color onSurface) {
+  // Atkinson ships as one variable font: fontWeight alone would make the
+  // engine fake bold, so the weight axis is set explicitly too.
   TextStyle body(double size, FontWeight weight, double height) => TextStyle(
     fontFamily: gmMFontFamily,
     fontSize: size,
     fontWeight: weight,
+    fontVariations: [FontVariation.weight(weight.value.toDouble())],
     height: height,
     color: onSurface,
     letterSpacing: 0,
