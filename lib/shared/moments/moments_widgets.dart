@@ -906,6 +906,7 @@ class MomentsCarerRow extends StatelessWidget {
     this.trailing,
     this.value,
     this.selected,
+    this.current = false,
     this.disabled = false,
     this.onTap,
   });
@@ -920,6 +921,11 @@ class MomentsCarerRow extends StatelessWidget {
 
   /// Null for a plain row; true or false for one choice among several.
   final bool? selected;
+
+  /// The row whose page is open beside the list (iPad split view): a tinted
+  /// fill, a bold title and announced as selected, so colour is not the only
+  /// signal.
+  final bool current;
 
   /// A choice that exists but cannot be used here; [onTap] is ignored.
   final bool disabled;
@@ -989,7 +995,13 @@ class MomentsCarerRow extends StatelessWidget {
             children: [
               MomentsCappedText(
                 title,
-                style: text.bodyLarge?.copyWith(color: scheme.onSurface),
+                style: text.bodyLarge?.copyWith(
+                  color: scheme.onSurface,
+                  fontWeight: current ? FontWeight.w700 : null,
+                  fontVariations: current
+                      ? const [FontVariation.weight(700)]
+                      : null,
+                ),
                 cap: gmMCapBody,
               ),
               if (subtitle != null)
@@ -1038,13 +1050,13 @@ class MomentsCarerRow extends StatelessWidget {
       );
     }
     return _Pressable(
-      fill: scheme.surface,
+      fill: current ? scheme.primaryContainer : scheme.surface,
       pressedFill: scheme.primaryContainer,
       onTap: tap,
       radius: 0,
       padding: padding,
       ringInside: true,
-      selected: selected,
+      selected: current ? true : selected,
       semanticsLabel: _spoken,
       excludeChildSemantics: true,
       child: Align(alignment: AlignmentDirectional.centerStart, child: content),

@@ -45,10 +45,14 @@ class MomentsSupportLevelPage extends StatefulWidget {
   const new({
     super.key,
     this.store = const GentlePreferencesStore(),
+    this.onChanged,
     @visibleForTesting this.tabletOverride,
   });
 
   final GentlePreferencesStore store;
+
+  /// Called after a choice was saved (the split view refreshes its list).
+  final VoidCallback? onChanged;
 
   /// Tests force the answer; otherwise the shortest screen side decides.
   final bool? tabletOverride;
@@ -81,6 +85,7 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
     // The tick moves only once the choice is kept, so it never shows
     // something the next game will not use.
     if (mounted && saved) setState(() => _prefs = next);
+    if (saved) widget.onChanged?.call();
   }
 
   @override
@@ -119,9 +124,16 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
 /// "Conversation ideas": one switch. Off hides the idea box everywhere in
 /// play; it takes effect the next time a screen opens.
 class MomentsConversationIdeasPage extends StatefulWidget {
-  const new({super.key, this.store = const ConversationIdeasStore()});
+  const new({
+    super.key,
+    this.store = const ConversationIdeasStore(),
+    this.onChanged,
+  });
 
   final ConversationIdeasStore store;
+
+  /// Called after the choice was saved.
+  final VoidCallback? onChanged;
 
   @override
   State<MomentsConversationIdeasPage> createState() =>
@@ -146,6 +158,7 @@ class _MomentsConversationIdeasPageState
   Future<void> _set({required bool enabled}) async {
     final saved = await widget.store.save(enabled: enabled);
     if (mounted && saved) setState(() => _enabled = enabled);
+    if (saved) widget.onChanged?.call();
   }
 
   @override
@@ -186,9 +199,16 @@ class _MomentsConversationIdeasPageState
 /// "Their interests": the six tiles of the first run's second step. Each tap
 /// saves at once; the tile changes only once the choice is kept.
 class MomentsInterestsPage extends StatefulWidget {
-  const new({super.key, this.store = const MomentsFirstRunStore()});
+  const new({
+    super.key,
+    this.store = const MomentsFirstRunStore(),
+    this.onChanged,
+  });
 
   final MomentsFirstRunStore store;
+
+  /// Called after a choice was saved.
+  final VoidCallback? onChanged;
 
   @override
   State<MomentsInterestsPage> createState() => _MomentsInterestsPageState();
@@ -218,6 +238,7 @@ class _MomentsInterestsPageState extends State<MomentsInterestsPage> {
     ];
     final saved = await widget.store.saveInterests(next);
     if (mounted && saved) setState(() => _chosen = next);
+    if (saved) widget.onChanged?.call();
   }
 
   @override

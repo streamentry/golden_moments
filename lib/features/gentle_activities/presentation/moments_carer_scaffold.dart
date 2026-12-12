@@ -4,6 +4,20 @@ import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
+/// Marks a carer page shown in the right pane of the iPad split view: it has
+/// no "‹ Carer area" link (the list is beside it) and starts at the pane's
+/// start edge.
+class MomentsCarerPaneScope extends InheritedWidget {
+  const new({required super.child, super.key});
+
+  /// Whether [context] is inside the split view's right pane.
+  static bool of(BuildContext context) =>
+      context.getInheritedWidgetOfExactType<MomentsCarerPaneScope>() != null;
+
+  @override
+  bool updateShouldNotify(MomentsCarerPaneScope oldWidget) => false;
+}
+
 /// A page of the carer area (`GM_REDESIGN`): cream page, no app bar, content
 /// in one scrolling column inset by 24 and no wider than the player sheet.
 ///
@@ -57,7 +71,9 @@ class MomentsCarerScaffold extends StatelessWidget {
           final theme = Theme.of(context);
           final scheme = theme.colorScheme;
           final tabletForm = form && MomentsFormFactor.from(context).isTablet;
-          final topRow = back || topStart != null || topEnd != null
+          final inPane = MomentsCarerPaneScope.of(context);
+          final showBack = back && !inPane;
+          final topRow = showBack || topStart != null || topEnd != null
               ? tabletForm
                     // On an iPad the start text keeps its own width and the
                     // end action fills the rest of the line, so it sits in
@@ -75,7 +91,8 @@ class MomentsCarerScaffold extends StatelessWidget {
                       )
                     : Row(
                         children: [
-                          if (back) const Flexible(child: _BackToCarerArea()),
+                          if (showBack)
+                            const Flexible(child: _BackToCarerArea()),
                           if (topStart != null) Flexible(child: topStart!),
                           const Spacer(),
                           // Pinned to the end: a loose Flexible alone
@@ -186,7 +203,9 @@ class MomentsCarerScaffold extends StatelessWidget {
             body: SafeArea(
               // Top, not centre: a short page must not float down the screen.
               child: Align(
-                alignment: Alignment.topCenter,
+                alignment: inPane
+                    ? AlignmentDirectional.topStart
+                    : Alignment.topCenter,
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: gmMSheetMaxWidth),
                   child: bar == null
