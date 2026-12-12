@@ -251,6 +251,9 @@ spacing:
   moments-tile-gap: 12px
   moments-tile-inset: 8px
   moments-chip-inset-x: 16px
+  moments-ledge: 4px
+  moments-button-gap: 10px
+  moments-button-max-width: 400px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
