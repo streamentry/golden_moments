@@ -364,6 +364,13 @@ void main() {
       );
       expect(board.center.dx, closeTo(590, 1));
       expect(find.text('Show'), findsOneWidget);
+      // Show is on screen without scrolling, where the column was: right of
+      // the board, level with its top.
+      expect(find.text('Show').hitTestable(), findsOneWidget);
+      final show = tester.getRect(find.byType(MomentsOutlineButton));
+      expect(show.bottom, lessThanOrEqualTo(820));
+      expect(show.left, greaterThan(board.right));
+      expect(show.top, closeTo(board.top, 1));
       expect(tester.takeException(), isNull);
     });
 

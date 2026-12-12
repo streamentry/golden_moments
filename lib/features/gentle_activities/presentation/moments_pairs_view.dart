@@ -202,45 +202,85 @@ class MomentsPairsView extends StatelessWidget {
                   final groupWidth =
                       metrics.width +
                       (column ? gmMSheetInset + gmMIdeaColumn : 0);
+                  // Folded: the board stays centred and a compact Show sits
+                  // where the column was, at its end side, level with the
+                  // top of the board.
+                  final folded = !column;
                   content = [
-                    Center(
-                      child: SizedBox(
-                        width: groupWidth,
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            heading,
-                            const SizedBox(height: gmMSheetInset),
-                            Row(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                SizedBox(
-                                  width: metrics.width,
-                                  child: boardWidget,
+                    if (folded)
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Center(
+                            child: SizedBox(
+                              width: metrics.width,
+                              child: heading,
+                            ),
+                          ),
+                          const SizedBox(height: gmMSheetInset),
+                          Row(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Expanded(child: SizedBox.shrink()),
+                              SizedBox(
+                                width: metrics.width,
+                                child: boardWidget,
+                              ),
+                              Expanded(
+                                child: Align(
+                                  alignment: AlignmentDirectional.topEnd,
+                                  child: showIdeas
+                                      ? MomentsOutlineButton(
+                                          label: l10n.momentsShow,
+                                          onTap: onToggleIdea,
+                                        )
+                                      : null,
                                 ),
-                                if (column) ...[
+                              ),
+                            ],
+                          ),
+                          if (finish != null) ...[
+                            const SizedBox(height: gmMSheetInset),
+                            Center(
+                              child: SizedBox(
+                                width: metrics.width,
+                                child: finish,
+                              ),
+                            ),
+                          ],
+                        ],
+                      )
+                    else
+                      Center(
+                        child: SizedBox(
+                          width: groupWidth,
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              heading,
+                              const SizedBox(height: gmMSheetInset),
+                              Row(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  SizedBox(
+                                    width: metrics.width,
+                                    child: boardWidget,
+                                  ),
                                   const SizedBox(width: gmMSheetInset),
                                   SizedBox(
                                     width: gmMIdeaColumn,
                                     child: ideaBox,
                                   ),
                                 ],
+                              ),
+                              if (finish != null) ...[
+                                const SizedBox(height: gmMSheetInset),
+                                finish,
                               ],
-                            ),
-                            // Folded, the idea's header moves under the
-                            // board; the column is gone.
-                            if (ideaBox != null && !column) ...[
-                              const SizedBox(height: gmMSheetInset),
-                              ideaBox,
                             ],
-                            if (finish != null) ...[
-                              const SizedBox(height: gmMSheetInset),
-                              finish,
-                            ],
-                          ],
+                          ),
                         ),
                       ),
-                    ),
                   ];
                 }
                 return SingleChildScrollView(
