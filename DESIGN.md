@@ -279,9 +279,9 @@ spacing:
   moments-loading-mark-phone: 104px
   moments-loading-mark-tablet-portrait: 136px
   moments-loading-mark-tablet-landscape: 120px
-  moments-loading-bottom-phone: 88px
-  moments-loading-bottom-tablet-portrait: 120px
-  moments-loading-bottom-tablet-landscape: 72px
+  moments-loading-name-bottom-phone: 166px
+  moments-loading-name-bottom-tablet-portrait: 199px
+  moments-loading-name-bottom-tablet-landscape: 151px
   moments-pulse-dot: 8px
 components:
   screen-high-contrast:

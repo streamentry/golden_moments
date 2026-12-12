@@ -1042,20 +1042,22 @@ const double gmMSceneShadeOpacity = 0.6;
 const double gmMScrimOpacity = 0.6;
 
 // ── Loading screen ─────────────────────────────────────────────────────────
-// The mark above the name, and the gap under the dots to the screen's bottom
-// edge, per form factor (phone / iPad portrait / iPad landscape).
+// The mark above the name, and where the bottom of the name sits above the
+// screen's bottom edge, per form factor (phone / iPad portrait / iPad
+// landscape). The native iOS launch screen pins the name at the same place,
+// so nothing moves when Flutter takes over.
 const double gmMLoadingMarkPhone = 104;
 const double gmMLoadingMarkTabletPortrait = 136;
 const double gmMLoadingMarkTabletLandscape = 120;
-const double gmMLoadingBottomPhone = 88;
-const double gmMLoadingBottomTabletPortrait = 120;
-const double gmMLoadingBottomTabletLandscape = 72;
-// The scene fades into green over this share of the screen's height (from
-// the first to the second value); on iPad landscape it starts higher.
-const double gmMLoadingFadeStart = 0.5;
-const double gmMLoadingFadeEnd = 0.78;
-const double gmMLoadingFadeStartLandscape = 0.4;
-const double gmMLoadingFadeEndLandscape = 0.7;
+const double gmMLoadingNameBottomPhone = 166;
+const double gmMLoadingNameBottomTabletPortrait = 199;
+const double gmMLoadingNameBottomTabletLandscape = 151;
+// The scene's fade, top to bottom, into the page green: stop positions and
+// the green's opacity at each (hi-fi 53, launch/SPEC.md).
+const gmMLoadingFadeStops = <double>[0, 0.08, 0.16, 0.42, 0.6, 0.76];
+const gmMLoadingFadeAlphas = <double>[0.6, 0.2, 0, 0, 0.7, 1];
+const gmMLoadingFadeStopsLandscape = <double>[0, 0.08, 0.16, 0.34, 0.56, 0.7];
+const gmMLoadingFadeAlphasLandscape = <double>[0.6, 0.2, 0, 0, 0.8, 1];
 // iPad sizes of the two text roles on this screen (DESIGN.md type roles).
 const double gmMTabletDisplaySize = 48;
 const double gmMTabletBodySize = 20;

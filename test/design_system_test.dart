@@ -1014,11 +1014,11 @@ void main() {
         'moments-loading-mark-phone': gmMLoadingMarkPhone,
         'moments-loading-mark-tablet-portrait': gmMLoadingMarkTabletPortrait,
         'moments-loading-mark-tablet-landscape': gmMLoadingMarkTabletLandscape,
-        'moments-loading-bottom-phone': gmMLoadingBottomPhone,
-        'moments-loading-bottom-tablet-portrait':
-            gmMLoadingBottomTabletPortrait,
-        'moments-loading-bottom-tablet-landscape':
-            gmMLoadingBottomTabletLandscape,
+        'moments-loading-name-bottom-phone': gmMLoadingNameBottomPhone,
+        'moments-loading-name-bottom-tablet-portrait':
+            gmMLoadingNameBottomTabletPortrait,
+        'moments-loading-name-bottom-tablet-landscape':
+            gmMLoadingNameBottomTabletLandscape,
         'moments-pulse-dot': gmMPulseDotSize,
       };
       for (final MapEntry(:key, :value) in expected.entries) {

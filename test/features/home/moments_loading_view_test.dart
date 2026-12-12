@@ -130,29 +130,32 @@ void main() {
     });
 
     for (final (name, size, mark, bottom) in [
-      ('iPhone', _phone, gmMLoadingMarkPhone, gmMLoadingBottomPhone),
+      ('iPhone', _phone, gmMLoadingMarkPhone, gmMLoadingNameBottomPhone),
       (
         'iPad portrait',
         _ipadPortrait,
         gmMLoadingMarkTabletPortrait,
-        gmMLoadingBottomTabletPortrait,
+        gmMLoadingNameBottomTabletPortrait,
       ),
       (
         'iPad landscape',
         _ipadLandscape,
         gmMLoadingMarkTabletLandscape,
-        gmMLoadingBottomTabletLandscape,
+        gmMLoadingNameBottomTabletLandscape,
       ),
     ]) {
-      testWidgets('mark and bottom gap on $name', (tester) async {
+      testWidgets('mark size and pinned name on $name', (tester) async {
         await _pump(tester, const MomentsLoadingView(), size: size);
         final markFinder = find.byWidgetPredicate(
           (w) => w is Image && w.image == momentsMark,
         );
         expect(tester.getSize(markFinder), Size.square(mark));
-        // The dots end `bottom` above the screen's edge, in the middle.
+        // The name ends `bottom` above the screen's edge, where the native
+        // launch screen pins it; the dots hang below it, in the middle.
+        final title = tester.getRect(find.text('Golden Moments'));
+        expect(size.height - title.bottom, bottom);
         final dots = tester.getRect(find.byType(MomentsPulseDots));
-        expect(size.height - dots.bottom, bottom);
+        expect(dots.top, greaterThan(title.bottom));
         expect(dots.center.dx, closeTo(size.width / 2, 0.5));
         expect(tester.getCenter(markFinder).dx, closeTo(size.width / 2, 0.5));
       });

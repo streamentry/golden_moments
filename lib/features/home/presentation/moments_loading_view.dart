@@ -36,23 +36,26 @@ class MomentsLoadingView extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final form = MomentsFormFactor.from(context);
-    final (markSize, bottom) = switch (form) {
-      MomentsFormFactor.phone => (gmMLoadingMarkPhone, gmMLoadingBottomPhone),
+    final (markSize, nameBottom) = switch (form) {
+      MomentsFormFactor.phone => (
+        gmMLoadingMarkPhone,
+        gmMLoadingNameBottomPhone,
+      ),
       MomentsFormFactor.tabletPortrait => (
         gmMLoadingMarkTabletPortrait,
-        gmMLoadingBottomTabletPortrait,
+        gmMLoadingNameBottomTabletPortrait,
       ),
       MomentsFormFactor.tabletLandscape => (
         gmMLoadingMarkTabletLandscape,
-        gmMLoadingBottomTabletLandscape,
+        gmMLoadingNameBottomTabletLandscape,
       ),
     };
-    final fadeStart = form.isLandscape
-        ? gmMLoadingFadeStartLandscape
-        : gmMLoadingFadeStart;
-    final fadeEnd = form.isLandscape
-        ? gmMLoadingFadeEndLandscape
-        : gmMLoadingFadeEnd;
+    final stops = form.isLandscape
+        ? gmMLoadingFadeStopsLandscape
+        : gmMLoadingFadeStops;
+    final alphas = form.isLandscape
+        ? gmMLoadingFadeAlphasLandscape
+        : gmMLoadingFadeAlphas;
     final displayStyle = theme.textTheme.displaySmall?.copyWith(
       color: scheme.onSurface,
       fontSize: form.isTablet ? gmMTabletDisplaySize : null,
@@ -80,53 +83,64 @@ class MomentsLoadingView extends StatelessWidget {
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
                 colors: [
-                  scheme.surfaceContainerLowest.withValues(alpha: 0),
-                  scheme.surfaceContainerLowest,
+                  for (final alpha in alphas)
+                    scheme.surfaceContainerLowest.withValues(alpha: alpha),
                 ],
-                stops: [fadeStart, fadeEnd],
+                stops: stops,
               ),
             ),
           ),
-          Align(
-            alignment: Alignment.bottomCenter,
-            child: Padding(
-              padding: EdgeInsets.fromLTRB(
-                gmMSheetInset,
-                gmMSheetInset,
-                gmMSheetInset,
-                bottom,
-              ),
-              // Read once as one line; the dots are decoration.
-              child: Semantics(
-                container: true,
-                label: '${l10n.appTitle}. ${l10n.momentsLoadingLine}.',
-                child: ExcludeSemantics(
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Image(
-                        image: momentsMark,
-                        width: markSize,
-                        height: markSize,
+          // The bottom of the name is pinned where the native launch screen
+          // puts it; the line and the dots hang below it, so the mark and the
+          // name never move when this screen takes over.
+          Semantics(
+            container: true,
+            label: '${l10n.appTitle}. ${l10n.momentsLoadingLine}.',
+            child: ExcludeSemantics(
+              child: LayoutBuilder(
+                builder: (context, box) => Stack(
+                  children: [
+                    Positioned(
+                      left: gmMSheetInset,
+                      right: gmMSheetInset,
+                      bottom: nameBottom,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Image(
+                            image: momentsMark,
+                            width: markSize,
+                            height: markSize,
+                          ),
+                          const SizedBox(height: gmMBoxInset),
+                          MomentsCappedText(
+                            l10n.appTitle,
+                            style: displayStyle,
+                            cap: gmMCapDisplay,
+                            textAlign: TextAlign.center,
+                          ),
+                        ],
                       ),
-                      const SizedBox(height: gmMSection),
-                      MomentsCappedText(
-                        l10n.appTitle,
-                        style: displayStyle,
-                        cap: gmMCapDisplay,
-                        textAlign: TextAlign.center,
+                    ),
+                    Positioned(
+                      left: gmMSheetInset,
+                      right: gmMSheetInset,
+                      top: box.maxHeight - nameBottom + gmMStackTight,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          MomentsCappedText(
+                            l10n.momentsLoadingLine,
+                            style: bodyStyle,
+                            cap: gmMCapBody,
+                            textAlign: TextAlign.center,
+                          ),
+                          const SizedBox(height: 2 * gmMBoxInset),
+                          const MomentsPulseDots(),
+                        ],
                       ),
-                      const SizedBox(height: gmMStackTight),
-                      MomentsCappedText(
-                        l10n.momentsLoadingLine,
-                        style: bodyStyle,
-                        cap: gmMCapBody,
-                        textAlign: TextAlign.center,
-                      ),
-                      const SizedBox(height: gmMSheetInset),
-                      const MomentsPulseDots(),
-                    ],
-                  ),
+                    ),
+                  ],
                 ),
               ),
             ),
