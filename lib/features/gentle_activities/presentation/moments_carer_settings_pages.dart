@@ -172,14 +172,14 @@ class _MomentsConversationIdeasPageState
             rows: [
               MomentsCarerRow(
                 title: l10n.momentsShowIdeas,
-                trailing: Switch(
+                trailing: Switch.adaptive(
                   value: enabled,
                   onChanged: (value) => unawaited(_set(enabled: value)),
                 ),
               ),
             ],
+            notes: [MomentsCarerNote(l10n.momentsIdeasIntro)],
           ),
-          MomentsCarerNote(l10n.momentsIdeasIntro),
         ],
       ],
     );

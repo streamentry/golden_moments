@@ -114,10 +114,11 @@ class MomentsPrivacyPage extends StatelessWidget {
               legalSupportUrl,
             ),
           ],
+          notes: [
+            MomentsCarerNote(l10n.legalBuiltInPictures),
+            MomentsCarerNote(l10n.legalPublisher),
+          ],
         ),
-        MomentsCarerNote(l10n.legalBuiltInPictures),
-        const SizedBox(height: gmMStack),
-        MomentsCarerNote(l10n.legalPublisher),
         GmCopyableText(
           supportEmail,
           style: Theme.of(context).textTheme.bodyLarge,
@@ -285,9 +286,11 @@ class _MomentsHelpPageState extends State<MomentsHelpPage> {
             ),
             MomentsCarerRow(title: l10n.helpVersion(appVersion)),
           ],
+          notes: [
+            if (status != null)
+              Semantics(liveRegion: true, child: MomentsCarerNote(status)),
+          ],
         ),
-        if (status != null)
-          Semantics(liveRegion: true, child: MomentsCarerNote(status)),
         GmCopyableText(
           supportEmail,
           style: Theme.of(context).textTheme.bodyLarge,
@@ -373,7 +376,7 @@ class _MomentsRemindersPageState extends State<MomentsRemindersPage> {
                 rows: [
                   MomentsCarerRow(
                     title: l10n.commonGentleReminder,
-                    trailing: Switch(
+                    trailing: Switch.adaptive(
                       value: s.enabled,
                       onChanged: _controller.busy
                           ? null
@@ -400,14 +403,15 @@ class _MomentsRemindersPageState extends State<MomentsRemindersPage> {
                     ),
                   ),
                 ],
+                notes: [
+                  if (status != null)
+                    Semantics(
+                      liveRegion: true,
+                      child: MomentsCarerNote(reminderStatusText(status, l10n)),
+                    ),
+                  MomentsCarerNote(l10n.reminderHowItWorks),
+                ],
               ),
-              if (status != null)
-                Semantics(
-                  liveRegion: true,
-                  child: MomentsCarerNote(reminderStatusText(status, l10n)),
-                ),
-              const SizedBox(height: gmMStack),
-              MomentsCarerNote(l10n.reminderHowItWorks),
             ],
           ],
         );

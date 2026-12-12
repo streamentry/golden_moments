@@ -43,7 +43,7 @@ class _MomentsGalleryState extends State<MomentsGallery> {
                     MomentsCarerRow(
                       title: 'High contrast',
                       leadingIcon: GmMIcon.eye,
-                      trailing: Switch(
+                      trailing: Switch.adaptive(
                         value: _highContrast,
                         onChanged: (value) =>
                             setState(() => _highContrast = value),
@@ -227,7 +227,7 @@ class _CarerSamples extends StatelessWidget {
             ),
             MomentsCarerRow(
               title: 'Fade other pictures after a while',
-              trailing: Switch(value: true, onChanged: (_) {}),
+              trailing: Switch.adaptive(value: true, onChanged: (_) {}),
             ),
           ],
         ),

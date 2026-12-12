@@ -1335,6 +1335,16 @@ ThemeData _gmMCarerTheme({required bool highContrast}) {
     textTheme: text,
     scaffoldBackgroundColor: bg,
     dividerColor: divider,
+    // As the hi-fi: a green track when on, the resting border colour when
+    // off (>=3:1 on white), a white knob, no extra outline. Shown as the
+    // platform's own switch (Switch.adaptive) on iOS.
+    switchTheme: SwitchThemeData(
+      thumbColor: const WidgetStatePropertyAll(gmMCarerSurface),
+      trackColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected) ? action : border,
+      ),
+      trackOutlineColor: const WidgetStatePropertyAll(Colors.transparent),
+    ),
     iconTheme: IconThemeData(color: carerText, size: gmMIconSize),
     appBarTheme: AppBarTheme(
       backgroundColor: WidgetStateColor.resolveWith(

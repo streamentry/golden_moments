@@ -84,4 +84,33 @@ void main() {
       expect(style.color, scheme.onSurfaceVariant, reason: text);
     }
   });
+
+  testWidgets('a group note sits 8 under its card', (tester) async {
+    await pumpCarer(
+      tester,
+      const MomentsCarerScaffold(
+        title: 'Reminders',
+        children: [
+          MomentsCarerGroup(
+            rows: [MomentsCarerRow(title: 'Time')],
+            notes: [MomentsCarerNote('Under the card.')],
+          ),
+        ],
+      ),
+    );
+    final card = tester.getRect(find.byType(MomentsCarerCard));
+    final note = tester.getRect(find.text('Under the card.'));
+    expect(note.top - card.bottom, moreOrLessEquals(gmMStackTight, epsilon: 6));
+  });
+
+  test('carer switches: green on, border grey off, white knob', () {
+    final theme = gmBuildMomentsTheme(
+      highContrast: false,
+      area: GmMomentsArea.carer,
+    ).switchTheme;
+    expect(theme.trackColor!.resolve({WidgetState.selected}), gmMCarerAction);
+    expect(theme.trackColor!.resolve({}), gmMCarerBorder);
+    expect(theme.thumbColor!.resolve({}), gmMCarerSurface);
+    expect(theme.thumbColor!.resolve({WidgetState.selected}), gmMCarerSurface);
+  });
 }

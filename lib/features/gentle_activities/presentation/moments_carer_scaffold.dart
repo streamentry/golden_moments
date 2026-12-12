@@ -335,12 +335,16 @@ class MomentsCarerNote extends StatelessWidget {
   }
 }
 
-/// A group heading, a card of rows and the space below it: 8 / 24 / 16.
+/// A group heading, a card of rows, its notes and the space below it.
 class MomentsCarerGroup extends StatelessWidget {
-  const new({required this.rows, super.key, this.label});
+  const new({required this.rows, super.key, this.label, this.notes = const []});
 
   final String? label;
   final List<Widget> rows;
+
+  /// Small notes right under the card (8 apart), as the hi-fi's footnotes;
+  /// the next group still starts 24 below.
+  final List<Widget> notes;
 
   @override
   Widget build(BuildContext context) {
@@ -351,6 +355,10 @@ class MomentsCarerGroup extends StatelessWidget {
         children: [
           if (label != null) MomentsCarerGroupLabel(label!),
           MomentsCarerCard(rows: rows),
+          for (final note in notes) ...[
+            const SizedBox(height: gmMStackTight),
+            note,
+          ],
         ],
       ),
     );
