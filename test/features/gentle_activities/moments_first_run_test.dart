@@ -139,6 +139,20 @@ void main() {
       expect(find.textContaining('We use this'), findsNothing);
     });
 
+    for (final size in const [Size(390, 844), Size(820, 1180)]) {
+      testWidgets('the person is never enlarged past the card at $size', (
+        tester,
+      ) async {
+        await _pump(tester, size: size);
+        // A picture wider than it is tall would be scaled up by its width
+        // and lose the top of the person (their head) to the crop.
+        for (final image in tester.widgetList<Image>(find.byType(Image))) {
+          final box = tester.getSize(find.byWidget(image));
+          expect(box.width, lessThanOrEqualTo(box.height + 0.5));
+        }
+      });
+    }
+
     testWidgets('each card is one button named by its label and line', (
       tester,
     ) async {
