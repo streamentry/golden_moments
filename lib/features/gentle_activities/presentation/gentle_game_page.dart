@@ -130,6 +130,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
 
   /// Resuming is always a visible choice: a saved board is offered once, on
   /// opening, and never replaces a board the person has already started.
+  /// In a Today round the choice was Home's Continue, so it is not asked.
   Future<void> _offerResume() async {
     final session = await widget.sessionStore.load(widget.sessionKey);
     if (session == null || !mounted || !_untouched) return;
@@ -142,38 +143,43 @@ class _GentleGamePageState extends State<GentleGamePage> {
       await widget.sessionStore.clear(widget.sessionKey);
       return;
     }
-    final resume = await showDialog<bool>(
-      context: context,
-      barrierDismissible: false,
-      builder: (context) {
-        final l10n = context.l10n;
-        return AlertDialog(
-          scrollable: true,
-          title: GmTitle(l10n.gentleGameResumeTitle),
-          content: Text(l10n.gentleGameResumeBody),
-          actions: gmDialogActions(
-            other: TextButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: Text(
-                l10n.gentleGameResumeStartFresh,
-                textAlign: TextAlign.center,
-              ),
-            ),
-            primary: FilledButton(
-              onPressed: () => Navigator.pop(context, true),
-              child: Text(
-                l10n.gentleGameResumeCarryOn,
-                textAlign: TextAlign.center,
-              ),
-            ),
-            labels: (
-              l10n.gentleGameResumeStartFresh,
-              l10n.gentleGameResumeCarryOn,
-            ),
-          ),
-        );
-      },
-    );
+    // A Today round was opened by Continue (or the session it belongs to):
+    // that was the choice, and "Start today again" on Home is the other
+    // one, so the round comes back exactly as it was, without asking again.
+    final resume = widget.onRoundFinished != null
+        ? true
+        : await showDialog<bool>(
+            context: context,
+            barrierDismissible: false,
+            builder: (context) {
+              final l10n = context.l10n;
+              return AlertDialog(
+                scrollable: true,
+                title: GmTitle(l10n.gentleGameResumeTitle),
+                content: Text(l10n.gentleGameResumeBody),
+                actions: gmDialogActions(
+                  other: TextButton(
+                    onPressed: () => Navigator.pop(context, false),
+                    child: Text(
+                      l10n.gentleGameResumeStartFresh,
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
+                  primary: FilledButton(
+                    onPressed: () => Navigator.pop(context, true),
+                    child: Text(
+                      l10n.gentleGameResumeCarryOn,
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
+                  labels: (
+                    l10n.gentleGameResumeStartFresh,
+                    l10n.gentleGameResumeCarryOn,
+                  ),
+                ),
+              );
+            },
+          );
     if (!mounted) return;
     if (resume ?? false) {
       if (_untouched) {

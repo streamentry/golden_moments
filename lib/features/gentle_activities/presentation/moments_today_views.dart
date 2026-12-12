@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -124,12 +126,35 @@ class MomentsSessionEndView extends StatelessWidget {
     final l10n = context.l10n;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final stacked = MediaQuery.textScalerOf(context).scale(17) / 17 >= 1.5;
     final cards = [
       (label: l10n.momentsRoses, image: momentsRosesScene),
       (label: l10n.momentsShed, image: momentsShedScene),
       (label: l10n.momentsVegetables, image: momentsVegScene),
     ];
+    // Three cards side by side only while every name fits on one line in
+    // its card; otherwise each card is a row of its own, so a name never
+    // breaks inside a word ("Vegetable-s").
+    final content = math.min(
+      MediaQuery.sizeOf(context).width - 2 * gmMSheetInset,
+      gmMSheetMaxWidth,
+    );
+    final labelRoom = (content - 2 * gmMTileGap) / 3 - 2 * gmMTileInset;
+    final scaler = MediaQuery.textScalerOf(context);
+    final stacked = cards.any((card) {
+      final style = _SessionCard.style(context);
+      final painter = TextPainter(
+        text: TextSpan(text: card.label, style: style),
+        // The same cap MomentsCappedText applies to the name.
+        textScaler: scaler.clamp(
+          maxScaleFactor: gmMCapSmall / (style?.fontSize ?? gmMCapSmall),
+        ),
+        textDirection: Directionality.of(context),
+        maxLines: 1,
+      )..layout();
+      final tooWide = painter.width > labelRoom;
+      painter.dispose();
+      return tooWide;
+    });
     return MomentsSceneLayout(
       scene: momentsHomeScene,
       children: [
@@ -186,11 +211,18 @@ class _SessionCard extends StatelessWidget {
   final ImageProvider image;
   final bool wide;
 
+  /// The name's style, shared with the measuring in the session end.
+  static TextStyle? style(BuildContext context) {
+    final theme = Theme.of(context);
+    return theme.textTheme.labelSmall?.copyWith(
+      color: theme.colorScheme.onSurface,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final labelStyle = Theme.of(context).textTheme.titleMedium
-        ?.copyWith(color: scheme.onSurface);
+    final labelStyle = style(context);
     final picture = ClipRRect(
       borderRadius: BorderRadius.circular(gmMRadiusTileImage),
       child: ColoredBox(
@@ -206,7 +238,7 @@ class _SessionCard extends StatelessWidget {
     final text = MomentsCappedText(
       label,
       style: labelStyle,
-      cap: gmMCapLabel,
+      cap: gmMCapSmall,
       textAlign: wide ? TextAlign.start : TextAlign.center,
     );
     return Semantics(

@@ -78,6 +78,52 @@ void main() {
     handle.dispose();
   });
 
+  testWidgets('a Today round comes back as it was, without asking again', (
+    tester,
+  ) async {
+    // Continue on Home was the choice; the round must not ask a second time.
+    await const GentleSessionStore().save(
+      'today-round-1',
+      const GentleSession(
+        cards: ['rose', 'watering-can', 'watering-can', 'rose'],
+        matched: [1, 2],
+        selected: [],
+      ),
+    );
+    final handle = tester.ensureSemantics();
+    await tester.pumpWidget(
+      _app(onRoundFinished: () {}, keepPictureOrder: true),
+    );
+    await tester.pumpAndSettle();
+    expect(find.byType(AlertDialog), findsNothing);
+    expect(find.text('Pick up where you left off?'), findsNothing);
+    // The watering cans are still found: the same board, not a new one.
+    // (The Moments tile says it in its label, the default tile in its value.)
+    final cans = find.bySemanticsLabel(RegExp('^Watering can'));
+    expect(cans, findsNWidgets(2));
+    for (final can in cans.evaluate()) {
+      final node = tester.getSemantics(find.byWidget(can.widget));
+      expect('${node.label} ${node.value}', contains('Matched'));
+    }
+    handle.dispose();
+  });
+
+  testWidgets('outside a Today round a saved board is still offered', (
+    tester,
+  ) async {
+    await const GentleSessionStore().save(
+      'today-round-1',
+      const GentleSession(
+        cards: ['rose', 'watering-can', 'watering-can', 'rose'],
+        matched: [1, 2],
+        selected: [],
+      ),
+    );
+    await tester.pumpWidget(_app());
+    await tester.pumpAndSettle();
+    expect(find.text('Pick up where you left off?'), findsOneWidget);
+  });
+
   testWidgets('without the new options the board is unchanged', (tester) async {
     await tester.pumpWidget(_app());
     await tester.pumpAndSettle();

@@ -133,8 +133,8 @@ void main() {
     expect(find.text('pairs today-round-2 Round 2 of 3'), findsOneWidget);
     expect(_rounds.last.ids, [
       'potted-plant',
-      'bucket',
       'wheelbarrow',
+      'bucket',
       'broom',
       'birdhouse',
       'ladybird',

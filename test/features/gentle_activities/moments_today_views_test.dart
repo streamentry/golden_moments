@@ -271,6 +271,15 @@ void main() {
               find.byType(MomentsOutlineButton).hitTestable(),
               findsOneWidget,
             );
+            // A name never breaks inside a word: every name is one line,
+            // as tall as the shortest one ("Shed").
+            final names = locale.languageCode == 'en'
+                ? ['Roses', 'Shed', 'Vegetables']
+                : ['Hoa hồng', 'Nhà kho', 'Rau củ'];
+            final heights = [
+              for (final name in names) tester.getSize(find.text(name)).height,
+            ];
+            expect(heights.toSet(), hasLength(1), reason: '$heights');
             // Every picture card stays at least 64 tall.
             for (final name in ['Roses', 'Shed', 'Vegetables']) {
               if (locale.languageCode != 'en') continue;

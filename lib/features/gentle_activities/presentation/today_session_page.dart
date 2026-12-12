@@ -25,8 +25,9 @@ const todayRound1Ids = [
 /// Shed things of round 2.
 const todayRound2Ids = [
   'potted-plant',
-  'bucket',
+  // Not the bucket: a terracotta bucket looks too like the flower pot.
   'wheelbarrow',
+  'bucket',
   'broom',
   'birdhouse',
   'ladybird',

@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:golden_moments/app/view/main_navigation.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
@@ -125,7 +126,13 @@ class _GentleHomePageState extends State<GentleHomePage>
   }
 
   Future<void> _loadToday() async {
-    final progress = await const TodayProgressStore().load();
+    var progress = await const TodayProgressStore().load();
+    // Round 1 saves no step until it ends; a board left half done there
+    // (saved by Take a break) is still an unfinished session.
+    if (progress == null &&
+        await const GentleSessionStore().load(todayRound1Key) != null) {
+      progress = const TodayProgress(TodayStep.round1);
+    }
     if (!mounted) return;
     final unfinished = progress != null && progress.unfinished;
     setState(() => _today = unfinished ? progress : null);
