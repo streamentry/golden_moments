@@ -7,6 +7,7 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
@@ -15,6 +16,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/help_priv
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_picker_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
@@ -73,6 +75,7 @@ class _GentleHomePageState extends State<GentleHomePage>
     if (gmRedesign) {
       unawaited(_loadToday());
       unawaited(const ConversationIdeasStore().load());
+      unawaited(const MomentsFirstRunStore().loadInterests());
     }
     WidgetsBinding.instance.addObserver(this);
     widget.native.listenForReminderTaps(() => unawaited(_openFromReminder()));
@@ -309,22 +312,28 @@ class _GentleHomePageState extends State<GentleHomePage>
     // Continue picks up an unfinished one; "For carers" opens the carer area
     // behind a hold gate.
     if (gmRedesign) {
-      return MomentsHomeView(
-        onStart: _openToday,
-        todayRound: _today?.step.round,
-        onContinue: () => _openToday(_today?.step ?? TodayStep.round1),
-        onStartAgain: () => unawaited(_startTodayAgain()),
-        onPicturePairs: () => _open(
-          const MomentsThemePickerPage(
-            activity: MomentsThemeActivity.picturePairs,
+      // Until the first run is finished it shows instead of Home; "Start
+      // playing" there opens the Today session on top of Home (the saved
+      // step when one is unfinished, so nothing already saved is lost).
+      return MomentsFirstRunGate(
+        onStartPlaying: () => _openToday(_today?.step ?? TodayStep.round1),
+        home: MomentsHomeView(
+          onStart: _openToday,
+          todayRound: _today?.step.round,
+          onContinue: () => _openToday(_today?.step ?? TodayStep.round1),
+          onStartAgain: () => unawaited(_startTodayAgain()),
+          onPicturePairs: () => _open(
+            const MomentsThemePickerPage(
+              activity: MomentsThemeActivity.picturePairs,
+            ),
           ),
-        ),
-        onLookTogether: () => _open(
-          const MomentsThemePickerPage(
-            activity: MomentsThemeActivity.lookTogether,
+          onLookTogether: () => _open(
+            const MomentsThemePickerPage(
+              activity: MomentsThemeActivity.lookTogether,
+            ),
           ),
+          onForCarers: () => unawaited(_openCarerArea()),
         ),
-        onForCarers: () => unawaited(_openCarerArea()),
       );
     }
     final theme = Theme.of(context);
