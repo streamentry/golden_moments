@@ -178,6 +178,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
     required List<String> ids,
     required String? roundLabel,
     required VoidCallback onFinished,
+    List<String Function(AppLocalizations)>? ideas,
   }) {
     // The last pair found moves the saved step on, so a break (or leaving)
     // on the finished board never brings the round back.
@@ -205,6 +206,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
       keepPictureOrder: true,
       onRoundFinished: onFinished,
       onBoardComplete: onComplete,
+      ideas: ideas,
       breakRound: _extraRound ? null : _step.round,
       breakScene: _roundScene,
     );
@@ -227,6 +229,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
           ids: todayRound1Ids,
           roundLabel: _roundLabel,
           onFinished: () => unawaited(_advance()),
+          ideas: [(l10n) => l10n.momentsIdeaFlowers],
         );
       case TodayStep.round2:
         return _pairs(
@@ -234,6 +237,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
           ids: todayRound2Ids,
           roundLabel: _roundLabel,
           onFinished: () => unawaited(_advance()),
+          ideas: [(l10n) => l10n.momentsIdeaTools],
         );
       case TodayStep.moment1:
         return _moment(
@@ -246,7 +250,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         return _moment(
           scene: momentsShedScene,
           title: l10n.momentsShedTogether,
-          idea: l10n.momentsIdeaTools,
+          idea: l10n.momentsIdeaLikeToGrow,
           primary: l10n.momentsNextRound,
         );
       case TodayStep.look3:

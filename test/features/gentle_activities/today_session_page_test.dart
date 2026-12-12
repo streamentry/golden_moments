@@ -146,6 +146,9 @@ void main() {
     await tester.tap(find.text('finish'));
     await tester.pumpAndSettle();
     expect(find.text('All back in the shed.'), findsOneWidget);
+    // Its own idea, not the one the round's board asked.
+    expect(find.text('Ask: “What did you like to grow?”'), findsOneWidget);
+    expect(find.textContaining('Who kept the tools'), findsNothing);
     expect(await _saved(), TodayStep.moment2);
 
     await tester.tap(find.text('Next round'));
