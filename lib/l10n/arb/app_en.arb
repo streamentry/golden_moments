@@ -2280,5 +2280,29 @@
   "momentsGreetingEvening": "Good evening · Today",
   "@momentsGreetingEvening": {
     "description": "Moments redesign. Small line above the Home title, from 6 pm and at night."
+  },
+  "momentsPairsTitle": "Find the two that match",
+  "@momentsPairsTitle": {
+    "description": "Moments redesign. Picture pairs heading while playing. An invitation, not a test."
+  },
+  "momentsPairsLookAgain": "Have another look.",
+  "@momentsPairsLookAgain": {
+    "description": "Moments redesign. Picture pairs heading after two pictures that do not match. Never says wrong."
+  },
+  "momentsTakeABreak": "Take a break",
+  "@momentsTakeABreak": {
+    "description": "Moments redesign. Button at the top of an activity that stops it for now."
+  },
+  "momentsConversationIdea": "Conversation idea",
+  "@momentsConversationIdea": {
+    "description": "Moments redesign. Small heading of a box with one open question to talk about together."
+  },
+  "momentsShow": "Show",
+  "@momentsShow": {
+    "description": "Moments redesign. Opens the conversation idea box."
+  },
+  "momentsHide": "Hide",
+  "@momentsHide": {
+    "description": "Moments redesign. Folds the conversation idea box."
   }
 }
