@@ -180,12 +180,15 @@
         "assets/images/moments/scene_homelife.jpg",
         "assets/images/moments/scene_kitchen.jpg",
         "assets/images/moments/scene_music.jpg",
+        "assets/images/moments/scene_roses.jpg",
         "assets/images/moments/scene_seaside.jpg",
+        "assets/images/moments/scene_shed.jpg",
         "assets/images/moments/scene_travel.jpg",
+        "assets/images/moments/scene_veg.jpg",
         "assets/images/moments/scene_work.jpg"
       ],
       "source": "Illustration made for this app with an image model from the designer's written brief, following the Moments image specification, and chosen by the designer. Owned by the app owner.",
-      "used_by": "lib/features/gentle_activities/data/moments_themes.dart (theme cards of the theme picker, GM_REDESIGN only).",
+      "used_by": "lib/features/gentle_activities/data/moments_themes.dart (theme cards of the theme picker, GM_REDESIGN only) and lib/features/gentle_activities/presentation/today_session_page.dart (Today session scenes, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "a person's review date"
