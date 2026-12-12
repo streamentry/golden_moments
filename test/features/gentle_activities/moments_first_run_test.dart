@@ -226,6 +226,20 @@ void main() {
     });
   });
 
+  testWidgets('Skip sits at the page edge and stays put from step 1 to '
+      'step 2', (tester) async {
+    await _pump(tester);
+    final step1 = tester.getRect(find.text('Skip'));
+    // Its button ends at the page inset, not part way along the row.
+    final button = tester.getRect(
+      find.ancestor(of: find.text('Skip'), matching: find.byType(TextButton)),
+    );
+    expect(button.right, closeTo(390 - gmMSheetInset, 0.5));
+    await _tap(tester, 'Mum or Dad');
+    expect(find.text('What do they enjoy?'), findsOneWidget);
+    expect(tester.getRect(find.text('Skip')), step1);
+  });
+
   group('step 2: what they enjoy', () {
     testWidgets('shows six tiles, the line and a plain Continue', (
       tester,
