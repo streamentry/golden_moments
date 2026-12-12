@@ -31,6 +31,7 @@ class GentleGamePage extends StatefulWidget {
     this.sessionKey = 'starter',
     this.roundLabel,
     this.onRoundFinished,
+    this.onBoardComplete,
     this.keepPictureOrder = false,
     super.key,
   });
@@ -51,6 +52,11 @@ class GentleGamePage extends StatefulWidget {
   /// "Carry on" that clears the round's saved board and calls this, instead
   /// of Play again and Done for now. Never called by itself.
   final VoidCallback? onRoundFinished;
+
+  /// Today session (Moments only): called once when the last pair is found,
+  /// before "Carry on" is tapped, so a break taken on the finished board
+  /// does not bring the round back.
+  final VoidCallback? onBoardComplete;
 
   /// Takes the first pictures in the order given instead of choosing among
   /// them at random.
@@ -238,6 +244,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     _persist();
     if (!wasComplete && board.complete) {
       unawaited(_recordCompletion());
+      widget.onBoardComplete?.call();
       if (gmRedesign) {
         _revealPlayAgain();
       } else {

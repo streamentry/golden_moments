@@ -52,6 +52,7 @@ typedef TodayPairsBuilder = Widget Function(
   required List<ActivityPicture> pictures,
   required String? roundLabel,
   required VoidCallback onRoundFinished,
+  required VoidCallback onBoardComplete,
 });
 
 /// The Today session (`GM_REDESIGN`): three rounds that walk round one
@@ -107,6 +108,11 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
   void initState() {
     super.initState();
     unawaited(_loadIdeas());
+    // A round that has opened is part of the session: a break taken before
+    // a single tile is touched still brings Home back as Continue.
+    if (_step == TodayStep.round1 || _step == TodayStep.round2) {
+      unawaited(widget.store.save(TodayProgress(_step)));
+    }
   }
 
   Future<void> _loadIdeas() async {
@@ -165,6 +171,12 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
     required String? roundLabel,
     required VoidCallback onFinished,
   }) {
+    // The last pair found moves the saved step on, so a break (or leaving)
+    // on the finished board never brings the round back.
+    void onComplete() {
+      if (!_extraRound) unawaited(widget.store.save(TodayProgress(_step.next)));
+    }
+
     final builder = widget.pairsBuilder;
     if (builder != null) {
       return builder(
@@ -173,6 +185,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         pictures: _pictures(ids),
         roundLabel: roundLabel,
         onRoundFinished: onFinished,
+        onBoardComplete: onComplete,
       );
     }
     return GentleGamePage(
@@ -183,6 +196,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
       roundLabel: roundLabel,
       keepPictureOrder: true,
       onRoundFinished: onFinished,
+      onBoardComplete: onComplete,
     );
   }
 

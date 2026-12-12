@@ -31,6 +31,7 @@ Widget _fakePairs(
   required List<ActivityPicture> pictures,
   required String? roundLabel,
   required VoidCallback onRoundFinished,
+  required VoidCallback onBoardComplete,
 }) {
   _rounds.add((
     key: sessionKey,
@@ -41,6 +42,7 @@ Widget _fakePairs(
     body: Column(
       children: [
         Text('pairs $sessionKey ${roundLabel ?? "no label"}'),
+        TextButton(onPressed: onBoardComplete, child: const Text('complete')),
         TextButton(onPressed: onRoundFinished, child: const Text('finish')),
       ],
     ),
@@ -272,5 +274,46 @@ void main() {
         });
       }
     }
+  });
+
+  group('progress is kept for Continue', () {
+    testWidgets('opening round 1 saves it, so an early break can continue', (
+      tester,
+    ) async {
+      await _open(tester);
+      expect(await _saved(), TodayStep.round1);
+    });
+
+    testWidgets('opening round 2 saves it', (tester) async {
+      await _open(tester, initial: TodayStep.round2);
+      expect(await _saved(), TodayStep.round2);
+    });
+
+    testWidgets('a finished board moves the saved step on before Carry on', (
+      tester,
+    ) async {
+      await _open(tester);
+      await tester.tap(find.text('complete'));
+      await tester.pumpAndSettle();
+      // Still on the board, but a break here must not replay the round.
+      expect(find.text('pairs today-round-1 Round 1 of 3'), findsOneWidget);
+      expect(await _saved(), TodayStep.moment1);
+    });
+
+    testWidgets('a finished round 2 board saves the second moment', (
+      tester,
+    ) async {
+      await _open(tester, initial: TodayStep.round2);
+      await tester.tap(find.text('complete'));
+      await tester.pumpAndSettle();
+      expect(await _saved(), TodayStep.moment2);
+    });
+
+    testWidgets('the step is not saved again at the end', (tester) async {
+      await _open(tester, initial: TodayStep.look3);
+      await tester.tap(find.text('That’s all for today'));
+      await tester.pumpAndSettle();
+      expect(await _saved(), isNull);
+    });
   });
 }
