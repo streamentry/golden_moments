@@ -419,6 +419,39 @@ class MomentsChip extends StatelessWidget {
   }
 }
 
+/// A round icon-only player button (Back over a picture): sheet green with
+/// a raised-green ledge, 64 across, announced as a button named by [label].
+class MomentsRoundIconButton extends StatelessWidget {
+  const new({
+    required this.icon,
+    required this.label,
+    required this.onTap,
+    super.key,
+  });
+
+  final GmMIcon icon;
+
+  /// The spoken name; the icon is silent.
+  final String label;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: scheme.surfaceContainerHigh,
+      onTap: onTap,
+      minHeight: gmTargetHero,
+      minWidth: gmTargetHero,
+      semanticsLabel: label,
+      excludeChildSemantics: true,
+      child: Center(child: MomentsIcon(icon, color: scheme.onSurface)),
+    );
+  }
+}
+
 // ── Player surfaces ──────────
 
 /// The green player sheet that holds a screen's content.

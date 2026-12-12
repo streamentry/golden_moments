@@ -22,6 +22,7 @@ export 'moments_widgets.dart'
         MomentsPictureTile,
         MomentsPrimaryButton,
         MomentsPromptBox,
+        MomentsRoundIconButton,
         MomentsSecondaryButton,
         MomentsSheet,
         MomentsThemeCard,
