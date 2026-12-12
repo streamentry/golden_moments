@@ -195,6 +195,28 @@
       ]
     },
     {
+      "id": "moments-first-run-illustrations",
+      "paths": [
+        "assets/images/moments/interest_bread.jpg",
+        "assets/images/moments/interest_car.jpg",
+        "assets/images/moments/interest_dog.jpg",
+        "assets/images/moments/interest_garden.jpg",
+        "assets/images/moments/interest_record.jpg",
+        "assets/images/moments/interest_teapot.jpg",
+        "assets/images/moments/people_friend.png",
+        "assets/images/moments/people_grandad.png",
+        "assets/images/moments/people_mum.png",
+        "assets/images/moments/people_partner.png",
+        "assets/images/moments/scene_privacy.jpg"
+      ],
+      "source": "Illustration made for this app with an image model from the designer's written brief, following the Moments image specification, and chosen by the designer. Owned by the app owner.",
+      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (the three first-run steps, GM_REDESIGN only) and the carer area's Their interests page.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
       "id": "moments-line-icons",
       "paths": [
         "assets/icons/moments/"

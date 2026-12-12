@@ -1,8 +1,10 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show listEquals;
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_look_view.dart';
@@ -25,13 +27,42 @@ Widget _inPlayerTheme(BuildContext context, Widget child) {
 
 /// "Choose a theme" for [activity] (`GM_REDESIGN`): a theme opens Picture
 /// pairs or Look together with that theme's drawings only.
-class MomentsThemePickerPage extends StatelessWidget {
-  const new({required this.activity, super.key});
+///
+/// The themes the carer said they enjoy come first (first run or carer area ›
+/// Their interests), then the rest in the usual order.
+class MomentsThemePickerPage extends StatefulWidget {
+  const new({
+    required this.activity,
+    super.key,
+    this.store = const MomentsFirstRunStore(),
+  });
 
   final MomentsThemeActivity activity;
+  final MomentsFirstRunStore store;
+
+  @override
+  State<MomentsThemePickerPage> createState() => _MomentsThemePickerPageState();
+}
+
+class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
+  /// Starts from what Home already read, so the first frame is in order.
+  List<String> _interests = MomentsFirstRunStore.lastKnownInterests;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(_load());
+  }
+
+  Future<void> _load() async {
+    final saved = await widget.store.loadInterests();
+    if (mounted && !listEquals(saved, _interests)) {
+      setState(() => _interests = saved);
+    }
+  }
 
   void _choose(BuildContext context, MomentsTheme theme) {
-    final page = switch (activity) {
+    final page = switch (widget.activity) {
       // Each theme keeps its own saved board, so opening one theme never
       // clears the board saved for another.
       MomentsThemeActivity.picturePairs => GentleGamePage(
@@ -48,7 +79,8 @@ class MomentsThemePickerPage extends StatelessWidget {
     return _inPlayerTheme(
       context,
       MomentsThemePickerView(
-        activity: activity,
+        activity: widget.activity,
+        themes: momentsThemesInterestsFirst(momentsThemes, _interests),
         onBack: () => Navigator.of(context).pop(),
         onChoose: (theme) => _choose(context, theme),
       ),

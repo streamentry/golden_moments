@@ -2627,5 +2627,115 @@
   "momentsPrivacy": "Privacy",
   "@momentsPrivacy": {
     "description": "Moments redesign. Carer area: row that opens privacy information."
+  },
+  "momentsStepOf": "Step {current} of {total}",
+  "@momentsStepOf": {
+    "description": "Moments redesign. Step label above a first-run title. Placeholders: current step and total steps.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsSkip": "Skip",
+  "@momentsSkip": {
+    "description": "Moments redesign. Text button at the top of first-run steps 1 and 2: moves on without choosing."
+  },
+  "momentsWhoPlays": "Who will play with you?",
+  "@momentsWhoPlays": {
+    "description": "Moments redesign. First run step 1 title."
+  },
+  "momentsWhoMumDad": "Mum or Dad",
+  "@momentsWhoMumDad": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoMumDadLine": "Your mother or father",
+  "@momentsWhoMumDadLine": {
+    "description": "Moments redesign. First run step 1: line under the Mum or Dad choice."
+  },
+  "momentsWhoGrandparent": "Grandparent",
+  "@momentsWhoGrandparent": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoGrandparentLine": "Nan, Grandad, Gran",
+  "@momentsWhoGrandparentLine": {
+    "description": "Moments redesign. First run step 1: line under the Grandparent choice."
+  },
+  "momentsWhoPartner": "Husband or wife",
+  "@momentsWhoPartner": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoPartnerLine": "Your partner",
+  "@momentsWhoPartnerLine": {
+    "description": "Moments redesign. First run step 1: line under the Husband or wife choice."
+  },
+  "momentsWhoSomeone": "Someone else",
+  "@momentsWhoSomeone": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoSomeoneLine": "A friend, neighbour or relative",
+  "@momentsWhoSomeoneLine": {
+    "description": "Moments redesign. First run step 1: line under the Someone else choice."
+  },
+  "momentsWhatEnjoy": "What do they enjoy?",
+  "@momentsWhatEnjoy": {
+    "description": "Moments redesign. First run step 2 title."
+  },
+  "momentsWhatEnjoyLine": "Choose any. Their themes come first.",
+  "@momentsWhatEnjoyLine": {
+    "description": "Moments redesign. First run step 2: line under the title."
+  },
+  "momentsInterestFood": "Food, cooking",
+  "@momentsInterestFood": {
+    "description": "Moments redesign. First run step 2 tile for the Kitchen theme."
+  },
+  "momentsInterestCars": "Cars, travel",
+  "@momentsInterestCars": {
+    "description": "Moments redesign. First run step 2 tile for the Cars and travel theme."
+  },
+  "momentsInterestGarden": "Garden",
+  "@momentsInterestGarden": {
+    "description": "Moments redesign. First run step 2 tile for the Garden theme."
+  },
+  "momentsContinueChosen": "Continue · {count} chosen",
+  "@momentsContinueChosen": {
+    "description": "Moments redesign. First run step 2 button once some themes are chosen. Placeholder: how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPrivacyTitle": "Photos and names stay on this device",
+  "@momentsPrivacyTitle": {
+    "description": "Moments redesign. First run step 3 title."
+  },
+  "momentsPrivacyLine": "No account. No uploads. No ads.",
+  "@momentsPrivacyLine": {
+    "description": "Moments redesign. First run step 3: line under the title."
+  },
+  "momentsStartPlaying": "Start playing",
+  "@momentsStartPlaying": {
+    "description": "Moments redesign. First run step 3 button: ends the first run and opens the first round."
+  },
+  "momentsAddFamilyPhotos": "Add family photos",
+  "@momentsAddFamilyPhotos": {
+    "description": "Moments redesign. First run step 3 button: opens the family photos page."
+  },
+  "momentsTheirInterests": "Their interests",
+  "@momentsTheirInterests": {
+    "description": "Moments redesign. Carer area: row and page title for the themes they enjoy."
+  },
+  "momentsChosenCount": "{count} chosen",
+  "@momentsChosenCount": {
+    "description": "Moments redesign. Carer area: value of the Their interests row. Placeholder: how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }
