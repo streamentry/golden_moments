@@ -60,12 +60,25 @@ flutter:
       fonts:
         - asset: assets/fonts/Fraunces-Bold.ttf
           weight: 700
+    # Moments redesign fonts (behind GM_REDESIGN compile flag; legacy
+    # Roboto/Fraunces remain for the default build).
+    # Atkinson Hyperlegible Next v2.001 variable font (OFL 1.1).
+    - family: Atkinson Hyperlegible Next
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf
+    # Charis SIL Bold (OFL 1.1) – display/scene-title role only.
+    - family: Charis SIL
+      fonts:
+        - asset: assets/fonts/Charis-Bold.ttf
+          weight: 700
   assets:
     - assets/data/
     # Picture-pack text per app language (docs/engineering/localization.md).
     - assets/data/i18n/
     - assets/fonts/Roboto_LICENSE.txt
     - assets/fonts/Fraunces_LICENSE.txt
+    - assets/fonts/AtkinsonHyperlegibleNext_LICENSE.txt
+    - assets/fonts/Charis_LICENSE.txt
     - assets/images/catalog/
     # Drawings shared with the website (site/scripts/export-pictures.mjs).
     - assets/images/pictures/
