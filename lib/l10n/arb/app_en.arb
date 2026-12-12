@@ -2463,5 +2463,169 @@
   "momentsStartTodayAgain": "Start today again",
   "@momentsStartTodayAgain": {
     "description": "Moments redesign. Home button that clears the unfinished Today session and starts at round 1."
+  },
+  "momentsHoldToOpen": "Press and hold for 2 seconds",
+  "@momentsHoldToOpen": {
+    "description": "Moments redesign. Carer gate: instruction under the title. A hold length, not a countdown."
+  },
+  "momentsHold": "Hold",
+  "@momentsHold": {
+    "description": "Moments redesign. Carer gate: label of the round hold button."
+  },
+  "momentsOpenCarerArea": "Open carer area",
+  "@momentsOpenCarerArea": {
+    "description": "Moments redesign. Carer gate: spoken action that opens the carer area directly for screen reader users."
+  },
+  "momentsCarerArea": "Carer area",
+  "@momentsCarerArea": {
+    "description": "Moments redesign. Title of the carer area and the back link to it."
+  },
+  "momentsGroupPlay": "Play",
+  "@momentsGroupPlay": {
+    "description": "Moments redesign. Carer area: group heading for play settings."
+  },
+  "momentsGroupAboutThem": "About them",
+  "@momentsGroupAboutThem": {
+    "description": "Moments redesign. Carer area: group heading for settings about the player."
+  },
+  "momentsSupportLevel": "Support level",
+  "@momentsSupportLevel": {
+    "description": "Moments redesign. Carer area: row and page title for how many pictures and whether they start face up."
+  },
+  "momentsSupportLevelIntro": "Start easy. You can change it any time; nothing is lost.",
+  "@momentsSupportLevelIntro": {
+    "description": "Moments redesign. Support level page: one line under the title."
+  },
+  "momentsLevelFaceUp": "{level} · {pictures} pictures, face up",
+  "@momentsLevelFaceUp": {
+    "description": "Moments redesign. Support level row. Placeholders: level number and number of pictures on the board.",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "pictures": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLevelFaceDown": "{level} · {pictures} pictures, face down",
+  "@momentsLevelFaceDown": {
+    "description": "Moments redesign. Support level row. Placeholders: level number and number of pictures on the board.",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "pictures": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLevelPictures": "{level} · {pictures} pictures",
+  "@momentsLevelPictures": {
+    "description": "Moments redesign. Support level row for the larger boards. Placeholders: level number and number of pictures.",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "pictures": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLevelShort": "{level} · {pictures} face up",
+  "@momentsLevelShort": {
+    "description": "Moments redesign. Carer area: value of the support level row. Placeholders: level number and number of pictures.",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "pictures": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLevelShortDown": "{level} · {pictures} face down",
+  "@momentsLevelShortDown": {
+    "description": "Moments redesign. Carer area: value of the support level row. Placeholders: level number and number of pictures.",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "pictures": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsOnlyOnIpad": "Only on iPad",
+  "@momentsOnlyOnIpad": {
+    "description": "Moments redesign. Support level page: second line of a level that needs a larger screen."
+  },
+  "momentsConversationIdeas": "Conversation ideas",
+  "@momentsConversationIdeas": {
+    "description": "Moments redesign. Carer area: row and page title for the conversation idea box in play."
+  },
+  "momentsShowIdeas": "Show conversation ideas",
+  "@momentsShowIdeas": {
+    "description": "Moments redesign. Conversation ideas page: switch label."
+  },
+  "momentsIdeasIntro": "A short question under the game, for you to ask out loud.",
+  "@momentsIdeasIntro": {
+    "description": "Moments redesign. Conversation ideas page: one line under the switch."
+  },
+  "momentsSettingsGroup": "Language · Display · Privacy",
+  "@momentsSettingsGroup": {
+    "description": "Moments redesign. Carer area: row and page title that groups language, display and privacy."
+  },
+  "momentsDisplay": "Display",
+  "@momentsDisplay": {
+    "description": "Moments redesign. Carer area: display settings row and page title."
+  },
+  "momentsContrast": "Contrast",
+  "@momentsContrast": {
+    "description": "Moments redesign. Display page: group heading."
+  },
+  "momentsStandard": "Standard",
+  "@momentsStandard": {
+    "description": "Moments redesign. Display page: normal contrast choice."
+  },
+  "momentsHigherContrast": "Higher contrast",
+  "@momentsHigherContrast": {
+    "description": "Moments redesign. Display page: stronger contrast choice."
+  },
+  "momentsOtherActivities": "Other activities",
+  "@momentsOtherActivities": {
+    "description": "Moments redesign. Carer area: row that opens the full menu of other activities."
+  },
+  "momentsNone": "None",
+  "@momentsNone": {
+    "description": "Moments redesign. Carer area: value shown when there is nothing yet, such as no family photos."
+  },
+  "momentsOn": "On",
+  "@momentsOn": {
+    "description": "Moments redesign. Carer area: value of a setting that is on."
+  },
+  "momentsOff": "Off",
+  "@momentsOff": {
+    "description": "Moments redesign. Carer area: value of a setting that is off."
+  },
+  "momentsHelpAndContact": "Help and contact",
+  "@momentsHelpAndContact": {
+    "description": "Moments redesign. Carer area: row that opens help and support."
+  },
+  "momentsShareApp": "Share the app",
+  "@momentsShareApp": {
+    "description": "Moments redesign. Carer area: row that opens the share sheet."
+  },
+  "momentsFamilyPhotos": "Family photos",
+  "@momentsFamilyPhotos": {
+    "description": "Moments redesign. Carer area: row that opens the family photos."
+  },
+  "momentsReminders": "Reminders",
+  "@momentsReminders": {
+    "description": "Moments redesign. Carer area: row that opens the reminder settings."
+  },
+  "momentsPrivacy": "Privacy",
+  "@momentsPrivacy": {
+    "description": "Moments redesign. Carer area: row that opens privacy information."
   }
 }

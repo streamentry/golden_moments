@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:golden_moments/app/view/main_navigation.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
@@ -12,6 +13,8 @@ import 'package:golden_moments/features/gentle_activities/presentation/gentle_co
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_picker_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
@@ -67,7 +70,10 @@ class _GentleHomePageState extends State<GentleHomePage>
   @override
   void initState() {
     super.initState();
-    if (gmRedesign) unawaited(_loadToday());
+    if (gmRedesign) {
+      unawaited(_loadToday());
+      unawaited(const ConversationIdeasStore().load());
+    }
     WidgetsBinding.instance.addObserver(this);
     widget.native.listenForReminderTaps(() => unawaited(_openFromReminder()));
     WidgetsBinding.instance.addPostFrameCallback(
@@ -157,6 +163,25 @@ class _GentleHomePageState extends State<GentleHomePage>
       pictures: ActivityPicture.samples,
     ),
   });
+
+  /// Moments redesign: a hold gate, then the carer area. "Other activities"
+  /// there opens the same menu as before, over the carer area, so Back from a
+  /// page returns to it and Done returns to Home.
+  Future<void> _openCarerArea() async {
+    if (!await showMomentsCarerGate(context) || !mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => MomentsCarerAreaPage(
+          showReminder: widget.native.isSupported,
+          native: widget.native,
+          preferencesStore: widget.preferencesStore,
+          onOtherActivities: () => unawaited(_openMenu()),
+        ),
+      ),
+    );
+    // Contrast or a reset may have changed while away; Continue may too.
+    if (mounted) unawaited(_loadToday());
+  }
 
   /// The menu closes with the person's choice; Home then opens that page, so
   /// Back from it lands on Home rather than on the menu.
@@ -281,8 +306,8 @@ class _GentleHomePageState extends State<GentleHomePage>
   Widget build(BuildContext context) {
     // Moments redesign: same behaviour, new player screen. The two
     // activities choose a theme first; Start opens the Today session and
-    // Continue picks up an unfinished one; "For carers" opens the menu until
-    // the carer area exists.
+    // Continue picks up an unfinished one; "For carers" opens the carer area
+    // behind a hold gate.
     if (gmRedesign) {
       return MomentsHomeView(
         onStart: _openToday,
@@ -299,7 +324,7 @@ class _GentleHomePageState extends State<GentleHomePage>
             activity: MomentsThemeActivity.lookTogether,
           ),
         ),
-        onForCarers: () => unawaited(_openMenu()),
+        onForCarers: () => unawaited(_openCarerArea()),
       );
     }
     final theme = Theme.of(context);

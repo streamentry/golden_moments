@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
@@ -65,6 +66,7 @@ class TodaySessionPage extends StatefulWidget {
     this.initial = TodayStep.round1,
     this.store = const TodayProgressStore(),
     this.sessionStore = const GentleSessionStore(),
+    this.ideasStore = const ConversationIdeasStore(),
     @visibleForTesting this.pairsBuilder,
     super.key,
   });
@@ -73,6 +75,9 @@ class TodaySessionPage extends StatefulWidget {
   final TodayStep initial;
   final TodayProgressStore store;
   final GentleSessionStore sessionStore;
+
+  /// Whether the conversation idea box is shown in the picture moments.
+  final ConversationIdeasStore ideasStore;
   final TodayPairsBuilder? pairsBuilder;
 
   /// Forgets the unfinished session and the boards of its rounds, so the
@@ -94,6 +99,20 @@ class TodaySessionPage extends StatefulWidget {
 class _TodaySessionPageState extends State<TodaySessionPage> {
   late TodayStep _step = widget.initial;
   bool _extraRound = false;
+
+  /// Read once when the session opens (carer area › Conversation ideas).
+  bool _showIdeas = ConversationIdeasStore.lastKnown;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(_loadIdeas());
+  }
+
+  Future<void> _loadIdeas() async {
+    final show = await widget.ideasStore.load();
+    if (mounted && show != _showIdeas) setState(() => _showIdeas = show);
+  }
 
   String get _roundLabel =>
       context.l10n.momentsRoundOf(_step.round, todayRoundCount);
@@ -232,6 +251,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
       scene: scene,
       roundLabel: _roundLabel,
       title: title,
+      showIdeas: _showIdeas,
       idea: idea,
       primaryLabel: primary,
       onPrimary: () => unawaited(_advance()),
