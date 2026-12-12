@@ -67,23 +67,22 @@ instead of silently treating any one of these as proof of the others.
 
 ## Design system
 
-`DESIGN.md` ([open format](https://github.com/google-labs-code/design.md)) is the
-design contract; its YAML tokens are normative and `lib/design_system.dart`
-implements them through `gm…` constants and `gmBuildTheme`.
+`DESIGN.md` is the design contract; `lib/design_system.dart` implements its YAML tokens through `gm…` / `gmM…` constants, `gmBuildTheme` (legacy) and `gmBuildMomentsTheme` (Moments redesign).
 
-- Use stock Material widgets with `Theme.of(context)` roles and `gm…` tokens. Do
-  not hardcode `Color(0x…)`, `Colors.*`, `fontSize:` or radius literals in
-  screens; change a token in `DESIGN.md` and `lib/design_system.dart` together.
-- Text is ≥16 at 100%, never ALL CAPS, and scales 100–200% (`gmTextScaleBuilder`).
-  Buttons are ≥56 high, every control ≥48×48, picture tiles ≥64 and as large as
-  the screen allows. Bright gold (`accent`/`gmGold600`) is never text or the only outline.
-- Color is never the only signal: pair it with a border, icon or word. Difficulty
-  is never colored like a status. One filled button per screen; keep "Done for
-  now" or Back visible. Follow the `DESIGN.md` voice rules: plain adult language,
-  no brain, score or clinical vocabulary, no emoji praise.
-- Validate with `npx @google/design.md lint DESIGN.md` (0 errors, 0 warnings) and
-  `flutter test test/design_system_test.dart` (token drift, WCAG contrast, text
-  floor, tap targets, 200% text).
+**Legacy** (`gmBuildTheme`, default): Use `Theme.of(context)` roles and `gm…` tokens. No hardcoded
+colors, font sizes or radii. Text ≥16, never ALL CAPS, scales 100–200%. Buttons ≥56, controls
+≥48×48. Gold (`gmGold600`) never text or sole outline. Color always paired with border, icon or
+word. One filled button per screen. Plain adult language; no score or clinical vocabulary.
+
+**Moments** (`gmBuildMomentsTheme`, `--dart-define=GM_REDESIGN=true`, `gmM…`): Two areas — **player**
+(dark forest-green surfaces, gold `#FFD86C` actions) and **carer** (parchment `#FBF7E7`, green
+actions); each has an HC variant (`highContrast: true`). Body font: **Atkinson Hyperlegible Next**
+(variable, OFL 1.1); display: **Charis SIL** Bold for `displayLarge`/scene titles only (OFL 1.1).
+Text floor **17 pt**. Controls ≥56; player primary ≥64 (120×64 min). Gold fill/badge/focus only —
+never text, never sole outline. Motion: 150 ms/200 ms, `Cubic(0.2,0,0,1)`, reduced 0 ms/fades.
+No timers, scores, streaks or countdowns. `ThemeMode.light` always; dark green is design choice.
+
+Validate: `npx --yes @google/design.md@0.4.0 lint DESIGN.md` (0 errors, 0 warnings) and `flutter test test/design_system_test.dart` (drift, WCAG, text floor, tap targets, 200%, Moments).
 
 ## Working loop
 

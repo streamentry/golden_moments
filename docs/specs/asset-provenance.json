@@ -85,6 +85,36 @@
       ]
     },
     {
+      "id": "font-atkinson-hyperlegible-next",
+      "paths": [
+        "assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf",
+        "assets/fonts/AtkinsonHyperlegibleNext_LICENSE.txt"
+      ],
+      "license": "OFL-1.1",
+      "license_file": "assets/fonts/AtkinsonHyperlegibleNext_LICENSE.txt",
+      "rights_status": "license_text_bundled",
+      "source": "https://github.com/googlefonts/atkinson-hyperlegible-next-fonts",
+      "missing": [
+        "exact upstream source URL and version of the font file",
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "font-charis-sil",
+      "paths": [
+        "assets/fonts/Charis-Bold.ttf",
+        "assets/fonts/Charis_LICENSE.txt"
+      ],
+      "license": "OFL-1.1",
+      "license_file": "assets/fonts/Charis_LICENSE.txt",
+      "rights_status": "license_text_bundled",
+      "source": "https://software.sil.org/charis/",
+      "missing": [
+        "exact upstream source URL and version of the font file",
+        "a person's review date"
+      ]
+    },
+    {
       "id": "sounds",
       "paths": [
         "assets/sounds/button_tap.mp3",
