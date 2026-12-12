@@ -5,6 +5,7 @@ import 'package:golden_moments/app/view/main_navigation.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
@@ -15,6 +16,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_t
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
 import 'package:golden_moments/features/habits/presentation/habits_page.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/features/language/presentation/language_page.dart';
@@ -58,9 +60,13 @@ class _GentleHomePageState extends State<GentleHomePage>
   /// reported twice (event and launch flag) opens it once.
   bool _openingFromReminder = false;
 
+  /// Moments redesign: the unfinished Today session, if one is saved.
+  TodayProgress? _today;
+
   @override
   void initState() {
     super.initState();
+    if (gmRedesign) unawaited(_loadToday());
     WidgetsBinding.instance.addObserver(this);
     widget.native.listenForReminderTaps(() => unawaited(_openFromReminder()));
     WidgetsBinding.instance.addPostFrameCallback(
@@ -106,12 +112,34 @@ class _GentleHomePageState extends State<GentleHomePage>
 
   void _open(Widget page) {
     unawaited(
-      Navigator.of(context)
-          .push(MaterialPageRoute<void>(builder: (_) => page))
-          // Back on Home after a finished game is the one voluntary pause
-          // where the system rating prompt may appear (DESIGN.md › Ratings).
-          .then((_) => mounted ? askForReviewOnReturnHome() : null),
+      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page))
+      // Back on Home after a finished game is the one voluntary pause
+      // where the system rating prompt may appear (DESIGN.md › Ratings).
+      .then((_) {
+        if (!mounted) return null;
+        // Continue appears or goes away with what the person did there.
+        if (gmRedesign) unawaited(_loadToday());
+        return askForReviewOnReturnHome();
+      }),
     );
+  }
+
+  Future<void> _loadToday() async {
+    final progress = await const TodayProgressStore().load();
+    if (!mounted) return;
+    final unfinished = progress != null && progress.unfinished;
+    setState(() => _today = unfinished ? progress : null);
+  }
+
+  /// Start and Continue open the Today session at the saved step.
+  void _openToday([TodayStep step = TodayStep.round1]) =>
+      _open(TodaySessionPage(initial: step));
+
+  Future<void> _startTodayAgain() async {
+    await TodaySessionPage.reset();
+    if (!mounted) return;
+    setState(() => _today = null);
+    _openToday();
   }
 
   void _openTodaysActivity(TodaysActivity activity) => _open(switch (activity) {
@@ -245,13 +273,15 @@ class _GentleHomePageState extends State<GentleHomePage>
   @override
   Widget build(BuildContext context) {
     // Moments redesign: same behaviour, new player screen. The two
-    // activities choose a theme first; Start opens the game until the
-    // Today session exists; "For carers" opens the menu until the carer
-    // area exists.
+    // activities choose a theme first; Start opens the Today session and
+    // Continue picks up an unfinished one; "For carers" opens the menu until
+    // the carer area exists.
     if (gmRedesign) {
       return MomentsHomeView(
-        onStart: () =>
-            _open(const GentleGamePage(pictures: ActivityPicture.samples)),
+        onStart: _openToday,
+        todayRound: _today?.step.round,
+        onContinue: () => _openToday(_today?.step ?? TodayStep.round1),
+        onStartAgain: () => unawaited(_startTodayAgain()),
         onPicturePairs: () => _open(
           const MomentsThemePickerPage(
             activity: MomentsThemeActivity.picturePairs,

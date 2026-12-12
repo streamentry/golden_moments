@@ -1,5 +1,6 @@
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -22,12 +23,24 @@ class MomentsHomeView extends StatelessWidget {
     required this.onForCarers,
     super.key,
     this.now,
-  });
+    this.todayRound,
+    this.onContinue,
+    this.onStartAgain,
+  }) : assert(
+         todayRound == null || (onContinue != null && onStartAgain != null),
+         'An unfinished Today session needs Continue and Start again.',
+       );
 
   final VoidCallback onStart;
   final VoidCallback onPicturePairs;
   final VoidCallback onLookTogether;
   final VoidCallback onForCarers;
+
+  /// The 1-based round of an unfinished Today session; null when none is
+  /// saved. Then Continue replaces Start and Start today again is offered.
+  final int? todayRound;
+  final VoidCallback? onContinue;
+  final VoidCallback? onStartAgain;
 
   /// The time used for the greeting; the clock when null (tests pass one).
   final DateTime? now;
@@ -55,6 +68,7 @@ class MomentsHomeView extends StatelessWidget {
         ? l10n.momentsGreetingAfternoon
         : l10n.momentsGreetingEvening;
 
+    final round = todayRound;
     final sheet = MomentsSheet(
       children: [
         Semantics(
@@ -71,7 +85,7 @@ class MomentsHomeView extends StatelessWidget {
               ),
               const SizedBox(height: gmMStackTight),
               MomentsCappedText(
-                l10n.homeHeading,
+                round == null ? l10n.homeHeading : l10n.momentsThemeGarden,
                 style: theme.textTheme.displaySmall?.copyWith(
                   color: scheme.onSurface,
                 ),
@@ -81,7 +95,18 @@ class MomentsHomeView extends StatelessWidget {
           ),
         ),
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(label: l10n.momentsStart, onTap: onStart),
+        if (round == null)
+          MomentsPrimaryButton(label: l10n.momentsStart, onTap: onStart)
+        else ...[
+          _RoundDots(round: round),
+          const SizedBox(height: gmMSheetInset),
+          MomentsPrimaryButton(label: l10n.momentsContinue, onTap: onContinue),
+          const SizedBox(height: gmMBoxInset),
+          MomentsOutlineButton(
+            label: l10n.momentsStartTodayAgain,
+            onTap: onStartAgain,
+          ),
+        ],
         const SizedBox(height: gmMSheetInset),
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -230,6 +255,60 @@ class _MiniCard extends StatelessWidget {
       ),
       alignment: Alignment.center,
       child: MomentsIcon(icon, color: scheme.surfaceContainerHighest),
+    );
+  }
+}
+
+/// Three small dots and the words "Round 2 of 3": filled dots are rounds
+/// done. The dots are decoration; the words carry the meaning, so colour is
+/// never the only signal.
+class _RoundDots extends StatelessWidget {
+  const new({required this.round});
+
+  final int round;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    const total = todayRoundCount;
+    return Row(
+      children: [
+        ExcludeSemantics(
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              for (var i = 0; i < total; i++) ...[
+                if (i > 0) const SizedBox(width: gmMStackTight),
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: i < round - 1 ? scheme.primary : null,
+                    border: Border.all(
+                      color: i < round - 1
+                          ? scheme.primary
+                          : scheme.onSurfaceVariant,
+                      width: gmMStrokeControl,
+                    ),
+                  ),
+                  child: const SizedBox.square(dimension: gmMStack),
+                ),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(width: gmMStack),
+        Flexible(
+          child: MomentsCappedText(
+            l10n.momentsRoundOf(round, total),
+            style: theme.textTheme.labelSmall?.copyWith(
+              color: scheme.onSurfaceVariant,
+            ),
+            cap: gmMCapSmall,
+          ),
+        ),
+      ],
     );
   }
 }
