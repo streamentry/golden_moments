@@ -29,6 +29,8 @@ class MomentsPairsView extends StatelessWidget {
     required this.onDone,
     super.key,
     this.finishKey,
+    this.roundLabel,
+    this.onCarryOn,
   });
 
   final GentleBoard board;
@@ -50,6 +52,12 @@ class MomentsPairsView extends StatelessWidget {
 
   /// Placed on the end buttons, so the page can bring them into view.
   final Key? finishKey;
+
+  /// Today session: the chip "Round 1 of 3" at the top end.
+  final String? roundLabel;
+
+  /// Today session: when set, a finished board offers only "Carry on".
+  final VoidCallback? onCarryOn;
 
   @override
   Widget build(BuildContext context) {
@@ -103,17 +111,7 @@ class MomentsPairsView extends StatelessWidget {
                         children: [
                           Padding(
                             padding: const EdgeInsets.all(gmMBoxInset),
-                            child: Row(
-                              children: [
-                                Flexible(
-                                  child: MomentsSecondaryButton(
-                                    label: l10n.momentsTakeABreak,
-                                    icon: GmMIcon.pause,
-                                    onTap: onTakeBreak,
-                                  ),
-                                ),
-                              ],
-                            ),
+                            child: _topRow(l10n),
                           ),
                           MomentsSheet(
                             topOnly: true,
@@ -148,17 +146,24 @@ class MomentsPairsView extends StatelessWidget {
                                   key: finishKey,
                                   crossAxisAlignment:
                                       CrossAxisAlignment.stretch,
-                                  children: [
-                                    MomentsPrimaryButton(
-                                      label: l10n.commonPlayAgain,
-                                      onTap: onPlayAgain,
-                                    ),
-                                    const SizedBox(height: gmMBoxInset),
-                                    MomentsOutlineButton(
-                                      label: l10n.commonDoneForNow,
-                                      onTap: onDone,
-                                    ),
-                                  ],
+                                  children: onCarryOn != null
+                                      ? [
+                                          MomentsPrimaryButton(
+                                            label: l10n.momentsCarryOn,
+                                            onTap: onCarryOn,
+                                          ),
+                                        ]
+                                      : [
+                                          MomentsPrimaryButton(
+                                            label: l10n.commonPlayAgain,
+                                            onTap: onPlayAgain,
+                                          ),
+                                          const SizedBox(height: gmMBoxInset),
+                                          MomentsOutlineButton(
+                                            label: l10n.commonDoneForNow,
+                                            onTap: onDone,
+                                          ),
+                                        ],
                                 ),
                               ],
                               SizedBox(
@@ -176,6 +181,30 @@ class MomentsPairsView extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+
+  /// "Take a break" at the start; in a Today round the chip "Round 1 of 3"
+  /// at the end, wrapping under it when the line is too narrow.
+  Widget _topRow(AppLocalizations l10n) {
+    final breakButton = MomentsSecondaryButton(
+      label: l10n.momentsTakeABreak,
+      icon: GmMIcon.pause,
+      onTap: onTakeBreak,
+    );
+    final label = roundLabel;
+    if (label == null) {
+      return Row(children: [Flexible(child: breakButton)]);
+    }
+    return Wrap(
+      alignment: WrapAlignment.spaceBetween,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: gmMBoxInset,
+      runSpacing: gmMBoxInset,
+      children: [
+        breakButton,
+        MomentsChip(label: label),
+      ],
     );
   }
 

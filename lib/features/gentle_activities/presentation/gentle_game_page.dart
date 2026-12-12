@@ -27,6 +27,9 @@ class GentleGamePage extends StatefulWidget {
     this.preferencesStore = const GentlePreferencesStore(),
     this.sessionStore = const GentleSessionStore(),
     this.sessionKey = 'starter',
+    this.roundLabel,
+    this.onRoundFinished,
+    this.keepPictureOrder = false,
     super.key,
   });
   final List<ActivityPicture> pictures;
@@ -35,6 +38,18 @@ class GentleGamePage extends StatefulWidget {
 
   /// Separates saved boards by picture source (starter vs family photos).
   final String sessionKey;
+
+  /// Today session (Moments only): the chip "Round 1 of 3" in the top row.
+  final String? roundLabel;
+
+  /// Today session (Moments only): when set, a finished board offers one
+  /// "Carry on" that clears the round's saved board and calls this, instead
+  /// of Play again and Done for now. Never called by itself.
+  final VoidCallback? onRoundFinished;
+
+  /// Takes the first pictures in the order given instead of choosing among
+  /// them at random.
+  final bool keepPictureOrder;
 
   @override
   State<GentleGamePage> createState() => _GentleGamePageState();
@@ -316,7 +331,8 @@ class _GentleGamePageState extends State<GentleGamePage> {
     }
     final random = Random();
     _idea = random.nextInt(2);
-    final choices = List<ActivityPicture>.of(widget.pictures)..shuffle(random);
+    final choices = List<ActivityPicture>.of(widget.pictures);
+    if (!widget.keepPictureOrder) choices.shuffle(random);
     _board = GentleBoard(choices.take(pairs).map((p) => p.id).toList());
   }
 
@@ -468,7 +484,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final l10n = context.l10n;
     final highContrast = context.watch<HighContrastSetting?>()?.enabled;
     // Open questions about what is on screen; never a recall question.
-    final ideas = [l10n.togetherPromptCatchesEye, l10n.togetherPromptLike];
+    final ideas = widget.onRoundFinished != null
+        ? [l10n.momentsIdeaFlowers]
+        : [l10n.togetherPromptCatchesEye, l10n.togetherPromptLike];
     final ideaOpen = _ideaOpen ?? board.cards.length <= 4;
     return Theme(
       data: gmBuildMomentsTheme(
@@ -487,8 +505,17 @@ class _GentleGamePageState extends State<GentleGamePage> {
         onToggleIdea: () => setState(() => _ideaOpen = !ideaOpen),
         onPlayAgain: _restart,
         onDone: () => Navigator.of(context).maybePop(),
+        roundLabel: widget.roundLabel,
+        onCarryOn: widget.onRoundFinished == null ? null : _finishRound,
       ),
     );
+  }
+
+  /// Today session: the round's board is done, so nothing stays saved.
+  Future<void> _finishRound() async {
+    await widget.sessionStore.clear(widget.sessionKey);
+    if (!mounted) return;
+    widget.onRoundFinished?.call();
   }
 
   /// Moments redesign: saves the board, then shows the break screen over
