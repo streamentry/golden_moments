@@ -2387,5 +2387,81 @@
   "momentsChooseAnotherTheme": "Choose another theme",
   "@momentsChooseAnotherTheme": {
     "description": "Moments redesign. Button at the end of a theme: back to the theme picker."
+  },
+  "momentsRoundOf": "Round {current} of {total}",
+  "@momentsRoundOf": {
+    "description": "Moments redesign. Chip: which round of the Today session this is.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsRosesTogether": "The roses are together again.",
+  "@momentsRosesTogether": {
+    "description": "Moments redesign. Title of the first picture moment."
+  },
+  "momentsShedTogether": "Everything is back in the shed.",
+  "@momentsShedTogether": {
+    "description": "Moments redesign. Title of the second picture moment."
+  },
+  "momentsIdeaRoses": "Ask: “Where does the smell of roses take you?”",
+  "@momentsIdeaRoses": {
+    "description": "Moments redesign. Conversation idea of the first picture moment."
+  },
+  "momentsIdeaFlowers": "Ask: “What colour flowers do you like best?”",
+  "@momentsIdeaFlowers": {
+    "description": "Moments redesign. Conversation idea of the garden pairs rounds."
+  },
+  "momentsIdeaTools": "Ask: “Who kept the tools in your family?”",
+  "@momentsIdeaTools": {
+    "description": "Moments redesign. Conversation idea of the second picture moment."
+  },
+  "momentsIdeaGrow": "Ask: “If you had a garden, what would you grow?”",
+  "@momentsIdeaGrow": {
+    "description": "Moments redesign. Conversation idea of the third round."
+  },
+  "momentsNextRound": "Next round",
+  "@momentsNextRound": {
+    "description": "Moments redesign. Primary button after a picture moment."
+  },
+  "momentsAllForToday": "That’s all for today",
+  "@momentsAllForToday": {
+    "description": "Moments redesign. Primary button of the last round: ends the Today session."
+  },
+  "momentsLovelyAfternoon": "A lovely afternoon in the garden.",
+  "@momentsLovelyAfternoon": {
+    "description": "Moments redesign. Title of the end of the Today session."
+  },
+  "momentsRoses": "Roses",
+  "@momentsRoses": {
+    "description": "Moments redesign. Label of the roses picture at the end of the session."
+  },
+  "momentsShed": "Shed",
+  "@momentsShed": {
+    "description": "Moments redesign. Label of the shed picture at the end of the session."
+  },
+  "momentsVegetables": "Vegetables",
+  "@momentsVegetables": {
+    "description": "Moments redesign. Label of the vegetables picture at the end of the session."
+  },
+  "momentsBackToHome": "Back to home",
+  "@momentsBackToHome": {
+    "description": "Moments redesign. Button at the end of the Today session."
+  },
+  "momentsOneMoreRound": "One more round",
+  "@momentsOneMoreRound": {
+    "description": "Moments redesign. Button at the end of the Today session: plays one extra pairs round."
+  },
+  "momentsContinue": "Continue",
+  "@momentsContinue": {
+    "description": "Moments redesign. Home button that picks up an unfinished Today session."
+  },
+  "momentsStartTodayAgain": "Start today again",
+  "@momentsStartTodayAgain": {
+    "description": "Moments redesign. Home button that clears the unfinished Today session and starts at round 1."
   }
 }

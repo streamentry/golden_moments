@@ -29,6 +29,7 @@ Future<void> _pump(
   Locale locale = const Locale('en'),
   DateTime? now,
   HighContrastSetting? contrast,
+  int? todayRound,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -56,6 +57,11 @@ Future<void> _pump(
             onPicturePairs: () => _calls.add('pairs'),
             onLookTogether: () => _calls.add('look'),
             onForCarers: () => _calls.add('carers'),
+            todayRound: todayRound,
+            onContinue: todayRound == null
+                ? null
+                : () => _calls.add('continue'),
+            onStartAgain: todayRound == null ? null : () => _calls.add('again'),
           ),
         ),
       ),
@@ -188,6 +194,88 @@ void main() {
       await _pump(tester);
       expect(find.text('Look together').hitTestable(), findsOneWidget);
       expect(find.text('For carers').hitTestable(), findsOneWidget);
+    });
+  });
+
+  group('an unfinished Today session', () {
+    testWidgets('shows Continue, the round dots and Start today again', (
+      tester,
+    ) async {
+      await _pump(tester, todayRound: 2);
+      expect(find.text('In the garden'), findsOneWidget);
+      expect(find.text('Round 2 of 3'), findsOneWidget);
+      expect(find.text('Continue'), findsOneWidget);
+      expect(find.text('Start today again'), findsOneWidget);
+      expect(find.text('Start'), findsNothing);
+      expect(find.byType(MomentsPrimaryButton), findsOneWidget);
+      expect(find.text('Picture pairs'), findsOneWidget);
+      expect(find.text('Look together'), findsOneWidget);
+      await tester.tap(find.text('Continue'));
+      await tester.tap(find.text('Start today again'));
+      expect(_calls, ['continue', 'again']);
+    });
+
+    testWidgets('Start shows when nothing is saved', (tester) async {
+      await _pump(tester);
+      expect(find.text('Start'), findsOneWidget);
+      expect(find.text('Continue'), findsNothing);
+      expect(find.text('Start today again'), findsNothing);
+      expect(find.textContaining('Round'), findsNothing);
+    });
+
+    testWidgets('the dots are decoration; the words carry the meaning', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await _pump(tester, todayRound: 2);
+      expect(
+        find.descendant(
+          of: find.byType(ExcludeSemantics),
+          matching: find.byWidgetPredicate(
+            (w) =>
+                w is DecoratedBox &&
+                w.decoration is BoxDecoration &&
+                (w.decoration as BoxDecoration).shape == BoxShape.circle,
+          ),
+        ),
+        findsNWidgets(3),
+      );
+      expect(find.bySemanticsLabel('Round 2 of 3'), findsOneWidget);
+      handle.dispose();
+    });
+
+    testWidgets('Vietnamese copy is used in Vietnamese', (tester) async {
+      await _pump(tester, todayRound: 3, locale: const Locale('vi'));
+      expect(find.text('Chơi tiếp'), findsOneWidget);
+      expect(find.text('Bắt đầu lại hôm nay'), findsOneWidget);
+      expect(find.text('Vòng 3 trên 3'), findsOneWidget);
+    });
+
+    for (final size in const [
+      Size(320, 568),
+      Size(375, 667),
+      Size(390, 844),
+      Size(820, 1180),
+      Size(1180, 820),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('fits $size at ${scale * 100}% text', (tester) async {
+          await _pump(tester, size: size, textScale: scale, todayRound: 2);
+          expect(tester.takeException(), isNull);
+          await tester.scrollUntilVisible(
+            find.text('Look together'),
+            100,
+            scrollable: find.byType(Scrollable).first,
+          );
+          expect(find.text('Look together').hitTestable(), findsOneWidget);
+        });
+      }
+    }
+
+    testWidgets('on a phone at 100% Continue is in view', (tester) async {
+      await _pump(tester, todayRound: 1);
+      expect(find.text('Continue').hitTestable(), findsOneWidget);
+      expect(find.text('Look together').hitTestable(), findsOneWidget);
     });
   });
 }

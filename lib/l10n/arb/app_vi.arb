@@ -537,5 +537,22 @@
   "momentsLookCount": "{theme} · {current} trên {total}",
   "momentsThemeEnd": "Đã xem hết chủ đề này.",
   "momentsLookAgain": "Xem lại",
-  "momentsChooseAnotherTheme": "Chọn chủ đề khác"
+  "momentsChooseAnotherTheme": "Chọn chủ đề khác",
+  "momentsRoundOf": "Vòng {current} trên {total}",
+  "momentsRosesTogether": "Những bông hồng lại về bên nhau.",
+  "momentsShedTogether": "Mọi thứ đã về lại nhà kho.",
+  "momentsIdeaRoses": "Hỏi: “Mùi hoa hồng gợi bác nhớ tới đâu?”",
+  "momentsIdeaFlowers": "Hỏi: “Bác thích hoa màu gì nhất?”",
+  "momentsIdeaTools": "Hỏi: “Trong nhà mình ai hay giữ đồ nghề?”",
+  "momentsIdeaGrow": "Hỏi: “Nếu có một khu vườn, bác sẽ trồng gì?”",
+  "momentsNextRound": "Vòng tiếp theo",
+  "momentsAllForToday": "Hôm nay đến đây thôi",
+  "momentsLovelyAfternoon": "Một buổi chiều thật đẹp trong vườn.",
+  "momentsRoses": "Hoa hồng",
+  "momentsShed": "Nhà kho",
+  "momentsVegetables": "Rau củ",
+  "momentsBackToHome": "Về trang chính",
+  "momentsOneMoreRound": "Thêm một vòng",
+  "momentsContinue": "Chơi tiếp",
+  "momentsStartTodayAgain": "Bắt đầu lại hôm nay"
 }

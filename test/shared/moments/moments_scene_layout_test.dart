@@ -219,4 +219,50 @@ void main() {
       expect(find.byType(MomentsRoundIconButton), findsNothing);
     });
   });
+
+  testWidgets('cornerActions sit at the picture bottom-end corner', (
+    tester,
+  ) async {
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(390, 844);
+    addTearDown(tester.view.reset);
+    for (final direction in TextDirection.values) {
+      await tester.pumpWidget(
+        Directionality(
+          textDirection: direction,
+          child: MaterialApp(
+            builder: (context, child) =>
+                Directionality(textDirection: direction, child: child!),
+            theme: gmBuildMomentsTheme(
+              highContrast: false,
+              area: GmMomentsArea.player,
+            ),
+            home: MomentsSceneLayout(
+              scene: momentsHomeScene,
+              cornerActions: [
+                MomentsRoundIconButton(
+                  icon: GmMIcon.pause,
+                  label: 'Take a break',
+                  onTap: () {},
+                ),
+              ],
+              children: [MomentsPrimaryButton(label: 'First', onTap: () {})],
+            ),
+          ),
+        ),
+      );
+      await tester.pump();
+      final button = tester.getRect(find.byType(MomentsRoundIconButton));
+      final picture = tester.getRect(_scene);
+      expect(button.bottom, lessThanOrEqualTo(picture.bottom));
+      expect(button.bottom, greaterThan(picture.bottom - 2 * gmMBoxInset - 1));
+      if (direction == TextDirection.ltr) {
+        expect(button.right, picture.right - gmMBoxInset);
+      } else {
+        expect(button.left, picture.left + gmMBoxInset);
+      }
+      expect(tester.takeException(), isNull);
+    }
+  });
 }
