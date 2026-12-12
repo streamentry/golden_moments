@@ -67,23 +67,12 @@ instead of silently treating any one of these as proof of the others.
 
 ## Design system
 
-`DESIGN.md` ([open format](https://github.com/google-labs-code/design.md)) is the
-design contract; its YAML tokens are normative and `lib/design_system.dart`
-implements them through `gm…` constants and `gmBuildTheme`.
+`DESIGN.md` ([open format](https://github.com/google-labs-code/design.md)) is the design contract; its YAML tokens are normative and `lib/design_system.dart` implements them (`gm…` + `gmBuildTheme` legacy, `gmM…` + `gmBuildMomentsTheme` Moments).
 
-- Use stock Material widgets with `Theme.of(context)` roles and `gm…` tokens. Do
-  not hardcode `Color(0x…)`, `Colors.*`, `fontSize:` or radius literals in
-  screens; change a token in `DESIGN.md` and `lib/design_system.dart` together.
-- Text is ≥16 at 100%, never ALL CAPS, and scales 100–200% (`gmTextScaleBuilder`).
-  Buttons are ≥56 high, every control ≥48×48, picture tiles ≥64 and as large as
-  the screen allows. Bright gold (`accent`/`gmGold600`) is never text or the only outline.
-- Color is never the only signal: pair it with a border, icon or word. Difficulty
-  is never colored like a status. One filled button per screen; keep "Done for
-  now" or Back visible. Follow the `DESIGN.md` voice rules: plain adult language,
-  no brain, score or clinical vocabulary, no emoji praise.
-- Validate with `npx @google/design.md lint DESIGN.md` (0 errors, 0 warnings) and
-  `flutter test test/design_system_test.dart` (token drift, WCAG contrast, text
-  floor, tap targets, 200% text).
+- Both systems: stock Material widgets with `Theme.of(context)` roles and tokens; no hardcoded `Color(0x…)`, `Colors.*`, `fontSize:` or radius literals in screens; change a token in `DESIGN.md` and Dart together. Never ALL CAPS. Color is never the only signal; difficulty is never colored like a status. One filled button per screen; keep "Done for now" or Back visible. Plain adult language, no brain, score or clinical vocabulary, no emoji praise.
+- **Legacy** (default build): text ≥16 scaling 100–200% (`gmTextScaleBuilder`); buttons ≥56, controls ≥48×48, tiles ≥64; bright gold (`gmGold600`) never text or the only outline.
+- **Moments** (`--dart-define=GM_REDESIGN=true`, replaces legacy when complete): player area (forest green, gold `#FFD86C` actions) and carer area (paper `#FBF7E7`, green actions), each with a high-contrast variant; system theme stays light. Atkinson Hyperlegible Next for all UI text, Charis SIL Bold for display/scene titles only. Text floor 17; Dynamic Type caps per role (`DESIGN.md`), body ≥200%, titles/buttons capped so play screens need not scroll, nothing truncates. Controls ≥56, player primary 64, tiles ≥120 (iPad ≥100). Gold only as fill, badge or focus, never text. Fades only (150/200 ms). Idle hints are optional support, never a time limit.
+- Validate: `npx --yes @google/design.md@0.4.0 lint DESIGN.md` (0/0) and `flutter test test/design_system_test.dart` (drift, WCAG contrast, floors, tap targets, text scale).
 
 ## Working loop
 

@@ -46,4 +46,74 @@ void main() {
       expect(gmBuildTheme().scaffoldBackgroundColor, gmSurf50);
     });
   });
+
+  group('Moments HC — player area', () {
+    test('primary text on HC sheet reaches AAA 7:1', () {
+      expect(_contrast(gmMPlayerTextPrimary, gmMPlayerSheetHc), greaterThan(7));
+    });
+
+    test('secondary text on HC sheet is at least 4.5:1', () {
+      expect(
+        _contrast(gmMPlayerTextSecondaryHc, gmMPlayerSheetHc),
+        greaterThanOrEqualTo(4.5),
+      );
+    });
+
+    test('HC action label on HC button fill is at least 4.5:1', () {
+      expect(
+        _contrast(gmMPlayerActionLabel, gmMPlayerActionPrimaryHc),
+        greaterThanOrEqualTo(4.5),
+      );
+    });
+
+    test('the standard player theme is unchanged by HC call', () {
+      final std = gmBuildMomentsTheme(
+        highContrast: false,
+        area: GmMomentsArea.player,
+      ).colorScheme;
+      expect(std.surface, gmMPlayerSheet);
+      expect(std.primary, gmMPlayerActionPrimary);
+    });
+  });
+
+  group('Moments HC — carer area', () {
+    test('HC carer text on HC background reaches AAA 7:1', () {
+      expect(_contrast(gmMCarerTextHc, gmMCarerBgHc), greaterThan(7));
+    });
+
+    test('HC carer text on white surface reaches AAA 7:1', () {
+      // gmMCarerBgHc = gmMCarerSurface = #FFFFFF in HC; both pairs tested.
+      expect(_contrast(gmMCarerTextHc, gmMCarerSurface), greaterThan(7));
+    });
+
+    test('HC carer secondary text on background is at least 4.5:1', () {
+      expect(
+        _contrast(gmMCarerTextSecondaryHc, gmMCarerBgHc),
+        greaterThanOrEqualTo(4.5),
+      );
+    });
+
+    test('HC carer border outline on HC background is at least 3:1', () {
+      expect(
+        _contrast(gmMCarerBorderHc, gmMCarerBgHc),
+        greaterThanOrEqualTo(3),
+      );
+    });
+
+    test('HC action label on HC green button is at least 4.5:1', () {
+      expect(
+        _contrast(gmMCarerActionLabel, gmMCarerActionHc),
+        greaterThanOrEqualTo(4.5),
+      );
+    });
+
+    test('the standard carer theme is unchanged by HC call', () {
+      final std = gmBuildMomentsTheme(
+        highContrast: false,
+        area: GmMomentsArea.carer,
+      );
+      expect(std.scaffoldBackgroundColor, gmMCarerBg);
+      expect(std.colorScheme.primary, gmMCarerAction);
+    });
+  });
 }
