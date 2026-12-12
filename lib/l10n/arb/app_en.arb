@@ -2320,5 +2320,72 @@
   "momentsGoHome": "Go to home",
   "@momentsGoHome": {
     "description": "Moments redesign. Button on the break screen: goes back to the Home screen."
+  },
+  "momentsChooseTheme": "Choose a theme",
+  "@momentsChooseTheme": {
+    "description": "Moments redesign. Title of the theme picker."
+  },
+  "momentsMoreThemes": "More themes",
+  "@momentsMoreThemes": {
+    "description": "Moments redesign. Button on the theme picker: shows the next four themes."
+  },
+  "momentsThemeGarden": "In the garden",
+  "@momentsThemeGarden": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeKitchen": "Kitchen",
+  "@momentsThemeKitchen": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeSeaside": "At the seaside",
+  "@momentsThemeSeaside": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeMusic": "Music",
+  "@momentsThemeMusic": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeAnimals": "Animals",
+  "@momentsThemeAnimals": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeTravel": "Cars and travel",
+  "@momentsThemeTravel": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeHomeLife": "Home life",
+  "@momentsThemeHomeLife": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeWork": "Work and trades",
+  "@momentsThemeWork": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsLookCount": "{theme} · {current} of {total}",
+  "@momentsLookCount": {
+    "description": "Moments redesign. Line above the picture on Look together: theme name and the place in it.",
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      },
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsThemeEnd": "That’s all for this theme.",
+  "@momentsThemeEnd": {
+    "description": "Moments redesign. Title of the end state of Look together."
+  },
+  "momentsLookAgain": "Look again",
+  "@momentsLookAgain": {
+    "description": "Moments redesign. Button at the end of a theme: starts it again from the first picture."
+  },
+  "momentsChooseAnotherTheme": "Choose another theme",
+  "@momentsChooseAnotherTheme": {
+    "description": "Moments redesign. Button at the end of a theme: back to the theme picker."
   }
 }
