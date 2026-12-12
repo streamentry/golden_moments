@@ -10,12 +10,12 @@ Positioning: **a simple shared activity, not a memory test**. Product constraint
 
 ## Chosen metadata
 
-- Name: `Dementia Games: Golden Moments` (30 characters).
+- Name: `Dementia Games & Reminiscence` (29 characters; maintainer decision 2026-12-12 dropped the brand to save space).
 - Subtitle: `Alzheimer's Photo Activities` (28 characters).
 - First screenshot: `Simple Dementia Activities` / `Gentle photo games to enjoy together.`
 - Canonical source and all copy: `metadata/app-store.en-US.json`.
 
-The purpose leads the unfamiliar brand for human readability, not because Apple guarantees extra ranking weight for leading words. The subtitle adds context rather than repeating games. Home-screen label remains Golden Moments; changing store copy does not justify changing bundle identifiers.
+The name carries only search terms: `dementia games` (P0, weakest US rank) and `reminiscence` (P1; `reminiscence dementia` already ranks #2). Words already in the subtitle are not repeated, and `reminiscence` moved from the keyword field to the name, freeing that slot for `alzheimers`. The subtitle adds context rather than repeating games. The Golden Moments brand stays in the description and on the device. Home-screen label remains Golden Moments; changing store copy does not justify changing bundle identifiers.
 
 ## Keyword priorities
 

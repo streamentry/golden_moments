@@ -2,7 +2,7 @@
 
 Gentle picture matching and shared photo activities. Flutter, local-first on iOS/Android, no account or custom photo backend.
 
-**US App Store candidate:** `Dementia Games: Golden Moments`  
+**US App Store candidate:** `Dementia Games & Reminiscence`  
 **Subtitle:** `Alzheimer's Photo Activities`  
 **On-device name:** `Golden Moments`  
 **Candidate version:** `1.4.1+8` (next candidate; 1.4.0 build 7 is on the App Store; public release remains manual).

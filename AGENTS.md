@@ -13,7 +13,7 @@ Build **a simple shared activity, not a memory test**. The US searcher is a
 caregiver or family member; the participant is an adult whose comfort, choice,
 and dignity matter more than completion, engagement, or a score.
 
-- Store candidate: **Dementia Games: Golden Moments**.
+- Store candidate: **Dementia Games & Reminiscence**.
 - Subtitle: **Alzheimer's Photo Activities**. Device label: **Golden Moments**.
 - First screenshot: **Simple Dementia Activities**.
 - Target: 10,000 cumulative first-time installs worldwide in 12 months (was
