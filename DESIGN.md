@@ -87,6 +87,9 @@ colors:
   moments-carer-focus: "#9B4900"
   moments-carer-selected-bg: "#EFFCE2"
   moments-carer-error: "#8F2D24"
+  moments-carer-choice: "#F6E7B0"
+  moments-carer-choice-pressed: "#EEDB97"
+  moments-carer-choice-edge: "#E6D18A"
   # Carer area – high-contrast overrides (only values that differ)
   moments-carer-bg-hc: "#FFFFFF"
   moments-carer-text-hc: "#001A08"
@@ -97,6 +100,7 @@ colors:
   moments-carer-focus-hc: "#0F2B18"
   moments-carer-selected-bg-hc: "#E0F6CB"
   moments-carer-error-hc: "#7A231B"
+  moments-carer-choice-edge-hc: "#4D4F3F"
   # Feedback colours (shared across both areas)
   moments-fb-error-text: "#8F2D24"
   moments-fb-error-bg: "#FBEAE6"
@@ -266,6 +270,10 @@ spacing:
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px
   moments-theme-more-max-width: 400px
+  # ── Moments first-run choice card ──────────────────────────────────────
+  moments-choice-min-height: 128px
+  moments-choice-figure: 148px
+  moments-interest-photo: 104px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
@@ -513,6 +521,17 @@ components:
     backgroundColor: "{colors.moments-carer-selected-bg}"
   moments-carer-error:
     backgroundColor: "{colors.moments-carer-error}"
+  # First-run "Who will play?" card: cream-gold, a gold-brown line and ledge
+  moments-carer-choice:
+    backgroundColor: "{colors.moments-carer-choice}"
+    textColor: "{colors.moments-carer-text}"
+    rounded: "{rounded.moments-tile}"
+    height: 128px
+  moments-carer-choice-pressed:
+    backgroundColor: "{colors.moments-carer-choice-pressed}"
+    textColor: "{colors.moments-carer-text}"
+  moments-carer-choice-edge:
+    backgroundColor: "{colors.moments-carer-choice-edge}"
   # Carer area – high-contrast overrides
   moments-carer-bg-hc:
     backgroundColor: "{colors.moments-carer-bg-hc}"
@@ -533,6 +552,8 @@ components:
     backgroundColor: "{colors.moments-carer-focus-hc}"
   moments-carer-error-hc:
     backgroundColor: "{colors.moments-carer-error-hc}"
+  moments-carer-choice-edge-hc:
+    backgroundColor: "{colors.moments-carer-choice-edge-hc}"
   # Feedback colours (shared across both areas)
   moments-fb-error:
     backgroundColor: "{colors.moments-fb-error-bg}"

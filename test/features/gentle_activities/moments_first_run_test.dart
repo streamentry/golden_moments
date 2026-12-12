@@ -160,6 +160,31 @@ void main() {
       });
     }
 
+    testWidgets('on a phone a card is 128 tall with the 148 person on the '
+        'start side, their feet past the bottom edge', (tester) async {
+      await _pump(tester);
+      final card = tester.getRect(find.byType(MomentsChoiceCard).first);
+      // The card itself, without the 4 pt ledge under it.
+      expect(card.height - gmMLedge, closeTo(gmMChoiceMinHeight, 0.5));
+      final person = tester.getRect(
+        find
+            .descendant(
+              of: find.byType(MomentsChoiceCard).first,
+              matching: find.byType(Image),
+            )
+            .first,
+      );
+      expect(person.size, const Size.square(gmMChoiceFigure));
+      // Inside the card's 1.5 line, against its start edge.
+      expect(person.left, closeTo(card.left + gmMStrokeChoice, 0.5));
+      expect(person.bottom, greaterThan(card.bottom));
+      // The words start after the person.
+      expect(
+        tester.getRect(find.text('Mum or Dad')).left,
+        greaterThan(person.right),
+      );
+    });
+
     testWidgets('each card is one button named by its label and line', (
       tester,
     ) async {
@@ -426,8 +451,16 @@ void main() {
         expect(all.center.dx, closeTo(size.width / 2, 40));
         final card = tester.getRect(find.byType(MomentsChoiceCard).first);
         expect(card.width, lessThan(gmMFormMaxWidth / 2));
-        // About 290 × 190 as in the hi-fi: words on top, a tile-high picture.
-        expect(card.height, lessThan(240));
+        // About 290 × 235 as in the hi-fi: words on top, the 148 person
+        // standing on the bottom edge.
+        expect(card.height, lessThan(270));
+        final person = tester.getRect(find.byType(Image).first);
+        expect(person.height, closeTo(gmMChoiceFigure, 0.5));
+        // On the bottom edge: inside the 1.5 line, above the 4 pt ledge.
+        expect(
+          person.bottom,
+          closeTo(card.bottom - gmMLedge - gmMStrokeChoice, 0.5),
+        );
         expect(card.height, greaterThan(gmMTileMin));
         final column = tester
             .getRect(find.byType(MomentsChoiceCard).first)
