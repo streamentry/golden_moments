@@ -27,6 +27,7 @@ class MomentsPictureMomentView extends StatefulWidget {
     required this.onTakeBreak,
     super.key,
     this.title,
+    this.showIdeas = true,
   });
 
   final ImageProvider scene;
@@ -42,6 +43,9 @@ class MomentsPictureMomentView extends StatefulWidget {
   final String primaryLabel;
   final VoidCallback onPrimary;
   final VoidCallback onTakeBreak;
+
+  /// False when a carer turned conversation ideas off.
+  final bool showIdeas;
 
   @override
   State<MomentsPictureMomentView> createState() =>
@@ -87,15 +91,17 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
             ),
           ),
         ],
-        const SizedBox(height: gmMSheetInset),
-        MomentsPromptBox(
-          title: l10n.momentsConversationIdea,
-          body: _ideaOpen ? widget.idea : null,
-          action: MomentsOutlineButton(
-            label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
-            onTap: () => setState(() => _ideaOpen = !_ideaOpen),
+        if (widget.showIdeas) ...[
+          const SizedBox(height: gmMSheetInset),
+          MomentsPromptBox(
+            title: l10n.momentsConversationIdea,
+            body: _ideaOpen ? widget.idea : null,
+            action: MomentsOutlineButton(
+              label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              onTap: () => setState(() => _ideaOpen = !_ideaOpen),
+            ),
           ),
-        ),
+        ],
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(
           label: widget.primaryLabel,

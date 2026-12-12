@@ -31,6 +31,7 @@ class MomentsPairsView extends StatelessWidget {
     this.finishKey,
     this.roundLabel,
     this.onCarryOn,
+    this.showIdeas = true,
   });
 
   final GentleBoard board;
@@ -58,6 +59,9 @@ class MomentsPairsView extends StatelessWidget {
 
   /// Today session: when set, a finished board offers only "Carry on".
   final VoidCallback? onCarryOn;
+
+  /// False when a carer turned conversation ideas off.
+  final bool showIdeas;
 
   @override
   Widget build(BuildContext context) {
@@ -129,17 +133,19 @@ class MomentsPairsView extends StatelessWidget {
                               ),
                               const SizedBox(height: gmMSheetInset),
                               board,
-                              const SizedBox(height: gmMSheetInset),
-                              MomentsPromptBox(
-                                title: l10n.momentsConversationIdea,
-                                body: ideaOpen ? idea : null,
-                                action: MomentsOutlineButton(
-                                  label: ideaOpen
-                                      ? l10n.momentsHide
-                                      : l10n.momentsShow,
-                                  onTap: onToggleIdea,
+                              if (showIdeas) ...[
+                                const SizedBox(height: gmMSheetInset),
+                                MomentsPromptBox(
+                                  title: l10n.momentsConversationIdea,
+                                  body: ideaOpen ? idea : null,
+                                  action: MomentsOutlineButton(
+                                    label: ideaOpen
+                                        ? l10n.momentsHide
+                                        : l10n.momentsShow,
+                                    onTap: onToggleIdea,
+                                  ),
                                 ),
-                              ),
+                              ],
                               if (this.board.complete) ...[
                                 const SizedBox(height: gmMSheetInset),
                                 Column(
@@ -260,12 +266,14 @@ class MomentsPairsView extends StatelessWidget {
                 inner - gmMBoxInset * 2,
               )
         : 0.0;
-    final ideaBox =
-        gmMBoxInset + ideaHeader + ideaBody + (ideaOpen ? gmMSection : 0) + 16;
+    final ideaBox = showIdeas
+        ? gmMBoxInset + ideaHeader + ideaBody + (ideaOpen ? gmMSection : 0) + 16
+        : 0.0;
     return topRow +
         gmMSheetInset * 2 +
         heading.reduce(max) +
-        gmMSheetInset * 2 +
+        // The gap above the idea box goes with it.
+        gmMSheetInset * (showIdeas ? 2 : 1) +
         ideaBox +
         MediaQuery.paddingOf(context).bottom;
   }

@@ -19,6 +19,7 @@ class MomentsLookView extends StatefulWidget {
     required this.onChooseAnother,
     required this.onGoHome,
     super.key,
+    this.showIdeas = true,
   }) : assert(pictures.length > 0, 'Look together needs a picture to show.');
 
   final String themeName;
@@ -26,6 +27,9 @@ class MomentsLookView extends StatefulWidget {
   final VoidCallback onBack;
   final VoidCallback onChooseAnother;
   final VoidCallback onGoHome;
+
+  /// False when a carer turned conversation ideas off.
+  final bool showIdeas;
 
   @override
   State<MomentsLookView> createState() => _MomentsLookViewState();
@@ -138,15 +142,17 @@ class _MomentsLookViewState extends State<MomentsLookView> {
           cap: gmMCapSmall,
         ),
         const SizedBox(height: gmMStack),
-        MomentsPromptBox(
-          title: l10n.momentsConversationIdea,
-          body: _ideaOpen ? idea : null,
-          action: MomentsOutlineButton(
-            label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
-            onTap: () => setState(() => _ideaOpen = !_ideaOpen),
+        if (widget.showIdeas) ...[
+          MomentsPromptBox(
+            title: l10n.momentsConversationIdea,
+            body: _ideaOpen ? idea : null,
+            action: MomentsOutlineButton(
+              label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              onTap: () => setState(() => _ideaOpen = !_ideaOpen),
+            ),
           ),
-        ),
-        const SizedBox(height: gmMSheetInset),
+          const SizedBox(height: gmMSheetInset),
+        ],
         if (stacked) ...[
           next,
           const SizedBox(height: gmMBoxInset),

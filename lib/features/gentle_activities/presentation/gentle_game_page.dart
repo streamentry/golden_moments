@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/rendering.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
@@ -25,6 +26,7 @@ class GentleGamePage extends StatefulWidget {
   const new({
     required this.pictures,
     this.preferencesStore = const GentlePreferencesStore(),
+    this.ideasStore = const ConversationIdeasStore(),
     this.sessionStore = const GentleSessionStore(),
     this.sessionKey = 'starter',
     this.roundLabel,
@@ -34,6 +36,9 @@ class GentleGamePage extends StatefulWidget {
   });
   final List<ActivityPicture> pictures;
   final GentlePreferencesStore preferencesStore;
+
+  /// Moments only: whether the conversation idea box is shown.
+  final ConversationIdeasStore ideasStore;
   final GentleSessionStore sessionStore;
 
   /// Separates saved boards by picture source (starter vs family photos).
@@ -72,6 +77,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
   /// Moments redesign: whether the conversation idea is open (null: the
   /// default, open while the board is small) and which idea is shown.
   bool? _ideaOpen;
+
+  /// Read once when the screen opens (carer area › Conversation ideas).
+  bool _showIdeas = true;
   int _idea = 0;
 
   /// Play again, brought into view when the last pair is found.
@@ -96,6 +104,12 @@ class _GentleGamePageState extends State<GentleGamePage> {
     super.initState();
     _start();
     unawaited(_loadSaved());
+    if (gmRedesign) unawaited(_loadIdeasSetting());
+  }
+
+  Future<void> _loadIdeasSetting() async {
+    final show = await widget.ideasStore.load();
+    if (mounted && show != _showIdeas) setState(() => _showIdeas = show);
   }
 
   @override
@@ -513,6 +527,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         onDone: () => Navigator.of(context).maybePop(),
         roundLabel: widget.roundLabel,
         onCarryOn: widget.onRoundFinished == null ? null : _finishRound,
+        showIdeas: _showIdeas,
       ),
     );
   }

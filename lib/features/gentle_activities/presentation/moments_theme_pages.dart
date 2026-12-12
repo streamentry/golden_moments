@@ -1,4 +1,7 @@
+import 'dart:async';
+
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
@@ -54,16 +57,42 @@ class MomentsThemePickerPage extends StatelessWidget {
 }
 
 /// Look together for one theme (`GM_REDESIGN`), bundled drawings only.
-class MomentsLookPage extends StatelessWidget {
-  const new({required this.theme, super.key});
+class MomentsLookPage extends StatefulWidget {
+  const new({
+    required this.theme,
+    super.key,
+    this.ideasStore = const ConversationIdeasStore(),
+  });
 
   final MomentsTheme theme;
+  final ConversationIdeasStore ideasStore;
+
+  @override
+  State<MomentsLookPage> createState() => _MomentsLookPageState();
+}
+
+class _MomentsLookPageState extends State<MomentsLookPage> {
+  /// Read once when the screen opens (carer area › Conversation ideas).
+  bool _showIdeas = true;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(_loadIdeas());
+  }
+
+  Future<void> _loadIdeas() async {
+    final show = await widget.ideasStore.load();
+    if (mounted && show != _showIdeas) setState(() => _showIdeas = show);
+  }
 
   @override
   Widget build(BuildContext context) {
+    final theme = widget.theme;
     return _inPlayerTheme(
       context,
       MomentsLookView(
+        showIdeas: _showIdeas,
         themeName: theme.name(context.l10n),
         pictures: theme.pictures,
         onBack: () => Navigator.of(context).pop(),
