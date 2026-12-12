@@ -119,4 +119,14 @@ void main() {
     expect(theme.thumbColor!.resolve({}), gmMCarerSurface);
     expect(theme.thumbColor!.resolve({WidgetState.selected}), gmMCarerSurface);
   });
+
+  testWidgets('in the iPad pane the page keeps the 60 bar, Back hidden, so '
+      'its title lines up with the list', (tester) async {
+    await pumpCarer(tester, MomentsCarerPaneScope(child: page()));
+    expect(find.byType(MomentsCarerTextButton), findsNothing);
+    expect(
+      tester.getRect(find.text('Reminders')).top,
+      gmMCarerNavHeight + gmMStackTight,
+    );
+  });
 }

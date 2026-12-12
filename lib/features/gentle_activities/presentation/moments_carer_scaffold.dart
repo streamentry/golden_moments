@@ -231,7 +231,11 @@ class MomentsCarerScaffold extends StatelessWidget {
                       alignment: AlignmentDirectional.centerStart,
                       child: topRow,
                     ),
-                  ),
+                  )
+                // In the iPad's right pane the hi-fi keeps the bar, its Back
+                // hidden, so the page title lines up with "Carer area".
+                else if (inPane && !form)
+                  const SizedBox(height: gmMCarerNavHeight),
                 const SizedBox(height: gmMStackTight),
                 ...content,
               ],
