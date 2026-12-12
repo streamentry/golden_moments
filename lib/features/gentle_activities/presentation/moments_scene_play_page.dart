@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
@@ -45,6 +46,7 @@ class MomentsScenePlayPage extends StatefulWidget {
     required this.scene,
     required this.activity,
     this.ideasStore = const ConversationIdeasStore(),
+    this.preferencesStore = const GentlePreferencesStore(),
     @visibleForTesting this.pairsBuilder,
     super.key,
   });
@@ -52,6 +54,10 @@ class MomentsScenePlayPage extends StatefulWidget {
   final MomentsScene scene;
   final MomentsThemeActivity activity;
   final ConversationIdeasStore ideasStore;
+
+  /// The carer's number of pairs, so a sentence names only the things that
+  /// were on the board.
+  final GentlePreferencesStore preferencesStore;
   final MomentsScenePairsBuilder? pairsBuilder;
 
   @override
@@ -66,13 +72,31 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   /// Read once when the scene opens (carer area › Conversation ideas).
   bool _showIdeas = ConversationIdeasStore.lastKnown;
 
+  /// How many things of a round are on its board; Look together shows
+  /// all three.
+  int _onBoard = 3;
+
   bool get _pairs => widget.activity == MomentsThemeActivity.picturePairs;
 
   @override
   void initState() {
     super.initState();
     unawaited(_loadIdeas());
+    if (_pairs) unawaited(_loadPairs());
   }
+
+  /// The board takes the round's things in order: as many as the carer's
+  /// number of pairs, never more than the three a round has.
+  Future<void> _loadPairs() async {
+    final chosen = (await widget.preferencesStore.load()).pairs;
+    final fits = GentlePreferences.pairChoices.where((p) => p <= 3);
+    final pairs = fits.contains(chosen) ? chosen : fits.last;
+    if (mounted && pairs != _onBoard) setState(() => _onBoard = pairs);
+  }
+
+  /// The things of [round] that were (or are) on the board.
+  List<ActivityPicture> _things(int round) =>
+      widget.scene.pictures(round).take(_onBoard).toList();
 
   Future<void> _loadIdeas() async {
     final show = await widget.ideasStore.load();
@@ -179,10 +203,11 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   }
 
   /// After a pairs round: "Rose, wheelbarrow and butterfly are together
-  /// again."; in Look together, just the three names to find.
+  /// again." (only the things that were on the board); in Look together,
+  /// just the three names to find.
   String _cornerTitle(int round) {
     final l10n = context.l10n;
-    final things = momentsThingsList(l10n, widget.scene.pictures(round));
+    final things = momentsThingsList(l10n, _things(round));
     return _pairs ? l10n.momentsThingsTogether(things) : things;
   }
 
@@ -218,15 +243,10 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       case MomentsSceneStep.end:
         return MomentsSessionEndView(
           scene: scene.full,
+          title: l10n.momentsSceneEndTitle,
           cards: [
-            (
-              label: momentsThingsList(l10n, scene.pictures(1)),
-              image: scene.corner1,
-            ),
-            (
-              label: momentsThingsList(l10n, scene.pictures(2)),
-              image: scene.corner2,
-            ),
+            (label: momentsThingsList(l10n, _things(1)), image: scene.corner1),
+            (label: momentsThingsList(l10n, _things(2)), image: scene.corner2),
           ],
           primaryLabel: l10n.momentsChooseAnotherScene,
           // The scene list is the screen underneath.

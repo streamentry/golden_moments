@@ -66,6 +66,13 @@ void main() {
       momentsThingsList(AppLocalizationsEn(), cottage.pictures(2)),
       'Birdhouse, garden bench and foxgloves',
     );
+    expect(
+      momentsThingsList(
+        AppLocalizationsEn(),
+        cottage.pictures(1).take(2).toList(),
+      ),
+      'Rose and wheelbarrow',
+    );
     // German nouns keep their capital.
     final de = momentsThingsList(AppLocalizationsDe(), cottage.pictures(1));
     expect(de.split(', ')[1][0], de.split(', ')[1][0].toUpperCase());

@@ -1,5 +1,8 @@
+import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
@@ -104,6 +107,8 @@ void main() {
     await _settle(tester);
 
     // The end: the two corners with their things, and back to the list.
+    // The sentence suits every scene, not only a garden afternoon.
+    expect(find.text('A lovely time together.'), findsOneWidget);
     expect(find.text('Rose, wheelbarrow and butterfly'), findsOneWidget);
     await _tapText(tester, 'Choose another scene');
     await tester.pumpAndSettle();
@@ -180,7 +185,7 @@ void main() {
       finish();
       await _settle(tester);
       expect(
-        find.text('Rose, wheelbarrow and butterfly are together again.'),
+        find.text('Rose and wheelbarrow are together again.'),
         findsOneWidget,
       );
       await _tapText(tester, 'Next round');
@@ -191,7 +196,7 @@ void main() {
       finish();
       await _settle(tester);
       expect(
-        find.text('Birdhouse, garden bench and foxgloves are together again.'),
+        find.text('Birdhouse and garden bench are together again.'),
         findsOneWidget,
       );
       await _tapText(tester, 'Next round');
@@ -200,6 +205,43 @@ void main() {
       await _tapText(tester, 'That’s all for today');
       await _settle(tester);
       expect(find.text('Choose another scene'), findsOneWidget);
+      // The end names the same things as the corners did.
+      expect(find.text('Rose and wheelbarrow'), findsOneWidget);
+      expect(find.text('Birdhouse and garden bench'), findsOneWidget);
+    });
+
+    testWidgets('with three pairs chosen, all three things are named', (
+      tester,
+    ) async {
+      SharedPreferences.setMockInitialValues({
+        GentlePreferences.storageKey: jsonEncode(
+          const GentlePreferences(pairs: 3).toJson(),
+        ),
+      });
+      await _pump(tester, (_) => page());
+      finish();
+      await _settle(tester);
+      expect(
+        find.text('Rose, wheelbarrow and butterfly are together again.'),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('six pairs chosen still names the three a round has', (
+      tester,
+    ) async {
+      SharedPreferences.setMockInitialValues({
+        GentlePreferences.storageKey: jsonEncode(
+          const GentlePreferences(pairs: 6).toJson(),
+        ),
+      });
+      await _pump(tester, (_) => page());
+      finish();
+      await _settle(tester);
+      expect(
+        find.text('Rose, wheelbarrow and butterfly are together again.'),
+        findsOneWidget,
+      );
     });
 
     testWidgets('nothing moves on by itself', (tester) async {
@@ -221,7 +263,7 @@ void main() {
       await tester.tap(find.text('Carry on'));
       await _settle(tester);
       expect(
-        find.text('Rose, wheelbarrow and butterfly are together again.'),
+        find.text('Rose and wheelbarrow are together again.'),
         findsOneWidget,
       );
     });

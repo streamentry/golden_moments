@@ -71,9 +71,9 @@ List<MomentsScene> momentsScenesOf(MomentsTheme theme) => [
     if (scene.themeId == theme.id) scene,
 ];
 
-/// Three names in a sentence ("Rose, wheelbarrow and butterfly"). Names
-/// after the first start in lower case, except in languages that write
-/// nouns with a capital.
+/// Two or three names in a sentence ("Rose, wheelbarrow and butterfly").
+/// Names after the first start in lower case, except in languages that
+/// write nouns with a capital.
 String momentsThingsList(AppLocalizations l10n, List<ActivityPicture> things) {
   final names = [for (final t in things) t.localizedLabel(l10n)];
   final capitalNouns = const {
@@ -83,5 +83,9 @@ String momentsThingsList(AppLocalizations l10n, List<ActivityPicture> things) {
   String later(String name) => capitalNouns || name.isEmpty
       ? name
       : name[0].toLowerCase() + name.substring(1);
-  return l10n.momentsListOfThree(names[0], later(names[1]), later(names[2]));
+  return switch (names.length) {
+    1 => names[0],
+    2 => l10n.momentsListOfTwo(names[0], later(names[1])),
+    _ => l10n.momentsListOfThree(names[0], later(names[1]), later(names[2])),
+  };
 }

@@ -693,5 +693,7 @@
   "momentsSceneComingSoon": "{scene}, sắp có",
   "momentsListOfThree": "{first}, {second} và {third}",
   "momentsThingsTogether": "{things} lại ở bên nhau.",
-  "momentsChooseAnotherScene": "Chọn cảnh khác"
+  "momentsChooseAnotherScene": "Chọn cảnh khác",
+  "momentsListOfTwo": "{first} và {second}",
+  "momentsSceneEndTitle": "Một lúc thật vui bên nhau."
 }

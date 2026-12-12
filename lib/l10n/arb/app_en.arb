@@ -3160,7 +3160,7 @@
   },
   "momentsThingsTogether": "{things} are together again.",
   "@momentsThingsTogether": {
-    "description": "After a pairs round of a scene; {things} is momentsListOfThree.",
+    "description": "After a pairs round of a scene; {things} is momentsListOfTwo or momentsListOfThree.",
     "placeholders": {
       "things": {
         "type": "String"
@@ -3170,5 +3170,21 @@
   "momentsChooseAnotherScene": "Choose another scene",
   "@momentsChooseAnotherScene": {
     "description": "Button at the end of a scene: back to the scene list."
+  },
+  "momentsListOfTwo": "{first} and {second}",
+  "@momentsListOfTwo": {
+    "description": "Two picture names in a sentence, e.g. \"Rose and wheelbarrow\".",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsSceneEndTitle": "A lovely time together.",
+  "@momentsSceneEndTitle": {
+    "description": "Title at the end of a scene, whatever the scene or time of day. No score or praise."
   }
 }

@@ -125,6 +125,7 @@ class MomentsSessionEndView extends StatelessWidget {
     required this.onOneMoreRound,
     super.key,
     this.scene,
+    this.title,
     this.cards,
     this.primaryLabel,
     this.secondaryLabel,
@@ -136,6 +137,9 @@ class MomentsSessionEndView extends StatelessWidget {
   /// The outline button ("One more round" unless [secondaryLabel] says else).
   final VoidCallback onOneMoreRound;
   final ImageProvider? scene;
+
+  /// The sentence at the top; Today's garden afternoon when null.
+  final String? title;
   final List<({String label, ImageProvider image})>? cards;
   final String? primaryLabel;
   final String? secondaryLabel;
@@ -181,7 +185,7 @@ class MomentsSessionEndView extends StatelessWidget {
         Semantics(
           header: true,
           child: MomentsCappedText(
-            l10n.momentsLovelyAfternoon,
+            title ?? l10n.momentsLovelyAfternoon,
             style: theme.textTheme.displaySmall?.copyWith(
               color: scheme.onSurface,
             ),
