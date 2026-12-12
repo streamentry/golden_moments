@@ -376,7 +376,7 @@ class _MomentsRemindersPageState extends State<MomentsRemindersPage> {
                 rows: [
                   MomentsCarerRow(
                     title: l10n.commonGentleReminder,
-                    trailing: Switch.adaptive(
+                    trailing: MomentsCarerSwitch(
                       value: s.enabled,
                       onChanged: _controller.busy
                           ? null

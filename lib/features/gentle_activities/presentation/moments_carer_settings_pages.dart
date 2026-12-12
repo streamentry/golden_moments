@@ -172,7 +172,7 @@ class _MomentsConversationIdeasPageState
             rows: [
               MomentsCarerRow(
                 title: l10n.momentsShowIdeas,
-                trailing: Switch.adaptive(
+                trailing: MomentsCarerSwitch(
                   value: enabled,
                   onChanged: (value) => unawaited(_set(enabled: value)),
                 ),

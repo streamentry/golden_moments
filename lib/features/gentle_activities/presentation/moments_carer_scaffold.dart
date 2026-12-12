@@ -364,3 +364,25 @@ class MomentsCarerGroup extends StatelessWidget {
     );
   }
 }
+
+/// The carer switch, as in the hi-fi: the platform's own switch on iOS with a
+/// green track when on and the resting border colour when off (the iOS light
+/// grey is under 3:1 on white), and a white knob.
+class MomentsCarerSwitch extends StatelessWidget {
+  const new({required this.value, required this.onChanged, super.key});
+
+  final bool value;
+  final ValueChanged<bool>? onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Switch.adaptive(
+      value: value,
+      onChanged: onChanged,
+      activeTrackColor: scheme.primary,
+      inactiveTrackColor: scheme.outline,
+      thumbColor: WidgetStatePropertyAll(scheme.surface),
+    );
+  }
+}
