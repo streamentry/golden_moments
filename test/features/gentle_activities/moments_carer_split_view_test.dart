@@ -3,8 +3,8 @@ import 'dart:ui' show Tristate;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
