@@ -69,67 +69,77 @@ class MomentsHomeView extends StatelessWidget {
         : l10n.momentsGreetingEvening;
 
     final round = todayRound;
-    final sheet = MomentsSheet(
-      children: [
-        Semantics(
-          header: true,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              MomentsCappedText(
-                greeting,
-                style: theme.textTheme.labelSmall?.copyWith(
-                  color: scheme.onSurfaceVariant,
-                ),
-                cap: gmMCapSmall,
-              ),
-              const SizedBox(height: gmMStackTight),
-              MomentsCappedText(
-                round == null ? l10n.homeHeading : l10n.momentsThemeGarden,
-                style: theme.textTheme.displaySmall?.copyWith(
-                  color: scheme.onSurface,
-                ),
-                cap: gmMCapDisplay,
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: gmMSheetInset),
-        if (round == null)
-          MomentsPrimaryButton(label: l10n.momentsStart, onTap: onStart)
-        else ...[
-          _RoundDots(round: round),
-          const SizedBox(height: gmMSheetInset),
-          MomentsPrimaryButton(label: l10n.momentsContinue, onTap: onContinue),
-          const SizedBox(height: gmMBoxInset),
-          MomentsOutlineButton(
-            label: l10n.momentsStartTodayAgain,
-            onTap: onStartAgain,
-          ),
-        ],
-        const SizedBox(height: gmMSheetInset),
-        Row(
+    final sheetChildren = <Widget>[
+      Semantics(
+        header: true,
+        child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(
-              child: MomentsActivityTile(
-                label: l10n.momentsPicturePairs,
-                illustration: const _PairsMark(),
-                onTap: onPicturePairs,
+            MomentsCappedText(
+              greeting,
+              style: theme.textTheme.labelSmall?.copyWith(
+                color: scheme.onSurfaceVariant,
               ),
+              cap: gmMCapSmall,
             ),
-            const SizedBox(width: gmMTileGap),
-            Expanded(
-              child: MomentsActivityTile(
-                label: l10n.commonLookTogether,
-                illustration: const _LookTogetherMark(),
-                onTap: onLookTogether,
+            const SizedBox(height: gmMStackTight),
+            MomentsCappedText(
+              round == null ? l10n.homeHeading : l10n.momentsThemeGarden,
+              style: theme.textTheme.displaySmall?.copyWith(
+                color: scheme.onSurface,
               ),
+              cap: gmMCapDisplay,
             ),
           ],
         ),
+      ),
+      const SizedBox(height: gmMSheetInset),
+      if (round == null)
+        MomentsPrimaryButton(label: l10n.momentsStart, onTap: onStart)
+      else ...[
+        _RoundDots(round: round),
+        const SizedBox(height: gmMSheetInset),
+        MomentsPrimaryButton(label: l10n.momentsContinue, onTap: onContinue),
+        const SizedBox(height: gmMBoxInset),
+        MomentsOutlineButton(
+          label: l10n.momentsStartTodayAgain,
+          onTap: onStartAgain,
+        ),
       ],
+      const SizedBox(height: gmMSheetInset),
+      Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Expanded(
+            child: MomentsActivityTile(
+              label: l10n.momentsPicturePairs,
+              illustration: const _PairsMark(),
+              onTap: onPicturePairs,
+            ),
+          ),
+          const SizedBox(width: gmMTileGap),
+          Expanded(
+            child: MomentsActivityTile(
+              label: l10n.commonLookTogether,
+              illustration: const _LookTogetherMark(),
+              onTap: onLookTogether,
+            ),
+          ),
+        ],
+      ),
+    ];
+
+    final form = MomentsFormFactor.from(context);
+    final carers = MomentsChip(
+      label: l10n.momentsForCarers,
+      icon: GmMIcon.carer,
+      onTap: onForCarers,
     );
+    if (form.isLandscape) {
+      return _landscape(context, sheetChildren, carers);
+    }
+    final sheet = MomentsSheet(children: sheetChildren);
+    final sheetWidth = form.isTablet ? gmMTabletSheetWidth : gmMSheetMaxWidth;
 
     return Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
@@ -172,11 +182,7 @@ class MomentsHomeView extends StatelessWidget {
                         padding: const EdgeInsets.all(gmMBoxInset),
                         child: Align(
                           alignment: AlignmentDirectional.centerEnd,
-                          child: MomentsChip(
-                            label: l10n.momentsForCarers,
-                            icon: GmMIcon.carer,
-                            onTap: onForCarers,
-                          ),
+                          child: carers,
                         ),
                       ),
                       // The scene shows through until the sheet; on a tall
@@ -191,14 +197,76 @@ class MomentsHomeView extends StatelessWidget {
                         ),
                         child: Center(
                           child: ConstrainedBox(
-                            constraints: const BoxConstraints(
-                              maxWidth: gmMSheetMaxWidth,
-                            ),
+                            constraints: BoxConstraints(maxWidth: sheetWidth),
                             child: sheet,
                           ),
                         ),
                       ),
                     ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// iPad on its side: the scene on one half, the sheet's content on the
+  /// other half in a centred column, For carers at the top end.
+  Widget _landscape(BuildContext context, List<Widget> content, Widget carers) {
+    final scheme = Theme.of(context).colorScheme;
+    return Scaffold(
+      backgroundColor: scheme.surface,
+      body: Row(
+        children: [
+          const Expanded(
+            child: ExcludeSemantics(
+              child: Image(
+                image: momentsHomeScene,
+                fit: BoxFit.cover,
+                alignment: Alignment.topCenter,
+                width: double.infinity,
+                height: double.infinity,
+              ),
+            ),
+          ),
+          Expanded(
+            child: SafeArea(
+              left: false,
+              child: LayoutBuilder(
+                builder: (context, viewport) => SingleChildScrollView(
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(minHeight: viewport.maxHeight),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Padding(
+                          padding: const EdgeInsets.all(gmMBoxInset),
+                          child: Align(
+                            alignment: AlignmentDirectional.centerEnd,
+                            child: carers,
+                          ),
+                        ),
+                        Center(
+                          child: Padding(
+                            padding: const EdgeInsets.all(gmMSheetInset),
+                            child: ConstrainedBox(
+                              constraints: const BoxConstraints(
+                                maxWidth: gmMTabletSideColumn,
+                              ),
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: content,
+                              ),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: gmMSheetInset),
+                      ],
+                    ),
                   ),
                 ),
               ),

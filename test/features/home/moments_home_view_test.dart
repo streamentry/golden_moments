@@ -182,13 +182,58 @@ void main() {
       }
     }
 
-    testWidgets('the sheet stays at most 640 wide on iPad', (tester) async {
-      await _pump(tester, size: const Size(1180, 820));
-      expect(
-        tester.getSize(find.byType(MomentsSheet)).width,
-        lessThanOrEqualTo(gmMSheetMaxWidth),
-      );
+    testWidgets('iPad upright: a 560 wide sheet, centred at the bottom', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(820, 1180));
+      final sheet = tester.getRect(find.byType(MomentsSheet));
+      expect(sheet.width, gmMTabletSheetWidth);
+      expect(sheet.center.dx, closeTo(410, 1));
+      expect(sheet.bottom, greaterThan(1180 - 40));
+      // The scene fills the whole screen behind it.
+      expect(tester.getSize(find.byType(Image)), const Size(820, 1180));
     });
+
+    testWidgets('iPad on its side: the scene left, the content right', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(1180, 820));
+      expect(find.byType(MomentsSheet), findsNothing);
+      final scene = tester.getRect(find.byType(Image));
+      expect(scene, const Rect.fromLTWH(0, 0, 590, 820));
+      final start = tester.getRect(find.byType(MomentsPrimaryButton));
+      expect(start.left, greaterThanOrEqualTo(590));
+      expect(start.width, lessThanOrEqualTo(gmMTabletSideColumn));
+      expect(start.center.dx, closeTo(590 + 295, 1));
+      // For carers stays at the top end, the activities under Start.
+      final carers = tester.getRect(find.text('For carers'));
+      expect(carers.right, greaterThan(1100));
+      expect(carers.top, lessThan(80));
+      final pairs = tester.getRect(find.text('Picture pairs'));
+      expect(pairs.top, greaterThan(start.bottom));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('a phone keeps the 390 wide phone sheet', (tester) async {
+      await _pump(tester);
+      expect(tester.getRect(find.byType(MomentsSheet)).width, 390 - 16);
+    });
+
+    for (final size in const [
+      Size(1024, 1366),
+      Size(1366, 1024),
+      Size(507, 1180),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('$size at ${scale * 100}% text has no overflow', (
+          tester,
+        ) async {
+          await _pump(tester, size: size, textScale: scale);
+          expect(tester.takeException(), isNull);
+          expect(find.text('For carers'), findsOneWidget);
+        });
+      }
+    }
 
     testWidgets('on a phone at 100% nothing needs scrolling', (tester) async {
       await _pump(tester);
