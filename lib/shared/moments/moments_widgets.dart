@@ -1155,53 +1155,74 @@ class MomentsChoiceCard extends StatelessWidget {
       onTap: onTap,
       radius: gmMRadiusBox,
       minHeight: gmMTileMin,
-      padding: const EdgeInsets.all(gmMStack),
+      // The person stands on the card's bottom edge, as in the hi-fi: no
+      // inset on the picture side, so the illustration bleeds to the edge.
+      padding: const EdgeInsetsDirectional.only(end: gmMStack),
       semanticsLabel: '$label, $line',
       excludeChildSemantics: true,
-      child: Row(
-        children: [
-          Expanded(
-            flex: 2,
-            child: Center(
+      // The card is as tall as its words need (at least a tile); the
+      // picture fills its side without adding height of its own.
+      child: IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(
+              flex: 2,
               child: ConstrainedBox(
-                constraints: const BoxConstraints(maxHeight: gmMTileMin),
-                child: AspectRatio(
-                  aspectRatio: 1,
-                  child: Image(
-                    image: illustration,
-                    fit: BoxFit.contain,
-                    excludeFromSemantics: true,
-                    // A missing picture leaves a gap, never a broken image.
-                    errorBuilder: (_, _, _) => const SizedBox.expand(),
-                  ),
+                constraints: const BoxConstraints(minHeight: gmMTileMin),
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      child: ClipRRect(
+                        borderRadius: const BorderRadiusDirectional.horizontal(
+                          start: Radius.circular(gmMRadiusBox),
+                        ).resolve(Directionality.of(context)),
+                        child: Image(
+                          image: illustration,
+                          fit: BoxFit.cover,
+                          alignment: Alignment.bottomCenter,
+                          excludeFromSemantics: true,
+                          // A missing picture leaves a gap, never a broken
+                          // image.
+                          errorBuilder: (_, _, _) => const SizedBox.expand(),
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ),
-          ),
-          const SizedBox(width: gmMBoxInset),
-          Expanded(
-            flex: 3,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                MomentsCappedText(
-                  label,
-                  style: text.titleMedium?.copyWith(color: scheme.onSurface),
-                  cap: gmMCapLabel,
+            const SizedBox(width: gmMBoxInset),
+            Expanded(
+              flex: 3,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: gmMStack),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    MomentsCappedText(
+                      label,
+                      style: text.titleMedium?.copyWith(
+                        color: scheme.onSurface,
+                      ),
+                      cap: gmMCapLabel,
+                    ),
+                    const SizedBox(height: gmMLedge),
+                    MomentsCappedText(
+                      line,
+                      style: text.bodyLarge?.copyWith(
+                        color: scheme.onSurfaceVariant,
+                      ),
+                      cap: gmMCapBody,
+                    ),
+                  ],
                 ),
-                const SizedBox(height: gmMLedge),
-                MomentsCappedText(
-                  line,
-                  style: text.bodyLarge?.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
-                  cap: gmMCapBody,
-                ),
-              ],
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
