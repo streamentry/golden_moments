@@ -145,7 +145,7 @@ void main() {
 
     await tester.tap(find.text('finish'));
     await tester.pumpAndSettle();
-    expect(find.text('Everything is back in the shed.'), findsOneWidget);
+    expect(find.text('All back in the shed.'), findsOneWidget);
     expect(await _saved(), TodayStep.moment2);
 
     await tester.tap(find.text('Next round'));
@@ -175,7 +175,7 @@ void main() {
 
   testWidgets('resuming from a saved step opens that step', (tester) async {
     await _open(tester, initial: TodayStep.moment2);
-    expect(find.text('Everything is back in the shed.'), findsOneWidget);
+    expect(find.text('All back in the shed.'), findsOneWidget);
     expect(find.text('Round 2 of 3'), findsOneWidget);
     expect(_rounds, isEmpty);
   });
@@ -221,8 +221,8 @@ void main() {
       await _open(tester, initial: TodayStep.moment1);
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await tester.pumpAndSettle();
-      expect(find.text('Let’s rest a while.'), findsOneWidget);
-      expect(find.text('Your place is saved.'), findsOneWidget);
+      expect(find.text('Having a rest.'), findsOneWidget);
+      expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
       await tester.tap(find.text('Carry on'));
       await tester.pumpAndSettle();
       expect(find.text('The roses are together again.'), findsOneWidget);
@@ -233,7 +233,7 @@ void main() {
       await _open(tester, initial: TodayStep.look3);
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Go to home'));
+      await tester.tap(find.text('Go home'));
       await tester.pumpAndSettle();
       expect(find.text('home screen'), findsOneWidget);
       expect(await _saved(), TodayStep.look3);

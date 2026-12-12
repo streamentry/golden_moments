@@ -55,6 +55,8 @@ Future<void> _pump(
         ),
         home: MomentsLookView(
           themeName: 'In the garden',
+          themeShortName: 'garden',
+          themeScene: _cover,
           pictures: _pictures,
           onBack: () => _calls.add('back'),
           onChooseAnother: () => _calls.add('another'),
@@ -79,6 +81,8 @@ bool _previousEnabled(WidgetTester tester) {
   return node.flagsCollection.isEnabled != Tristate.isFalse;
 }
 
+const _cover = AssetImage('assets/images/moments/scene_home.jpg');
+
 void main() {
   setUpAll(_loadMomentsFonts);
   setUp(_calls.clear);
@@ -89,7 +93,10 @@ void main() {
     await _pump(tester);
     expect(find.text('In the garden · 1 of 3'), findsOneWidget);
     expect(find.text('Conversation idea'), findsOneWidget);
-    expect(find.text('What do you like about this picture?'), findsOneWidget);
+    expect(
+      find.text('Ask: “What do you like about this picture?”'),
+      findsOneWidget,
+    );
     expect(find.text('Previous'), findsOneWidget);
     expect(find.text('Next'), findsOneWidget);
     // One filled action, and it is Next.
@@ -115,7 +122,7 @@ void main() {
     await tester.tap(find.text('Next'));
     await tester.pump();
     expect(find.text('In the garden · 2 of 3'), findsOneWidget);
-    expect(find.text('What catches your eye?'), findsOneWidget);
+    expect(find.text('Ask: “What catches your eye?”'), findsOneWidget);
     expect(_previousEnabled(tester), isTrue);
 
     await tester.tap(find.text('Previous'));
@@ -132,8 +139,8 @@ void main() {
     await tester.pump();
     expect(
       find.text(
-        'Would you like to talk about this, or look at another '
-        'picture?',
+        'Ask: “Would you like to talk about this, or look at another '
+        'picture?”',
       ),
       findsOneWidget,
     );
@@ -160,15 +167,18 @@ void main() {
     await _pump(tester);
     await tester.tap(find.text('Hide'));
     await tester.pump();
-    expect(find.text('What do you like about this picture?'), findsNothing);
+    expect(
+      find.text('Ask: “What do you like about this picture?”'),
+      findsNothing,
+    );
     expect(find.text('Show'), findsOneWidget);
     // It stays folded on the next picture.
     await tester.tap(find.text('Next'));
     await tester.pump();
-    expect(find.text('What catches your eye?'), findsNothing);
+    expect(find.text('Ask: “What catches your eye?”'), findsNothing);
     await tester.tap(find.text('Show'));
     await tester.pump();
-    expect(find.text('What catches your eye?'), findsOneWidget);
+    expect(find.text('Ask: “What catches your eye?”'), findsOneWidget);
   });
 
   testWidgets('the picture is named for VoiceOver and Back is a button', (
@@ -197,10 +207,10 @@ void main() {
     ) async {
       await _pump(tester);
       await _toEnd(tester);
-      expect(find.text('That’s all for this theme.'), findsOneWidget);
+      expect(find.text('That’s all the garden pictures.'), findsOneWidget);
       expect(find.text('Look again'), findsOneWidget);
       expect(find.text('Choose another theme'), findsOneWidget);
-      expect(find.text('Go to home'), findsOneWidget);
+      expect(find.text('Go home'), findsOneWidget);
       expect(find.text('Next'), findsNothing);
       expect(find.textContaining(' of 3'), findsNothing);
       expect(find.byType(MomentsPrimaryButton), findsOneWidget);
@@ -213,19 +223,21 @@ void main() {
       );
     });
 
-    testWidgets('the last picture is softened', (tester) async {
+    testWidgets('the end shows the theme cover instead of the picture', (
+      tester,
+    ) async {
       await _pump(tester);
-      double? opacity() => tester
+      ImageProvider? scene() => tester
           .widgetList<DecoratedBox>(find.byType(DecoratedBox))
           .map((w) => w.decoration)
           .whereType<BoxDecoration>()
           .map((d) => d.image)
           .whereType<DecorationImage>()
-          .map((i) => i.opacity)
+          .map((i) => i.image)
           .first;
-      expect(opacity(), 1);
+      expect(scene(), isNot(_cover));
       await _toEnd(tester);
-      expect(opacity(), gmMDimmedOpacity);
+      expect(scene(), _cover);
     });
 
     testWidgets('Look again returns to the first picture', (tester) async {
@@ -234,14 +246,14 @@ void main() {
       await tester.tap(find.text('Look again'));
       await tester.pump();
       expect(find.text('In the garden · 1 of 3'), findsOneWidget);
-      expect(find.text('That’s all for this theme.'), findsNothing);
+      expect(find.text('That’s all the garden pictures.'), findsNothing);
     });
 
     testWidgets('the other two actions call back', (tester) async {
       await _pump(tester);
       await _toEnd(tester);
       await tester.tap(find.text('Choose another theme'));
-      await tester.tap(find.text('Go to home'));
+      await tester.tap(find.text('Go home'));
       expect(_calls, ['another', 'home']);
     });
   });
@@ -250,7 +262,7 @@ void main() {
     await _pump(tester, locale: const Locale('vi'));
     expect(find.text('In the garden · 1 trên 3'), findsOneWidget);
     await _toEndVi(tester);
-    expect(find.text('Đã xem hết chủ đề này.'), findsOneWidget);
+    expect(find.text('Đã xem hết ảnh garden.'), findsOneWidget);
     expect(find.text('Xem lại'), findsOneWidget);
     expect(find.text('Chọn chủ đề khác'), findsOneWidget);
   });
@@ -356,11 +368,11 @@ void main() {
           await _toEnd(tester);
           expect(tester.takeException(), isNull);
           await tester.scrollUntilVisible(
-            find.text('Go to home'),
+            find.text('Go home'),
             100,
             scrollable: find.byType(Scrollable).first,
           );
-          expect(find.text('Go to home').hitTestable(), findsOneWidget);
+          expect(find.text('Go home').hitTestable(), findsOneWidget);
         });
       }
     }

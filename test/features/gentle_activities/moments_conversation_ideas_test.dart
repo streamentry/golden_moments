@@ -60,6 +60,8 @@ Widget _pairs({required bool showIdeas}) => MomentsPairsView(
 
 Widget _look({required bool showIdeas}) => MomentsLookView(
   themeName: 'In the garden',
+  themeShortName: 'garden',
+  themeScene: const AssetImage('assets/images/moments/scene_home.jpg'),
   pictures: momentsThemes.first.pictures.take(3).toList(),
   onBack: () {},
   onChooseAnother: () {},

@@ -559,8 +559,8 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.bySemanticsLabel('Take a break'));
     await tester.pumpAndSettle();
-    expect(find.text('Your place is saved.'), findsOneWidget);
-    await _tap(tester, 'Go to home');
+    expect(find.text('Having a rest.'), findsOneWidget);
+    await _tap(tester, 'Go home');
     expect(find.byType(TodaySessionPage), findsNothing);
     // Home is back with the unfinished session, not the fresh Start state.
     expect(find.text('Continue'), findsOneWidget);

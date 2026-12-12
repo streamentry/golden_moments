@@ -120,6 +120,13 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
     if (mounted && show != _showIdeas) setState(() => _showIdeas = show);
   }
 
+  /// The scene of the round being played, shown behind the break screen.
+  ImageProvider get _roundScene => switch (_step.round) {
+    1 => momentsRosesScene,
+    2 => momentsShedScene,
+    _ => momentsVegScene,
+  };
+
   String get _roundLabel =>
       context.l10n.momentsRoundOf(_step.round, todayRoundCount);
 
@@ -141,7 +148,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
   /// Saves the step, then shows the break screen over this one. Carry on
   /// returns to the same place; Go to home leaves with the step kept.
   Future<void> _takeBreak() async {
-    final saved = await widget.store.save(TodayProgress(_step));
+    await widget.store.save(TodayProgress(_step));
     if (!mounted) return;
     await Navigator.of(context).push<void>(
       PageRouteBuilder<void>(
@@ -152,7 +159,8 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         pageBuilder: (context, _, _) => _inPlayerTheme(
           context,
           MomentsBreakView(
-            saved: saved,
+            scene: _roundScene,
+            round: _extraRound ? null : _step.round,
             onCarryOn: () => Navigator.of(context).pop(),
             onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
           ),
@@ -197,6 +205,8 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
       keepPictureOrder: true,
       onRoundFinished: onFinished,
       onBoardComplete: onComplete,
+      breakRound: _extraRound ? null : _step.round,
+      breakScene: _roundScene,
     );
   }
 

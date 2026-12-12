@@ -7,15 +7,15 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
-import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_end_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
-import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
+import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
 import 'package:golden_moments/shared/sharing/share_invitation.dart';
@@ -541,8 +541,8 @@ class _GentleGamePageState extends State<GentleGamePage> {
         idea: idea,
         showIdeas: _showIdeas,
         onPlayAgain: _restart,
-        onChooseAnotherTheme: () => unawaited(Navigator.of(context).maybePop()),
-        onBack: () => unawaited(Navigator.of(context).maybePop()),
+        onChooseAnotherTheme: () => Navigator.of(context).maybePop(),
+        onBack: () => Navigator.of(context).maybePop(),
       );
     } else {
       screen = MomentsPairsView(
