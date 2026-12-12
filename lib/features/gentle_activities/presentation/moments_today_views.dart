@@ -116,26 +116,42 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
 /// and One more round. No score, no count, no streak, and the sentence is
 /// the same at every time of day. The caller wraps it in the player theme
 /// and owns the navigation.
+///
+/// A scene of the scene list passes its own [scene], its two corners as
+/// [cards] and its own button labels; two cards always stack.
 class MomentsSessionEndView extends StatelessWidget {
   const new({
     required this.onBackToHome,
     required this.onOneMoreRound,
     super.key,
+    this.scene,
+    this.cards,
+    this.primaryLabel,
+    this.secondaryLabel,
   });
 
+  /// The primary button ("Back to home" unless [primaryLabel] says else).
   final VoidCallback onBackToHome;
+
+  /// The outline button ("One more round" unless [secondaryLabel] says else).
   final VoidCallback onOneMoreRound;
+  final ImageProvider? scene;
+  final List<({String label, ImageProvider image})>? cards;
+  final String? primaryLabel;
+  final String? secondaryLabel;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final cards = [
-      (label: l10n.momentsRoses, image: momentsRosesScene),
-      (label: l10n.momentsShed, image: momentsShedScene),
-      (label: l10n.momentsVegetables, image: momentsVegScene),
-    ];
+    final cards =
+        this.cards ??
+        [
+          (label: l10n.momentsRoses, image: momentsRosesScene),
+          (label: l10n.momentsShed, image: momentsShedScene),
+          (label: l10n.momentsVegetables, image: momentsVegScene),
+        ];
     // Three cards side by side only while every name fits on one line in
     // its card; otherwise each card is a row of its own, so a name never
     // breaks inside a word ("Vegetable-s").
@@ -160,7 +176,7 @@ class MomentsSessionEndView extends StatelessWidget {
       return tooWide;
     });
     return MomentsSceneLayout(
-      scene: momentsHomeScene,
+      scene: scene ?? momentsHomeScene,
       children: [
         Semantics(
           header: true,
@@ -175,7 +191,7 @@ class MomentsSessionEndView extends StatelessWidget {
         const SizedBox(height: gmMSheetInset),
         // At large text a card is a row of its own, so a name never breaks
         // inside a word.
-        if (stacked)
+        if (stacked || cards.length < 3)
           for (final (i, card) in cards.indexed) ...[
             if (i > 0) const SizedBox(height: gmMTileGap),
             _SessionCard(label: card.label, image: card.image, wide: true),
@@ -194,12 +210,12 @@ class MomentsSessionEndView extends StatelessWidget {
           ),
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(
-          label: l10n.momentsBackToHome,
+          label: primaryLabel ?? l10n.momentsBackToHome,
           onTap: onBackToHome,
         ),
         const SizedBox(height: gmMBoxInset),
         MomentsOutlineButton(
-          label: l10n.momentsOneMoreRound,
+          label: secondaryLabel ?? l10n.momentsOneMoreRound,
           onTap: onOneMoreRound,
         ),
       ],
