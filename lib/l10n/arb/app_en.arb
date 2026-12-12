@@ -2933,5 +2933,242 @@
   "momentsLoadingLine": "Getting today ready",
   "@momentsLoadingLine": {
     "description": "Moments redesign. The one short line on the loading screen, under the app name, while Home is getting ready. Calm, no countdown or percentage."
+  },
+  "momentsSceneGardenRooftop": "Rooftop garden",
+  "@momentsSceneGardenRooftop": {
+    "description": "Short name of a Moments scene picture: garden-rooftop."
+  },
+  "momentsSceneGardenCottage": "Cottage garden",
+  "@momentsSceneGardenCottage": {
+    "description": "Short name of a Moments scene picture: garden-cottage."
+  },
+  "momentsSceneGardenMountain": "Mountain garden",
+  "@momentsSceneGardenMountain": {
+    "description": "Short name of a Moments scene picture: garden-mountain."
+  },
+  "momentsSceneGardenAllotment": "Vegetable plot",
+  "@momentsSceneGardenAllotment": {
+    "description": "Short name of a Moments scene picture: garden-allotment."
+  },
+  "momentsSceneGardenOrchard": "Orchard",
+  "@momentsSceneGardenOrchard": {
+    "description": "Short name of a Moments scene picture: garden-orchard."
+  },
+  "momentsSceneGardenPond": "Lawn and pond",
+  "@momentsSceneGardenPond": {
+    "description": "Short name of a Moments scene picture: garden-pond."
+  },
+  "momentsSceneKitchenFarmhouse": "Farmhouse kitchen",
+  "@momentsSceneKitchenFarmhouse": {
+    "description": "Short name of a Moments scene picture: kitchen-farmhouse."
+  },
+  "momentsSceneKitchenCity": "City kitchen",
+  "@momentsSceneKitchenCity": {
+    "description": "Short name of a Moments scene picture: kitchen-city."
+  },
+  "momentsSceneKitchenFifties": "Fifties kitchen",
+  "@momentsSceneKitchenFifties": {
+    "description": "Short name of a Moments scene picture: kitchen-fifties."
+  },
+  "momentsSceneKitchenCabin": "Cabin kitchen",
+  "@momentsSceneKitchenCabin": {
+    "description": "Short name of a Moments scene picture: kitchen-cabin."
+  },
+  "momentsSceneKitchenSeaside": "Seaside kitchen",
+  "@momentsSceneKitchenSeaside": {
+    "description": "Short name of a Moments scene picture: kitchen-seaside."
+  },
+  "momentsSceneKitchenSunroom": "Sunny kitchen",
+  "@momentsSceneKitchenSunroom": {
+    "description": "Short name of a Moments scene picture: kitchen-sunroom."
+  },
+  "momentsSceneSeasideBeach": "Sandy beach",
+  "@momentsSceneSeasideBeach": {
+    "description": "Short name of a Moments scene picture: seaside-beach."
+  },
+  "momentsSceneSeasideHarbour": "Fishing harbour",
+  "@momentsSceneSeasideHarbour": {
+    "description": "Short name of a Moments scene picture: seaside-harbour."
+  },
+  "momentsSceneSeasideCliff": "Clifftop",
+  "@momentsSceneSeasideCliff": {
+    "description": "Short name of a Moments scene picture: seaside-cliff."
+  },
+  "momentsSceneSeasidePier": "Pier",
+  "@momentsSceneSeasidePier": {
+    "description": "Short name of a Moments scene picture: seaside-pier."
+  },
+  "momentsSceneSeasideBay": "Rocky bay",
+  "@momentsSceneSeasideBay": {
+    "description": "Short name of a Moments scene picture: seaside-bay."
+  },
+  "momentsSceneSeasideIsland": "Island beach",
+  "@momentsSceneSeasideIsland": {
+    "description": "Short name of a Moments scene picture: seaside-island."
+  },
+  "momentsSceneMusicParlour": "Piano room",
+  "@momentsSceneMusicParlour": {
+    "description": "Short name of a Moments scene picture: music-parlour."
+  },
+  "momentsSceneMusicBandstand": "Bandstand",
+  "@momentsSceneMusicBandstand": {
+    "description": "Short name of a Moments scene picture: music-bandstand."
+  },
+  "momentsSceneMusicCafe": "Jazz cafe",
+  "@momentsSceneMusicCafe": {
+    "description": "Short name of a Moments scene picture: music-cafe."
+  },
+  "momentsSceneMusicPorch": "Country dance",
+  "@momentsSceneMusicPorch": {
+    "description": "Short name of a Moments scene picture: music-porch."
+  },
+  "momentsSceneMusicHall": "Concert hall",
+  "@momentsSceneMusicHall": {
+    "description": "Short name of a Moments scene picture: music-hall."
+  },
+  "momentsSceneMusicSquare": "Village festival",
+  "@momentsSceneMusicSquare": {
+    "description": "Short name of a Moments scene picture: music-square."
+  },
+  "momentsSceneAnimalsFarmyard": "Farmyard",
+  "@momentsSceneAnimalsFarmyard": {
+    "description": "Short name of a Moments scene picture: animals-farmyard."
+  },
+  "momentsSceneAnimalsPond": "Village pond",
+  "@momentsSceneAnimalsPond": {
+    "description": "Short name of a Moments scene picture: animals-pond."
+  },
+  "momentsSceneAnimalsWoodland": "Woodland",
+  "@momentsSceneAnimalsWoodland": {
+    "description": "Short name of a Moments scene picture: animals-woodland."
+  },
+  "momentsSceneAnimalsMeadow": "Mountain meadow",
+  "@momentsSceneAnimalsMeadow": {
+    "description": "Short name of a Moments scene picture: animals-meadow."
+  },
+  "momentsSceneAnimalsPark": "City park",
+  "@momentsSceneAnimalsPark": {
+    "description": "Short name of a Moments scene picture: animals-park."
+  },
+  "momentsSceneAnimalsSafari": "Wildlife park",
+  "@momentsSceneAnimalsSafari": {
+    "description": "Short name of a Moments scene picture: animals-safari."
+  },
+  "momentsSceneTravelStation": "Railway station",
+  "@momentsSceneTravelStation": {
+    "description": "Short name of a Moments scene picture: travel-station."
+  },
+  "momentsSceneTravelLane": "Country lane",
+  "@momentsSceneTravelLane": {
+    "description": "Short name of a Moments scene picture: travel-lane."
+  },
+  "momentsSceneTravelFerry": "River ferry",
+  "@momentsSceneTravelFerry": {
+    "description": "Short name of a Moments scene picture: travel-ferry."
+  },
+  "momentsSceneTravelAirfield": "Airfield",
+  "@momentsSceneTravelAirfield": {
+    "description": "Short name of a Moments scene picture: travel-airfield."
+  },
+  "momentsSceneTravelPass": "Mountain pass",
+  "@momentsSceneTravelPass": {
+    "description": "Short name of a Moments scene picture: travel-pass."
+  },
+  "momentsSceneTravelCity": "City street",
+  "@momentsSceneTravelCity": {
+    "description": "Short name of a Moments scene picture: travel-city."
+  },
+  "momentsSceneHomeLiving": "Living room",
+  "@momentsSceneHomeLiving": {
+    "description": "Short name of a Moments scene picture: home-living."
+  },
+  "momentsSceneHomeBedroom": "Bedroom",
+  "@momentsSceneHomeBedroom": {
+    "description": "Short name of a Moments scene picture: home-bedroom."
+  },
+  "momentsSceneHomeLaundry": "Washing day",
+  "@momentsSceneHomeLaundry": {
+    "description": "Short name of a Moments scene picture: home-laundry."
+  },
+  "momentsSceneHomeSewing": "Sewing corner",
+  "@momentsSceneHomeSewing": {
+    "description": "Short name of a Moments scene picture: home-sewing."
+  },
+  "momentsSceneHomePorch": "Front porch",
+  "@momentsSceneHomePorch": {
+    "description": "Short name of a Moments scene picture: home-porch."
+  },
+  "momentsSceneHomeDining": "Dining room",
+  "@momentsSceneHomeDining": {
+    "description": "Short name of a Moments scene picture: home-dining."
+  },
+  "momentsSceneWorkCarpenter": "Carpenter’s workshop",
+  "@momentsSceneWorkCarpenter": {
+    "description": "Short name of a Moments scene picture: work-carpenter."
+  },
+  "momentsSceneWorkBakery": "Bakery",
+  "@momentsSceneWorkBakery": {
+    "description": "Short name of a Moments scene picture: work-bakery."
+  },
+  "momentsSceneWorkTailor": "Tailor’s shop",
+  "@momentsSceneWorkTailor": {
+    "description": "Short name of a Moments scene picture: work-tailor."
+  },
+  "momentsSceneWorkPost": "Post office",
+  "@momentsSceneWorkPost": {
+    "description": "Short name of a Moments scene picture: work-post."
+  },
+  "momentsSceneWorkFarm": "Harvest field",
+  "@momentsSceneWorkFarm": {
+    "description": "Short name of a Moments scene picture: work-farm."
+  },
+  "momentsSceneWorkSchool": "Schoolroom",
+  "@momentsSceneWorkSchool": {
+    "description": "Short name of a Moments scene picture: work-school."
+  },
+  "momentsChooseScene": "Choose a scene",
+  "@momentsChooseScene": {
+    "description": "Title of the Moments scene list for Picture pairs and Look together."
+  },
+  "momentsComingSoon": "Coming soon",
+  "@momentsComingSoon": {
+    "description": "Under a scene whose pictures are not in the app yet; the card cannot be opened."
+  },
+  "momentsSceneComingSoon": "{scene}, coming soon",
+  "@momentsSceneComingSoon": {
+    "description": "Screen reader name of a scene card that cannot be opened yet.",
+    "placeholders": {
+      "scene": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsListOfThree": "{first}, {second} and {third}",
+  "@momentsListOfThree": {
+    "description": "Three picture names in a sentence, e.g. \"Rose, wheelbarrow and butterfly\".",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsThingsTogether": "{things} are together again.",
+  "@momentsThingsTogether": {
+    "description": "After a pairs round of a scene; {things} is momentsListOfThree.",
+    "placeholders": {
+      "things": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsChooseAnotherScene": "Choose another scene",
+  "@momentsChooseAnotherScene": {
+    "description": "Button at the end of a scene: back to the scene list."
   }
 }
