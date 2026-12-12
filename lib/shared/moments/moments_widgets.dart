@@ -1299,19 +1299,27 @@ extension on MomentsChoiceCard {
               ],
             ),
           ),
-          Expanded(
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: gmMTileMin),
-              child: ClipRRect(
-                borderRadius: const BorderRadius.vertical(
-                  bottom: Radius.circular(gmMRadiusBox),
-                ),
-                child: Image(
-                  image: illustration,
-                  fit: BoxFit.cover,
-                  alignment: Alignment.bottomCenter,
-                  excludeFromSemantics: true,
-                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+          // A fixed picture band, so the card is as tall as its words plus
+          // one tile, never as tall as the picture would like to be at the
+          // card's width. The whole person stands on the bottom edge.
+          SizedBox(
+            height: gmMTileMin,
+            child: ClipRRect(
+              borderRadius: const BorderRadius.vertical(
+                bottom: Radius.circular(gmMRadiusBox),
+              ),
+              // A square, centred: the person is never enlarged past it.
+              child: Align(
+                alignment: Alignment.bottomCenter,
+                child: SizedBox.square(
+                  dimension: gmMTileMin,
+                  child: Image(
+                    image: illustration,
+                    fit: BoxFit.cover,
+                    alignment: Alignment.bottomCenter,
+                    excludeFromSemantics: true,
+                    errorBuilder: (_, _, _) => const SizedBox.expand(),
+                  ),
                 ),
               ),
             ),

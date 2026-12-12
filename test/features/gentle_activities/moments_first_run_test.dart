@@ -426,6 +426,9 @@ void main() {
         expect(all.center.dx, closeTo(size.width / 2, 40));
         final card = tester.getRect(find.byType(MomentsChoiceCard).first);
         expect(card.width, lessThan(gmMFormMaxWidth / 2));
+        // About 290 × 190 as in the hi-fi: words on top, a tile-high picture.
+        expect(card.height, lessThan(240));
+        expect(card.height, greaterThan(gmMTileMin));
         final column = tester
             .getRect(find.byType(MomentsChoiceCard).first)
             .expandToInclude(
@@ -433,10 +436,7 @@ void main() {
             );
         expect(column.width, lessThanOrEqualTo(gmMFormMaxWidth));
         // Centred top to bottom, with Step 1 and Skip at the top corners.
-        // (On its side the column is taller than the screen and scrolls.)
-        if (size == portrait) {
-          expect(column.center.dy, closeTo(size.height / 2, 80));
-        }
+        expect(column.center.dy, closeTo(size.height / 2, 80));
         final step = tester.getRect(find.text('Step 1 of 3'));
         final skip = tester.getRect(find.text('Skip'));
         expect(step.left, lessThan(60));
