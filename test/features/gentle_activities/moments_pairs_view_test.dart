@@ -493,6 +493,22 @@ void main() {
       expect(find.byType(MomentsChip), findsNothing);
     });
 
+    testWidgets('a finished board drops the idea, so Carry on never cuts '
+        'it in half', (tester) async {
+      await _pump(
+        tester,
+        finished(),
+        roundLabel: 'Round 2 of 3',
+        carryOn: true,
+      );
+      expect(find.text('Conversation idea'), findsNothing);
+      // Nothing is left behind the pinned button: the page does not scroll.
+      final scroll = tester.state<ScrollableState>(
+        find.byType(Scrollable).first,
+      );
+      expect(scroll.position.maxScrollExtent, 0);
+    });
+
     testWidgets('Carry on shows only when the board is complete', (
       tester,
     ) async {

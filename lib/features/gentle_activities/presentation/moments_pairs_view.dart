@@ -143,7 +143,10 @@ class MomentsPairsView extends StatelessWidget {
                 heading,
                 const SizedBox(height: gmMSheetInset),
                 boardWidget,
-                if (ideaBox != null) ...[
+                // A finished board hands the room under it to the end
+                // buttons; the idea comes back on the picture moment. Kept,
+                // the pinned buttons cut it in half.
+                if (ideaBox != null && finish == null) ...[
                   const SizedBox(height: gmMSheetInset),
                   ideaBox,
                 ],
@@ -159,7 +162,7 @@ class MomentsPairsView extends StatelessWidget {
                         heading,
                         const SizedBox(height: gmMSheetInset),
                         boardWidget,
-                        if (ideaBox != null) ...[
+                        if (ideaBox != null && finish == null) ...[
                           const SizedBox(height: gmMSheetInset),
                           ideaBox,
                         ],
