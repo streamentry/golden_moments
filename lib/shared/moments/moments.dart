@@ -10,6 +10,7 @@ export 'moments_icon.dart' show GmMIcon, MomentsIcon;
 export 'moments_widgets.dart'
     show
         MomentsActivityTile,
+        MomentsCappedText,
         MomentsCarerButton,
         MomentsCarerCard,
         MomentsCarerGroupLabel,

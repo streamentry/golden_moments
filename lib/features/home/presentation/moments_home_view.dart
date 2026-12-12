@@ -1,0 +1,235 @@
+import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
+
+/// The illustrated scene behind the player Home screen.
+const momentsHomeScene = AssetImage('assets/images/moments/scene_home.jpg');
+
+/// The player Home screen of the Moments redesign (`GM_REDESIGN`).
+///
+/// A full-bleed scene, a "For carers" chip at the top and a green sheet at
+/// the bottom with the greeting, the title, one Start button and the two
+/// activities. It only lays out the screen; `GentleHomePage` keeps the
+/// behaviour and passes the actions in.
+class MomentsHomeView extends StatelessWidget {
+  const new({
+    required this.onStart,
+    required this.onPicturePairs,
+    required this.onLookTogether,
+    required this.onForCarers,
+    super.key,
+    this.now,
+  });
+
+  final VoidCallback onStart;
+  final VoidCallback onPicturePairs;
+  final VoidCallback onLookTogether;
+  final VoidCallback onForCarers;
+
+  /// The time used for the greeting; the clock when null (tests pass one).
+  final DateTime? now;
+
+  @override
+  Widget build(BuildContext context) {
+    final highContrast = context.watch<HighContrastSetting?>()?.enabled;
+    return Theme(
+      data: gmBuildMomentsTheme(
+        highContrast: highContrast ?? false,
+        area: GmMomentsArea.player,
+      ),
+      child: Builder(builder: _buildScreen),
+    );
+  }
+
+  Widget _buildScreen(BuildContext context) {
+    final l10n = context.l10n;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final hour = (now ?? DateTime.now()).hour;
+    final greeting = hour >= 5 && hour < 12
+        ? l10n.momentsGreetingMorning
+        : hour >= 12 && hour < 18
+        ? l10n.momentsGreetingAfternoon
+        : l10n.momentsGreetingEvening;
+
+    final sheet = MomentsSheet(
+      children: [
+        Semantics(
+          header: true,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              MomentsCappedText(
+                greeting,
+                style: theme.textTheme.labelSmall?.copyWith(
+                  color: scheme.onSurfaceVariant,
+                ),
+                cap: gmMCapSmall,
+              ),
+              const SizedBox(height: gmMStackTight),
+              MomentsCappedText(
+                l10n.homeHeading,
+                style: theme.textTheme.displaySmall?.copyWith(
+                  color: scheme.onSurface,
+                ),
+                cap: gmMCapDisplay,
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: gmMSheetInset),
+        MomentsPrimaryButton(label: l10n.momentsStart, onTap: onStart),
+        const SizedBox(height: gmMSheetInset),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: MomentsActivityTile(
+                label: l10n.momentsPicturePairs,
+                illustration: const _PairsMark(),
+                onTap: onPicturePairs,
+              ),
+            ),
+            const SizedBox(width: gmMTileGap),
+            Expanded(
+              child: MomentsActivityTile(
+                label: l10n.commonLookTogether,
+                illustration: const _LookTogetherMark(),
+                onTap: onLookTogether,
+              ),
+            ),
+          ],
+        ),
+      ],
+    );
+
+    return Scaffold(
+      backgroundColor: scheme.surfaceContainerLowest,
+      body: Stack(
+        fit: StackFit.expand,
+        children: [
+          const ExcludeSemantics(
+            child: Image(
+              image: momentsHomeScene,
+              fit: BoxFit.cover,
+              alignment: Alignment.topCenter,
+            ),
+          ),
+          // A soft shade under the status bar and the chip.
+          DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.center,
+                colors: [
+                  scheme.surfaceContainerLowest.withValues(
+                    alpha: gmMSceneShadeOpacity,
+                  ),
+                  scheme.surfaceContainerLowest.withValues(alpha: 0),
+                ],
+              ),
+            ),
+          ),
+          SafeArea(
+            bottom: false,
+            child: LayoutBuilder(
+              builder: (context, viewport) => SingleChildScrollView(
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(minHeight: viewport.maxHeight),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.all(gmMBoxInset),
+                        child: Align(
+                          alignment: AlignmentDirectional.centerEnd,
+                          child: MomentsChip(
+                            label: l10n.momentsForCarers,
+                            icon: GmMIcon.carer,
+                            onTap: onForCarers,
+                          ),
+                        ),
+                      ),
+                      // The scene shows through until the sheet; on a tall
+                      // screen the sheet stays at the bottom.
+                      SafeArea(
+                        top: false,
+                        minimum: const EdgeInsets.fromLTRB(
+                          gmMSheetMargin,
+                          gmMSection,
+                          gmMSheetMargin,
+                          gmMSheetInset,
+                        ),
+                        child: Center(
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(
+                              maxWidth: gmMSheetMaxWidth,
+                            ),
+                            child: sheet,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Two face-up picture cards: the pairs activity at a glance.
+class _PairsMark extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
+    return const Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        _MiniCard(icon: GmMIcon.photo),
+        SizedBox(width: gmMStackTight),
+        _MiniCard(icon: GmMIcon.photo),
+      ],
+    );
+  }
+}
+
+/// One wide picture card with an eye: looking at a picture together.
+class _LookTogetherMark extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
+    return const _MiniCard(icon: GmMIcon.eye, wide: true);
+  }
+}
+
+class _MiniCard extends StatelessWidget {
+  const new({required this.icon, this.wide = false});
+
+  final GmMIcon icon;
+  final bool wide;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Container(
+      width: wide ? gmMBadgeSize * 3 : gmMBadgeSize * 1.4,
+      height: gmMBadgeSize * 1.75,
+      decoration: BoxDecoration(
+        color: gmMPlayerTextSecondary,
+        borderRadius: BorderRadius.circular(gmMStackTight),
+      ),
+      alignment: Alignment.center,
+      child: MomentsIcon(icon, color: scheme.surfaceContainerHighest),
+    );
+  }
+}

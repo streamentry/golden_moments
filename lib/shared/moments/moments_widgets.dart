@@ -14,12 +14,12 @@ Duration _feedback(BuildContext context) =>
 bool _isPlayer(BuildContext context) =>
     Theme.of(context).colorScheme.brightness == Brightness.dark;
 
-/// Text that follows the system text size up to its role's Dynamic Type cap.
-///
-/// It never truncates: long labels wrap and the parent grows.
-class _CappedText extends StatelessWidget {
+/// Text that follows the system text size up to its role's Dynamic Type cap
+/// (`gmMCap…`). It never truncates: long text wraps and the parent grows.
+class MomentsCappedText extends StatelessWidget {
   const new(
     this.data, {
+    super.key,
     required this.style,
     required this.cap,
     this.textAlign,
@@ -235,7 +235,7 @@ class _IconLabel extends StatelessWidget {
           SizedBox(width: gap),
         ],
         Flexible(
-          child: _CappedText(
+          child: MomentsCappedText(
             label,
             style: style?.copyWith(color: color),
             cap: cap,
@@ -535,7 +535,7 @@ class MomentsPictureTile extends StatelessWidget {
           ),
           if (!faceDown) ...[
             const SizedBox(height: gmMStackTight),
-            _CappedText(
+            MomentsCappedText(
               label,
               style: Theme.of(context).textTheme.titleMedium
                   ?.copyWith(color: labelColor),
@@ -633,9 +633,12 @@ class MomentsActivityTile extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          ExcludeSemantics(child: illustration),
+          // Shrinks, never clips, when a narrow screen leaves less room.
+          ExcludeSemantics(
+            child: FittedBox(fit: BoxFit.scaleDown, child: illustration),
+          ),
           const SizedBox(height: gmMStackTight),
-          _CappedText(
+          MomentsCappedText(
             label,
             style: Theme.of(context).textTheme.titleMedium
                 ?.copyWith(color: scheme.onSurface),
@@ -686,7 +689,7 @@ class MomentsPromptBox extends StatelessWidget {
               Expanded(
                 child: Semantics(
                   header: true,
-                  child: _CappedText(
+                  child: MomentsCappedText(
                     title,
                     style: text.labelSmall?.copyWith(
                       color: scheme.onSurfaceVariant,
@@ -702,7 +705,7 @@ class MomentsPromptBox extends StatelessWidget {
             ],
           ),
           const SizedBox(height: gmMStack),
-          _CappedText(
+          MomentsCappedText(
             body,
             style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
             cap: gmMCapBody,
@@ -802,13 +805,13 @@ class MomentsCarerRow extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _CappedText(
+              MomentsCappedText(
                 title,
                 style: text.bodyLarge?.copyWith(color: scheme.onSurface),
                 cap: gmMCapBody,
               ),
               if (subtitle != null)
-                _CappedText(
+                MomentsCappedText(
                   subtitle!,
                   style: text.bodySmall?.copyWith(
                     color: scheme.onSurfaceVariant,
@@ -865,7 +868,7 @@ class MomentsCarerGroupLabel extends StatelessWidget {
       ),
       child: Semantics(
         header: true,
-        child: _CappedText(
+        child: MomentsCappedText(
           label,
           style: Theme.of(context).textTheme.labelSmall
               ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),

@@ -507,5 +507,11 @@
   "nudgeR2": "Ở đây không có gì mới, và vậy mới đúng ý. Vẫn những hình yên ả đó.",
   "nudgeR3": "Vẫn ở đây, vẫn đơn giản. Một hình, lúc nào thuận tiện.",
   "nudgeL1": "Đây là lời nhắc cuối trong lúc này. Mở ứng dụng lúc nào cũng được, lời nhắc sẽ bắt đầu lại.",
-  "nudgeL2": "Lời nhắc dừng ở đây để không dồn lại. Hình thì vẫn còn."
+  "nudgeL2": "Lời nhắc dừng ở đây để không dồn lại. Hình thì vẫn còn.",
+  "momentsForCarers": "Cho người chăm sóc",
+  "momentsStart": "Bắt đầu",
+  "momentsPicturePairs": "Ghép tranh",
+  "momentsGreetingMorning": "Chào buổi sáng · Hôm nay",
+  "momentsGreetingAfternoon": "Chào buổi chiều · Hôm nay",
+  "momentsGreetingEvening": "Chào buổi tối · Hôm nay"
 }
