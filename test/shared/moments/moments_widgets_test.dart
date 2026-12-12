@@ -1,0 +1,509 @@
+import 'dart:ui' show Tristate;
+
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:material_ui/material_ui.dart';
+
+Future<void> _pump(
+  WidgetTester tester,
+  Widget child, {
+  GmMomentsArea area = GmMomentsArea.player,
+  bool highContrast = false,
+  double textScale = 1,
+  bool disableAnimations = false,
+  Size size = const Size(390, 844),
+}) async {
+  tester.view
+    ..devicePixelRatio = 1
+    ..physicalSize = size;
+  addTearDown(tester.view.reset);
+  await tester.pumpWidget(
+    MediaQuery(
+      data: MediaQueryData(
+        size: size,
+        textScaler: TextScaler.linear(textScale),
+        disableAnimations: disableAnimations,
+      ),
+      child: MaterialApp(
+        theme: gmBuildMomentsTheme(highContrast: highContrast, area: area),
+        home: Scaffold(
+          body: SingleChildScrollView(
+            padding: const EdgeInsets.all(gmMSheetMargin),
+            child: child,
+          ),
+        ),
+      ),
+    ),
+  );
+  await tester.pumpAndSettle();
+}
+
+void _noop() {}
+
+Widget _tile(MomentsTileState state, {String spoken = 'Rose'}) =>
+    SizedBox.square(
+      dimension: gmMTileMin + gmMSection,
+      child: MomentsPictureTile(
+        label: 'Rose',
+        image: null,
+        state: state,
+        semanticsLabel: spoken,
+        onTap: _noop,
+      ),
+    );
+
+/// Every player sample, used for the layout sweeps.
+Widget _playerSamples() => MomentsSheet(
+  children: [
+    const MomentsPrimaryButton(
+      label: 'Start a gentle game together',
+      onTap: _noop,
+    ),
+    const SizedBox(height: gmMStack),
+    const MomentsSecondaryButton(
+      label: 'Take a break',
+      icon: GmMIcon.pause,
+      onTap: _noop,
+    ),
+    const SizedBox(height: gmMStack),
+    const Wrap(
+      spacing: gmMStack,
+      runSpacing: gmMStack,
+      children: [
+        MomentsOutlineButton(label: 'Hide', onTap: _noop),
+        MomentsChip(label: 'For carers', icon: GmMIcon.carer, onTap: _noop),
+        MomentsChip(label: 'Round 1 of 3'),
+      ],
+    ),
+    const SizedBox(height: gmMStack),
+    Wrap(
+      spacing: gmMTileGap,
+      runSpacing: gmMTileGap,
+      children: [for (final s in MomentsTileState.values) _tile(s)],
+    ),
+    const SizedBox(height: gmMStack),
+    const MomentsActivityTile(
+      label: 'Picture pairs',
+      illustration: MomentsIcon(GmMIcon.photo),
+      onTap: _noop,
+    ),
+    const SizedBox(height: gmMStack),
+    const MomentsPromptBox(
+      title: 'Conversation idea',
+      body: 'Ask: “What colour flowers do you like best?”',
+      action: MomentsOutlineButton(label: 'Hide', onTap: _noop),
+    ),
+  ],
+);
+
+Widget _carerSamples() => const Column(
+  crossAxisAlignment: CrossAxisAlignment.stretch,
+  children: [
+    MomentsCarerGroupLabel('Help during play'),
+    MomentsCarerCard(
+      rows: [
+        MomentsCarerRow(
+          title: 'Family photos',
+          subtitle: '12 photos on this iPhone',
+          leadingIcon: GmMIcon.photo,
+          onTap: _noop,
+        ),
+        MomentsCarerRow(title: 'Reminders', leadingIcon: GmMIcon.bell),
+      ],
+    ),
+    SizedBox(height: gmMStack),
+    MomentsCarerButton(label: 'Add photos', icon: GmMIcon.plus, onTap: _noop),
+    SizedBox(height: gmMStack),
+    MomentsCarerButton(label: 'Not now', outlined: true, onTap: _noop),
+  ],
+);
+
+double _height(WidgetTester tester, Finder finder) =>
+    tester.getSize(finder).height;
+
+void main() {
+  group('minimum sizes', () {
+    testWidgets('primary button face is at least 64 plus its ledge', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        const MomentsPrimaryButton(label: 'Start', onTap: _noop),
+      );
+      expect(
+        _height(tester, find.byType(MomentsPrimaryButton)),
+        greaterThanOrEqualTo(gmTargetHero + gmMLedge),
+      );
+    });
+
+    testWidgets('primary button never stretches past 400 on iPad', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        const MomentsSheet(
+          children: [MomentsPrimaryButton(label: 'Start', onTap: _noop)],
+        ),
+        size: const Size(1180, 820),
+      );
+      expect(
+        tester
+            .getSize(
+              find.descendant(
+                of: find.byType(MomentsPrimaryButton),
+                matching: find.byType(AnimatedContainer),
+              ),
+            )
+            .width,
+        lessThanOrEqualTo(gmMButtonMaxWidth),
+      );
+    });
+
+    testWidgets('player controls are at least 56', (tester) async {
+      await _pump(
+        tester,
+        const Column(
+          children: [
+            MomentsSecondaryButton(
+              label: 'Take a break',
+              icon: GmMIcon.pause,
+              onTap: _noop,
+            ),
+            MomentsOutlineButton(label: 'Hide', onTap: _noop),
+            MomentsChip(label: 'For carers', onTap: _noop),
+          ],
+        ),
+      );
+      for (final type in [
+        MomentsSecondaryButton,
+        MomentsOutlineButton,
+        MomentsChip,
+      ]) {
+        expect(
+          _height(tester, find.byType(type)),
+          greaterThanOrEqualTo(gmTargetPrimary),
+          reason: '$type',
+        );
+      }
+    });
+
+    testWidgets('status chip is at least 48 and not a button', (tester) async {
+      final handle = tester.ensureSemantics();
+      await _pump(tester, const MomentsChip(label: 'Round 1 of 3'));
+      expect(
+        _height(tester, find.byType(MomentsChip)),
+        greaterThanOrEqualTo(gmTargetMin),
+      );
+      expect(
+        tester.getSemantics(find.text('Round 1 of 3')),
+        isNot(matchesSemantics(isButton: true)),
+      );
+      handle.dispose();
+    });
+
+    testWidgets('picture and activity tiles are at least 120', (tester) async {
+      await _pump(
+        tester,
+        const Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            MomentsPictureTile(
+              label: 'Rose',
+              image: null,
+              state: MomentsTileState.idle,
+              semanticsLabel: 'Rose',
+            ),
+            MomentsActivityTile(
+              label: 'Pairs',
+              illustration: SizedBox.shrink(),
+            ),
+          ],
+        ),
+      );
+      for (final type in [MomentsPictureTile, MomentsActivityTile]) {
+        final size = tester.getSize(find.byType(type));
+        expect(size.width, greaterThanOrEqualTo(gmMTileMin), reason: '$type');
+        expect(size.height, greaterThanOrEqualTo(gmMTileMin), reason: '$type');
+      }
+    });
+
+    testWidgets('carer rows and buttons are at least 56', (tester) async {
+      await _pump(tester, _carerSamples(), area: GmMomentsArea.carer);
+      for (final finder in [
+        find.byType(MomentsCarerRow).first,
+        find.byType(MomentsCarerRow).last,
+        find.byType(MomentsCarerButton).first,
+      ]) {
+        expect(_height(tester, finder), greaterThanOrEqualTo(gmTargetPrimary));
+      }
+    });
+  });
+
+  group('picture tile states', () {
+    testWidgets('idle and matched tiles are announced with the given label', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await _pump(
+        tester,
+        _tile(MomentsTileState.matched, spoken: 'Rose, pair found'),
+      );
+      expect(
+        tester.getSemantics(find.bySemanticsLabel('Rose, pair found')),
+        matchesSemantics(
+          label: 'Rose, pair found',
+          isButton: true,
+          hasSelectedState: true,
+          hasEnabledState: true,
+          isEnabled: true,
+          hasTapAction: true,
+        ),
+      );
+      handle.dispose();
+    });
+
+    testWidgets('selected tile is marked selected and shows a tick', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await _pump(tester, _tile(MomentsTileState.selected));
+      final data = tester
+          .getSemantics(find.bySemanticsLabel('Rose'))
+          .getSemanticsData();
+      expect(data.flagsCollection.isSelected, Tristate.isTrue);
+      expect(
+        find.descendant(
+          of: find.byType(MomentsPictureTile),
+          matching: find.byWidgetPredicate(
+            (w) => w is MomentsIcon && w.icon == GmMIcon.check,
+          ),
+        ),
+        findsOneWidget,
+      );
+      handle.dispose();
+    });
+
+    testWidgets('matched tile shows a tick badge, not colour alone', (
+      tester,
+    ) async {
+      await _pump(tester, _tile(MomentsTileState.matched));
+      expect(
+        find.byWidgetPredicate(
+          (w) => w is MomentsIcon && w.icon == GmMIcon.check,
+        ),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('face-down tile shows and announces no picture name', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await _pump(
+        tester,
+        _tile(MomentsTileState.faceDown, spoken: 'Picture 3, face down'),
+      );
+      expect(find.text('Rose'), findsNothing);
+      expect(find.bySemanticsLabel('Picture 3, face down'), findsOneWidget);
+      expect(find.bySemanticsLabel(RegExp('Rose')), findsNothing);
+      handle.dispose();
+    });
+
+    testWidgets('dimmed tile stays visible and tappable', (tester) async {
+      var taps = 0;
+      await _pump(
+        tester,
+        SizedBox.square(
+          dimension: gmMTileMin,
+          child: MomentsPictureTile(
+            label: 'Rose',
+            image: null,
+            state: MomentsTileState.dimmed,
+            semanticsLabel: 'Rose',
+            onTap: () => taps++,
+          ),
+        ),
+      );
+      final opacity = tester.widget<Opacity>(find.byType(Opacity));
+      expect(opacity.opacity, gmMDimmedOpacity);
+      expect(opacity.opacity, greaterThan(0));
+      await tester.tap(find.byType(MomentsPictureTile));
+      expect(taps, 1);
+    });
+  });
+
+  group('behaviour', () {
+    testWidgets('buttons are announced as buttons and disable without onTap', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await _pump(
+        tester,
+        const Column(
+          children: [
+            MomentsPrimaryButton(label: 'Start', onTap: _noop),
+            MomentsPrimaryButton(label: 'Later'),
+          ],
+        ),
+      );
+      final on = tester.getSemantics(find.text('Start')).getSemanticsData();
+      final off = tester.getSemantics(find.text('Later')).getSemanticsData();
+      expect(on.flagsCollection.isButton, isTrue);
+      expect(on.flagsCollection.isEnabled, Tristate.isTrue);
+      expect(off.flagsCollection.isEnabled, Tristate.isFalse);
+      handle.dispose();
+    });
+
+    testWidgets('pressable blocks draw a solid 4 pt ledge, never a blur', (
+      tester,
+    ) async {
+      await _pump(tester, _playerSamples());
+      final ledges = tester
+          .widgetList<AnimatedContainer>(find.byType(AnimatedContainer))
+          .map((c) => c.decoration)
+          .whereType<ShapeDecoration>()
+          .expand((d) => d.shadows ?? const <BoxShadow>[])
+          .toList();
+      expect(ledges, isNotEmpty);
+      for (final shadow in ledges) {
+        expect(shadow.offset, const Offset(0, gmMLedge));
+        expect(shadow.blurRadius, 0);
+        expect(shadow.spreadRadius, 0);
+      }
+    });
+
+    testWidgets('keyboard focus draws a ring and Enter activates', (
+      tester,
+    ) async {
+      var taps = 0;
+      await _pump(
+        tester,
+        MomentsPrimaryButton(label: 'Start', onTap: () => taps++),
+      );
+      FocusManager.instance.highlightStrategy =
+          FocusHighlightStrategy.alwaysTraditional;
+      addTearDown(
+        () => FocusManager.instance.highlightStrategy =
+            FocusHighlightStrategy.automatic,
+      );
+      final paintsBefore = find
+          .descendant(
+            of: find.byType(MomentsPrimaryButton),
+            matching: find.byType(CustomPaint),
+          )
+          .evaluate()
+          .length;
+      await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+      await tester.pumpAndSettle();
+      final paintsAfter = find
+          .descendant(
+            of: find.byType(MomentsPrimaryButton),
+            matching: find.byType(CustomPaint),
+          )
+          .evaluate()
+          .length;
+      expect(paintsAfter, paintsBefore + 1);
+      await tester.sendKeyEvent(LogicalKeyboardKey.enter);
+      await tester.pump();
+      expect(taps, 1);
+    });
+
+    testWidgets('press feedback is instant with reduced motion', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        const MomentsPrimaryButton(label: 'Start', onTap: _noop),
+        disableAnimations: true,
+      );
+      final container = tester.widget<AnimatedContainer>(
+        find.byType(AnimatedContainer),
+      );
+      expect(container.duration, Duration.zero);
+    });
+
+    testWidgets('press feedback takes 150 ms otherwise', (tester) async {
+      await _pump(
+        tester,
+        const MomentsPrimaryButton(label: 'Start', onTap: _noop),
+      );
+      final container = tester.widget<AnimatedContainer>(
+        find.byType(AnimatedContainer),
+      );
+      expect(
+        container.duration,
+        const Duration(milliseconds: gmMDurationFeedback),
+      );
+    });
+
+    testWidgets('button label respects its Dynamic Type cap', (tester) async {
+      await _pump(
+        tester,
+        const MomentsPrimaryButton(label: 'Start', onTap: _noop),
+        textScale: 3,
+      );
+      final text = tester.widget<Text>(find.text('Start'));
+      final size = text.style!.fontSize!;
+      expect(text.textScaler!.scale(size), lessThanOrEqualTo(gmMCapButton));
+    });
+
+    testWidgets('long labels wrap instead of truncating', (tester) async {
+      await _pump(
+        tester,
+        const SizedBox(
+          width: gmMTileMin * 2,
+          child: MomentsPrimaryButton(
+            label: 'Start a gentle game together now',
+            onTap: _noop,
+          ),
+        ),
+        textScale: 2,
+      );
+      final text = tester.widget<Text>(
+        find.text('Start a gentle game together now'),
+      );
+      expect(text.overflow, isNot(TextOverflow.ellipsis));
+      expect(text.maxLines, isNull);
+    });
+  });
+
+  group('no overflow', () {
+    for (final size in const [Size(320, 568), Size(390, 844)]) {
+      for (final highContrast in [false, true]) {
+        final mode = highContrast ? 'high contrast' : 'standard';
+        testWidgets('player samples at 200% on $size, $mode', (tester) async {
+          await _pump(
+            tester,
+            _playerSamples(),
+            textScale: 2,
+            size: size,
+            highContrast: highContrast,
+          );
+          expect(tester.takeException(), isNull);
+        });
+
+        testWidgets('carer samples at 200% on $size, $mode', (tester) async {
+          await _pump(
+            tester,
+            _carerSamples(),
+            area: GmMomentsArea.carer,
+            textScale: 2,
+            size: size,
+            highContrast: highContrast,
+          );
+          expect(tester.takeException(), isNull);
+        });
+      }
+    }
+  });
+
+  testWidgets('gallery builds in both contrast modes', (tester) async {
+    await _pump(tester, const SizedBox(height: 4000, child: MomentsGallery()));
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.byType(Switch).first);
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+  });
+}

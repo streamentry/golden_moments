@@ -1,0 +1,24 @@
+/// Moments redesign shared widgets and icons.
+///
+/// All widgets in this library use the `gmM…` token constants from
+/// `design_system.dart` and the `gmBuildMomentsTheme` theme. They are only
+/// active when the app is built with `--dart-define=GM_REDESIGN=true`.
+library;
+
+export 'moments_gallery.dart' show MomentsGallery;
+export 'moments_icon.dart' show GmMIcon, MomentsIcon;
+export 'moments_widgets.dart'
+    show
+        MomentsActivityTile,
+        MomentsCarerButton,
+        MomentsCarerCard,
+        MomentsCarerGroupLabel,
+        MomentsCarerRow,
+        MomentsChip,
+        MomentsOutlineButton,
+        MomentsPictureTile,
+        MomentsPrimaryButton,
+        MomentsPromptBox,
+        MomentsSecondaryButton,
+        MomentsSheet,
+        MomentsTileState;
