@@ -138,6 +138,7 @@ class MomentsPairsView extends StatelessWidget {
             );
             final boardWidget = _Board(view: this, metrics: metrics);
             final List<Widget> content;
+            Widget? dockedIdea;
             if (!tablet) {
               content = [
                 heading,
@@ -162,15 +163,18 @@ class MomentsPairsView extends StatelessWidget {
                         heading,
                         const SizedBox(height: gmMSheetInset),
                         boardWidget,
-                        if (ideaBox != null && finish == null) ...[
-                          const SizedBox(height: gmMSheetInset),
-                          ideaBox,
-                        ],
                       ],
                     ),
                   ),
                 ),
               ];
+              // As the hi-fi: the idea sits at the bottom of the sheet and
+              // the board is centred in the room above it.
+              if (ideaBox != null && finish == null) {
+                dockedIdea = Center(
+                  child: SizedBox(width: metrics.width, child: ideaBox),
+                );
+              }
             } else {
               final column = ideaBox != null && ideaOpen;
               final groupWidth =
@@ -246,10 +250,11 @@ class MomentsPairsView extends StatelessWidget {
                     child: Padding(
                       // As the hi-fi: just under the status bar, the sheet
                       // a little further below.
-                      padding: const EdgeInsets.fromLTRB(
-                        gmMBoxInset,
+                      // On iPad the hi-fi keeps 24 from the sides.
+                      padding: EdgeInsets.fromLTRB(
+                        tablet ? gmMSheetInset : gmMBoxInset,
                         gmMStackTight,
-                        gmMBoxInset,
+                        tablet ? gmMSheetInset : gmMBoxInset,
                         gmMSheetInset,
                       ),
                       child: _topRow(l10n),
@@ -270,18 +275,49 @@ class MomentsPairsView extends StatelessWidget {
                         child: Column(
                           children: [
                             Expanded(
-                              child: SingleChildScrollView(
-                                padding: const EdgeInsets.fromLTRB(
-                                  gmMSheetInset,
-                                  gmMSheetInset,
-                                  gmMSheetInset,
-                                  gmMSheetInset,
-                                ),
-                                child: Column(
-                                  crossAxisAlignment:
-                                      CrossAxisAlignment.stretch,
-                                  children: content,
-                                ),
+                              child: LayoutBuilder(
+                                builder: (context, area) =>
+                                    SingleChildScrollView(
+                                      padding: const EdgeInsets.all(
+                                        gmMSheetInset,
+                                      ),
+                                      child: dockedIdea == null
+                                          ? Column(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.stretch,
+                                              children: content,
+                                            )
+                                          : ConstrainedBox(
+                                              constraints: BoxConstraints(
+                                                minHeight: max(
+                                                  0,
+                                                  area.maxHeight -
+                                                      gmMSheetInset * 2,
+                                                ),
+                                              ),
+                                              // The board sits centred above
+                                              // the idea, which keeps to the
+                                              // bottom.
+                                              child: Column(
+                                                mainAxisAlignment:
+                                                    MainAxisAlignment
+                                                        .spaceBetween,
+                                                crossAxisAlignment:
+                                                    CrossAxisAlignment.stretch,
+                                                children: [
+                                                  const SizedBox.shrink(),
+                                                  ...content,
+                                                  Padding(
+                                                    padding:
+                                                        const EdgeInsets.only(
+                                                          top: gmMSheetInset,
+                                                        ),
+                                                    child: dockedIdea,
+                                                  ),
+                                                ],
+                                              ),
+                                            ),
+                                    ),
                               ),
                             ),
                             if (finish != null)

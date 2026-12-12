@@ -327,6 +327,26 @@ void main() {
       expect(idea.top, greaterThan(board.bottom));
     });
 
+    testWidgets('upright: as the hi-fi, the idea keeps to the bottom of the '
+        'sheet and the board is centred above it', (tester) async {
+      await _pump(tester, _board(), size: portrait);
+      final tiles = columnsOf(tester);
+      final board = tiles.fold<Rect>(
+        tiles.first,
+        (a, b) => a.expandToInclude(b),
+      );
+      final heading = tester.getRect(find.text('Find the two that match'));
+      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      expect(portrait.height - idea.bottom, gmMSheetInset);
+      final sheetTop = tester
+          .getTopLeft(find.byType(SingleChildScrollView).first)
+          .dy;
+      final above = heading.top - (sheetTop + gmMSheetInset);
+      final below = idea.top - gmMSheetInset - board.bottom;
+      expect(above, closeTo(below, 1));
+      expect(above, greaterThan(gmMSheetInset));
+    });
+
     testWidgets('upright: 12 tiles are 4 × 3, 8 tiles 4 × 2', (tester) async {
       for (final (pairs, rows) in [(6, 3), (4, 2)]) {
         await _pump(tester, _board(pairs), size: portrait);
