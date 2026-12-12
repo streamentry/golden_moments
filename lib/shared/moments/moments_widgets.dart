@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
+import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:material_ui/material_ui.dart';
 
 // ── Shared building blocks ──────────
@@ -267,11 +268,16 @@ class MomentsPrimaryButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    // Align loosens a parent's stretch so the 400 cap holds inside sheets.
+    // On a tablet the column is already narrow (at most 560) and every button
+    // in it is the column's full width, as on iPhone. A wide phone (landscape)
+    // keeps the 400 cap; Align loosens a parent's stretch so it holds.
+    final tablet = MomentsFormFactor.from(context).isTablet;
     return Align(
       heightFactor: 1,
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
+        constraints: BoxConstraints(
+          maxWidth: tablet ? double.infinity : gmMButtonMaxWidth,
+        ),
         child: SizedBox(
           width: double.infinity,
           child: _Pressable(

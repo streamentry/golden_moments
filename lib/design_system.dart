@@ -988,7 +988,8 @@ const double gmMLedge = 4; // hard bottom edge on every Moments pressable block
 const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
 // Idle-hint fade for the other tiles: still clearly visible and tappable.
 const double gmMDimmedOpacity = 0.45;
-// Buttons never stretch past this width on iPad.
+// The player's main button never stretches past this on a wide phone; on an
+// iPad every button is the full width of its (already narrow) column.
 const double gmMButtonMaxWidth = 400;
 // The player sheet never grows wider than this on iPad.
 const double gmMSheetMaxWidth = 640;

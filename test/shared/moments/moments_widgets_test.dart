@@ -138,7 +138,7 @@ void main() {
       );
     });
 
-    testWidgets('primary button never stretches past 400 on iPad', (
+    testWidgets('primary button never stretches past 400 on a wide phone', (
       tester,
     ) async {
       await _pump(
@@ -146,7 +146,7 @@ void main() {
         const MomentsSheet(
           children: [MomentsPrimaryButton(label: 'Start', onTap: _noop)],
         ),
-        size: const Size(1180, 820),
+        size: const Size(844, 390),
       );
       expect(
         tester
@@ -160,6 +160,35 @@ void main() {
         lessThanOrEqualTo(gmMButtonMaxWidth),
       );
     });
+
+    for (final size in const [Size(820, 1180), Size(1180, 820)]) {
+      testWidgets('on an iPad $size every button is the column width', (
+        tester,
+      ) async {
+        await _pump(
+          tester,
+          const SizedBox(
+            width: gmMTabletSideColumn,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                MomentsPrimaryButton(label: 'Start', onTap: _noop),
+                MomentsOutlineButton(label: 'Go', onTap: _noop),
+              ],
+            ),
+          ),
+          size: size,
+        );
+        expect(
+          tester.getSize(find.byType(MomentsPrimaryButton)).width,
+          gmMTabletSideColumn,
+        );
+        expect(
+          tester.getSize(find.byType(MomentsOutlineButton)).width,
+          gmMTabletSideColumn,
+        );
+      });
+    }
 
     testWidgets('player controls are at least 56', (tester) async {
       await _pump(
