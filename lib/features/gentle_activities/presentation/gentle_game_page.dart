@@ -9,6 +9,7 @@ import 'package:golden_moments/features/gentle_activities/data/high_contrast_set
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -482,10 +483,34 @@ class _GentleGamePageState extends State<GentleGamePage> {
         ideaOpen: ideaOpen,
         finishKey: _playAgainKey,
         onTile: _tap,
-        onTakeBreak: () => Navigator.of(context).maybePop(),
+        onTakeBreak: () => unawaited(_takeBreak()),
         onToggleIdea: () => setState(() => _ideaOpen = !ideaOpen),
         onPlayAgain: _restart,
         onDone: () => Navigator.of(context).maybePop(),
+      ),
+    );
+  }
+
+  /// Moments redesign: saves the board, then shows the break screen over
+  /// it. Carry on returns to this very board; Go to home leaves the game.
+  Future<void> _takeBreak() async {
+    final board = _board;
+    // Exactly when _persist writes the board, so the screen never claims a
+    // save that did not happen.
+    final saved =
+        _resumeSettled && board != null && board.hasProgress && !board.complete;
+    _persist();
+    await Navigator.of(context).push<void>(
+      PageRouteBuilder<void>(
+        transitionDuration: const Duration(milliseconds: gmMDurationTransition),
+        reverseTransitionDuration: const Duration(
+          milliseconds: gmMDurationTransition,
+        ),
+        pageBuilder: (context, _, _) => _MomentsBreakPage(saved: saved),
+        transitionsBuilder: (context, animation, _, child) =>
+            MediaQuery.disableAnimationsOf(context)
+            ? child
+            : FadeTransition(opacity: animation, child: child),
       ),
     );
   }
@@ -902,4 +927,29 @@ class _SteadyHeight extends StatelessWidget {
       );
     },
   );
+}
+
+/// The break screen route in the player theme, following high contrast.
+class _MomentsBreakPage extends StatelessWidget {
+  const new({required this.saved});
+
+  final bool saved;
+
+  @override
+  Widget build(BuildContext context) {
+    final highContrast = context.watch<HighContrastSetting?>()?.enabled;
+    return Theme(
+      data: gmBuildMomentsTheme(
+        highContrast: highContrast ?? false,
+        area: GmMomentsArea.player,
+      ),
+      child: MomentsBreakView(
+        saved: saved,
+        // The board underneath was never touched: the same pictures, in the
+        // same places, with the same pairs found.
+        onCarryOn: () => Navigator.of(context).pop(),
+        onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+      ),
+    );
+  }
 }

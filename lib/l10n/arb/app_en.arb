@@ -2304,5 +2304,21 @@
   "momentsHide": "Hide",
   "@momentsHide": {
     "description": "Moments redesign. Folds the conversation idea box."
+  },
+  "momentsBreakTitle": "Let’s rest a while.",
+  "@momentsBreakTitle": {
+    "description": "Moments redesign. Title of the break screen, shown when the person chooses to take a break from an activity."
+  },
+  "momentsBreakSaved": "Your place is saved.",
+  "@momentsBreakSaved": {
+    "description": "Moments redesign. Line on the break screen, shown only when the unfinished board was actually saved."
+  },
+  "momentsCarryOn": "Carry on",
+  "@momentsCarryOn": {
+    "description": "Moments redesign. Main button on the break screen: goes back to the same board."
+  },
+  "momentsGoHome": "Go to home",
+  "@momentsGoHome": {
+    "description": "Moments redesign. Button on the break screen: goes back to the Home screen."
   }
 }
