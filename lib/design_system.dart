@@ -873,3 +873,492 @@ extension GmAccessible on BuildContext {
 
 ///////////////////////////////////////////////////////////////////////////////
 /// See DESIGN.md › Components for usage.
+
+///////////////////////////////////////////////////////////////////////////////
+/// 7. MOMENTS REDESIGN  (behind GM_REDESIGN compile flag)
+///////////////////////////////////////////////////////////////////////////////
+// Activate with: flutter run -d <device> --dart-define=GM_REDESIGN=true
+// When false (default) the app looks exactly as before this PR.
+const bool gmRedesign = bool.fromEnvironment('GM_REDESIGN');
+
+/// Which half of the screen the Moments theme is being applied to.
+/// Player: dark forest-green surfaces, gold actions.
+/// Carer: warm parchment surfaces, forest-green actions.
+enum GmMomentsArea { player, carer }
+
+// ── Font families ──────────────────────────────────────────────────────────
+/// Atkinson Hyperlegible Next v2.001 (variable, OFL 1.1) – all UI text.
+const gmMFontFamily = 'Atkinson Hyperlegible Next';
+
+/// Charis SIL Bold (OFL 1.1) – display/scene-title role only.
+const gmMDisplayFontFamily = 'Charis SIL';
+
+// ── Dynamic Type caps ──────────────────────────────────────────────────────
+// Max rendered size (pt/dp/px) so play screens need not scroll at large text.
+// Apply at the widget level by clamping MediaQuery.textScaler per role.
+const double gmMCapDisplay = 47;
+const double gmMCapTitle = 34;
+const double gmMCapLead = 43;
+const double gmMCapButton = 29;
+const double gmMCapLabel = 26;
+const double gmMCapBody = 59; // body scales freely to aid legibility
+const double gmMCapSmall = 23;
+
+// ── Player area – standard ─────────────────────────────────────────────────
+const gmMPlayerSceneFade = Color(0xFF13422C); // page/scene background
+const gmMPlayerSheet = Color(0xFF1E5A39); // card / sheet surface
+const gmMPlayerSheetTexture = Color(0xFF155332); // inner texture layer
+const gmMPlayerRaised = Color(0xFF13422C); // raised element over sheet
+const gmMPlayerTile = Color(0xFF0F2B18); // tile face
+const gmMPlayerTileEdge = Color(0xFF001A08); // deep edge / ledge
+const gmMPlayerSelected = Color(0xFFFFFFFF); // selected ring / fill
+const gmMPlayerTextPrimary = Color(0xFFFFFFFF); // primary text on green
+const gmMPlayerTextSecondary = Color(0xFFFBF7E7); // secondary / caption
+const gmMPlayerTextOnLight = Color(0xFF0F2B18); // dark text on gold/white
+const gmMPlayerActionPrimary = Color(0xFFFFD86C); // gold button fill
+const gmMPlayerActionTexture = Color(0xFFF5CE62); // inner texture on button
+const gmMPlayerActionEdge = Color(0xFFF39430); // bottom ledge edge
+const gmMPlayerActionPressed = Color(0xFFFFECAC); // pressed / highlighted
+const gmMPlayerActionLabel = Color(0xFF0F2B18); // text on gold button
+const gmMPlayerSecondaryLine = Color(0xFFFBF7E7); // hairline / divider
+const gmMPlayerChip = Color(0xFF1E5A39); // chip background
+const gmMPlayerChipEdge = Color(0xFF13422C); // chip border
+const gmMPlayerMatchedBadge = Color(0xFFFFD86C); // match checkmark circle
+const gmMPlayerFocus = Color(0xFFFFD86C); // focus ring
+
+// ── Player area – high-contrast overrides ─────────────────────────────────
+const gmMPlayerSheetHc = Color(0xFF13422C);
+const gmMPlayerSheetTextureHc = Color(0xFF13422C);
+const gmMPlayerRaisedHc = Color(0xFF0F2B18);
+const gmMPlayerTextSecondaryHc = Color(0xFFFFFFFF);
+const gmMPlayerActionPrimaryHc = Color(0xFFFFECAC);
+const gmMPlayerActionTextureHc = Color(0xFFFFECAC);
+const gmMPlayerActionPressedHc = Color(0xFFFFF7CE);
+const gmMPlayerSecondaryLineHc = Color(0xFFFFFFFF);
+const gmMPlayerChipHc = Color(0xFF13422C);
+const gmMPlayerChipEdgeHc = Color(0xFF0F2B18);
+
+// ── Carer area – standard ──────────────────────────────────────────────────
+const gmMCarerBg = Color(0xFFFBF7E7); // warm parchment page
+const gmMCarerSurface = Color(0xFFFFFFFF); // card / sheet surface
+const gmMCarerText = Color(0xFF0F2B18); // primary text
+const gmMCarerTextSecondary = Color(0xFF4D4F3F); // caption / helper
+const gmMCarerBorder = Color(0xFF7C7C68); // resting border (≥3:1)
+const gmMCarerDivider = Color(0xFFE5DDBD); // section divider
+const gmMCarerAction = Color(0xFF1E5A39); // button / link fill
+const gmMCarerActionLabel = Color(0xFFFFFFFF); // text on green button
+const gmMCarerFocus = Color(0xFF9B4900); // focus ring
+const gmMCarerSelectedBg = Color(0xFFEFFCE2); // selected item highlight
+const gmMCarerError = Color(0xFF8F2D24); // error text / icon
+
+// ── Carer area – high-contrast overrides ──────────────────────────────────
+const gmMCarerBgHc = Color(0xFFFFFFFF);
+const gmMCarerTextHc = Color(0xFF001A08);
+const gmMCarerTextSecondaryHc = Color(0xFF373A2C);
+const gmMCarerBorderHc = Color(0xFF4D4F3F);
+const gmMCarerDividerHc = Color(0xFF7C7C68);
+const gmMCarerActionHc = Color(0xFF13422C);
+const gmMCarerFocusHc = Color(0xFF0F2B18);
+const gmMCarerSelectedBgHc = Color(0xFFE0F6CB);
+const gmMCarerErrorHc = Color(0xFF7A231B);
+
+// ── Feedback (shared across both areas) ───────────────────────────────────
+const gmMFbErrorText = Color(0xFF8F2D24);
+const gmMFbErrorBg = Color(0xFFFBEAE6);
+const gmMFbWarningText = Color(0xFF5D2400);
+const gmMFbWarningBg = Color(0xFFFFF7CE);
+const gmMFbInfoText = Color(0xFF274B76);
+const gmMFbInfoBg = Color(0xFFE6EEF8);
+
+// ── Spacing (4pt grid) ─────────────────────────────────────────────────────
+const double gmMSheetMargin = 8;
+const double gmMSheetInset = 24;
+const double gmMBoxInset = 16;
+const double gmMStackTight = 8;
+const double gmMStack = 12;
+const double gmMSection = 20;
+const double gmMTileGap = 12;
+const double gmMTileInset = 8;
+const double gmMChipInsetX = 16;
+
+// ── Radii ──────────────────────────────────────────────────────────────────
+const double gmMRadiusSheet = 48;
+const double gmMRadiusTile = 28;
+const double gmMRadiusTileImage = 20;
+const double gmMRadiusBox = 24;
+const double gmMRadiusThumb = 20;
+// Buttons, chips and badges use StadiumBorder (pill = full radius).
+
+// ── Strokes ────────────────────────────────────────────────────────────────
+const double gmMStrokeHairline = 1;
+const double gmMStrokeControl = 2;
+const double gmMStrokeIcon = 2.5;
+const double gmMStrokeCarerRule = 4;
+const double gmMStrokeSelected = 4;
+const double gmMStrokeFocus = 4;
+const double gmMStrokeFocusGap = 3;
+
+// ── Sizes ──────────────────────────────────────────────────────────────────
+const double gmMTileMin = 120;
+const double gmMBadgeSize = 36;
+const double gmMIconSize = 24;
+const double gmMPlayerIconSize = 28;
+
+// ── Motion ─────────────────────────────────────────────────────────────────
+const int gmMDurationFeedback = 150;
+const int gmMDurationTransition = 200;
+const Curve gmMCurve = Cubic(0.2, 0, 0, 1);
+// reduced-motion: 0ms, fades only (never translate/scale).
+
+// ── Text theme helper ──────────────────────────────────────────────────────
+TextTheme _gmMTextTheme(Color onSurface) {
+  TextStyle body(double size, FontWeight weight, double height) => TextStyle(
+    fontFamily: gmMFontFamily,
+    fontSize: size,
+    fontWeight: weight,
+    height: height,
+    color: onSurface,
+    letterSpacing: 0,
+  );
+  TextStyle display(double size, double height) => TextStyle(
+    fontFamily: gmMDisplayFontFamily,
+    fontFamilyFallback: const [gmMFontFamily],
+    fontSize: size,
+    fontWeight: FontWeight.w700,
+    height: height,
+    color: onSurface,
+    letterSpacing: 0,
+  );
+
+  return TextTheme(
+    // Charis SIL: scene/display titles only
+    displayLarge: display(40, 1.08), // moments-display
+    displayMedium: display(40, 1.08),
+    displaySmall: display(40, 1.08),
+    // Atkinson Bold: section and app-bar titles
+    headlineLarge: body(28, FontWeight.w700, 1.15), // moments-title
+    headlineMedium: body(28, FontWeight.w700, 1.15),
+    headlineSmall: body(24, FontWeight.w400, 1.3), // moments-lead
+    titleLarge: body(28, FontWeight.w700, 1.15), // moments-title
+    titleMedium: body(19, FontWeight.w700, 1.2), // moments-label
+    titleSmall: body(17, FontWeight.w700, 1.2), // moments-small (floor)
+    // Atkinson Regular: reading text
+    bodyLarge: body(19, FontWeight.w400, 1.35), // moments-body
+    bodyMedium: body(19, FontWeight.w400, 1.35),
+    bodySmall: body(17, FontWeight.w700, 1.2), // moments-small (floor)
+    // Atkinson Bold: interactive labels
+    labelLarge: body(22, FontWeight.w700, 1), // moments-button
+    labelMedium: body(19, FontWeight.w700, 1.2), // moments-label
+    labelSmall: body(17, FontWeight.w700, 1.2), // moments-small (floor)
+  );
+}
+
+// ── Theme builder ──────────────────────────────────────────────────────────
+
+/// Builds a Material [ThemeData] from the Moments design tokens.
+///
+/// [area] selects the player (dark forest-green) or carer (warm parchment)
+/// palette. [highContrast] applies the HC overrides documented in DESIGN.md.
+///
+/// The player area uses dark surfaces with gold actions; its ColorScheme
+/// brightness is [Brightness.dark]. The app always runs at
+/// [ThemeMode.light] — the dark-green player look is a design choice, not
+/// system dark mode. Carer DARK mode is deferred.
+ThemeData gmBuildMomentsTheme({
+  required bool highContrast,
+  required GmMomentsArea area,
+}) => switch (area) {
+  GmMomentsArea.player => _gmMPlayerTheme(highContrast: highContrast),
+  GmMomentsArea.carer => _gmMCarerTheme(highContrast: highContrast),
+};
+
+ThemeData _gmMPlayerTheme({required bool highContrast}) {
+  final sheet = highContrast ? gmMPlayerSheetHc : gmMPlayerSheet;
+  final actionPrimary = highContrast
+      ? gmMPlayerActionPrimaryHc
+      : gmMPlayerActionPrimary;
+  final actionPressed = highContrast
+      ? gmMPlayerActionPressedHc
+      : gmMPlayerActionPressed;
+  final textSecondary = highContrast
+      ? gmMPlayerTextSecondaryHc
+      : gmMPlayerTextSecondary;
+  final secondaryLine = highContrast
+      ? gmMPlayerSecondaryLineHc
+      : gmMPlayerSecondaryLine;
+  final raised = highContrast ? gmMPlayerRaisedHc : gmMPlayerRaised;
+  final chipEdge = highContrast ? gmMPlayerChipEdgeHc : gmMPlayerChipEdge;
+
+  final scheme = ColorScheme(
+    brightness: Brightness.dark,
+    primary: actionPrimary,
+    onPrimary: gmMPlayerActionLabel,
+    primaryContainer: actionPressed,
+    onPrimaryContainer: gmMPlayerActionLabel,
+    secondary: secondaryLine,
+    onSecondary: gmMPlayerTextOnLight,
+    secondaryContainer: raised,
+    onSecondaryContainer: gmMPlayerTextPrimary,
+    tertiary: gmMPlayerMatchedBadge,
+    onTertiary: gmMPlayerTextOnLight,
+    tertiaryContainer: gmMPlayerTile,
+    onTertiaryContainer: gmMPlayerTextPrimary,
+    error: gmMFbErrorText,
+    onError: Colors.white,
+    errorContainer: gmMFbErrorBg,
+    onErrorContainer: gmMFbErrorText,
+    surface: sheet,
+    onSurface: gmMPlayerTextPrimary,
+    onSurfaceVariant: textSecondary,
+    surfaceContainerLowest: gmMPlayerSceneFade,
+    surfaceContainerLow: gmMPlayerSceneFade,
+    surfaceContainer: sheet,
+    surfaceContainerHigh: raised,
+    surfaceContainerHighest: gmMPlayerTile,
+    outline: secondaryLine,
+    outlineVariant: chipEdge,
+    inverseSurface: gmMPlayerSelected,
+    onInverseSurface: gmMPlayerTextOnLight,
+    scrim: Colors.black,
+  );
+
+  final text = _gmMTextTheme(gmMPlayerTextPrimary);
+  const pill = StadiumBorder();
+  const buttonPadding = EdgeInsets.symmetric(
+    horizontal: gmMSheetInset,
+    vertical: gmMStackTight,
+  );
+
+  return ThemeData(
+    colorScheme: scheme,
+    fontFamily: gmMFontFamily,
+    useMaterial3: true,
+    textTheme: text,
+    scaffoldBackgroundColor: gmMPlayerSceneFade,
+    dividerColor: scheme.outlineVariant,
+    iconTheme: const IconThemeData(
+      color: gmMPlayerTextPrimary,
+      size: gmMPlayerIconSize,
+    ),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(
+        minimumSize: const Size(
+          gmMTileMin,
+          gmMTileMin,
+        ), // 120×64 player primary
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        minimumSize: const Size(gmMTileMin, 56),
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style:
+          OutlinedButton.styleFrom(
+            minimumSize: const Size(gmMTileMin, 56),
+            padding: buttonPadding,
+            textStyle: text.labelLarge,
+            foregroundColor: actionPrimary,
+            shape: pill,
+          ).copyWith(
+            side: WidgetStateProperty.resolveWith(
+              (states) => BorderSide(
+                width: gmMStrokeControl,
+                color: states.contains(WidgetState.disabled)
+                    ? scheme.onSurface.withValues(alpha: 0.24)
+                    : actionPrimary,
+              ),
+            ),
+          ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        minimumSize: const Size(gmMTileMin, 56),
+        padding: const EdgeInsets.symmetric(horizontal: gmMBoxInset),
+        textStyle: text.labelLarge,
+        foregroundColor: actionPrimary,
+        shape: pill,
+      ),
+    ),
+    chipTheme: ChipThemeData(
+      labelStyle: text.labelMedium,
+      backgroundColor: highContrast ? gmMPlayerChipHc : gmMPlayerChip,
+      selectedColor: actionPressed,
+      checkmarkColor: gmMPlayerActionLabel,
+      side: BorderSide(color: chipEdge, width: gmMStrokeControl),
+      shape: const StadiumBorder(),
+      padding: const EdgeInsets.symmetric(horizontal: gmMChipInsetX),
+    ),
+    cardTheme: CardThemeData(
+      color: sheet,
+      surfaceTintColor: Colors.transparent,
+      shadowColor: Colors.transparent,
+      elevation: 0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(gmMRadiusTile),
+        side: BorderSide(color: chipEdge),
+      ),
+    ),
+  );
+}
+
+ThemeData _gmMCarerTheme({required bool highContrast}) {
+  final bg = highContrast ? gmMCarerBgHc : gmMCarerBg;
+  final carerText = highContrast ? gmMCarerTextHc : gmMCarerText;
+  final textSecondary = highContrast
+      ? gmMCarerTextSecondaryHc
+      : gmMCarerTextSecondary;
+  final border = highContrast ? gmMCarerBorderHc : gmMCarerBorder;
+  final divider = highContrast ? gmMCarerDividerHc : gmMCarerDivider;
+  final action = highContrast ? gmMCarerActionHc : gmMCarerAction;
+  final error = highContrast ? gmMCarerErrorHc : gmMCarerError;
+  final selectedBg = highContrast ? gmMCarerSelectedBgHc : gmMCarerSelectedBg;
+  final focus = highContrast ? gmMCarerFocusHc : gmMCarerFocus;
+
+  final scheme = ColorScheme(
+    brightness: Brightness.light,
+    primary: action,
+    onPrimary: gmMCarerActionLabel,
+    primaryContainer: selectedBg,
+    onPrimaryContainer: carerText,
+    secondary: focus,
+    onSecondary: gmMCarerActionLabel,
+    secondaryContainer: selectedBg,
+    onSecondaryContainer: carerText,
+    tertiary: gmMFbInfoText,
+    onTertiary: Colors.white,
+    tertiaryContainer: gmMFbInfoBg,
+    onTertiaryContainer: gmMFbInfoText,
+    error: error,
+    onError: Colors.white,
+    errorContainer: gmMFbErrorBg,
+    onErrorContainer: error,
+    surface: gmMCarerSurface,
+    onSurface: carerText,
+    onSurfaceVariant: textSecondary,
+    surfaceContainerLowest: bg,
+    surfaceContainerLow: bg,
+    surfaceContainer: gmMCarerSurface,
+    surfaceContainerHigh: gmMCarerSurface,
+    surfaceContainerHighest: selectedBg,
+    outline: border,
+    outlineVariant: divider,
+    inverseSurface: carerText,
+    onInverseSurface: bg,
+    scrim: Colors.black,
+  );
+
+  final text = _gmMTextTheme(carerText);
+  const pill = StadiumBorder();
+  const buttonPadding = EdgeInsets.symmetric(
+    horizontal: gmMSheetInset,
+    vertical: gmMStackTight,
+  );
+
+  return ThemeData(
+    colorScheme: scheme,
+    fontFamily: gmMFontFamily,
+    useMaterial3: true,
+    textTheme: text,
+    scaffoldBackgroundColor: bg,
+    dividerColor: divider,
+    iconTheme: IconThemeData(color: carerText, size: gmMIconSize),
+    appBarTheme: AppBarTheme(
+      backgroundColor: WidgetStateColor.resolveWith(
+        (states) =>
+            states.contains(WidgetState.scrolledUnder) ? gmMCarerSurface : bg,
+      ),
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      scrolledUnderElevation: 0,
+      toolbarHeight: gmTargetHero,
+      iconTheme: IconThemeData(color: carerText, size: gmMIconSize),
+      actionsIconTheme: IconThemeData(color: carerText, size: gmMIconSize),
+      titleTextStyle: text.titleLarge,
+    ),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(
+        minimumSize: const Size(gmTargetMin * 2, 56),
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        minimumSize: const Size(gmTargetMin * 2, 56),
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style:
+          OutlinedButton.styleFrom(
+            minimumSize: const Size(gmTargetMin * 2, 56),
+            padding: buttonPadding,
+            textStyle: text.labelLarge,
+            foregroundColor: action,
+            shape: pill,
+          ).copyWith(
+            side: WidgetStateProperty.resolveWith(
+              (states) => BorderSide(
+                width: gmMStrokeControl,
+                color: states.contains(WidgetState.disabled)
+                    ? scheme.onSurface.withValues(alpha: 0.24)
+                    : action,
+              ),
+            ),
+          ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        minimumSize: const Size(gmTargetMin, 56),
+        padding: const EdgeInsets.symmetric(horizontal: gmMBoxInset),
+        textStyle: text.labelLarge,
+        foregroundColor: action,
+        shape: pill,
+      ),
+    ),
+    chipTheme: ChipThemeData(
+      labelStyle: text.labelMedium,
+      backgroundColor: bg,
+      selectedColor: selectedBg,
+      checkmarkColor: carerText,
+      side: BorderSide(color: border),
+      shape: const StadiumBorder(),
+      padding: const EdgeInsets.symmetric(horizontal: gmMChipInsetX),
+    ),
+    cardTheme: CardThemeData(
+      color: gmMCarerSurface,
+      surfaceTintColor: Colors.transparent,
+      shadowColor: Colors.transparent,
+      elevation: 0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(gmMRadiusBox),
+        side: BorderSide(color: border),
+      ),
+    ),
+    dialogTheme: DialogThemeData(
+      insetPadding: const EdgeInsets.symmetric(
+        horizontal: gmMBoxInset,
+        vertical: gmMSheetInset,
+      ),
+      backgroundColor: gmMCarerSurface,
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      titleTextStyle: text.headlineSmall,
+      contentTextStyle: text.bodyLarge,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(gmMRadiusSheet),
+      ),
+    ),
+  );
+}
