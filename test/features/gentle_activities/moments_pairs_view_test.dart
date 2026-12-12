@@ -55,6 +55,8 @@ Future<void> _pump(
   bool ideaOpen = true,
   String? roundLabel,
   bool carryOn = false,
+  String idea = _idea,
+  EdgeInsets padding = EdgeInsets.zero,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -64,6 +66,8 @@ Future<void> _pump(
     MediaQuery(
       data: MediaQueryData(
         size: size,
+        padding: padding,
+        viewPadding: padding,
         textScaler: TextScaler.linear(textScale),
       ),
       child: MaterialApp(
@@ -78,7 +82,7 @@ Future<void> _pump(
           board: board,
           pictures: {for (final p in _pictures) p.id: p},
           keepVisible: keepVisible,
-          idea: _idea,
+          idea: idea,
           ideaOpen: ideaOpen,
           onTile: (i) => _calls.add('tile $i'),
           onTakeBreak: () => _calls.add('break'),
@@ -531,5 +535,102 @@ void main() {
         });
       }
     }
+  });
+
+  group('pinned bars and a steady board', () {
+    GentleBoard finished() {
+      final board = _board();
+      for (var i = 0; i < 2; i++) {
+        final first = board.cards.indexWhere((id) => id == _pictures[i].id);
+        board
+          ..tap(first)
+          ..tap(_partner(board, first));
+      }
+      return board;
+    }
+
+    // iPhone 17 and 17e with the home indicator.
+    for (final size in const [Size(402, 874), Size(390, 844)]) {
+      for (final carry in [true, false]) {
+        testWidgets('$size: finishing moves nothing above the board'
+            '${carry ? ' (Today)' : ''}', (tester) async {
+          const inset = EdgeInsets.only(top: 59, bottom: 34);
+          final label = carry ? 'Round 1 of 3' : null;
+          await _pump(
+            tester,
+            _board(),
+            size: size,
+            padding: inset,
+            roundLabel: label,
+            carryOn: carry,
+          );
+          final bar = tester.getRect(find.text('Take a break'));
+          final tiles = _tileRects(tester);
+          final heading = tester.getRect(find.text('Find the two that match'));
+          await _pump(
+            tester,
+            finished(),
+            size: size,
+            padding: inset,
+            roundLabel: label,
+            carryOn: carry,
+          );
+          expect(tester.takeException(), isNull);
+          expect(tester.getRect(find.text('Take a break')), bar);
+          expect(tester.getRect(find.text('All pairs together.')), heading);
+          expect(_tileRects(tester), tiles);
+          // The last button is fully on screen above the home indicator.
+          final last = find.text(carry ? 'Carry on' : 'Done for now');
+          expect(find.text(carry ? 'Carry on' : 'Play again'), findsOneWidget);
+          expect(
+            tester.getRect(last).bottom,
+            lessThanOrEqualTo(size.height - 34),
+          );
+          expect(last.hitTestable(), findsOneWidget);
+        });
+      }
+    }
+
+    testWidgets('tiles fill the sheet and ignore the idea length', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), idea: _idea);
+      final short = _tileRects(tester);
+      await _pump(tester, _board(), idea: '$_idea ' * 12);
+      expect(_tileRects(tester), short);
+      // Two columns across the sheet, 24 in from each side.
+      final left = short.map((r) => r.left).reduce((a, b) => a < b ? a : b);
+      final right = short.map((r) => r.right).reduce((a, b) => a > b ? a : b);
+      expect(left, closeTo(gmMSheetInset, 14));
+      expect(390 - right, closeTo(gmMSheetInset, 14));
+    });
+
+    testWidgets('at large text the board keeps its size and the bars stay', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), roundLabel: 'Round 1 of 3');
+      final tile = _tileRects(tester).first;
+      await _pump(tester, _board(), roundLabel: 'Round 1 of 3', textScale: 3.1);
+      expect(_tileRects(tester).first.width, tile.width);
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -600));
+      await tester.pump();
+      expect(find.text('Take a break').hitTestable(), findsOneWidget);
+      expect(find.text('Round 1 of 3').hitTestable(), findsOneWidget);
+    });
+
+    testWidgets('Take a break and the round chip share height and centre', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), roundLabel: 'Round 1 of 3');
+      final button = tester.getRect(
+        find.ancestor(
+          of: find.text('Take a break'),
+          matching: find.byType(AnimatedContainer),
+        ),
+      );
+      final chip = tester.getRect(find.byType(MomentsChip));
+      expect(chip.height, button.height);
+      expect(chip.center.dy, button.center.dy);
+    });
   });
 }

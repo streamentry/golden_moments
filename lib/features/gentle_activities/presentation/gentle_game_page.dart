@@ -88,7 +88,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
   bool _showIdeas = ConversationIdeasStore.lastKnown;
   int _idea = 0;
 
-  /// Play again, brought into view when the last pair is found.
+  /// Placed on the Moments end buttons.
   final GlobalKey _playAgainKey = GlobalKey();
 
   /// False until a saved board has been offered (or ruled out). Until then
@@ -245,11 +245,8 @@ class _GentleGamePageState extends State<GentleGamePage> {
     if (!wasComplete && board.complete) {
       unawaited(_recordCompletion());
       widget.onBoardComplete?.call();
-      if (gmRedesign) {
-        _revealPlayAgain();
-      } else {
-        _revealFinish();
-      }
+      // Moments pins its end buttons, so there is nothing to scroll to.
+      if (!gmRedesign) _revealFinish();
     }
   }
 
@@ -293,24 +290,6 @@ class _GentleGamePageState extends State<GentleGamePage> {
           ),
         );
       }
-    });
-  }
-
-  /// Moments redesign: the end buttons appear under the idea; scroll them
-  /// into view when the page is taller than the screen.
-  void _revealPlayAgain() {
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      final target = _playAgainKey.currentContext;
-      if (!mounted || target == null) return;
-
-      Scrollable.ensureVisible(
-        target,
-        alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
-        duration: MediaQuery.disableAnimationsOf(context)
-            ? Duration.zero
-            : const Duration(milliseconds: 300),
-        curve: Curves.easeOut,
-      );
     });
   }
 

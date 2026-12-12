@@ -398,11 +398,21 @@ class MomentsOutlineButton extends StatelessWidget {
 /// 56 high); without it, a status label ("Round 1 of 3": no ledge, at least
 /// 48 high, not announced as a button).
 class MomentsChip extends StatelessWidget {
-  const new({required this.label, super.key, this.icon, this.onTap});
+  const new({
+    required this.label,
+    super.key,
+    this.icon,
+    this.onTap,
+    this.minHeight = gmTargetMin,
+  });
 
   final String label;
   final GmMIcon? icon;
   final VoidCallback? onTap;
+
+  /// The least height of a status chip (a button is at least 56 anyway), so
+  /// it can match the button it sits beside.
+  final double minHeight;
 
   @override
   Widget build(BuildContext context) {
@@ -423,7 +433,7 @@ class MomentsChip extends StatelessWidget {
     );
     if (onTap == null) {
       return Container(
-        constraints: const BoxConstraints(minHeight: gmTargetMin),
+        constraints: BoxConstraints(minHeight: minHeight),
         padding: padding,
         decoration: ShapeDecoration(
           color: scheme.surface,
