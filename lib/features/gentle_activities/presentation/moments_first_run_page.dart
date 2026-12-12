@@ -107,6 +107,10 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
         : const Duration(milliseconds: gmMDurationTransition);
     return AnimatedSwitcher(
       duration: duration,
+      // Fade through, not across: the step that is left goes at once and
+      // the next one fades in, so two steps never show through each other
+      // (the step 2 tiles drawn over the step 1 cards mid-fade).
+      switchOutCurve: const Threshold(1),
       child: KeyedSubtree(key: ValueKey(_phase), child: _step(context)),
     );
   }

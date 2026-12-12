@@ -240,6 +240,24 @@ void main() {
     expect(tester.getRect(find.text('Skip')), step1);
   });
 
+  testWidgets('moving to step 2 never shows the two steps through each '
+      'other', (tester) async {
+    await _pump(tester);
+    await tester.tap(find.text('Mum or Dad'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: gmMDurationTransition ~/ 2));
+    // Mid-change step 1 is already gone; only step 2 is fading in.
+    final leaving = find.ancestor(
+      of: find.text('Who will play with you?'),
+      matching: find.byType(FadeTransition),
+    );
+    if (leaving.evaluate().isNotEmpty) {
+      expect(tester.widget<FadeTransition>(leaving.first).opacity.value, 0);
+    }
+    await tester.pumpAndSettle();
+    expect(find.text('Who will play with you?'), findsNothing);
+  });
+
   group('step 2: what they enjoy', () {
     testWidgets('shows six tiles, the line and a plain Continue', (
       tester,
