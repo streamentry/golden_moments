@@ -128,7 +128,7 @@ class _PlayerSamples extends StatelessWidget {
                 icon: GmMIcon.pause,
                 onTap: tap,
               ),
-              MomentsOutlineButton(label: 'Hide', onTap: tap),
+              MomentsOutlineButton(compact: true, label: 'Hide', onTap: tap),
               MomentsChip(label: 'For carers', icon: GmMIcon.carer, onTap: tap),
               const MomentsChip(label: 'Round 1 of 3'),
             ],
@@ -190,7 +190,11 @@ class _PlayerSamples extends StatelessWidget {
           MomentsPromptBox(
             title: 'Conversation idea',
             body: 'Ask: “What colour flowers do you like best?”',
-            action: MomentsOutlineButton(label: 'Hide', onTap: tap),
+            action: MomentsOutlineButton(
+              compact: true,
+              label: 'Hide',
+              onTap: tap,
+            ),
           ),
         ],
       ),

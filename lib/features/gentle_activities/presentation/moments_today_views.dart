@@ -95,6 +95,7 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
             title: l10n.momentsConversationIdea,
             body: _ideaOpen ? widget.idea : null,
             action: MomentsOutlineButton(
+              compact: true,
               label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
               onTap: () => setState(() => _ideaOpen = !_ideaOpen),
             ),

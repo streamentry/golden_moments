@@ -94,6 +94,7 @@ class MomentsPairsView extends StatelessWidget {
             title: l10n.momentsConversationIdea,
             body: ideaOpen ? idea : null,
             action: MomentsOutlineButton(
+              compact: true,
               label: ideaOpen ? l10n.momentsHide : l10n.momentsShow,
               onTap: onToggleIdea,
             ),
@@ -231,6 +232,7 @@ class MomentsPairsView extends StatelessWidget {
                                   alignment: AlignmentDirectional.topEnd,
                                   child: showIdeas
                                       ? MomentsOutlineButton(
+                                          compact: true,
                                           label: l10n.momentsShow,
                                           onTap: onToggleIdea,
                                         )

@@ -147,6 +147,7 @@ class _MomentsLookViewState extends State<MomentsLookView> {
             title: l10n.momentsConversationIdea,
             body: _ideaOpen ? idea : null,
             action: MomentsOutlineButton(
+              compact: true,
               label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
               onTap: () => setState(() => _ideaOpen = !_ideaOpen),
             ),

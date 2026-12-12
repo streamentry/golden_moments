@@ -346,12 +346,22 @@ class MomentsSecondaryButton extends StatelessWidget {
 
 /// A quiet secondary action ("Hide"): a 2 pt outline in the area's text
 /// colour, no fill, at least 56 high. Works in both areas.
+///
+/// The label is as large as a filled button's; [compact] keeps the small
+/// label for a control that sits beside text ("Hide", "Show").
 class MomentsOutlineButton extends StatelessWidget {
-  const new({required this.label, super.key, this.onTap, this.icon});
+  const new({
+    required this.label,
+    super.key,
+    this.onTap,
+    this.icon,
+    this.compact = false,
+  });
 
   final String label;
   final VoidCallback? onTap;
   final GmMIcon? icon;
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -372,8 +382,11 @@ class MomentsOutlineButton extends StatelessWidget {
         child: _IconLabel(
           label: label,
           icon: icon,
-          style: Theme.of(context).textTheme.labelSmall,
-          cap: gmMCapSmall,
+          // The same label size and weight as the filled button.
+          style: compact
+              ? Theme.of(context).textTheme.labelSmall
+              : Theme.of(context).textTheme.labelLarge,
+          cap: compact ? gmMCapSmall : gmMCapButton,
           color: color,
         ),
       ),
@@ -502,10 +515,12 @@ enum MomentsTileState {
   /// Resting: dark tile, picture and white label.
   idle,
 
-  /// The first pick of a pair: white tile, dark label and a tick badge.
+  /// Picked but not yet matched (one tile, or both after a mismatch): white
+  /// tile and dark label. No badge: a tick means matched only.
   selected,
 
-  /// Part of a found pair: resting colours plus a gold tick badge.
+  /// Part of a found pair: the picture dimmed and a gold tick badge, so a
+  /// match is never shown by colour alone.
   matched,
 
   /// Faded by the optional idle hint; still visible and tappable.
@@ -544,11 +559,21 @@ class MomentsPictureTile extends StatelessWidget {
     final selected = state == MomentsTileState.selected;
     final labelColor = selected ? scheme.onInverseSurface : scheme.onSurface;
 
-    final picture = ClipRRect(
+    final matched = state == MomentsTileState.matched;
+    Widget picture = ClipRRect(
       borderRadius: BorderRadius.circular(gmMRadiusTileImage),
       child: ColoredBox(
         color: faceDown ? scheme.surfaceContainerHigh : gmMPlayerTextSecondary,
-        child: faceDown || image == null
+        child: faceDown
+            ? CustomPaint(
+                painter: _TileBackPainter(
+                  base: scheme.surfaceContainerHigh,
+                  lattice: scheme.outlineVariant,
+                  ring: scheme.primary,
+                ),
+                child: const SizedBox.expand(),
+              )
+            : image == null
             ? const SizedBox.expand()
             : Image(
                 image: image!,
@@ -559,6 +584,7 @@ class MomentsPictureTile extends StatelessWidget {
               ),
       ),
     );
+    if (matched) picture = Opacity(opacity: gmMDimmedOpacity, child: picture);
 
     Widget tile = _Pressable(
       fill: selected ? scheme.inverseSurface : scheme.surfaceContainerHighest,
@@ -593,7 +619,7 @@ class MomentsPictureTile extends StatelessWidget {
       ),
     );
 
-    if (selected || state == MomentsTileState.matched) {
+    if (matched) {
       tile = Stack(
         children: [
           tile,
@@ -601,12 +627,7 @@ class MomentsPictureTile extends StatelessWidget {
             top: gmMTileInset,
             end: gmMTileInset,
             child: ExcludeSemantics(
-              child: _Badge(
-                fill: selected
-                    ? scheme.surfaceContainerHighest
-                    : scheme.tertiary,
-                tick: selected ? scheme.onSurface : scheme.onTertiary,
-              ),
+              child: _Badge(fill: scheme.tertiary, tick: scheme.onTertiary),
             ),
           ),
         ],
@@ -630,6 +651,62 @@ class MomentsPictureTile extends StatelessWidget {
       },
     );
   }
+}
+
+/// The back of a face-down tile: a quiet diamond lattice with a gold-ringed
+/// emblem in the middle, so it reads as a card waiting to be turned and not
+/// as an empty slot. Gold is a shape here, never text.
+class _TileBackPainter extends CustomPainter {
+  const new({required this.base, required this.lattice, required this.ring});
+
+  final Color base;
+  final Color lattice;
+  final Color ring;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final line = Paint()
+      ..color = lattice
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = gmMStrokeHairline * 2;
+    final step = size.shortestSide / 6;
+    for (var d = -size.height; d < size.width; d += step) {
+      canvas
+        ..drawLine(Offset(d, 0), Offset(d + size.height, size.height), line)
+        ..drawLine(Offset(d, size.height), Offset(d + size.height, 0), line);
+    }
+    final centre = size.center(Offset.zero);
+    final radius = size.shortestSide * 0.2;
+    // The emblem sits on a plain disc so the lattice does not cross it.
+    canvas
+      ..drawCircle(centre, radius, Paint()..color = base)
+      ..drawCircle(
+        centre,
+        radius,
+        Paint()
+          ..color = ring
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = gmMStrokeSelected * 0.75,
+      );
+    // Two soft petals inside the ring.
+    final petal = Paint()..color = ring;
+    final r = radius * 0.4;
+    canvas
+      ..drawCircle(centre + Offset(-r * 0.6, -r * 0.15), r, petal)
+      ..drawCircle(centre + Offset(r * 0.6, -r * 0.15), r, petal)
+      ..drawPath(
+        Path()
+          ..moveTo(centre.dx - r * 1.5, centre.dy + r * 0.2)
+          ..lineTo(centre.dx, centre.dy + r * 1.45)
+          ..lineTo(centre.dx + r * 1.5, centre.dy + r * 0.2)
+          ..close(),
+        petal,
+      );
+  }
+
+  @override
+  bool shouldRepaint(_TileBackPainter old) =>
+      old.base != base || old.lattice != lattice || old.ring != ring;
 }
 
 class _Badge extends StatelessWidget {

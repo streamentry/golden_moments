@@ -154,6 +154,13 @@ void main() {
     expect(tiles[a].state, MomentsTileState.selected);
     expect(tiles[b].state, MomentsTileState.selected);
     expect(_tileRects(tester), before);
+    // A wrong pair never carries the sign for a match.
+    expect(
+      find.byWidgetPredicate(
+        (w) => w is MomentsIcon && w.icon == GmMIcon.check,
+      ),
+      findsNothing,
+    );
   });
 
   testWidgets('every pair found: the end, with Play again and Done for now', (
