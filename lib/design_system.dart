@@ -907,6 +907,12 @@ const double gmMCapButton = 29;
 const double gmMCapLabel = 26;
 const double gmMCapBody = 59; // body scales freely to aid legibility
 const double gmMCapSmall = 23;
+// Carer area: every role scales as far as body text does (59 / 19), so a title
+// is never smaller than the rows under it. Where one word would not fit the
+// line, the text stops at the size that fits it (never split mid-word).
+const double gmMCarerTextScaleMax = gmMCapBody / 19;
+// From this text scale a carer row puts its value under its title.
+const double gmMCarerStackedScale = 1.3;
 
 // ── Player area – standard ─────────────────────────────────────────────────
 const gmMPlayerSceneFade = Color(0xFF13422C); // page/scene background
@@ -954,6 +960,11 @@ const gmMCarerActionLabel = Color(0xFFFFFFFF); // text on green button
 const gmMCarerFocus = Color(0xFF9B4900); // focus ring
 const gmMCarerSelectedBg = Color(0xFFEFFCE2); // selected item highlight
 const gmMCarerError = Color(0xFF8F2D24); // error text / icon
+// First-run choice card ("Who will play?"): cream-gold all over with a
+// gold-brown line and ledge, as in the hi-fi. The words carry the meaning.
+const gmMCarerChoice = Color(0xFFF6E7B0);
+const gmMCarerChoicePressed = Color(0xFFEEDB97);
+const gmMCarerChoiceEdge = Color(0xFFE6D18A);
 
 // ── Carer area – high-contrast overrides ──────────────────────────────────
 const gmMCarerBgHc = Color(0xFFFFFFFF);
@@ -965,6 +976,7 @@ const gmMCarerActionHc = Color(0xFF13422C);
 const gmMCarerFocusHc = Color(0xFF0F2B18);
 const gmMCarerSelectedBgHc = Color(0xFFE0F6CB);
 const gmMCarerErrorHc = Color(0xFF7A231B);
+const gmMCarerChoiceEdgeHc = Color(0xFF4D4F3F);
 
 // ── Feedback (shared across both areas) ───────────────────────────────────
 const gmMFbErrorText = Color(0xFF8F2D24);
@@ -1013,6 +1025,13 @@ const double gmMTabletTileMaxLandscape = 280;
 const double gmMCarerListWidth = 380;
 // "More themes" never stretches past this.
 const double gmMThemeMoreMaxWidth = 400;
+// First-run choice card: its least height and the person's square, which
+// is taller than the card and stands on its bottom edge.
+const double gmMChoiceMinHeight = 128;
+const double gmMChoiceFigure = 148;
+// First-run interest tile: the picture band's height (the picture is shown
+// whole on cream inside it).
+const double gmMInterestPhoto = 104;
 // Shade over the top of a scene so the status bar and chips stay legible.
 const double gmMSceneShadeOpacity = 0.6;
 // The barrier behind a centred card (the iPad carer gate) dims the whole
@@ -1030,6 +1049,7 @@ const double gmMRadiusThumb = 20;
 // ── Strokes ────────────────────────────────────────────────────────────────
 const double gmMStrokeHairline = 1;
 const double gmMStrokeControl = 2;
+const double gmMStrokeChoice = 1.5;
 const double gmMStrokeIcon = 2.5;
 const double gmMStrokeCarerRule = 4;
 const double gmMStrokeSelected = 4;
@@ -1262,6 +1282,7 @@ ThemeData _gmMCarerTheme({required bool highContrast}) {
   final error = highContrast ? gmMCarerErrorHc : gmMCarerError;
   final selectedBg = highContrast ? gmMCarerSelectedBgHc : gmMCarerSelectedBg;
   final focus = highContrast ? gmMCarerFocusHc : gmMCarerFocus;
+  final choiceEdge = highContrast ? gmMCarerChoiceEdgeHc : gmMCarerChoiceEdge;
 
   final scheme = ColorScheme(
     brightness: Brightness.light,
@@ -1282,6 +1303,10 @@ ThemeData _gmMCarerTheme({required bool highContrast}) {
     errorContainer: gmMFbErrorBg,
     onErrorContainer: error,
     surface: gmMCarerSurface,
+    // The first-run choice card: fill, pressed fill and its line and ledge.
+    secondaryFixed: gmMCarerChoice,
+    secondaryFixedDim: gmMCarerChoicePressed,
+    onSecondaryFixedVariant: choiceEdge,
     onSurface: carerText,
     onSurfaceVariant: textSecondary,
     surfaceContainerLowest: bg,

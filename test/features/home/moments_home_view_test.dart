@@ -274,6 +274,29 @@ void main() {
       expect(_calls, ['continue', 'again']);
     });
 
+    for (final round in [1, 2, 3]) {
+      testWidgets('round $round fills $round of the three dots', (
+        tester,
+      ) async {
+        await _pump(tester, todayRound: round);
+        final dots = tester
+            .widgetList<DecoratedBox>(
+              find.descendant(
+                of: find.byType(ExcludeSemantics),
+                matching: find.byWidgetPredicate(
+                  (w) =>
+                      w is DecoratedBox &&
+                      w.decoration is BoxDecoration &&
+                      (w.decoration as BoxDecoration).shape == BoxShape.circle,
+                ),
+              ),
+            )
+            .map((d) => (d.decoration as BoxDecoration).color != null)
+            .toList();
+        expect(dots, [for (var i = 0; i < 3; i++) i < round]);
+      });
+    }
+
     testWidgets('Start shows when nothing is saved', (tester) async {
       await _pump(tester);
       expect(find.text('Start'), findsOneWidget);

@@ -9,6 +9,8 @@ class MomentsTheme {
   const new({
     required this.id,
     required this.name,
+    required this.shortName,
+    required this.ideas,
     required this.scene,
     required this.pictureIds,
   });
@@ -16,6 +18,13 @@ class MomentsTheme {
   /// Stable id; also keys the saved Picture pairs board of this theme.
   final String id;
   final String Function(AppLocalizations) name;
+
+  /// A short lower-case name for inside a sentence ("the garden pictures").
+  final String Function(AppLocalizations) shortName;
+
+  /// Two or three open questions about the theme, for Picture pairs and Look
+  /// together, each written as `Ask: “…”`. Never a recall question.
+  final List<String Function(AppLocalizations)> ideas;
   final AssetImage scene;
   final List<String> pictureIds;
 
@@ -32,6 +41,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'garden',
     name: _garden,
+    shortName: _shortGarden,
+    ideas: [_ideaGarden1, _ideaGarden2, _ideaGarden3],
     scene: AssetImage('assets/images/moments/scene_home.jpg'),
     pictureIds: [
       'sunflower',
@@ -51,6 +62,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'kitchen',
     name: _kitchen,
+    shortName: _shortKitchen,
+    ideas: [_ideaKitchen1, _ideaKitchen2, _ideaKitchen3],
     scene: AssetImage('assets/images/moments/scene_kitchen.jpg'),
     pictureIds: [
       'teacup',
@@ -70,6 +83,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'seaside',
     name: _seaside,
+    shortName: _shortSeaside,
+    ideas: [_ideaSeaside1, _ideaSeaside2, _ideaSeaside3],
     scene: AssetImage('assets/images/moments/scene_seaside.jpg'),
     pictureIds: [
       'sailboat',
@@ -89,6 +104,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'music',
     name: _music,
+    shortName: _shortMusic,
+    ideas: [_ideaMusic1, _ideaMusic2, _ideaMusic3],
     scene: AssetImage('assets/images/moments/scene_music.jpg'),
     pictureIds: [
       'guitar',
@@ -105,6 +122,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'animals',
     name: _animals,
+    shortName: _shortAnimals,
+    ideas: [_ideaAnimals1, _ideaAnimals2, _ideaAnimals3],
     scene: AssetImage('assets/images/moments/scene_animals.jpg'),
     pictureIds: [
       'dog',
@@ -124,6 +143,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'travel',
     name: _travel,
+    shortName: _shortTravel,
+    ideas: [_ideaTravel1, _ideaTravel2, _ideaTravel3],
     scene: AssetImage('assets/images/moments/scene_travel.jpg'),
     pictureIds: [
       'car',
@@ -143,6 +164,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'homelife',
     name: _homeLife,
+    shortName: _shortHome,
+    ideas: [_ideaHome1, _ideaHome2, _ideaHome3],
     scene: AssetImage('assets/images/moments/scene_homelife.jpg'),
     pictureIds: [
       'armchair',
@@ -162,6 +185,8 @@ const momentsThemes = <MomentsTheme>[
   MomentsTheme(
     id: 'work',
     name: _work,
+    shortName: _shortWork,
+    ideas: [_ideaWork1, _ideaWork2, _ideaWork3],
     scene: AssetImage('assets/images/moments/scene_work.jpg'),
     pictureIds: [
       'sewing-machine',
@@ -188,6 +213,39 @@ String _animals(AppLocalizations l10n) => l10n.momentsThemeAnimals;
 String _travel(AppLocalizations l10n) => l10n.momentsThemeTravel;
 String _homeLife(AppLocalizations l10n) => l10n.momentsThemeHomeLife;
 String _work(AppLocalizations l10n) => l10n.momentsThemeWork;
+
+String _shortGarden(AppLocalizations l10n) => l10n.momentsThemeShortGarden;
+String _ideaGarden1(AppLocalizations l10n) => l10n.momentsIdeaThemeGarden1;
+String _ideaGarden2(AppLocalizations l10n) => l10n.momentsIdeaThemeGarden2;
+String _ideaGarden3(AppLocalizations l10n) => l10n.momentsIdeaThemeGarden3;
+String _shortKitchen(AppLocalizations l10n) => l10n.momentsThemeShortKitchen;
+String _ideaKitchen1(AppLocalizations l10n) => l10n.momentsIdeaThemeKitchen1;
+String _ideaKitchen2(AppLocalizations l10n) => l10n.momentsIdeaThemeKitchen2;
+String _ideaKitchen3(AppLocalizations l10n) => l10n.momentsIdeaThemeKitchen3;
+String _shortSeaside(AppLocalizations l10n) => l10n.momentsThemeShortSeaside;
+String _ideaSeaside1(AppLocalizations l10n) => l10n.momentsIdeaThemeSeaside1;
+String _ideaSeaside2(AppLocalizations l10n) => l10n.momentsIdeaThemeSeaside2;
+String _ideaSeaside3(AppLocalizations l10n) => l10n.momentsIdeaThemeSeaside3;
+String _shortMusic(AppLocalizations l10n) => l10n.momentsThemeShortMusic;
+String _ideaMusic1(AppLocalizations l10n) => l10n.momentsIdeaThemeMusic1;
+String _ideaMusic2(AppLocalizations l10n) => l10n.momentsIdeaThemeMusic2;
+String _ideaMusic3(AppLocalizations l10n) => l10n.momentsIdeaThemeMusic3;
+String _shortAnimals(AppLocalizations l10n) => l10n.momentsThemeShortAnimals;
+String _ideaAnimals1(AppLocalizations l10n) => l10n.momentsIdeaThemeAnimals1;
+String _ideaAnimals2(AppLocalizations l10n) => l10n.momentsIdeaThemeAnimals2;
+String _ideaAnimals3(AppLocalizations l10n) => l10n.momentsIdeaThemeAnimals3;
+String _shortTravel(AppLocalizations l10n) => l10n.momentsThemeShortTravel;
+String _ideaTravel1(AppLocalizations l10n) => l10n.momentsIdeaThemeTravel1;
+String _ideaTravel2(AppLocalizations l10n) => l10n.momentsIdeaThemeTravel2;
+String _ideaTravel3(AppLocalizations l10n) => l10n.momentsIdeaThemeTravel3;
+String _shortHome(AppLocalizations l10n) => l10n.momentsThemeShortHome;
+String _ideaHome1(AppLocalizations l10n) => l10n.momentsIdeaThemeHome1;
+String _ideaHome2(AppLocalizations l10n) => l10n.momentsIdeaThemeHome2;
+String _ideaHome3(AppLocalizations l10n) => l10n.momentsIdeaThemeHome3;
+String _shortWork(AppLocalizations l10n) => l10n.momentsThemeShortWork;
+String _ideaWork1(AppLocalizations l10n) => l10n.momentsIdeaThemeWork1;
+String _ideaWork2(AppLocalizations l10n) => l10n.momentsIdeaThemeWork2;
+String _ideaWork3(AppLocalizations l10n) => l10n.momentsIdeaThemeWork3;
 
 /// [themes] with the ones whose id is in [interests] first; within each part
 /// the usual order is kept. With no interests the list is returned as it is.
