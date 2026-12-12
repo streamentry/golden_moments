@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
@@ -65,87 +66,92 @@ class MomentsLoadingView extends StatelessWidget {
       fontSize: form.isTablet ? gmMTabletBodySize : null,
     );
 
-    return Scaffold(
-      backgroundColor: scheme.surfaceContainerLowest,
-      body: Stack(
-        fit: StackFit.expand,
-        children: [
-          const MomentsSceneImage(
-            image: momentsHomeScene,
-            alignment: Alignment.topCenter,
-            // The column below has the dots.
-            placeholderDots: false,
-          ),
-          // The picture fades into the same green as the Home sheet.
-          DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                colors: [
-                  for (final alpha in alphas)
-                    scheme.surfaceContainerLowest.withValues(alpha: alpha),
-                ],
-                stops: stops,
-              ),
+    // Light status bar over the picture, as on the native launch screen,
+    // so it does not flip from white to black when Flutter takes over.
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: Scaffold(
+        backgroundColor: scheme.surfaceContainerLowest,
+        body: Stack(
+          fit: StackFit.expand,
+          children: [
+            const MomentsSceneImage(
+              image: momentsHomeScene,
+              alignment: Alignment.topCenter,
+              // The column below has the dots.
+              placeholderDots: false,
             ),
-          ),
-          // The bottom of the name is pinned where the native launch screen
-          // puts it; the line and the dots hang below it, so the mark and the
-          // name never move when this screen takes over.
-          Semantics(
-            container: true,
-            label: '${l10n.appTitle}. ${l10n.momentsLoadingLine}.',
-            child: ExcludeSemantics(
-              child: LayoutBuilder(
-                builder: (context, box) => Stack(
-                  children: [
-                    Positioned(
-                      left: gmMSheetInset,
-                      right: gmMSheetInset,
-                      bottom: nameBottom,
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Image(
-                            image: momentsMark,
-                            width: markSize,
-                            height: markSize,
-                          ),
-                          const SizedBox(height: gmMBoxInset),
-                          MomentsCappedText(
-                            l10n.appTitle,
-                            style: displayStyle,
-                            cap: gmMCapDisplay,
-                            textAlign: TextAlign.center,
-                          ),
-                        ],
-                      ),
-                    ),
-                    Positioned(
-                      left: gmMSheetInset,
-                      right: gmMSheetInset,
-                      top: box.maxHeight - nameBottom + gmMStackTight,
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          MomentsCappedText(
-                            l10n.momentsLoadingLine,
-                            style: bodyStyle,
-                            cap: gmMCapBody,
-                            textAlign: TextAlign.center,
-                          ),
-                          const SizedBox(height: 2 * gmMBoxInset),
-                          const MomentsPulseDots(),
-                        ],
-                      ),
-                    ),
+            // The picture fades into the same green as the Home sheet.
+            DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    for (final alpha in alphas)
+                      scheme.surfaceContainerLowest.withValues(alpha: alpha),
                   ],
+                  stops: stops,
                 ),
               ),
             ),
-          ),
-        ],
+            // The bottom of the name is pinned where the native launch screen
+            // puts it; the line and the dots hang below it, so the mark and the
+            // name never move when this screen takes over.
+            Semantics(
+              container: true,
+              label: '${l10n.appTitle}. ${l10n.momentsLoadingLine}.',
+              child: ExcludeSemantics(
+                child: LayoutBuilder(
+                  builder: (context, box) => Stack(
+                    children: [
+                      Positioned(
+                        left: gmMSheetInset,
+                        right: gmMSheetInset,
+                        bottom: nameBottom,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Image(
+                              image: momentsMark,
+                              width: markSize,
+                              height: markSize,
+                            ),
+                            const SizedBox(height: gmMBoxInset),
+                            MomentsCappedText(
+                              l10n.appTitle,
+                              style: displayStyle,
+                              cap: gmMCapDisplay,
+                              textAlign: TextAlign.center,
+                            ),
+                          ],
+                        ),
+                      ),
+                      Positioned(
+                        left: gmMSheetInset,
+                        right: gmMSheetInset,
+                        top: box.maxHeight - nameBottom + gmMStackTight,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            MomentsCappedText(
+                              l10n.momentsLoadingLine,
+                              style: bodyStyle,
+                              cap: gmMCapBody,
+                              textAlign: TextAlign.center,
+                            ),
+                            const SizedBox(height: 2 * gmMBoxInset),
+                            const MomentsPulseDots(),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
