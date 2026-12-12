@@ -8,22 +8,34 @@ import 'package:material_ui/material_ui.dart';
 /// at a time with a conversation idea, Previous and Next.
 ///
 /// Next on the last picture opens the end of the theme in the same screen:
-/// the last picture softened, "That’s all for this theme." and three ways
+/// the theme's cover scene, "That’s all the garden pictures." and three ways
 /// on. No score and no count of what was seen. The caller wraps it in the
 /// player theme and owns the navigation.
 class MomentsLookView extends StatefulWidget {
   const new({
     required this.themeName,
+    required this.themeShortName,
+    required this.themeScene,
     required this.pictures,
     required this.onBack,
     required this.onChooseAnother,
     required this.onGoHome,
     super.key,
     this.showIdeas = true,
+    this.ideas,
   }) : assert(pictures.length > 0, 'Look together needs a picture to show.');
 
   final String themeName;
+
+  /// The short lower-case theme name ("garden") for the end title.
+  final String themeShortName;
+
+  /// The theme's cover, the hero of the end screen.
+  final ImageProvider themeScene;
   final List<ActivityPicture> pictures;
+
+  /// The theme's conversation ideas, each `Ask: “…”`; generic ones when null.
+  final List<String>? ideas;
   final VoidCallback onBack;
   final VoidCallback onChooseAnother;
   final VoidCallback onGoHome;
@@ -85,11 +97,14 @@ class _MomentsLookViewState extends State<MomentsLookView> {
     final scheme = theme.colorScheme;
     final picture = widget.pictures[_index];
     final asset = picture.asset;
-    final idea = [
-      l10n.togetherPromptLike,
-      l10n.togetherPromptCatchesEye,
-      l10n.togetherPromptTalkOrMove,
-    ][_index % 3];
+    final ideas =
+        widget.ideas ??
+        [
+          l10n.momentsIdeaLike,
+          l10n.momentsIdeaCatchesEye,
+          l10n.momentsIdeaTalkOrMove,
+        ];
+    final idea = ideas[_index % ideas.length];
     final stacked = MediaQuery.textScalerOf(context).scale(17) / 17 >= 1.5;
 
     final List<Widget> children;
@@ -98,7 +113,7 @@ class _MomentsLookViewState extends State<MomentsLookView> {
         Semantics(
           header: true,
           child: MomentsCappedText(
-            l10n.momentsThemeEnd,
+            l10n.momentsLookEnd(widget.themeShortName),
             style: theme.textTheme.displaySmall?.copyWith(
               color: scheme.onSurface,
             ),
@@ -175,12 +190,12 @@ class _MomentsLookViewState extends State<MomentsLookView> {
       onHorizontalDragEnd: (details) => _swiped(details, direction),
       child: MomentsSceneLayout(
         // The drawing is shown whole on paper; only bundled drawings come
-        // here, so there is always an asset.
-        scene: AssetImage(asset!),
-        sceneFit: BoxFit.contain,
-        sceneBackground: gmMPlayerTextSecondary,
-        sceneOpacity: _ended ? gmMDimmedOpacity : 1,
-        sceneLabel: picture.visibleSemanticLabel(l10n),
+        // here, so there is always an asset. The end shows the theme's
+        // cover scene instead, full bleed.
+        scene: _ended ? widget.themeScene : AssetImage(asset!),
+        sceneFit: _ended ? BoxFit.cover : BoxFit.contain,
+        sceneBackground: _ended ? null : gmMPlayerTextSecondary,
+        sceneLabel: _ended ? null : picture.visibleSemanticLabel(l10n),
         onBack: widget.onBack,
         backLabel: l10n.commonBack,
         children: children,

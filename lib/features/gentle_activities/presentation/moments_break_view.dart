@@ -1,36 +1,46 @@
 import 'package:golden_moments/design_system.dart';
-import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// The Moments "Take a break" screen (`GM_REDESIGN`).
 ///
-/// A calm scene, "Let's rest a while.", Carry on and Go to home. No warning,
-/// no timer and nothing is lost. "Your place is saved." is shown only when
-/// [saved] is true, that is when the unfinished board was really written.
-/// The caller wraps it in the player theme and owns the navigation.
+/// A calm scene, "Having a rest.", Carry on and Go home. No warning, no
+/// timer and nothing is lost. In a Today session it also says which round is
+/// waiting ([round]) and offers "Start this round again" ([onStartRoundAgain]);
+/// outside Today there is no line under the title and no restart. The
+/// [scene] is the picture of what was being played (the round's scene or the
+/// theme's cover). The caller wraps it in the player theme and owns the
+/// navigation.
 class MomentsBreakView extends StatelessWidget {
   const new({
-    required this.saved,
+    required this.scene,
     required this.onCarryOn,
     required this.onGoHome,
     super.key,
+    this.round,
+    this.onStartRoundAgain,
   });
 
-  /// Whether the unfinished board was saved before the break.
-  final bool saved;
+  final ImageProvider scene;
   final VoidCallback onCarryOn;
   final VoidCallback onGoHome;
+
+  /// The 1-based Today round that is waiting; null outside Today.
+  final int? round;
+
+  /// Today only: restarts the current round's board.
+  final VoidCallback? onStartRoundAgain;
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    // A dedicated break scene comes with the content work.
+    final waiting = round;
     return MomentsSceneLayout(
-      scene: momentsHomeScene,
+      scene: scene,
       children: [
         Semantics(
           header: true,
@@ -42,10 +52,10 @@ class MomentsBreakView extends StatelessWidget {
             cap: gmMCapDisplay,
           ),
         ),
-        if (saved) ...[
+        if (waiting != null) ...[
           const SizedBox(height: gmMStackTight),
           MomentsCappedText(
-            l10n.momentsBreakSaved,
+            l10n.momentsBreakRoundWaiting(waiting, todayRoundCount),
             style: theme.textTheme.bodyLarge?.copyWith(
               color: scheme.onSurfaceVariant,
             ),
@@ -54,6 +64,13 @@ class MomentsBreakView extends StatelessWidget {
         ],
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(label: l10n.momentsCarryOn, onTap: onCarryOn),
+        if (onStartRoundAgain != null) ...[
+          const SizedBox(height: gmMBoxInset),
+          MomentsOutlineButton(
+            label: l10n.momentsStartRoundAgain,
+            onTap: onStartRoundAgain,
+          ),
+        ],
         const SizedBox(height: gmMBoxInset),
         MomentsOutlineButton(label: l10n.momentsGoHome, onTap: onGoHome),
       ],
