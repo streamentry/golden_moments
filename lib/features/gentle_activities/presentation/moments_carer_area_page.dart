@@ -26,11 +26,11 @@ typedef AppSharer = Future<bool> Function(AppLocalizations l10n);
 /// gate is passed: one list in three groups, every row showing its value.
 /// "Done" always returns to the player's Home.
 ///
-/// It only gathers settings and opens the pages that already exist; every
-/// carer feature of the old menu stays reachable through "Other activities".
+/// It only gathers settings and opens the pages that already exist. The old
+/// menu (library, planner, daily moment, habits and the rest) is not part of
+/// the redesign and is not offered here.
 class MomentsCarerAreaPage extends StatefulWidget {
   const new({
-    required this.onOtherActivities,
     super.key,
     this.showReminder = false,
     this.native = const GmNative(),
@@ -42,10 +42,6 @@ class MomentsCarerAreaPage extends StatefulWidget {
     this.photoDirectory = appFamilyPhotoDirectory,
     this.sharer = shareAndRemember,
   });
-
-  /// Opens the full menu of the older screens (planner, daily moment,
-  /// library, habits and the rest).
-  final VoidCallback onOtherActivities;
 
   /// Reminders are offered only where the platform supports them.
   final bool showReminder;
@@ -271,11 +267,6 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
             title: l10n.momentsShareApp,
             leadingIcon: GmMIcon.share,
             onTap: () => unawaited(widget.sharer(l10n)),
-          ),
-          MomentsCarerRow(
-            title: l10n.momentsOtherActivities,
-            leadingIcon: GmMIcon.plus,
-            onTap: widget.onOtherActivities,
           ),
         ],
       ),
