@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -53,14 +55,27 @@ class _MomentsThemePickerViewState extends State<MomentsThemePickerView> {
       MomentsThemeActivity.picturePairs => l10n.momentsPicturePairs,
       MomentsThemeActivity.lookTogether => l10n.commonLookTogether,
     };
+    // The first four say only the activity; a later set also says which
+    // themes these are ("Picture pairs · 5–8 of 8").
+    final kicker = _start == 0
+        ? activityName
+        : l10n.momentsThemesRange(
+            activityName,
+            _start + 1,
+            _start + shown.length,
+            widget.themes.length,
+          );
+    final phone = !MomentsFormFactor.from(context).isTablet;
 
-    Widget card(int place) {
+    Widget card(int place, {bool expand = false, int labelLines = 2}) {
       if (place >= shown.length) return const SizedBox.shrink();
       final item = shown[place];
       return MomentsThemeCard(
         key: ValueKey('theme-card-$place'),
         label: item.name(l10n),
         image: item.scene,
+        expand: expand,
+        labelLines: labelLines,
         onTap: () => widget.onChoose(item),
       );
     }
@@ -75,6 +90,106 @@ class _MomentsThemePickerViewState extends State<MomentsThemePickerView> {
         ],
       ),
     );
+
+    final heading = <Widget>[
+      MomentsCappedText(
+        kicker,
+        style: theme.textTheme.labelSmall?.copyWith(
+          color: scheme.onSurfaceVariant,
+        ),
+        cap: gmMCapSmall,
+      ),
+      const SizedBox(height: gmMStackTight),
+      Semantics(
+        header: true,
+        child: MomentsCappedText(
+          l10n.momentsChooseTheme,
+          style: theme.textTheme.displaySmall?.copyWith(
+            color: scheme.onSurface,
+          ),
+          cap: gmMCapDisplay,
+        ),
+      ),
+    ];
+    // On an iPad it stops at 400 and is centred.
+    final more = Center(
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: gmMThemeMoreMaxWidth),
+        child: SizedBox(
+          width: double.infinity,
+          child: MomentsOutlineButton(
+            label: l10n.momentsMoreThemes,
+            icon: GmMIcon.refresh,
+            onTap: _more,
+          ),
+        ),
+      ),
+    );
+    final back = Align(
+      alignment: AlignmentDirectional.centerStart,
+      child: MomentsSecondaryButton(
+        label: l10n.commonBack,
+        icon: GmMIcon.arrowLeft,
+        onTap: widget.onBack,
+      ),
+    );
+
+    if (phone) {
+      return Scaffold(
+        backgroundColor: scheme.surfaceContainerLowest,
+        body: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SafeArea(
+              bottom: false,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  gmMBoxInset,
+                  gmMSheetMargin,
+                  gmMBoxInset,
+                  gmMSheetInset,
+                ),
+                child: back,
+              ),
+            ),
+            // As in the hi-fi: a sheet from edge to edge that reaches the
+            // bottom of the screen, the four cards sharing its height.
+            Expanded(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: scheme.surface,
+                  borderRadius: const BorderRadius.vertical(
+                    top: Radius.circular(gmMRadiusSheet),
+                  ),
+                ),
+                child: SafeArea(
+                  top: false,
+                  child: Padding(
+                    padding: const EdgeInsets.all(gmMSheetInset),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        ...heading,
+                        const SizedBox(height: gmMSheetInset),
+                        Expanded(
+                          child: _PhoneGrid(
+                            labels: [for (final t in shown) t.name(l10n)],
+                            card: card,
+                            labelStyle: theme.textTheme.titleMedium,
+                          ),
+                        ),
+                        const SizedBox(height: gmMSheetInset),
+                        more,
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      );
+    }
 
     return Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
@@ -93,56 +208,17 @@ class _MomentsThemePickerViewState extends State<MomentsThemePickerView> {
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Align(
-                        alignment: AlignmentDirectional.centerStart,
-                        child: MomentsSecondaryButton(
-                          label: l10n.commonBack,
-                          icon: GmMIcon.arrowLeft,
-                          onTap: widget.onBack,
-                        ),
-                      ),
+                      back,
                       const SizedBox(height: gmMBoxInset),
                       MomentsSheet(
                         children: [
-                          MomentsCappedText(
-                            activityName,
-                            style: theme.textTheme.labelSmall?.copyWith(
-                              color: scheme.onSurfaceVariant,
-                            ),
-                            cap: gmMCapSmall,
-                          ),
-                          const SizedBox(height: gmMStackTight),
-                          Semantics(
-                            header: true,
-                            child: MomentsCappedText(
-                              l10n.momentsChooseTheme,
-                              style: theme.textTheme.displaySmall?.copyWith(
-                                color: scheme.onSurface,
-                              ),
-                              cap: gmMCapDisplay,
-                            ),
-                          ),
+                          ...heading,
                           const SizedBox(height: gmMSheetInset),
                           row(0),
                           const SizedBox(height: gmMTileGap),
                           row(2),
                           const SizedBox(height: gmMSheetInset),
-                          // On an iPad it stops at 400 and is centred.
-                          Center(
-                            child: ConstrainedBox(
-                              constraints: const BoxConstraints(
-                                maxWidth: gmMThemeMoreMaxWidth,
-                              ),
-                              child: SizedBox(
-                                width: double.infinity,
-                                child: MomentsOutlineButton(
-                                  label: l10n.momentsMoreThemes,
-                                  icon: GmMIcon.refresh,
-                                  onTap: _more,
-                                ),
-                              ),
-                            ),
-                          ),
+                          more,
                         ],
                       ),
                     ],
@@ -153,6 +229,95 @@ class _MomentsThemePickerViewState extends State<MomentsThemePickerView> {
           ),
         ),
       ),
+    );
+  }
+}
+
+/// The phone's 2 × 2 grid: two rows share the height they are given and
+/// each picture fills its card. A row keeps as many lines of name as its
+/// longer name needs. When the height is too small for pictures of at least
+/// a tile (a short phone or large text), the grid scrolls with square
+/// pictures instead.
+class _PhoneGrid extends StatelessWidget {
+  const new({
+    required this.labels,
+    required this.card,
+    required this.labelStyle,
+  });
+
+  final List<String> labels;
+  final Widget Function(int place, {bool expand, int labelLines}) card;
+  final TextStyle? labelStyle;
+
+  int _lines(BuildContext context, int first, double width) {
+    final style = labelStyle;
+    final size = style?.fontSize ?? gmMCapLabel;
+    final scaler = MediaQuery.textScalerOf(context)
+        .clamp(maxScaleFactor: gmMCapLabel / size);
+    var most = 1;
+    for (final label in labels.skip(first).take(2)) {
+      final painter = TextPainter(
+        text: TextSpan(text: label, style: style),
+        textDirection: Directionality.of(context),
+        textAlign: TextAlign.center,
+        textScaler: scaler,
+      )..layout(maxWidth: width);
+      most = math.max(most, painter.computeLineMetrics().length);
+      painter.dispose();
+    }
+    return most;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, box) {
+        final cardWidth = (box.maxWidth - gmMTileGap) / 2;
+        final textWidth = cardWidth - gmMTileInset * 2;
+        final top = _lines(context, 0, textWidth);
+        final bottom = _lines(context, 2, textWidth);
+        final scaler = MediaQuery.textScalerOf(context);
+        final lineHeight =
+            scaler.scale(labelStyle?.fontSize ?? gmMCapLabel) *
+            (labelStyle?.height ?? 1.2);
+        // The card's own room around its picture: inset, gap, name, ledge.
+        double chrome(int lines) =>
+            gmMTileInset * 2 + gmMStackTight + lineHeight * lines + gmMLedge;
+        final rowHeight = (box.maxHeight - gmMTileGap) / 2;
+        final fits = rowHeight - chrome(math.max(top, bottom)) >= gmMTileMin;
+        Widget line(int first, int lines, {required bool expand}) => Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(
+              child: card(first, expand: expand, labelLines: lines),
+            ),
+            const SizedBox(width: gmMTileGap),
+            Expanded(
+              child: card(first + 1, expand: expand, labelLines: lines),
+            ),
+          ],
+        );
+        if (fits) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(child: line(0, top, expand: true)),
+              const SizedBox(height: gmMTileGap),
+              Expanded(child: line(2, bottom, expand: true)),
+            ],
+          );
+        }
+        return SingleChildScrollView(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              IntrinsicHeight(child: line(0, top, expand: false)),
+              const SizedBox(height: gmMTileGap),
+              IntrinsicHeight(child: line(2, bottom, expand: false)),
+            ],
+          ),
+        );
+      },
     );
   }
 }

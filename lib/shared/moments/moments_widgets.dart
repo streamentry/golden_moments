@@ -843,23 +843,69 @@ class MomentsActivityTile extends StatelessWidget {
 /// A theme card on the theme picker: dark tile with a ledge, the theme's
 /// scene picture cover-cropped in a rounded frame and its name below, which
 /// wraps rather than truncating. Announced as a button named by [label].
+///
+/// By default the picture is square and room for two lines of name is kept.
+/// With [expand] (the phone picker, as in the hi-fi) the picture fills
+/// whatever height the card is given and the name keeps [labelLines] lines,
+/// the most any card in its row needs, so the pictures of a row line up.
 class MomentsThemeCard extends StatelessWidget {
   const new({
     required this.label,
     required this.image,
     required this.onTap,
     super.key,
+    this.expand = false,
+    this.labelLines = 2,
   });
 
   final String label;
   final ImageProvider image;
   final VoidCallback? onTap;
+  final bool expand;
+  final int labelLines;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final labelStyle = Theme.of(context).textTheme.titleMedium
         ?.copyWith(color: scheme.onSurface);
+    final picture = ClipRRect(
+      borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+      child: ColoredBox(
+        color: scheme.surfaceContainerHigh,
+        child: Image(
+          image: image,
+          fit: BoxFit.cover,
+          excludeFromSemantics: true,
+          // A missing picture leaves a plain frame, never a broken image.
+          errorBuilder: (_, _, _) => const SizedBox.expand(),
+        ),
+      ),
+    );
+    // Room for [labelLines] lines is always kept, so a short name and a
+    // wrapping one give cards of the same height and a picker that swaps
+    // its themes never shifts. A shorter name sits in the middle of it.
+    final name = Stack(
+      alignment: Alignment.center,
+      children: [
+        Opacity(
+          opacity: 0,
+          child: ExcludeSemantics(
+            child: MomentsCappedText(
+              List.filled(labelLines - 1, '\n').join(),
+              style: labelStyle,
+              cap: gmMCapLabel,
+            ),
+          ),
+        ),
+        MomentsCappedText(
+          label,
+          style: labelStyle,
+          cap: gmMCapLabel,
+          textAlign: TextAlign.center,
+        ),
+      ],
+    );
     return _Pressable(
       fill: scheme.surfaceContainerHighest,
       pressedFill: scheme.surfaceContainerHigh,
@@ -872,52 +918,15 @@ class MomentsThemeCard extends StatelessWidget {
       semanticsLabel: label,
       excludeChildSemantics: true,
       child: Column(
-        mainAxisSize: MainAxisSize.min,
+        mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          AspectRatio(
-            aspectRatio: 1,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
-              child: ColoredBox(
-                color: scheme.surfaceContainerHigh,
-                child: Image(
-                  image: image,
-                  fit: BoxFit.cover,
-                  excludeFromSemantics: true,
-                  // A missing picture leaves a plain frame, never a broken
-                  // image.
-                  errorBuilder: (_, _, _) => const SizedBox.expand(),
-                ),
-              ),
-            ),
-          ),
+          if (expand)
+            Expanded(child: picture)
+          else
+            AspectRatio(aspectRatio: 1, child: picture),
           const SizedBox(height: gmMStackTight),
-          // Room for two lines is always kept, so a short name and a
-          // wrapping one give cards of the same height and a picker that
-          // swaps its themes never shifts. A one-line name sits in the
-          // middle of that room.
-          Stack(
-            alignment: Alignment.center,
-            children: [
-              Opacity(
-                opacity: 0,
-                child: ExcludeSemantics(
-                  child: MomentsCappedText(
-                    '\n',
-                    style: labelStyle,
-                    cap: gmMCapLabel,
-                  ),
-                ),
-              ),
-              MomentsCappedText(
-                label,
-                style: labelStyle,
-                cap: gmMCapLabel,
-                textAlign: TextAlign.center,
-              ),
-            ],
-          ),
+          name,
         ],
       ),
     );
