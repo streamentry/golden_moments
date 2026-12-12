@@ -235,7 +235,6 @@ class MomentsPairsView extends StatelessWidget {
                   ),
               ];
             }
-            final bottom = MediaQuery.paddingOf(context).bottom;
             // The top bar and the end buttons are pinned outside the scroll
             // area: when the board is finished nothing above it moves, and
             // at large text the way to stop stays on screen.
@@ -245,7 +244,14 @@ class MomentsPairsView extends StatelessWidget {
                   child: SizedBox(
                     width: width,
                     child: Padding(
-                      padding: const EdgeInsets.all(gmMBoxInset),
+                      // As the hi-fi: just under the status bar, the sheet
+                      // a little further below.
+                      padding: const EdgeInsets.fromLTRB(
+                        gmMBoxInset,
+                        gmMStackTight,
+                        gmMBoxInset,
+                        gmMSheetInset,
+                      ),
                       child: _topRow(l10n),
                     ),
                   ),
@@ -265,13 +271,11 @@ class MomentsPairsView extends StatelessWidget {
                           children: [
                             Expanded(
                               child: SingleChildScrollView(
-                                padding: EdgeInsets.fromLTRB(
+                                padding: const EdgeInsets.fromLTRB(
                                   gmMSheetInset,
                                   gmMSheetInset,
                                   gmMSheetInset,
-                                  finish == null
-                                      ? gmMSheetInset + bottom
-                                      : gmMSheetInset,
+                                  gmMSheetInset,
                                 ),
                                 child: Column(
                                   crossAxisAlignment:
@@ -282,11 +286,11 @@ class MomentsPairsView extends StatelessWidget {
                             ),
                             if (finish != null)
                               Padding(
-                                padding: EdgeInsets.fromLTRB(
+                                padding: const EdgeInsets.fromLTRB(
                                   gmMSheetInset,
                                   0,
                                   gmMSheetInset,
-                                  gmMSheetInset + bottom,
+                                  gmMSheetInset,
                                 ),
                                 child: Center(
                                   child: SizedBox(
@@ -406,8 +410,7 @@ class MomentsPairsView extends StatelessWidget {
         heading.reduce(max) +
         // The gap above the idea box goes with it.
         gmMSheetInset * (below ? 2 : 1) +
-        ideaBox +
-        MediaQuery.paddingOf(context).bottom;
+        ideaBox;
   }
 }
 

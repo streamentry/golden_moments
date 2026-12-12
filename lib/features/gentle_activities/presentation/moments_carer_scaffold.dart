@@ -195,19 +195,43 @@ class MomentsCarerScaffold extends StatelessWidget {
           // Carer pages sit closer to the screen edges and the top than the
           // first run's steps, as in the hi-fi (16 at the sides, the top row
           // right under the status bar).
+          // The page scrolls under the home indicator, so a long list ends
+          // at the screen's edge, not on a hard line above it; its end is
+          // padded clear of the indicator.
+          final safeBottom = bottom == null
+              ? MediaQuery.paddingOf(context).bottom
+              : 0.0;
           final page = SingleChildScrollView(
             padding: form
-                ? const EdgeInsets.all(gmMSheetInset)
-                : const EdgeInsets.fromLTRB(
-                    gmMBoxInset,
-                    gmMStackTight,
-                    gmMBoxInset,
+                ? EdgeInsets.fromLTRB(
                     gmMSheetInset,
+                    gmMSheetInset,
+                    gmMSheetInset,
+                    gmMSheetInset + safeBottom,
+                  )
+                : EdgeInsets.fromLTRB(
+                    gmMBoxInset,
+                    0,
+                    gmMBoxInset,
+                    gmMSheetInset + safeBottom,
                   ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                ?topRow,
+                // As the hi-fi: a 60 bar right under the status bar with the
+                // link centred in it, then the title 8 below.
+                if (topRow != null && form)
+                  topRow
+                else if (topRow != null)
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(
+                      minHeight: gmMCarerNavHeight,
+                    ),
+                    child: Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: topRow,
+                    ),
+                  ),
                 const SizedBox(height: gmMStackTight),
                 ...content,
               ],
@@ -217,6 +241,7 @@ class MomentsCarerScaffold extends StatelessWidget {
           return Scaffold(
             backgroundColor: theme.scaffoldBackgroundColor,
             body: SafeArea(
+              bottom: false,
               // Top, not centre: a short page must not float down the screen.
               child: Align(
                 alignment: inPane
@@ -234,11 +259,14 @@ class MomentsCarerScaffold extends StatelessWidget {
                             ColoredBox(
                               color: theme.scaffoldBackgroundColor,
                               child: Padding(
-                                padding: const EdgeInsets.fromLTRB(
+                                // The bar keeps clear of the home indicator,
+                                // as before the page scrolled under it.
+                                padding: EdgeInsets.fromLTRB(
                                   gmMSheetInset,
                                   gmMStackTight,
                                   gmMSheetInset,
-                                  gmMSheetInset,
+                                  gmMSheetInset +
+                                      MediaQuery.paddingOf(context).bottom,
                                 ),
                                 child: bar,
                               ),

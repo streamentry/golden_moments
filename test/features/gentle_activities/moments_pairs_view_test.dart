@@ -509,6 +509,19 @@ void main() {
       expect(scroll.position.maxScrollExtent, 0);
     });
 
+    testWidgets('Carry on ends 24 above the screen edge, over the home '
+        'indicator area, as in the hi-fi', (tester) async {
+      await _pump(
+        tester,
+        finished(),
+        roundLabel: 'Round 1 of 3',
+        carryOn: true,
+        padding: const EdgeInsets.only(top: 47, bottom: 34),
+      );
+      final button = tester.getRect(find.byType(MomentsPrimaryButton));
+      expect(844 - button.bottom, gmMSheetInset);
+    });
+
     testWidgets('Carry on shows only when the board is complete', (
       tester,
     ) async {

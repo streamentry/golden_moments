@@ -57,16 +57,22 @@ void main() {
     expect(style.fontWeight, FontWeight.w700);
   });
 
-  testWidgets('a carer page is 16 from the screen sides and its top row sits '
-      'right under the top edge', (tester) async {
+  testWidgets('a carer page is 16 from the screen sides and its top row '
+      'sits in a 60 bar', (tester) async {
     await pumpCarer(tester, page());
     final card = tester.getRect(find.byType(MomentsCarerRow));
     expect(card.left, gmMBoxInset);
     expect(card.right, 390 - gmMBoxInset);
     // The group heading is flush with the card, as in the hi-fi.
     expect(tester.getRect(find.text('When')).left, gmMBoxInset);
+    // A 60 bar right under the status bar with the link centred in it, the
+    // title 8 below, as in the hi-fi.
     final back = tester.getRect(find.byType(MomentsCarerTextButton));
-    expect(back.top, gmMStackTight);
+    expect(back.center.dy, gmMCarerNavHeight / 2);
+    expect(
+      tester.getRect(find.text('Reminders')).top,
+      gmMCarerNavHeight + gmMStackTight,
+    );
   });
 
   testWidgets('the intro and the footnote are 17 regular grey', (tester) async {
