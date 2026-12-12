@@ -3,6 +3,9 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// How many rounds a Today session has.
+const int todayRoundCount = 3;
+
 /// Where the Today session (`GM_REDESIGN`) has got to: the step the person
 /// is on. Three rounds walk round one garden: pairs, a picture moment, pairs,
 /// a picture moment, then looking together; [end] is the finish.
