@@ -527,7 +527,7 @@ void main() {
         }
       }
     }
-  }, skip: !gmRedesign);
+  });
 
   testWidgets('GentleHomePage hands over to the Today session', (tester) async {
     await pumpCarer(tester, const GentleHomePage());
