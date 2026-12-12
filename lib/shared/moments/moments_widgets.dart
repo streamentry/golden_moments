@@ -227,13 +227,13 @@ class _IconLabel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // A forward arrow follows its word ("Next →"); every other icon leads.
+    final trailing = icon == GmMIcon.arrowRight || icon == GmMIcon.chevronRight;
+    final mark = icon == null ? null : MomentsIcon(icon!, color: color);
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (icon != null) ...[
-          MomentsIcon(icon!, color: color),
-          SizedBox(width: gap),
-        ],
+        if (mark != null && !trailing) ...[mark, SizedBox(width: gap)],
         Flexible(
           child: MomentsCappedText(
             label,
@@ -242,6 +242,7 @@ class _IconLabel extends StatelessWidget {
             textAlign: TextAlign.center,
           ),
         ),
+        if (mark != null && trailing) ...[SizedBox(width: gap), mark],
       ],
     );
   }
@@ -741,9 +742,10 @@ class MomentsThemeCard extends StatelessWidget {
           const SizedBox(height: gmMStackTight),
           // Room for two lines is always kept, so a short name and a
           // wrapping one give cards of the same height and a picker that
-          // swaps its themes never shifts.
+          // swaps its themes never shifts. A one-line name sits in the
+          // middle of that room.
           Stack(
-            alignment: AlignmentDirectional.topCenter,
+            alignment: Alignment.center,
             children: [
               Opacity(
                 opacity: 0,
