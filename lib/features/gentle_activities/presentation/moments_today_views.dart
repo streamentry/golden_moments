@@ -1,0 +1,247 @@
+import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
+import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:material_ui/material_ui.dart';
+
+/// The scenes of the Today session, in round order.
+const momentsRosesScene = AssetImage('assets/images/moments/scene_roses.jpg');
+const momentsShedScene = AssetImage('assets/images/moments/scene_shed.jpg');
+const momentsVegScene = AssetImage('assets/images/moments/scene_veg.jpg');
+
+/// A picture moment of the Today session (`GM_REDESIGN`): the scene, a
+/// round label, an optional title, one conversation idea and one button on
+/// to the next step. A round "Take a break" button sits at the picture's
+/// bottom-end corner. Nothing here is marked, timed or counted; every step
+/// forward is a tap. The caller wraps it in the player theme and owns the
+/// navigation.
+class MomentsPictureMomentView extends StatefulWidget {
+  const new({
+    required this.scene,
+    required this.roundLabel,
+    required this.idea,
+    required this.primaryLabel,
+    required this.onPrimary,
+    required this.onTakeBreak,
+    super.key,
+    this.title,
+  });
+
+  final ImageProvider scene;
+
+  /// "Round 1 of 3".
+  final String roundLabel;
+
+  /// Null when there is nothing to say about the picture.
+  final String? title;
+
+  /// The full idea sentence ("Ask: “…”").
+  final String idea;
+  final String primaryLabel;
+  final VoidCallback onPrimary;
+  final VoidCallback onTakeBreak;
+
+  @override
+  State<MomentsPictureMomentView> createState() =>
+      _MomentsPictureMomentViewState();
+}
+
+class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
+  bool _ideaOpen = true;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final title = widget.title;
+    return MomentsSceneLayout(
+      scene: widget.scene,
+      cornerActions: [
+        MomentsRoundIconButton(
+          icon: GmMIcon.pause,
+          label: l10n.momentsTakeABreak,
+          onTap: widget.onTakeBreak,
+        ),
+      ],
+      children: [
+        MomentsCappedText(
+          widget.roundLabel,
+          style: theme.textTheme.labelSmall?.copyWith(
+            color: scheme.onSurfaceVariant,
+          ),
+          cap: gmMCapSmall,
+        ),
+        if (title != null) ...[
+          const SizedBox(height: gmMStackTight),
+          Semantics(
+            header: true,
+            child: MomentsCappedText(
+              title,
+              style: theme.textTheme.displaySmall?.copyWith(
+                color: scheme.onSurface,
+              ),
+              cap: gmMCapDisplay,
+            ),
+          ),
+        ],
+        const SizedBox(height: gmMSheetInset),
+        MomentsPromptBox(
+          title: l10n.momentsConversationIdea,
+          body: _ideaOpen ? widget.idea : null,
+          action: MomentsOutlineButton(
+            label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+            onTap: () => setState(() => _ideaOpen = !_ideaOpen),
+          ),
+        ),
+        const SizedBox(height: gmMSheetInset),
+        MomentsPrimaryButton(
+          label: widget.primaryLabel,
+          onTap: widget.onPrimary,
+        ),
+      ],
+    );
+  }
+}
+
+/// The end of the Today session (`GM_REDESIGN`): the garden scene, one
+/// sentence, three small pictures of where the session went, Back to home
+/// and One more round. No score, no count, no streak, and the sentence is
+/// the same at every time of day. The caller wraps it in the player theme
+/// and owns the navigation.
+class MomentsSessionEndView extends StatelessWidget {
+  const new({
+    required this.onBackToHome,
+    required this.onOneMoreRound,
+    super.key,
+  });
+
+  final VoidCallback onBackToHome;
+  final VoidCallback onOneMoreRound;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final stacked = MediaQuery.textScalerOf(context).scale(17) / 17 >= 1.5;
+    final cards = [
+      (label: l10n.momentsRoses, image: momentsRosesScene),
+      (label: l10n.momentsShed, image: momentsShedScene),
+      (label: l10n.momentsVegetables, image: momentsVegScene),
+    ];
+    return MomentsSceneLayout(
+      scene: momentsHomeScene,
+      children: [
+        Semantics(
+          header: true,
+          child: MomentsCappedText(
+            l10n.momentsLovelyAfternoon,
+            style: theme.textTheme.displaySmall?.copyWith(
+              color: scheme.onSurface,
+            ),
+            cap: gmMCapDisplay,
+          ),
+        ),
+        const SizedBox(height: gmMSheetInset),
+        // At large text a card is a row of its own, so a name never breaks
+        // inside a word.
+        if (stacked)
+          for (final (i, card) in cards.indexed) ...[
+            if (i > 0) const SizedBox(height: gmMTileGap),
+            _SessionCard(label: card.label, image: card.image, wide: true),
+          ]
+        else
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final (i, card) in cards.indexed) ...[
+                if (i > 0) const SizedBox(width: gmMTileGap),
+                Expanded(
+                  child: _SessionCard(label: card.label, image: card.image),
+                ),
+              ],
+            ],
+          ),
+        const SizedBox(height: gmMSheetInset),
+        MomentsPrimaryButton(
+          label: l10n.momentsBackToHome,
+          onTap: onBackToHome,
+        ),
+        const SizedBox(height: gmMBoxInset),
+        MomentsOutlineButton(
+          label: l10n.momentsOneMoreRound,
+          onTap: onOneMoreRound,
+        ),
+      ],
+    );
+  }
+}
+
+/// A small picture with its name: decorative, not a button.
+class _SessionCard extends StatelessWidget {
+  const new({required this.label, required this.image, this.wide = false});
+
+  final String label;
+  final ImageProvider image;
+  final bool wide;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final labelStyle = Theme.of(context).textTheme.titleMedium
+        ?.copyWith(color: scheme.onSurface);
+    final picture = ClipRRect(
+      borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+      child: ColoredBox(
+        color: scheme.surfaceContainerHigh,
+        child: Image(
+          image: image,
+          fit: BoxFit.cover,
+          excludeFromSemantics: true,
+          errorBuilder: (_, _, _) => const SizedBox.expand(),
+        ),
+      ),
+    );
+    final text = MomentsCappedText(
+      label,
+      style: labelStyle,
+      cap: gmMCapLabel,
+      textAlign: wide ? TextAlign.start : TextAlign.center,
+    );
+    return Semantics(
+      label: label,
+      image: true,
+      excludeSemantics: true,
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: scheme.surfaceContainerHighest,
+          borderRadius: BorderRadius.circular(gmMRadiusTile),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(gmMTileInset),
+          child: wide
+              ? Row(
+                  children: [
+                    SizedBox(
+                      width: gmTargetPrimary,
+                      height: gmTargetPrimary,
+                      child: picture,
+                    ),
+                    const SizedBox(width: gmMBoxInset),
+                    Expanded(child: text),
+                  ],
+                )
+              : Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    AspectRatio(aspectRatio: 1, child: picture),
+                    const SizedBox(height: gmMStackTight),
+                    text,
+                  ],
+                ),
+        ),
+      ),
+    );
+  }
+}
