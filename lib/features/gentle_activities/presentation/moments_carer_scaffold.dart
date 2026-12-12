@@ -43,7 +43,9 @@ class MomentsCarerScaffold extends StatelessWidget {
           return Scaffold(
             backgroundColor: theme.scaffoldBackgroundColor,
             body: SafeArea(
-              child: Center(
+              // Top, not centre: a short page must not float down the screen.
+              child: Align(
+                alignment: Alignment.topCenter,
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: gmMSheetMaxWidth),
                   child: SingleChildScrollView(
@@ -57,7 +59,15 @@ class MomentsCarerScaffold extends StatelessWidget {
                               if (back)
                                 const Flexible(child: _BackToCarerArea()),
                               const Spacer(),
-                              if (topEnd != null) Flexible(child: topEnd!),
+                              // Pinned to the end: a loose Flexible alone
+                              // would leave "Done" floating mid-row.
+                              if (topEnd != null)
+                                Flexible(
+                                  child: Align(
+                                    alignment: AlignmentDirectional.centerEnd,
+                                    child: topEnd,
+                                  ),
+                                ),
                             ],
                           ),
                         const SizedBox(height: gmMStackTight),

@@ -73,7 +73,7 @@ class MomentsLookPage extends StatefulWidget {
 
 class _MomentsLookPageState extends State<MomentsLookPage> {
   /// Read once when the screen opens (carer area › Conversation ideas).
-  bool _showIdeas = true;
+  bool _showIdeas = ConversationIdeasStore.lastKnown;
 
   @override
   void initState() {

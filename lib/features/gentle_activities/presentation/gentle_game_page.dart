@@ -79,7 +79,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
   bool? _ideaOpen;
 
   /// Read once when the screen opens (carer area › Conversation ideas).
-  bool _showIdeas = true;
+  bool _showIdeas = ConversationIdeasStore.lastKnown;
   int _idea = 0;
 
   /// Play again, brought into view when the last pair is found.

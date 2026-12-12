@@ -36,7 +36,8 @@ Future<bool> showMomentsCarerGate(BuildContext context) async {
     context: context,
     isScrollControlled: true,
     useSafeArea: true,
-    backgroundColor: theme.colorScheme.surface,
+    // The cream carer page, as in the hi-fi; the rows' cards are white.
+    backgroundColor: theme.colorScheme.surfaceContainerLowest,
     constraints: const BoxConstraints(maxWidth: gmMSheetMaxWidth),
     shape: const RoundedRectangleBorder(
       borderRadius: BorderRadius.vertical(top: Radius.circular(gmMRadiusSheet)),
@@ -144,12 +145,9 @@ class _MomentsCarerGateSheetState extends State<MomentsCarerGateSheet>
             ),
           ),
           const SizedBox(height: gmMSheetInset),
-          Align(
-            heightFactor: 1,
-            child: MomentsOutlineButton(
-              label: l10n.commonCancel,
-              onTap: () => Navigator.of(context).pop(false),
-            ),
+          MomentsOutlineButton(
+            label: l10n.commonCancel,
+            onTap: () => Navigator.of(context).pop(false),
           ),
         ],
       ),

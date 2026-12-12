@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:golden_moments/app/view/main_navigation.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
@@ -69,7 +70,10 @@ class _GentleHomePageState extends State<GentleHomePage>
   @override
   void initState() {
     super.initState();
-    if (gmRedesign) unawaited(_loadToday());
+    if (gmRedesign) {
+      unawaited(_loadToday());
+      unawaited(const ConversationIdeasStore().load());
+    }
     WidgetsBinding.instance.addObserver(this);
     widget.native.listenForReminderTaps(() => unawaited(_openFromReminder()));
     WidgetsBinding.instance.addPostFrameCallback(

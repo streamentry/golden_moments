@@ -84,7 +84,10 @@ final Finder _box = find.text('Conversation idea');
 
 void main() {
   setUpAll(loadMomentsFonts);
-  setUp(() => SharedPreferences.setMockInitialValues({}));
+  setUp(() {
+    SharedPreferences.setMockInitialValues({});
+    ConversationIdeasStore.lastKnown = true;
+  });
 
   group('ConversationIdeasStore', () {
     test('is on by default', () async {
@@ -103,6 +106,17 @@ void main() {
     test('never throws: a value of the wrong kind leaves the box on', () async {
       SharedPreferences.setMockInitialValues({_key: 'nonsense'});
       expect(await _store.load(), isTrue);
+    });
+
+    test('remembers the last value read or saved for play screens', () async {
+      // A play screen starts from lastKnown, so an "off" box never flashes.
+      SharedPreferences.setMockInitialValues({
+        ConversationIdeasStore.storageKey: false,
+      });
+      await const ConversationIdeasStore().load();
+      expect(ConversationIdeasStore.lastKnown, isFalse);
+      await const ConversationIdeasStore().save(enabled: true);
+      expect(ConversationIdeasStore.lastKnown, isTrue);
     });
 
     test('touches no other saved key', () async {

@@ -101,7 +101,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
   bool _extraRound = false;
 
   /// Read once when the session opens (carer area › Conversation ideas).
-  bool _showIdeas = true;
+  bool _showIdeas = ConversationIdeasStore.lastKnown;
 
   @override
   void initState() {

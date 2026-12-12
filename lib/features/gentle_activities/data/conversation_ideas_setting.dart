@@ -10,10 +10,16 @@ class ConversationIdeasStore {
 
   static const storageKey = 'moments_conversation_ideas_v1';
 
+  /// The value last read or saved in this run of the app. A play screen
+  /// starts from it, so a box that is off never shows for a moment and then
+  /// disappears (which would make the board jump). Home reads the store
+  /// when it opens, before any play screen.
+  static bool lastKnown = true;
+
   Future<bool> load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      return prefs.getBool(storageKey) ?? true;
+      return lastKnown = prefs.getBool(storageKey) ?? true;
     } on Object {
       return true;
     }
@@ -23,7 +29,9 @@ class ConversationIdeasStore {
   Future<bool> save({required bool enabled}) async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      return await prefs.setBool(storageKey, enabled);
+      final saved = await prefs.setBool(storageKey, enabled);
+      if (saved) lastKnown = enabled;
+      return saved;
     } on Object {
       return false;
     }

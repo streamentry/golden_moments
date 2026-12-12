@@ -91,6 +91,18 @@ void main() {
     addTearDown(() => _photoDir.deleteSync(recursive: true));
   });
 
+  testWidgets('Done sits at the top end and the page starts at the top', (
+    tester,
+  ) async {
+    await _pump(tester, area: _area(count: () async => 3));
+    final done = tester.getRect(find.text('Done'));
+    final title = tester.getRect(find.text('Carer area'));
+    // Done hugs the end edge (24 inset plus its own padding at most).
+    expect(390 - done.right, lessThan(56), reason: '$done');
+    // A short page is not centred down the screen: the title is near the top.
+    expect(title.top, lessThan(200), reason: '$title');
+  });
+
   testWidgets('shows three groups with a value on every row', (tester) async {
     await _pump(tester, area: _area(count: () async => 3));
     expect(find.text('Carer area'), findsOneWidget);
