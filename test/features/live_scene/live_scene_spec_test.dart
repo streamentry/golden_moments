@@ -105,10 +105,15 @@ void main() {
         d.uri.pathSegments.where((s) => s.isNotEmpty).last,
     ]..sort();
 
-    test('bundles Rocky bay, Pier and Lawn and pond', () {
+    test('bundles Rocky bay, Pier, Lawn and pond and River ferry', () {
       expect(
         bundledIds,
-        containsAll(['garden-pond', 'seaside-bay', 'seaside-pier']),
+        containsAll([
+          'garden-pond',
+          'seaside-bay',
+          'seaside-pier',
+          'travel-ferry',
+        ]),
       );
     });
 
@@ -314,7 +319,8 @@ void main() {
       expect(LiveSceneCatalog.ids, contains('seaside-bay'));
       expect(hasLiveScene('seaside-bay', enabled: true), isTrue);
       expect(LiveSceneCatalog.ids, contains('garden-pond'));
-      expect(hasLiveScene('travel-ferry', enabled: true), isFalse);
+      expect(LiveSceneCatalog.ids, contains('travel-ferry'));
+      expect(hasLiveScene('animals-pond', enabled: true), isFalse);
     });
   });
 }
