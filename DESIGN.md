@@ -667,7 +667,7 @@ The direction is **Golden Hour**: a well-lit family album open on a kitchen tabl
 
 | Album quality | What it means on screen |
 | --- | --- |
-| Paper, not glass | Opaque parchment and linen surfaces with hairlines. No translucency, blur, glass or pure white glare |
+| Paper, not glass | Opaque parchment and linen surfaces with hairlines. No translucency, blur, glass or pure white glare (one exception: the soft blur of a scene picture under the status bar, see Home picture and scene shades) |
 | Prints, not thumbnails | Every picture is *mounted*: a print-white mat with a hairline edge, inside a linen card or tile, with softly rounded corners |
 | Warm light | One sunlit glow (`primary-container` at about 60%) may sit in a hero corner. Shadows, where they exist, are warm umber (`shadow-ink`), never grey or black |
 | Handwritten titles, printed captions | Headlines and large titles are **Fraunces**, a soft old-style serif. Everything that is *read*, from body text to buttons, is **Roboto**. Two families, never a third |
@@ -1122,7 +1122,11 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   the scene fade colour: clear at 50 %, 55 % at 68 %, solid by 84 %.
 - A scene picture above content (break, picture moment; hi-fi 3b): a scene-fade
   shade under the status bar, 55 % at the top edge, clear by 14 % of the picture.
-  It is a gradient, never a blur.
+  Under the same band the picture is blurred, strongest at the top edge
+  (`gmMSceneBlurSigma` 12) and easing to sharp by the end of the band, in eight
+  steps (`MomentsTopBlur`). Home blurs its top 16 % the same way. This is the one
+  blur over a picture (product owner Tuấn, 2026-12-14): it only softens the
+  picture under the status bar, and nothing that carries text is blurred.
 
 ### Loading screen
 

@@ -90,6 +90,33 @@ void main() {
     handle.dispose();
   });
 
+  testWidgets('the top of the picture is blurred, most at the edge', (
+    tester,
+  ) async {
+    await _pump(tester);
+    final blur = find.descendant(
+      of: find.byType(MomentsSceneLayout),
+      matching: find.byType(MomentsTopBlur),
+    );
+    expect(blur, findsOneWidget);
+    final bands = find.descendant(
+      of: blur,
+      matching: find.byType(BackdropFilter),
+    );
+    expect(bands, findsNWidgets(gmMSceneBlurBands));
+    final picture = tester.getRect(_scene);
+    expect(tester.getRect(bands.first).top, picture.top);
+    expect(
+      tester.getRect(bands.last).bottom,
+      closeTo(picture.top + picture.height * gmMPictureShadeEnd, 0.5),
+    );
+    expect(momentsTopBlurSigma(0), gmMSceneBlurSigma);
+    for (var i = 1; i < gmMSceneBlurBands; i++) {
+      expect(momentsTopBlurSigma(i), lessThan(momentsTopBlurSigma(i - 1)));
+    }
+    expect(momentsTopBlurSigma(gmMSceneBlurBands - 1), greaterThan(0));
+  });
+
   testWidgets('a scene-fade shade lies over the top of the picture', (
     tester,
   ) async {

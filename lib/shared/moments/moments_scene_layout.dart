@@ -3,6 +3,7 @@ import 'package:golden_moments/shared/moments/moments_foil.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_loading_widgets.dart';
+import 'package:golden_moments/shared/moments/moments_top_blur.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -111,7 +112,10 @@ class MomentsSceneLayout extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         if (withPicture) _picture(rounded: rounded),
-        if (withPicture) const _TopShade(),
+        if (withPicture) ...const [
+          MomentsTopBlur(extent: gmMPictureShadeEnd),
+          _TopShade(),
+        ],
         if (onBack != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
@@ -146,6 +150,7 @@ class MomentsSceneLayout extends StatelessWidget {
       children: [
         if (!whole) ...[
           _picture(rounded: false),
+          const MomentsTopBlur(extent: gmMPictureShadeEnd),
           const _TopShade(),
         ] else if (sceneBackground != null)
           ColoredBox(color: sceneBackground!),

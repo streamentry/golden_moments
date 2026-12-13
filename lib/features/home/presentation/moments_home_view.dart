@@ -168,6 +168,7 @@ class MomentsHomeView extends StatelessWidget {
         fit: StackFit.expand,
         children: [
           _HomeScene(scene: scene, fadeIn: riseIn),
+          const MomentsTopBlur(extent: gmMHomeShadeEnd),
           // A soft shade under the status bar and the chip, then the
           // picture melts into the scene background behind the sheet.
           DecoratedBox(

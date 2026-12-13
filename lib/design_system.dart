@@ -1103,6 +1103,11 @@ const double gmMHomeFadeEnd = 0.84;
 // under the status bar, 0.55 at the top edge, gone at 14 % of the picture.
 const double gmMPictureShadeOpacity = 0.55;
 const double gmMPictureShadeEnd = 0.14;
+// Under the status bar the picture is also blurred, strongest at the top
+// edge and fading out over the shade's reach: this many bands, each a little
+// less blurred than the one above.
+const double gmMSceneBlurSigma = 12;
+const int gmMSceneBlurBands = 8;
 // The barrier behind a centred card (the iPad carer gate) dims the whole
 // screen, picture included, by this much.
 const double gmMScrimOpacity = 0.6;
