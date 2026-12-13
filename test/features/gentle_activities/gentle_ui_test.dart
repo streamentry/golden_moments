@@ -165,6 +165,93 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  group('a mismatched pair', () {
+    // Two pairs sit on the diagonals, so the first two tiles never match.
+    String? value(WidgetTester tester, int i) =>
+        tester.getSemantics(_tiles.at(i)).value;
+
+    testWidgets('turns back on its own after the pause (Moments)', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _app(
+          home: const GentleGamePage(
+            pictures: ActivityPicture.samples,
+            mismatchPause: Duration(seconds: 1),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(_tiles.at(0));
+      await tester.pump();
+      await tester.tap(_tiles.at(1));
+      await tester.pump();
+      expect(value(tester, 0), 'Selected');
+      expect(value(tester, 1), 'Selected');
+      await tester.pump(const Duration(milliseconds: 900));
+      expect(value(tester, 1), 'Selected');
+      await tester.pump(const Duration(milliseconds: 150));
+      await tester.pumpAndSettle();
+      expect(value(tester, 0), isNot('Selected'));
+      expect(value(tester, 1), isNot('Selected'));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('a tap during the pause starts the next turn at once and '
+        'the old pause does nothing', (tester) async {
+      await tester.pumpWidget(
+        _app(
+          home: const GentleGamePage(
+            pictures: ActivityPicture.samples,
+            mismatchPause: Duration(seconds: 1),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(_tiles.at(0));
+      await tester.pump();
+      await tester.tap(_tiles.at(1));
+      await tester.pump(const Duration(milliseconds: 500));
+      await tester.tap(_tiles.at(2));
+      await tester.pump();
+      expect(value(tester, 2), 'Selected');
+      expect(value(tester, 0), isNot('Selected'));
+      await tester.pump(const Duration(seconds: 2));
+      // The one picked tile is not a mismatch, so it stays chosen.
+      expect(value(tester, 2), 'Selected');
+    });
+
+    testWidgets('leaving during the pause is safe', (tester) async {
+      await tester.pumpWidget(
+        _app(
+          home: const GentleGamePage(
+            pictures: ActivityPicture.samples,
+            mismatchPause: Duration(seconds: 1),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(_tiles.at(0));
+      await tester.pump();
+      await tester.tap(_tiles.at(1));
+      await tester.pump();
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump(const Duration(seconds: 2));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the classic board waits for the next tap', (tester) async {
+      await tester.pumpWidget(_app());
+      await tester.pumpAndSettle();
+      await tester.tap(_tiles.at(0));
+      await tester.pump();
+      await tester.tap(_tiles.at(1));
+      await tester.pump(const Duration(seconds: 5));
+      expect(value(tester, 0), 'Selected');
+      expect(value(tester, 1), 'Selected');
+    });
+  });
+
   testWidgets('board first: four large tiles and a visible exit, no settings', (
     tester,
   ) async {

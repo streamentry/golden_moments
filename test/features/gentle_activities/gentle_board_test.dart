@@ -60,6 +60,22 @@ void main() {
     expect(board.isVisible(a, keepVisible: false), isFalse);
     expect(board.isSelected(otherA), isTrue);
   });
+  test('turnBack puts a mismatched pair back, and only a mismatch', () {
+    final board = GentleBoard(['a', 'b'], random: Random(2));
+    final a = board.cards.indexOf('a');
+    final b = board.cards.indexOf('b');
+    expect(board.turnBack(), isFalse);
+    board.tap(a);
+    expect(board.turnBack(), isFalse);
+    expect(board.isSelected(a), isTrue);
+    board.tap(b);
+    expect(board.turnBack(), isTrue);
+    expect(board.waitingForNextTurn, isFalse);
+    expect(board.selectedIndices, isEmpty);
+    expect(board.isVisible(a, keepVisible: false), isFalse);
+    expect(board.isVisible(b, keepVisible: false), isFalse);
+    expect(board.matchedIndices, isEmpty);
+  });
   test('matching completes without scores or timers', () {
     final board = GentleBoard(['a', 'b']);
     for (final id in ['a', 'b']) {
