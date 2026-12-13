@@ -91,7 +91,7 @@ class MomentsSceneLayout extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final form = MomentsFormFactor.from(context);
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surface,
       body: switch (form) {
         MomentsFormFactor.tabletLandscape => _split(context),
@@ -99,6 +99,7 @@ class MomentsSceneLayout extends StatelessWidget {
         MomentsFormFactor.phone => _stacked(context),
       },
     );
+    return MomentsStatusBar(overPicture: true, child: page);
   }
 
   /// The picture's Back button and corner actions, laid over it.

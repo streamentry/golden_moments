@@ -138,7 +138,7 @@ class MomentsCarerScaffold extends StatelessWidget {
             ...children,
           ];
           if (tabletForm) {
-            return Scaffold(
+            final screen = Scaffold(
               backgroundColor: theme.scaffoldBackgroundColor,
               body: SafeArea(
                 child: Column(
@@ -191,6 +191,10 @@ class MomentsCarerScaffold extends StatelessWidget {
                 ),
               ),
             );
+            return MomentsStatusBar(
+              background: theme.scaffoldBackgroundColor,
+              child: screen,
+            );
           }
           // Carer pages sit closer to the screen edges and the top than the
           // first run's steps, as in the hi-fi (16 at the sides, the top row
@@ -242,7 +246,7 @@ class MomentsCarerScaffold extends StatelessWidget {
             ),
           );
           final bar = bottom;
-          return Scaffold(
+          final screen = Scaffold(
             backgroundColor: theme.scaffoldBackgroundColor,
             body: SafeArea(
               bottom: false,
@@ -280,6 +284,10 @@ class MomentsCarerScaffold extends StatelessWidget {
                 ),
               ),
             ),
+          );
+          return MomentsStatusBar(
+            background: theme.scaffoldBackgroundColor,
+            child: screen,
           );
         },
       ),

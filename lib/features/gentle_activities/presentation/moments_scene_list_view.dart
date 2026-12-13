@@ -162,7 +162,7 @@ class MomentsSceneListView extends StatelessWidget {
       ),
     );
 
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -228,6 +228,10 @@ class MomentsSceneListView extends StatelessWidget {
           ),
         ],
       ),
+    );
+    return MomentsStatusBar(
+      background: scheme.surfaceContainerLowest,
+      child: page,
     );
   }
 }

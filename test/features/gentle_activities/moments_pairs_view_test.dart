@@ -112,6 +112,16 @@ void main() {
   setUpAll(_loadMomentsFonts);
   setUp(_calls.clear);
 
+  testWidgets('the board asks for light status bar text on its green', (
+    tester,
+  ) async {
+    await _pump(tester, _board());
+    final region = tester.widget<AnnotatedRegion<SystemUiOverlayStyle>>(
+      find.byType(AnnotatedRegion<SystemUiOverlayStyle>).first,
+    );
+    expect(region.value, SystemUiOverlayStyle.light);
+  });
+
   testWidgets('shows the heading, four tiles, the idea and Take a break', (
     tester,
   ) async {

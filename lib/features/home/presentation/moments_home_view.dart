@@ -162,7 +162,7 @@ class MomentsHomeView extends StatelessWidget {
     final sheet = MomentsSheet(children: sheetChildren);
     final sheetWidth = form.isTablet ? gmMTabletSheetWidth : gmMSheetMaxWidth;
 
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
       body: Stack(
         fit: StackFit.expand,
@@ -246,13 +246,14 @@ class MomentsHomeView extends StatelessWidget {
         ],
       ),
     );
+    return MomentsStatusBar(overPicture: true, child: page);
   }
 
   /// iPad on its side: the scene on one half, the sheet's content on the
   /// other half in a centred column, For carers at the top end.
   Widget _landscape(BuildContext context, List<Widget> content, Widget carers) {
     final scheme = Theme.of(context).colorScheme;
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surface,
       body: Row(
         children: [
@@ -316,6 +317,7 @@ class MomentsHomeView extends StatelessWidget {
         ],
       ),
     );
+    return MomentsStatusBar(overPicture: true, child: page);
   }
 }
 

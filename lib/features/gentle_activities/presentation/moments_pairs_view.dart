@@ -164,7 +164,7 @@ class MomentsPairsView extends StatelessWidget {
         : null;
     final finish = !board.complete ? null : _finish(l10n);
 
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
       body: SafeArea(
         bottom: false,
@@ -438,6 +438,10 @@ class MomentsPairsView extends StatelessWidget {
           },
         ),
       ),
+    );
+    return MomentsStatusBar(
+      background: scheme.surfaceContainerLowest,
+      child: page,
     );
   }
 
