@@ -497,5 +497,6 @@
   "nudgeR2": "Nema novosti, i to je poenta. Iste mirne slike.",
   "nudgeR3": "Još uvijek ovdje, još uvijek jednostavno. Jedna slika kad vam odgovara.",
   "nudgeL1": "Ovo je posljednja poruka za sada. Otvorite aplikaciju kad god želite i počeće ponovo.",
-  "nudgeL2": "Poruke se ovdje zaustavljaju da se nikad ne gomilaju. Slike ostaju."
+  "nudgeL2": "Poruke se ovdje zaustavljaju da se nikad ne gomilaju. Slike ostaju.",
+  "momentsLoadingLine": "Pripremamo današnji dan"
 }

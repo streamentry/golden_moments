@@ -497,5 +497,6 @@
   "nudgeR2": "Uudiseid pole, ja just see on mõte. Samad rahulikud pildid.",
   "nudgeR3": "Ikka siin, ikka lihtne. Üks pilt, kui teile sobib.",
   "nudgeL1": "See on praegu viimane märguanne. Avage rakendus, millal tahes, ja need algavad uuesti.",
-  "nudgeL2": "Märguanded peatuvad siin, et need kunagi kuhjuks. Pildid jäävad."
+  "nudgeL2": "Märguanded peatuvad siin, et need kunagi kuhjuks. Pildid jäävad.",
+  "momentsLoadingLine": "Valmistame tänast päeva ette"
 }

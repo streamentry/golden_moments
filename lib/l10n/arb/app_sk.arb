@@ -507,5 +507,6 @@
   "nudgeR2": "Žiadne novinky, a práve to je zmysel. Tie isté pokojné obrázky.",
   "nudgeR3": "Stále tu, stále jednoducho. Jeden obrázok, kedykoľvek vám to vyhovuje.",
   "nudgeL1": "Toto je zatiaľ posledná správa. Otvorte aplikáciu kedykoľvek a začnú znova.",
-  "nudgeL2": "Správy sa tu zastavia, aby sa nehromadili. Obrázky zostávajú."
+  "nudgeL2": "Správy sa tu zastavia, aby sa nehromadili. Obrázky zostávajú.",
+  "momentsLoadingLine": "Pripravujeme dnešok"
 }

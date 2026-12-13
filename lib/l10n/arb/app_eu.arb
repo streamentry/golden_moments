@@ -497,5 +497,6 @@
   "nudgeR2": "Berririk ez dago hemen, eta hori da puntua. Irudi lasai berberak.",
   "nudgeR3": "Oraindik hemen, oraindik sinplea. Irudi bat nahi duzunean.",
   "nudgeL1": "Hau da oraingoz azken oharra. Ireki aplikazioa noiznahi, eta berriro hasiko dira.",
-  "nudgeL2": "Oharrak hemen gelditzen dira, inoiz metatu ez daitezen. Irudiak geratzen dira."
+  "nudgeL2": "Oharrak hemen gelditzen dira, inoiz metatu ez daitezen. Irudiak geratzen dira.",
+  "momentsLoadingLine": "Gaurkoa prestatzen"
 }

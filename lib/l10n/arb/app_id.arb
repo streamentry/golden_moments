@@ -507,5 +507,6 @@
   "nudgeR2": "Tidak ada kabar baru di sini, dan itulah intinya. Gambar yang sama dan tenang.",
   "nudgeR3": "Masih di sini, masih sederhana. Satu gambar kapan pun Anda mau.",
   "nudgeL1": "Ini pemberitahuan terakhir untuk sekarang. Buka aplikasi kapan saja dan pemberitahuan akan dimulai lagi.",
-  "nudgeL2": "Pemberitahuan berhenti di sini agar tidak menumpuk. Gambarnya tetap ada."
+  "nudgeL2": "Pemberitahuan berhenti di sini agar tidak menumpuk. Gambarnya tetap ada.",
+  "momentsLoadingLine": "Menyiapkan hari ini"
 }

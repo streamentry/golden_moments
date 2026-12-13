@@ -1,6 +1,7 @@
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
+import 'package:golden_moments/shared/moments/moments_loading_widgets.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -276,7 +277,14 @@ class MomentsSceneLayout extends StatelessWidget {
                 bottom: Radius.circular(gmMRadiusSheet),
               )
             : null,
-        image: DecorationImage(
+      ),
+      child: ClipRRect(
+        borderRadius: rounded
+            ? const BorderRadius.vertical(
+                bottom: Radius.circular(gmMRadiusSheet),
+              )
+            : BorderRadius.zero,
+        child: MomentsSceneImage(
           image: scene,
           fit: sceneFit,
           opacity: sceneOpacity,

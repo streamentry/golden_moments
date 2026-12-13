@@ -507,5 +507,6 @@
   "nudgeR2": "Nobenih novic, in prav to je smisel. Iste mirne slike.",
   "nudgeR3": "Še vedno tukaj, še vedno preprosto. Ena slika, kadarkoli vam ustreza.",
   "nudgeL1": "To je zaenkrat zadnje obvestilo. Odprite aplikacijo kadarkoli, in začnejo znova.",
-  "nudgeL2": "Obvestila se tu ustavijo, da se ne nabirajo. Slike ostajajo."
+  "nudgeL2": "Obvestila se tu ustavijo, da se ne nabirajo. Slike ostajajo.",
+  "momentsLoadingLine": "Pripravljamo današnji dan"
 }

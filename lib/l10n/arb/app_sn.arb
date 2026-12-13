@@ -497,5 +497,6 @@
   "nudgeR2": "Hapana nhau pano, ipapo ndipo pakakosha. Mifananidzo yakanyarara imwechete.",
   "nudgeR3": "Ndiri pano zvakare, zvichiri nyore. Mufananidzo mumwe paunenge uchida.",
   "nudgeL1": "Iri ndiro chiziviso chekupedzisira pari zvino. Vhura apu nguva ipi neipi uye vanotanga zvakare.",
-  "nudgeL2": "Zviziviso zvinomisa pano kuti zvisaunganidzwa. Mifananidzo inogara."
+  "nudgeL2": "Zviziviso zvinomisa pano kuti zvisaunganidzwa. Mifananidzo inogara.",
+  "momentsLoadingLine": "Tiri kugadzirira nhasi"
 }
