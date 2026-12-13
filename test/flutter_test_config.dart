@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/shared/moments/moments_foil.dart';
 
 /// Decodes the Moments scenes and the starter pictures once, before a
 /// file's tests run.
@@ -14,6 +15,9 @@ import 'package:flutter_test/flutter_test.dart';
 /// what a person sees.
 Future<void> testExecutable(FutureOr<void> Function() testMain) async {
   TestWidgetsFlutterBinding.ensureInitialized();
+  // A foil card's light sweep repeats for ever, so `pumpAndSettle` would
+  // never settle; its own test turns it back on.
+  momentsFoilSweepEnabled = false;
   setUpAll(() async {
     // Room for every picture, so none is dropped before a test needs it.
     PaintingBinding.instance.imageCache.maximumSizeBytes = 1 << 30;

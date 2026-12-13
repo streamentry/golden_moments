@@ -115,6 +115,19 @@ colors:
   moments-mark-sun: "#D9602A"
   moments-mark-hill-back: "#4E8A50"
   moments-mark-hill-front: "#3B7444"
+  # Foil – the one mark of a picture with its own sound and movement
+  moments-foil-lilac: "#E9D4FF"
+  moments-foil-pink: "#F6CDE8"
+  moments-foil-cream: "#FFE7AA"
+  moments-foil-mint: "#C8F3D6"
+  moments-foil-sky: "#ACD9F9"
+  moments-foil-sheen: "#5FBFAE"
+  moments-foil-rim-white: "#F7FBFF"
+  moments-foil-wash-violet: "#B07CFF"
+  moments-foil-wash-pink: "#FF6FA8"
+  moments-foil-wash-yellow: "#FFD84D"
+  moments-foil-wash-green: "#6EE07A"
+  moments-foil-wash-blue: "#4FC3F7"
 typography:
   headline-hero:
     fontFamily: Fraunces
@@ -237,6 +250,7 @@ rounded:
   moments-tile-image: 20px
   moments-box: 24px
   moments-thumb: 20px
+  moments-foil-frame: 40px
 spacing:
   xs: 4px
   sm: 8px
@@ -596,6 +610,32 @@ components:
     backgroundColor: "{colors.moments-mark-hill-back}"
   moments-mark-hill-front:
     backgroundColor: "{colors.moments-mark-hill-front}"
+  moments-foil-edge:
+    backgroundColor: "{colors.moments-foil-cream}"
+    rounded: "{rounded.moments-foil-frame}"
+  moments-foil-sheen:
+    backgroundColor: "{colors.moments-foil-sheen}"
+  moments-foil-band-lilac:
+    backgroundColor: "{colors.moments-foil-lilac}"
+  moments-foil-band-pink:
+    backgroundColor: "{colors.moments-foil-pink}"
+  moments-foil-band-mint:
+    backgroundColor: "{colors.moments-foil-mint}"
+  moments-foil-band-sky:
+    backgroundColor: "{colors.moments-foil-sky}"
+  moments-foil-scene-card:
+    backgroundColor: "{colors.moments-foil-rim-white}"
+    rounded: "{rounded.moments-tile}"
+  moments-foil-wash-violet:
+    backgroundColor: "{colors.moments-foil-wash-violet}"
+  moments-foil-wash-pink:
+    backgroundColor: "{colors.moments-foil-wash-pink}"
+  moments-foil-wash-yellow:
+    backgroundColor: "{colors.moments-foil-wash-yellow}"
+  moments-foil-wash-green:
+    backgroundColor: "{colors.moments-foil-wash-green}"
+  moments-foil-wash-blue:
+    backgroundColor: "{colors.moments-foil-wash-blue}"
 ---
 
 # Golden Moments design system
@@ -1014,7 +1054,7 @@ puts its value on its own line under the title, with the chevron at the end.
 - Feedback: 150 ms, `Cubic(0.2, 0, 0, 1)` (`gmMDurationFeedback`, `gmMCurve`).
 - Transition: 200 ms, same curve (`gmMDurationTransition`).
 - Reduced motion: 0 ms, fades only. No translate/scale/flip/rotate.
-- Nothing animates on a timer or loop, except the three loading dots (below). No confetti, streaks, countdowns, stars.
+- Nothing animates on a timer or loop, except the three loading dots (below) and the light sweep of a foil scene card in the scene list (Pictures with sound and movement). No confetti, streaks, countdowns, stars.
 - Player screens (Home → scene list → play, Today) fade in over 200 ms (`MomentsPlayerRoute`); the page below never moves. The iOS edge swipe still goes back, following the finger. Carer pages keep the standard iOS push.
 - Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
 - A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
@@ -1023,6 +1063,51 @@ puts its value on its own line under the title, with the chevron at the end.
 - Face-down levels (3 and 4): a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorise), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
+
+### Pictures with sound and movement
+
+A scene that has its own sound and movement is marked in play by one thing
+only: a 3 pt rainbow foil (`moments-foil-*`, the same family as the full set
+cards of board 54), never a word or a badge. The full set scenes get it
+(`MomentsScene.soundAndMovement`, by tier; Tuấn, 2026-12-13: shown ahead of
+the sound and movement itself, which must land before release), on every
+screen of their play: the board, the picture moment, the break and the
+ends. In play the foil never
+moves; it keeps clear of the rounded screen corners, the status bar and the home
+indicator, and stays under Reduce Motion (boards 54c, 54d):
+
+- Scene list: in each theme the free scenes, then the ad ones, as usual
+  cards; the two full set scenes follow as wide foil cards (frame C7), one to
+  a row on a phone, two on an iPad: the picture, with no wash of its own,
+  under a 6 pt pastel rainbow rim and three still sparkles, with the name
+  (Charis 28) and one line on what moves and sounds at the bottom. A light
+  passes over each foil card as on a holographic trading card, crossing from
+  the top start corner to the bottom end one in 2.4 s (ease in-out), then
+  6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`). As on a
+  card where only parts of the art are printed in foil, the light shows only
+  on the picture's bright parts (petals, stones, water, light on leaves:
+  brightness from `gmMFoilHoloFrom` 45 % over a `gmMFoilHoloRamp` 20 % soft
+  edge); dark grass and shade stay as they are. There it is a rainbow with a
+  thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 25 %, added
+  as light). The band is a third of the card's diagonal wide
+  (`gmMFoilSweepWidth`). On the rim (`gmMFoilSweepRimOpacity` 80 %) it turns the foil
+  vivid rainbow where it passes, and the rim's colours flow one full turn
+  along the card during the pass, so the rim rests as it started. Cards start at different
+  points so they never shine together; it is decoration, carries no meaning
+  and needs no tap. With Reduce Motion the light never passes. The only
+  looping ornament in the redesign outside loading (product owner Tuấn,
+  2026-12-13); it never runs in play.
+  No lock, price, "full set" word, Preview or "Ready to play": every
+  scene is open (Tuấn, 2026-12-13).
+- Face-down levels: each card back gets a 3 pt inner foil edge and a soft
+  diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
+  all inside the card.
+- Face-up levels: the pairs sheet gets a 3 pt foil frame 8 pt inside its top
+  and sides (radius 40), full colour to 30 % of its height, fading out by 82 %.
+- Picture moment, iPhone: a 3 pt inner foil edge on the picture, clear in its
+  top 30 %, growing to full colour by 78 % and along the bottom curve.
+  iPad upright: a 3 pt foil edge on the floating sheet. iPad on its side: a
+  3 pt foil line on the green side of the seam, fading out at both ends.
 
 ### Loading screen
 

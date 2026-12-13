@@ -23,6 +23,7 @@ final _calls = <String>[];
 Future<void> _pump(
   WidgetTester tester, {
   int? round,
+  bool foil = false,
   Size size = const Size(390, 844),
   double textScale = 1,
   Locale locale = const Locale('en'),
@@ -48,6 +49,7 @@ Future<void> _pump(
         home: MomentsBreakView(
           scene: const AssetImage('assets/images/moments/scene_roses.jpg'),
           round: round,
+          foil: foil,
           onStartRoundAgain: round == null ? null : () => _calls.add('again'),
           onCarryOn: () => _calls.add('carry on'),
           onGoHome: () => _calls.add('home'),
@@ -59,6 +61,28 @@ Future<void> _pump(
 }
 
 void main() {
+  group('foil', () {
+    testWidgets('a scene with sound and movement shows the foil', (
+      tester,
+    ) async {
+      await _pump(tester, foil: true);
+      expect(
+        tester.widgetList<MomentsFoil>(find.byType(MomentsFoil)).single.show,
+        isTrue,
+      );
+    });
+
+    testWidgets('any other scene does not', (tester) async {
+      await _pump(tester);
+      expect(
+        tester
+            .widgetList<MomentsFoil>(find.byType(MomentsFoil))
+            .every((f) => !f.show),
+        isTrue,
+      );
+    });
+  });
+
   setUpAll(_loadMomentsFonts);
   setUp(_calls.clear);
 

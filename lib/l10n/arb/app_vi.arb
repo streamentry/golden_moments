@@ -875,5 +875,21 @@
   "momentsSceneEndEveningAnimals": "Một buổi tối thật vui bên các con vật.",
   "momentsSceneEndEveningTravel": "Một buổi tối thật vui trên đường.",
   "momentsSceneEndEveningHome": "Một buổi tối thật vui ở nhà.",
-  "momentsSceneEndEveningWork": "Một buổi tối thật vui ở nơi làm việc."
+  "momentsSceneEndEveningWork": "Một buổi tối thật vui ở nơi làm việc.",
+  "momentsSceneMotionGardenPond": "Mặt nước gợn và chuồn chuồn",
+  "momentsSceneMotionGardenMountain": "Oải hương đưa trong gió",
+  "momentsSceneMotionKitchenFifties": "Hơi nước và chiếc radio cũ",
+  "momentsSceneMotionKitchenSeaside": "Sóng và hải âu ngoài cửa sổ",
+  "momentsSceneMotionSeasidePier": "Sóng vỗ dưới cầu tàu",
+  "momentsSceneMotionSeasideBay": "Sóng vỗ vào ghềnh đá",
+  "momentsSceneMotionMusicBandstand": "Ban nhạc kèn đồng chơi nhạc",
+  "momentsSceneMotionMusicHall": "Dàn nhạc đang chơi",
+  "momentsSceneMotionAnimalsPond": "Vịt bơi trên mặt nước",
+  "momentsSceneMotionAnimalsSafari": "Cỏ cao và chú hà mã",
+  "momentsSceneMotionTravelStation": "Tàu hơi nước kéo còi",
+  "momentsSceneMotionTravelFerry": "Dòng sông và tiếng còi phà",
+  "momentsSceneMotionHomeLaundry": "Quần áo bay trong gió",
+  "momentsSceneMotionHomePorch": "Ghế bập bênh và đàn banjo",
+  "momentsSceneMotionWorkCarpenter": "Tiếng cưa và tiếng búa",
+  "momentsSceneMotionWorkFarm": "Lúa mì đưa trong gió"
 }

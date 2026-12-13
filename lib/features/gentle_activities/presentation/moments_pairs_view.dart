@@ -21,6 +21,17 @@ import 'package:material_ui/material_ui.dart';
 /// the idea sits in a [gmMIdeaColumn] wide column beside the board (tiles up
 /// to [gmMTabletTileMaxLandscape]); hiding it folds the column away and the
 /// board recentres.
+/// Where a scene with its own sound and movement shows its foil.
+enum MomentsPairsFoil {
+  none,
+
+  /// Face-down levels: on each card back.
+  cards,
+
+  /// Face-up levels: on the sheet.
+  sheet,
+}
+
 class MomentsPairsView extends StatelessWidget {
   const new({
     required this.board,
@@ -39,6 +50,7 @@ class MomentsPairsView extends StatelessWidget {
     this.onCarryOn,
     this.showIdeas = true,
     this.previewing = false,
+    this.foil = MomentsPairsFoil.none,
   });
 
   final GentleBoard board;
@@ -73,6 +85,10 @@ class MomentsPairsView extends StatelessWidget {
   /// A new face-down board is showing its pictures before it turns over:
   /// the title invites a look and the tiles cannot be picked yet.
   final bool previewing;
+
+  /// The foil of a scene with its own sound and movement (DESIGN.md ›
+  /// Pictures with sound and movement).
+  final MomentsPairsFoil foil;
 
   @override
   Widget build(BuildContext context) {
@@ -324,77 +340,94 @@ class MomentsPairsView extends StatelessWidget {
                   child: Center(
                     child: SizedBox(
                       width: width,
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          color: scheme.surface,
-                          borderRadius: const BorderRadius.vertical(
-                            top: Radius.circular(gmMRadiusSheet),
-                          ),
+                      child: MomentsFoil(
+                        // A scene with its own sound and movement, face up:
+                        // a foil frame inside the sheet's top and sides,
+                        // fading out long before the screen corners.
+                        show: foil == MomentsPairsFoil.sheet,
+                        radius: const BorderRadius.vertical(
+                          top: Radius.circular(gmMRadiusFoilFrame),
                         ),
-                        child: Column(
-                          children: [
-                            Expanded(
-                              child: LayoutBuilder(
-                                builder: (context, area) =>
-                                    SingleChildScrollView(
-                                      padding: const EdgeInsets.all(
-                                        gmMSheetInset,
-                                      ),
-                                      child: dockedIdea == null
-                                          ? Column(
-                                              crossAxisAlignment:
-                                                  CrossAxisAlignment.stretch,
-                                              children: content,
-                                            )
-                                          : ConstrainedBox(
-                                              constraints: BoxConstraints(
-                                                minHeight: max(
-                                                  0,
-                                                  area.maxHeight -
-                                                      gmMSheetInset * 2,
-                                                ),
-                                              ),
-                                              // The board sits centred above
-                                              // the bottom block, which keeps
-                                              // to the bottom.
-                                              child: Column(
-                                                mainAxisAlignment:
-                                                    MainAxisAlignment
-                                                        .spaceBetween,
+                        inset: const EdgeInsets.fromLTRB(
+                          gmMStackTight,
+                          gmMStackTight,
+                          gmMStackTight,
+                          0,
+                        ),
+                        fade: MomentsFoilFade.fromTop,
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            color: scheme.surface,
+                            borderRadius: const BorderRadius.vertical(
+                              top: Radius.circular(gmMRadiusSheet),
+                            ),
+                          ),
+                          child: Column(
+                            children: [
+                              Expanded(
+                                child: LayoutBuilder(
+                                  builder: (context, area) =>
+                                      SingleChildScrollView(
+                                        padding: const EdgeInsets.all(
+                                          gmMSheetInset,
+                                        ),
+                                        child: dockedIdea == null
+                                            ? Column(
                                                 crossAxisAlignment:
                                                     CrossAxisAlignment.stretch,
-                                                children: [
-                                                  const SizedBox.shrink(),
-                                                  ...content,
-                                                  Padding(
-                                                    padding:
-                                                        const EdgeInsets.only(
-                                                          top: gmMSheetInset,
-                                                        ),
-                                                    child: dockedIdea,
+                                                children: content,
+                                              )
+                                            : ConstrainedBox(
+                                                constraints: BoxConstraints(
+                                                  minHeight: max(
+                                                    0,
+                                                    area.maxHeight -
+                                                        gmMSheetInset * 2,
                                                   ),
-                                                ],
+                                                ),
+                                                // The board sits centred above
+                                                // the bottom block, which keeps
+                                                // to the bottom.
+                                                child: Column(
+                                                  mainAxisAlignment:
+                                                      MainAxisAlignment
+                                                          .spaceBetween,
+                                                  crossAxisAlignment:
+                                                      CrossAxisAlignment
+                                                          .stretch,
+                                                  children: [
+                                                    const SizedBox.shrink(),
+                                                    ...content,
+                                                    Padding(
+                                                      padding:
+                                                          const EdgeInsets.only(
+                                                            top: gmMSheetInset,
+                                                          ),
+                                                      child: dockedIdea,
+                                                    ),
+                                                  ],
+                                                ),
                                               ),
-                                            ),
-                                    ),
-                              ),
-                            ),
-                            if (finish != null && !finishDocked)
-                              Padding(
-                                padding: const EdgeInsets.fromLTRB(
-                                  gmMSheetInset,
-                                  0,
-                                  gmMSheetInset,
-                                  gmMSheetInset,
+                                      ),
                                 ),
-                                child: Center(
-                                  child: SizedBox(
-                                    width: tablet ? metrics.width : null,
-                                    child: finish,
+                              ),
+                              if (finish != null && !finishDocked)
+                                Padding(
+                                  padding: const EdgeInsets.fromLTRB(
+                                    gmMSheetInset,
+                                    0,
+                                    gmMSheetInset,
+                                    gmMSheetInset,
+                                  ),
+                                  child: Center(
+                                    child: SizedBox(
+                                      width: tablet ? metrics.width : null,
+                                      child: finish,
+                                    ),
                                   ),
                                 ),
-                              ),
-                          ],
+                            ],
+                          ),
                         ),
                       ),
                     ),
@@ -658,6 +691,7 @@ class _Board extends StatelessWidget {
       state: state,
       semanticsLabel: matched ? '$name, ${l10n.commonMatched}' : name,
       onTap: matched || view.previewing ? null : () => view.onTile(index),
+      foil: view.foil == MomentsPairsFoil.cards,
     );
   }
 

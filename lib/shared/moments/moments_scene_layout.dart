@@ -1,4 +1,5 @@
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/shared/moments/moments_foil.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_loading_widgets.dart';
@@ -48,6 +49,7 @@ class MomentsSceneLayout extends StatelessWidget {
     this.onBack,
     this.backLabel,
     this.cornerActions = const [],
+    this.foil = false,
   }) : assert(
          onBack == null || backLabel != null,
          'A Back button needs its spoken label.',
@@ -72,6 +74,12 @@ class MomentsSceneLayout extends StatelessWidget {
   /// Widgets stacked, in order from the top, at the picture's bottom-end
   /// corner.
   final List<Widget> cornerActions;
+
+  /// The scene has its own sound and movement (DESIGN.md › Pictures with
+  /// sound and movement): on a phone a foil edge on the picture, fading in
+  /// towards its bottom; on an iPad upright a foil edge on the sheet; on its
+  /// side a foil line on the green side of the seam, fading at both ends.
+  final bool foil;
 
   @override
   Widget build(BuildContext context) {
@@ -167,7 +175,13 @@ class MomentsSceneLayout extends StatelessWidget {
                           constraints: const BoxConstraints(
                             maxWidth: gmMTabletSheetWidth,
                           ),
-                          child: MomentsSheet(children: children),
+                          child: MomentsFoil(
+                            show: foil,
+                            radius: const BorderRadius.all(
+                              Radius.circular(gmMRadiusSheet),
+                            ),
+                            child: MomentsSheet(children: children),
+                          ),
                         ),
                       ),
                     ),
@@ -198,7 +212,14 @@ class MomentsSceneLayout extends StatelessWidget {
                     constraints: BoxConstraints(
                       minHeight: viewport.maxHeight * momentsSceneMinFraction,
                     ),
-                    child: _pictureStack(context, rounded: true),
+                    child: MomentsFoil(
+                      show: foil,
+                      radius: const BorderRadius.vertical(
+                        bottom: Radius.circular(gmMRadiusSheet),
+                      ),
+                      fade: MomentsFoilFade.toBottom,
+                      child: _pictureStack(context, rounded: true),
+                    ),
                   ),
                 ),
                 Padding(
@@ -235,6 +256,17 @@ class MomentsSceneLayout extends StatelessWidget {
     return Row(
       children: [
         Expanded(child: _pictureStack(context, rounded: false)),
+        if (foil)
+          const SizedBox(
+            width: gmMStrokeFoil * 2,
+            child: CustomPaint(
+              painter: MomentsFoilPainter(
+                fade: MomentsFoilFade.ends,
+                line: true,
+                inset: EdgeInsets.symmetric(vertical: gmMSheetInset * 2),
+              ),
+            ),
+          ),
         Expanded(
           child: LayoutBuilder(
             builder: (context, viewport) => SingleChildScrollView(

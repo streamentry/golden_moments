@@ -995,6 +995,44 @@ const gmMMarkSun = Color(0xFFD9602A);
 const gmMMarkHillBack = Color(0xFF4E8A50);
 const gmMMarkHillFront = Color(0xFF3B7444);
 
+// Foil: the one mark of a scene with its own sound and movement (board 54c).
+// Decoration only; the sound and movement speak for themselves.
+const gmMFoilLilac = Color(0xFFE9D4FF);
+const gmMFoilPink = Color(0xFFF6CDE8);
+const gmMFoilCream = Color(0xFFFFE7AA);
+const gmMFoilMint = Color(0xFFC8F3D6);
+const gmMFoilSky = Color(0xFFACD9F9);
+const gmMFoilSheen = Color(0xFF5FBFAE);
+const double gmMStrokeFoil = 3;
+const double gmMFoilSheenOpacity = 0.2;
+const double gmMRadiusFoilFrame = 40;
+const gmMFoilRimWhite = Color(0xFFF7FBFF); // the chrome highlight in the rim
+const double gmMFoilRim = 6; // the foil rim round a scene card
+// The light sweep of a foil scene card (holographic card): one 2.4 s pass,
+// then 6 s at rest. Stops under Reduce Motion. Tuấn, 2026-12-13.
+const int gmMDurationFoilSweep = 2400;
+const int gmMDurationFoilRest = 6000;
+// Strength of the light on the picture's foil print and on the rim, and
+// the width of the band as a share of the card's diagonal (Tuấn,
+// 2026-12-13: two thirds as wide as first built, light on the picture,
+// strong on the rim).
+const double gmMFoilSweepOpacity = 0.25;
+const double gmMFoilSweepRimOpacity = 0.8;
+const double gmMFoilSweepWidth = 1 / 3;
+// Only the picture's bright parts are "printed in foil" and catch the
+// light: fully from this brightness (0..1) plus the ramp, none below it.
+const double gmMFoilHoloFrom = 0.45;
+const double gmMFoilHoloRamp = 0.2;
+// The rainbow of the light passing over a foil scene card
+// (decoration, never a signal).
+const gmMFoilWashViolet = Color(0xFFB07CFF);
+const gmMFoilWashPink = Color(0xFFFF6FA8);
+const gmMFoilWashYellow = Color(0xFFFFD84D);
+const gmMFoilWashGreen = Color(0xFF6EE07A);
+const gmMFoilWashBlue = Color(0xFF4FC3F7);
+const double gmMFoilCardAspect = 1.1; // width : height of a foil scene card
+const double gmMFoilCardTitle = 28; // the scene name on a foil card (Charis)
+
 // ── Spacing (4pt grid) ─────────────────────────────────────────────────────
 const double gmMSheetMargin = 8;
 const double gmMSheetInset = 24;

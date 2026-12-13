@@ -10,6 +10,49 @@ part 'moments_scenes.g.dart';
 /// Where the scene pictures are bundled (one flat folder).
 const _sceneAssets = 'assets/images/scenes';
 
+/// How a scene would be opened once ads and the full set exist (board 54,
+/// `TRANH_PHAN_LOAI.md`): two of each in every theme. Only data for now:
+/// every scene is open and nothing reads the tier to lock or order one.
+enum MomentsSceneTier { free, ad, fullSet }
+
+const _adScenes = {
+  'garden-allotment',
+  'garden-orchard',
+  'kitchen-cabin',
+  'kitchen-sunroom',
+  'seaside-cliff',
+  'seaside-island',
+  'music-cafe',
+  'music-square',
+  'animals-woodland',
+  'animals-meadow',
+  'travel-airfield',
+  'travel-pass',
+  'home-bedroom',
+  'home-sewing',
+  'work-post',
+  'work-tailor',
+};
+
+const _fullSetScenes = {
+  'garden-pond',
+  'garden-mountain',
+  'kitchen-fifties',
+  'kitchen-seaside',
+  'seaside-pier',
+  'seaside-bay',
+  'music-bandstand',
+  'music-hall',
+  'animals-pond',
+  'animals-safari',
+  'travel-station',
+  'travel-ferry',
+  'home-laundry',
+  'home-porch',
+  'work-carpenter',
+  'work-farm',
+};
+
 /// The light a scene is painted in; it words the title at the end of the scene.
 enum MomentsSceneTime { morning, noon, afternoon, evening }
 
@@ -66,6 +109,40 @@ class MomentsScene {
   ];
 
   MomentsTheme get theme => momentsThemes.firstWhere((t) => t.id == themeId);
+
+  MomentsSceneTier get tier => _fullSetScenes.contains(id)
+      ? MomentsSceneTier.fullSet
+      : _adScenes.contains(id)
+      ? MomentsSceneTier.ad
+      : MomentsSceneTier.free;
+
+  /// One line on what moves and sounds in a full set scene ("Ripples and a
+  /// dragonfly"); null for the others.
+  String? motionLine(AppLocalizations l10n) => switch (id) {
+    'garden-pond' => l10n.momentsSceneMotionGardenPond,
+    'garden-mountain' => l10n.momentsSceneMotionGardenMountain,
+    'kitchen-fifties' => l10n.momentsSceneMotionKitchenFifties,
+    'kitchen-seaside' => l10n.momentsSceneMotionKitchenSeaside,
+    'seaside-pier' => l10n.momentsSceneMotionSeasidePier,
+    'seaside-bay' => l10n.momentsSceneMotionSeasideBay,
+    'music-bandstand' => l10n.momentsSceneMotionMusicBandstand,
+    'music-hall' => l10n.momentsSceneMotionMusicHall,
+    'animals-pond' => l10n.momentsSceneMotionAnimalsPond,
+    'animals-safari' => l10n.momentsSceneMotionAnimalsSafari,
+    'travel-station' => l10n.momentsSceneMotionTravelStation,
+    'travel-ferry' => l10n.momentsSceneMotionTravelFerry,
+    'home-laundry' => l10n.momentsSceneMotionHomeLaundry,
+    'home-porch' => l10n.momentsSceneMotionHomePorch,
+    'work-carpenter' => l10n.momentsSceneMotionWorkCarpenter,
+    'work-farm' => l10n.momentsSceneMotionWorkFarm,
+    _ => null,
+  };
+
+  /// A scene with sound and movement (the full set tier): the scene list
+  /// shows it as a foil card and every screen of its play shows the foil
+  /// (Tuấn, 2026-12-13: marked by tier, ahead of the sound and movement
+  /// itself, which must land before release).
+  bool get soundAndMovement => tier == MomentsSceneTier.fullSet;
 }
 
 /// The scene Start plays: a random one that is [MomentsScene.ready], from the
