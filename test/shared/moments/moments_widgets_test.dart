@@ -258,6 +258,24 @@ void main() {
       }
     });
 
+    testWidgets('Home activity marks keep the hi-fi proportions', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        const Column(children: [MomentsPairsMark(), MomentsLookTogetherMark()]),
+      );
+      final prints = find.byType(MomentsLandscapePrint);
+      expect(prints, findsNWidgets(3));
+      final narrow = tester.getSize(prints.first);
+      final wide = tester.getSize(prints.last);
+      // 50.3 × 62.8 and 108.9 × 62.8 in the hi-fi.
+      expect(narrow.height, gmMBadgeSize * 1.75);
+      expect(narrow.width / narrow.height, closeTo(0.8, 0.01));
+      expect(wide.width / wide.height, closeTo(1.733, 0.01));
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets('carer rows and buttons are at least 56', (tester) async {
       await _pump(tester, _carerSamples(), area: GmMomentsArea.carer);
       for (final finder in [
