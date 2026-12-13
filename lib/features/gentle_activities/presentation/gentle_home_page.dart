@@ -243,10 +243,15 @@ class _GentleHomePageState extends State<GentleHomePage>
     _openToday(_today);
   }
 
+  /// Starts the scene Home shows again from round 1, not another one.
   Future<void> _startTodayAgain() async {
+    final shown = _sceneById(_today?.sceneId);
     await TodaySessionPage.reset();
     if (!mounted) return;
-    setState(() => _today = null);
+    setState(() {
+      _today = null;
+      if (shown != null) _upcoming = shown;
+    });
     _openToday();
   }
 
