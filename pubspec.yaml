@@ -91,7 +91,7 @@ flutter:
     # Live-scene pilot (exp/moments-live-scene only).
     - assets/live/seaside-bay/
   shaders:
-    - shaders/live_scene.frag
+    - shaders/live_sea.frag
 
 flutter_launcher_icons:
   android: "launcher_icon"

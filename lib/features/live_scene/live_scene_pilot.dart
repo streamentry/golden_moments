@@ -1,9 +1,16 @@
 // Pilot only (exp/moments-live-scene): one full-set scene with sound and
 // movement, opened with --dart-define=GM_LIVE_SCENE=true. Not for release:
 // labels are not localized and nothing here is wired into the activity flow.
+//
+// The picture is ten layers split by Nano Banana 3 (sky to near plants).
+// Each layer has a depth: the camera drifts and breathes, so near layers
+// travel further than far ones (parallax). Grass, flowers and branches bend
+// on a mesh from their roots; only the sea layer runs a shader.
 
 import 'dart:async';
+import 'dart:convert';
 import 'dart:math' as math;
+import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:audioplayers/audioplayers.dart';
@@ -17,14 +24,28 @@ const bool gmLiveScene = bool.fromEnvironment('GM_LIVE_SCENE');
 const _dir = 'assets/live/seaside-bay';
 const _audioDir = 'live/seaside-bay';
 
-// Scene geometry in image pixels (tools/make_layers.py, sprites.json).
-const _imageSize = Size(1024, 1536);
-const _buoyRect = Rect.fromLTWH(726, 478, 84, 134);
-const _dolphinRect = Rect.fromLTWH(786, 430, 146, 90);
-const _waterline = 517.0; // where the dolphin leaves and meets the sea
-const _buoyDepth = 0.27;
-const _dolphinDepth = 0.25;
-const _overscan = 1.03; // hides the edges the parallax would reveal
+/// How far each layer travels with the camera (0 = still, 1 = nearest).
+const _depth = <String, double>{
+  'sky': 0,
+  'distance': 0.1,
+  'sea': 0.22,
+  'buoy': 0.27,
+  'dolphin': 0.25,
+  'beach': 0.42,
+  'foreground': 0.68,
+  'grass': 0.8,
+  'flowers': 1,
+  'branches': 1,
+};
+
+const _birds = [
+  ('bird_gull_a.m4a', 3),
+  ('bird_gull_b.m4a', 3),
+  ('bird_gull_c.m4a', 2),
+  ('bird_song_a.m4a', 1),
+  ('bird_song_b.m4a', 1),
+  ('bird_sparrow_a.m4a', 1),
+];
 
 class LiveScenePilot extends StatefulWidget {
   const new({super.key});
@@ -40,19 +61,23 @@ class _LiveScenePilotState extends State<LiveScenePilot>
   final _rng = math.Random();
 
   ui.FragmentProgram? _program;
-  _SceneImages? _images;
+  _Scene? _scene;
 
   final _bgm = AudioPlayer();
   final _amb = AudioPlayer();
   final _sfx = AudioPlayer();
+  final _birdPlayers = [AudioPlayer(), AudioPlayer()];
+  int _nextBirdPlayer = 0;
   Timer? _fade;
   bool _soundOn = true;
   bool _motionOn = true;
 
-  double _nextJump = 5;
+  double _nextJump = 6;
   double? _jumpStart;
   bool _splashInPlayed = false;
   int _jumpSeed = 0;
+  double _nextBird = 4;
+  double? _shownAt;
 
   @override
   void initState() {
@@ -64,14 +89,15 @@ class _LiveScenePilotState extends State<LiveScenePilot>
   }
 
   Future<void> _load() async {
-    final program = await ui.FragmentProgram.fromAsset(
-      'shaders/live_scene.frag',
-    );
-    final images = await _SceneImages.load();
-    if (!mounted) return;
+    final program = await ui.FragmentProgram.fromAsset('shaders/live_sea.frag');
+    final scene = await _Scene.load();
+    if (!mounted) {
+      scene.dispose();
+      return;
+    }
     setState(() {
       _program = program;
-      _images = images;
+      _scene = scene;
     });
   }
 
@@ -85,6 +111,9 @@ class _LiveScenePilotState extends State<LiveScenePilot>
       await player.play(AssetSource('$_audioDir/$file'));
     }
     await _sfx.setReleaseMode(ReleaseMode.stop);
+    for (final p in _birdPlayers) {
+      await p.setReleaseMode(ReleaseMode.stop);
+    }
     if (!mounted) return;
     _fadeTo(1, const Duration(seconds: 2));
   }
@@ -106,8 +135,15 @@ class _LiveScenePilotState extends State<LiveScenePilot>
   }
 
   void _onTick(Duration elapsed) {
-    final t = elapsed.inMicroseconds / 1e6;
+    if (_scene == null) return;
+    // The clock starts when the picture shows, so the first leap is seen.
+    final now = elapsed.inMicroseconds / 1e6;
+    final t = now - (_shownAt ??= now);
     _time.value = t;
+    if (t >= _nextBird) {
+      _nextBird = t + 9 + _rng.nextDouble() * 16; // every 9-25 s
+      _playBird();
+    }
     final reduce = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     if (!_motionOn || reduce) return;
     if (_jumpStart == null && t >= _nextJump) {
@@ -119,7 +155,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     final start = _jumpStart;
     if (start != null) {
       final u = (t - start) / _Dolphin.duration;
-      if (u >= 0.88 && !_splashInPlayed) {
+      if (u >= 0.86 && !_splashInPlayed) {
         _splashInPlayed = true;
         _playSfx('splash_in.m4a');
       }
@@ -135,9 +171,40 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     unawaited(_sfx.play(AssetSource('$_audioDir/$file')));
   }
 
+  /// A bird call now and then: a different call, loudness and side each time.
+  void _playBird() {
+    if (!_soundOn) return;
+    final total = _birds.fold<int>(0, (s, b) => s + b.$2);
+    var pick = _rng.nextInt(total);
+    var file = _birds.first.$1;
+    for (final (f, w) in _birds) {
+      if (pick < w) {
+        file = f;
+        break;
+      }
+      pick -= w;
+    }
+    final player = _birdPlayers[_nextBirdPlayer];
+    _nextBirdPlayer = (_nextBirdPlayer + 1) % _birdPlayers.length;
+    final volume = 0.15 + _rng.nextDouble() * 0.55;
+    final balance = (_rng.nextDouble() * 2 - 1) * 0.7;
+    unawaited(
+      player.play(
+        AssetSource('$_audioDir/$file'),
+        volume: volume,
+        balance: balance,
+      ),
+    );
+  }
+
   void _toggleSound() {
     setState(() => _soundOn = !_soundOn);
     _fadeTo(_soundOn ? 1 : 0, Duration(seconds: _soundOn ? 2 : 1));
+    if (!_soundOn) {
+      for (final p in _birdPlayers) {
+        unawaited(p.stop());
+      }
+    }
   }
 
   void _toggleMotion() => setState(() => _motionOn = !_motionOn);
@@ -158,18 +225,18 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     WidgetsBinding.instance.removeObserver(this);
     _ticker.dispose();
     _fade?.cancel();
-    unawaited(_bgm.dispose());
-    unawaited(_amb.dispose());
-    unawaited(_sfx.dispose());
+    for (final p in [_bgm, _amb, _sfx, ..._birdPlayers]) {
+      unawaited(p.dispose());
+    }
     _time.dispose();
-    _images?.dispose();
+    _scene?.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
     final program = _program;
-    final images = _images;
+    final scene = _scene;
     final reduce = MediaQuery.disableAnimationsOf(context);
     final motion = _motionOn && !reduce;
     final scheme = Theme.of(context).colorScheme;
@@ -178,21 +245,16 @@ class _LiveScenePilotState extends State<LiveScenePilot>
       body: Stack(
         fit: StackFit.expand,
         children: [
-          if (program != null && images != null)
+          if (program != null && scene != null)
             CustomPaint(
               painter: _ScenePainter(
-                shader: program.fragmentShader(),
-                images: images,
+                sea: program.fragmentShader(),
+                scene: scene,
                 time: _time,
                 motion: motion,
                 jumpStart: () => _jumpStart,
                 jumpSeed: () => _jumpSeed,
               ),
-            )
-          else
-            Image.asset(
-              'assets/images/scenes/seaside-bay_full.webp',
-              fit: BoxFit.cover,
             ),
           Positioned(
             left: 16,
@@ -249,14 +311,21 @@ class _PilotButton extends StatelessWidget {
   }
 }
 
-class _SceneImages {
-  new(this.base, this.fx, this.aux, this.dolphin, this.buoy);
+class _Layer {
+  new(this.name, this.image, this.box);
 
-  final ui.Image base;
-  final ui.Image fx;
-  final ui.Image aux;
-  final ui.Image dolphin;
-  final ui.Image buoy;
+  final String name;
+  final ui.Image image;
+
+  /// Where the cropped image sits on the full canvas, in canvas pixels.
+  final Rect box;
+}
+
+class _Scene {
+  new(this.canvas, this.layers);
+
+  final Size canvas;
+  final Map<String, _Layer> layers;
 
   static Future<ui.Image> _image(String name) async {
     final data = await rootBundle.load('$_dir/$name');
@@ -265,193 +334,238 @@ class _SceneImages {
     return frame.image;
   }
 
-  static Future<_SceneImages> load() async {
-    final list = await Future.wait([
-      _image('base.webp'),
-      _image('fx.png'),
-      _image('aux.png'),
-      _image('dolphin.png'),
-      _image('buoy.png'),
-    ]);
-    return _SceneImages(list[0], list[1], list[2], list[3], list[4]);
+  static Future<_Scene> load() async {
+    final meta = jsonDecode(
+      await rootBundle.loadString('$_dir/layers.json'),
+    ) as Map<String, dynamic>;
+    final size = (meta['canvas'] as List).cast<num>();
+    final entries = (meta['layers'] as List).cast<Map<String, dynamic>>();
+    final layers = await Future.wait(
+      entries.map((e) async {
+        final name = e['name'] as String;
+        final b = (e['box'] as List).cast<num>();
+        return _Layer(
+          name,
+          await _image('layer_$name.webp'),
+          Rect.fromLTWH(
+            b[0].toDouble(),
+            b[1].toDouble(),
+            b[2].toDouble(),
+            b[3].toDouble(),
+          ),
+        );
+      }),
+    );
+    return _Scene(Size(size[0].toDouble(), size[1].toDouble()), {
+      for (final l in layers) l.name: l,
+    });
   }
 
   void dispose() {
-    for (final i in [base, fx, aux, dolphin, buoy]) {
-      i.dispose();
+    for (final l in layers.values) {
+      l.image.dispose();
     }
   }
 }
 
 /// The dolphin leaps out to the right of where it is painted, arcs over and
-/// dives back in to the left, in [duration] seconds.
+/// dives back in to the left, in [duration] seconds. Canvas pixels.
 abstract final class _Dolphin {
   static const duration = 3.0;
   static const afterglow = 2.2; // ripples settle
+  static const waterline = 842.0;
 
-  static ({Offset centre, double angle}) pose(double u) {
-    final dx = 140 + (20 - 140) * u;
-    final dy = 62 - 4 * 92 * u * (1 - u);
-    final angle = 0.15 + (-1.1 - 0.15) * u;
-    return (centre: _dolphinRect.center + Offset(dx, dy), angle: angle);
+  static ({Offset centre, double angle}) pose(Rect painted, double u) {
+    final dx = 230 + (10 - 230) * u;
+    final dy = 120 - 4 * 170 * u * (1 - u);
+    final angle = 0.35 + (-0.95 - 0.35) * u;
+    return (centre: painted.center + Offset(dx, dy), angle: angle);
   }
 
-  static Offset get exitPoint =>
-      Offset(_dolphinRect.center.dx + 140, _waterline);
-  static Offset get entryPoint =>
-      Offset(_dolphinRect.center.dx + 20, _waterline);
+  static Offset exitPoint(Rect painted) =>
+      Offset(painted.center.dx + 200, waterline);
+  static Offset entryPoint(Rect painted) =>
+      Offset(painted.center.dx + 10, waterline);
 }
+
+/// A gust of wind: three slow waves, travelling across the picture.
+double _gust(double t, double x, double period) {
+  const tau = math.pi * 2;
+  return 0.6 * math.sin(tau * t / period + x * 0.004) +
+      0.3 * math.sin(tau * t / (period * 0.47) + x * 0.011 + 1.3) +
+      0.25 * math.sin(tau * t / (period * 2.3) + 0.7);
+}
+
+typedef _View = ({double scale, Offset origin});
 
 class _ScenePainter extends CustomPainter {
   new({
-    required this.shader,
-    required this.images,
+    required this.sea,
+    required this.scene,
     required this.time,
     required this.motion,
     required this.jumpStart,
     required this.jumpSeed,
   }) : super(repaint: time);
 
-  final ui.FragmentShader shader;
-  final _SceneImages images;
+  final ui.FragmentShader sea;
+  final _Scene scene;
   final ValueNotifier<double> time;
   final bool motion;
   final double? Function() jumpStart;
   final int Function() jumpSeed;
 
   static const double _tau = math.pi * 2;
+  static const double _overscan = 1.07; // room for near layers to travel
+  final _paint = Paint()..filterQuality = FilterQuality.medium;
 
   @override
   void paint(Canvas canvas, Size size) {
     final t = motion ? time.value : 0.0;
     final m = motion ? 1.0 : 0.0;
+    final c = scene.canvas;
+    final s =
+        math.max(size.width / c.width, size.height / c.height) * _overscan;
+    final screenCentre = size.center(Offset.zero);
+    final canvasCentre = c.center(Offset.zero);
 
-    // Cover the screen, a little larger so parallax never shows an edge.
-    final scale =
-        math.max(
-          size.width / _imageSize.width,
-          size.height / _imageSize.height,
-        ) *
-        _overscan;
-    final w = _imageSize.width * scale;
-    final h = _imageSize.height * scale;
-    final dest = Rect.fromLTWH(
-      (size.width - w) / 2,
-      (size.height - h) / 2,
-      w,
-      h,
-    );
-
-    // Camera drift: one slow figure over 24 s.
+    // Camera: a slow drift sideways and up, and a slow breath in and out.
     final cam = Offset(
-      0.007 * math.sin(_tau * t / 24),
-      0.0025 * math.sin(_tau * t / 12),
+      math.sin(_tau * t / 22) * size.width * 0.016,
+      math.sin(_tau * t / 15 + 0.6) * size.height * 0.005,
     );
+    final breath = 0.5 - 0.5 * math.cos(_tau * t / 30);
 
-    shader
-      ..setFloat(0, dest.left)
-      ..setFloat(1, dest.top)
-      ..setFloat(2, dest.width)
-      ..setFloat(3, dest.height)
-      ..setFloat(4, t)
-      ..setFloat(5, cam.dx)
-      ..setFloat(6, cam.dy)
-      ..setFloat(7, m)
-      ..setImageSampler(0, images.base)
-      ..setImageSampler(1, images.fx)
-      ..setImageSampler(2, images.aux);
-
-    canvas
-      ..save()
-      ..clipRect(Offset.zero & size)
-      ..drawRect(dest, Paint()..shader = shader);
-
-    Offset toScreen(Offset p) =>
-        Offset(dest.left + p.dx * scale, dest.top + p.dy * scale);
-    Offset parallax(double depth) => Offset(
-      -cam.dx * (depth - 0.35) * m * w,
-      -cam.dy * (depth - 0.35) * m * h,
-    );
-    final paint = Paint()..filterQuality = FilterQuality.medium;
-
-    // Buoy: bobs every 3 s and leans a little.
-    final bob = math.sin(_tau * t / 3) * 2.6;
-    final lean = math.sin(_tau * t / 3 - 0.8) * 0.035 * m;
-    final buoyCentre =
-        toScreen(_buoyRect.center + Offset(0, bob * m)) + parallax(_buoyDepth);
-    canvas
-      ..save()
-      ..translate(buoyCentre.dx, buoyCentre.dy)
-      ..rotate(lean)
-      ..drawImageRect(
-        images.buoy,
-        Offset.zero &
-            Size(images.buoy.width.toDouble(), images.buoy.height.toDouble()),
-        Rect.fromCenter(
-          center: Offset.zero,
-          width: _buoyRect.width * scale,
-          height: _buoyRect.height * scale,
-        ),
-        paint,
-      )
-      ..restore();
-
-    // Dolphin: a rare leap; between leaps the sea is empty.
-    final start = jumpStart();
-    if (motion && start != null) {
-      final since = time.value - start;
-      final off = parallax(_dolphinDepth);
-      final u = since / _Dolphin.duration;
-      if (u <= 1) {
-        final pose = _Dolphin.pose(u);
-        final c = toScreen(pose.centre) + off;
-        final waterY = toScreen(const Offset(0, _waterline)).dy + off.dy;
-        canvas
-          ..save()
-          ..clipRect(Rect.fromLTRB(0, 0, size.width, waterY))
-          ..translate(c.dx, c.dy)
-          ..rotate(pose.angle)
-          ..drawImageRect(
-            images.dolphin,
-            Offset.zero &
-                Size(
-                  images.dolphin.width.toDouble(),
-                  images.dolphin.height.toDouble(),
-                ),
-            Rect.fromCenter(
-              center: Offset.zero,
-              width: _dolphinRect.width * scale,
-              height: _dolphinRect.height * scale,
-            ),
-            paint,
-          )
-          ..restore();
-      }
-      _splash(
-        canvas,
-        toScreen(_Dolphin.exitPoint) + off,
-        since,
-        scale,
-        jumpSeed(),
-      );
-      _splash(
-        canvas,
-        toScreen(_Dolphin.entryPoint) + off,
-        since - _Dolphin.duration * 0.9,
-        scale,
-        jumpSeed() + 7,
-      );
+    // Canvas pixels -> screen for a layer at depth d.
+    _View view(String name) {
+      final d = _depth[name]!;
+      final k = s * (1 + 0.014 * d * breath * m);
+      final o = screenCentre - canvasCentre * k + cam * d * m;
+      return (scale: k, origin: o);
     }
+
+    canvas
+      ..save()
+      ..clipRect(Offset.zero & size);
+
+    final l = scene.layers;
+    _sky(canvas, l['sky']!, view('sky'), t);
+    _rigid(canvas, l['distance']!, view('distance'));
+    _sea(canvas, l['sea']!, view('sea'), t, m);
+    _buoy(canvas, l['buoy']!, view('buoy'), t, m);
+    _dolphin(canvas, l['dolphin']!, view('dolphin'), size);
+    _rigid(canvas, l['beach']!, view('beach'));
+    _rigid(canvas, l['foreground']!, view('foreground'));
+    _plants(canvas, l['grass']!, view('grass'), t, m, 26);
+    _plants(canvas, l['flowers']!, view('flowers'), t, m, 22);
+    _branches(canvas, l['branches']!, view('branches'), t, m);
     canvas.restore();
+  }
+
+  Rect _dst(_Layer l, _View v) => Rect.fromLTWH(
+    v.origin.dx + l.box.left * v.scale,
+    v.origin.dy + l.box.top * v.scale,
+    l.box.width * v.scale,
+    l.box.height * v.scale,
+  );
+
+  Rect _src(ui.Image i) =>
+      Rect.fromLTWH(0, 0, i.width.toDouble(), i.height.toDouble());
+
+  void _rigid(Canvas canvas, _Layer l, _View v) =>
+      canvas.drawImageRect(l.image, _src(l.image), _dst(l, v), _paint);
+
+  /// Clouds drift slowly; the sky repeats mirrored so no edge ever shows.
+  void _sky(Canvas canvas, _Layer l, _View v, double t) {
+    final dst = _dst(l, v);
+    final shift = t * 2.2; // canvas px per second
+    final matrix = Matrix4.identity()
+      ..translateByDouble(dst.left - shift * v.scale, dst.top, 0, 1)
+      ..scaleByDouble(v.scale, v.scale, 1, 1);
+    final paint = Paint()
+      ..shader = ImageShader(
+        l.image,
+        TileMode.mirror,
+        TileMode.clamp,
+        matrix.storage,
+        filterQuality: FilterQuality.medium,
+      );
+    canvas.drawRect(dst.inflate(40), paint);
+  }
+
+  void _sea(Canvas canvas, _Layer l, _View v, double t, double m) {
+    final dst = _dst(l, v);
+    sea
+      ..setFloat(0, dst.left)
+      ..setFloat(1, dst.top)
+      ..setFloat(2, dst.width)
+      ..setFloat(3, dst.height)
+      ..setFloat(4, t)
+      ..setFloat(5, m)
+      ..setImageSampler(0, l.image);
+    canvas.drawRect(dst, Paint()..shader = sea);
+  }
+
+  /// The buoy bobs every 3 s and leans a little with the swell.
+  void _buoy(Canvas canvas, _Layer l, _View v, double t, double m) {
+    final bob = math.sin(_tau * t / 3) * 4 * m;
+    final lean = math.sin(_tau * t / 3 - 0.8) * 0.04 * m;
+    final dst = _dst(l, v).shift(Offset(0, bob * v.scale));
+    final pivot = dst.bottomCenter - Offset(0, dst.height * 0.25);
+    canvas
+      ..save()
+      ..translate(pivot.dx, pivot.dy)
+      ..rotate(lean)
+      ..translate(-pivot.dx, -pivot.dy)
+      ..drawImageRect(l.image, _src(l.image), dst, _paint)
+      ..restore();
+  }
+
+  void _dolphin(Canvas canvas, _Layer l, _View v, Size size) {
+    final start = jumpStart();
+    if (!motion || start == null) return;
+    final since = time.value - start;
+    Offset toScreen(Offset p) => v.origin + p * v.scale;
+    final u = since / _Dolphin.duration;
+    if (u <= 1) {
+      final pose = _Dolphin.pose(l.box, u);
+      final centre = toScreen(pose.centre);
+      final waterY = toScreen(const Offset(0, _Dolphin.waterline)).dy;
+      canvas
+        ..save()
+        ..clipRect(Rect.fromLTRB(0, 0, size.width, waterY))
+        ..translate(centre.dx, centre.dy)
+        ..rotate(pose.angle)
+        ..drawImageRect(
+          l.image,
+          _src(l.image),
+          Rect.fromCenter(
+            center: Offset.zero,
+            width: l.box.width * v.scale,
+            height: l.box.height * v.scale,
+          ),
+          _paint,
+        )
+        ..restore();
+    }
+    final k = v.scale * 1.6;
+    _splash(canvas, toScreen(_Dolphin.exitPoint(l.box)), since, k, jumpSeed());
+    _splash(
+      canvas,
+      toScreen(_Dolphin.entryPoint(l.box)),
+      since - _Dolphin.duration * 0.88,
+      k,
+      jumpSeed() + 7,
+    );
   }
 
   /// Spray and a widening ring where the dolphin breaks the surface.
   void _splash(Canvas canvas, Offset at, double since, double scale, int seed) {
     if (since < 0 || since > 2.4) return;
     final rng = math.Random(seed);
-    final drop = Paint()..color = const Color(0xFFFFFFFF);
+    final drop = Paint();
     if (since < 0.9) {
-      for (var i = 0; i < 16; i++) {
+      for (var i = 0; i < 18; i++) {
         final vx = (rng.nextDouble() - 0.5) * 70;
         final vy = -(60 + rng.nextDouble() * 70);
         final p = Offset(vx * since, vy * since + 0.5 * 260 * since * since);
@@ -480,7 +594,99 @@ class _ScenePainter extends CustomPainter {
     );
   }
 
+  /// Grass and flowers bend from their roots (the bottom of the layer):
+  /// the higher a point, the further it sways, like a stem in the wind.
+  void _plants(
+    Canvas canvas,
+    _Layer l,
+    _View v,
+    double t,
+    double m,
+    double reach,
+  ) {
+    _mesh(canvas, l, v, (x, y) {
+      final h = ((l.box.bottom - y) / l.box.height).clamp(0.0, 1.0);
+      final dx = reach * _gust(t, x, 4.6) * m * h * h;
+      return Offset(dx, dx.abs() * 0.12 * h);
+    });
+  }
+
+  /// Branches hang from a trunk off the top-left corner and swing from it.
+  void _branches(Canvas canvas, _Layer l, _View v, double t, double m) {
+    const pivot = Offset(-80, -60);
+    final maxR = (l.box.bottomRight - pivot).distance;
+    _mesh(canvas, l, v, (x, y) {
+      final p = Offset(x, y) - pivot;
+      final r = p.distance / maxR;
+      final a = 0.018 * _gust(t, 0, 5.8) * m * math.pow(r, 1.4);
+      final rotated = Offset(
+        p.dx * math.cos(a) - p.dy * math.sin(a),
+        p.dx * math.sin(a) + p.dy * math.cos(a),
+      );
+      // Leaves flutter a touch on their own.
+      final flutter = math.sin(t * 3.1 + x * 0.05 + y * 0.03) * 1.6 * r * m;
+      return rotated - p + Offset(flutter, flutter * 0.5);
+    });
+  }
+
+  /// Draws a layer through a grid; [move] gives each grid point's offset in
+  /// canvas pixels, so the picture bends as a whole, never ripples.
+  void _mesh(
+    Canvas canvas,
+    _Layer l,
+    _View v,
+    Offset Function(double x, double y) move,
+  ) {
+    const cols = 20;
+    const rows = 20;
+    final positions = Float32List((cols + 1) * (rows + 1) * 2);
+    final uvs = Float32List(positions.length);
+    var i = 0;
+    for (var r = 0; r <= rows; r++) {
+      for (var q = 0; q <= cols; q++) {
+        final u = q / cols;
+        final w = r / rows;
+        final x = l.box.left + u * l.box.width;
+        final y = l.box.top + w * l.box.height;
+        final d = move(x, y);
+        positions[i] = v.origin.dx + (x + d.dx) * v.scale;
+        positions[i + 1] = v.origin.dy + (y + d.dy) * v.scale;
+        uvs[i] = u * l.image.width;
+        uvs[i + 1] = w * l.image.height;
+        i += 2;
+      }
+    }
+    final indices = Uint16List(cols * rows * 6);
+    var k = 0;
+    for (var r = 0; r < rows; r++) {
+      for (var q = 0; q < cols; q++) {
+        final a = r * (cols + 1) + q;
+        final b = a + 1;
+        final c = a + cols + 1;
+        final d = c + 1;
+        indices.setAll(k, [a, b, c, b, d, c]);
+        k += 6;
+      }
+    }
+    final vertices = ui.Vertices.raw(
+      VertexMode.triangles,
+      positions,
+      textureCoordinates: uvs,
+      indices: indices,
+    );
+    final paint = Paint()
+      ..shader = ImageShader(
+        l.image,
+        TileMode.clamp,
+        TileMode.clamp,
+        Matrix4.identity().storage,
+        filterQuality: FilterQuality.medium,
+      );
+    canvas.drawVertices(vertices, BlendMode.srcOver, paint);
+    vertices.dispose();
+  }
+
   @override
   bool shouldRepaint(_ScenePainter old) =>
-      old.motion != motion || old.images != images;
+      old.motion != motion || old.scene != scene;
 }
