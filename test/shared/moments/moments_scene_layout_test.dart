@@ -24,6 +24,7 @@ Future<void> _pump(
   Size size = const Size(390, 844),
   double textScale = 1,
   bool foil = false,
+  double statusBar = 0,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -34,6 +35,7 @@ Future<void> _pump(
       data: MediaQueryData(
         size: size,
         textScaler: TextScaler.linear(textScale),
+        padding: EdgeInsets.only(top: statusBar),
       ),
       child: MaterialApp(
         theme: gmBuildMomentsTheme(
@@ -90,10 +92,10 @@ void main() {
     handle.dispose();
   });
 
-  testWidgets('the top of the picture is blurred, most at the edge', (
+  testWidgets('the picture is blurred under the status bar, most at the top', (
     tester,
   ) async {
-    await _pump(tester);
+    await _pump(tester, statusBar: 54);
     final blur = find.descendant(
       of: find.byType(MomentsSceneLayout),
       matching: find.byType(MomentsTopBlur),
@@ -104,17 +106,21 @@ void main() {
       matching: find.byType(BackdropFilter),
     );
     expect(bands, findsNWidgets(gmMSceneBlurBands));
-    final picture = tester.getRect(_scene);
-    expect(tester.getRect(bands.first).top, picture.top);
+    expect(tester.getRect(bands.first).top, 0);
     expect(
       tester.getRect(bands.last).bottom,
-      closeTo(picture.top + picture.height * gmMPictureShadeEnd, 0.5),
+      closeTo(54 * gmMSceneBlurReach, 0.5),
     );
     expect(momentsTopBlurSigma(0), gmMSceneBlurSigma);
     for (var i = 1; i < gmMSceneBlurBands; i++) {
       expect(momentsTopBlurSigma(i), lessThan(momentsTopBlurSigma(i - 1)));
     }
     expect(momentsTopBlurSigma(gmMSceneBlurBands - 1), greaterThan(0));
+  });
+
+  testWidgets('without a status bar nothing is blurred', (tester) async {
+    await _pump(tester);
+    expect(find.byType(BackdropFilter), findsNothing);
   });
 
   testWidgets('a scene-fade shade lies over the top of the picture', (

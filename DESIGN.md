@@ -1122,9 +1122,10 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   the scene fade colour: clear at 50 %, 55 % at 68 %, solid by 84 %.
 - A scene picture above content (break, picture moment; hi-fi 3b): a scene-fade
   shade under the status bar, 55 % at the top edge, clear by 14 % of the picture.
-  Under the same band the picture is blurred, strongest at the top edge
-  (`gmMSceneBlurSigma` 12) and easing to sharp by the end of the band, in eight
-  steps (`MomentsTopBlur`). Home blurs its top 16 % the same way. This is the one
+  Under the status bar the picture is blurred, strongest at the top edge
+  (`gmMSceneBlurSigma` 12) and easing to sharp just below the status bar (1.2 ×
+  its height, `gmMSceneBlurReach`), in eight steps (`MomentsTopBlur`). Home blurs
+  the same band. This is the one
   blur over a picture (product owner Tuấn, 2026-12-14): it only softens the
   picture under the status bar, and nothing that carries text is blurred.
 
