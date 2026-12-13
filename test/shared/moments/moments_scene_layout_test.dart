@@ -90,6 +90,28 @@ void main() {
     handle.dispose();
   });
 
+  testWidgets('a scene-fade shade lies over the top of the picture', (
+    tester,
+  ) async {
+    await _pump(tester);
+    final shades = tester.widgetList<DecoratedBox>(
+      find.descendant(
+        of: find.byType(MomentsSceneLayout),
+        matching: find.byWidgetPredicate(
+          (w) =>
+              w is DecoratedBox &&
+              w.decoration is BoxDecoration &&
+              (w.decoration as BoxDecoration).gradient is LinearGradient,
+        ),
+      ),
+    );
+    final gradient =
+        (shades.single.decoration as BoxDecoration).gradient! as LinearGradient;
+    expect(gradient.stops, [0, gmMPictureShadeEnd]);
+    expect(gradient.colors.first.a, closeTo(gmMPictureShadeOpacity, 0.01));
+    expect(gradient.colors.last.a, 0);
+  });
+
   testWidgets('on a phone at 100% the picture fills the rest of the screen', (
     tester,
   ) async {
