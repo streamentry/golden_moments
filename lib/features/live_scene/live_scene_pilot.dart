@@ -540,7 +540,13 @@ class _ScenePainter extends CustomPainter {
     final shift = t * 2.2; // canvas px per second
     final matrix = Matrix4.identity()
       ..translateByDouble(dst.left - shift * v.scale, dst.top, 0, 1)
-      ..scaleByDouble(v.scale, v.scale, 1, 1);
+      // The sky is stored smaller than its box; stretch it back.
+      ..scaleByDouble(
+        v.scale * l.box.width / l.image.width,
+        v.scale * l.box.height / l.image.height,
+        1,
+        1,
+      );
     final paint = Paint()
       ..shader = ImageShader(
         l.image,
