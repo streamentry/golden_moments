@@ -318,7 +318,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           scene: scene.full,
           // The whole scene comes alive where it has sound and movement.
           livePicture: hasLiveScene(scene.id)
-              ? LiveScene(fallback: scene.full)
+              ? LiveScene(sceneId: scene.id, fallback: scene.full)
               : null,
           title: null,
           idea: _idea(2),

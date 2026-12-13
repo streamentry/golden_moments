@@ -1,13 +1,15 @@
-// A living picture: one full-set scene (Rocky bay) with sound and movement,
-// shown at the whole-scene step of its play in the Moments redesign
-// (product owner Tuấn, 2026-12-13). The bare developer screen
+// A living picture: a full-set scene with sound and movement, shown at the
+// whole-scene step of its play in the Moments redesign (product owner Tuấn,
+// 2026-12-13). The bare developer screen
 // (--dart-define=GM_LIVE_SCENE_PILOT=true) is not for release: its labels
 // are not localized.
 //
-// The picture is ten layers split by Nano Banana 3 (sky to near plants).
-// Each layer has a depth: the camera drifts and breathes, so near layers
-// travel further than far ones (parallax). Grass, flowers and branches bend
-// on a mesh from their roots; only the sea layer runs a shader.
+// A scene is a stack of layers split by Nano Banana 3 (sky to near plants),
+// bundled in assets/live/<id>/ with a scene.json saying how each layer
+// moves (see live_scene_spec.dart). Each layer has a depth: the camera
+// drifts and breathes, so near layers travel further than far ones
+// (parallax). Plants bend on a mesh from their roots; only water layers run
+// a shader.
 
 import 'dart:async';
 import 'dart:convert';
@@ -19,56 +21,35 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/live_scene/live_scene_spec.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Shows Rocky bay as a living picture in the app: on with the Moments
-/// redesign.
+/// Shows living pictures in the app: on with the Moments redesign.
 const bool gmLiveScene = gmRedesign;
 
 /// Opens the bare live-scene pilot instead of the app (developer flag).
 const bool gmLiveScenePilot = bool.fromEnvironment('GM_LIVE_SCENE_PILOT');
 
-const _dir = 'assets/live/seaside-bay';
-const _audioDir = 'live/seaside-bay';
-
-/// How far each layer travels with the camera (0 = still, 1 = nearest).
-const _depth = <String, double>{
-  'sky': 0,
-  'distance': 0.08,
-  'sea': 0.2,
-  'buoy': 0.25,
-  'dolphin': 0.23,
-  'beach': 0.4,
-  'foreground': 0.7,
-  'grass': 0.85,
-  'flowers': 1,
-  'branches': 1,
-};
-
-const _birds = [
-  ('bird_gull_a.m4a', 3),
-  ('bird_gull_b.m4a', 3),
-  ('bird_gull_c.m4a', 2),
-  ('bird_song_a.m4a', 1),
-  ('bird_song_b.m4a', 1),
-  ('bird_sparrow_a.m4a', 1),
-];
-
 /// Whether [sceneId] has a living version (sound and movement) to show in
-/// place of its still full picture. Only Rocky bay so far, behind the flag.
-bool hasLiveScene(String sceneId) => gmLiveScene && sceneId == 'seaside-bay';
+/// place of its still full picture: its scene.json is bundled
+/// ([LiveSceneCatalog]), and living pictures are [enabled].
+bool hasLiveScene(String sceneId, {bool enabled = gmLiveScene}) =>
+    enabled && LiveSceneCatalog.ids.contains(sceneId);
 
 /// The living picture of a scene: layered parallax, wind in the plants,
 /// sea and shore, the dolphin, with music, waves and birds. Fills its box
 /// like a cover-fit picture; shows [fallback] while the layers load.
 class LiveScene extends StatefulWidget {
   const new({
+    required this.sceneId,
     super.key,
     this.fallback,
     this.soundOn = true,
     this.motionOn = true,
   });
 
+  /// The scene whose `assets/live/<id>/` folder to play.
+  final String sceneId;
   final ImageProvider? fallback;
   final bool soundOn;
   final bool motionOn;
@@ -96,7 +77,9 @@ class _LiveSceneState extends State<LiveScene>
   bool get _soundOn => widget.soundOn;
   bool get _motionOn => widget.motionOn;
 
-  double _nextJump = 6;
+  String get _audioDir => liveSceneDir(widget.sceneId).substring(7);
+
+  double _nextJump = 0;
   double? _jumpStart;
   bool _splashInPlayed = false;
   int _jumpSeed = 0;
@@ -109,13 +92,22 @@ class _LiveSceneState extends State<LiveScene>
     WidgetsBinding.instance.addObserver(this);
     _ticker = createTicker(_onTick)..start();
     unawaited(_load());
-    unawaited(_startAudio());
   }
 
+  /// Loads the picture, then starts its sound. If the scene cannot be read,
+  /// the still [LiveScene.fallback] stays.
   Future<void> _load() async {
-    final program = await ui.FragmentProgram.fromAsset('shaders/live_sea.frag');
-    final shore = await ui.FragmentProgram.fromAsset('shaders/live_shore.frag');
-    final scene = await _Scene.load();
+    final _Scene scene;
+    final ui.FragmentProgram program;
+    final ui.FragmentProgram shore;
+    try {
+      program = await ui.FragmentProgram.fromAsset('shaders/live_sea.frag');
+      shore = await ui.FragmentProgram.fromAsset('shaders/live_shore.frag');
+      scene = await _Scene.load(widget.sceneId);
+    } on Object catch (error) {
+      debugPrint('Living picture ${widget.sceneId} unavailable: $error');
+      return;
+    }
     if (!mounted) {
       scene.dispose();
       return;
@@ -124,14 +116,17 @@ class _LiveSceneState extends State<LiveScene>
       _program = program;
       _shore = shore;
       _scene = scene;
+      _nextJump = scene.spec.leaper?.leap?.firstSeconds ?? 0;
     });
+    await _startAudio(scene.spec);
   }
 
-  Future<void> _startAudio() async {
+  Future<void> _startAudio(LiveSceneSpec spec) async {
     await AudioPlayer.global.setAudioContext(
       AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build(),
     );
-    for (final (player, file) in [(_bgm, 'bgm.m4a'), (_amb, 'amb.m4a')]) {
+    for (final (player, file) in [(_bgm, spec.bgm), (_amb, spec.ambience)]) {
+      if (file == null || !mounted) continue;
       await player.setReleaseMode(ReleaseMode.loop);
       await player.setVolume(0);
       await player.play(AssetSource('$_audioDir/$file'));
@@ -161,59 +156,73 @@ class _LiveSceneState extends State<LiveScene>
   }
 
   void _onTick(Duration elapsed) {
-    if (_scene == null) return;
+    final scene = _scene;
+    if (scene == null) return;
+    final spec = scene.spec;
     // The clock starts when the picture shows, so the first leap is seen.
     final now = elapsed.inMicroseconds / 1e6;
     final t = now - (_shownAt ??= now);
     _time.value = t;
     if (t >= _nextBird) {
-      _nextBird = t + 9 + _rng.nextDouble() * 16; // every 9-25 s
-      _playBird();
+      _nextBird =
+          t +
+          spec.accentEveryMin +
+          _rng.nextDouble() * (spec.accentEveryMax - spec.accentEveryMin);
+      _playAccent(spec);
     }
     final reduce = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
-    if (!_motionOn || reduce) return;
+    final leap = spec.leaper?.leap;
+    if (!_motionOn || reduce || leap == null) return;
     if (_jumpStart == null && t >= _nextJump) {
       _jumpStart = t;
       _jumpSeed = _rng.nextInt(1 << 20);
       _splashInPlayed = false;
-      _playSfx('splash_out.m4a');
+      _playSfx(leap.soundOut);
     }
     final start = _jumpStart;
     if (start != null) {
-      final u = (t - start) / _Dolphin.duration;
+      final u = (t - start) / leap.duration;
       if (u >= 0.86 && !_splashInPlayed) {
         _splashInPlayed = true;
-        _playSfx('splash_in.m4a');
+        _playSfx(leap.soundIn);
       }
-      if (t - start > _Dolphin.duration + _Dolphin.afterglow) {
+      if (t - start > leap.duration + _leapAfterglow) {
         _jumpStart = null;
-        _nextJump = t + 30 + _rng.nextDouble() * 20; // 30-50 s
+        _nextJump =
+            t +
+            leap.everyMin +
+            _rng.nextDouble() * (leap.everyMax - leap.everyMin);
       }
     }
   }
 
-  void _playSfx(String file) {
-    if (!_soundOn) return;
+  void _playSfx(String? file) {
+    if (!_soundOn || file == null) return;
     unawaited(_sfx.play(AssetSource('$_audioDir/$file')));
   }
 
-  /// A bird call now and then: a different call, loudness and side each time.
-  void _playBird() {
-    if (!_soundOn) return;
-    final total = _birds.fold<int>(0, (s, b) => s + b.$2);
+  /// A sound now and then (a bird call): a different call, loudness and
+  /// side each time.
+  void _playAccent(LiveSceneSpec spec) {
+    final accents = spec.accents;
+    if (!_soundOn || accents.isEmpty) return;
+    final total = accents.fold<int>(0, (s, a) => s + a.weight);
+    if (total <= 0) return;
     var pick = _rng.nextInt(total);
-    var file = _birds.first.$1;
-    for (final (f, w) in _birds) {
-      if (pick < w) {
-        file = f;
+    var file = accents.first.file;
+    for (final a in accents) {
+      if (pick < a.weight) {
+        file = a.file;
         break;
       }
-      pick -= w;
+      pick -= a.weight;
     }
     final player = _birdPlayers[_nextBirdPlayer];
     _nextBirdPlayer = (_nextBirdPlayer + 1) % _birdPlayers.length;
-    final volume = 0.15 + _rng.nextDouble() * 0.55;
-    final balance = (_rng.nextDouble() * 2 - 1) * 0.7;
+    final volume =
+        spec.accentVolumeMin +
+        _rng.nextDouble() * (spec.accentVolumeMax - spec.accentVolumeMin);
+    final balance = (_rng.nextDouble() * 2 - 1) * spec.accentBalance;
     unawaited(
       player.play(
         AssetSource('$_audioDir/$file'),
@@ -309,7 +318,11 @@ class _LiveScenePilotState extends State<LiveScenePilot> {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          LiveScene(soundOn: _soundOn, motionOn: _motionOn),
+          LiveScene(
+            sceneId: 'seaside-bay',
+            soundOn: _soundOn,
+            motionOn: _motionOn,
+          ),
           Positioned(
             left: 16,
             right: 16,
@@ -378,76 +391,81 @@ class _Layer {
 }
 
 class _Scene {
-  new(this.canvas, this.layers, this.water);
+  new(this.spec, this.canvas, this.layers, this.water);
 
+  final LiveSceneSpec spec;
   final Size canvas;
   final Map<String, _Layer> layers;
 
-  /// Shallow water on the beach layer (same box): R waterline distance,
-  /// G ripple mask.
-  final ui.Image water;
+  /// Water fields of shore layers, by layer name: B sand, G ripples,
+  /// R waterline distance; same box as the layer.
+  final Map<String, ui.Image> water;
 
-  static Future<ui.Image> _image(String name) async {
-    final data = await rootBundle.load('$_dir/$name');
+  static Future<ui.Image> _image(String path) async {
+    final data = await rootBundle.load(path);
     final codec = await ui.instantiateImageCodec(data.buffer.asUint8List());
     final frame = await codec.getNextFrame();
+    codec.dispose();
     return frame.image;
   }
 
-  static Future<_Scene> load() async {
+  static Future<_Scene> load(String sceneId) async {
+    final dir = liveSceneDir(sceneId);
+    final spec = LiveSceneSpec.fromJson(
+      jsonDecode(await rootBundle.loadString('$dir/scene.json'))
+          as Map<String, dynamic>,
+    );
     final meta = jsonDecode(
-      await rootBundle.loadString('$_dir/layers.json'),
+      await rootBundle.loadString('$dir/layers.json'),
     ) as Map<String, dynamic>;
     final size = (meta['canvas'] as List).cast<num>();
-    final entries = (meta['layers'] as List).cast<Map<String, dynamic>>();
-    final layers = await Future.wait(
-      entries.map((e) async {
-        final name = e['name'] as String;
-        final b = (e['box'] as List).cast<num>();
-        return _Layer(
-          name,
-          await _image('layer_$name.webp'),
-          Rect.fromLTWH(
+    final boxes = <String, Rect>{
+      for (final e in (meta['layers'] as List).cast<Map<String, dynamic>>())
+        e['name'] as String: () {
+          final b = (e['box'] as List).cast<num>();
+          return Rect.fromLTWH(
             b[0].toDouble(),
             b[1].toDouble(),
             b[2].toDouble(),
             b[3].toDouble(),
-          ),
-        );
-      }),
+          );
+        }(),
+    };
+    for (final l in spec.layers) {
+      if (!boxes.containsKey(l.name)) {
+        throw FormatException('layers.json has no box for "${l.name}"');
+      }
+    }
+    final layers = await Future.wait(
+      spec.layers.map(
+        (l) async => _Layer(
+          l.name,
+          await _image('$dir/layer_${l.name}.webp'),
+          boxes[l.name]!,
+        ),
+      ),
     );
-    return _Scene(Size(size[0].toDouble(), size[1].toDouble()), {
+    final water = <String, ui.Image>{
+      for (final l in spec.layers)
+        if (l.water case final file?) l.name: await _image('$dir/$file'),
+    };
+    return _Scene(spec, Size(size[0].toDouble(), size[1].toDouble()), {
       for (final l in layers) l.name: l,
-    }, await _image('water_beach.png'));
+    }, water);
   }
 
   void dispose() {
     for (final l in layers.values) {
       l.image.dispose();
     }
-    water.dispose();
+    for (final w in water.values) {
+      w.dispose();
+    }
   }
 }
 
-/// The dolphin leaps out to the right of where it is painted, arcs over and
-/// dives back in to the left, in [duration] seconds. Canvas pixels.
-abstract final class _Dolphin {
-  static const duration = 3.0;
-  static const afterglow = 2.2; // ripples settle
-  static const waterline = 842.0;
-
-  static ({Offset centre, double angle}) pose(Rect painted, double u) {
-    final dx = 230 + (10 - 230) * u;
-    final dy = 120 - 4 * 170 * u * (1 - u);
-    final angle = 0.35 + (-0.95 - 0.35) * u;
-    return (centre: painted.center + Offset(dx, dy), angle: angle);
-  }
-
-  static Offset exitPoint(Rect painted) =>
-      Offset(painted.center.dx + 200, waterline);
-  static Offset entryPoint(Rect painted) =>
-      Offset(painted.center.dx + 10, waterline);
-}
+/// Ripples settle for this long after a leap ends, in seconds.
+const _leapAfterglow = 2.2;
 
 /// A gust of wind: three slow waves, travelling across the picture.
 double _gust(double t, double x, double period) {
@@ -493,16 +511,16 @@ class _ScenePainter extends CustomPainter {
     final canvasCentre = c.center(Offset.zero);
 
     // Camera: a slow drift sideways and up, and a slow breath in and out.
+    final spec = scene.spec;
     final cam = Offset(
-      math.sin(_tau * t / 22) * size.width * 0.028,
-      math.sin(_tau * t / 15 + 0.6) * size.height * 0.0053,
+      math.sin(_tau * t / 22) * size.width * spec.driftX,
+      math.sin(_tau * t / 15 + 0.6) * size.height * spec.driftY,
     );
     final breath = 0.5 - 0.5 * math.cos(_tau * t / 30);
 
     // Canvas pixels -> screen for a layer at depth d.
-    _View view(String name) {
-      final d = _depth[name]!;
-      final k = s * (1 + 0.0093 * d * breath * m);
+    _View view(double d) {
+      final k = s * (1 + spec.breath * d * breath * m);
       final o = screenCentre - canvasCentre * k + cam * d * m;
       return (scale: k, origin: o);
     }
@@ -511,17 +529,28 @@ class _ScenePainter extends CustomPainter {
       ..save()
       ..clipRect(Offset.zero & size);
 
-    final l = scene.layers;
-    _sky(canvas, l['sky']!, view('sky'), t);
-    _rigid(canvas, l['distance']!, view('distance'));
-    _sea(canvas, l['sea']!, view('sea'), t, m);
-    _buoy(canvas, l['buoy']!, view('buoy'), t, m);
-    _dolphin(canvas, l['dolphin']!, view('dolphin'), size);
-    _beach(canvas, l['beach']!, view('beach'), t, m);
-    _rigid(canvas, l['foreground']!, view('foreground'));
-    _plants(canvas, l['grass']!, view('grass'), t, m, 26);
-    _plants(canvas, l['flowers']!, view('flowers'), t, m, 22);
-    _branches(canvas, l['branches']!, view('branches'), t, m);
+    for (final spec in spec.layers) {
+      final l = scene.layers[spec.name]!;
+      final v = view(spec.depth);
+      switch (spec.motion) {
+        case LiveMotion.skyDrift:
+          _sky(canvas, l, v, t);
+        case LiveMotion.rigid:
+          _rigid(canvas, l, v);
+        case LiveMotion.waterShader:
+          _sea(canvas, l, v, t, m);
+        case LiveMotion.shoreShader:
+          _beach(canvas, l, scene.water[spec.name]!, v, t, m);
+        case LiveMotion.bob:
+          _buoy(canvas, l, v, t, m);
+        case LiveMotion.leap:
+          _dolphin(canvas, l, spec.leap!, v, size);
+        case LiveMotion.bend:
+          _plants(canvas, l, v, t, m, spec.bendPx);
+        case LiveMotion.sway:
+          _branches(canvas, l, spec.pivot, v, t, m);
+      }
+    }
     canvas.restore();
   }
 
@@ -575,7 +604,14 @@ class _ScenePainter extends CustomPainter {
     canvas.drawRect(dst, Paint()..shader = sea);
   }
 
-  void _beach(Canvas canvas, _Layer l, _View v, double t, double m) {
+  void _beach(
+    Canvas canvas,
+    _Layer l,
+    ui.Image water,
+    _View v,
+    double t,
+    double m,
+  ) {
     final dst = _dst(l, v);
     shore
       ..setFloat(0, dst.left)
@@ -585,7 +621,7 @@ class _ScenePainter extends CustomPainter {
       ..setFloat(4, t)
       ..setFloat(5, m)
       ..setImageSampler(0, l.image)
-      ..setImageSampler(1, scene.water);
+      ..setImageSampler(1, water);
     canvas.drawRect(dst, Paint()..shader = shore);
   }
 
@@ -604,16 +640,16 @@ class _ScenePainter extends CustomPainter {
       ..restore();
   }
 
-  void _dolphin(Canvas canvas, _Layer l, _View v, Size size) {
+  void _dolphin(Canvas canvas, _Layer l, LiveLeap leap, _View v, Size size) {
     final start = jumpStart();
     if (!motion || start == null) return;
     final since = time.value - start;
     Offset toScreen(Offset p) => v.origin + p * v.scale;
-    final u = since / _Dolphin.duration;
+    final u = since / leap.duration;
     if (u <= 1) {
-      final pose = _Dolphin.pose(l.box, u);
+      final pose = leap.pose(l.box, u);
       final centre = toScreen(pose.centre);
-      final waterY = toScreen(const Offset(0, _Dolphin.waterline)).dy;
+      final waterY = toScreen(Offset(0, leap.waterline)).dy;
       canvas
         ..save()
         ..clipRect(Rect.fromLTRB(0, 0, size.width, waterY))
@@ -632,11 +668,11 @@ class _ScenePainter extends CustomPainter {
         ..restore();
     }
     final k = v.scale * 1.6;
-    _splash(canvas, toScreen(_Dolphin.exitPoint(l.box)), since, k, jumpSeed());
+    _splash(canvas, toScreen(leap.exitPoint(l.box)), since, k, jumpSeed());
     _splash(
       canvas,
-      toScreen(_Dolphin.entryPoint(l.box)),
-      since - _Dolphin.duration * 0.88,
+      toScreen(leap.entryPoint(l.box)),
+      since - leap.duration * 0.88,
       k,
       jumpSeed() + 7,
     );
@@ -695,8 +731,14 @@ class _ScenePainter extends CustomPainter {
   }
 
   /// Branches hang from a trunk off the top-left corner and swing from it.
-  void _branches(Canvas canvas, _Layer l, _View v, double t, double m) {
-    const pivot = Offset(-80, -60);
+  void _branches(
+    Canvas canvas,
+    _Layer l,
+    Offset pivot,
+    _View v,
+    double t,
+    double m,
+  ) {
     final maxR = (l.box.bottomRight - pivot).distance;
     _mesh(canvas, l, v, (x, y) {
       final p = Offset(x, y) - pivot;
