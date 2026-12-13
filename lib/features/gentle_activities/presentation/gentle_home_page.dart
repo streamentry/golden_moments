@@ -5,7 +5,6 @@ import 'package:golden_moments/app/view/main_navigation.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
-import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
@@ -164,24 +163,21 @@ class _GentleHomePageState extends State<GentleHomePage>
   }
 
   Future<void> _loadToday() async {
-    var progress = await const TodayProgressStore().load();
-    // Round 1 saves no step until it ends; a board left half done there
-    // (saved by Take a break) is still an unfinished session.
-    if (progress == null &&
-        await const GentleSessionStore().load(todayRound1Key) != null) {
-      progress = const TodayProgress(TodayStep.round1);
-    }
+    // A record without a scene (saved before scenes were picked) cannot be
+    // carried on: Home offers Start, which picks a fresh scene.
+    final progress = await const TodayProgressStore().load();
     if (!mounted) return;
-    final unfinished = progress != null && progress.unfinished;
+    final unfinished =
+        progress != null && progress.unfinished && progress.sceneId != null;
     setState(() {
       _today = unfinished ? progress : null;
       _todayLoaded = true;
     });
   }
 
-  /// Start and Continue open the Today session at the saved step.
-  void _openToday([TodayStep step = TodayStep.round1]) =>
-      _open(TodaySessionPage(initial: step));
+  /// Start opens a random scene; Continue opens the saved one at its step.
+  void _openToday([TodayProgress? resume]) =>
+      _open(TodaySessionPage(resume: resume));
 
   Future<void> _startTodayAgain() async {
     await TodaySessionPage.reset();
@@ -347,12 +343,12 @@ class _GentleHomePageState extends State<GentleHomePage>
       // step when one is unfinished, so nothing already saved is lost).
       return MomentsFirstRunGate(
         homeReady: _todayLoaded && _sceneReady,
-        onStartPlaying: () => _openToday(_today?.step ?? TodayStep.round1),
+        onStartPlaying: () => _openToday(_today),
         home: MomentsHomeView(
           riseIn: true,
           onStart: _openToday,
           todayRound: _today?.step.round,
-          onContinue: () => _openToday(_today?.step ?? TodayStep.round1),
+          onContinue: () => _openToday(_today),
           onStartAgain: () => unawaited(_startTodayAgain()),
           onPicturePairs: () => _open(
             const MomentsThemePickerPage(

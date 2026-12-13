@@ -11,7 +11,7 @@ class SupportLevel {
     this.number, {
     required this.pairs,
     this.keepVisible,
-    this.needsTablet = false,
+    this.comingSoon = false,
   });
 
   final int number;
@@ -23,8 +23,9 @@ class SupportLevel {
   /// saved choice as it is.
   final bool? keepVisible;
 
-  /// Shown but not offered on a phone (at most 6 tiles there).
-  final bool needsTablet;
+  /// Shown as "Coming soon" and not offered: a scene round has three things,
+  /// so a board of 4 or 6 pairs has nothing to be played with yet.
+  final bool comingSoon;
 
   int get pictures => pairs * 2;
 
@@ -34,15 +35,18 @@ class SupportLevel {
     SupportLevel(2, pairs: 3, keepVisible: true),
     SupportLevel(3, pairs: 2, keepVisible: false),
     SupportLevel(4, pairs: 3, keepVisible: false),
-    SupportLevel(5, pairs: 4, needsTablet: true),
-    SupportLevel(6, pairs: 6, needsTablet: true),
+    SupportLevel(5, pairs: 4, comingSoon: true),
+    SupportLevel(6, pairs: 6, comingSoon: true),
   ];
 
   /// The level that matches saved choices; never null for a valid
-  /// [GentlePreferences.pairs].
+  /// [GentlePreferences.pairs]. Levels 5 and 6 are not offered, so a board of
+  /// 4 or 6 pairs saved by one plays as 3 pairs, face up or down as it was
+  /// saved; the saved data itself is left as it is.
   static SupportLevel of(GentlePreferences prefs) {
+    final pairs = prefs.pairs > 3 ? 3 : prefs.pairs;
     for (final level in all) {
-      if (level.pairs == prefs.pairs &&
+      if (level.pairs == pairs &&
           (level.keepVisible ?? prefs.keepVisible) == prefs.keepVisible) {
         return level;
       }
@@ -50,8 +54,7 @@ class SupportLevel {
     return all.first;
   }
 
-  /// The choices after picking this level. Levels 5 and 6 keep the saved
-  /// face-up choice.
+  /// The choices after picking this level.
   GentlePreferences applyTo(GentlePreferences prefs) =>
       prefs.copyWith(pairs: pairs, keepVisible: keepVisible);
 }
