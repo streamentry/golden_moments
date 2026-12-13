@@ -31,7 +31,38 @@
   {
    "name": "bank",
    "depth": 0.4,
-   "motion": "rigid"
+   "motion": "rigid",
+   "rings": {
+    "at": [
+     1572,
+     945
+    ],
+    "radius": 75,
+    "squash": 0.22,
+    "period_s": 4.5,
+    "count": 2
+   }
+  },
+  {
+   "name": "heron_neck",
+   "depth": 0.4,
+   "motion": "neck",
+   "neck": {
+    "px": 7,
+    "period_s": 14,
+    "phase": 0.15,
+    "look": true
+   }
+  },
+  {
+   "name": "goose_neck",
+   "depth": 0.4,
+   "motion": "neck",
+   "neck": {
+    "px": 6,
+    "period_s": 12,
+    "phase": 0.6
+   }
   },
   {
    "name": "swan",
@@ -39,8 +70,20 @@
    "motion": "bob",
    "bob": {
     "px": 2,
-    "lean": 0.01,
+    "lean": 0,
     "period_s": 6
+   }
+  },
+  {
+   "name": "swan_neck",
+   "depth": 0.42,
+   "motion": "neck",
+   "neck": {
+    "px": 7,
+    "period_s": 10,
+    "phase": 0,
+    "bob_px": 2,
+    "bob_period_s": 6
    }
   },
   {
@@ -49,8 +92,20 @@
    "motion": "bob",
    "bob": {
     "px": 2,
-    "lean": 0.015,
+    "lean": 0,
     "period_s": 4
+   }
+  },
+  {
+   "name": "duck_head",
+   "depth": 0.5,
+   "motion": "neck",
+   "neck": {
+    "px": 4,
+    "period_s": 7,
+    "phase": 0.35,
+    "bob_px": 2,
+    "bob_period_s": 4
    }
   },
   {
@@ -91,6 +146,10 @@
    {
     "file": "bird_blackcap_a.m4a",
     "weight": 2
+   },
+   {
+    "file": "church_bell_far.m4a",
+    "weight": 1
    }
   ],
   "accent_every_s": [
