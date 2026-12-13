@@ -8,7 +8,7 @@ uniform vec4 uDest;    // beach layer rect on screen: x, y, w, h
 uniform float uTime;
 uniform float uMotion; // 0 = still
 uniform sampler2D uBeach;
-uniform sampler2D uWater; // R: signed distance to waterline, G: ripple mask
+uniform sampler2D uWater; // R: distance to waterline, G: ripples, B: bare sand
 
 out vec4 fragColor;
 
@@ -41,10 +41,13 @@ void main() {
   // Wash: 3 s up the sand, 3 s back; the reach varies along the shore.
   float phase = 0.5 - 0.5 * cos(6.2831853 * t / 6.0);
   float along = noise(vec2(uv.x * 6.0 + uv.y * 4.0, t * 0.05));
-  float reach = (18.0 + 52.0 * phase) * (0.7 + 0.6 * along) * m;
+  // Shorter run-up far away (top of the layer), longer close to us.
+  float persp = mix(0.3, 1.0, smoothstep(0.1, 0.85, uv.y));
+  float reach = (10.0 + 42.0 * phase) * (0.7 + 0.6 * along) * persp * m;
   float front = s + reach; // 0 at the edge of the running water
   // A thin, bright sheet of water over the sand, soft at both ends.
-  float sand = smoothstep(4.0, -10.0, s); // 1 on the sand, 0 in the water
+  // Water only runs over bare sand, never over the boat, rocks or flip-flops.
+  float sand = smoothstep(4.0, -10.0, s) * w.b;
   float sheet = smoothstep(-8.0, 12.0, front) * sand;
   vec3 film = col.rgb * vec3(0.86, 0.94, 1.0) + vec3(0.07, 0.09, 0.11) * col.a;
   col.rgb = mix(col.rgb, film, sheet * 0.55);
