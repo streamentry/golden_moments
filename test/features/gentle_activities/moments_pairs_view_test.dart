@@ -542,13 +542,20 @@ void main() {
         (a, b) => a.expandToInclude(b),
       );
       expect(find.text('Show'), findsOneWidget);
-      // Show is on screen without scrolling, where the column was: right of
-      // the board, level with its top.
+      // Show is never alone: the folded box keeps its "Conversation idea"
+      // line, as upright (QA 2026-12-14).
+      expect(find.text('Conversation idea'), findsOneWidget);
+      expect(find.text(_idea), findsNothing);
+      // The folded box is on screen without scrolling, where the column
+      // was: right of the board, level with its top.
       expect(find.text('Show').hitTestable(), findsOneWidget);
+      final box = tester.getRect(find.byType(MomentsPromptBox));
+      expect(box.bottom, lessThanOrEqualTo(820));
+      expect(box.left, greaterThan(board.right));
+      expect(box.top, closeTo(board.top, 1));
+      expect(box.width, gmMIdeaColumn);
       final show = tester.getRect(find.byType(MomentsOutlineButton));
-      expect(show.bottom, lessThanOrEqualTo(820));
-      expect(show.left, greaterThan(board.right));
-      expect(show.top, closeTo(board.top, 1));
+      expect(box.contains(show.center), isTrue);
       expect(tester.takeException(), isNull);
     });
 

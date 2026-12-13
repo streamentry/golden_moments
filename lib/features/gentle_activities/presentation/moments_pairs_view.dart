@@ -272,23 +272,13 @@ class MomentsPairsView extends StatelessWidget {
               );
             } else {
               // The board and the idea column are one centred group while
-              // ideas are on, open or folded: folded, a compact Show sits at
-              // the top of the column's place, so the board never moves.
+              // ideas are on, open or folded: folded, the box keeps its
+              // "Conversation idea" line with Show, as upright, so Show is
+              // never alone, and the board never moves.
               final column = ideaBox != null;
               final groupWidth =
                   metrics.width + (column ? gmMSheetInset + gmMIdeaColumn : 0);
-              final ideaSlot = !column
-                  ? null
-                  : ideaOpen
-                  ? ideaBox
-                  : Align(
-                      alignment: AlignmentDirectional.topStart,
-                      child: MomentsOutlineButton(
-                        compact: true,
-                        label: l10n.momentsShow,
-                        onTap: onToggleIdea,
-                      ),
-                    );
+              final ideaSlot = ideaBox;
               content = [
                 Center(
                   child: SizedBox(
