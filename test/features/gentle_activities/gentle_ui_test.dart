@@ -177,7 +177,7 @@ void main() {
         _app(
           home: const GentleGamePage(
             pictures: ActivityPicture.samples,
-            previewPerPair: Duration(milliseconds: 2500),
+            previewPerPair: Duration(milliseconds: 1500),
           ),
         ),
       );
@@ -188,13 +188,13 @@ void main() {
 
     Finder hidden() => find.bySemanticsLabel(RegExp('Hidden picture'));
 
-    testWidgets('face up for 2.5 s a pair, then face down on its own', (
+    testWidgets('face up for 1.5 s a pair, then face down on its own', (
       tester,
     ) async {
       await faceDown(tester);
       expect(hidden(), findsNothing);
       final before = tester.getRect(_tiles.first);
-      await tester.pump(const Duration(milliseconds: 4900));
+      await tester.pump(const Duration(milliseconds: 2900));
       expect(hidden(), findsNothing);
       await tester.pump(const Duration(milliseconds: 200));
       await tester.pumpAndSettle();
@@ -206,7 +206,7 @@ void main() {
 
     testWidgets('six tiles look for longer', (tester) async {
       await faceDown(tester, pairs: 3);
-      await tester.pump(const Duration(milliseconds: 7000));
+      await tester.pump(const Duration(milliseconds: 4400));
       expect(hidden(), findsNothing);
       await tester.pump(const Duration(milliseconds: 600));
       await tester.pumpAndSettle();
