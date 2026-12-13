@@ -39,16 +39,16 @@
     ],
     "duration_s": 3,
     "waterline_y": 842,
-    "from_dx": 230,
-    "to_dx": 10,
+    "from_dx": -320,
+    "to_dx": -540,
     "base_dy": 120,
     "rise": 680,
     "angle": [
      0.35,
      -0.95
     ],
-    "exit_dx": 200,
-    "entry_dx": 10,
+    "exit_dx": -350,
+    "entry_dx": -540,
     "sound_out": "splash_out.m4a",
     "sound_in": "splash_in.m4a"
    }

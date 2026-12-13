@@ -77,10 +77,11 @@ void main() {
         (leap.soundOut, leap.soundIn),
         ('splash_out.m4a', 'splash_in.m4a'),
       );
-      // Same arc as the hand-written pilot: halfway up it is 170 px higher.
+      // Same arc as the hand-written pilot, 550 px further left so the
+      // whole leap stays inside the picture: halfway up it is 170 px higher.
       const painted = Rect.fromLTWH(0, 0, 100, 100);
-      expect(leap.pose(painted, 0).centre, const Offset(280, 170));
-      expect(leap.pose(painted, 0.5).centre, const Offset(170, 0));
+      expect(leap.pose(painted, 0).centre, const Offset(-270, 170));
+      expect(leap.pose(painted, 0.5).centre, const Offset(-380, 0));
       expect(leap.pose(painted, 1).angle, closeTo(-0.95, 1e-9));
 
       expect(spec.bgm, 'bgm.m4a');
