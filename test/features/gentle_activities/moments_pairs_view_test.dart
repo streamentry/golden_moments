@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
@@ -581,6 +583,22 @@ void main() {
       );
       final button = tester.getRect(find.byType(MomentsPrimaryButton));
       expect(844 - button.bottom, gmMSheetInset);
+    });
+
+    testWidgets('iPad on its side: Carry on sits under the board, never '
+        'over the bottom row', (tester) async {
+      for (final size in const [Size(1180, 820), Size(1366, 1024)]) {
+        await _pump(
+          tester,
+          finished(),
+          size: size,
+          roundLabel: 'Round 1 of 3',
+          carryOn: true,
+        );
+        final button = tester.getRect(find.byType(MomentsPrimaryButton));
+        final lowest = _tileRects(tester).map((r) => r.bottom).reduce(max);
+        expect(button.top, greaterThanOrEqualTo(lowest), reason: '$size');
+      }
     });
 
     testWidgets('Carry on shows only when the board is complete', (

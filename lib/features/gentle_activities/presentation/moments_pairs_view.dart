@@ -454,12 +454,29 @@ class MomentsPairsView extends StatelessWidget {
     final ideaBox = below
         ? gmMBoxInset + ideaHeader + ideaBody + gmMSection + 16
         : 0.0;
+    // With the idea beside the board (iPad on its side) nothing under the
+    // board makes way for the end button, so its room is kept from the start
+    // and the finished board does not slide under it.
+    final endButton = ideaBelow
+        ? 0.0
+        : max(
+                gmTargetHero,
+                measure(
+                      l10n.momentsCarryOn,
+                      theme.textTheme.labelLarge,
+                      inner,
+                    ) +
+                    gmMStackTight * 2,
+              ) +
+              gmMLedge +
+              gmMSheetInset;
     return topRow +
         gmMSheetInset * 2 +
         heading.reduce(max) +
         // The gap above the idea box goes with it.
         gmMSheetInset * (below ? 2 : 1) +
-        ideaBox;
+        ideaBox +
+        endButton;
   }
 }
 
