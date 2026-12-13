@@ -23,16 +23,6 @@
    "motion": "rigid"
   },
   {
-   "name": "table",
-   "depth": 0.6,
-   "motion": "rigid"
-  },
-  {
-   "name": "basket",
-   "depth": 0.62,
-   "motion": "rigid"
-  },
-  {
    "name": "sheet",
    "depth": 0.64,
    "motion": "neck",
