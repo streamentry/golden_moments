@@ -18,8 +18,11 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Opens the live-scene pilot instead of the app (developer flag).
+/// Shows Rocky bay as a living picture in the app (developer flag).
 const bool gmLiveScene = bool.fromEnvironment('GM_LIVE_SCENE');
+
+/// Opens the bare live-scene pilot instead of the app (developer flag).
+const bool gmLiveScenePilot = bool.fromEnvironment('GM_LIVE_SCENE_PILOT');
 
 const _dir = 'assets/live/seaside-bay';
 const _audioDir = 'live/seaside-bay';
@@ -47,14 +50,30 @@ const _birds = [
   ('bird_sparrow_a.m4a', 1),
 ];
 
-class LiveScenePilot extends StatefulWidget {
-  const new({super.key});
+/// Whether [sceneId] has a living version (sound and movement) to show in
+/// place of its still full picture. Only Rocky bay so far, behind the flag.
+bool hasLiveScene(String sceneId) => gmLiveScene && sceneId == 'seaside-bay';
+
+/// The living picture of a scene: layered parallax, wind in the plants,
+/// sea and shore, the dolphin, with music, waves and birds. Fills its box
+/// like a cover-fit picture; shows [fallback] while the layers load.
+class LiveScene extends StatefulWidget {
+  const new({
+    super.key,
+    this.fallback,
+    this.soundOn = true,
+    this.motionOn = true,
+  });
+
+  final ImageProvider? fallback;
+  final bool soundOn;
+  final bool motionOn;
 
   @override
-  State<LiveScenePilot> createState() => _LiveScenePilotState();
+  State<LiveScene> createState() => _LiveSceneState();
 }
 
-class _LiveScenePilotState extends State<LiveScenePilot>
+class _LiveSceneState extends State<LiveScene>
     with SingleTickerProviderStateMixin, WidgetsBindingObserver {
   final _time = ValueNotifier<double>(0);
   late final Ticker _ticker;
@@ -70,8 +89,8 @@ class _LiveScenePilotState extends State<LiveScenePilot>
   final _birdPlayers = [AudioPlayer(), AudioPlayer()];
   int _nextBirdPlayer = 0;
   Timer? _fade;
-  bool _soundOn = true;
-  bool _motionOn = true;
+  bool get _soundOn => widget.soundOn;
+  bool get _motionOn => widget.motionOn;
 
   double _nextJump = 6;
   double? _jumpStart;
@@ -117,7 +136,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     for (final p in _birdPlayers) {
       await p.setReleaseMode(ReleaseMode.stop);
     }
-    if (!mounted) return;
+    if (!mounted || !_soundOn) return;
     _fadeTo(1, const Duration(seconds: 2));
   }
 
@@ -200,8 +219,10 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     );
   }
 
-  void _toggleSound() {
-    setState(() => _soundOn = !_soundOn);
+  @override
+  void didUpdateWidget(LiveScene old) {
+    super.didUpdateWidget(old);
+    if (old.soundOn == widget.soundOn) return;
     _fadeTo(_soundOn ? 1 : 0, Duration(seconds: _soundOn ? 2 : 1));
     if (!_soundOn) {
       for (final p in _birdPlayers) {
@@ -209,8 +230,6 @@ class _LiveScenePilotState extends State<LiveScenePilot>
       }
     }
   }
-
-  void _toggleMotion() => setState(() => _motionOn = !_motionOn);
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
@@ -242,6 +261,43 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     final shore = _shore;
     final scene = _scene;
     final reduce = MediaQuery.disableAnimationsOf(context);
+    final fallback = widget.fallback;
+    if (program == null || shore == null || scene == null) {
+      return fallback == null
+          ? const SizedBox.expand()
+          : Image(image: fallback, fit: BoxFit.cover);
+    }
+    return CustomPaint(
+      size: Size.infinite,
+      painter: _ScenePainter(
+        sea: program.fragmentShader(),
+        shore: shore.fragmentShader(),
+        scene: scene,
+        time: _time,
+        motion: _motionOn && !reduce,
+        jumpStart: () => _jumpStart,
+        jumpSeed: () => _jumpSeed,
+      ),
+    );
+  }
+}
+
+/// Developer screen: the living picture alone with Sound and Moving
+/// switches (`--dart-define=GM_LIVE_SCENE_PILOT=true`).
+class LiveScenePilot extends StatefulWidget {
+  const new({super.key});
+
+  @override
+  State<LiveScenePilot> createState() => _LiveScenePilotState();
+}
+
+class _LiveScenePilotState extends State<LiveScenePilot> {
+  bool _soundOn = true;
+  bool _motionOn = true;
+
+  @override
+  Widget build(BuildContext context) {
+    final reduce = MediaQuery.disableAnimationsOf(context);
     final motion = _motionOn && !reduce;
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
@@ -249,18 +305,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
       body: Stack(
         fit: StackFit.expand,
         children: [
-          if (program != null && shore != null && scene != null)
-            CustomPaint(
-              painter: _ScenePainter(
-                sea: program.fragmentShader(),
-                shore: shore.fragmentShader(),
-                scene: scene,
-                time: _time,
-                motion: motion,
-                jumpStart: () => _jumpStart,
-                jumpSeed: () => _jumpSeed,
-              ),
-            ),
+          LiveScene(soundOn: _soundOn, motionOn: _motionOn),
           Positioned(
             left: 16,
             right: 16,
@@ -273,7 +318,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
                     child: _PilotButton(
                       icon: _soundOn ? Icons.volume_up : Icons.volume_off,
                       label: _soundOn ? 'Sound on' : 'Sound off',
-                      onPressed: _toggleSound,
+                      onPressed: () => setState(() => _soundOn = !_soundOn),
                     ),
                   ),
                   const SizedBox(width: 12),
@@ -281,7 +326,9 @@ class _LiveScenePilotState extends State<LiveScenePilot>
                     child: _PilotButton(
                       icon: motion ? Icons.waves : Icons.pause,
                       label: motion ? 'Moving' : 'Still',
-                      onPressed: reduce ? null : _toggleMotion,
+                      onPressed: reduce
+                          ? null
+                          : () => setState(() => _motionOn = !_motionOn),
                     ),
                   ),
                 ],

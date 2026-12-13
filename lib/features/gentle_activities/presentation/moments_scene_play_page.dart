@@ -13,6 +13,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/gentle_ga
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
+import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -261,10 +262,12 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     required String? title,
     required String idea,
     required String primary,
+    Widget? livePicture,
   }) {
     return MomentsPictureMomentView(
       key: ValueKey(_step),
       scene: scene,
+      livePicture: livePicture,
       roundLabel: _roundLabel,
       title: title,
       showIdeas: _showIdeas,
@@ -310,6 +313,10 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       case MomentsSceneStep.look3:
         return _moment(
           scene: scene.full,
+          // The whole scene comes alive where it has sound and movement.
+          livePicture: hasLiveScene(scene.id)
+              ? LiveScene(fallback: scene.full)
+              : null,
           title: null,
           idea: _idea(2),
           primary: l10n.momentsAllForToday,

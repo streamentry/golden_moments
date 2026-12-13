@@ -52,7 +52,7 @@ class _AppState extends State<App> {
       // line height some scripts, such as Urdu's Nastaliq, need.
       builder: (context, child) =>
           gmTextScaleBuilder(context, localizedThemeBuilder(context, child)),
-      home: gmLiveScene
+      home: gmLiveScenePilot
           ? const LiveScenePilot()
           : gmRedesign && gmGallery
           ? const MomentsGallery()
