@@ -818,7 +818,14 @@ class MomentsActivityTile extends StatelessWidget {
       radius: gmMRadiusTile,
       minHeight: gmMTileMin,
       minWidth: gmMTileMin,
-      padding: const EdgeInsets.all(gmMStack),
+      // As in the hi-fi: room above the picture, the same room between it
+      // and the label, a little less below.
+      padding: const EdgeInsets.fromLTRB(
+        gmMStack,
+        gmMSheetInset,
+        gmMStack,
+        gmMSection,
+      ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -826,7 +833,7 @@ class MomentsActivityTile extends StatelessWidget {
           ExcludeSemantics(
             child: FittedBox(fit: BoxFit.scaleDown, child: illustration),
           ),
-          const SizedBox(height: gmMStackTight),
+          const SizedBox(height: gmMSheetInset),
           MomentsCappedText(
             label,
             style: Theme.of(context).textTheme.titleMedium

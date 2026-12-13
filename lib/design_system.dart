@@ -986,6 +986,14 @@ const gmMFbWarningBg = Color(0xFFFFF7CE);
 const gmMFbInfoText = Color(0xFF274B76);
 const gmMFbInfoBg = Color(0xFFE6EEF8);
 
+// Home activity marks: the small landscape print on the Picture pairs and
+// Look together tiles. Decoration only; the tile's words carry the meaning.
+const gmMMarkMat = Color(0xFFF4F8F1);
+const gmMMarkSky = Color(0xFFA9D19E);
+const gmMMarkSun = Color(0xFFD9602A);
+const gmMMarkHillBack = Color(0xFF4E8A50);
+const gmMMarkHillFront = Color(0xFF3B7444);
+
 // ── Spacing (4pt grid) ─────────────────────────────────────────────────────
 const double gmMSheetMargin = 8;
 const double gmMSheetInset = 24;

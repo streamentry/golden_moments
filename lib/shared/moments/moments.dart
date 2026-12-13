@@ -5,6 +5,8 @@
 /// active when the app is built with `--dart-define=GM_REDESIGN=true`.
 library;
 
+export 'moments_activity_marks.dart'
+    show MomentsLandscapePrint, MomentsLookTogetherMark, MomentsPairsMark;
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
 export 'moments_layout.dart' show MomentsFormFactor;

@@ -608,6 +608,12 @@ void main() {
         'moments-fb-warning-bg': gmMFbWarningBg,
         'moments-fb-info-text': gmMFbInfoText,
         'moments-fb-info-bg': gmMFbInfoBg,
+        // Home activity marks
+        'moments-mark-mat': gmMMarkMat,
+        'moments-mark-sky': gmMMarkSky,
+        'moments-mark-sun': gmMMarkSun,
+        'moments-mark-hill-back': gmMMarkHillBack,
+        'moments-mark-hill-front': gmMMarkHillFront,
       };
       for (final entry in expected.entries) {
         expect(
