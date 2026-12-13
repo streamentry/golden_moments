@@ -336,18 +336,18 @@ void main() {
     testWidgets('matched tile dims its picture as well as the tick', (
       tester,
     ) async {
+      bool dims(Widget w) =>
+          w is AnimatedOpacity && w.opacity == gmMDimmedOpacity;
       await _pump(tester, _tile(MomentsTileState.matched));
       expect(
         find.descendant(
           of: find.byType(MomentsPictureTile),
-          matching: find.byWidgetPredicate(
-            (w) => w is Opacity && w.opacity == gmMDimmedOpacity,
-          ),
+          matching: find.byWidgetPredicate(dims),
         ),
         findsOneWidget,
       );
       await _pump(tester, _tile(MomentsTileState.idle));
-      expect(find.byType(Opacity), findsNothing);
+      expect(find.byWidgetPredicate(dims), findsNothing);
     });
 
     testWidgets('face-down tile draws a lattice back, not a blank square', (
@@ -408,7 +408,9 @@ void main() {
           ),
         ),
       );
-      final opacity = tester.widget<Opacity>(find.byType(Opacity));
+      final opacity = tester.widget<AnimatedOpacity>(
+        find.byWidgetPredicate((w) => w is AnimatedOpacity && w.opacity < 1),
+      );
       expect(opacity.opacity, gmMDimmedOpacity);
       expect(opacity.opacity, greaterThan(0));
       await tester.tap(find.byType(MomentsPictureTile));
@@ -443,7 +445,7 @@ void main() {
     ) async {
       await _pump(tester, _playerSamples());
       final ledges = tester
-          .widgetList<AnimatedContainer>(find.byType(AnimatedContainer))
+          .widgetList<DecoratedBox>(find.byType(DecoratedBox))
           .map((c) => c.decoration)
           .whereType<ShapeDecoration>()
           .expand((d) => d.shadows ?? const <BoxShadow>[])

@@ -11,6 +11,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_b
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -258,7 +259,13 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   }
 
   @override
-  Widget build(BuildContext context) => _inPlayerTheme(context, _screen());
+  Widget build(BuildContext context) => _inPlayerTheme(
+    context,
+    // Each step fades in over the last one (DESIGN.md › Motion).
+    MomentsFadeThrough(
+      child: KeyedSubtree(key: ValueKey(_step), child: _screen()),
+    ),
+  );
 }
 
 /// The player theme for a pushed Moments screen, following high contrast.
