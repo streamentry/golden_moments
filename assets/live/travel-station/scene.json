@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "id": "travel-station",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.1,
+   "motion": "rigid"
+  },
+  {
+   "name": "train",
+   "depth": 0.35,
+   "motion": "rigid"
+  },
+  {
+   "name": "station",
+   "depth": 0.5,
+   "motion": "rigid"
+  },
+  {
+   "name": "umbrella",
+   "depth": 0.52,
+   "motion": "neck",
+   "neck": {
+    "px": 5,
+    "period_s": 6,
+    "phase": 0,
+    "shape": "sway",
+    "dir": [
+     1,
+     0
+    ],
+    "root": 0.05,
+    "base": "top"
+   }
+  },
+  {
+   "name": "leaves",
+   "depth": 0.75,
+   "motion": "sway",
+   "pivot": [
+    -150,
+    -150
+   ]
+  },
+  {
+   "name": "front_left",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "front_right",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "whistle_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "steam_a.m4a",
+    "weight": 2
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}
