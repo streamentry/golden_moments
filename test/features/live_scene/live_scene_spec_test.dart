@@ -223,6 +223,36 @@ void main() {
     });
   });
 
+  group('liveHoverOffset', () {
+    test('stays put when motion is off', () {
+      for (final t in [0.0, 1.3, 7.9]) {
+        expect(liveHoverOffset(t, 0), Offset.zero);
+      }
+    });
+
+    test('drifts gently and comes back every 12 seconds', () {
+      for (var t = 0.0; t < 24; t += 0.05) {
+        final o = liveHoverOffset(t, 1);
+        expect(o.dx.abs(), lessThanOrEqualTo(9.0001));
+        expect(o.dy.abs(), lessThanOrEqualTo(4.5001));
+      }
+      final a = liveHoverOffset(2.5, 1);
+      final b = liveHoverOffset(14.5, 1);
+      expect((a - b).distance, lessThan(1e-6));
+      expect(liveHoverOffset(3, 1).dx, closeTo(9, 1e-6));
+    });
+
+    test('is read from scene.json as "hover"', () {
+      expect(LiveMotion.parse('hover'), LiveMotion.hover);
+      expect(
+        LiveSceneSpec.fromJson(_bundled('garden-pond')).layers
+            .firstWhere((l) => l.name == 'dragonfly')
+            .motion,
+        LiveMotion.hover,
+      );
+    });
+  });
+
   group('hasLiveScene', () {
     tearDown(() => LiveSceneCatalog.ids = const {});
 

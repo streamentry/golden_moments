@@ -22,6 +22,10 @@ enum LiveMotion {
   /// Bobs and leans on the swell.
   bob('bob'),
 
+  /// Hangs in the air on a slow figure of eight, level, with a faint buzz
+  /// (a dragonfly over the pond).
+  hover('hover'),
+
   /// Hidden, then now and then leaps out of the water and dives back.
   leap('leap'),
 

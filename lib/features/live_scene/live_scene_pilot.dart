@@ -475,6 +475,17 @@ double _gust(double t, double x, double period) {
       0.25 * math.sin(tau * t / (period * 2.3) + 0.7);
 }
 
+/// Where a hovering layer is, in canvas pixels from where it is painted, at
+/// [t] seconds with motion [m] (0 still, 1 full): a slow figure of eight
+/// (12 s, 9 px across, 4 px up and down), level, with a 0.5 px buzz.
+@visibleForTesting
+Offset liveHoverOffset(double t, double m) {
+  const tau = math.pi * 2;
+  final x = 9 * math.sin(tau * t / 12);
+  final y = 4 * math.sin(tau * t / 6) + 0.5 * math.sin(tau * t * 7);
+  return Offset(x, y) * m;
+}
+
 typedef _View = ({double scale, Offset origin});
 
 class _ScenePainter extends CustomPainter {
@@ -543,6 +554,9 @@ class _ScenePainter extends CustomPainter {
           _beach(canvas, l, scene.water[spec.name]!, v, t, m);
         case LiveMotion.bob:
           _buoy(canvas, l, v, t, m);
+        case LiveMotion.hover:
+          final dst = _dst(l, v).shift(liveHoverOffset(t, m) * v.scale);
+          canvas.drawImageRect(l.image, _src(l.image), dst, _paint);
         case LiveMotion.leap:
           _dolphin(canvas, l, spec.leap!, v, size);
         case LiveMotion.bend:
