@@ -390,6 +390,16 @@ void main() {
       final p = painters(tester).single;
       expect(p.line, isTrue);
       expect(p.fade, MomentsFoilFade.ends);
+      // The line runs the screen's full height and sits on the seam; with
+      // no height it was never painted (QA 2026-12-14).
+      final seam = tester.getRect(
+        find.byWidgetPredicate(
+          (w) => w is CustomPaint && w.painter is MomentsFoilPainter,
+        ),
+      );
+      expect(seam.height, 820);
+      expect(seam.width, gmMStrokeFoil * 2);
+      expect(seam.center.dx, closeTo(1180 / 2, gmMStrokeFoil * 2));
     });
   });
 }

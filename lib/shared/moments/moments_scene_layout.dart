@@ -267,8 +267,11 @@ class MomentsSceneLayout extends StatelessWidget {
       children: [
         Expanded(child: _pictureStack(context, rounded: false)),
         if (foil)
+          // Full height: on its own in the row the painter had no height,
+          // so the line was never drawn and only the gap showed.
           const SizedBox(
             width: gmMStrokeFoil * 2,
+            height: double.infinity,
             child: CustomPaint(
               painter: MomentsFoilPainter(
                 fade: MomentsFoilFade.ends,
