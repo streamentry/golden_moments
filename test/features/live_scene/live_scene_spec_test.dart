@@ -291,7 +291,7 @@ void main() {
 
     test('sways between -1 and 1 and a looking neck holds each side', () {
       const even = LiveNeck(periodSeconds: 8);
-      const looking = LiveNeck(periodSeconds: 8, look: true);
+      const looking = LiveNeck(periodSeconds: 8, shape: LiveNeckShape.look);
       for (var t = 0.0; t < 16; t += 0.1) {
         expect(liveNeckSway(t, even).abs(), lessThanOrEqualTo(1));
         expect(liveNeckSway(t, looking).abs(), lessThanOrEqualTo(1.0001));
@@ -300,6 +300,39 @@ void main() {
       // there while the even one has come back noticeably.
       expect(liveNeckSway(2 + 0.8, looking), greaterThan(0.95));
       expect(liveNeckSway(2 + 0.8, even), lessThan(0.85));
+    });
+
+    test('a reach rests half the time and only goes one way', () {
+      const reach = LiveNeck(periodSeconds: 8, shape: LiveNeckShape.reach);
+      var resting = 0;
+      for (var t = 0.0; t < 8; t += 0.1) {
+        final f = liveNeckSway(t, reach);
+        expect(f, inInclusiveRange(0, 1));
+        if (f == 0) resting++;
+      }
+      expect(resting, greaterThanOrEqualTo(38));
+    });
+
+    test('the root of the neck never moves, the head moves fully', () {
+      expect(liveNeckWeight(0, 0.4), 0);
+      expect(liveNeckWeight(0.4, 0.4), 0);
+      expect(liveNeckWeight(1, 0.4), 1);
+      expect(liveNeckWeight(0.7, 0.4), inExclusiveRange(0, 1));
+    });
+
+    test('reads a shape and a direction, and refuses an unknown shape', () {
+      final n = LiveNeck.fromJson(const {
+        'shape': 'reach',
+        'dir': [1, 0.5],
+        'root': 0.3,
+      });
+      expect(n.shape, LiveNeckShape.reach);
+      expect(n.dir, const Offset(1, 0.5));
+      expect(n.root, 0.3);
+      expect(
+        () => LiveNeck.fromJson(const {'shape': 'spin'}),
+        throwsFormatException,
+      );
     });
 
     test('Village pond has moving necks for its birds', () {

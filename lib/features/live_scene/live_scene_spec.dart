@@ -127,6 +127,28 @@ class LiveLeap {
       Offset(painted.center.dx + entryDx, waterline);
 }
 
+/// How a neck's head travels over one cycle.
+enum LiveNeckShape {
+  /// Evenly to one side and back to the other.
+  sway('sway'),
+
+  /// Holds one side, turns, holds the other (a heron looking about).
+  look('look'),
+
+  /// Rests, then reaches out along [LiveNeck.dir] and draws back (a swan
+  /// stretching to the water, a duck dabbling).
+  reach('reach');
+
+  new(this.json);
+
+  final String json;
+
+  static LiveNeckShape parse(String s) => values.firstWhere(
+    (v) => v.json == s,
+    orElse: () => throw FormatException('Unknown neck shape "$s"'),
+  );
+}
+
 /// How a [LiveMotion.neck] layer moves; distances are canvas pixels.
 @immutable
 class LiveNeck {
@@ -134,7 +156,9 @@ class LiveNeck {
     this.px = 6,
     this.periodSeconds = 9,
     this.phase = 0,
-    this.look = false,
+    this.shape = LiveNeckShape.sway,
+    this.dir = const Offset(1, 0),
+    this.root = 0.4,
     this.bobPx = 0,
     this.bobPeriodSeconds = 3,
   });
@@ -149,30 +173,49 @@ class LiveNeck {
     if (period <= 0 || bobPeriod <= 0) {
       throw const FormatException('neck periods must be above 0');
     }
+    final root = j['root'] == null ? 0.4 : _num(j['root'], 'neck.root');
+    if (root < 0 || root >= 1) {
+      throw const FormatException('neck.root must be from 0 to below 1');
+    }
+    final dir = j['dir'] == null ? (1.0, 0.0) : _pair(j['dir'], 'neck.dir');
+    final shape = j['shape'] is String
+        ? LiveNeckShape.parse(j['shape'] as String)
+        : j['look'] == true
+        ? LiveNeckShape.look
+        : LiveNeckShape.sway;
     return LiveNeck(
       px: j['px'] == null ? 6 : _num(j['px'], 'neck.px'),
       periodSeconds: period,
       phase: j['phase'] == null ? 0 : _num(j['phase'], 'neck.phase'),
-      look: j['look'] == true,
+      shape: shape,
+      dir: Offset(dir.$1, dir.$2),
+      root: root,
       bobPx: j['bob_px'] == null ? 0 : _num(j['bob_px'], 'neck.bob_px'),
       bobPeriodSeconds: bobPeriod,
     );
   }
 
-  /// How far the top of the head travels sideways.
+  /// How far the head travels.
   final double px;
   final double periodSeconds;
 
   /// Where in its cycle the neck starts, 0–1, so animals do not move together.
   final double phase;
+  final LiveNeckShape shape;
 
-  /// Holds the head to one side, then turns it (a heron looking about),
-  /// instead of an even sway.
-  final bool look;
+  /// Which way the head travels, in canvas pixels (x right, y down): along
+  /// it for a reach, along it and back the other way for a sway or a look.
+  final Offset dir;
+
+  /// The lowest part of the layer, as a fraction of its height, that stays
+  /// still, so the cut where the neck meets the body never opens.
+  final double root;
 
   /// The body's bob, so the neck rides with a swimming bird; 0 on land.
   final double bobPx;
   final double bobPeriodSeconds;
+
+  bool get look => shape == LiveNeckShape.look;
 }
 
 /// Rings that spread out on the water from a point and fade, one after

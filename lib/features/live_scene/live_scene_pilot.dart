@@ -475,14 +475,30 @@ double _gust(double t, double x, double period) {
       0.25 * math.sin(tau * t / (period * 2.3) + 0.7);
 }
 
-/// Where a neck is in its sway at [t] seconds, from -1 to 1. A looking
-/// neck holds each side and turns between them in about a second.
+/// Where a neck is in its cycle at [t] seconds: -1 to 1 for a sway or a
+/// look (a look holds each side and turns in about a second), 0 to 1 for a
+/// reach (resting at 0 for half the cycle).
 @visibleForTesting
 double liveNeckSway(double t, LiveNeck n) {
   final s = math.sin(math.pi * 2 * (t / n.periodSeconds + n.phase));
-  if (!n.look) return s;
-  const k = 3.0;
-  return _tanh(k * s) / _tanh(k);
+  switch (n.shape) {
+    case LiveNeckShape.sway:
+      return s;
+    case LiveNeckShape.look:
+      const k = 3.0;
+      return _tanh(k * s) / _tanh(k);
+    case LiveNeckShape.reach:
+      return s <= 0 ? 0 : s * s;
+  }
+}
+
+/// How much of the head's travel a point [h] up the layer (0 bottom, 1 top)
+/// takes: none below [root], all at the top, easing in between.
+@visibleForTesting
+double liveNeckWeight(double h, double root) {
+  if (h <= root) return 0;
+  final u = ((h - root) / (1 - root)).clamp(0.0, 1.0);
+  return u * u * (3 - 2 * u);
 }
 
 double _tanh(double x) {
@@ -775,20 +791,19 @@ class _ScenePainter extends CustomPainter {
     });
   }
 
-  /// A neck bends from its base (the bottom of the layer): the head travels
-  /// furthest and dips a little as it goes; it rides the body's bob.
+  /// A neck bends from its base (the bottom of the layer, which stays still):
+  /// the head travels furthest, along [LiveNeck.dir]; it rides the body's bob.
   void _neck(Canvas canvas, _Layer l, LiveNeck n, _View v, double t, double m) {
-    final sway = liveNeckSway(t, n) * n.px * m;
-    final nod =
-        math.sin(_tau * (t / (n.periodSeconds * 1.7) + n.phase)) *
-        n.px *
-        0.3 *
-        m;
-    final bob = math.sin(_tau * t / n.bobPeriodSeconds) * n.bobPx * m;
+    final len = n.dir.distance;
+    final dir = len == 0 ? const Offset(1, 0) : n.dir / len;
+    final head = dir * (liveNeckSway(t, n) * n.px * m);
+    final bob = Offset(
+      0,
+      math.sin(_tau * t / n.bobPeriodSeconds) * n.bobPx * m,
+    );
     _mesh(canvas, l, v, (x, y) {
       final h = ((l.box.bottom - y) / l.box.height).clamp(0.0, 1.0);
-      final k = math.pow(h, 1.5).toDouble();
-      return Offset(sway * k, nod * k + bob);
+      return head * liveNeckWeight(h, n.root) + bob;
     });
   }
 
