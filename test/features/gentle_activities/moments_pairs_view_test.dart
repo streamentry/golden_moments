@@ -253,8 +253,10 @@ void main() {
                 expect(tiles[i].overlaps(tiles[j]), isFalse);
               }
             }
+            // iPad upright keeps an unseen copy of the open idea to hold its
+            // room; the real box is the last one.
             await tester.scrollUntilVisible(
-              find.text('Conversation idea'),
+              find.text('Conversation idea').last,
               100,
               scrollable: find.byType(Scrollable).first,
             );
@@ -320,7 +322,7 @@ void main() {
       expect(board.center.dx, closeTo(410, 1));
       // Heading, board and idea share the board's column.
       final heading = tester.getRect(find.text('Find the two that match'));
-      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      final idea = tester.getRect(find.byType(MomentsPromptBox).last);
       expect(heading.left, closeTo(board.left, 1));
       expect(idea.left, closeTo(board.left, 1));
       expect(idea.width, closeTo(board.width, 1));
@@ -336,15 +338,55 @@ void main() {
         (a, b) => a.expandToInclude(b),
       );
       final heading = tester.getRect(find.text('Find the two that match'));
-      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      final idea = tester.getRect(find.byType(MomentsPromptBox).last);
       expect(portrait.height - idea.bottom, gmMSheetInset);
       final sheetTop = tester
           .getTopLeft(find.byType(SingleChildScrollView).first)
           .dy;
+      // The bottom block keeps the room of the open idea or the end
+      // buttons, whichever is taller; the board is centred above it.
+      final block = tester.getRect(
+        find
+            .ancestor(
+              of: find.byType(MomentsPromptBox).last,
+              matching: find.byType(Stack),
+            )
+            .first,
+      );
+      expect(block.bottom, idea.bottom);
       final above = heading.top - (sheetTop + gmMSheetInset);
-      final below = idea.top - gmMSheetInset - board.bottom;
+      final below = block.top - gmMSheetInset - board.bottom;
       expect(above, closeTo(below, 1));
       expect(above, greaterThan(gmMSheetInset));
+    });
+
+    testWidgets('upright: folding the idea or finishing never moves a tile', (
+      tester,
+    ) async {
+      for (final carry in [true, false]) {
+        await _pump(tester, _board(), size: portrait, carryOn: carry);
+        final open = _tileRects(tester);
+        final heading = tester.getRect(find.text('Find the two that match'));
+        await _pump(
+          tester,
+          _board(),
+          size: portrait,
+          ideaOpen: false,
+          carryOn: carry,
+        );
+        expect(_tileRects(tester), open);
+        final done = _board();
+        for (var i = 0; i < 2; i++) {
+          final first = done.cards.indexWhere((id) => id == _pictures[i].id);
+          done
+            ..tap(first)
+            ..tap(_partner(done, first));
+        }
+        await _pump(tester, done, size: portrait, carryOn: carry);
+        expect(_tileRects(tester), open);
+        expect(tester.getRect(find.text('All pairs together.')), heading);
+        expect(tester.takeException(), isNull);
+      }
     });
 
     testWidgets('upright: 12 tiles are 4 × 3, 8 tiles 4 × 2', (tester) async {
@@ -373,7 +415,7 @@ void main() {
         tiles.first,
         (a, b) => a.expandToInclude(b),
       );
-      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      final idea = tester.getRect(find.byType(MomentsPromptBox).last);
       expect(idea.width, gmMIdeaColumn);
       expect(idea.left, greaterThan(board.right));
       expect(idea.top, closeTo(board.top, 1));
@@ -381,19 +423,18 @@ void main() {
       expect(idea.height, lessThan(board.height));
     });
 
-    testWidgets('on its side: hiding the idea folds the column away', (
-      tester,
-    ) async {
+    testWidgets('on its side: hiding the idea folds the column; the board '
+        'stays put', (tester) async {
       await _pump(tester, _board(), size: landscape);
       final open = _tileRects(tester);
       await _pump(tester, _board(), size: landscape, ideaOpen: false);
       final folded = _tileRects(tester);
-      expect(folded.first.width, open.first.width);
+      // Folding never moves or resizes a tile.
+      expect(folded, open);
       final board = folded.fold<Rect>(
         folded.first,
         (a, b) => a.expandToInclude(b),
       );
-      expect(board.center.dx, closeTo(590, 1));
       expect(find.text('Show'), findsOneWidget);
       // Show is on screen without scrolling, where the column was: right of
       // the board, level with its top.
@@ -447,7 +488,7 @@ void main() {
       tester,
     ) async {
       await _pump(tester, _board(), size: const Size(507, 1180));
-      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      final idea = tester.getRect(find.byType(MomentsPromptBox).last);
       final board = _tileRects(tester).fold<Rect>(
         Rect.zero,
         (a, b) => a == Rect.zero ? b : a.expandToInclude(b),
