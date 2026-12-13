@@ -43,9 +43,11 @@ void main() {
     expect(find.text('Carer area'), findsNothing);
   });
 
-  testWidgets('Display returns to Settings, as in the hi-fi', (tester) async {
+  testWidgets('Display returns to the page titled with it', (tester) async {
     await pumpCarer(tester, const MomentsDisplayPage());
-    expect(find.text('Settings'), findsOneWidget);
+    // The parent page's own title, not "Settings" (QA 2026-12-14).
+    expect(find.text('Language · Display · Privacy'), findsOneWidget);
+    expect(find.text('Settings'), findsNothing);
   });
 
   testWidgets('the top link is 19 bold, not the 22 of a main button', (
