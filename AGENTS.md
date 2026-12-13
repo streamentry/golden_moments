@@ -59,8 +59,8 @@ instead of silently treating any one of these as proof of the others.
 - Gentle mode has no clock, score, forced recall, penalty, forced completion, or
   automatic mismatch timer. Exception (product owner Tuấn, 2026-12-13):
   the Moments redesign turns a mismatched pair back after one second,
-  with motion, and on face-down levels shows a new board face up for 1.5 s
-  per pair before it turns over on its own (no countdown shown). Keep visible-picture play and an easy way to stop. No
+  with motion, and on face-down levels shows a new board face up for 2 s
+  before it turns over on its own (no countdown shown). Keep visible-picture play and an easy way to stop. No
   screen anywhere shows a stopwatch, move count, streak, confetti, countdown or
   auto-closing dialog.
 - No new telemetry, SDK collection, permissions, cloud sync, or recurring cost without explicit approval and a documented privacy/product decision. Existing Firebase was removed; re-adding analytics or crash SDKs needs that decision.

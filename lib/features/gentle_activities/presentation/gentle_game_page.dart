@@ -44,8 +44,8 @@ class GentleGamePage extends StatefulWidget {
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
         : null,
-    this.previewPerPair = gmRedesign
-        ? const Duration(milliseconds: gmMDurationPreviewPerPair)
+    this.preview = gmRedesign
+        ? const Duration(milliseconds: gmMDurationPreview)
         : null,
     super.key,
   });
@@ -98,11 +98,11 @@ class GentleGamePage extends StatefulWidget {
   /// classic board (null) waits for the next tap.
   final Duration? mismatchPause;
 
-  /// Face-down levels: a new board first shows every picture for this long
-  /// per pair, then turns over on its own, so the player sees what there is
-  /// to find without having to do anything. Null (classic): the board
-  /// starts face down.
-  final Duration? previewPerPair;
+  /// Face-down levels: a new board first shows every picture for this long,
+  /// then turns over on its own, so the player sees how the game goes
+  /// without having to do anything. Null (classic): the board starts face
+  /// down.
+  final Duration? preview;
 
   @override
   State<GentleGamePage> createState() => _GentleGamePageState();
@@ -439,11 +439,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
   void _beginPreview() {
     _preview?.cancel();
     _previewing = false;
-    final perPair = widget.previewPerPair;
+    final look = widget.preview;
     final board = _board;
-    if (perPair == null || _prefs.keepVisible || board == null) return;
+    if (look == null || _prefs.keepVisible || board == null) return;
     _previewing = true;
-    _preview = Timer(perPair * (board.cards.length ~/ 2), () {
+    _preview = Timer(look, () {
       if (mounted && identical(_board, board)) {
         setState(() => _previewing = false);
       }
