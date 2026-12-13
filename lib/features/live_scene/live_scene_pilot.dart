@@ -490,15 +490,15 @@ class _ScenePainter extends CustomPainter {
 
     // Camera: a slow drift sideways and up, and a slow breath in and out.
     final cam = Offset(
-      math.sin(_tau * t / 22) * size.width * 0.042,
-      math.sin(_tau * t / 15 + 0.6) * size.height * 0.008,
+      math.sin(_tau * t / 22) * size.width * 0.028,
+      math.sin(_tau * t / 15 + 0.6) * size.height * 0.0053,
     );
     final breath = 0.5 - 0.5 * math.cos(_tau * t / 30);
 
     // Canvas pixels -> screen for a layer at depth d.
     _View view(String name) {
       final d = _depth[name]!;
-      final k = s * (1 + 0.014 * d * breath * m);
+      final k = s * (1 + 0.0093 * d * breath * m);
       final o = screenCentre - canvasCentre * k + cam * d * m;
       return (scale: k, origin: o);
     }
