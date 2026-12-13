@@ -122,6 +122,12 @@ colors:
   moments-foil-mint: "#C8F3D6"
   moments-foil-sky: "#ACD9F9"
   moments-foil-sheen: "#5FBFAE"
+  moments-foil-rim-white: "#F7FBFF"
+  moments-foil-wash-violet: "#B07CFF"
+  moments-foil-wash-pink: "#FF6FA8"
+  moments-foil-wash-yellow: "#FFD84D"
+  moments-foil-wash-green: "#6EE07A"
+  moments-foil-wash-blue: "#4FC3F7"
 typography:
   headline-hero:
     fontFamily: Fraunces
@@ -617,6 +623,19 @@ components:
     backgroundColor: "{colors.moments-foil-mint}"
   moments-foil-band-sky:
     backgroundColor: "{colors.moments-foil-sky}"
+  moments-foil-scene-card:
+    backgroundColor: "{colors.moments-foil-rim-white}"
+    rounded: "{rounded.moments-tile}"
+  moments-foil-wash-violet:
+    backgroundColor: "{colors.moments-foil-wash-violet}"
+  moments-foil-wash-pink:
+    backgroundColor: "{colors.moments-foil-wash-pink}"
+  moments-foil-wash-yellow:
+    backgroundColor: "{colors.moments-foil-wash-yellow}"
+  moments-foil-wash-green:
+    backgroundColor: "{colors.moments-foil-wash-green}"
+  moments-foil-wash-blue:
+    backgroundColor: "{colors.moments-foil-wash-blue}"
 ---
 
 # Golden Moments design system
@@ -1055,6 +1074,14 @@ picture that is merely in the full set tier does not. The foil never moves,
 keeps clear of the rounded screen corners, the status bar and the home
 indicator, and stays under Reduce Motion (boards 54c, 54d):
 
+- Scene list: in each theme the free scenes, then the ad ones, as usual
+  cards; the two full set scenes follow as wide foil cards (frame C7), one to
+  a row on a phone, two on an iPad: the picture under a 6 pt rainbow rim, one
+  soft rainbow band (`moments-foil-wash-*`, 30 %) and three still sparkles,
+  with the name (Charis 28) and one line on what moves and sounds at the
+  bottom. No lock, price, "full set" word, Preview or "Ready to play": every
+  scene is open (Tuấn, 2026-12-13). These cards show by tier, ahead of the
+  sound and movement itself, which must land before release.
 - Face-down levels: each card back gets a 3 pt inner foil edge and a soft
   diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
   all inside the card.

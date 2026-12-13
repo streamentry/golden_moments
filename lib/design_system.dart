@@ -1006,6 +1006,17 @@ const gmMFoilSheen = Color(0xFF5FBFAE);
 const double gmMStrokeFoil = 3;
 const double gmMFoilSheenOpacity = 0.2;
 const double gmMRadiusFoilFrame = 40;
+const gmMFoilRimWhite = Color(0xFFF7FBFF); // the chrome highlight in the rim
+const double gmMFoilRim = 6; // the foil rim round a scene card
+const double gmMFoilWashOpacity = 0.3;
+// The rainbow washed over a foil card's picture (decoration, never a signal).
+const gmMFoilWashViolet = Color(0xFFB07CFF);
+const gmMFoilWashPink = Color(0xFFFF6FA8);
+const gmMFoilWashYellow = Color(0xFFFFD84D);
+const gmMFoilWashGreen = Color(0xFF6EE07A);
+const gmMFoilWashBlue = Color(0xFF4FC3F7);
+const double gmMFoilCardAspect = 1.1; // width : height of a foil scene card
+const double gmMFoilCardTitle = 28; // the scene name on a foil card (Charis)
 
 // ── Spacing (4pt grid) ─────────────────────────────────────────────────────
 const double gmMSheetMargin = 8;

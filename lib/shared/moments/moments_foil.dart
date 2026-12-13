@@ -13,6 +13,15 @@ const List<Color> momentsFoilColors = [
   gmMFoilCream,
 ];
 
+/// The stronger rainbow washed over a foil scene card's picture.
+const List<Color> momentsFoilWash = [
+  gmMFoilWashViolet,
+  gmMFoilWashPink,
+  gmMFoilWashYellow,
+  gmMFoilWashGreen,
+  gmMFoilWashBlue,
+];
+
 /// How a foil edge fades along its height (DESIGN.md › Pictures with sound
 /// and movement).
 enum MomentsFoilFade {

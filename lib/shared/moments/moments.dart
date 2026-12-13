@@ -30,6 +30,7 @@ export 'moments_widgets.dart'
         MomentsCarerRow,
         MomentsChip,
         MomentsChoiceCard,
+        MomentsFoilSceneCard,
         MomentsInterestTile,
         MomentsOutlineButton,
         MomentsPictureTile,

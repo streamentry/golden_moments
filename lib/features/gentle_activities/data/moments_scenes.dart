@@ -122,6 +122,28 @@ class MomentsScene {
       ? MomentsSceneTier.ad
       : MomentsSceneTier.free;
 
+  /// One line on what moves and sounds in a full set scene ("Ripples and a
+  /// dragonfly"); null for the others.
+  String? motionLine(AppLocalizations l10n) => switch (id) {
+    'garden-pond' => l10n.momentsSceneMotionGardenPond,
+    'garden-mountain' => l10n.momentsSceneMotionGardenMountain,
+    'kitchen-fifties' => l10n.momentsSceneMotionKitchenFifties,
+    'kitchen-seaside' => l10n.momentsSceneMotionKitchenSeaside,
+    'seaside-pier' => l10n.momentsSceneMotionSeasidePier,
+    'seaside-bay' => l10n.momentsSceneMotionSeasideBay,
+    'music-bandstand' => l10n.momentsSceneMotionMusicBandstand,
+    'music-hall' => l10n.momentsSceneMotionMusicHall,
+    'animals-pond' => l10n.momentsSceneMotionAnimalsPond,
+    'animals-safari' => l10n.momentsSceneMotionAnimalsSafari,
+    'travel-station' => l10n.momentsSceneMotionTravelStation,
+    'travel-ferry' => l10n.momentsSceneMotionTravelFerry,
+    'home-laundry' => l10n.momentsSceneMotionHomeLaundry,
+    'home-porch' => l10n.momentsSceneMotionHomePorch,
+    'work-carpenter' => l10n.momentsSceneMotionWorkCarpenter,
+    'work-farm' => l10n.momentsSceneMotionWorkFarm,
+    _ => null,
+  };
+
   /// Its own sound and movement are in the app: play shows the foil.
   bool get soundAndMovement => momentsScenesWithSoundAndMovement.contains(id);
 }

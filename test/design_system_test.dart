@@ -622,6 +622,12 @@ void main() {
         'moments-foil-mint': gmMFoilMint,
         'moments-foil-sky': gmMFoilSky,
         'moments-foil-sheen': gmMFoilSheen,
+        'moments-foil-rim-white': gmMFoilRimWhite,
+        'moments-foil-wash-violet': gmMFoilWashViolet,
+        'moments-foil-wash-pink': gmMFoilWashPink,
+        'moments-foil-wash-yellow': gmMFoilWashYellow,
+        'moments-foil-wash-green': gmMFoilWashGreen,
+        'moments-foil-wash-blue': gmMFoilWashBlue,
       };
       for (final entry in expected.entries) {
         expect(

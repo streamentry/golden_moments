@@ -1072,6 +1072,190 @@ class MomentsActivityTile extends StatelessWidget {
   }
 }
 
+/// A scene with its own sound and movement in the scene list (board 54,
+/// frame C7): the picture fills a card with a rainbow foil rim and a soft
+/// rainbow wash, a few still sparkles, and at the bottom its name with one
+/// line on what moves and sounds. Never a lock, price or "full set" word:
+/// every scene is open. It keeps the 4 pt ledge and sinks when held.
+class MomentsFoilSceneCard extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.line,
+    required this.image,
+    required this.onTap,
+    super.key,
+  });
+
+  final String label;
+
+  /// What moves and sounds ("Ripples and a dragonfly").
+  final String line;
+  final ImageProvider image;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    const inner = gmMRadiusTile - gmMFoilRim;
+    final picture = Stack(
+      fit: StackFit.expand,
+      children: [
+        Image(
+          image: image,
+          fit: BoxFit.cover,
+          excludeFromSemantics: true,
+          errorBuilder: (_, _, _) =>
+              ColoredBox(color: scheme.surfaceContainerHigh),
+        ),
+        // The rainbow wash: one soft diagonal band over the upper right.
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.bottomLeft,
+              end: Alignment.topRight,
+              colors: [
+                const Color(0x00FFFFFF),
+                for (final c in momentsFoilWash)
+                  c.withValues(alpha: gmMFoilWashOpacity),
+                const Color(0x00FFFFFF),
+              ],
+              stops: const [0.4, 0.5, 0.58, 0.66, 0.74, 0.82, 0.95],
+            ),
+          ),
+        ),
+        const CustomPaint(painter: _SparklePainter()),
+        // The bottom fades into the sheet green under the words.
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [
+                scheme.surfaceContainerLowest.withValues(alpha: 0),
+                scheme.surfaceContainerLowest.withValues(alpha: 0),
+                scheme.surfaceContainerLowest.withValues(alpha: 0.92),
+              ],
+              stops: const [0, 0.45, 1],
+            ),
+          ),
+        ),
+      ],
+    );
+    final words = Padding(
+      padding: const EdgeInsets.all(gmMSheetInset),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          MomentsCappedText(
+            label,
+            style: theme.textTheme.displaySmall?.copyWith(
+              color: scheme.onSurface,
+              fontSize: gmMFoilCardTitle,
+            ),
+            cap: gmMCapTitle,
+          ),
+          const SizedBox(height: gmMStackTight / 2),
+          MomentsCappedText(
+            line,
+            style: theme.textTheme.bodyMedium?.copyWith(
+              color: scheme.onSurface,
+            ),
+            cap: gmMCapBody,
+          ),
+        ],
+      ),
+    );
+    return _Pressable(
+      fill: gmMFoilCream,
+      pressedFill: gmMFoilCream,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      semanticsLabel: '$label, $line',
+      excludeChildSemantics: true,
+      child: DecoratedBox(
+        // The foil rim: the rainbow runs diagonally round the card.
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(gmMRadiusTile),
+          gradient: const LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment(-0.2, -0.4),
+            colors: [...momentsFoilColors, gmMFoilRimWhite],
+            tileMode: TileMode.mirror,
+          ),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(gmMFoilRim),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(inner),
+            // The picture sets the height (width / 1.1); at large text the
+            // words may need more, and the card grows instead of clipping.
+            child: Stack(
+              children: [
+                const AspectRatio(aspectRatio: gmMFoilCardAspect),
+                Visibility(
+                  visible: false,
+                  maintainSize: true,
+                  maintainAnimation: true,
+                  maintainState: true,
+                  child: Padding(
+                    padding: const EdgeInsets.only(top: gmMTileMin),
+                    child: words,
+                  ),
+                ),
+                Positioned.fill(child: picture),
+                Positioned.fill(
+                  child: Align(
+                    alignment: AlignmentDirectional.bottomStart,
+                    child: words,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Three still four-point sparkles on the upper right of a foil card.
+class _SparklePainter extends CustomPainter {
+  const new();
+
+  static const _spots = [
+    (0.84, 0.13, 9.0),
+    (0.76, 0.26, 5.0),
+    (0.9, 0.36, 6.0),
+  ];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()..color = const Color(0xFFFFFFFF);
+    for (final (x, y, r) in _spots) {
+      final c = Offset(size.width * x, size.height * y);
+      final w = r * 0.28;
+      canvas.drawPath(
+        Path()
+          ..moveTo(c.dx, c.dy - r)
+          ..quadraticBezierTo(c.dx + w * 0.4, c.dy - w * 0.4, c.dx + r, c.dy)
+          ..quadraticBezierTo(c.dx + w * 0.4, c.dy + w * 0.4, c.dx, c.dy + r)
+          ..quadraticBezierTo(c.dx - w * 0.4, c.dy + w * 0.4, c.dx - r, c.dy)
+          ..quadraticBezierTo(c.dx - w * 0.4, c.dy - w * 0.4, c.dx, c.dy - r)
+          ..close(),
+        paint,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_SparklePainter old) => false;
+}
+
 /// A theme card on the theme picker: dark tile with a ledge, the theme's
 /// scene picture cover-cropped in a rounded frame and its name below, which
 /// wraps rather than truncating. Announced as a button named by [label].
