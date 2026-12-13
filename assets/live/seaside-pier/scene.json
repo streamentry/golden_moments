@@ -94,26 +94,26 @@
    "type": "smoke",
    "after": "distance",
    "at": [
-    1362,
-    800
+    1440,
+    818
    ],
    "spread": [
-    3,
-    2
+    8,
+    5
    ],
    "travel": [
-    150,
-    -55
+    170,
+    -45
    ],
    "radius": [
-    6,
-    30
+    24,
+    58
    ],
    "period_s": 8,
-   "count": 8,
+   "count": 14,
    "sway": 6,
-   "opacity": 0.45,
-   "color": "#eeeeee"
+   "opacity": 1.0,
+   "color": "#fbf3e8"
   }
  ]
 }
