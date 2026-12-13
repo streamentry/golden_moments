@@ -320,6 +320,20 @@ void main() {
       expect(liveNeckWeight(0.7, 0.4), inExclusiveRange(0, 1));
     });
 
+    test('measures the root from the edge that joins the body', () {
+      const box = Rect.fromLTWH(100, 200, 50, 100);
+      expect(LiveNeckBase.bottom.reach(box, 120, 300), 0);
+      expect(LiveNeckBase.top.reach(box, 120, 200), 0);
+      expect(LiveNeckBase.top.reach(box, 120, 300), 1);
+      expect(LiveNeckBase.right.reach(box, 150, 250), 0);
+      expect(LiveNeckBase.left.reach(box, 125, 250), 0.5);
+      expect(LiveNeck.fromJson(const {'base': 'top'}).base, LiveNeckBase.top);
+      expect(
+        () => LiveNeck.fromJson(const {'base': 'middle'}),
+        throwsFormatException,
+      );
+    });
+
     test('reads a shape and a direction, and refuses an unknown shape', () {
       final n = LiveNeck.fromJson(const {
         'shape': 'reach',

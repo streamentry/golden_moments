@@ -149,6 +149,37 @@ enum LiveNeckShape {
   );
 }
 
+/// The edge of a neck layer that joins the body and stays still: the
+/// bottom for a bird's neck, the top for an elephant's trunk, a side for an
+/// ear.
+enum LiveNeckBase {
+  bottom('bottom'),
+  top('top'),
+  left('left'),
+  right('right');
+
+  new(this.json);
+
+  final String json;
+
+  static LiveNeckBase parse(String s) => values.firstWhere(
+    (v) => v.json == s,
+    orElse: () => throw FormatException('Unknown neck base "$s"'),
+  );
+
+  /// How far a point is from this edge of [box], 0 at the edge, 1 at the
+  /// opposite one.
+  double reach(Rect box, double x, double y) {
+    final f = switch (this) {
+      bottom => (box.bottom - y) / box.height,
+      top => (y - box.top) / box.height,
+      left => (x - box.left) / box.width,
+      right => (box.right - x) / box.width,
+    };
+    return f.clamp(0.0, 1.0);
+  }
+}
+
 /// How a [LiveMotion.neck] layer moves; distances are canvas pixels.
 @immutable
 class LiveNeck {
@@ -159,6 +190,7 @@ class LiveNeck {
     this.shape = LiveNeckShape.sway,
     this.dir = const Offset(1, 0),
     this.root = 0.4,
+    this.base = LiveNeckBase.bottom,
     this.bobPx = 0,
     this.bobPeriodSeconds = 3,
   });
@@ -190,6 +222,9 @@ class LiveNeck {
       shape: shape,
       dir: Offset(dir.$1, dir.$2),
       root: root,
+      base: j['base'] is String
+          ? LiveNeckBase.parse(j['base'] as String)
+          : LiveNeckBase.bottom,
       bobPx: j['bob_px'] == null ? 0 : _num(j['bob_px'], 'neck.bob_px'),
       bobPeriodSeconds: bobPeriod,
     );
@@ -210,6 +245,9 @@ class LiveNeck {
   /// The lowest part of the layer, as a fraction of its height, that stays
   /// still, so the cut where the neck meets the body never opens.
   final double root;
+
+  /// Which edge of the layer joins the body; [root] is measured from it.
+  final LiveNeckBase base;
 
   /// The body's bob, so the neck rides with a swimming bird; 0 on land.
   final double bobPx;

@@ -802,8 +802,7 @@ class _ScenePainter extends CustomPainter {
       math.sin(_tau * t / n.bobPeriodSeconds) * n.bobPx * m,
     );
     _mesh(canvas, l, v, (x, y) {
-      final h = ((l.box.bottom - y) / l.box.height).clamp(0.0, 1.0);
-      return head * liveNeckWeight(h, n.root) + bob;
+      return head * liveNeckWeight(n.base.reach(l.box, x, y), n.root) + bob;
     });
   }
 
