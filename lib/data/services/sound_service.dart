@@ -86,7 +86,6 @@ class SoundService with WidgetsBindingObserver {
 
   Future<void> playTap() => _playAsset('sounds/button_tap.mp3');
   Future<void> playWinner() => _playAsset('sounds/winner.mp3');
-  Future<void> playMusic() => _playAsset('sounds/music.mp3', isMusic: true);
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {

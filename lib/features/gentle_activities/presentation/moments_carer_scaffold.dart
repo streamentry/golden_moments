@@ -44,8 +44,8 @@ class MomentsCarerScaffold extends StatelessWidget {
   /// Show the back link.
   final bool back;
 
-  /// The page the back link returns to, as the hi-fi names it ("Settings"
-  /// under Language · Display · Privacy). Defaults to the carer area.
+  /// The page the back link returns to, by its title ("Language · Display ·
+  /// Privacy" above Language). Defaults to the carer area.
   final String? backLabel;
 
   /// Plain text at the top start instead of the back link ("Step 1 of 3").
@@ -138,7 +138,7 @@ class MomentsCarerScaffold extends StatelessWidget {
             ...children,
           ];
           if (tabletForm) {
-            return Scaffold(
+            final screen = Scaffold(
               backgroundColor: theme.scaffoldBackgroundColor,
               body: SafeArea(
                 child: Column(
@@ -191,6 +191,10 @@ class MomentsCarerScaffold extends StatelessWidget {
                 ),
               ),
             );
+            return MomentsStatusBar(
+              background: theme.scaffoldBackgroundColor,
+              child: screen,
+            );
           }
           // Carer pages sit closer to the screen edges and the top than the
           // first run's steps, as in the hi-fi (16 at the sides, the top row
@@ -242,7 +246,7 @@ class MomentsCarerScaffold extends StatelessWidget {
             ),
           );
           final bar = bottom;
-          return Scaffold(
+          final screen = Scaffold(
             backgroundColor: theme.scaffoldBackgroundColor,
             body: SafeArea(
               bottom: false,
@@ -280,6 +284,10 @@ class MomentsCarerScaffold extends StatelessWidget {
                 ),
               ),
             ),
+          );
+          return MomentsStatusBar(
+            background: theme.scaffoldBackgroundColor,
+            child: screen,
           );
         },
       ),

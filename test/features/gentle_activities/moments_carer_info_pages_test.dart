@@ -86,7 +86,9 @@ void main() {
     ) async {
       await pumpPage(tester, const MomentsLanguagePage());
       expect(find.text('Language'), findsOneWidget);
-      expect(find.text('Settings'), findsOneWidget);
+      // Back names the real parent page, not "Settings".
+      expect(find.text('Language · Display · Privacy'), findsOneWidget);
+      expect(find.text('Settings'), findsNothing);
       expect(find.text("Use this device's language"), findsOneWidget);
       expect(find.text('English'), findsOneWidget);
       expect(find.text('More languages later'), findsNothing);
@@ -129,6 +131,8 @@ void main() {
     ) async {
       await pumpPage(tester, MomentsPrivacyPage(opener: (_) async => true));
       expect(find.text('Privacy'), findsOneWidget);
+      expect(find.text('Language · Display · Privacy'), findsOneWidget);
+      expect(find.text('Settings'), findsNothing);
       expect(find.textContaining('no Golden Moments account'), findsOneWidget);
       for (final row in [
         'Mobile app privacy policy',

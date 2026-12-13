@@ -1,7 +1,44 @@
 import 'dart:math' as math;
 
+import 'package:flutter/services.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:material_ui/material_ui.dart';
+
+/// Sets the status bar for a Moments screen: light text over a dark surface
+/// (the player's green, a scene picture under its shade), dark text over a
+/// light one (the carer area's and the first run's cream).
+///
+/// Wrap the screen's [Scaffold] in it, where its background is chosen.
+class MomentsStatusBar extends StatelessWidget {
+  const new({
+    required this.child,
+    super.key,
+    this.background,
+    this.overPicture = false,
+  });
+
+  final Widget child;
+
+  /// The colour under the status bar; the theme's page background when null.
+  final Color? background;
+
+  /// A scene picture (with its dark top shade) is under the status bar.
+  final bool overPicture;
+
+  /// The style for text over [background].
+  static SystemUiOverlayStyle styleOver(Color background) =>
+      ThemeData.estimateBrightnessForColor(background) == Brightness.dark
+      ? SystemUiOverlayStyle.light
+      : SystemUiOverlayStyle.dark;
+
+  @override
+  Widget build(BuildContext context) => AnnotatedRegion<SystemUiOverlayStyle>(
+    value: overPicture
+        ? SystemUiOverlayStyle.light
+        : styleOver(background ?? Theme.of(context).scaffoldBackgroundColor),
+    child: child,
+  );
+}
 
 /// How much room a Moments screen has: a phone, or a tablet held upright or
 /// on its side. Decided from the size the app really has (so Split View on

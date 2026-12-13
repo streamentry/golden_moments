@@ -694,4 +694,76 @@ void _foilSweepTests() {
       expect(tester.binding.hasScheduledFrame, isFalse);
     });
   });
+
+  group('carer row layout (QA 2026-12-14)', () {
+    // Real glyph widths: whether a line fits is what is tested.
+    setUpAll(() async {
+      final atkinson = FontLoader(gmMFontFamily)
+        ..addFont(
+          rootBundle.load('assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf'),
+        );
+      await atkinson.load();
+    });
+
+    Future<void> row(
+      WidgetTester tester, {
+      required double width,
+      double textScale = 1,
+      bool current = false,
+    }) => _pump(
+      tester,
+      Center(
+        child: SizedBox(
+          width: width,
+          child: MomentsCarerRow(
+            title: 'Support level',
+            leadingIcon: GmMIcon.sliders,
+            value: '3 · 4 face down',
+            current: current,
+            onTap: _noop,
+          ),
+        ),
+      ),
+      area: GmMomentsArea.carer,
+      textScale: textScale,
+      size: const Size(1180, 820),
+    );
+
+    double lines(WidgetTester tester, String text) {
+      final rect = tester.getRect(find.text(text));
+      final style = tester.widget<Text>(find.text(text)).style!;
+      return rect.height / (style.fontSize! * style.height!);
+    }
+
+    testWidgets('a narrow sidebar puts the value under a one-line title', (
+      tester,
+    ) async {
+      // Narrower than "Support level" in bold beside its value.
+      await row(tester, width: 340, current: true);
+      expect(lines(tester, 'Support level'), closeTo(1, 0.2));
+      expect(lines(tester, '3 · 4 face down'), closeTo(1, 0.2));
+      final title = tester.getRect(find.text('Support level'));
+      final value = tester.getRect(find.text('3 · 4 face down'));
+      expect(value.top, greaterThanOrEqualTo(title.bottom - 1));
+    });
+
+    testWidgets('with room the value stays beside the title', (tester) async {
+      await row(tester, width: 600, current: true);
+      final title = tester.getRect(find.text('Support level'));
+      final value = tester.getRect(find.text('3 · 4 face down'));
+      expect(value.center.dy, closeTo(title.center.dy, 1));
+      expect(value.left, greaterThan(title.right));
+    });
+
+    testWidgets('at 200% text the icon is centred against the text', (
+      tester,
+    ) async {
+      await row(tester, width: 378, textScale: 2);
+      final icon = tester.getRect(find.byType(MomentsIcon).first);
+      final title = tester.getRect(find.text('Support level'));
+      final value = tester.getRect(find.text('3 · 4 face down'));
+      final text = title.expandToInclude(value);
+      expect(icon.center.dy, closeTo(text.center.dy, 1));
+    });
+  });
 }

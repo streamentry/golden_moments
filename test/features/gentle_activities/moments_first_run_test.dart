@@ -5,10 +5,12 @@ import 'package:flutter/semantics.dart' show SemanticsNode;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_home_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
+import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -611,6 +613,29 @@ void main() {
     expect(find.text('For carers'), findsOneWidget);
   }, skip: !gmRedesign);
 
+  testWidgets('the first session plays a scene from the interests chosen', (
+    tester,
+  ) async {
+    // Home picks its next scene before the first run saves interests; the
+    // hand-over must pick again for them (QA 2026-12-14).
+    for (var run = 0; run < 3; run++) {
+      SharedPreferences.setMockInitialValues({});
+      await pumpCarer(tester, const GentleHomePage());
+      await _tap(tester, 'Skip');
+      await _tap(tester, 'Music');
+      await _tap(tester, 'Continue · 1 chosen');
+      await tester.tap(find.text('Start playing'));
+      for (var i = 0; i < 20; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      final page = tester.widget<TodaySessionPage>(
+        find.byType(TodaySessionPage),
+      );
+      expect(page.scene?.themeId, 'music');
+      await tester.pumpWidget(const SizedBox());
+    }
+  }, skip: !gmRedesign);
+
   testWidgets('after the hand-over, a break and Go to home show Continue', (
     tester,
   ) async {
@@ -631,6 +656,53 @@ void main() {
     expect(find.text('Continue'), findsOneWidget);
     expect(find.text('Start today again'), findsOneWidget);
     expect(find.text('Start'), findsNothing);
+  }, skip: !gmRedesign);
+
+  testWidgets('Start today again replays the scene Home shows, from round 1', (
+    tester,
+  ) async {
+    // Home shows the unfinished scene; restarting must not pick another
+    // (QA 2026-12-14).
+    for (final id in const ['animals-woodland', 'music-hall', 'home-porch']) {
+      SharedPreferences.setMockInitialValues({
+        'moments_first_run_done_v1': true,
+      });
+      await const TodayProgressStore().save(
+        TodayProgress(TodayStep.round2, sceneId: id, seed: 4),
+      );
+      await const TodayProgressStore().saveLastScene(id);
+      tester.view
+        ..devicePixelRatio = 1
+        ..physicalSize = const Size(390, 844);
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        MaterialApp(
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          theme: gmBuildMomentsTheme(
+            highContrast: false,
+            area: GmMomentsArea.player,
+          ),
+          home: const GentleHomePage(),
+        ),
+      );
+      for (var i = 0; i < 10; i++) {
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 20)),
+        );
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      await tester.tap(find.text('Start today again'));
+      for (var i = 0; i < 10; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      final page = tester.widget<TodaySessionPage>(
+        find.byType(TodaySessionPage),
+      );
+      expect(page.resume, isNull);
+      expect(page.scene?.id, id);
+      await tester.pumpWidget(const SizedBox());
+    }
   }, skip: !gmRedesign);
 
   testWidgets('GentleHomePage shows no first run in the default build', (

@@ -10,7 +10,7 @@ export 'moments_activity_marks.dart'
 export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
-export 'moments_layout.dart' show MomentsFormFactor;
+export 'moments_layout.dart' show MomentsFormFactor, MomentsStatusBar;
 export 'moments_loading_widgets.dart' show MomentsPulseDots, MomentsSceneImage;
 export 'moments_motion.dart'
     show
@@ -20,6 +20,7 @@ export 'moments_motion.dart'
         MomentsPlayerRoute;
 export 'moments_scene_layout.dart'
     show MomentsSceneLayout, momentsSceneMinFraction;
+export 'moments_top_blur.dart' show MomentsTopBlur, momentsTopBlurSigma;
 export 'moments_widgets.dart'
     show
         MomentsActivityTile,

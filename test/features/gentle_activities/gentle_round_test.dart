@@ -5,6 +5,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_session.da
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -33,6 +34,8 @@ Widget _app({
   bool keepPictureOrder = false,
   String sessionKey = 'today-round-1',
   List<ActivityPicture>? pictures,
+  int? breakRound,
+  bool keepUntouchedBoard = false,
 }) => MaterialApp(
   localizationsDelegates: AppLocalizations.localizationsDelegates,
   theme: gmRedesign
@@ -44,8 +47,18 @@ Widget _app({
     roundLabel: roundLabel,
     onRoundFinished: onRoundFinished,
     keepPictureOrder: keepPictureOrder,
+    breakRound: breakRound,
+    keepUntouchedBoard: keepUntouchedBoard,
   ),
 );
+
+/// The pictures on the board, in their places.
+List<String> _layout(WidgetTester tester) => [
+  for (final tile in tester.widgetList<MomentsPictureTile>(
+    find.byType(MomentsPictureTile),
+  ))
+    tile.label,
+];
 
 Finder _tilesNamed(String name) =>
     find.bySemanticsLabel(RegExp('^$name, tile \\d+\$'));
@@ -197,5 +210,140 @@ void main() {
       expect(await store.load('today-round-1'), isNull);
       handle.dispose();
     }, skip: !gmRedesign);
+
+    testWidgets('a break on a finished board names the next round', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      tester.view
+        ..devicePixelRatio = 1
+        ..physicalSize = const Size(390, 844);
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        _app(
+          roundLabel: 'Round 1 of 3',
+          onRoundFinished: () {},
+          keepPictureOrder: true,
+          breakRound: 1,
+        ),
+      );
+      await tester.pumpAndSettle();
+      Future<void> takeBreak() async {
+        await tester.tap(find.bySemanticsLabel('Take a break'));
+        await tester.pumpAndSettle();
+      }
+
+      // Unfinished, this round is the one waiting.
+      await _findPair(tester, 'Rose');
+      await tester.pumpAndSettle();
+      await takeBreak();
+      expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
+      await tester.tap(find.text('Carry on'));
+      await tester.pumpAndSettle();
+
+      // Finished, it is the next round that waits.
+      await _findPair(tester, 'Watering can');
+      await tester.pumpAndSettle();
+      await takeBreak();
+      expect(find.text('Round 1 of 3 is waiting.'), findsNothing);
+      expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
+      handle.dispose();
+    }, skip: !gmRedesign);
+
+    group('Continue brings back the same board (QA 2026-12-14)', () {
+      Future<void> open(WidgetTester tester) async {
+        tester.view
+          ..devicePixelRatio = 1
+          ..physicalSize = const Size(390, 844);
+        addTearDown(tester.view.reset);
+        await tester.pumpWidget(const SizedBox());
+        await tester.pumpWidget(
+          _app(
+            roundLabel: 'Round 1 of 3',
+            onRoundFinished: () {},
+            keepPictureOrder: true,
+            breakRound: 1,
+            keepUntouchedBoard: true,
+          ),
+        );
+        await tester.pumpAndSettle();
+      }
+
+      testWidgets('an untouched Today board keeps its layout', (tester) async {
+        await open(tester);
+        final saved = await const GentleSessionStore().load('today-round-1');
+        expect(saved, isNotNull);
+        expect(saved!.matched, isEmpty);
+        final first = _layout(tester);
+        // Opened again (Continue), the pictures are where they were. Five
+        // tries, so a fresh shuffle cannot match by chance.
+        for (var i = 0; i < 5; i++) {
+          await open(tester);
+          expect(_layout(tester), first);
+        }
+      }, skip: !gmRedesign);
+
+      testWidgets('Start this round again keeps the new layout', (
+        tester,
+      ) async {
+        await open(tester);
+        await _findPair(tester, 'Rose');
+        await tester.pumpAndSettle();
+        await tester.tap(find.bySemanticsLabel('Take a break'));
+        await tester.pumpAndSettle();
+        await tester.tap(find.text('Start this round again'));
+        await tester.pumpAndSettle();
+        final fresh = _layout(tester);
+        final saved = await const GentleSessionStore().load('today-round-1');
+        expect(saved!.matched, isEmpty);
+        for (var i = 0; i < 3; i++) {
+          await open(tester);
+          expect(_layout(tester), fresh);
+        }
+      }, skip: !gmRedesign);
+
+      testWidgets('matched pairs come back too', (tester) async {
+        await open(tester);
+        await _findPair(tester, 'Rose');
+        await tester.pumpAndSettle();
+        final layout = _layout(tester);
+        await open(tester);
+        expect(_layout(tester), layout);
+        expect(
+          tester
+              .widgetList<MomentsPictureTile>(find.byType(MomentsPictureTile))
+              .where((t) => t.state == MomentsTileState.matched),
+          hasLength(2),
+        );
+      }, skip: !gmRedesign);
+
+      testWidgets('a board saved before this change still comes back', (
+        tester,
+      ) async {
+        // The record written by earlier builds: same format, with progress.
+        SharedPreferences.setMockInitialValues({
+          'gm.gentle.session.today-round-1':
+              '{"v":1,"cards":["watering-can","rose","rose","watering-can"],'
+              '"matched":[1,2],"selected":[]}',
+        });
+        await open(tester);
+        expect(_layout(tester), [
+          'Watering can',
+          'Rose',
+          'Rose',
+          'Watering can',
+        ]);
+      }, skip: !gmRedesign);
+
+      testWidgets('outside Today an untouched board is not kept', (
+        tester,
+      ) async {
+        await tester.pumpWidget(
+          _app(roundLabel: 'Round 1 of 3', onRoundFinished: () {}),
+        );
+        await tester.pumpAndSettle();
+        expect(await const GentleSessionStore().load('today-round-1'), isNull);
+      });
+    });
   });
 }

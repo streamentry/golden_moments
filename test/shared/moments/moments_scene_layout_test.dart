@@ -24,6 +24,7 @@ Future<void> _pump(
   Size size = const Size(390, 844),
   double textScale = 1,
   bool foil = false,
+  double statusBar = 0,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -34,6 +35,7 @@ Future<void> _pump(
       data: MediaQueryData(
         size: size,
         textScaler: TextScaler.linear(textScale),
+        padding: EdgeInsets.only(top: statusBar),
       ),
       child: MaterialApp(
         theme: gmBuildMomentsTheme(
@@ -88,6 +90,59 @@ void main() {
     expect(find.text('First').hitTestable(), findsOneWidget);
     expect(find.text('Last').hitTestable(), findsOneWidget);
     handle.dispose();
+  });
+
+  testWidgets('the picture is blurred under the status bar, most at the top', (
+    tester,
+  ) async {
+    await _pump(tester, statusBar: 54);
+    final blur = find.descendant(
+      of: find.byType(MomentsSceneLayout),
+      matching: find.byType(MomentsTopBlur),
+    );
+    expect(blur, findsOneWidget);
+    final bands = find.descendant(
+      of: blur,
+      matching: find.byType(BackdropFilter),
+    );
+    expect(bands, findsNWidgets(gmMSceneBlurBands));
+    expect(tester.getRect(bands.first).top, 0);
+    expect(
+      tester.getRect(bands.last).bottom,
+      closeTo(54 * gmMSceneBlurReach, 0.5),
+    );
+    expect(momentsTopBlurSigma(0), gmMSceneBlurSigma);
+    for (var i = 1; i < gmMSceneBlurBands; i++) {
+      expect(momentsTopBlurSigma(i), lessThan(momentsTopBlurSigma(i - 1)));
+    }
+    expect(momentsTopBlurSigma(gmMSceneBlurBands - 1), greaterThan(0));
+  });
+
+  testWidgets('without a status bar nothing is blurred', (tester) async {
+    await _pump(tester);
+    expect(find.byType(BackdropFilter), findsNothing);
+  });
+
+  testWidgets('a scene-fade shade lies over the top of the picture', (
+    tester,
+  ) async {
+    await _pump(tester);
+    final shades = tester.widgetList<DecoratedBox>(
+      find.descendant(
+        of: find.byType(MomentsSceneLayout),
+        matching: find.byWidgetPredicate(
+          (w) =>
+              w is DecoratedBox &&
+              w.decoration is BoxDecoration &&
+              (w.decoration as BoxDecoration).gradient is LinearGradient,
+        ),
+      ),
+    );
+    final gradient =
+        (shades.single.decoration as BoxDecoration).gradient! as LinearGradient;
+    expect(gradient.stops, [0, gmMPictureShadeEnd]);
+    expect(gradient.colors.first.a, closeTo(gmMPictureShadeOpacity, 0.01));
+    expect(gradient.colors.last.a, 0);
   });
 
   testWidgets('on a phone at 100% the picture fills the rest of the screen', (
@@ -335,6 +390,16 @@ void main() {
       final p = painters(tester).single;
       expect(p.line, isTrue);
       expect(p.fade, MomentsFoilFade.ends);
+      // The line runs the screen's full height and sits on the seam; with
+      // no height it was never painted (QA 2026-12-14).
+      final seam = tester.getRect(
+        find.byWidgetPredicate(
+          (w) => w is CustomPaint && w.painter is MomentsFoilPainter,
+        ),
+      );
+      expect(seam.height, 820);
+      expect(seam.width, gmMStrokeFoil * 2);
+      expect(seam.center.dx, closeTo(1180 / 2, gmMStrokeFoil * 2));
     });
   });
 }

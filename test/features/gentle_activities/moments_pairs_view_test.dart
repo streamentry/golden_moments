@@ -112,6 +112,16 @@ void main() {
   setUpAll(_loadMomentsFonts);
   setUp(_calls.clear);
 
+  testWidgets('the board asks for light status bar text on its green', (
+    tester,
+  ) async {
+    await _pump(tester, _board());
+    final region = tester.widget<AnnotatedRegion<SystemUiOverlayStyle>>(
+      find.byType(AnnotatedRegion<SystemUiOverlayStyle>).first,
+    );
+    expect(region.value, SystemUiOverlayStyle.light);
+  });
+
   testWidgets('shows the heading, four tiles, the idea and Take a break', (
     tester,
   ) async {
@@ -532,13 +542,20 @@ void main() {
         (a, b) => a.expandToInclude(b),
       );
       expect(find.text('Show'), findsOneWidget);
-      // Show is on screen without scrolling, where the column was: right of
-      // the board, level with its top.
+      // Show is never alone: the folded box keeps its "Conversation idea"
+      // line, as upright (QA 2026-12-14).
+      expect(find.text('Conversation idea'), findsOneWidget);
+      expect(find.text(_idea), findsNothing);
+      // The folded box is on screen without scrolling, where the column
+      // was: right of the board, level with its top.
       expect(find.text('Show').hitTestable(), findsOneWidget);
+      final box = tester.getRect(find.byType(MomentsPromptBox));
+      expect(box.bottom, lessThanOrEqualTo(820));
+      expect(box.left, greaterThan(board.right));
+      expect(box.top, closeTo(board.top, 1));
+      expect(box.width, gmMIdeaColumn);
       final show = tester.getRect(find.byType(MomentsOutlineButton));
-      expect(show.bottom, lessThanOrEqualTo(820));
-      expect(show.left, greaterThan(board.right));
-      expect(show.top, closeTo(board.top, 1));
+      expect(box.contains(show.center), isTrue);
       expect(tester.takeException(), isNull);
     });
 
@@ -833,6 +850,65 @@ void main() {
       final chip = tester.getRect(find.byType(MomentsChip));
       expect(chip.height, button.height);
       expect(chip.center.dy, button.center.dy);
+    });
+  });
+
+  group('large text (QA 2026-12-14)', () {
+    GentleBoard finished() {
+      final board = _board();
+      for (var i = 0; i < 2; i++) {
+        final first = board.cards.indexWhere((id) => id == _pictures[i].id);
+        board
+          ..tap(first)
+          ..tap(_partner(board, first));
+      }
+      return board;
+    }
+
+    void expectLabelsClearOfCarryOn(WidgetTester tester) {
+      final bar = tester.getRect(find.byType(MomentsPrimaryButton));
+      for (final tile in _tileRects(tester)) {
+        expect(tile.bottom, lessThanOrEqualTo(bar.top), reason: '$tile');
+      }
+    }
+
+    for (final size in const [Size(390, 844), Size(402, 874)]) {
+      testWidgets('$size at 200%: the board leaves room for Carry on', (
+        tester,
+      ) async {
+        await _pump(
+          tester,
+          finished(),
+          size: size,
+          textScale: 2,
+          roundLabel: 'Round 1 of 3',
+          carryOn: true,
+          padding: const EdgeInsets.only(top: 59, bottom: 34),
+        );
+        expect(tester.takeException(), isNull);
+        expectLabelsClearOfCarryOn(tester);
+      });
+    }
+
+    testWidgets('the board lays out again when the text size changes', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        finished(),
+        roundLabel: 'Round 1 of 3',
+        carryOn: true,
+      );
+      final before = _tileRects(tester);
+      await _pump(
+        tester,
+        finished(),
+        textScale: 2,
+        roundLabel: 'Round 1 of 3',
+        carryOn: true,
+      );
+      expect(_tileRects(tester), isNot(before));
+      expectLabelsClearOfCarryOn(tester);
     });
   });
 }

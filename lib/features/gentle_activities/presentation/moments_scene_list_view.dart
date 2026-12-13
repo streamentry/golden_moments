@@ -162,7 +162,8 @@ class MomentsSceneListView extends StatelessWidget {
       ),
     );
 
-    return Scaffold(
+    final sheetWidth = tablet ? gmMSheetMaxWidth : double.infinity;
+    final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -189,45 +190,111 @@ class MomentsSceneListView extends StatelessWidget {
             ),
           ),
           // A sheet from edge to edge that reaches the bottom of the screen
-          // and scrolls inside, as the theme picker's did.
+          // and scrolls inside, as the theme picker's did. On an iPad the
+          // sheet is a centred column, but the whole width scrolls it, so a
+          // drag in the margins moves the list too.
           Expanded(
-            child: Center(
-              child: ConstrainedBox(
-                constraints: BoxConstraints(
-                  maxWidth: tablet ? gmMSheetMaxWidth : double.infinity,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                ClipPath(
+                  clipper: _SheetClip(sheetWidth),
+                  child: ColoredBox(color: scheme.surface),
                 ),
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: scheme.surface,
-                    borderRadius: const BorderRadius.vertical(
-                      top: Radius.circular(gmMRadiusSheet),
-                    ),
-                  ),
-                  child: ClipRRect(
-                    borderRadius: const BorderRadius.vertical(
-                      top: Radius.circular(gmMRadiusSheet),
-                    ),
-                    child: Builder(
-                      builder: (context) => SingleChildScrollView(
-                        padding: EdgeInsets.fromLTRB(
-                          gmMSheetInset,
-                          gmMSheetInset,
-                          gmMSheetInset,
+                Builder(
+                  builder: (context) => SingleChildScrollView(
+                    padding: EdgeInsets.only(
+                      top: gmMSheetInset,
+                      bottom:
                           gmMSheetInset + MediaQuery.paddingOf(context).bottom,
-                        ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: children,
+                    ),
+                    child: Center(
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(maxWidth: sheetWidth),
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: gmMSheetInset,
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: children,
+                          ),
                         ),
                       ),
                     ),
                   ),
                 ),
-              ),
+                // The list passes under the sheet's rounded top corners;
+                // the page colour is laid over what falls outside them.
+                IgnorePointer(
+                  child: CustomPaint(
+                    painter: _SheetCorners(
+                      width: sheetWidth,
+                      color: scheme.surfaceContainerLowest,
+                    ),
+                  ),
+                ),
+              ],
             ),
           ),
         ],
       ),
     );
+    return MomentsStatusBar(
+      background: scheme.surfaceContainerLowest,
+      child: page,
+    );
   }
+}
+
+/// The list's sheet: a column [width] wide (at most), centred, with rounded
+/// top corners.
+Rect _sheetRect(Size size, double width) {
+  final w = width < size.width ? width : size.width;
+  return Rect.fromLTWH((size.width - w) / 2, 0, w, size.height);
+}
+
+/// The sheet's rounded top corners.
+RRect _sheetShape(Size size, double width) => RRect.fromRectAndCorners(
+  _sheetRect(size, width),
+  topLeft: const Radius.circular(gmMRadiusSheet),
+  topRight: const Radius.circular(gmMRadiusSheet),
+);
+
+/// Clips the sheet's colour to its shape.
+class _SheetClip extends CustomClipper<Path> {
+  const new(this.width);
+
+  final double width;
+
+  @override
+  Path getClip(Size size) => Path()..addRRect(_sheetShape(size, width));
+
+  @override
+  bool shouldReclip(_SheetClip oldClipper) => oldClipper.width != width;
+}
+
+/// Paints [color] in the two top corners of the sheet outside its rounded
+/// edge, so the scrolling list never shows past the curve. Paint only: the
+/// whole width still takes drags.
+class _SheetCorners extends CustomPainter {
+  const new({required this.width, required this.color});
+
+  final double width;
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final rect = _sheetRect(size, width);
+    final corners = Path.combine(
+      PathOperation.difference,
+      Path()..addRect(Rect.fromLTWH(rect.left, 0, rect.width, gmMRadiusSheet)),
+      Path()..addRRect(_sheetShape(size, width)),
+    );
+    canvas.drawPath(corners, Paint()..color = color);
+  }
+
+  @override
+  bool shouldRepaint(_SheetCorners oldDelegate) =>
+      oldDelegate.width != width || oldDelegate.color != color;
 }

@@ -1609,24 +1609,78 @@ class MomentsCarerRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return LayoutBuilder(
-      builder: (context, box) => _build(
-        context,
-        box.hasBoundedWidth ? box.maxWidth / 2 : double.infinity,
-      ),
+      builder: (context, box) =>
+          _build(context, box.hasBoundedWidth ? box.maxWidth : double.infinity),
     );
   }
 
-  Widget _build(BuildContext context, double maxTrailing) {
+  /// Whether [title] and [value] fit side by side on one line of a row
+  /// [width] wide, with the icon, the chevron and the gaps between.
+  bool _fitsOnOneLine(
+    BuildContext context,
+    double width,
+    TextStyle? titleStyle,
+    TextStyle? valueStyle, {
+    required bool chevron,
+  }) {
+    if (!width.isFinite) return true;
+    final scaler = MediaQuery.textScalerOf(context);
+    final direction = Directionality.of(context);
+    double measure(String data, TextStyle? style) {
+      final size = style?.fontSize ?? gmMCapSmall;
+      final painter = TextPainter(
+        text: TextSpan(text: data, style: style),
+        textDirection: direction,
+        maxLines: 1,
+        textScaler: scaler.clamp(
+          maxScaleFactor: math.max(gmMCapBody / size, gmMCarerTextScaleMax),
+        ),
+      )..layout();
+      final w = painter.width;
+      painter.dispose();
+      return w;
+    }
+
+    final fixed =
+        2 * gmMBoxInset +
+        (leadingIcon == null ? 0 : gmMIconSize + gmMStack) +
+        gmMStack +
+        (chevron ? gmMStackTight + gmMIconSize : 0);
+    return measure(title, titleStyle) + measure(value!, valueStyle) + fixed <=
+        width;
+  }
+
+  Widget _build(BuildContext context, double width) {
+    final maxTrailing = width / 2;
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     final tap = disabled ? null : onTap;
-    // At large text the value goes under the title, so neither is squeezed
-    // into half a line and a word is never split.
+    final titleStyle = text.bodyLarge?.copyWith(
+      color: scheme.onSurface,
+      fontWeight: current ? FontWeight.w700 : null,
+      fontVariations: current ? const [FontVariation.weight(700)] : null,
+    );
+    final valueStyle = text.bodyLarge?.copyWith(
+      color: scheme.onSurfaceVariant,
+      fontWeight: FontWeight.w400,
+      fontVariations: const [FontVariation.weight(400)],
+    );
+    // At large text, or when the title and the value do not fit on one line
+    // (a narrow iPad sidebar), the value goes under the title, so neither
+    // is squeezed into half a line and a word is never split.
     final stacked =
         value != null &&
         trailing == null &&
         selected == null &&
-        MediaQuery.textScalerOf(context).scale(19) / 19 >= gmMCarerStackedScale;
+        (MediaQuery.textScalerOf(context).scale(19) / 19 >=
+                gmMCarerStackedScale ||
+            !_fitsOnOneLine(
+              context,
+              width,
+              titleStyle,
+              valueStyle,
+              chevron: tap != null,
+            ));
     final Widget? trailingWidget;
     if (trailing != null) {
       trailingWidget = trailing;
@@ -1651,11 +1705,7 @@ class MomentsCarerRow extends StatelessWidget {
               child: MomentsCappedText(
                 value!,
                 carer: true,
-                style: text.bodyLarge?.copyWith(
-                  color: scheme.onSurfaceVariant,
-                  fontWeight: FontWeight.w400,
-                  fontVariations: const [FontVariation.weight(400)],
-                ),
+                style: valueStyle,
                 cap: gmMCapBody,
                 textAlign: TextAlign.end,
               ),
@@ -1672,11 +1722,7 @@ class MomentsCarerRow extends StatelessWidget {
     final titleText = MomentsCappedText(
       title,
       carer: true,
-      style: text.bodyLarge?.copyWith(
-        color: scheme.onSurface,
-        fontWeight: current ? FontWeight.w700 : null,
-        fontVariations: current ? const [FontVariation.weight(700)] : null,
-      ),
+      style: titleStyle,
       cap: gmMCapBody,
     );
     final subtitleText = subtitle == null
@@ -1696,36 +1742,24 @@ class MomentsCarerRow extends StatelessWidget {
         : MomentsCappedText(
             value!,
             carer: true,
-            style: text.bodyLarge?.copyWith(
-              color: scheme.onSurfaceVariant,
-              fontWeight: FontWeight.w400,
-              fontVariations: const [FontVariation.weight(400)],
-            ),
+            style: valueStyle,
             cap: gmMCapBody,
           );
     final Widget content;
     if (stacked) {
+      // The icon is centred against the whole text, as on a one-line row,
+      // not left at the top when the text wraps.
       content = Row(
         children: [
+          if (leadingIcon != null) ...[
+            MomentsIcon(leadingIcon!, color: scheme.primary),
+            const SizedBox(width: gmMStack),
+          ],
           Expanded(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                // The icon and the title share the first line.
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    if (leadingIcon != null) ...[
-                      MomentsIcon(leadingIcon!, color: scheme.primary),
-                      const SizedBox(width: gmMStack),
-                    ],
-                    Expanded(child: titleText),
-                  ],
-                ),
-                ?subtitleText,
-                ?valueText,
-              ],
+              children: [titleText, ?subtitleText, ?valueText],
             ),
           ),
           if (trailingWidget != null) ...[
