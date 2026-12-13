@@ -475,6 +475,26 @@ double _gust(double t, double x, double period) {
       0.25 * math.sin(tau * t / (period * 2.3) + 0.7);
 }
 
+/// Where a neck is in its sway at [t] seconds, from -1 to 1. A looking
+/// neck holds each side and turns between them in about a second.
+@visibleForTesting
+double liveNeckSway(double t, LiveNeck n) {
+  final s = math.sin(math.pi * 2 * (t / n.periodSeconds + n.phase));
+  if (!n.look) return s;
+  const k = 3.0;
+  return _tanh(k * s) / _tanh(k);
+}
+
+double _tanh(double x) {
+  final e = math.exp(2 * x);
+  return (e - 1) / (e + 1);
+}
+
+/// How far ring [k] of [r] has spread at [t] seconds: 0 just born, 1 gone.
+@visibleForTesting
+double liveRingAge(double t, LiveRings r, int k) =>
+    (t / r.periodSeconds + k / r.count) % 1;
+
 /// Where a hovering layer is, in canvas pixels from where it is painted, at
 /// [t] seconds with motion [m] (0 still, 1 full): a slow figure of eight
 /// (12 s, 9 px across, 4 px up and down), level, with a 0.5 px buzz.
@@ -543,6 +563,7 @@ class _ScenePainter extends CustomPainter {
     for (final spec in spec.layers) {
       final l = scene.layers[spec.name]!;
       final v = view(spec.depth);
+      if (spec.rings case final r? when m > 0) _ripples(canvas, r, v, t);
       switch (spec.motion) {
         case LiveMotion.skyDrift:
           _sky(canvas, l, v, t);
@@ -563,6 +584,8 @@ class _ScenePainter extends CustomPainter {
           _plants(canvas, l, v, t, m, spec.bendPx);
         case LiveMotion.sway:
           _branches(canvas, l, spec.pivot, v, t, m);
+        case LiveMotion.neck:
+          _neck(canvas, l, spec.neck!, v, t, m);
       }
     }
     canvas.restore();
@@ -750,6 +773,40 @@ class _ScenePainter extends CustomPainter {
       final dx = reach * _gust(t, x, 4.6) * m * h * h;
       return Offset(dx, dx.abs() * 0.12 * h);
     });
+  }
+
+  /// A neck bends from its base (the bottom of the layer): the head travels
+  /// furthest and dips a little as it goes; it rides the body's bob.
+  void _neck(Canvas canvas, _Layer l, LiveNeck n, _View v, double t, double m) {
+    final sway = liveNeckSway(t, n) * n.px * m;
+    final nod =
+        math.sin(_tau * (t / (n.periodSeconds * 1.7) + n.phase)) *
+        n.px *
+        0.3 *
+        m;
+    final bob = math.sin(_tau * t / n.bobPeriodSeconds) * n.bobPx * m;
+    _mesh(canvas, l, v, (x, y) {
+      final h = ((l.box.bottom - y) / l.box.height).clamp(0.0, 1.0);
+      final k = math.pow(h, 1.5).toDouble();
+      return Offset(sway * k, nod * k + bob);
+    });
+  }
+
+  /// Rings spread out from a point and fade, one after another.
+  void _ripples(Canvas canvas, LiveRings r, _View v, double t) {
+    final centre = v.origin + r.at * v.scale;
+    for (var k = 0; k < r.count; k++) {
+      final u = liveRingAge(t, r, k);
+      final w = r.radius * (0.25 + 0.75 * u) * v.scale;
+      final fade = math.pow(1 - u, 1.6).toDouble();
+      canvas.drawOval(
+        Rect.fromCenter(center: centre, width: w * 2, height: w * 2 * r.squash),
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 2.5 * v.scale
+          ..color = gmSurfRaised.withValues(alpha: 0.45 * fade),
+      );
+    }
   }
 
   /// Branches hang from a trunk off the top-left corner and swing from it.

@@ -267,6 +267,71 @@ void main() {
     });
   });
 
+  group('neck', () {
+    test('reads a neck and refuses a neck layer without one', () {
+      final layer = LiveLayer.fromJson(const {
+        'name': 'heron_neck',
+        'depth': 0.4,
+        'motion': 'neck',
+        'neck': {'px': 8, 'period_s': 11, 'phase': 0.4, 'look': true},
+      });
+      expect(layer.motion, LiveMotion.neck);
+      expect(layer.neck!.px, 8);
+      expect(layer.neck!.look, isTrue);
+      expect(layer.neck!.bobPx, 0);
+      expect(
+        () => LiveLayer.fromJson(const {
+          'name': 'heron_neck',
+          'depth': 0.4,
+          'motion': 'neck',
+        }),
+        throwsFormatException,
+      );
+    });
+
+    test('sways between -1 and 1 and a looking neck holds each side', () {
+      const even = LiveNeck(periodSeconds: 8);
+      const looking = LiveNeck(periodSeconds: 8, look: true);
+      for (var t = 0.0; t < 16; t += 0.1) {
+        expect(liveNeckSway(t, even).abs(), lessThanOrEqualTo(1));
+        expect(liveNeckSway(t, looking).abs(), lessThanOrEqualTo(1.0001));
+      }
+      // A quarter of the way past a side, the looking neck is still nearly
+      // there while the even one has come back noticeably.
+      expect(liveNeckSway(2 + 0.8, looking), greaterThan(0.95));
+      expect(liveNeckSway(2 + 0.8, even), lessThan(0.85));
+    });
+
+    test('Village pond has moving necks for its birds', () {
+      final spec = LiveSceneSpec.fromJson(_bundled('animals-pond'));
+      final necks = spec.layers.where((l) => l.motion == LiveMotion.neck);
+      expect(necks.length, greaterThanOrEqualTo(3));
+      expect(spec.layers.where((l) => l.rings != null), isNotEmpty);
+    });
+  });
+
+  group('rings', () {
+    test('each ring ages from 0 to 1 and they are spread apart', () {
+      const r = LiveRings(at: Offset(10, 10));
+      expect(liveRingAge(0, r, 0), 0);
+      expect(liveRingAge(0, r, 1), 0.5);
+      expect(liveRingAge(3.9, r, 0), closeTo(0.975, 1e-9));
+      expect(liveRingAge(4, r, 0), 0);
+    });
+
+    test('refuses rings without a position', () {
+      expect(
+        () => LiveLayer.fromJson(const {
+          'name': 'diver',
+          'depth': 0.3,
+          'motion': 'rigid',
+          'rings': {'radius': 40},
+        }),
+        throwsFormatException,
+      );
+    });
+  });
+
   group('liveHoverOffset', () {
     test('stays put when motion is off', () {
       for (final t in [0.0, 1.3, 7.9]) {

@@ -26,6 +26,10 @@ enum LiveMotion {
   /// (a dragonfly over the pond).
   hover('hover'),
 
+  /// A neck and head (cut from a body that stays put) that sway from the
+  /// base of the neck, now and then turning to look the other way.
+  neck('neck'),
+
   /// Hidden, then now and then leaps out of the water and dives back.
   leap('leap'),
 
@@ -123,6 +127,95 @@ class LiveLeap {
       Offset(painted.center.dx + entryDx, waterline);
 }
 
+/// How a [LiveMotion.neck] layer moves; distances are canvas pixels.
+@immutable
+class LiveNeck {
+  const new({
+    this.px = 6,
+    this.periodSeconds = 9,
+    this.phase = 0,
+    this.look = false,
+    this.bobPx = 0,
+    this.bobPeriodSeconds = 3,
+  });
+
+  factory fromJson(Map<String, dynamic> j) {
+    final period = j['period_s'] == null
+        ? 9.0
+        : _num(j['period_s'], 'neck.period_s');
+    final bobPeriod = j['bob_period_s'] == null
+        ? 3.0
+        : _num(j['bob_period_s'], 'neck.bob_period_s');
+    if (period <= 0 || bobPeriod <= 0) {
+      throw const FormatException('neck periods must be above 0');
+    }
+    return LiveNeck(
+      px: j['px'] == null ? 6 : _num(j['px'], 'neck.px'),
+      periodSeconds: period,
+      phase: j['phase'] == null ? 0 : _num(j['phase'], 'neck.phase'),
+      look: j['look'] == true,
+      bobPx: j['bob_px'] == null ? 0 : _num(j['bob_px'], 'neck.bob_px'),
+      bobPeriodSeconds: bobPeriod,
+    );
+  }
+
+  /// How far the top of the head travels sideways.
+  final double px;
+  final double periodSeconds;
+
+  /// Where in its cycle the neck starts, 0–1, so animals do not move together.
+  final double phase;
+
+  /// Holds the head to one side, then turns it (a heron looking about),
+  /// instead of an even sway.
+  final bool look;
+
+  /// The body's bob, so the neck rides with a swimming bird; 0 on land.
+  final double bobPx;
+  final double bobPeriodSeconds;
+}
+
+/// Rings that spread out on the water from a point and fade, one after
+/// another (where a bird dived); canvas pixels.
+@immutable
+class LiveRings {
+  const new({
+    required this.at,
+    this.radius = 60,
+    this.squash = 0.28,
+    this.periodSeconds = 4,
+    this.count = 2,
+  });
+
+  factory fromJson(Map<String, dynamic> j) {
+    final at = _pair(j['at'], 'rings.at');
+    final period = j['period_s'] == null
+        ? 4.0
+        : _num(j['period_s'], 'rings.period_s');
+    final count = j['count'] == null
+        ? 2
+        : _num(j['count'], 'rings.count').round();
+    if (period <= 0 || count < 1) {
+      throw const FormatException('rings need a period above 0 and a count');
+    }
+    return LiveRings(
+      at: Offset(at.$1, at.$2),
+      radius: j['radius'] == null ? 60 : _num(j['radius'], 'rings.radius'),
+      squash: j['squash'] == null ? 0.28 : _num(j['squash'], 'rings.squash'),
+      periodSeconds: period,
+      count: count,
+    );
+  }
+
+  final Offset at;
+  final double radius;
+
+  /// Height over width: water seen from the side.
+  final double squash;
+  final double periodSeconds;
+  final int count;
+}
+
 /// One layer of a living picture, back to front.
 @immutable
 class LiveLayer {
@@ -135,6 +228,8 @@ class LiveLayer {
     this.bobPx = 4,
     this.bobLean = 0.04,
     this.bobPeriod = 3,
+    this.neck,
+    this.rings,
     this.water,
     this.leap,
   });
@@ -164,6 +259,14 @@ class LiveLayer {
     if (period <= 0) {
       throw FormatException('Layer "$name": bob.period_s must be above 0');
     }
+    final neck = j['neck'];
+    if (motion == LiveMotion.neck && neck is! Map<String, dynamic>) {
+      throw FormatException('Layer "$name": neck needs "neck"');
+    }
+    final rings = j['rings'];
+    if (rings != null && rings is! Map<String, dynamic>) {
+      throw FormatException('Layer "$name": "rings" must be an object');
+    }
     if (motion == LiveMotion.sway && pivot == null) {
       throw FormatException('Layer "$name": sway needs "pivot"');
     }
@@ -180,6 +283,8 @@ class LiveLayer {
           ? _num(bob['lean'], 'bob.lean')
           : 0.04,
       bobPeriod: period,
+      neck: neck is Map<String, dynamic> ? LiveNeck.fromJson(neck) : null,
+      rings: rings is Map<String, dynamic> ? LiveRings.fromJson(rings) : null,
       water: water,
       leap: leap is Map<String, dynamic> ? LiveLeap.fromJson(leap) : null,
     );
@@ -203,6 +308,12 @@ class LiveLayer {
   final double bobPx;
   final double bobLean;
   final double bobPeriod;
+
+  /// For [LiveMotion.neck].
+  final LiveNeck? neck;
+
+  /// Rings on the water drawn under this layer, whatever its motion.
+  final LiveRings? rings;
 
   /// The water field image for [LiveMotion.shoreShader].
   final String? water;
