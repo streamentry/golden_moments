@@ -48,10 +48,15 @@
    "depth": 0.4,
    "motion": "neck",
    "neck": {
-    "px": 32,
-    "period_s": 10,
-    "phase": 0.15,
-    "look": true
+    "px": 30,
+    "period_s": 12,
+    "phase": 0.7,
+    "shape": "look",
+    "dir": [
+     1,
+     0.1
+    ],
+    "root": 0.4
    }
   },
   {
@@ -59,9 +64,15 @@
    "depth": 0.4,
    "motion": "neck",
    "neck": {
-    "px": 26,
-    "period_s": 10,
-    "phase": 0.6
+    "px": 24,
+    "period_s": 9,
+    "phase": 0.25,
+    "shape": "sway",
+    "dir": [
+     -0.35,
+     -0.95
+    ],
+    "root": 0.4
    }
   },
   {
@@ -79,9 +90,15 @@
    "depth": 0.42,
    "motion": "neck",
    "neck": {
-    "px": 34,
-    "period_s": 9,
-    "phase": 0,
+    "px": 40,
+    "period_s": 11,
+    "phase": 0.0,
+    "shape": "reach",
+    "dir": [
+     0.8,
+     0.6
+    ],
+    "root": 0.45,
     "bob_px": 2,
     "bob_period_s": 6
    }
@@ -101,9 +118,15 @@
    "depth": 0.5,
    "motion": "neck",
    "neck": {
-    "px": 20,
-    "period_s": 6,
-    "phase": 0.35,
+    "px": 24,
+    "period_s": 7,
+    "phase": 0.5,
+    "shape": "reach",
+    "dir": [
+     0.6,
+     0.8
+    ],
+    "root": 0.4,
     "bob_px": 2,
     "bob_period_s": 4
    }
