@@ -1012,7 +1012,12 @@ const double gmMFoilRim = 6; // the foil rim round a scene card
 // then 3.6 s at rest. Stops under Reduce Motion. Tuấn, 2026-12-13.
 const int gmMDurationFoilSweep = 2400;
 const int gmMDurationFoilRest = 3600;
-const double gmMFoilSweepOpacity = 0.75;
+// Strength of the light on the picture's foil print and on the rim, and
+// the width of the band as a share of the card's diagonal (Tuấn,
+// 2026-12-13: two thirds as wide and half as strong as first built).
+const double gmMFoilSweepOpacity = 0.375;
+const double gmMFoilSweepRimOpacity = 0.5;
+const double gmMFoilSweepWidth = 1 / 3;
 // Only the picture's bright parts are "printed in foil" and catch the
 // light: fully from this brightness (0..1) plus the ramp, none below it.
 const double gmMFoilHoloFrom = 0.45;

@@ -1086,8 +1086,9 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   on the picture's bright parts (petals, stones, water, light on leaves:
   brightness from `gmMFoilHoloFrom` 45 % over a `gmMFoilHoloRamp` 20 % soft
   edge); dark grass and shade stay as they are. There it is a rainbow with a
-  thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 75 %, added
-  as light). On the rim it turns the foil
+  thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 37.5 %, added
+  as light). The band is a third of the card's diagonal wide
+  (`gmMFoilSweepWidth`). On the rim (`gmMFoilSweepRimOpacity` 50 %) it turns the foil
   vivid rainbow where it passes, and the rim's colours flow one full turn
   along the card during the pass, so the rim rests as it started. Cards start at different
   points so they never shine together; it is decoration, carries no meaning

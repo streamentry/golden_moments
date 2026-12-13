@@ -58,13 +58,13 @@ class MomentsFoilSweepPainter extends CustomPainter {
     final box = Offset.zero & size;
     final diagonal = Offset(size.width, size.height);
     final unit = diagonal / diagonal.distance;
-    final band = diagonal.distance * 0.5;
+    final band = diagonal.distance * gmMFoilSweepWidth;
     // From fully before the top start corner to fully past the bottom end.
     final centre = Offset.lerp(-unit * band, diagonal + unit * band, at)!;
     // On the picture: a soft white core with rainbow edges, added as light.
     // On the rim: the full rainbow at strength, so the foil visibly turns
     // vivid where the light is.
-    final strength = rim ? 1.0 : gmMFoilSweepOpacity;
+    final strength = rim ? gmMFoilSweepRimOpacity : gmMFoilSweepOpacity;
     Color w(Color c, double a) => c.withValues(alpha: a * strength);
     final shader = ui.Gradient.linear(
       centre - unit * band / 2,
