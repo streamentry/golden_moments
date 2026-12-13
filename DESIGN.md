@@ -1054,7 +1054,7 @@ puts its value on its own line under the title, with the chevron at the end.
 - Feedback: 150 ms, `Cubic(0.2, 0, 0, 1)` (`gmMDurationFeedback`, `gmMCurve`).
 - Transition: 200 ms, same curve (`gmMDurationTransition`).
 - Reduced motion: 0 ms, fades only. No translate/scale/flip/rotate.
-- Nothing animates on a timer or loop, except the three loading dots (below). No confetti, streaks, countdowns, stars.
+- Nothing animates on a timer or loop, except the three loading dots (below) and the light sweep of a foil scene card in the scene list (Pictures with sound and movement). No confetti, streaks, countdowns, stars.
 - Player screens (Home → scene list → play, Today) fade in over 200 ms (`MomentsPlayerRoute`); the page below never moves. The iOS edge swipe still goes back, following the finger. Carer pages keep the standard iOS push.
 - Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
 - A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
@@ -1070,8 +1070,8 @@ A scene that has its own sound and movement is marked in play by one thing
 only: a 3 pt rainbow foil (`moments-foil-*`, the same family as the full set
 cards of board 54), never a word or a badge. Only scenes whose sound or
 movement is really in the app get it (`MomentsScene.soundAndMovement`); a
-picture that is merely in the full set tier does not. The foil never moves,
-keeps clear of the rounded screen corners, the status bar and the home
+picture that is merely in the full set tier does not. In play the foil never
+moves; it keeps clear of the rounded screen corners, the status bar and the home
 indicator, and stays under Reduce Motion (boards 54c, 54d):
 
 - Scene list: in each theme the free scenes, then the ad ones, as usual
@@ -1079,7 +1079,16 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   a row on a phone, two on an iPad: the picture under a 6 pt rainbow rim, one
   soft rainbow band (`moments-foil-wash-*`, 30 %) and three still sparkles,
   with the name (Charis 28) and one line on what moves and sounds at the
-  bottom. No lock, price, "full set" word, Preview or "Ready to play": every
+  bottom. A light passes over each foil card, rim and picture, as on a
+  holographic trading card: a soft white core with rainbow edges crossing
+  from the top start corner to the bottom end one in 2.4 s (ease in-out),
+  then 3.6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`,
+  `gmMFoilSweepOpacity` 45 % on the picture). Cards start at different
+  points so they never shine together; it is decoration, carries no meaning
+  and needs no tap. With Reduce Motion the light never passes. The only
+  looping ornament in the redesign outside loading (product owner Tuấn,
+  2026-12-13); it never runs in play.
+  No lock, price, "full set" word, Preview or "Ready to play": every
   scene is open (Tuấn, 2026-12-13). These cards show by tier, ahead of the
   sound and movement itself, which must land before release.
 - Face-down levels: each card back gets a 3 pt inner foil edge and a soft

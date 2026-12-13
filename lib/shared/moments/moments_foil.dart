@@ -13,6 +13,88 @@ const List<Color> momentsFoilColors = [
   gmMFoilCream,
 ];
 
+/// Whether foil scene cards run their light sweep. Widget tests turn it off
+/// (`flutter_test_config.dart`) so `pumpAndSettle` can settle; the app
+/// leaves it on. Reduce Motion always stops it.
+bool momentsFoilSweepEnabled = true;
+
+/// Where the light sweep of a foil card is, 0..1 across the card, or null
+/// while it rests between passes. One pass takes [gmMDurationFoilSweep],
+/// then the card rests for [gmMDurationFoilRest].
+double? momentsFoilSweepAt(double cycle) {
+  const pass =
+      gmMDurationFoilSweep / (gmMDurationFoilSweep + gmMDurationFoilRest);
+  if (cycle > pass) return null;
+  return Curves.easeInOut.transform(cycle / pass);
+}
+
+/// The light of a holographic card passing across it: a soft white core
+/// with rainbow edges, moving from the top start corner to the bottom end
+/// one. With [rim] it lights only a [rimWidth] edge of a [radius] rounded
+/// box (the card's foil rim); otherwise it washes over the whole box.
+class MomentsFoilSweepPainter extends CustomPainter {
+  new({
+    required this.cycle,
+    this.rim = false,
+    this.radius = 0,
+    this.rimWidth = 0,
+  }) : super(repaint: cycle);
+
+  final Animation<double> cycle;
+  final bool rim;
+  final double radius;
+  final double rimWidth;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final at = momentsFoilSweepAt(cycle.value);
+    if (at == null) return;
+    final box = Offset.zero & size;
+    final diagonal = Offset(size.width, size.height);
+    final unit = diagonal / diagonal.distance;
+    final band = diagonal.distance * 0.5;
+    // From fully before the top start corner to fully past the bottom end.
+    final centre = Offset.lerp(-unit * band, diagonal + unit * band, at)!;
+    final strength = rim ? 0.9 : gmMFoilSweepOpacity;
+    Color w(Color c, double a) => c.withValues(alpha: a * strength);
+    final shader = ui.Gradient.linear(
+      centre - unit * band / 2,
+      centre + unit * band / 2,
+      [
+        w(gmMFoilWashBlue, 0),
+        w(gmMFoilWashGreen, 0.5),
+        w(gmMFoilWashYellow, 0.7),
+        w(gmMFoilRimWhite, 1),
+        w(gmMFoilWashPink, 0.7),
+        w(gmMFoilWashViolet, 0.5),
+        w(gmMFoilWashViolet, 0),
+      ],
+      const [0, 0.2, 0.38, 0.5, 0.62, 0.8, 1],
+      TileMode.decal,
+    );
+    final paint = Paint()
+      ..shader = shader
+      ..blendMode = BlendMode.plus;
+    if (rim) {
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(
+          box.deflate(rimWidth / 2),
+          Radius.circular(radius - rimWidth / 2),
+        ),
+        paint
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = rimWidth,
+      );
+    } else {
+      canvas.drawRect(box, paint);
+    }
+  }
+
+  @override
+  bool shouldRepaint(MomentsFoilSweepPainter old) =>
+      old.cycle != cycle || old.rim != rim;
+}
+
 /// The stronger rainbow washed over a foil scene card's picture.
 const List<Color> momentsFoilWash = [
   gmMFoilWashViolet,

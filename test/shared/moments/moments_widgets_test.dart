@@ -124,6 +124,7 @@ double _height(WidgetTester tester, Finder finder) =>
     tester.getSize(finder).height;
 
 void main() {
+  _foilSweepTests();
   group('minimum sizes', () {
     testWidgets('primary button face is at least 64 plus its ledge', (
       tester,
@@ -624,5 +625,67 @@ void main() {
     await pump(MomentsTileState.idle);
     await tester.pumpAndSettle();
     expect(hasFoil(), isFalse);
+  });
+}
+
+void _foilSweepTests() {
+  group('foil scene card light sweep', () {
+    const card = MomentsFoilSceneCard(
+      label: 'Lawn and pond',
+      line: 'Ripples and a dragonfly',
+      image: AssetImage('assets/images/moments/interest_garden.jpg'),
+      onTap: _noop,
+    );
+
+    setUp(() => momentsFoilSweepEnabled = true);
+    tearDown(() => momentsFoilSweepEnabled = false);
+
+    test('passes in 2.4 s from corner to corner, then rests', () {
+      const pass =
+          gmMDurationFoilSweep / (gmMDurationFoilSweep + gmMDurationFoilRest);
+      expect(momentsFoilSweepAt(0), 0);
+      expect(momentsFoilSweepAt(pass), closeTo(1, 1e-9));
+      expect(momentsFoilSweepAt(pass / 2), closeTo(0.5, 1e-9));
+      expect(momentsFoilSweepAt(pass + 0.01), isNull);
+      expect(momentsFoilSweepAt(1), isNull);
+    });
+
+    testWidgets('the light keeps moving on the rim and the picture', (
+      tester,
+    ) async {
+      // Not `_pump`: the sweep repeats, so the tree never settles.
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: gmBuildMomentsTheme(
+            highContrast: false,
+            area: GmMomentsArea.player,
+          ),
+          home: const Scaffold(body: SingleChildScrollView(child: card)),
+        ),
+      );
+      final controllers = tester
+          .widgetList<CustomPaint>(find.byType(CustomPaint))
+          .map((p) => p.painter ?? p.foregroundPainter)
+          .whereType<MomentsFoilSweepPainter>()
+          .toList();
+      expect(controllers, hasLength(2));
+      expect(controllers.where((p) => p.rim), hasLength(1));
+      final before = controllers.first.cycle.value;
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(controllers.first.cycle.value, isNot(before));
+      expect(tester.binding.hasScheduledFrame, isTrue);
+    });
+
+    testWidgets('with Reduce Motion the light never passes', (tester) async {
+      await _pump(tester, card, disableAnimations: true);
+      final painter = tester
+          .widgetList<CustomPaint>(find.byType(CustomPaint))
+          .map((p) => p.painter ?? p.foregroundPainter)
+          .whereType<MomentsFoilSweepPainter>()
+          .first;
+      expect(painter.cycle.isAnimating, isFalse);
+      expect(momentsFoilSweepAt(painter.cycle.value), isNull);
+      expect(tester.binding.hasScheduledFrame, isFalse);
+    });
   });
 }

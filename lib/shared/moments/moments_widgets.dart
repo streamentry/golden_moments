@@ -1077,7 +1077,7 @@ class MomentsActivityTile extends StatelessWidget {
 /// rainbow wash, a few still sparkles, and at the bottom its name with one
 /// line on what moves and sounds. Never a lock, price or "full set" word:
 /// every scene is open. It keeps the 4 pt ledge and sinks when held.
-class MomentsFoilSceneCard extends StatelessWidget {
+class MomentsFoilSceneCard extends StatefulWidget {
   const new({
     required this.label,
     required this.line,
@@ -1094,7 +1094,49 @@ class MomentsFoilSceneCard extends StatelessWidget {
   final VoidCallback? onTap;
 
   @override
+  State<MomentsFoilSceneCard> createState() => _MomentsFoilSceneCardState();
+}
+
+/// Runs the light sweep: a pass of light over the rim and the picture, as
+/// on a holographic card, then a rest; cards start at different points so
+/// they do not all shine at once. Off under Reduce Motion.
+class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _cycle = AnimationController(
+    vsync: this,
+    duration: const Duration(
+      milliseconds: gmMDurationFoilSweep + gmMDurationFoilRest,
+    ),
+    // A start point of its own, from the name.
+    value: (widget.label.hashCode % 97) / 97,
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final run =
+        momentsFoilSweepEnabled && !MediaQuery.disableAnimationsOf(context);
+    if (run && !_cycle.isAnimating) {
+      _cycle.repeat();
+    } else if (!run) {
+      _cycle
+        ..stop()
+        ..value = 1;
+    }
+  }
+
+  @override
+  void dispose() {
+    _cycle.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final label = widget.label;
+    final line = widget.line;
+    final image = widget.image;
+    final onTap = widget.onTap;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     const inner = gmMRadiusTile - gmMFoilRim;
@@ -1125,6 +1167,7 @@ class MomentsFoilSceneCard extends StatelessWidget {
           ),
         ),
         const CustomPaint(painter: _SparklePainter()),
+        CustomPaint(painter: MomentsFoilSweepPainter(cycle: _cycle)),
         // The bottom fades into the sheet green under the words.
         DecoratedBox(
           decoration: BoxDecoration(
@@ -1177,44 +1220,52 @@ class MomentsFoilSceneCard extends StatelessWidget {
       minWidth: gmMTileMin,
       semanticsLabel: '$label, $line',
       excludeChildSemantics: true,
-      child: DecoratedBox(
-        // The foil rim: the rainbow runs diagonally round the card.
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(gmMRadiusTile),
-          gradient: const LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment(-0.2, -0.4),
-            colors: [...momentsFoilColors, gmMFoilRimWhite],
-            tileMode: TileMode.mirror,
-          ),
+      child: CustomPaint(
+        foregroundPainter: MomentsFoilSweepPainter(
+          cycle: _cycle,
+          rim: true,
+          radius: gmMRadiusTile,
+          rimWidth: gmMFoilRim,
         ),
-        child: Padding(
-          padding: const EdgeInsets.all(gmMFoilRim),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(inner),
-            // The picture sets the height (width / 1.1); at large text the
-            // words may need more, and the card grows instead of clipping.
-            child: Stack(
-              children: [
-                const AspectRatio(aspectRatio: gmMFoilCardAspect),
-                Visibility(
-                  visible: false,
-                  maintainSize: true,
-                  maintainAnimation: true,
-                  maintainState: true,
-                  child: Padding(
-                    padding: const EdgeInsets.only(top: gmMTileMin),
-                    child: words,
+        child: DecoratedBox(
+          // The foil rim: the rainbow runs diagonally round the card.
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(gmMRadiusTile),
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment(-0.2, -0.4),
+              colors: [...momentsFoilColors, gmMFoilRimWhite],
+              tileMode: TileMode.mirror,
+            ),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.all(gmMFoilRim),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(inner),
+              // The picture sets the height (width / 1.1); at large text the
+              // words may need more, and the card grows instead of clipping.
+              child: Stack(
+                children: [
+                  const AspectRatio(aspectRatio: gmMFoilCardAspect),
+                  Visibility(
+                    visible: false,
+                    maintainSize: true,
+                    maintainAnimation: true,
+                    maintainState: true,
+                    child: Padding(
+                      padding: const EdgeInsets.only(top: gmMTileMin),
+                      child: words,
+                    ),
                   ),
-                ),
-                Positioned.fill(child: picture),
-                Positioned.fill(
-                  child: Align(
-                    alignment: AlignmentDirectional.bottomStart,
-                    child: words,
+                  Positioned.fill(child: picture),
+                  Positioned.fill(
+                    child: Align(
+                      alignment: AlignmentDirectional.bottomStart,
+                      child: words,
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),
