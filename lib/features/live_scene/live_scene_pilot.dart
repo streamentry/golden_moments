@@ -553,7 +553,7 @@ class _ScenePainter extends CustomPainter {
         case LiveMotion.shoreShader:
           _beach(canvas, l, scene.water[spec.name]!, v, t, m);
         case LiveMotion.bob:
-          _buoy(canvas, l, v, t, m);
+          _buoy(canvas, l, spec, v, t, m);
         case LiveMotion.hover:
           final dst = _dst(l, v).shift(liveHoverOffset(t, m) * v.scale);
           canvas.drawImageRect(l.image, _src(l.image), dst, _paint);
@@ -639,10 +639,18 @@ class _ScenePainter extends CustomPainter {
     canvas.drawRect(dst, Paint()..shader = shore);
   }
 
-  /// The buoy bobs every 3 s and leans a little with the swell.
-  void _buoy(Canvas canvas, _Layer l, _View v, double t, double m) {
-    final bob = math.sin(_tau * t / 3) * 4 * m;
-    final lean = math.sin(_tau * t / 3 - 0.8) * 0.04 * m;
+  /// A floating thing rises and falls with the swell and leans a little
+  /// (Rocky bay's buoy by default; see [LiveLayer.bobPx]).
+  void _buoy(
+    Canvas canvas,
+    _Layer l,
+    LiveLayer spec,
+    _View v,
+    double t,
+    double m,
+  ) {
+    final bob = math.sin(_tau * t / spec.bobPeriod) * spec.bobPx * m;
+    final lean = math.sin(_tau * t / spec.bobPeriod - 0.8) * spec.bobLean * m;
     final dst = _dst(l, v).shift(Offset(0, bob * v.scale));
     final pivot = dst.bottomCenter - Offset(0, dst.height * 0.25);
     canvas

@@ -223,6 +223,41 @@ void main() {
     });
   });
 
+  group('LiveLayer bob', () {
+    test("keeps Rocky bay's buoy when a layer gives no bob", () {
+      final buoy = LiveSceneSpec.fromJson(_bundled('seaside-bay')).layers
+          .firstWhere((l) => l.motion == LiveMotion.bob);
+      expect((buoy.bobPx, buoy.bobLean, buoy.bobPeriod), (4, 0.04, 3));
+    });
+
+    test('reads a gentler bob for a moored boat', () {
+      final layer = LiveLayer.fromJson(const {
+        'name': 'boat',
+        'depth': 0.3,
+        'motion': 'bob',
+        'bob': {'px': 3, 'lean': 0.01, 'period_s': 5},
+      });
+      expect((layer.bobPx, layer.bobLean, layer.bobPeriod), (3, 0.01, 5));
+    });
+
+    test('rejects a bob that is not an object or has no period', () {
+      for (final bob in [
+        5,
+        {'period_s': 0},
+      ]) {
+        expect(
+          () => LiveLayer.fromJson({
+            'name': 'boat',
+            'depth': 0.3,
+            'motion': 'bob',
+            'bob': bob,
+          }),
+          throwsFormatException,
+        );
+      }
+    });
+  });
+
   group('liveHoverOffset', () {
     test('stays put when motion is off', () {
       for (final t in [0.0, 1.3, 7.9]) {

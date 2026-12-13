@@ -132,6 +132,9 @@ class LiveLayer {
     required this.motion,
     this.bendPx = 22,
     this.pivot = Offset.zero,
+    this.bobPx = 4,
+    this.bobLean = 0.04,
+    this.bobPeriod = 3,
     this.water,
     this.leap,
   });
@@ -151,6 +154,16 @@ class LiveLayer {
     if (motion == LiveMotion.leap && leap is! Map<String, dynamic>) {
       throw FormatException('Layer "$name": leap needs "leap"');
     }
+    final bob = j['bob'];
+    if (bob != null && bob is! Map<String, dynamic>) {
+      throw FormatException('Layer "$name": "bob" must be an object');
+    }
+    final period = bob is Map<String, dynamic> && bob['period_s'] != null
+        ? _num(bob['period_s'], 'bob.period_s')
+        : 3.0;
+    if (period <= 0) {
+      throw FormatException('Layer "$name": bob.period_s must be above 0');
+    }
     if (motion == LiveMotion.sway && pivot == null) {
       throw FormatException('Layer "$name": sway needs "pivot"');
     }
@@ -160,6 +173,13 @@ class LiveLayer {
       motion: motion,
       bendPx: j['bend_px'] == null ? 22 : _num(j['bend_px'], 'bend_px'),
       pivot: pivot == null ? Offset.zero : Offset(pivot.$1, pivot.$2),
+      bobPx: bob is Map<String, dynamic> && bob['px'] != null
+          ? _num(bob['px'], 'bob.px')
+          : 4,
+      bobLean: bob is Map<String, dynamic> && bob['lean'] != null
+          ? _num(bob['lean'], 'bob.lean')
+          : 0.04,
+      bobPeriod: period,
       water: water,
       leap: leap is Map<String, dynamic> ? LiveLeap.fromJson(leap) : null,
     );
@@ -176,6 +196,13 @@ class LiveLayer {
 
   /// Where swaying branches hang from, in canvas pixels.
   final Offset pivot;
+
+  /// For [LiveMotion.bob]: how far it rises and falls (canvas pixels), how
+  /// far it leans (radians) and how long one swell takes (seconds). The
+  /// defaults are Rocky bay's buoy; a moored boat moves less and slower.
+  final double bobPx;
+  final double bobLean;
+  final double bobPeriod;
 
   /// The water field image for [LiveMotion.shoreShader].
   final String? water;
