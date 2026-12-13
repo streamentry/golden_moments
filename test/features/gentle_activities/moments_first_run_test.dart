@@ -611,6 +611,29 @@ void main() {
     expect(find.text('For carers'), findsOneWidget);
   }, skip: !gmRedesign);
 
+  testWidgets('the first session plays a scene from the interests chosen', (
+    tester,
+  ) async {
+    // Home picks its next scene before the first run saves interests; the
+    // hand-over must pick again for them (QA 2026-12-14).
+    for (var run = 0; run < 3; run++) {
+      SharedPreferences.setMockInitialValues({});
+      await pumpCarer(tester, const GentleHomePage());
+      await _tap(tester, 'Skip');
+      await _tap(tester, 'Music');
+      await _tap(tester, 'Continue · 1 chosen');
+      await tester.tap(find.text('Start playing'));
+      for (var i = 0; i < 20; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      final page = tester.widget<TodaySessionPage>(
+        find.byType(TodaySessionPage),
+      );
+      expect(page.scene?.themeId, 'music');
+      await tester.pumpWidget(const SizedBox());
+    }
+  }, skip: !gmRedesign);
+
   testWidgets('after the hand-over, a break and Go to home show Continue', (
     tester,
   ) async {
