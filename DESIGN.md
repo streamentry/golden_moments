@@ -1081,14 +1081,14 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   (Charis 28) and one line on what moves and sounds at the bottom. A light
   passes over each foil card as on a holographic trading card, crossing from
   the top start corner to the bottom end one in 2.4 s (ease in-out), then
-  3.6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`). As on a
+  6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`). As on a
   card where only parts of the art are printed in foil, the light shows only
   on the picture's bright parts (petals, stones, water, light on leaves:
   brightness from `gmMFoilHoloFrom` 45 % over a `gmMFoilHoloRamp` 20 % soft
   edge); dark grass and shade stay as they are. There it is a rainbow with a
-  thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 37.5 %, added
+  thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 25 %, added
   as light). The band is a third of the card's diagonal wide
-  (`gmMFoilSweepWidth`). On the rim (`gmMFoilSweepRimOpacity` 50 %) it turns the foil
+  (`gmMFoilSweepWidth`). On the rim (`gmMFoilSweepRimOpacity` 80 %) it turns the foil
   vivid rainbow where it passes, and the rim's colours flow one full turn
   along the card during the pass, so the rim rests as it started. Cards start at different
   points so they never shine together; it is decoration, carries no meaning

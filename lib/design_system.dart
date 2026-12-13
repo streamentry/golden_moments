@@ -1009,14 +1009,15 @@ const double gmMRadiusFoilFrame = 40;
 const gmMFoilRimWhite = Color(0xFFF7FBFF); // the chrome highlight in the rim
 const double gmMFoilRim = 6; // the foil rim round a scene card
 // The light sweep of a foil scene card (holographic card): one 2.4 s pass,
-// then 3.6 s at rest. Stops under Reduce Motion. Tuấn, 2026-12-13.
+// then 6 s at rest. Stops under Reduce Motion. Tuấn, 2026-12-13.
 const int gmMDurationFoilSweep = 2400;
-const int gmMDurationFoilRest = 3600;
+const int gmMDurationFoilRest = 6000;
 // Strength of the light on the picture's foil print and on the rim, and
 // the width of the band as a share of the card's diagonal (Tuấn,
-// 2026-12-13: two thirds as wide and half as strong as first built).
-const double gmMFoilSweepOpacity = 0.375;
-const double gmMFoilSweepRimOpacity = 0.5;
+// 2026-12-13: two thirds as wide as first built, light on the picture,
+// strong on the rim).
+const double gmMFoilSweepOpacity = 0.25;
+const double gmMFoilSweepRimOpacity = 0.8;
 const double gmMFoilSweepWidth = 1 / 3;
 // Only the picture's bright parts are "printed in foil" and catch the
 // light: fully from this brightness (0..1) plus the ramp, none below it.
