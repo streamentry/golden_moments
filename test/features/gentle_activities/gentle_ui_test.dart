@@ -243,9 +243,21 @@ void main() {
   });
 
   group('a mismatched pair', () {
-    // Two pairs sit on the diagonals, so the first two tiles never match.
     String? value(WidgetTester tester, int i) =>
         tester.getSemantics(_tiles.at(i)).value;
+
+    // The board is shuffled, so find a tile that does not match the first
+    // ("Rose, tile 1" and "Tea, tile 2" differ) and one that is neither.
+    String name(WidgetTester tester, int i) =>
+        tester.getSemantics(_tiles.at(i)).label.split(',').first;
+    int other(WidgetTester tester) => List.generate(
+      4,
+      (i) => i,
+    ).firstWhere((i) => i > 0 && name(tester, i) != name(tester, 0));
+    int third(WidgetTester tester) {
+      final j = other(tester);
+      return List.generate(4, (i) => i).firstWhere((i) => i != 0 && i != j);
+    }
 
     testWidgets('turns back on its own after the pause (Moments)', (
       tester,
@@ -259,18 +271,19 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      final j = other(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump();
       expect(value(tester, 0), 'Selected');
-      expect(value(tester, 1), 'Selected');
+      expect(value(tester, j), 'Selected');
       await tester.pump(const Duration(milliseconds: 900));
-      expect(value(tester, 1), 'Selected');
+      expect(value(tester, j), 'Selected');
       await tester.pump(const Duration(milliseconds: 150));
       await tester.pumpAndSettle();
       expect(value(tester, 0), isNot('Selected'));
-      expect(value(tester, 1), isNot('Selected'));
+      expect(value(tester, j), isNot('Selected'));
       expect(tester.takeException(), isNull);
     });
 
@@ -285,17 +298,19 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      final j = other(tester);
+      final k = third(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump(const Duration(milliseconds: 500));
-      await tester.tap(_tiles.at(2));
+      await tester.tap(_tiles.at(k));
       await tester.pump();
-      expect(value(tester, 2), 'Selected');
+      expect(value(tester, k), 'Selected');
       expect(value(tester, 0), isNot('Selected'));
       await tester.pump(const Duration(seconds: 2));
       // The one picked tile is not a mismatch, so it stays chosen.
-      expect(value(tester, 2), 'Selected');
+      expect(value(tester, k), 'Selected');
     });
 
     testWidgets('leaving during the pause is safe', (tester) async {
@@ -308,9 +323,10 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      final j = other(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump();
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pump(const Duration(seconds: 2));
@@ -320,12 +336,13 @@ void main() {
     testWidgets('the classic board waits for the next tap', (tester) async {
       await tester.pumpWidget(_app());
       await tester.pumpAndSettle();
+      final j = other(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump(const Duration(seconds: 5));
       expect(value(tester, 0), 'Selected');
-      expect(value(tester, 1), 'Selected');
+      expect(value(tester, j), 'Selected');
     });
   });
 
