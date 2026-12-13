@@ -165,10 +165,99 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  group('a face-down board first shows its pictures (Moments)', () {
+    Future<void> faceDown(WidgetTester tester, {int pairs = 2}) async {
+      SharedPreferences.setMockInitialValues({
+        GentlePreferences.storageKey: jsonEncode(
+          GentlePreferences(pairs: pairs, keepVisible: false).toJson(),
+        ),
+      });
+      await _size(tester, const Size(480, 1400));
+      await tester.pumpWidget(
+        _app(
+          home: const GentleGamePage(
+            pictures: ActivityPicture.samples,
+            preview: Duration(milliseconds: 2000),
+          ),
+        ),
+      );
+      // Saved preferences load, then the board opens face up.
+      await tester.pump();
+      await tester.pump();
+    }
+
+    Finder hidden() => find.bySemanticsLabel(RegExp('Hidden picture'));
+
+    testWidgets('face up for 2 s, then face down on its own', (tester) async {
+      await faceDown(tester);
+      expect(hidden(), findsNothing);
+      final before = tester.getRect(_tiles.first);
+      await tester.pump(const Duration(milliseconds: 1900));
+      expect(hidden(), findsNothing);
+      await tester.pump(const Duration(milliseconds: 200));
+      await tester.pumpAndSettle();
+      expect(hidden(), findsNWidgets(4));
+      // The title changes; the board does not move.
+      expect(tester.getRect(_tiles.first), before);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('six tiles look for the same 2 s', (tester) async {
+      await faceDown(tester, pairs: 3);
+      await tester.pump(const Duration(milliseconds: 1900));
+      expect(hidden(), findsNothing);
+      await tester.pump(const Duration(milliseconds: 200));
+      await tester.pumpAndSettle();
+      expect(hidden(), findsNWidgets(6));
+    });
+
+    testWidgets('a tap during the look picks nothing', (tester) async {
+      await faceDown(tester);
+      await tester.tap(_tiles.first, warnIfMissed: false);
+      await tester.pump();
+      expect(tester.getSemantics(_tiles.first).value, isNot('Selected'));
+      await tester.pump(const Duration(seconds: 6));
+      await tester.pumpAndSettle();
+      await tester.tap(_tiles.first);
+      await tester.pumpAndSettle();
+      expect(tester.getSemantics(_tiles.first).value, 'Selected');
+    });
+
+    testWidgets('leaving during the look is safe', (tester) async {
+      await faceDown(tester);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump(const Duration(seconds: 10));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the classic board starts face down', (tester) async {
+      SharedPreferences.setMockInitialValues({
+        GentlePreferences.storageKey: jsonEncode(
+          const GentlePreferences(keepVisible: false).toJson(),
+        ),
+      });
+      await tester.pumpWidget(_app());
+      await tester.pumpAndSettle();
+      expect(hidden(), findsNWidgets(4));
+    });
+  });
+
   group('a mismatched pair', () {
-    // Two pairs sit on the diagonals, so the first two tiles never match.
     String? value(WidgetTester tester, int i) =>
         tester.getSemantics(_tiles.at(i)).value;
+
+    // The board is shuffled, so find a tile that does not match the first
+    // ("Rose, tile 1" and "Tea, tile 2" differ) and one that is neither.
+    String name(WidgetTester tester, int i) =>
+        tester.getSemantics(_tiles.at(i)).label.split(',').first;
+    int other(WidgetTester tester) => List.generate(
+      4,
+      (i) => i,
+    ).firstWhere((i) => i > 0 && name(tester, i) != name(tester, 0));
+    int third(WidgetTester tester) {
+      final j = other(tester);
+      return List.generate(4, (i) => i).firstWhere((i) => i != 0 && i != j);
+    }
 
     testWidgets('turns back on its own after the pause (Moments)', (
       tester,
@@ -182,18 +271,19 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      final j = other(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump();
       expect(value(tester, 0), 'Selected');
-      expect(value(tester, 1), 'Selected');
+      expect(value(tester, j), 'Selected');
       await tester.pump(const Duration(milliseconds: 900));
-      expect(value(tester, 1), 'Selected');
+      expect(value(tester, j), 'Selected');
       await tester.pump(const Duration(milliseconds: 150));
       await tester.pumpAndSettle();
       expect(value(tester, 0), isNot('Selected'));
-      expect(value(tester, 1), isNot('Selected'));
+      expect(value(tester, j), isNot('Selected'));
       expect(tester.takeException(), isNull);
     });
 
@@ -208,17 +298,19 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      final j = other(tester);
+      final k = third(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump(const Duration(milliseconds: 500));
-      await tester.tap(_tiles.at(2));
+      await tester.tap(_tiles.at(k));
       await tester.pump();
-      expect(value(tester, 2), 'Selected');
+      expect(value(tester, k), 'Selected');
       expect(value(tester, 0), isNot('Selected'));
       await tester.pump(const Duration(seconds: 2));
       // The one picked tile is not a mismatch, so it stays chosen.
-      expect(value(tester, 2), 'Selected');
+      expect(value(tester, k), 'Selected');
     });
 
     testWidgets('leaving during the pause is safe', (tester) async {
@@ -231,9 +323,10 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      final j = other(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump();
       await tester.pumpWidget(const SizedBox.shrink());
       await tester.pump(const Duration(seconds: 2));
@@ -243,12 +336,13 @@ void main() {
     testWidgets('the classic board waits for the next tap', (tester) async {
       await tester.pumpWidget(_app());
       await tester.pumpAndSettle();
+      final j = other(tester);
       await tester.tap(_tiles.at(0));
       await tester.pump();
-      await tester.tap(_tiles.at(1));
+      await tester.tap(_tiles.at(j));
       await tester.pump(const Duration(seconds: 5));
       expect(value(tester, 0), 'Selected');
-      expect(value(tester, 1), 'Selected');
+      expect(value(tester, j), 'Selected');
     });
   });
 

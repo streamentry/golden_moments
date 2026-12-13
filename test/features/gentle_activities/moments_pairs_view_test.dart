@@ -59,6 +59,7 @@ Future<void> _pump(
   bool carryOn = false,
   String idea = _idea,
   EdgeInsets padding = EdgeInsets.zero,
+  bool previewing = false,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -93,6 +94,7 @@ Future<void> _pump(
           onDone: () => _calls.add('done'),
           roundLabel: roundLabel,
           onCarryOn: carryOn ? () => _calls.add('carry') : null,
+          previewing: previewing,
         ),
       ),
     ),
@@ -253,6 +255,16 @@ void main() {
     final scroll = tester.state<ScrollableState>(find.byType(Scrollable).first);
     expect(scroll.position.maxScrollExtent, 0);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('while a face-down board shows its pictures, the title '
+      'invites a look and no tile can be picked', (tester) async {
+    // The page shows the pictures while it previews.
+    await _pump(tester, _board(), previewing: true);
+    expect(find.text('Have a look first.'), findsOneWidget);
+    expect(find.text('Rose'), findsWidgets);
+    await tester.tap(find.byType(MomentsPictureTile).first);
+    expect(_calls, isEmpty);
   });
 
   testWidgets('a visible tile is named with its position', (tester) async {
