@@ -7,6 +7,8 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
@@ -160,6 +162,15 @@ class _GentleHomePageState extends State<GentleHomePage>
             return askForReviewOnReturnHome();
           }),
     );
+  }
+
+  /// The theme of the unfinished session's scene, for the Home card title.
+  MomentsTheme? get _todayTheme {
+    final id = _today?.sceneId;
+    for (final scene in momentsScenes) {
+      if (scene.id == id) return scene.theme;
+    }
+    return null;
   }
 
   Future<void> _loadToday() async {
@@ -348,6 +359,7 @@ class _GentleHomePageState extends State<GentleHomePage>
           riseIn: true,
           onStart: _openToday,
           todayRound: _today?.step.round,
+          todayTitle: _todayTheme?.name,
           onContinue: () => _openToday(_today),
           onStartAgain: () => unawaited(_startTodayAgain()),
           onPicturePairs: () => _open(
