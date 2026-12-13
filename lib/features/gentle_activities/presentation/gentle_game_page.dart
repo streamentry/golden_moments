@@ -44,6 +44,9 @@ class GentleGamePage extends StatefulWidget {
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
         : null,
+    this.previewPerPair = gmRedesign
+        ? const Duration(milliseconds: gmMDurationPreviewPerPair)
+        : null,
     super.key,
   });
   final List<ActivityPicture> pictures;
@@ -95,6 +98,12 @@ class GentleGamePage extends StatefulWidget {
   /// classic board (null) waits for the next tap.
   final Duration? mismatchPause;
 
+  /// Face-down levels: a new board first shows every picture for this long
+  /// per pair, then turns over on its own, so the player sees what there is
+  /// to find without having to do anything. Null (classic): the board
+  /// starts face down.
+  final Duration? previewPerPair;
+
   @override
   State<GentleGamePage> createState() => _GentleGamePageState();
 }
@@ -102,6 +111,10 @@ class GentleGamePage extends StatefulWidget {
 class _GentleGamePageState extends State<GentleGamePage> {
   GentleBoard? _board;
   Timer? _turnBack;
+
+  /// A new face-down board is showing its pictures before it turns over.
+  bool _previewing = false;
+  Timer? _preview;
   GentlePreferences _prefs = const GentlePreferences();
   bool _invite = false;
   bool _shared = false;
@@ -159,6 +172,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
   @override
   void dispose() {
     _turnBack?.cancel();
+    _preview?.cancel();
     _settleInvitation();
     _moreBelow.dispose();
     super.dispose();
@@ -243,7 +257,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
     if (resume ?? false) {
       if (_untouched) {
         _settleInvitation();
-        setState(() => _board = restored);
+        setState(() {
+          _board = restored;
+          // A board taken up again goes straight on, face down.
+          _endPreview();
+        });
         _scheduleTurnBack();
       }
     } else if (resume == false) {
@@ -281,7 +299,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
 
   void _tap(int index) {
     final board = _board;
-    if (board == null) return;
+    if (board == null || _previewing) return;
     final wasComplete = board.complete;
     final matchedBefore = board.matchedIndices.length;
     var changed = false;
@@ -412,6 +430,29 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final choices = List<ActivityPicture>.of(widget.pictures);
     if (!widget.keepPictureOrder) choices.shuffle(random);
     _board = GentleBoard(choices.take(pairs).map((p) => p.id).toList());
+    _beginPreview();
+  }
+
+  /// Shows a new face-down board face up for a while, then turns it over.
+  /// Called from inside setState or initState. No countdown is shown and
+  /// nothing can be missed: the pictures are simply there to look at.
+  void _beginPreview() {
+    _preview?.cancel();
+    _previewing = false;
+    final perPair = widget.previewPerPair;
+    final board = _board;
+    if (perPair == null || _prefs.keepVisible || board == null) return;
+    _previewing = true;
+    _preview = Timer(perPair * (board.cards.length ~/ 2), () {
+      if (mounted && identical(_board, board)) {
+        setState(() => _previewing = false);
+      }
+    });
+  }
+
+  void _endPreview() {
+    _preview?.cancel();
+    _previewing = false;
   }
 
   /// Discarding meaningful progress needs a yes; "Keep this board" leaves the
@@ -589,7 +630,8 @@ class _GentleGamePageState extends State<GentleGamePage> {
       screen = MomentsPairsView(
         board: board,
         pictures: {for (final p in widget.pictures) p.id: p},
-        keepVisible: _prefs.keepVisible,
+        keepVisible: _prefs.keepVisible || _previewing,
+        previewing: _previewing,
         idea: idea,
         ideaOpen: ideaOpen,
         finishKey: _playAgainKey,
@@ -985,7 +1027,10 @@ class _GentleGamePageState extends State<GentleGamePage> {
     ActivityPicture picture,
     ColorScheme scheme,
   ) {
-    final visible = board.isVisible(index, keepVisible: _prefs.keepVisible);
+    final visible = board.isVisible(
+      index,
+      keepVisible: _prefs.keepVisible || _previewing,
+    );
     final matched = board.isMatched(index);
     final emphasized = matched || board.isSelected(index);
     final l10n = context.l10n;

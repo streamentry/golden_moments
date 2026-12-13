@@ -1115,6 +1115,9 @@ const int gmMDurationTransition = 200;
 // Moments: how long a mismatched pair stays in view before it turns back on
 // its own, so the rule of the game shows itself (Tuấn, 2026-12-13).
 const int gmMDurationMismatchPause = 1000;
+// Moments, face-down levels: how long a new board shows its pictures, per
+// pair, before it turns over on its own (product owner Tuấn, 2026-12-13).
+const int gmMDurationPreviewPerPair = 2500;
 const Curve gmMCurve = Cubic(0.2, 0, 0, 1);
 // reduced-motion: 0ms, fades only (never translate/scale).
 

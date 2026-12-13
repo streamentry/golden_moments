@@ -944,7 +944,7 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - **Don't** use bright gold (`accent`, `accent-pale`, `accent-deep`) for text or as the only outline, or color difficulty as green, orange or red.
 - **Don't** set text below 16px, Fraunces below 24px, ALL CAPS, tightened tracking in body text, or a text scale clamped anywhere but the app-wide 100–200% range.
 - **Don't** add a third typeface, a grey shadow, a second glow, a gradient behind body text or a dark mode.
-- **Don't** auto-advance turns, auto-hide mismatches (except the Moments one-second turn back), or raise difficulty automatically.
+- **Don't** auto-advance turns, auto-hide mismatches (except the Moments one-second turn back and face-down preview), or raise difficulty automatically.
 - **Don't** use translucent backgrounds behind text, or pure white pages.
 - **Don't** imply diagnosis, treatment, cognitive measurement or clinical validation in UI, copy or store art.
 
@@ -1019,7 +1019,8 @@ puts its value on its own line under the title, with the chevron at the end.
 - Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
 - A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
 - A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. Its back fills the whole tile, as in hi-fi 49: a `moments-player-card-back` panel on the raised green with a hairline diamond lattice, and the Golden Moments mark in gold inside a gold ring (at most 76 pt). A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
-- A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting colour over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. Nothing else changes on a timer; no sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
+- A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting colour over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. No sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
+- Face-down levels (3 and 4): a new board first shows every picture face up under "Have a look first." for 2.5 s per pair (`gmMDurationPreviewPerPair`; 5 s for four tiles, 7.5 s for six), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
 

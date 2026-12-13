@@ -165,6 +165,85 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  group('a face-down board first shows its pictures (Moments)', () {
+    Future<void> faceDown(WidgetTester tester, {int pairs = 2}) async {
+      SharedPreferences.setMockInitialValues({
+        GentlePreferences.storageKey: jsonEncode(
+          GentlePreferences(pairs: pairs, keepVisible: false).toJson(),
+        ),
+      });
+      await _size(tester, const Size(480, 1400));
+      await tester.pumpWidget(
+        _app(
+          home: const GentleGamePage(
+            pictures: ActivityPicture.samples,
+            previewPerPair: Duration(milliseconds: 2500),
+          ),
+        ),
+      );
+      // Saved preferences load, then the board opens face up.
+      await tester.pump();
+      await tester.pump();
+    }
+
+    Finder hidden() => find.bySemanticsLabel(RegExp('Hidden picture'));
+
+    testWidgets('face up for 2.5 s a pair, then face down on its own', (
+      tester,
+    ) async {
+      await faceDown(tester);
+      expect(hidden(), findsNothing);
+      final before = tester.getRect(_tiles.first);
+      await tester.pump(const Duration(milliseconds: 4900));
+      expect(hidden(), findsNothing);
+      await tester.pump(const Duration(milliseconds: 200));
+      await tester.pumpAndSettle();
+      expect(hidden(), findsNWidgets(4));
+      // The title changes; the board does not move.
+      expect(tester.getRect(_tiles.first), before);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('six tiles look for longer', (tester) async {
+      await faceDown(tester, pairs: 3);
+      await tester.pump(const Duration(milliseconds: 7000));
+      expect(hidden(), findsNothing);
+      await tester.pump(const Duration(milliseconds: 600));
+      await tester.pumpAndSettle();
+      expect(hidden(), findsNWidgets(6));
+    });
+
+    testWidgets('a tap during the look picks nothing', (tester) async {
+      await faceDown(tester);
+      await tester.tap(_tiles.first, warnIfMissed: false);
+      await tester.pump();
+      expect(tester.getSemantics(_tiles.first).value, isNot('Selected'));
+      await tester.pump(const Duration(seconds: 6));
+      await tester.pumpAndSettle();
+      await tester.tap(_tiles.first);
+      await tester.pumpAndSettle();
+      expect(tester.getSemantics(_tiles.first).value, 'Selected');
+    });
+
+    testWidgets('leaving during the look is safe', (tester) async {
+      await faceDown(tester);
+      await tester.pumpWidget(const SizedBox.shrink());
+      await tester.pump(const Duration(seconds: 10));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the classic board starts face down', (tester) async {
+      SharedPreferences.setMockInitialValues({
+        GentlePreferences.storageKey: jsonEncode(
+          const GentlePreferences(keepVisible: false).toJson(),
+        ),
+      });
+      await tester.pumpWidget(_app());
+      await tester.pumpAndSettle();
+      expect(hidden(), findsNWidgets(4));
+    });
+  });
+
   group('a mismatched pair', () {
     // Two pairs sit on the diagonals, so the first two tiles never match.
     String? value(WidgetTester tester, int i) =>

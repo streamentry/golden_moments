@@ -18,7 +18,7 @@ Keep these stable story IDs for compatibility with earlier specifications:
 | --- | --- | --- |
 | G1 | Start without setup or internet | Four tiles/two pairs using included content; no account/download gate; GM-001 and GM-023 |
 | G2 | Change challenge without judgment | Visible pictures by default; 4/6/8/12 tiles when available; GM-006 and GM-007. Exception (maintainer decision, 2026-11-11): picture packs in the library keep their hidden-tile game, reached only from the menu |
-| G3 | Avoid pressure | No clock, score, penalty or automatic mismatch dismissal; easy exit; GM-002. Exception (product owner Tuấn, 2026-12-13): the Moments redesign turns a mismatched pair back after one second |
+| G3 | Avoid pressure | No clock, score, penalty or automatic mismatch dismissal; easy exit; GM-002. Exception (product owner Tuấn, 2026-12-13): the Moments redesign turns a mismatched pair back after one second, and on face-down levels shows a new board face up for 2.5 s per pair before it turns over |
 | P1 | Use selected pictures | System picker only; current collection bounded to 24 copies; GM-018 |
 | P2 | Reuse pictures offline | Normalized independent copies survive restart; GM-027 |
 | P3 | Control copies | Confirm removal; original library files untouched; GM-020 and GM-027 |
