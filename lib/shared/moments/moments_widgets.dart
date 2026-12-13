@@ -693,13 +693,13 @@ class MomentsPictureTile extends StatelessWidget {
     Widget picture = ClipRRect(
       borderRadius: BorderRadius.circular(gmMRadiusTileImage),
       child: ColoredBox(
-        color: faceDown ? scheme.surfaceContainerHigh : gmMPlayerTextSecondary,
+        color: faceDown ? gmMPlayerCardBack : gmMPlayerTextSecondary,
         child: faceDown
             ? CustomPaint(
                 painter: _TileBackPainter(
-                  base: scheme.surfaceContainerHigh,
-                  lattice: scheme.outlineVariant,
-                  ring: scheme.primary,
+                  panel: gmMPlayerCardBack,
+                  line: scheme.surface,
+                  gold: scheme.primary,
                 ),
                 child: const SizedBox.expand(),
               )
@@ -723,7 +723,12 @@ class MomentsPictureTile extends StatelessWidget {
     );
 
     Widget tile = _Pressable(
-      fill: selected ? scheme.inverseSurface : scheme.surfaceContainerHighest,
+      // As the hi-fi card back: a face-down card sits on the raised green.
+      fill: selected
+          ? scheme.inverseSurface
+          : faceDown
+          ? scheme.surfaceContainerHigh
+          : scheme.surfaceContainerHighest,
       pressedFill: selected
           ? scheme.inverseSurface
           : scheme.surfaceContainerHigh,
@@ -739,7 +744,10 @@ class MomentsPictureTile extends StatelessWidget {
       child: Column(
         children: [
           Expanded(
-            child: Center(child: AspectRatio(aspectRatio: 1, child: picture)),
+            // The picture fills the room the tile gives it: square on a
+            // square tile, wider on a phone's six-tile board; a face-down
+            // card's back fills the whole tile, as it has no name.
+            child: SizedBox.expand(child: picture),
           ),
           if (!faceDown) ...[
             const SizedBox(height: gmMStackTight),
@@ -806,61 +814,131 @@ class MomentsPictureTile extends StatelessWidget {
   }
 }
 
-/// The back of a face-down tile: a quiet diamond lattice with a gold-ringed
-/// emblem in the middle, so it reads as a card waiting to be turned and not
-/// as an empty slot. Gold is a shape here, never text.
+/// The back of a face-down tile, as the hi-fi card back: a green panel with
+/// a quiet diamond lattice and, in the middle, the Golden Moments mark in
+/// gold inside a gold ring, so it reads as a card waiting to be turned and
+/// not as an empty slot. Gold is a shape here, never text.
 class _TileBackPainter extends CustomPainter {
-  const new({required this.base, required this.lattice, required this.ring});
+  const new({required this.panel, required this.line, required this.gold});
 
-  final Color base;
-  final Color lattice;
-  final Color ring;
+  final Color panel;
+  final Color line;
+  final Color gold;
 
   @override
   void paint(Canvas canvas, Size size) {
-    final line = Paint()
-      ..color = lattice
+    canvas.drawRect(Offset.zero & size, Paint()..color = panel);
+    final lattice = Paint()
+      ..color = line
       ..style = PaintingStyle.stroke
-      ..strokeWidth = gmMStrokeHairline * 2;
-    final step = size.shortestSide / 6;
-    for (var d = -size.height; d < size.width; d += step) {
-      canvas
-        ..drawLine(Offset(d, 0), Offset(d + size.height, size.height), line)
-        ..drawLine(Offset(d, size.height), Offset(d + size.height, 0), line);
-    }
+      ..strokeWidth = gmMStrokeHairline;
+    // Lines at the hi-fi's angle (186 down for every 189.3 across), from
+    // the centre out so the pattern sits evenly in any tile.
+    const slope = 189.283 / 186;
+    final run = size.height * slope;
     final centre = size.center(Offset.zero);
-    final radius = size.shortestSide * 0.2;
-    // The emblem sits on a plain disc so the lattice does not cross it.
+    final first =
+        centre.dx -
+        run / 2 -
+        ((centre.dx + run) / gmMCardBackLatticeStep).ceil() *
+            gmMCardBackLatticeStep;
+    for (var d = first; d < size.width + run; d += gmMCardBackLatticeStep) {
+      canvas
+        ..drawLine(Offset(d, 0), Offset(d + run, size.height), lattice)
+        ..drawLine(Offset(d + run, 0), Offset(d, size.height), lattice);
+    }
+    // The panel's inner edge.
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(
+        (Offset.zero & size).deflate(gmMStrokeHairline * 0.75),
+        const Radius.circular(gmMRadiusTileImage),
+      ),
+      Paint()
+        ..color = line
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = gmMStrokeHairline * 1.5,
+    );
+    // The emblem: a disc with a gold ring, never larger than in the hi-fi.
+    final diameter = math.min(gmMCardBackEmblem, size.shortestSide * 0.52);
+    final ring = diameter * 2.5 / gmMCardBackEmblem;
     canvas
-      ..drawCircle(centre, radius, Paint()..color = base)
+      ..drawCircle(centre, diameter / 2, Paint()..color = line)
       ..drawCircle(
         centre,
-        radius,
+        diameter / 2 - ring / 2,
         Paint()
-          ..color = ring
+          ..color = gold
           ..style = PaintingStyle.stroke
-          ..strokeWidth = gmMStrokeSelected * 0.75,
+          ..strokeWidth = ring,
       );
-    // Two soft petals inside the ring.
-    final petal = Paint()..color = ring;
-    final r = radius * 0.4;
+    // The mark, 42 wide in a 76 disc.
+    final scale = diameter * 42 / gmMCardBackEmblem / _markSize.width;
     canvas
-      ..drawCircle(centre + Offset(-r * 0.6, -r * 0.15), r, petal)
-      ..drawCircle(centre + Offset(r * 0.6, -r * 0.15), r, petal)
-      ..drawPath(
-        Path()
-          ..moveTo(centre.dx - r * 1.5, centre.dy + r * 0.2)
-          ..lineTo(centre.dx, centre.dy + r * 1.45)
-          ..lineTo(centre.dx + r * 1.5, centre.dy + r * 0.2)
-          ..close(),
-        petal,
-      );
+      ..save()
+      ..translate(
+        centre.dx - _markSize.width * scale / 2,
+        centre.dy - _markSize.height * scale / 2,
+      )
+      ..scale(scale)
+      ..drawPath(_markPath, Paint()..color = gold)
+      ..restore();
   }
 
   @override
   bool shouldRepaint(_TileBackPainter old) =>
-      old.base != base || old.lattice != lattice || old.ring != ring;
+      old.panel != panel || old.line != line || old.gold != gold;
 }
+
+/// The Golden Moments mark in one colour (two petals and a drop), as drawn
+/// in the hi-fi card back: 42 × 31.54 in its own units.
+const Size _markSize = Size(42.0075, 31.5386);
+final Path _markPath = Path()
+  ..moveTo(11.057, 11.058)
+  ..quadraticBezierTo(9.725, 12.389, 8.791, 14.024)
+  ..quadraticBezierTo(7.857, 15.659, 7.386, 17.483)
+  ..quadraticBezierTo(6.916, 19.306, 6.941, 21.189)
+  ..quadraticBezierTo(6.967, 23.072, 7.487, 24.882)
+  ..lineTo(3.603, 20.997)
+  ..quadraticBezierTo(1.954, 19.348, 1.023, 17.210)
+  ..quadraticBezierTo(0.092, 15.071, 0.008, 12.741)
+  ..quadraticBezierTo(-0.076, 10.410, 0.700, 8.210)
+  ..quadraticBezierTo(1.475, 6.011, 3.002, 4.248)
+  ..quadraticBezierTo(4.529, 2.485, 6.595, 1.403)
+  ..quadraticBezierTo(8.661, 0.322, 10.980, 0.071)
+  ..quadraticBezierTo(13.298, -0.179, 15.548, 0.437)
+  ..quadraticBezierTo(17.797, 1.053, 19.665, 2.450)
+  ..close()
+  ..moveTo(30.936, 11.058)
+  ..quadraticBezierTo(32.267, 12.389, 33.201, 14.024)
+  ..quadraticBezierTo(34.136, 15.659, 34.606, 17.483)
+  ..quadraticBezierTo(35.077, 19.306, 35.051, 21.189)
+  ..quadraticBezierTo(35.026, 23.072, 34.505, 24.882)
+  ..lineTo(38.390, 20.997)
+  ..quadraticBezierTo(40.039, 19.348, 40.970, 17.210)
+  ..quadraticBezierTo(41.901, 15.071, 41.985, 12.741)
+  ..quadraticBezierTo(42.068, 10.410, 41.293, 8.210)
+  ..quadraticBezierTo(40.518, 6.011, 38.991, 4.248)
+  ..quadraticBezierTo(37.464, 2.485, 35.398, 1.403)
+  ..quadraticBezierTo(33.332, 0.322, 31.013, 0.071)
+  ..quadraticBezierTo(28.694, -0.179, 26.445, 0.437)
+  ..quadraticBezierTo(24.196, 1.053, 22.328, 2.450)
+  ..close()
+  ..moveTo(13.542, 13.541)
+  ..lineTo(20.996, 6.088)
+  ..lineTo(28.450, 13.541)
+  ..quadraticBezierTo(29.933, 15.024, 30.736, 16.962)
+  ..quadraticBezierTo(31.538, 18.899, 31.538, 20.996)
+  ..quadraticBezierTo(31.538, 23.093, 30.736, 25.030)
+  ..quadraticBezierTo(29.933, 26.968, 28.450, 28.450)
+  ..quadraticBezierTo(26.968, 29.934, 25.030, 30.736)
+  ..quadraticBezierTo(23.093, 31.538, 20.996, 31.538)
+  ..quadraticBezierTo(18.899, 31.538, 16.962, 30.736)
+  ..quadraticBezierTo(15.024, 29.934, 13.541, 28.450)
+  ..quadraticBezierTo(12.059, 26.968, 11.256, 25.030)
+  ..quadraticBezierTo(10.454, 23.093, 10.454, 20.996)
+  ..quadraticBezierTo(10.454, 18.899, 11.256, 16.962)
+  ..quadraticBezierTo(12.059, 15.024, 13.542, 13.541)
+  ..close();
 
 class _Badge extends StatelessWidget {
   const new({required this.fill, required this.tick});

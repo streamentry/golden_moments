@@ -64,6 +64,7 @@ colors:
   moments-player-chip-edge: "#13422C"
   moments-player-matched-badge: "#FFD86C"
   moments-player-focus: "#FFD86C"
+  moments-player-card-back: "#2C7444"
   # Player area – high-contrast overrides (only values that differ)
   moments-player-sheet-hc: "#13422C"
   moments-player-sheet-texture-hc: "#13422C"
@@ -483,6 +484,9 @@ components:
     size: 120px
   moments-player-tile-edge:
     backgroundColor: "{colors.moments-player-tile-edge}"
+  moments-player-card-back:
+    backgroundColor: "{colors.moments-player-card-back}"
+    rounded: "{rounded.moments-tile-image}"
   moments-player-selected:
     backgroundColor: "{colors.moments-player-selected}"
   moments-player-focus-ring:
@@ -1014,7 +1018,7 @@ puts its value on its own line under the title, with the chevron at the end.
 - Player screens (Home → scene list → play, Today) fade in over 200 ms (`MomentsPlayerRoute`); the page below never moves. The iOS edge swipe still goes back, following the finger. Carer pages keep the standard iOS push.
 - Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
 - A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
-- A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
+- A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. Its back fills the whole tile, as in hi-fi 49: a `moments-player-card-back` panel on the raised green with a hairline diamond lattice, and the Golden Moments mark in gold inside a gold ring (at most 76 pt). A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
 - A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting colour over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. Nothing else changes on a timer; no sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
