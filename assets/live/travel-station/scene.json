@@ -88,5 +88,32 @@
   "accent_balance": 0.7,
   "bgm": "bgm.m4a",
   "ambience": "amb.m4a"
- }
+ },
+ "effects": [
+  {
+   "type": "smoke",
+   "after": "station",
+   "at": [
+    440,
+    1480
+   ],
+   "spread": [
+    30,
+    12
+   ],
+   "travel": [
+    170,
+    -80
+   ],
+   "radius": [
+    22,
+    95
+   ],
+   "period_s": 7,
+   "count": 10,
+   "sway": 14,
+   "opacity": 0.42,
+   "color": "#f4f1ea"
+  }
+ ]
 }

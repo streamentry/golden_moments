@@ -111,5 +111,42 @@
   "accent_balance": 0.7,
   "bgm": "bgm.m4a",
   "ambience": "amb.m4a"
- }
+ },
+ "effects": [
+  {
+   "type": "dust",
+   "after": "room",
+   "area": [
+    [
+     620,
+     560
+    ],
+    [
+     1000,
+     560
+    ],
+    [
+     1060,
+     1150
+    ],
+    [
+     560,
+     1150
+    ]
+   ],
+   "count": 30,
+   "size": [
+    5,
+    10
+   ],
+   "drift": [
+    6,
+    -20
+   ],
+   "life_s": 11,
+   "wander": 6,
+   "opacity": 0.8,
+   "color": "#fff4d6"
+  }
+ ]
 }

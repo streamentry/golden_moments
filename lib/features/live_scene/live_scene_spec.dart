@@ -297,6 +297,247 @@ class LiveRings {
   final int count;
 }
 
+/// Something drawn over a layer that is not a layer of the painting: puffs
+/// of steam, motes of dust in a sunbeam, a small flock crossing the sky.
+/// Positions are canvas pixels; it moves with the layer it is drawn after.
+@immutable
+sealed class LiveEffect {
+  const new(this.after);
+
+  /// Parses one entry of scene.json's "effects".
+  factory fromJson(Map<String, dynamic> j) {
+    final after = j['after'];
+    if (after is! String || after.isEmpty) {
+      throw const FormatException('An effect has no "after" layer');
+    }
+    return switch (j['type']) {
+      'smoke' => LiveSmoke.fromJson(after, j),
+      'dust' => LiveDust.fromJson(after, j),
+      'birds' => LiveBirds.fromJson(after, j),
+      final t => throw FormatException('Unknown effect "$t"'),
+    };
+  }
+
+  /// The layer it is drawn just after (so just in front of).
+  final String after;
+}
+
+/// Steam or smoke: soft puffs born near [at] that travel along [travel],
+/// grow from [radiusFrom] to [radiusTo] and fade, [count] at a time,
+/// each living [periodSeconds].
+final class LiveSmoke extends LiveEffect {
+  const new(
+    super.after, {
+    required this.at,
+    this.spread = const Offset(10, 4),
+    this.travel = const Offset(0, -160),
+    this.radiusFrom = 14,
+    this.radiusTo = 60,
+    this.periodSeconds = 6,
+    this.count = 8,
+    this.sway = 12,
+    this.opacity = 0.35,
+    this.color = const Color(0xFFFFFFFF),
+  });
+
+  factory fromJson(String after, Map<String, dynamic> j) {
+    final at = _pair(j['at'], 'smoke.at');
+    final spread = _pairOr(j['spread'], 'smoke.spread', (10, 4));
+    final travel = _pairOr(j['travel'], 'smoke.travel', (0, -160));
+    final radius = _pairOr(j['radius'], 'smoke.radius', (14, 60));
+    final period = _numOr(j['period_s'], 'smoke.period_s', 6);
+    final count = _numOr(j['count'], 'smoke.count', 8).round();
+    if (period <= 0 || count < 1 || radius.$1 <= 0 || radius.$2 <= 0) {
+      throw const FormatException(
+        'smoke needs a period, a count and radii above 0',
+      );
+    }
+    return LiveSmoke(
+      after,
+      at: Offset(at.$1, at.$2),
+      spread: Offset(spread.$1, spread.$2),
+      travel: Offset(travel.$1, travel.$2),
+      radiusFrom: radius.$1,
+      radiusTo: radius.$2,
+      periodSeconds: period,
+      count: count,
+      sway: _numOr(j['sway'], 'smoke.sway', 12),
+      opacity: _opacity(j['opacity'], 'smoke.opacity', 0.35),
+      color: _color(j['color'], const Color(0xFFFFFFFF)),
+    );
+  }
+
+  final Offset at;
+
+  /// How far from [at] a puff may be born, each way.
+  final Offset spread;
+
+  /// Where a puff goes over its life.
+  final Offset travel;
+  final double radiusFrom;
+  final double radiusTo;
+  final double periodSeconds;
+  final int count;
+
+  /// How far a puff wanders sideways as it goes.
+  final double sway;
+  final double opacity;
+  final Color color;
+}
+
+/// Motes of dust floating in a sunbeam: [count] specks inside the polygon
+/// [area], each drifting along [drift] over its life and glowing in and out.
+final class LiveDust extends LiveEffect {
+  const new(
+    super.after, {
+    required this.area,
+    this.count = 40,
+    this.sizeFrom = 1.5,
+    this.sizeTo = 3.5,
+    this.drift = const Offset(8, -26),
+    this.lifeSeconds = 10,
+    this.wander = 6,
+    this.opacity = 0.6,
+    this.color = const Color(0xFFFFF4D6),
+  });
+
+  factory fromJson(String after, Map<String, dynamic> j) {
+    final raw = j['area'];
+    if (raw is! List || raw.length < 3) {
+      throw const FormatException('dust.area needs three points or more');
+    }
+    final area = [
+      for (final p in raw)
+        () {
+          final q = _pair(p, 'dust.area');
+          return Offset(q.$1, q.$2);
+        }(),
+    ];
+    final size = _pairOr(j['size'], 'dust.size', (1.5, 3.5));
+    final drift = _pairOr(j['drift'], 'dust.drift', (8, -26));
+    final life = _numOr(j['life_s'], 'dust.life_s', 10);
+    final count = _numOr(j['count'], 'dust.count', 40).round();
+    if (life <= 0 || count < 1 || size.$1 <= 0 || size.$2 < size.$1) {
+      throw const FormatException('dust needs a life, a count and sizes');
+    }
+    return LiveDust(
+      after,
+      area: List.unmodifiable(area),
+      count: count,
+      sizeFrom: size.$1,
+      sizeTo: size.$2,
+      drift: Offset(drift.$1, drift.$2),
+      lifeSeconds: life,
+      wander: _numOr(j['wander'], 'dust.wander', 6),
+      opacity: _opacity(j['opacity'], 'dust.opacity', 0.6),
+      color: _color(j['color'], const Color(0xFFFFF4D6)),
+    );
+  }
+
+  final List<Offset> area;
+  final int count;
+  final double sizeFrom;
+  final double sizeTo;
+  final Offset drift;
+  final double lifeSeconds;
+  final double wander;
+  final double opacity;
+  final Color color;
+
+  /// Whether [p] is inside [area].
+  bool contains(Offset p) {
+    var inside = false;
+    for (var i = 0, k = area.length - 1; i < area.length; k = i++) {
+      final a = area[i];
+      final b = area[k];
+      if ((a.dy > p.dy) != (b.dy > p.dy) &&
+          p.dx < (b.dx - a.dx) * (p.dy - a.dy) / (b.dy - a.dy) + a.dx) {
+        inside = !inside;
+      }
+    }
+    return inside;
+  }
+}
+
+/// A small flock in a V that now and then crosses from [from] to [to] in
+/// [durationSeconds], first at [firstSeconds], then every [everyMin] to
+/// [everyMax] seconds (start to start).
+final class LiveBirds extends LiveEffect {
+  const new(
+    super.after, {
+    required this.from,
+    required this.to,
+    this.arc = 0,
+    this.firstSeconds = 8,
+    this.everyMin = 30,
+    this.everyMax = 50,
+    this.durationSeconds = 6,
+    this.count = 5,
+    this.spacing = 34,
+    this.size = 22,
+    this.flapSeconds = 0.45,
+    this.opacity = 0.85,
+    this.color = const Color(0xFF3B2E2A),
+  });
+
+  factory fromJson(String after, Map<String, dynamic> j) {
+    final from = _pair(j['from'], 'birds.from');
+    final to = _pair(j['to'], 'birds.to');
+    final every = _pairOr(j['every_s'], 'birds.every_s', (30, 50));
+    final duration = _numOr(j['duration_s'], 'birds.duration_s', 6);
+    final count = _numOr(j['count'], 'birds.count', 5).round();
+    final flap = _numOr(j['flap_s'], 'birds.flap_s', 0.45);
+    if (duration <= 0 || count < 1 || flap <= 0) {
+      throw const FormatException(
+        'birds need a duration, a count and a flap above 0',
+      );
+    }
+    if (every.$1 < duration || every.$2 < every.$1) {
+      throw const FormatException(
+        'birds.every_s must be at least the flight, smallest first',
+      );
+    }
+    return LiveBirds(
+      after,
+      from: Offset(from.$1, from.$2),
+      to: Offset(to.$1, to.$2),
+      arc: _numOr(j['arc'], 'birds.arc', 0),
+      firstSeconds: _numOr(j['first_s'], 'birds.first_s', 8),
+      everyMin: every.$1,
+      everyMax: every.$2,
+      durationSeconds: duration,
+      count: count,
+      spacing: _numOr(j['spacing'], 'birds.spacing', 34),
+      size: _numOr(j['size'], 'birds.size', 22),
+      flapSeconds: flap,
+      opacity: _opacity(j['opacity'], 'birds.opacity', 0.85),
+      color: _color(j['color'], const Color(0xFF3B2E2A)),
+    );
+  }
+
+  final Offset from;
+  final Offset to;
+
+  /// How far the flight path rises at its middle.
+  final double arc;
+  final double firstSeconds;
+  final double everyMin;
+  final double everyMax;
+  final double durationSeconds;
+  final int count;
+
+  /// Gap between birds in the V.
+  final double spacing;
+
+  /// Wingspan.
+  final double size;
+
+  /// One wingbeat.
+  final double flapSeconds;
+  final double opacity;
+  final Color color;
+}
+
 /// One layer of a living picture, back to front.
 @immutable
 class LiveLayer {
@@ -427,6 +668,7 @@ class LiveSceneSpec {
     this.accentVolumeMin = 0.15,
     this.accentVolumeMax = 0.7,
     this.accentBalance = 0.7,
+    this.effects = const [],
   });
 
   /// Parses scene.json (schema version 1). Throws [FormatException] when
@@ -448,6 +690,20 @@ class LiveSceneSpec {
     ];
     if (layers.map((l) => l.name).toSet().length != layers.length) {
       throw const FormatException('scene.json repeats a layer name');
+    }
+    final rawEffects = j['effects'];
+    if (rawEffects != null && rawEffects is! List) {
+      throw const FormatException('"effects" must be a list');
+    }
+    final effects = [
+      for (final e in (rawEffects as List?) ?? const [])
+        LiveEffect.fromJson(e as Map<String, dynamic>),
+    ];
+    final names = {for (final l in layers) l.name};
+    for (final e in effects) {
+      if (!names.contains(e.after)) {
+        throw FormatException('An effect is drawn after no layer "${e.after}"');
+      }
     }
     final camera = (j['camera'] as Map<String, dynamic>?) ?? const {};
     final audio = (j['audio'] as Map<String, dynamic>?) ?? const {};
@@ -477,6 +733,7 @@ class LiveSceneSpec {
       accentVolumeMin: volume.$1,
       accentVolumeMax: volume.$2,
       accentBalance: _num(audio['accent_balance'] ?? 0.7, 'accent_balance'),
+      effects: List.unmodifiable(effects),
     );
   }
 
@@ -497,6 +754,9 @@ class LiveSceneSpec {
   final double accentVolumeMin;
   final double accentVolumeMax;
   final double accentBalance;
+
+  /// Steam, dust and flocks, each drawn after its layer.
+  final List<LiveEffect> effects;
 
   /// The leaping layer, if the picture has one.
   LiveLayer? get leaper {
@@ -549,4 +809,25 @@ double _num(Object? v, String field) {
     return ((v[0] as num).toDouble(), (v[1] as num).toDouble());
   }
   throw FormatException('"$field" is not a pair of numbers');
+}
+
+double _numOr(Object? v, String field, double fallback) =>
+    v == null ? fallback : _num(v, field);
+
+(double, double) _pairOr(Object? v, String field, (double, double) fallback) =>
+    v == null ? fallback : _pair(v, field);
+
+double _opacity(Object? v, String field, double fallback) {
+  final o = _numOr(v, field, fallback);
+  if (o < 0 || o > 1) throw FormatException('"$field" must be from 0 to 1');
+  return o;
+}
+
+/// A colour written "#rrggbb".
+Color _color(Object? v, Color fallback) {
+  if (v == null) return fallback;
+  if (v is String && RegExp(r'^#[0-9a-fA-F]{6}$').hasMatch(v)) {
+    return Color(0xFF000000 | int.parse(v.substring(1), radix: 16));
+  }
+  throw FormatException('"$v" is not a colour like "#ffffff"');
 }

@@ -420,6 +420,229 @@ void main() {
     });
   });
 
+  group('effects', () {
+    Map<String, dynamic> withEffects(List<Object?> effects) => {
+      ..._minimal(
+        layers: [
+          {'name': 'sky', 'depth': 0, 'motion': 'sky_drift'},
+          {'name': 'train', 'depth': 0.35, 'motion': 'rigid'},
+        ],
+      ),
+      'effects': effects,
+    };
+
+    test('a scene without effects has none', () {
+      expect(LiveSceneSpec.fromJson(_minimal()).effects, isEmpty);
+    });
+
+    test('reads steam, dust and a flock with their defaults', () {
+      final spec = LiveSceneSpec.fromJson(
+        withEffects([
+          {
+            'type': 'smoke',
+            'after': 'train',
+            'at': [240, 1500],
+            'travel': [180, -40],
+            'color': '#f0f0f0',
+          },
+          {
+            'type': 'dust',
+            'after': 'train',
+            'area': [
+              [0, 0],
+              [100, 0],
+              [100, 100],
+            ],
+          },
+          {
+            'type': 'birds',
+            'after': 'sky',
+            'from': [-60, 400],
+            'to': [1700, 300],
+          },
+        ]),
+      );
+      final [smoke, dust, birds] = spec.effects;
+      expect(smoke, isA<LiveSmoke>());
+      smoke as LiveSmoke;
+      expect(smoke.after, 'train');
+      expect(smoke.at, const Offset(240, 1500));
+      expect(smoke.travel, const Offset(180, -40));
+      expect(smoke.color, const Color(0xFFF0F0F0));
+      expect(smoke.count, 8);
+      expect(dust, isA<LiveDust>());
+      expect((dust as LiveDust).count, 40);
+      expect(birds, isA<LiveBirds>());
+      expect((birds as LiveBirds).everyMin, 30);
+    });
+
+    test('refuses an effect after a layer the scene does not have', () {
+      expect(
+        () => LiveSceneSpec.fromJson(
+          withEffects([
+            {
+              'type': 'smoke',
+              'after': 'engine',
+              'at': [0, 0],
+            },
+          ]),
+        ),
+        throwsFormatException,
+      );
+    });
+
+    test('refuses unknown types, bad colours and short dust areas', () {
+      for (final bad in [
+        {'type': 'rain', 'after': 'sky'},
+        {
+          'type': 'smoke',
+          'after': 'sky',
+          'at': [0, 0],
+          'color': 'white',
+        },
+        {
+          'type': 'smoke',
+          'after': 'sky',
+          'at': [0, 0],
+          'opacity': 2,
+        },
+        {
+          'type': 'dust',
+          'after': 'sky',
+          'area': [
+            [0, 0],
+            [1, 1],
+          ],
+        },
+        {
+          'type': 'birds',
+          'after': 'sky',
+          'from': [0, 0],
+          'to': [1, 0],
+          'duration_s': 10,
+          'every_s': [5, 20],
+        },
+      ]) {
+        expect(
+          () => LiveSceneSpec.fromJson(withEffects([bad])),
+          throwsFormatException,
+          reason: '$bad',
+        );
+      }
+    });
+
+    test('dust knows what is inside its beam', () {
+      const d = LiveDust(
+        'sky',
+        area: [Offset.zero, Offset(100, 0), Offset(0, 100)],
+      );
+      expect(d.contains(const Offset(10, 10)), isTrue);
+      expect(d.contains(const Offset(90, 90)), isFalse);
+    });
+  });
+
+  group('liveSmokePuffs', () {
+    const s = LiveSmoke(
+      'train',
+      at: Offset(100, 500),
+      travel: Offset(0, -200),
+      radiusFrom: 10,
+      radiusTo: 50,
+    );
+
+    test('keeps count puffs, each fading in and away', () {
+      for (final t in [0.0, 1.3, 7.9, 600.0]) {
+        final puffs = liveSmokePuffs(s, t);
+        expect(puffs, hasLength(8));
+        for (final p in puffs) {
+          expect(p.alpha, inInclusiveRange(0, s.opacity));
+          expect(p.radius, inInclusiveRange(10, 50));
+          expect((p.centre - s.at).distance, lessThan(200 + 10 + 12 + 1));
+        }
+      }
+    });
+
+    test('a puff rises as it ages and is the same on every frame', () {
+      final early = liveSmokePuffs(s, 0.6).first;
+      final later = liveSmokePuffs(s, 3).first;
+      expect(later.centre.dy, lessThan(early.centre.dy));
+      expect(later.radius, greaterThan(early.radius));
+      expect(liveSmokePuffs(s, 3).first, later);
+    });
+  });
+
+  group('liveDustMotes', () {
+    const d = LiveDust(
+      'sky',
+      area: [Offset.zero, Offset(400, 0), Offset(400, 400), Offset(0, 400)],
+      drift: Offset.zero,
+      wander: 0,
+      count: 30,
+    );
+
+    test('motes start in the beam and glow no brighter than asked', () {
+      for (final t in [0.0, 4.2, 99.0]) {
+        final motes = liveDustMotes(d, t);
+        expect(motes, isNotEmpty);
+        for (final m in motes) {
+          expect(d.contains(m.centre), isTrue);
+          expect(m.alpha, inInclusiveRange(0, d.opacity));
+          expect(m.radius, inInclusiveRange(d.sizeFrom, d.sizeTo));
+        }
+      }
+    });
+
+    test('changes slowly: no flicker from one frame to the next', () {
+      final a = liveDustMotes(d, 10);
+      final b = liveDustMotes(d, 10 + 1 / 60);
+      for (var i = 0; i < a.length; i++) {
+        expect((a[i].alpha - b[i].alpha).abs(), lessThan(0.02));
+      }
+    });
+  });
+
+  group('liveBirdsFlight', () {
+    const b = LiveBirds(
+      'sky',
+      from: Offset(-50, 300),
+      to: Offset(1700, 300),
+      firstSeconds: 8,
+      everyMin: 30,
+      everyMax: 50,
+    );
+
+    test('the first flock crosses at first_s for duration_s', () {
+      expect(liveBirdsFlight(b, 7.9), isNull);
+      expect(liveBirdsFlight(b, 8)!.u, 0);
+      expect(liveBirdsFlight(b, 11)!.u, closeTo(0.5, 1e-9));
+      expect(liveBirdsFlight(b, 14.5), isNull);
+    });
+
+    test('then crosses again every 30 to 50 seconds', () {
+      final starts = <double>[];
+      var flying = false;
+      for (var t = 0.0; t < 600; t += 0.05) {
+        final f = liveBirdsFlight(b, t);
+        if (f != null && !flying) starts.add(t);
+        flying = f != null;
+      }
+      expect(starts.length, greaterThan(10));
+      for (var i = 1; i < starts.length; i++) {
+        expect(starts[i] - starts[i - 1], inInclusiveRange(29.9, 50.1));
+      }
+    });
+
+    test('the flock flies in a V behind its leader', () {
+      final birds = liveBirdPositions(b, 0.5, 0);
+      expect(birds, hasLength(5));
+      for (final bird in birds.skip(1)) {
+        expect(bird.dx, lessThan(birds.first.dx));
+      }
+      expect(birds[1].dx, birds[2].dx);
+      expect(birds[1].dy, isNot(birds[2].dy));
+    });
+  });
+
   group('hasLiveScene', () {
     tearDown(() => LiveSceneCatalog.ids = const {});
 

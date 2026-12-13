@@ -522,6 +522,129 @@ Offset liveHoverOffset(double t, double m) {
   return Offset(x, y) * m;
 }
 
+/// A repeatable number from 0 to below 1 for a pair of ints, so effects
+/// need no stored state and look the same on every frame.
+double _hash(int a, int b) {
+  var h = (a * 374761393 + b * 668265263) & 0x7fffffff;
+  h = ((h ^ (h >> 13)) * 1274126177) & 0x7fffffff;
+  h ^= h >> 16;
+  return (h & 0xffffff) / 0x1000000;
+}
+
+/// One soft round of steam, dust or light, in canvas pixels.
+typedef LiveBlob = ({Offset centre, double radius, double alpha});
+
+/// The puffs of [s] at [t] seconds: each is born near [LiveSmoke.at], slows
+/// as it travels, wanders across its path, grows and fades away.
+@visibleForTesting
+List<LiveBlob> liveSmokePuffs(LiveSmoke s, double t) {
+  final len = s.travel.distance;
+  final across = len == 0
+      ? const Offset(1, 0)
+      : Offset(-s.travel.dy, s.travel.dx) / len;
+  return [
+    for (var i = 0; i < s.count; i++)
+      () {
+        final cycle = t / s.periodSeconds + i / s.count;
+        final gen = cycle.floor();
+        final u = cycle - gen;
+        final start =
+            s.at +
+            Offset(
+              (_hash(i, gen) * 2 - 1) * s.spread.dx,
+              (_hash(i + 101, gen) * 2 - 1) * s.spread.dy,
+            );
+        final ease = 1 - (1 - u) * (1 - u);
+        final wander =
+            math.sin(math.pi * 2 * (u * 0.8 + _hash(i + 211, gen))) *
+            s.sway *
+            u;
+        return (
+          centre: start + s.travel * ease + across * wander,
+          radius: s.radiusFrom + (s.radiusTo - s.radiusFrom) * math.sqrt(u),
+          alpha:
+              s.opacity *
+              (u / 0.18).clamp(0.0, 1.0) *
+              math.pow(1 - u, 1.4).toDouble(),
+        );
+      }(),
+  ];
+}
+
+/// The motes of [d] at [t] seconds: each starts somewhere in the beam,
+/// drifts, wanders a little and glows in and out over its life (slowly:
+/// never a flicker).
+@visibleForTesting
+List<LiveBlob> liveDustMotes(LiveDust d, double t) {
+  var box = Rect.fromPoints(d.area.first, d.area.first);
+  for (final p in d.area) {
+    box = box.expandToInclude(Rect.fromPoints(p, p));
+  }
+  final motes = <LiveBlob>[];
+  for (var i = 0; i < d.count; i++) {
+    final cycle = t / d.lifeSeconds + _hash(i, 7);
+    final gen = cycle.floor();
+    final u = cycle - gen;
+    Offset? start;
+    for (var k = 0; k < 8 && start == null; k++) {
+      final p = Offset(
+        box.left + _hash(i * 8 + k, gen) * box.width,
+        box.top + _hash(i * 8 + k + 5000, gen) * box.height,
+      );
+      if (d.contains(p)) start = p;
+    }
+    if (start == null) continue;
+    final h = _hash(i + 333, gen);
+    final wander = Offset(
+      math.sin(math.pi * 2 * (t / 7.3 + h)),
+      0.6 * math.sin(math.pi * 2 * (t / 5.1 + h * 1.7)),
+    );
+    motes.add((
+      centre: start + d.drift * u + wander * d.wander,
+      radius: d.sizeFrom + (d.sizeTo - d.sizeFrom) * h,
+      alpha:
+          d.opacity *
+          math.sin(math.pi * u) *
+          (0.8 + 0.2 * math.sin(math.pi * 2 * (t / 2.7 + h))),
+    ));
+  }
+  return motes;
+}
+
+/// Whether the flock of [b] is crossing at [t] seconds: how far along
+/// (0–1) and which crossing it is, or null between crossings.
+@visibleForTesting
+({double u, int flight})? liveBirdsFlight(LiveBirds b, double t) {
+  var start = b.firstSeconds;
+  var k = 0;
+  while (start + b.durationSeconds < t) {
+    start += b.everyMin + _hash(k, 31) * (b.everyMax - b.everyMin);
+    k++;
+  }
+  if (t < start) return null;
+  return (u: (t - start) / b.durationSeconds, flight: k);
+}
+
+/// Where each bird of [b] is, [u] of the way through [flight]: the leader
+/// first, the others behind it in a V, a little higher or lower each time.
+@visibleForTesting
+List<Offset> liveBirdPositions(LiveBirds b, double u, int flight) {
+  final path = b.to - b.from;
+  final len = path.distance;
+  final dir = len == 0 ? const Offset(1, 0) : path / len;
+  final across = Offset(-dir.dy, dir.dx);
+  final lead =
+      Offset.lerp(b.from, b.to, u)! -
+      Offset(0, b.arc * 4 * u * (1 - u)) +
+      Offset(0, (_hash(flight, 57) - 0.5) * b.spacing * 2);
+  return [
+    for (var j = 0; j < b.count; j++)
+      lead -
+          dir * (b.spacing * ((j + 1) ~/ 2)) +
+          across * ((j.isOdd ? 1 : -1) * b.spacing * 0.6 * ((j + 1) ~/ 2)),
+  ];
+}
+
 typedef _View = ({double scale, Offset origin});
 
 class _ScenePainter extends CustomPainter {
@@ -576,6 +699,7 @@ class _ScenePainter extends CustomPainter {
       ..save()
       ..clipRect(Offset.zero & size);
 
+    final effects = spec.effects;
     for (final spec in spec.layers) {
       final l = scene.layers[spec.name]!;
       final v = view(spec.depth);
@@ -603,8 +727,84 @@ class _ScenePainter extends CustomPainter {
         case LiveMotion.neck:
           _neck(canvas, l, spec.neck!, v, t, m);
       }
+      if (m > 0) {
+        for (final fx in effects) {
+          if (fx.after == spec.name) _effect(canvas, fx, v, t);
+        }
+      }
     }
     canvas.restore();
+  }
+
+  /// Steam, dust or a flock, in front of the layer it is drawn after and
+  /// moving with it. Only drawn while the picture moves.
+  void _effect(Canvas canvas, LiveEffect fx, _View v, double t) {
+    Offset at(Offset p) => v.origin + p * v.scale;
+    switch (fx) {
+      case LiveSmoke():
+        for (final puff in liveSmokePuffs(fx, t)) {
+          if (puff.alpha < 0.004) continue;
+          final c = at(puff.centre);
+          final r = puff.radius * v.scale;
+          canvas.drawCircle(
+            c,
+            r,
+            Paint()
+              ..shader = ui.Gradient.radial(
+                c,
+                r,
+                [
+                  fx.color.withValues(alpha: puff.alpha),
+                  fx.color.withValues(alpha: puff.alpha * 0.45),
+                  fx.color.withValues(alpha: 0),
+                ],
+                const [0, 0.5, 1],
+              ),
+          );
+        }
+      case LiveDust():
+        for (final mote in liveDustMotes(fx, t)) {
+          if (mote.alpha < 0.004) continue;
+          final r = mote.radius * v.scale;
+          canvas.drawCircle(
+            at(mote.centre),
+            r,
+            Paint()
+              ..color = fx.color.withValues(alpha: mote.alpha)
+              ..maskFilter = MaskFilter.blur(BlurStyle.normal, r * 0.8),
+          );
+        }
+      case LiveBirds():
+        final flight = liveBirdsFlight(fx, t);
+        if (flight == null) return;
+        final u = flight.u;
+        final fade = (math.min(u, 1 - u) / 0.12).clamp(0.0, 1.0);
+        final w = fx.size * v.scale / 2;
+        final paint = Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeCap = StrokeCap.round
+          ..strokeJoin = StrokeJoin.round
+          ..strokeWidth = math.max(1, fx.size * v.scale * 0.11)
+          ..color = fx.color.withValues(alpha: fx.opacity * fade);
+        final birds = liveBirdPositions(fx, u, flight.flight);
+        for (var j = 0; j < birds.length; j++) {
+          final c = at(birds[j]);
+          final flap = math.sin(_tau * (t / fx.flapSeconds + j * 0.17));
+          final tip = -flap * w * 0.5;
+          canvas.drawPath(
+            Path()
+              ..moveTo(c.dx - w, c.dy + tip)
+              ..quadraticBezierTo(c.dx - w * 0.4, c.dy - w * 0.3, c.dx, c.dy)
+              ..quadraticBezierTo(
+                c.dx + w * 0.4,
+                c.dy - w * 0.3,
+                c.dx + w,
+                c.dy + tip,
+              ),
+            paint,
+          );
+        }
+    }
   }
 
   Rect _dst(_Layer l, _View v) => Rect.fromLTWH(
