@@ -266,18 +266,29 @@
       "id": "native-icon-and-splash-art",
       "paths": [
         "ios/Runner/Assets.xcassets/AppIcon.appiconset/",
-        "ios/Runner/Assets.xcassets/LaunchImage.imageset/",
         "android/app/src/main/res/",
         "android/app/src/main/ic_launcher-playstore.png",
         "android/app/src/development/",
         "android/app/src/staging/"
       ],
       "rights_status": "unreviewed",
-      "note": "Launcher icons and splash images checked into the native projects; generated from assets/icons by flutter_launcher_icons and flutter_native_splash, so they carry the same origin question as the app-icons group.",
+      "note": "Launcher icons and splash images checked into the native projects; generated from assets/icons by flutter_launcher_icons and flutter_native_splash, so they carry the same origin question as the app-icons group. The iOS launch screen no longer comes from flutter_native_splash; see moments-launch-screen.",
       "missing": [
         "origin and author of the source icon",
         "license or permission",
         "review date"
+      ]
+    },
+    {
+      "id": "moments-launch-screen",
+      "paths": [
+        "ios/Runner/Assets.xcassets/LaunchBackground.imageset/",
+        "ios/Runner/Assets.xcassets/LaunchBranding.imageset/"
+      ],
+      "source": "LaunchBackground is the Home garden scene (moments-scene-home), sized for iPhone and iPad; LaunchBranding is the Golden Moments mark and name (moments-mark) from the designer's loading board in the Moments hi-fi, exported 2026-12-13 at 1x/2x/3x. Placed by the iOS launch storyboard; flutter_native_splash no longer regenerates them. Owned by the app owner.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
       ]
     },
     {
