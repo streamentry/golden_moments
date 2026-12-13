@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "id": "garden-pond",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.08,
+   "motion": "rigid"
+  },
+  {
+   "name": "garden",
+   "depth": 0.35,
+   "motion": "rigid"
+  },
+  {
+   "name": "border",
+   "depth": 0.45,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "pond",
+   "depth": 0.5,
+   "motion": "water_shader"
+  },
+  {
+   "name": "lily",
+   "depth": 0.55,
+   "motion": "rigid"
+  },
+  {
+   "name": "dragonfly",
+   "depth": 0.6,
+   "motion": "hover"
+  },
+  {
+   "name": "daisies",
+   "depth": 0.65,
+   "motion": "bend",
+   "bend_px": 14
+  },
+  {
+   "name": "front",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 12
+  },
+  {
+   "name": "canopy",
+   "depth": 1.0,
+   "motion": "sway",
+   "pivot": [
+    -80,
+    60
+   ]
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "bird_sparrow_a.m4a",
+    "weight": 3
+   },
+   {
+    "file": "bird_blackcap_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "bird_wren_a.m4a",
+    "weight": 2
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}

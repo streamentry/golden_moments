@@ -46,6 +46,7 @@ class MomentsSceneLayout extends StatelessWidget {
     this.sceneBackground,
     this.sceneOpacity = 1,
     this.sceneLabel,
+    this.livePicture,
     this.onBack,
     this.backLabel,
     this.cornerActions = const [],
@@ -68,6 +69,10 @@ class MomentsSceneLayout extends StatelessWidget {
 
   /// Spoken name of the picture; null keeps it decorative.
   final String? sceneLabel;
+
+  /// Shown in place of [scene] when the scene has a living version (sound
+  /// and movement); [scene] stays its still picture.
+  final Widget? livePicture;
   final VoidCallback? onBack;
   final String? backLabel;
 
@@ -316,11 +321,13 @@ class MomentsSceneLayout extends StatelessWidget {
                 bottom: Radius.circular(gmMRadiusSheet),
               )
             : BorderRadius.zero,
-        child: MomentsSceneImage(
-          image: scene,
-          fit: sceneFit,
-          opacity: sceneOpacity,
-        ),
+        child:
+            livePicture ??
+            MomentsSceneImage(
+              image: scene,
+              fit: sceneFit,
+              opacity: sceneOpacity,
+            ),
       ),
     );
     final label = sceneLabel;

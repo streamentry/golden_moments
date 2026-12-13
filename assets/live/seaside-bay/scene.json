@@ -1,0 +1,128 @@
+{
+ "version": 1,
+ "id": "seaside-bay",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.08,
+   "motion": "rigid"
+  },
+  {
+   "name": "sea",
+   "depth": 0.2,
+   "motion": "water_shader"
+  },
+  {
+   "name": "buoy",
+   "depth": 0.25,
+   "motion": "bob"
+  },
+  {
+   "name": "dolphin",
+   "depth": 0.23,
+   "motion": "leap",
+   "leap": {
+    "first_s": 6,
+    "every_s": [
+     30,
+     50
+    ],
+    "duration_s": 3,
+    "waterline_y": 842,
+    "from_dx": -320,
+    "to_dx": -540,
+    "base_dy": 120,
+    "rise": 680,
+    "angle": [
+     0.35,
+     -0.95
+    ],
+    "exit_dx": -350,
+    "entry_dx": -540,
+    "sound_out": "splash_out.m4a",
+    "sound_in": "splash_in.m4a"
+   }
+  },
+  {
+   "name": "beach",
+   "depth": 0.4,
+   "motion": "shore_shader",
+   "water": "water_beach.png"
+  },
+  {
+   "name": "foreground",
+   "depth": 0.7,
+   "motion": "rigid"
+  },
+  {
+   "name": "grass",
+   "depth": 0.85,
+   "motion": "bend",
+   "bend_px": 26
+  },
+  {
+   "name": "flowers",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 22
+  },
+  {
+   "name": "branches",
+   "depth": 1.0,
+   "motion": "sway",
+   "pivot": [
+    -80,
+    -60
+   ]
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "bird_gull_a.m4a",
+    "weight": 3
+   },
+   {
+    "file": "bird_gull_b.m4a",
+    "weight": 3
+   },
+   {
+    "file": "bird_gull_c.m4a",
+    "weight": 2
+   },
+   {
+    "file": "bird_song_a.m4a",
+    "weight": 1
+   },
+   {
+    "file": "bird_song_b.m4a",
+    "weight": 1
+   },
+   {
+    "file": "bird_sparrow_a.m4a",
+    "weight": 1
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}

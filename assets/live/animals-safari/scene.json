@@ -1,0 +1,175 @@
+{
+ "version": 1,
+ "id": "animals-safari",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.08,
+   "motion": "rigid"
+  },
+  {
+   "name": "acacia",
+   "depth": 0.15,
+   "motion": "sway",
+   "pivot": [
+    1720,
+    1000
+   ]
+  },
+  {
+   "name": "ground",
+   "depth": 0.6,
+   "motion": "rigid"
+  },
+  {
+   "name": "waterhole",
+   "depth": 0.6,
+   "motion": "water_shader"
+  },
+  {
+   "name": "hippo",
+   "depth": 0.6,
+   "motion": "bob",
+   "bob": {
+    "px": 2,
+    "lean": 0,
+    "period_s": 7
+   },
+   "rings": {
+    "at": [
+     1450,
+     1548
+    ],
+    "radius": 70,
+    "squash": 0.22,
+    "period_s": 5,
+    "count": 2
+   }
+  },
+  {
+   "name": "tree",
+   "depth": 0.55,
+   "motion": "sway",
+   "pivot": [
+    -40,
+    1500
+   ]
+  },
+  {
+   "name": "giraffe",
+   "depth": 0.62,
+   "motion": "rigid"
+  },
+  {
+   "name": "giraffe_neck",
+   "depth": 0.62,
+   "motion": "neck",
+   "neck": {
+    "px": 24,
+    "period_s": 7,
+    "phase": 0.2,
+    "shape": "sway",
+    "dir": [
+     0.45,
+     1
+    ],
+    "root": 0.25
+   }
+  },
+  {
+   "name": "elephant",
+   "depth": 0.62,
+   "motion": "rigid"
+  },
+  {
+   "name": "elephant_trunk",
+   "depth": 0.62,
+   "motion": "neck",
+   "neck": {
+    "px": 20,
+    "period_s": 6,
+    "phase": 0.55,
+    "shape": "sway",
+    "dir": [
+     1,
+     0
+    ],
+    "root": 0.15,
+    "base": "top"
+   }
+  },
+  {
+   "name": "lion",
+   "depth": 0.62,
+   "motion": "rigid"
+  },
+  {
+   "name": "lion_tail",
+   "depth": 0.62,
+   "motion": "neck",
+   "neck": {
+    "px": 14,
+    "period_s": 5,
+    "phase": 0.35,
+    "shape": "reach",
+    "dir": [
+     0.3,
+     -1
+    ],
+    "root": 0.25,
+    "base": "left"
+   }
+  },
+  {
+   "name": "grass_front",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 12
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "parrot_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "parrot_b.m4a",
+    "weight": 1
+   },
+   {
+    "file": "hippo_grunt.m4a",
+    "weight": 1
+   },
+   {
+    "file": "hippo_honk.m4a",
+    "weight": 1
+   },
+   {
+    "file": "bird_lodge.m4a",
+    "weight": 2
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}
