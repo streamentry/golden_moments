@@ -393,10 +393,19 @@
         "assets/live/home-laundry/layer_sky.webp",
         "assets/live/home-laundry/layer_towel.webp",
         "assets/live/home-laundry/layers.json",
-        "assets/live/home-laundry/scene.json"
+        "assets/live/home-laundry/scene.json",
+        "assets/live/home-porch/layer_chair.webp",
+        "assets/live/home-porch/layer_chime.webp",
+        "assets/live/home-porch/layer_distance.webp",
+        "assets/live/home-porch/layer_hydrangea.webp",
+        "assets/live/home-porch/layer_porch.webp",
+        "assets/live/home-porch/layer_roses.webp",
+        "assets/live/home-porch/layer_sky.webp",
+        "assets/live/home-porch/layers.json",
+        "assets/live/home-porch/scene.json"
       ],
-      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene, nine depth layers of the Pier scene (seaside-pier) ten depth layers of the Lawn and pond scene (garden-pond) eight depth layers of the River ferry scene (travel-ferry) ten depth layers of the Village pond scene (animals-pond) eleven depth layers of the Wildlife park scene (animals-safari) and nine depth layers of the Washing day scene (home-laundry) (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer's scene pipeline (pixels the model added that are not in the painting are cut, and gaps in the ground are filled from the painting); layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
-      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park and Washing day, GM_REDESIGN only).",
+      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene, nine depth layers of the Pier scene (seaside-pier) ten depth layers of the Lawn and pond scene (garden-pond) eight depth layers of the River ferry scene (travel-ferry) ten depth layers of the Village pond scene (animals-pond) eleven depth layers of the Wildlife park scene (animals-safari) nine depth layers of the Washing day scene (home-laundry) and seven depth layers of the Front porch scene (home-porch) (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer's scene pipeline (pixels the model added that are not in the painting are cut, and gaps in the ground are filled from the painting); layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park, Washing day and Front porch, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "a person's review date"
@@ -450,10 +459,17 @@
         "assets/live/home-laundry/bird_blackcap_a.m4a",
         "assets/live/home-laundry/bird_sparrow_a.m4a",
         "assets/live/home-laundry/cloth_flap_a.m4a",
-        "assets/live/home-laundry/cloth_flap_b.m4a"
+        "assets/live/home-laundry/cloth_flap_b.m4a",
+        "assets/live/home-porch/amb.m4a",
+        "assets/live/home-porch/bgm.m4a",
+        "assets/live/home-porch/bird_sparrow_a.m4a",
+        "assets/live/home-porch/chair_creak.m4a",
+        "assets/live/home-porch/chime_a.m4a",
+        "assets/live/home-porch/chime_b.m4a",
+        "assets/live/home-porch/chime_c.m4a"
       ],
-      "source": "bgm.m4a (Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park and Washing day, one track each): instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds synthesised for this app, sea levelled to -28 LUFS; Lawn and pond's amb.m4a is a breeze in the leaves, synthesised for this app; River ferry's amb.m4a is a CC0 recording of lake water lapping at boats (Freesound 637945, kyles), looped; Village pond's amb.m4a is a CC0 recording of a duck pond (Freesound 254683, monotraum), high-passed and lightly limited, looped; Wildlife park's amb.m4a is a CC0 recording of the African bush with birds and light wind (Freesound 171513, felix.blume), high-passed and lightly limited, looped; Washing day's amb.m4a is a CC0 recording of a rural backyard in the early morning (Freesound 451943, kyles), high-passed and lightly limited, looped. All are levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888; Lawn and pond uses the sparrow 861888, the blackcap 827197 and the wren 853671; River ferry uses the gulls 510917 and 507380 and the sparrow 861888; Village pond uses the mallard 188375 (calodas), the frog 700367 (DBMARSH), the blackcap 827197 and a distant church bell 511681 (jerry.berumen); Wildlife park uses parrots 141252 (OroborosNZ), hippos 194870 (toadie) and 759858 (cmp1) and lodge birds 704918 (geoffvt); Washing day uses the sparrow 861888 and the blackcap 827197). cloth_flap_*.m4a: trimmed from a Creative Commons 0 recording of cloth flapping on a clothesline (freesound.org/s/330638, leonelmail).",
-      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park and Washing day, GM_REDESIGN only).",
+      "source": "bgm.m4a (Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park, Washing day and Front porch, one track each): instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds synthesised for this app, sea levelled to -28 LUFS; Lawn and pond's amb.m4a is a breeze in the leaves, synthesised for this app; River ferry's amb.m4a is a CC0 recording of lake water lapping at boats (Freesound 637945, kyles), looped; Village pond's amb.m4a is a CC0 recording of a duck pond (Freesound 254683, monotraum), high-passed and lightly limited, looped; Wildlife park's amb.m4a is a CC0 recording of the African bush with birds and light wind (Freesound 171513, felix.blume), high-passed and lightly limited, looped; Washing day's amb.m4a is a CC0 recording of a rural backyard in the early morning (Freesound 451943, kyles), high-passed and lightly limited, looped; Front porch's amb.m4a is a CC0 recording of birds and a light breeze in a summer garden (Freesound 207370, luckylittleraven), high-passed and lightly limited, looped. All are levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888; Lawn and pond uses the sparrow 861888, the blackcap 827197 and the wren 853671; River ferry uses the gulls 510917 and 507380 and the sparrow 861888; Village pond uses the mallard 188375 (calodas), the frog 700367 (DBMARSH), the blackcap 827197 and a distant church bell 511681 (jerry.berumen); Wildlife park uses parrots 141252 (OroborosNZ), hippos 194870 (toadie) and 759858 (cmp1) and lodge birds 704918 (geoffvt); Washing day uses the sparrow 861888 and the blackcap 827197). cloth_flap_*.m4a: trimmed from a Creative Commons 0 recording of cloth flapping on a clothesline (freesound.org/s/330638, leonelmail). chime_*.m4a: trimmed from Creative Commons 0 recordings of wind chimes (freesound.org/s/879798, Qvantor; /437337, giddster). chair_creak.m4a: trimmed from a Creative Commons 0 recording of a rocking chair (freesound.org/s/545551, rsellick). Front porch also uses the sparrow 861888.",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park, Washing day and Front porch, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "Suno plan terms and the account's commercial-use right at the time of generation",

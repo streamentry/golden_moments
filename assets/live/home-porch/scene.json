@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "id": "home-porch",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.1,
+   "motion": "rigid"
+  },
+  {
+   "name": "porch",
+   "depth": 0.6,
+   "motion": "rigid"
+  },
+  {
+   "name": "chime",
+   "depth": 0.62,
+   "motion": "neck",
+   "neck": {
+    "px": 16,
+    "period_s": 3.6,
+    "phase": 0,
+    "shape": "sway",
+    "dir": [
+     1,
+     0.05
+    ],
+    "root": 0.15,
+    "base": "top"
+   }
+  },
+  {
+   "name": "chair",
+   "depth": 0.62,
+   "motion": "bob",
+   "bob": {
+    "px": 0,
+    "lean": 0.03,
+    "period_s": 4.5
+   }
+  },
+  {
+   "name": "hydrangea",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "roses",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "chime_a.m4a",
+    "weight": 3
+   },
+   {
+    "file": "chime_b.m4a",
+    "weight": 2
+   },
+   {
+    "file": "chime_c.m4a",
+    "weight": 2
+   },
+   {
+    "file": "chair_creak.m4a",
+    "weight": 1
+   },
+   {
+    "file": "bird_sparrow_a.m4a",
+    "weight": 1
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}
