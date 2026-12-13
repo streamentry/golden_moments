@@ -1107,6 +1107,9 @@ const double gmMPlayerIconSize = 28;
 // ── Motion ─────────────────────────────────────────────────────────────────
 const int gmMDurationFeedback = 150;
 const int gmMDurationTransition = 200;
+// Moments: how long a mismatched pair stays in view before it turns back on
+// its own, so the rule of the game shows itself (Tuấn, 2026-12-13).
+const int gmMDurationMismatchPause = 1000;
 const Curve gmMCurve = Cubic(0.2, 0, 0, 1);
 // reduced-motion: 0ms, fades only (never translate/scale).
 

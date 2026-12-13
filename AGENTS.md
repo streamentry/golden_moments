@@ -57,7 +57,9 @@ instead of silently treating any one of these as proof of the others.
   promises, invented testimonials, or claimed treatment/prevention benefits.
   A disclaimer is not legal clearance; the actual experience and all marketing must agree.
 - Gentle mode has no clock, score, forced recall, penalty, forced completion, or
-  automatic mismatch timer. Keep visible-picture play and an easy way to stop. No
+  automatic mismatch timer. Exception (Tuấn, 2026-12-13, pending maintainer
+  review): the Moments redesign turns a mismatched pair back after one second,
+  with motion. Keep visible-picture play and an easy way to stop. No
   screen anywhere shows a stopwatch, move count, streak, confetti, countdown or
   auto-closing dialog.
 - No new telemetry, SDK collection, permissions, cloud sync, or recurring cost without explicit approval and a documented privacy/product decision. Existing Firebase was removed; re-adding analytics or crash SDKs needs that decision.

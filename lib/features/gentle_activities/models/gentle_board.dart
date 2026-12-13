@@ -1,7 +1,8 @@
 import 'dart:math';
 
 /// A matching activity with no clock, score, penalty, or delayed callbacks.
-/// A non-matching pair stays visible until the next deliberate tap.
+/// A non-matching pair stays visible until the next deliberate tap, or until
+/// the page calls [turnBack] (Moments turns it back after a short pause).
 class GentleBoard {
   new(List<String> pictureIds, {Random? random}) {
     if (pictureIds.length < 2 ||
@@ -98,6 +99,14 @@ class GentleBoard {
   bool isSelected(int index) => _selected.contains(index);
   bool isVisible(int index, {required bool keepVisible}) =>
       keepVisible || isMatched(index) || isSelected(index);
+
+  /// Puts a mismatched pair back to how it was before it was picked.
+  /// Returns false when there is no mismatched pair to turn back.
+  bool turnBack() {
+    if (!waitingForNextTurn) return false;
+    _selected.clear();
+    return true;
+  }
 
   /// Returns false for taps that do not change the activity.
   bool tap(int index) {

@@ -41,6 +41,9 @@ class GentleGamePage extends StatefulWidget {
     this.ideas,
     this.breakRound,
     this.breakScene,
+    this.mismatchPause = gmRedesign
+        ? const Duration(milliseconds: gmMDurationMismatchPause)
+        : null,
     super.key,
   });
   final List<ActivityPicture> pictures;
@@ -87,12 +90,18 @@ class GentleGamePage extends StatefulWidget {
   /// theme's cover, otherwise the Home bench.
   final ImageProvider? breakScene;
 
+  /// How long a mismatched pair stays in view before it turns back on its
+  /// own. Moments: one second, so the player sees how the game works; the
+  /// classic board (null) waits for the next tap.
+  final Duration? mismatchPause;
+
   @override
   State<GentleGamePage> createState() => _GentleGamePageState();
 }
 
 class _GentleGamePageState extends State<GentleGamePage> {
   GentleBoard? _board;
+  Timer? _turnBack;
   GentlePreferences _prefs = const GentlePreferences();
   bool _invite = false;
   bool _shared = false;
@@ -149,6 +158,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
 
   @override
   void dispose() {
+    _turnBack?.cancel();
     _settleInvitation();
     _moreBelow.dispose();
     super.dispose();
@@ -234,6 +244,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
       if (_untouched) {
         _settleInvitation();
         setState(() => _board = restored);
+        _scheduleTurnBack();
       }
     } else if (resume == false) {
       await widget.sessionStore.clear(widget.sessionKey);
@@ -274,8 +285,10 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final wasComplete = board.complete;
     final matchedBefore = board.matchedIndices.length;
     var changed = false;
+    _turnBack?.cancel();
     setState(() => changed = board.tap(index));
     _persist();
+    _scheduleTurnBack();
     // Moments haptics (hi-fi): a tick on a pick, a soft knock on a match,
     // nothing on a wrong pair.
     if (gmRedesign && changed) {
@@ -291,6 +304,21 @@ class _GentleGamePageState extends State<GentleGamePage> {
       // Moments pins its end buttons, so there is nothing to scroll to.
       if (!gmRedesign) _revealFinish();
     }
+  }
+
+  /// A mismatched pair turns back on its own after [GentleGamePage.
+  /// mismatchPause]; a tap before then turns it back at once, as before.
+  void _scheduleTurnBack() {
+    _turnBack?.cancel();
+    final pause = widget.mismatchPause;
+    final board = _board;
+    if (pause == null || board == null || !board.waitingForNextTurn) return;
+    _turnBack = Timer(pause, () {
+      if (!mounted || !identical(_board, board)) return;
+      var changed = false;
+      setState(() => changed = board.turnBack());
+      if (changed) _persist();
+    });
   }
 
   /// Brings the finish into view when the page scrolls: "All pairs
@@ -372,6 +400,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
   }
 
   void _start() {
+    _turnBack?.cancel();
     _settleInvitation();
     final pairs = _pairs;
     if (pairs < 2) {
