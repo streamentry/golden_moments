@@ -564,6 +564,7 @@ void main() {
         'moments-player-chip-edge': gmMPlayerChipEdge,
         'moments-player-matched-badge': gmMPlayerMatchedBadge,
         'moments-player-focus': gmMPlayerFocus,
+        'moments-player-card-back': gmMPlayerCardBack,
         // Player HC overrides
         'moments-player-sheet-hc': gmMPlayerSheetHc,
         'moments-player-sheet-texture-hc': gmMPlayerSheetTextureHc,

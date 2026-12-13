@@ -213,6 +213,48 @@ void main() {
     handle.dispose();
   });
 
+  testWidgets('a face-down card back fills the whole tile (hi-fi 49)', (
+    tester,
+  ) async {
+    await _pump(tester, _board(), keepVisible: false);
+    final tile = tester.getRect(find.byType(MomentsPictureTile).first);
+    final back = tester.getRect(
+      find
+          .descendant(
+            of: find.byType(MomentsPictureTile).first,
+            matching: find.byType(CustomPaint),
+          )
+          .last,
+    );
+    // Only the 8 pt inset is left around the back; no room for a name.
+    expect(back.left - tile.left, moreOrLessEquals(gmMTileInset, epsilon: 1));
+    expect(tile.right - back.right, moreOrLessEquals(gmMTileInset, epsilon: 1));
+    expect(back.top - tile.top, moreOrLessEquals(gmMTileInset, epsilon: 1));
+    expect(
+      tile.bottom - back.bottom,
+      lessThanOrEqualTo(gmMTileInset + gmMLedge + 1),
+    );
+  });
+
+  testWidgets('six tiles on a phone fill the board in two wide columns '
+      '(hi-fi 48)', (tester) async {
+    await _pump(tester, _board(3));
+    final rects = _tileRects(tester);
+    expect(rects, hasLength(6));
+    expect({for (final r in rects) r.left}, hasLength(2));
+    final sheet = tester.getRect(find.byType(Scrollable).first);
+    final inner = sheet.width - gmMSheetInset * 2;
+    expect(
+      rects.first.width * 2 + gmMTileGap,
+      moreOrLessEquals(inner, epsilon: 2),
+    );
+    // Wider than tall pictures are fine; the board still fits without
+    // scrolling.
+    final scroll = tester.state<ScrollableState>(find.byType(Scrollable).first);
+    expect(scroll.position.maxScrollExtent, 0);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('a visible tile is named with its position', (tester) async {
     final handle = tester.ensureSemantics();
     final board = _board();

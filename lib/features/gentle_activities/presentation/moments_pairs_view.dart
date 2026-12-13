@@ -492,7 +492,12 @@ class MomentsPairsView extends StatelessWidget {
 /// How the board's tiles are laid out: the tile size, the columns and the
 /// room each tile's label needs under its picture.
 class _BoardMetrics {
-  const new({required this.tile, required this.columns, required this.extra});
+  const new({
+    required this.tile,
+    required this.picture,
+    required this.columns,
+    required this.extra,
+  });
 
   /// Square-ish tiles as large as the room allows, never below [gmMTileMin]
   /// wide and never above [maxTile]: two columns on a phone, three or four on
@@ -527,14 +532,30 @@ class _BoardMetrics {
     // The tile is sized for the standard label, so larger text keeps the
     // board's size and the page scrolls.
     final byHeight = (maxHeight - gmMTileGap * (rows - 1)) / rows - extraFor(1);
+    // iPad keeps square pictures. On a phone the tiles fill the board's
+    // width as in the hi-fi (six tiles: two wide columns), and the picture
+    // is as tall as the room allows, up to square.
     final tile = max(
       gmMTileMin,
-      min(min(byWidth, byHeight), maxTile),
+      tablet ? min(min(byWidth, byHeight), maxTile) : min(byWidth, maxTile),
     ).floorToDouble();
-    return _BoardMetrics(tile: tile, columns: columns, extra: extra);
+    final picture = tablet
+        ? tile
+        : max(gmMTileMin, min(tile, byHeight)).floorToDouble();
+    return _BoardMetrics(
+      tile: tile,
+      picture: picture,
+      columns: columns,
+      extra: extra,
+    );
   }
 
+  /// The tile's width.
   final double tile;
+
+  /// The height of the picture part of a tile (the tile is this plus
+  /// [extra]); equal to [tile] when the picture is square.
+  final double picture;
   final int columns;
   final double extra;
 
@@ -565,7 +586,7 @@ class _Board extends StatelessWidget {
             for (var i = 0; i < count; i++)
               SizedBox(
                 width: tile,
-                height: tile + extra,
+                height: metrics.picture + extra,
                 child: _tile(i, view.pictures[board.cards[i]]!, l10n),
               ),
           ],
