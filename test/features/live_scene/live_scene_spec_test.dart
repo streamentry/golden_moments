@@ -107,8 +107,8 @@ void main() {
 
     test('bundles Rocky bay, Pier, Lawn and pond, River ferry, Village pond, '
         'Wildlife park, Washing day, Front porch, Mountain garden, '
-        'Fifties kitchen, Seaside kitchen, Bandstand, Concert hall and '
-        'Railway station', () {
+        'Fifties kitchen, Seaside kitchen, Bandstand, Concert hall, '
+        "Railway station and Carpenter's workshop", () {
       expect(
         bundledIds,
         containsAll([
@@ -123,6 +123,7 @@ void main() {
           'music-bandstand',
           'music-hall',
           'travel-station',
+          'work-carpenter',
           'seaside-bay',
           'seaside-pier',
           'travel-ferry',
@@ -455,6 +456,7 @@ void main() {
       expect(LiveSceneCatalog.ids, contains('music-bandstand'));
       expect(LiveSceneCatalog.ids, contains('music-hall'));
       expect(LiveSceneCatalog.ids, contains('travel-station'));
+      expect(LiveSceneCatalog.ids, contains('work-carpenter'));
       expect(hasLiveScene('home-living', enabled: true), isFalse);
     });
   });

@@ -3963,7 +3963,7 @@
   "@momentsSceneMotionHomePorch": {
     "description": "One short line under a Moments scene with its own sound and movement (home-porch): what moves and sounds in it. No verb of command."
   },
-  "momentsSceneMotionWorkCarpenter": "A saw and a hammer",
+  "momentsSceneMotionWorkCarpenter": "A wood plane and birds outside",
   "@momentsSceneMotionWorkCarpenter": {
     "description": "One short line under a Moments scene with its own sound and movement (work-carpenter): what moves and sounds in it. No verb of command."
   },
