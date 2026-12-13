@@ -211,7 +211,9 @@ void main() {
 
     test('is false when living pictures are off', () {
       LiveSceneCatalog.ids = {'seaside-bay'};
-      expect(hasLiveScene('seaside-bay', enabled: false), isFalse);
+      // Tests run without GM_REDESIGN, so living pictures are off here.
+      expect(gmLiveScene, isFalse);
+      expect(hasLiveScene('seaside-bay'), isFalse);
     });
 
     test('the catalog reads the bundled asset manifest', () async {
