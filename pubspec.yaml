@@ -91,6 +91,7 @@ flutter:
     # Living picture of Rocky bay (Moments, scenes with sound and movement).
     - assets/live/animals-pond/
     - assets/live/animals-safari/
+    - assets/live/garden-mountain/
     - assets/live/garden-pond/
     - assets/live/home-laundry/
     - assets/live/home-porch/
