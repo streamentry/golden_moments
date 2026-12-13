@@ -115,6 +115,13 @@ colors:
   moments-mark-sun: "#D9602A"
   moments-mark-hill-back: "#4E8A50"
   moments-mark-hill-front: "#3B7444"
+  # Foil – the one mark of a picture with its own sound and movement
+  moments-foil-lilac: "#E9D4FF"
+  moments-foil-pink: "#F6CDE8"
+  moments-foil-cream: "#FFE7AA"
+  moments-foil-mint: "#C8F3D6"
+  moments-foil-sky: "#ACD9F9"
+  moments-foil-sheen: "#5FBFAE"
 typography:
   headline-hero:
     fontFamily: Fraunces
@@ -237,6 +244,7 @@ rounded:
   moments-tile-image: 20px
   moments-box: 24px
   moments-thumb: 20px
+  moments-foil-frame: 40px
 spacing:
   xs: 4px
   sm: 8px
@@ -596,6 +604,19 @@ components:
     backgroundColor: "{colors.moments-mark-hill-back}"
   moments-mark-hill-front:
     backgroundColor: "{colors.moments-mark-hill-front}"
+  moments-foil-edge:
+    backgroundColor: "{colors.moments-foil-cream}"
+    rounded: "{rounded.moments-foil-frame}"
+  moments-foil-sheen:
+    backgroundColor: "{colors.moments-foil-sheen}"
+  moments-foil-band-lilac:
+    backgroundColor: "{colors.moments-foil-lilac}"
+  moments-foil-band-pink:
+    backgroundColor: "{colors.moments-foil-pink}"
+  moments-foil-band-mint:
+    backgroundColor: "{colors.moments-foil-mint}"
+  moments-foil-band-sky:
+    backgroundColor: "{colors.moments-foil-sky}"
 ---
 
 # Golden Moments design system
@@ -1023,6 +1044,26 @@ puts its value on its own line under the title, with the chevron at the end.
 - Face-down levels (3 and 4): a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorise), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
+
+### Pictures with sound and movement
+
+A scene that has its own sound and movement is marked in play by one thing
+only: a 3 pt rainbow foil (`moments-foil-*`, the same family as the full set
+cards of board 54), never a word or a badge. Only scenes whose sound or
+movement is really in the app get it (`MomentsScene.soundAndMovement`); a
+picture that is merely in the full set tier does not. The foil never moves,
+keeps clear of the rounded screen corners, the status bar and the home
+indicator, and stays under Reduce Motion (boards 54c, 54d):
+
+- Face-down levels: each card back gets a 3 pt inner foil edge and a soft
+  diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
+  all inside the card.
+- Face-up levels: the pairs sheet gets a 3 pt foil frame 8 pt inside its top
+  and sides (radius 40), full colour to 30 % of its height, fading out by 82 %.
+- Picture moment, iPhone: a 3 pt inner foil edge on the picture, clear in its
+  top 30 %, growing to full colour by 78 % and along the bottom curve.
+  iPad upright: a 3 pt foil edge on the floating sheet. iPad on its side: a
+  3 pt foil line on the green side of the seam, fading out at both ends.
 
 ### Loading screen
 

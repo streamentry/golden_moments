@@ -253,6 +253,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       ideas: [(_) => _idea(round - 1)],
       breakRound: round,
       breakScene: _roundScene,
+      soundAndMovement: scene.soundAndMovement,
     );
   }
 
@@ -272,6 +273,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       primaryLabel: primary,
       onPrimary: _next,
       onTakeBreak: () => unawaited(_takeBreak()),
+      foil: widget.scene.soundAndMovement,
     );
   }
 

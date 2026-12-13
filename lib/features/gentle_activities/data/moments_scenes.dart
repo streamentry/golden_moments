@@ -10,6 +10,55 @@ part 'moments_scenes.g.dart';
 /// Where the scene pictures are bundled (one flat folder).
 const _sceneAssets = 'assets/images/scenes';
 
+/// How a scene would be opened once ads and the full set exist (board 54,
+/// `TRANH_PHAN_LOAI.md`): two of each in every theme. Only data for now:
+/// every scene is open and nothing reads the tier to lock or order one.
+enum MomentsSceneTier { free, ad, fullSet }
+
+const _adScenes = {
+  'garden-allotment',
+  'garden-orchard',
+  'kitchen-cabin',
+  'kitchen-sunroom',
+  'seaside-cliff',
+  'seaside-island',
+  'music-cafe',
+  'music-square',
+  'animals-woodland',
+  'animals-meadow',
+  'travel-airfield',
+  'travel-pass',
+  'home-bedroom',
+  'home-sewing',
+  'work-post',
+  'work-tailor',
+};
+
+const _fullSetScenes = {
+  'garden-pond',
+  'garden-mountain',
+  'kitchen-fifties',
+  'kitchen-seaside',
+  'seaside-pier',
+  'seaside-bay',
+  'music-bandstand',
+  'music-hall',
+  'animals-pond',
+  'animals-safari',
+  'travel-station',
+  'travel-ferry',
+  'home-laundry',
+  'home-porch',
+  'work-carpenter',
+  'work-farm',
+};
+
+/// The scenes whose own sound and movement are in the app. Only these get
+/// the foil in play (DESIGN.md › Pictures with sound and movement), so the
+/// app never marks what it does not have. Add a scene here when its sound
+/// and movement land; every one must be in the full set tier.
+const momentsScenesWithSoundAndMovement = <String>{};
+
 /// The light a scene is painted in; it words the title at the end of the scene.
 enum MomentsSceneTime { morning, noon, afternoon, evening }
 
@@ -66,6 +115,15 @@ class MomentsScene {
   ];
 
   MomentsTheme get theme => momentsThemes.firstWhere((t) => t.id == themeId);
+
+  MomentsSceneTier get tier => _fullSetScenes.contains(id)
+      ? MomentsSceneTier.fullSet
+      : _adScenes.contains(id)
+      ? MomentsSceneTier.ad
+      : MomentsSceneTier.free;
+
+  /// Its own sound and movement are in the app: play shows the foil.
+  bool get soundAndMovement => momentsScenesWithSoundAndMovement.contains(id);
 }
 
 /// The scene Start plays: a random one that is [MomentsScene.ready], from the

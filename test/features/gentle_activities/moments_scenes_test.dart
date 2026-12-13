@@ -237,4 +237,39 @@ void main() {
       expect(momentsThingName(en, 'rose'), isNull);
     });
   });
+
+  group('tiers', () {
+    test('every theme has two free, two ad and two full set scenes', () {
+      for (final theme in {for (final s in momentsScenes) s.themeId}) {
+        final tiers = [
+          for (final s in momentsScenes)
+            if (s.themeId == theme) s.tier,
+        ];
+        for (final tier in MomentsSceneTier.values) {
+          expect(
+            tiers.where((t) => t == tier),
+            hasLength(2),
+            reason: '$theme $tier',
+          );
+        }
+      }
+      expect(momentsScenes, hasLength(48));
+    });
+
+    test('only full set scenes have sound and movement, and only those '
+        'that are in the app', () {
+      final ids = {for (final s in momentsScenes) s.id};
+      for (final id in momentsScenesWithSoundAndMovement) {
+        expect(ids, contains(id));
+        final scene = momentsScenes.firstWhere((s) => s.id == id);
+        expect(scene.tier, MomentsSceneTier.fullSet, reason: id);
+      }
+      for (final scene in momentsScenes) {
+        expect(
+          scene.soundAndMovement,
+          momentsScenesWithSoundAndMovement.contains(scene.id),
+        );
+      }
+    });
+  });
 }

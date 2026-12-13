@@ -615,6 +615,13 @@ void main() {
         'moments-mark-sun': gmMMarkSun,
         'moments-mark-hill-back': gmMMarkHillBack,
         'moments-mark-hill-front': gmMMarkHillFront,
+        // Foil
+        'moments-foil-lilac': gmMFoilLilac,
+        'moments-foil-pink': gmMFoilPink,
+        'moments-foil-cream': gmMFoilCream,
+        'moments-foil-mint': gmMFoilMint,
+        'moments-foil-sky': gmMFoilSky,
+        'moments-foil-sheen': gmMFoilSheen,
       };
       for (final entry in expected.entries) {
         expect(

@@ -1,6 +1,8 @@
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/shared/moments/moments_foil.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_motion.dart';
@@ -125,6 +127,7 @@ class _Pressable extends StatefulWidget {
     this.selected,
     this.semanticsLabel,
     this.excludeChildSemantics = false,
+    this.foreground,
   });
 
   final Color fill;
@@ -146,6 +149,9 @@ class _Pressable extends StatefulWidget {
   final bool? selected;
   final String? semanticsLabel;
   final bool excludeChildSemantics;
+
+  /// Painted over the face, sinking with it (the foil edge of a card back).
+  final CustomPainter? foreground;
 
   @override
   State<_Pressable> createState() => _PressableState();
@@ -225,6 +231,10 @@ class _PressableState extends State<_Pressable>
       ),
       child: widget.child,
     );
+    final foreground = widget.foreground;
+    if (foreground != null) {
+      face = CustomPaint(foregroundPainter: foreground, child: face);
+    }
 
     if (edge != null) {
       // The ledge stays put behind the face; held, the face sinks onto it
@@ -674,6 +684,7 @@ class MomentsPictureTile extends StatelessWidget {
     required this.semanticsLabel,
     super.key,
     this.onTap,
+    this.foil = false,
   });
 
   final String label;
@@ -681,6 +692,11 @@ class MomentsPictureTile extends StatelessWidget {
   final MomentsTileState state;
   final String semanticsLabel;
   final VoidCallback? onTap;
+
+  /// The scene has its own sound and movement: face down, the card back
+  /// gets the foil edge and sheen (DESIGN.md › Pictures with sound and
+  /// movement). Face up the tile is unchanged.
+  final bool foil;
 
   @override
   Widget build(BuildContext context) {
@@ -700,6 +716,7 @@ class MomentsPictureTile extends StatelessWidget {
                   panel: gmMPlayerCardBack,
                   line: scheme.surface,
                   gold: scheme.primary,
+                  sheen: foil,
                 ),
                 child: const SizedBox.expand(),
               )
@@ -741,6 +758,11 @@ class MomentsPictureTile extends StatelessWidget {
       selected: selected,
       semanticsLabel: semanticsLabel,
       excludeChildSemantics: true,
+      foreground: foil && faceDown
+          ? const MomentsFoilPainter(
+              radius: BorderRadius.all(Radius.circular(gmMRadiusTile)),
+            )
+          : null,
       child: Column(
         children: [
           Expanded(
@@ -819,11 +841,20 @@ class MomentsPictureTile extends StatelessWidget {
 /// gold inside a gold ring, so it reads as a card waiting to be turned and
 /// not as an empty slot. Gold is a shape here, never text.
 class _TileBackPainter extends CustomPainter {
-  const new({required this.panel, required this.line, required this.gold});
+  const new({
+    required this.panel,
+    required this.line,
+    required this.gold,
+    this.sheen = false,
+  });
 
   final Color panel;
   final Color line;
   final Color gold;
+
+  /// A soft diagonal foil sheen under the emblem (a scene with its own
+  /// sound and movement).
+  final bool sheen;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -846,6 +877,32 @@ class _TileBackPainter extends CustomPainter {
       canvas
         ..drawLine(Offset(d, 0), Offset(d + run, size.height), lattice)
         ..drawLine(Offset(d + run, 0), Offset(d, size.height), lattice);
+    }
+    if (sheen) {
+      // Two soft diagonal bands, teal to mint to cream, at 20 %.
+      const sheenColors = [
+        Color(0x00000000),
+        gmMFoilSheen,
+        gmMFoilMint,
+        gmMFoilCream,
+        Color(0x00000000),
+        gmMFoilSheen,
+        gmMFoilMint,
+        Color(0x00000000),
+      ];
+      canvas.drawRect(
+        Offset.zero & size,
+        Paint()
+          ..shader = ui.Gradient.linear(
+            Offset.zero,
+            Offset(size.width, size.height),
+            [
+              for (final c in sheenColors)
+                c.withValues(alpha: c.a * gmMFoilSheenOpacity),
+            ],
+            const [0.0, 0.18, 0.26, 0.34, 0.5, 0.66, 0.76, 0.9],
+          ),
+      );
     }
     // The panel's inner edge.
     canvas.drawRRect(
@@ -886,7 +943,10 @@ class _TileBackPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_TileBackPainter old) =>
-      old.panel != panel || old.line != line || old.gold != gold;
+      old.panel != panel ||
+      old.line != line ||
+      old.gold != gold ||
+      old.sheen != sheen;
 }
 
 /// The Golden Moments mark in one colour (two petals and a drop), as drawn

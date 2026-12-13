@@ -7,6 +7,7 @@ library;
 
 export 'moments_activity_marks.dart'
     show MomentsLandscapePrint, MomentsLookTogetherMark, MomentsPairsMark;
+export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
 export 'moments_layout.dart' show MomentsFormFactor;

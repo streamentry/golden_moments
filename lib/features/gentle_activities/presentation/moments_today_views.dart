@@ -26,6 +26,7 @@ class MomentsPictureMomentView extends StatefulWidget {
     super.key,
     this.title,
     this.showIdeas = true,
+    this.foil = false,
   });
 
   final ImageProvider scene;
@@ -45,6 +46,9 @@ class MomentsPictureMomentView extends StatefulWidget {
   /// False when a carer turned conversation ideas off.
   final bool showIdeas;
 
+  /// The scene has its own sound and movement: the picture gets the foil.
+  final bool foil;
+
   @override
   State<MomentsPictureMomentView> createState() =>
       _MomentsPictureMomentViewState();
@@ -61,6 +65,7 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
     final title = widget.title;
     return MomentsSceneLayout(
       scene: widget.scene,
+      foil: widget.foil,
       cornerActions: [
         MomentsRoundIconButton(
           icon: GmMIcon.pause,

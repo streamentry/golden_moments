@@ -995,6 +995,18 @@ const gmMMarkSun = Color(0xFFD9602A);
 const gmMMarkHillBack = Color(0xFF4E8A50);
 const gmMMarkHillFront = Color(0xFF3B7444);
 
+// Foil: the one mark of a scene with its own sound and movement (board 54c).
+// Decoration only; the sound and movement speak for themselves.
+const gmMFoilLilac = Color(0xFFE9D4FF);
+const gmMFoilPink = Color(0xFFF6CDE8);
+const gmMFoilCream = Color(0xFFFFE7AA);
+const gmMFoilMint = Color(0xFFC8F3D6);
+const gmMFoilSky = Color(0xFFACD9F9);
+const gmMFoilSheen = Color(0xFF5FBFAE);
+const double gmMStrokeFoil = 3;
+const double gmMFoilSheenOpacity = 0.2;
+const double gmMRadiusFoilFrame = 40;
+
 // ── Spacing (4pt grid) ─────────────────────────────────────────────────────
 const double gmMSheetMargin = 8;
 const double gmMSheetInset = 24;

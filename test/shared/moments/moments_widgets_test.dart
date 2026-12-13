@@ -590,4 +590,39 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
   });
+
+  testWidgets('a face-down tile of a scene with sound and movement gets the '
+      'foil edge; face up it does not', (tester) async {
+    Future<void> pump(MomentsTileState state) => tester.pumpWidget(
+      MaterialApp(
+        theme: gmBuildMomentsTheme(
+          highContrast: false,
+          area: GmMomentsArea.player,
+        ),
+        home: Center(
+          child: SizedBox.square(
+            dimension: 160,
+            child: MomentsPictureTile(
+              label: 'Rose',
+              image: null,
+              state: state,
+              semanticsLabel: 'Picture',
+              foil: true,
+            ),
+          ),
+        ),
+      ),
+    );
+    bool hasFoil() => find
+        .byWidgetPredicate(
+          (w) => w is CustomPaint && w.foregroundPainter is MomentsFoilPainter,
+        )
+        .evaluate()
+        .isNotEmpty;
+    await pump(MomentsTileState.faceDown);
+    expect(hasFoil(), isTrue);
+    await pump(MomentsTileState.idle);
+    await tester.pumpAndSettle();
+    expect(hasFoil(), isFalse);
+  });
 }

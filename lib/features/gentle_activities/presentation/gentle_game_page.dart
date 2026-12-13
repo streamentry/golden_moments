@@ -41,6 +41,7 @@ class GentleGamePage extends StatefulWidget {
     this.ideas,
     this.breakRound,
     this.breakScene,
+    this.soundAndMovement = false,
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
         : null,
@@ -92,6 +93,11 @@ class GentleGamePage extends StatefulWidget {
   /// Moments only: the picture behind the break screen; otherwise the
   /// theme's cover, otherwise the Home bench.
   final ImageProvider? breakScene;
+
+  /// Moments only: the scene has its own sound and movement, so the board
+  /// shows the foil: on the card backs at face-down levels, on the sheet
+  /// otherwise.
+  final bool soundAndMovement;
 
   /// How long a mismatched pair stays in view before it turns back on its
   /// own. Moments: one second, so the player sees how the game works; the
@@ -649,6 +655,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
             ? null
             : () => setState(() => _showEnd = true),
         showIdeas: _showIdeas,
+        foil: !widget.soundAndMovement
+            ? MomentsPairsFoil.none
+            : _prefs.keepVisible
+            ? MomentsPairsFoil.sheet
+            : MomentsPairsFoil.cards,
       );
     }
     return Theme(

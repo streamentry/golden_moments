@@ -60,6 +60,7 @@ Future<void> _pump(
   String idea = _idea,
   EdgeInsets padding = EdgeInsets.zero,
   bool previewing = false,
+  MomentsPairsFoil foil = MomentsPairsFoil.none,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -95,6 +96,7 @@ Future<void> _pump(
           roundLabel: roundLabel,
           onCarryOn: carryOn ? () => _calls.add('carry') : null,
           previewing: previewing,
+          foil: foil,
         ),
       ),
     ),
@@ -353,6 +355,44 @@ void main() {
       await _pump(tester, _board(6), size: const Size(1180, 820));
       final tops = _tileRects(tester).map((r) => r.top).toSet();
       expect(tops.length, lessThanOrEqualTo(3));
+    });
+  });
+
+  group('foil of a scene with sound and movement', () {
+    Iterable<MomentsFoilPainter> painters(WidgetTester tester) => [
+      for (final e in find.byType(CustomPaint).evaluate())
+        if ((e.widget as CustomPaint).foregroundPainter
+            case final MomentsFoilPainter p)
+          p,
+    ];
+
+    testWidgets('none by default', (tester) async {
+      await _pump(tester, _board());
+      expect(painters(tester), isEmpty);
+    });
+
+    testWidgets('face up: one frame on the sheet, fading from the top, and '
+        'the tiles do not move', (tester) async {
+      await _pump(tester, _board());
+      final plain = _tileRects(tester);
+      await _pump(tester, _board(), foil: MomentsPairsFoil.sheet);
+      expect(painters(tester).single.fade, MomentsFoilFade.fromTop);
+      expect(_tileRects(tester), plain);
+    });
+
+    testWidgets('face down: every card back, none on the sheet', (
+      tester,
+    ) async {
+      await _pump(
+        tester,
+        _board(),
+        keepVisible: false,
+        foil: MomentsPairsFoil.cards,
+      );
+      final cards = find.byType(MomentsPictureTile).evaluate().length;
+      final found = painters(tester).toList();
+      expect(found, hasLength(cards));
+      expect(found.every((p) => p.fade == MomentsFoilFade.none), isTrue);
     });
   });
 

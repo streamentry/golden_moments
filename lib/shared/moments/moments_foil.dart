@@ -1,0 +1,158 @@
+import 'dart:ui' as ui;
+
+import 'package:golden_moments/design_system.dart';
+import 'package:material_ui/material_ui.dart';
+
+/// The foil colours in the order they run round an edge.
+const List<Color> momentsFoilColors = [
+  gmMFoilCream,
+  gmMFoilPink,
+  gmMFoilLilac,
+  gmMFoilSky,
+  gmMFoilMint,
+  gmMFoilCream,
+];
+
+/// How a foil edge fades along its height (DESIGN.md › Pictures with sound
+/// and movement).
+enum MomentsFoilFade {
+  /// Full colour all round.
+  none,
+
+  /// Full to 30 % of the height, gone by 82 %: the pairs sheet frame.
+  fromTop,
+
+  /// Clear in the top 30 %, full by 78 %: the picture moment's picture.
+  toBottom,
+
+  /// Fading out at both ends: a line on a seam.
+  ends,
+}
+
+/// Paints a 3 pt rainbow foil edge inside a rounded rectangle, the one mark
+/// of a scene with its own sound and movement. It never moves.
+///
+/// [inset] moves the edge in from the painted box; [radius] rounds it;
+/// with [line] it draws one vertical line instead (a seam).
+class MomentsFoilPainter extends CustomPainter {
+  const new({
+    this.radius = BorderRadius.zero,
+    this.inset = EdgeInsets.zero,
+    this.fade = MomentsFoilFade.none,
+    this.line = false,
+  });
+
+  final BorderRadius radius;
+  final EdgeInsets inset;
+  final MomentsFoilFade fade;
+
+  /// Draw a single vertical line down the middle of the box instead of a
+  /// rounded edge (iPad on its side, the seam between picture and text).
+  final bool line;
+
+  static const double _half = gmMStrokeFoil / 2;
+  static const double _band = 180;
+  static const List<double> _stops = [0, 0.2, 0.4, 0.6, 0.8, 1];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final box = inset.deflateRect(Offset.zero & size);
+    if (box.isEmpty) return;
+    final bounds = Offset.zero & size;
+    final fades = fade != MomentsFoilFade.none;
+    if (fades) canvas.saveLayer(bounds, Paint());
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = gmMStrokeFoil
+      // The colours run diagonally and repeat every [_band] points, so a
+      // small card and a whole sheet show the same rainbow.
+      ..shader = ui.Gradient.linear(
+        box.topLeft,
+        box.topLeft + const Offset(_band, _band * 0.6),
+        momentsFoilColors,
+        _stops,
+        TileMode.mirror,
+      );
+    if (line) {
+      canvas.drawLine(
+        Offset(box.center.dx, box.top),
+        Offset(box.center.dx, box.bottom),
+        paint
+          ..shader = ui.Gradient.linear(
+            box.topCenter,
+            box.bottomCenter,
+            momentsFoilColors,
+            _stops,
+          ),
+      );
+    } else {
+      canvas.drawRRect(radius.toRRect(box).deflate(_half), paint);
+    }
+    if (fades) {
+      final (stops, alphas) = switch (fade) {
+        MomentsFoilFade.fromTop => (
+          [0.0, 0.3, 0.45, 0.6, 0.72, 0.82],
+          [1.0, 1.0, 0.6, 0.3, 0.1, 0.0],
+        ),
+        MomentsFoilFade.toBottom => (
+          [0.0, 0.3, 0.55, 0.78, 1.0],
+          [0.0, 0.0, 0.45, 1.0, 1.0],
+        ),
+        _ => ([0.0, 0.2, 0.8, 1.0], [0.0, 1.0, 1.0, 0.0]),
+      };
+      canvas
+        ..drawRect(
+          bounds,
+          Paint()
+            ..blendMode = BlendMode.dstIn
+            ..shader = ui.Gradient.linear(
+              bounds.topCenter,
+              bounds.bottomCenter,
+              [for (final a in alphas) Color.fromRGBO(0, 0, 0, a)],
+              stops,
+            ),
+        )
+        ..restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(MomentsFoilPainter old) =>
+      old.radius != radius ||
+      old.inset != inset ||
+      old.fade != fade ||
+      old.line != line;
+}
+
+/// Lays a [MomentsFoilPainter] over [child] when [show] is true; otherwise
+/// returns [child] as it is. The foil is decoration: it takes no taps and
+/// says nothing to a screen reader.
+class MomentsFoil extends StatelessWidget {
+  const new({
+    required this.child,
+    super.key,
+    this.show = true,
+    this.radius = BorderRadius.zero,
+    this.inset = EdgeInsets.zero,
+    this.fade = MomentsFoilFade.none,
+  });
+
+  final Widget child;
+  final bool show;
+  final BorderRadius radius;
+  final EdgeInsets inset;
+  final MomentsFoilFade fade;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!show) return child;
+    return CustomPaint(
+      foregroundPainter: MomentsFoilPainter(
+        radius: radius,
+        inset: inset,
+        fade: fade,
+      ),
+      child: child,
+    );
+  }
+}
