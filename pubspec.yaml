@@ -89,6 +89,7 @@ flutter:
     - assets/images/scenes/
     - assets/sounds/
     # Living picture of Rocky bay (Moments, scenes with sound and movement).
+    - assets/live/animals-pond/
     - assets/live/garden-pond/
     - assets/live/seaside-bay/
     - assets/live/seaside-pier/

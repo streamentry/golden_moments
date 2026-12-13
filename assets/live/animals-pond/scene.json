@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "id": "animals-pond",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.08,
+   "motion": "rigid"
+  },
+  {
+   "name": "pond",
+   "depth": 0.3,
+   "motion": "water_shader"
+  },
+  {
+   "name": "reeds",
+   "depth": 0.38,
+   "motion": "bend",
+   "bend_px": 14
+  },
+  {
+   "name": "bank",
+   "depth": 0.4,
+   "motion": "rigid"
+  },
+  {
+   "name": "swan",
+   "depth": 0.42,
+   "motion": "bob",
+   "bob": {
+    "px": 2,
+    "lean": 0.01,
+    "period_s": 6
+   }
+  },
+  {
+   "name": "duck",
+   "depth": 0.5,
+   "motion": "bob",
+   "bob": {
+    "px": 2,
+    "lean": 0.015,
+    "period_s": 4
+   }
+  },
+  {
+   "name": "ground",
+   "depth": 0.8,
+   "motion": "rigid"
+  },
+  {
+   "name": "flowers",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "tree",
+   "depth": 1.0,
+   "motion": "sway",
+   "pivot": [
+    -40,
+    900
+   ]
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "duck_quack_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "duck_quack_b.m4a",
+    "weight": 2
+   },
+   {
+    "file": "frog_a.m4a",
+    "weight": 1
+   },
+   {
+    "file": "bird_blackcap_a.m4a",
+    "weight": 2
+   }
+  ],
+  "accent_every_s": [
+   12,
+   28
+  ],
+  "accent_volume": [
+   0.15,
+   0.6
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}
