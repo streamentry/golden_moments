@@ -257,6 +257,8 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       sessionKey: key,
       roundLabel: _roundLabel,
       keepPictureOrder: true,
+      // Today: Continue on Home brings back this very layout.
+      keepUntouchedBoard: widget.progressStore != null,
       onRoundFinished: _next,
       // The last pair found moves the saved step on, so a break (or leaving)
       // on the finished board never brings the round back.
