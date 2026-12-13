@@ -98,24 +98,48 @@ void main() {
       expect(spec.accentBalance, 0.7);
     });
 
-    test('every file the bundled scene names is bundled', () {
-      final spec = LiveSceneSpec.fromJson(_bundled('seaside-bay'));
-      final dir = liveSceneDir('seaside-bay');
-      final files = [
-        'layers.json',
-        for (final l in spec.layers) 'layer_${l.name}.webp',
-        for (final l in spec.layers)
-          if (l.water != null) l.water!,
-        ?spec.bgm,
-        ?spec.ambience,
-        for (final a in spec.accents) a.file,
-        ?spec.leaper?.leap?.soundOut,
-        ?spec.leaper?.leap?.soundIn,
-      ];
-      for (final f in files) {
-        expect(File('$dir/$f').existsSync(), isTrue, reason: f);
-      }
+    final bundledIds = [
+      for (final d in Directory(
+        'assets/live',
+      ).listSync().whereType<Directory>())
+        d.uri.pathSegments.where((s) => s.isNotEmpty).last,
+    ]..sort();
+
+    test('bundles Rocky bay and Pier', () {
+      expect(bundledIds, containsAll(['seaside-bay', 'seaside-pier']));
     });
+
+    for (final id in bundledIds) {
+      test('$id: every file its scene.json names is bundled and listed', () {
+        final spec = LiveSceneSpec.fromJson(_bundled(id));
+        expect(spec.id, id);
+        final dir = liveSceneDir(id);
+        final files = [
+          'layers.json',
+          for (final l in spec.layers) 'layer_${l.name}.webp',
+          for (final l in spec.layers)
+            if (l.water != null) l.water!,
+          ?spec.bgm,
+          ?spec.ambience,
+          for (final a in spec.accents) a.file,
+          ?spec.leaper?.leap?.soundOut,
+          ?spec.leaper?.leap?.soundIn,
+        ];
+        for (final f in files) {
+          expect(File('$dir/$f').existsSync(), isTrue, reason: f);
+        }
+        expect(
+          File('pubspec.yaml').readAsStringSync(),
+          contains('- $dir/'),
+          reason: 'pubspec.yaml must list $dir/',
+        );
+        expect(
+          File('assets/images/scenes/${id}_full.webp').existsSync(),
+          isTrue,
+          reason: 'a living picture needs its still scene',
+        );
+      });
+    }
 
     test('fills in defaults for a scene without sound or camera', () {
       final spec = LiveSceneSpec.fromJson(_minimal());
