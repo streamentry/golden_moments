@@ -118,7 +118,6 @@
       "id": "sounds",
       "paths": [
         "assets/sounds/button_tap.mp3",
-        "assets/sounds/music.mp3",
         "assets/sounds/winner.mp3"
       ],
       "rights_status": "unreviewed",
