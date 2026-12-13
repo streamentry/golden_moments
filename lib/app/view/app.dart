@@ -1,6 +1,7 @@
 import 'package:golden_moments/app/view/platform_home.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/l10n/fallback_localizations.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -51,7 +52,9 @@ class _AppState extends State<App> {
       // line height some scripts, such as Urdu's Nastaliq, need.
       builder: (context, child) =>
           gmTextScaleBuilder(context, localizedThemeBuilder(context, child)),
-      home: gmRedesign && gmGallery
+      home: gmLiveScene
+          ? const LiveScenePilot()
+          : gmRedesign && gmGallery
           ? const MomentsGallery()
           : buildPlatformHome(),
     );
