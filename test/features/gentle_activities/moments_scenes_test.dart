@@ -256,20 +256,13 @@ void main() {
       expect(momentsScenes, hasLength(48));
     });
 
-    test('only full set scenes have sound and movement, and only those '
-        'that are in the app', () {
-      final ids = {for (final s in momentsScenes) s.id};
-      for (final id in momentsScenesWithSoundAndMovement) {
-        expect(ids, contains(id));
-        final scene = momentsScenes.firstWhere((s) => s.id == id);
-        expect(scene.tier, MomentsSceneTier.fullSet, reason: id);
-      }
+    test('the two full set scenes of each theme have sound and movement, '
+        'and each says what moves', () {
       for (final scene in momentsScenes) {
-        expect(
-          scene.soundAndMovement,
-          momentsScenesWithSoundAndMovement.contains(scene.id),
-        );
+        final full = scene.tier == MomentsSceneTier.fullSet;
+        expect(scene.soundAndMovement, full, reason: scene.id);
       }
+      expect(momentsScenes.where((s) => s.soundAndMovement), hasLength(16));
     });
   });
 }

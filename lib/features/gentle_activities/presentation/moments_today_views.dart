@@ -134,6 +134,7 @@ class MomentsSessionEndView extends StatelessWidget {
     this.cards,
     this.primaryLabel,
     this.secondaryLabel,
+    this.foil = false,
   });
 
   /// The primary button ("Back to home" unless [primaryLabel] says else).
@@ -148,6 +149,9 @@ class MomentsSessionEndView extends StatelessWidget {
   final List<({String label, ImageProvider image})>? cards;
   final String? primaryLabel;
   final String? secondaryLabel;
+
+  /// A scene with sound and movement: the picture gets the foil.
+  final bool foil;
 
   @override
   Widget build(BuildContext context) {
@@ -186,6 +190,7 @@ class MomentsSessionEndView extends StatelessWidget {
     });
     return MomentsSceneLayout(
       scene: scene ?? momentsHomeScene,
+      foil: foil,
       children: [
         Semantics(
           header: true,

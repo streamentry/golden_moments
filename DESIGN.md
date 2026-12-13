@@ -1068,9 +1068,11 @@ puts its value on its own line under the title, with the chevron at the end.
 
 A scene that has its own sound and movement is marked in play by one thing
 only: a 3 pt rainbow foil (`moments-foil-*`, the same family as the full set
-cards of board 54), never a word or a badge. Only scenes whose sound or
-movement is really in the app get it (`MomentsScene.soundAndMovement`); a
-picture that is merely in the full set tier does not. In play the foil never
+cards of board 54), never a word or a badge. The full set scenes get it
+(`MomentsScene.soundAndMovement`, by tier; Tuấn, 2026-12-13: shown ahead of
+the sound and movement itself, which must land before release), on every
+screen of their play: the board, the picture moment, the break and the
+ends. In play the foil never
 moves; it keeps clear of the rounded screen corners, the status bar and the home
 indicator, and stays under Reduce Motion (boards 54c, 54d):
 
@@ -1096,8 +1098,7 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   looping ornament in the redesign outside loading (product owner Tuấn,
   2026-12-13); it never runs in play.
   No lock, price, "full set" word, Preview or "Ready to play": every
-  scene is open (Tuấn, 2026-12-13). These cards show by tier, ahead of the
-  sound and movement itself, which must land before release.
+  scene is open (Tuấn, 2026-12-13).
 - Face-down levels: each card back gets a 3 pt inner foil edge and a soft
   diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
   all inside the card.

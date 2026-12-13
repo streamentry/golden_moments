@@ -211,6 +211,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           context,
           MomentsBreakView(
             scene: _roundScene,
+            foil: widget.scene.soundAndMovement,
             round: _round,
             onCarryOn: () => Navigator.of(context).pop(),
             onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
@@ -326,6 +327,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           // Started from Home: Back to home, or one more scene.
           return MomentsSessionEndView(
             scene: scene.full,
+            foil: scene.soundAndMovement,
             title: scene.endTitle(l10n),
             cards: cards,
             onBackToHome: () => Navigator.popUntil(context, (r) => r.isFirst),
@@ -334,6 +336,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
         }
         return MomentsSessionEndView(
           scene: scene.full,
+          foil: scene.soundAndMovement,
           title: scene.endTitle(l10n),
           cards: cards,
           primaryLabel: l10n.momentsChooseAnotherScene,

@@ -18,6 +18,7 @@ class MomentsPairsEndView extends StatefulWidget {
     required this.onBack,
     super.key,
     this.showIdeas = true,
+    this.foil = false,
   });
 
   final ImageProvider scene;
@@ -34,6 +35,9 @@ class MomentsPairsEndView extends StatefulWidget {
   /// False when a carer turned conversation ideas off.
   final bool showIdeas;
 
+  /// A scene with sound and movement: the picture gets the foil.
+  final bool foil;
+
   @override
   State<MomentsPairsEndView> createState() => _MomentsPairsEndViewState();
 }
@@ -47,6 +51,7 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     return MomentsSceneLayout(
+      foil: widget.foil,
       scene: widget.scene,
       onBack: widget.onBack,
       backLabel: l10n.commonBack,

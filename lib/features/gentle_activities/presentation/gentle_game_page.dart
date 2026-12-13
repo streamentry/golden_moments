@@ -625,6 +625,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     if (_showEnd && board.complete && !today && theme != null) {
       screen = MomentsPairsEndView(
         scene: theme.scene,
+        foil: widget.soundAndMovement,
         themeName: theme.shortName(l10n),
         idea: idea,
         showIdeas: _showIdeas,
@@ -704,6 +705,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         ),
         pageBuilder: (context, _, _) => _MomentsBreakPage(
           scene: scene,
+          foil: widget.soundAndMovement,
           round: round,
           onStartRoundAgain: round == null
               ? null
@@ -1137,9 +1139,15 @@ class _SteadyHeight extends StatelessWidget {
 
 /// The break screen route in the player theme, following high contrast.
 class _MomentsBreakPage extends StatelessWidget {
-  const new({required this.scene, this.round, this.onStartRoundAgain});
+  const new({
+    required this.scene,
+    this.round,
+    this.onStartRoundAgain,
+    this.foil = false,
+  });
 
   final ImageProvider scene;
+  final bool foil;
   final int? round;
   final VoidCallback? onStartRoundAgain;
 
@@ -1153,6 +1161,7 @@ class _MomentsBreakPage extends StatelessWidget {
       ),
       child: MomentsBreakView(
         scene: scene,
+        foil: foil,
         round: round,
         onStartRoundAgain: onStartRoundAgain,
         // The board underneath was never touched: the same pictures, in the

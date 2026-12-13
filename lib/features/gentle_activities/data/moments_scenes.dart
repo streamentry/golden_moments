@@ -53,12 +53,6 @@ const _fullSetScenes = {
   'work-farm',
 };
 
-/// The scenes whose own sound and movement are in the app. Only these get
-/// the foil in play (DESIGN.md › Pictures with sound and movement), so the
-/// app never marks what it does not have. Add a scene here when its sound
-/// and movement land; every one must be in the full set tier.
-const momentsScenesWithSoundAndMovement = <String>{};
-
 /// The light a scene is painted in; it words the title at the end of the scene.
 enum MomentsSceneTime { morning, noon, afternoon, evening }
 
@@ -144,8 +138,11 @@ class MomentsScene {
     _ => null,
   };
 
-  /// Its own sound and movement are in the app: play shows the foil.
-  bool get soundAndMovement => momentsScenesWithSoundAndMovement.contains(id);
+  /// A scene with sound and movement (the full set tier): the scene list
+  /// shows it as a foil card and every screen of its play shows the foil
+  /// (Tuấn, 2026-12-13: marked by tier, ahead of the sound and movement
+  /// itself, which must land before release).
+  bool get soundAndMovement => tier == MomentsSceneTier.fullSet;
 }
 
 /// The scene Start plays: a random one that is [MomentsScene.ready], from the

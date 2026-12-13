@@ -21,7 +21,11 @@ class MomentsBreakView extends StatelessWidget {
     super.key,
     this.round,
     this.onStartRoundAgain,
+    this.foil = false,
   });
+
+  /// A scene with sound and movement: the picture gets the foil.
+  final bool foil;
 
   final ImageProvider scene;
   final VoidCallback onCarryOn;
@@ -41,6 +45,7 @@ class MomentsBreakView extends StatelessWidget {
     final waiting = round;
     return MomentsSceneLayout(
       scene: scene,
+      foil: foil,
       children: [
         Semantics(
           header: true,
