@@ -37,23 +37,20 @@ String momentsLevelValue(AppLocalizations l10n, GentlePreferences prefs) {
 /// "Support level": one card of six choices, the chosen one ticked.
 ///
 /// Picking a row saves the existing comfort choices at once. Levels 5 and 6
-/// are shown on a phone, greyed with "Only on iPad", so the carer knows they
-/// exist; a phone that already has one saved shows it as chosen and keeps it.
+/// are shown greyed with "Coming soon", on every device, so the carer knows
+/// they are planned; a board of 4 or 6 pairs saved earlier plays as 3 pairs
+/// and shows the matching level 2 or 4 as chosen.
 class MomentsSupportLevelPage extends StatefulWidget {
   const new({
     super.key,
     this.store = const GentlePreferencesStore(),
     this.onChanged,
-    @visibleForTesting this.tabletOverride,
   });
 
   final GentlePreferencesStore store;
 
   /// Called after a choice was saved (the split view refreshes its list).
   final VoidCallback? onChanged;
-
-  /// Tests force the answer; otherwise the shortest screen side decides.
-  final bool? tabletOverride;
 
   @override
   State<MomentsSupportLevelPage> createState() =>
@@ -76,7 +73,7 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
 
   Future<void> _choose(SupportLevel level) async {
     final current = _prefs;
-    if (current == null) return;
+    if (current == null || level.comingSoon) return;
     final next = level.applyTo(current);
     if (next == current) return;
     final saved = await widget.store.save(next);
@@ -90,8 +87,6 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final prefs = _prefs;
-    final tablet =
-        widget.tabletOverride ?? MomentsFormFactor.from(context).isTablet;
     final chosen = prefs == null ? null : SupportLevel.of(prefs);
     return MomentsCarerScaffold(
       title: l10n.momentsSupportLevel,
@@ -105,11 +100,8 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
                 MomentsCarerRow(
                   title: momentsLevelLabel(l10n, level),
                   selected: level == chosen,
-                  // A level already saved stays usable on a phone.
-                  disabled: level.needsTablet && !tablet && level != chosen,
-                  subtitle: level.needsTablet && !tablet && level != chosen
-                      ? l10n.momentsOnlyOnIpad
-                      : null,
+                  disabled: level.comingSoon,
+                  subtitle: level.comingSoon ? l10n.momentsComingSoon : null,
                   onTap: () => unawaited(_choose(level)),
                 ),
             ],

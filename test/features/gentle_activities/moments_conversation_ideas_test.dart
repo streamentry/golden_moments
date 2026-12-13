@@ -269,15 +269,23 @@ void main() {
     testWidgets('the Today session reads it for its picture moments', (
       tester,
     ) async {
-      await _pumpPlayer(
+      await _pumpScene(
         tester,
-        const TodaySessionPage(initial: TodayStep.moment1),
+        const TodaySessionPage(
+          resume: TodayProgress(TodayStep.moment1, sceneId: 'garden-cottage'),
+        ),
       );
       expect(_box, findsOneWidget);
       await _store.save(enabled: false);
-      await _pumpPlayer(
+      await _pumpScene(
         tester,
-        TodaySessionPage(key: UniqueKey(), initial: TodayStep.look3),
+        TodaySessionPage(
+          key: UniqueKey(),
+          resume: const TodayProgress(
+            TodayStep.look3,
+            sceneId: 'garden-cottage',
+          ),
+        ),
       );
       expect(_box, findsNothing);
       expect(find.text('That’s all for today'), findsOneWidget);

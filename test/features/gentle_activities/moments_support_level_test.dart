@@ -23,13 +23,12 @@ const _rows = [
 
 Future<void> _pump(
   WidgetTester tester, {
-  bool? tablet,
   Size size = const Size(390, 844),
   double textScale = 1,
   Locale locale = const Locale('en'),
 }) => pumpCarer(
   tester,
-  MomentsSupportLevelPage(tabletOverride: tablet),
+  const MomentsSupportLevelPage(),
   size: size,
   textScale: textScale,
   locale: locale,
@@ -72,20 +71,23 @@ void main() {
     expect(levelOf(3, up: true), 2);
     expect(levelOf(2, up: false), 3);
     expect(levelOf(3, up: false), 4);
-    expect(levelOf(4, up: true), 5);
-    expect(levelOf(4, up: false), 5);
-    expect(levelOf(6, up: false), 6);
+    // Levels 5 and 6 are not offered: 4 or 6 pairs play as 3 pairs, face up
+    // or down as saved.
+    expect(levelOf(4, up: true), 2);
+    expect(levelOf(4, up: false), 4);
+    expect(levelOf(6, up: true), 2);
+    expect(levelOf(6, up: false), 4);
   });
 
-  test('levels 5 and 6 keep the saved face-up choice', () {
-    const down = GentlePreferences(keepVisible: false);
-    final next = SupportLevel.all[5].applyTo(down);
-    expect(next.pairs, 6);
-    expect(next.keepVisible, isFalse);
+  test('only levels 5 and 6 are coming soon', () {
+    expect(
+      [for (final l in SupportLevel.all) l.comingSoon],
+      [false, false, false, false, true, true],
+    );
   });
 
   testWidgets('shows the title, the line and all six rows', (tester) async {
-    await _pump(tester, tablet: false);
+    await _pump(tester);
     expect(find.text('Support level'), findsOneWidget);
     expect(
       find.text('Start easy. You can change it any time; nothing is lost.'),
@@ -99,7 +101,7 @@ void main() {
 
   testWidgets('picking a row saves it and moves the tick', (tester) async {
     final handle = tester.ensureSemantics();
-    await _pump(tester, tablet: false);
+    await _pump(tester);
     expect(_selected(tester, _rows[0]), isTrue);
 
     await tester.tap(find.text(_rows[3]));
@@ -113,7 +115,7 @@ void main() {
 
   testWidgets('picking a level changes nothing else', (tester) async {
     await _store.save(const GentlePreferences(highContrast: true));
-    await _pump(tester, tablet: false);
+    await _pump(tester);
     await tester.tap(find.text(_rows[1]));
     await tester.pumpAndSettle();
     final saved = await _store.load();
@@ -121,54 +123,54 @@ void main() {
     expect(saved.pairs, 3);
   });
 
-  testWidgets('on a phone levels 5 and 6 are greyed with Only on iPad', (
+  for (final size in [const Size(390, 844), const Size(820, 1180)]) {
+    testWidgets('levels 5 and 6 say Coming soon and cannot be chosen on '
+        '${size.width.toInt()} wide', (tester) async {
+      final handle = tester.ensureSemantics();
+      await _pump(tester, size: size);
+      expect(find.text('Coming soon'), findsNWidgets(2));
+      expect(find.text('Only on iPad'), findsNothing);
+      for (final row in [_rows[4], _rows[5]]) {
+        expect(_node(tester, row).flagsCollection.isEnabled, Tristate.isFalse);
+        await tester.tap(find.text(row));
+        await tester.pumpAndSettle();
+      }
+      expect((await _store.load()).pairs, 2);
+      handle.dispose();
+    });
+  }
+
+  testWidgets('a saved level 6 plays as level 2 and the data is kept', (
     tester,
   ) async {
     final handle = tester.ensureSemantics();
+    await _store.save(const GentlePreferences(pairs: 6));
     await _pump(tester);
-    expect(find.text('Only on iPad'), findsNWidgets(2));
-    expect(_node(tester, _rows[4]).flagsCollection.isEnabled, Tristate.isFalse);
-    // Tapping one does not save it.
-    await tester.tap(find.text(_rows[4]));
-    await tester.pumpAndSettle();
-    expect((await _store.load()).pairs, 2);
+    expect(_selected(tester, _rows[1]), isTrue);
+    expect(_selected(tester, _rows[5]), isFalse);
+    final saved = await _store.load();
+    expect((saved.pairs, saved.keepVisible), (6, true));
     handle.dispose();
   });
 
-  testWidgets('on an iPad levels 5 and 6 can be chosen', (tester) async {
-    await _pump(tester, size: const Size(820, 1180));
-    expect(find.text('Only on iPad'), findsNothing);
-    await tester.tap(find.text(_rows[5]));
-    await tester.pumpAndSettle();
-    expect((await _store.load()).pairs, 6);
-  });
-
-  testWidgets('a phone with 6 pairs saved shows level 6 and keeps it', (
-    tester,
-  ) async {
+  testWidgets('a saved level 5 face down shows level 4', (tester) async {
     final handle = tester.ensureSemantics();
-    await _store.save(const GentlePreferences(pairs: 6, keepVisible: false));
+    await _store.save(const GentlePreferences(pairs: 4, keepVisible: false));
     await _pump(tester);
-    expect(_selected(tester, _rows[5]), isTrue);
-    // Level 5 stays greyed; the chosen level is not.
-    expect(find.text('Only on iPad'), findsOneWidget);
-    await tester.tap(find.text(_rows[5]));
-    await tester.pumpAndSettle();
-    final saved = await _store.load();
-    expect((saved.pairs, saved.keepVisible), (6, false));
+    expect(_selected(tester, _rows[3]), isTrue);
     handle.dispose();
   });
 
   testWidgets('Vietnamese copy is used', (tester) async {
-    await _pump(tester, tablet: false, locale: const Locale('vi'));
+    await _pump(tester, locale: const Locale('vi'));
     expect(find.text('Mức hỗ trợ'), findsOneWidget);
     expect(find.text('1 · 4 hình, để ngửa'), findsOneWidget);
     expect(find.text('3 · 4 hình, úp xuống'), findsOneWidget);
-    expect(find.text('Chỉ có trên iPad'), findsNWidgets(2));
+    expect(find.text('Sắp có'), findsNWidgets(2));
   });
 
   testWidgets('no capitals anywhere', (tester) async {
-    await _pump(tester, tablet: false);
+    await _pump(tester);
     expectNoAllCapsText(tester);
   });
 

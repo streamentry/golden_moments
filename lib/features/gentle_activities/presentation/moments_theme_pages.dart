@@ -35,10 +35,14 @@ class MomentsThemePickerPage extends StatefulWidget {
     required this.activity,
     super.key,
     this.store = const MomentsFirstRunStore(),
+    this.scenesOf = momentsScenesOf,
   });
 
   final MomentsThemeActivity activity;
   final MomentsFirstRunStore store;
+
+  /// The scenes of a theme; replaceable in tests.
+  final List<MomentsScene> Function(MomentsTheme) scenesOf;
 
   @override
   State<MomentsThemePickerPage> createState() => _MomentsThemePickerPageState();
@@ -77,6 +81,7 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
       MomentsSceneListView(
         activity: widget.activity,
         themes: momentsThemesInterestsFirst(momentsThemes, _interests),
+        scenesOf: widget.scenesOf,
         onBack: () => Navigator.of(context).pop(),
         onChoose: (scene) => _choose(context, scene),
       ),
