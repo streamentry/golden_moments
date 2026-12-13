@@ -340,10 +340,20 @@
         "assets/live/garden-pond/layer_pond.webp",
         "assets/live/garden-pond/layer_sky.webp",
         "assets/live/garden-pond/layers.json",
-        "assets/live/garden-pond/scene.json"
+        "assets/live/garden-pond/scene.json",
+        "assets/live/travel-ferry/layer_blossom.webp",
+        "assets/live/travel-ferry/layer_canopy.webp",
+        "assets/live/travel-ferry/layer_distance.webp",
+        "assets/live/travel-ferry/layer_ferry.webp",
+        "assets/live/travel-ferry/layer_jetty.webp",
+        "assets/live/travel-ferry/layer_reeds.webp",
+        "assets/live/travel-ferry/layer_river.webp",
+        "assets/live/travel-ferry/layer_sky.webp",
+        "assets/live/travel-ferry/layers.json",
+        "assets/live/travel-ferry/scene.json"
       ],
-      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene, nine depth layers of the Pier scene (seaside-pier) and ten depth layers of the Lawn and pond scene (garden-pond) (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer's scene pipeline (pixels the model added that are not in the painting are cut, and gaps in the ground are filled from the painting); layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
-      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier and Lawn and pond, GM_REDESIGN only).",
+      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene, nine depth layers of the Pier scene (seaside-pier) ten depth layers of the Lawn and pond scene (garden-pond) and eight depth layers of the River ferry scene (travel-ferry) (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer's scene pipeline (pixels the model added that are not in the painting are cut, and gaps in the ground are filled from the painting); layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond and River ferry, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "a person's review date"
@@ -372,10 +382,15 @@
         "assets/live/garden-pond/bgm.m4a",
         "assets/live/garden-pond/bird_blackcap_a.m4a",
         "assets/live/garden-pond/bird_sparrow_a.m4a",
-        "assets/live/garden-pond/bird_wren_a.m4a"
+        "assets/live/garden-pond/bird_wren_a.m4a",
+        "assets/live/travel-ferry/amb.m4a",
+        "assets/live/travel-ferry/bgm.m4a",
+        "assets/live/travel-ferry/bird_gull_a.m4a",
+        "assets/live/travel-ferry/bird_gull_c.m4a",
+        "assets/live/travel-ferry/bird_sparrow_a.m4a"
       ],
-      "source": "bgm.m4a (Rocky bay, Pier and Lawn and pond, one track each): instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds synthesised for this app, sea levelled to -28 LUFS; Lawn and pond's amb.m4a is a breeze in the leaves, synthesised for this app and levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888; Lawn and pond uses the sparrow 861888, the blackcap 827197 and the wren 853671).",
-      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier and Lawn and pond, GM_REDESIGN only).",
+      "source": "bgm.m4a (Rocky bay, Pier, Lawn and pond and River ferry, one track each): instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds synthesised for this app, sea levelled to -28 LUFS; Lawn and pond's amb.m4a is a breeze in the leaves and River ferry's amb.m4a is river water lapping at posts, both synthesised for this app and levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888; Lawn and pond uses the sparrow 861888, the blackcap 827197 and the wren 853671; River ferry uses the gulls 510917 and 507380 and the sparrow 861888).",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond and River ferry, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "Suno plan terms and the account's commercial-use right at the time of generation",

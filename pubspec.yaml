@@ -92,6 +92,7 @@ flutter:
     - assets/live/garden-pond/
     - assets/live/seaside-bay/
     - assets/live/seaside-pier/
+    - assets/live/travel-ferry/
   shaders:
     - shaders/live_sea.frag
     - shaders/live_shore.frag
