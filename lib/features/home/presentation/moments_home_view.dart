@@ -28,6 +28,7 @@ class MomentsHomeView extends StatelessWidget {
     this.onContinue,
     this.onStartAgain,
     this.riseIn = false,
+    this.scene = momentsHomeScene,
   }) : assert(
          todayRound == null || (onContinue != null && onStartAgain != null),
          'An unfinished Today session needs Continue and Start again.',
@@ -56,6 +57,12 @@ class MomentsHomeView extends StatelessWidget {
   /// the same picture, fit and alignment as the loading screen, so it does
   /// not move.
   final bool riseIn;
+
+  /// The picture behind Home: the first corner picture of the scene Start
+  /// (or Continue) plays, so the session opens on what Home showed. The
+  /// garden scene is the loading screen's picture; when [scene] differs and
+  /// [riseIn] is set, [scene] fades in over it as Home appears.
+  final ImageProvider scene;
 
   @override
   Widget build(BuildContext context) {
@@ -160,21 +167,32 @@ class MomentsHomeView extends StatelessWidget {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          const MomentsSceneImage(
-            image: momentsHomeScene,
-            alignment: Alignment.topCenter,
-          ),
-          // A soft shade under the status bar and the chip.
+          _HomeScene(scene: scene, fadeIn: riseIn),
+          // A soft shade under the status bar and the chip, then the
+          // picture melts into the scene background behind the sheet.
           DecoratedBox(
             decoration: BoxDecoration(
               gradient: LinearGradient(
                 begin: Alignment.topCenter,
-                end: Alignment.center,
+                end: Alignment.bottomCenter,
                 colors: [
-                  scheme.surfaceContainerLowest.withValues(
-                    alpha: gmMSceneShadeOpacity,
-                  ),
-                  scheme.surfaceContainerLowest.withValues(alpha: 0),
+                  for (final alpha in const [
+                    gmMSceneShadeOpacity,
+                    gmMHomeShadeMid,
+                    0.0,
+                    0.0,
+                    gmMHomeFadeMid,
+                    1.0,
+                  ])
+                    scheme.surfaceContainerLowest.withValues(alpha: alpha),
+                ],
+                stops: const [
+                  0,
+                  gmMHomeShadeMidStop,
+                  gmMHomeShadeEnd,
+                  gmMHomeFadeStart,
+                  gmMHomeFadeMidStop,
+                  gmMHomeFadeEnd,
                 ],
               ),
             ),
@@ -237,11 +255,8 @@ class MomentsHomeView extends StatelessWidget {
       backgroundColor: scheme.surface,
       body: Row(
         children: [
-          const Expanded(
-            child: MomentsSceneImage(
-              image: momentsHomeScene,
-              alignment: Alignment.topCenter,
-            ),
+          Expanded(
+            child: _HomeScene(scene: scene, fadeIn: riseIn),
           ),
           Expanded(
             child: SafeArea(
@@ -413,3 +428,44 @@ class _RiseState extends State<_Rise> with SingleTickerProviderStateMixin {
 }
 
 String _gardenTitle(AppLocalizations l10n) => l10n.momentsThemeGarden;
+
+/// The Home picture: [scene] over the garden of the loading screen. When
+/// [fadeIn] and the two differ, [scene] fades in once over the garden
+/// (instantly with Reduce Motion); otherwise it simply shows.
+class _HomeScene extends StatelessWidget {
+  const new({required this.scene, required this.fadeIn});
+
+  final ImageProvider scene;
+  final bool fadeIn;
+
+  @override
+  Widget build(BuildContext context) {
+    final picture = MomentsSceneImage(
+      key: ValueKey(scene),
+      image: scene,
+      alignment: Alignment.topCenter,
+    );
+    if (!fadeIn || scene == momentsHomeScene) return picture;
+    final instant = MediaQuery.disableAnimationsOf(context);
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        const MomentsSceneImage(
+          image: momentsHomeScene,
+          alignment: Alignment.topCenter,
+        ),
+        TweenAnimationBuilder<double>(
+          key: ValueKey(scene),
+          tween: Tween(begin: instant ? 1 : 0, end: 1),
+          duration: instant
+              ? Duration.zero
+              : const Duration(milliseconds: gmMDurationTransition),
+          curve: gmMCurve,
+          builder: (context, opacity, child) =>
+              Opacity(opacity: opacity, child: child),
+          child: picture,
+        ),
+      ],
+    );
+  }
+}

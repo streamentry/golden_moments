@@ -74,6 +74,7 @@ Future<void> _open(
   Locale locale = const Locale('en'),
   Random? random,
   List<MomentsScene> scenes = momentsScenes,
+  MomentsScene? scene,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -100,6 +101,7 @@ Future<void> _open(
                 MaterialPageRoute(
                   builder: (_) => TodaySessionPage(
                     resume: resume,
+                    scene: scene,
                     random: random,
                     scenes: scenes,
                     pairsBuilder: _fakePairs,
@@ -146,6 +148,14 @@ void main() {
       final saved = (await _saved())!;
       expect(momentsScenes.map((s) => s.id), contains(saved.sceneId));
       expect(saved.step, TodayStep.round1);
+    });
+
+    testWidgets('or plays the one Home already shows', (tester) async {
+      await const MomentsFirstRunStore().saveInterests(['music']);
+      final cottage = momentsScenes.firstWhere((s) => s.id == _cottage);
+      await _open(tester, random: Random(3), scene: cottage);
+      expect((await _saved())!.sceneId, _cottage);
+      expect(await const TodayProgressStore().loadLastScene(), _cottage);
     });
 
     testWidgets('and remembers it, so the next Start can pick another', (

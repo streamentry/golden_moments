@@ -111,6 +111,7 @@ class MomentsSceneLayout extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         if (withPicture) _picture(rounded: rounded),
+        if (withPicture) const _TopShade(),
         if (onBack != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
@@ -143,9 +144,10 @@ class MomentsSceneLayout extends StatelessWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        if (!whole)
-          _picture(rounded: false)
-        else if (sceneBackground != null)
+        if (!whole) ...[
+          _picture(rounded: false),
+          const _TopShade(),
+        ] else if (sceneBackground != null)
           ColoredBox(color: sceneBackground!),
         LayoutBuilder(
           builder: (context, viewport) => SingleChildScrollView(
@@ -334,5 +336,31 @@ class MomentsSceneLayout extends StatelessWidget {
     return label == null
         ? ExcludeSemantics(child: picture)
         : Semantics(label: label, image: true, child: picture);
+  }
+}
+
+/// A shade under the status bar at the top of a scene picture (hi-fi 3b), so
+/// the time and the Back button stay legible on a bright picture.
+class _TopShade extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
+    final shade = Theme.of(context).colorScheme.surfaceContainerLowest;
+    return IgnorePointer(
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [
+              shade.withValues(alpha: gmMPictureShadeOpacity),
+              shade.withValues(alpha: 0),
+            ],
+            stops: const [0, gmMPictureShadeEnd],
+          ),
+        ),
+      ),
+    );
   }
 }

@@ -1088,6 +1088,21 @@ const double gmMChoiceFigure = 148;
 const double gmMInterestPhoto = 104;
 // Shade over the top of a scene so the status bar and chips stay legible.
 const double gmMSceneShadeOpacity = 0.6;
+// Player Home (hi-fi 2a): the scene shade under the status bar and the chip
+// (0.6 at the top, 0.2 at 8 %, gone at 16 % of the screen), then the
+// picture melts into the scene background: clear at half the screen, 0.55
+// at 68 %, solid at 84 %.
+const double gmMHomeShadeMid = 0.2;
+const double gmMHomeShadeMidStop = 0.08;
+const double gmMHomeShadeEnd = 0.16;
+const double gmMHomeFadeStart = 0.5;
+const double gmMHomeFadeMid = 0.55;
+const double gmMHomeFadeMidStop = 0.68;
+const double gmMHomeFadeEnd = 0.84;
+// A scene picture above content (break, picture moment; hi-fi 3b): a shade
+// under the status bar, 0.55 at the top edge, gone at 14 % of the picture.
+const double gmMPictureShadeOpacity = 0.55;
+const double gmMPictureShadeEnd = 0.14;
 // The barrier behind a centred card (the iPad carer gate) dims the whole
 // screen, picture included, by this much.
 const double gmMScrimOpacity = 0.6;
