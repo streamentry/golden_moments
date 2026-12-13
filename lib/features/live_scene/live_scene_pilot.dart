@@ -27,13 +27,13 @@ const _audioDir = 'live/seaside-bay';
 /// How far each layer travels with the camera (0 = still, 1 = nearest).
 const _depth = <String, double>{
   'sky': 0,
-  'distance': 0.1,
-  'sea': 0.22,
-  'buoy': 0.27,
-  'dolphin': 0.25,
-  'beach': 0.42,
-  'foreground': 0.68,
-  'grass': 0.8,
+  'distance': 0.08,
+  'sea': 0.2,
+  'buoy': 0.25,
+  'dolphin': 0.23,
+  'beach': 0.4,
+  'foreground': 0.7,
+  'grass': 0.85,
   'flowers': 1,
   'branches': 1,
 };
@@ -61,6 +61,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
   final _rng = math.Random();
 
   ui.FragmentProgram? _program;
+  ui.FragmentProgram? _shore;
   _Scene? _scene;
 
   final _bgm = AudioPlayer();
@@ -90,6 +91,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
 
   Future<void> _load() async {
     final program = await ui.FragmentProgram.fromAsset('shaders/live_sea.frag');
+    final shore = await ui.FragmentProgram.fromAsset('shaders/live_shore.frag');
     final scene = await _Scene.load();
     if (!mounted) {
       scene.dispose();
@@ -97,6 +99,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
     }
     setState(() {
       _program = program;
+      _shore = shore;
       _scene = scene;
     });
   }
@@ -236,6 +239,7 @@ class _LiveScenePilotState extends State<LiveScenePilot>
   @override
   Widget build(BuildContext context) {
     final program = _program;
+    final shore = _shore;
     final scene = _scene;
     final reduce = MediaQuery.disableAnimationsOf(context);
     final motion = _motionOn && !reduce;
@@ -245,10 +249,11 @@ class _LiveScenePilotState extends State<LiveScenePilot>
       body: Stack(
         fit: StackFit.expand,
         children: [
-          if (program != null && scene != null)
+          if (program != null && shore != null && scene != null)
             CustomPaint(
               painter: _ScenePainter(
                 sea: program.fragmentShader(),
+                shore: shore.fragmentShader(),
                 scene: scene,
                 time: _time,
                 motion: motion,
@@ -322,10 +327,14 @@ class _Layer {
 }
 
 class _Scene {
-  new(this.canvas, this.layers);
+  new(this.canvas, this.layers, this.water);
 
   final Size canvas;
   final Map<String, _Layer> layers;
+
+  /// Shallow water on the beach layer (same box): R waterline distance,
+  /// G ripple mask.
+  final ui.Image water;
 
   static Future<ui.Image> _image(String name) async {
     final data = await rootBundle.load('$_dir/$name');
@@ -358,13 +367,14 @@ class _Scene {
     );
     return _Scene(Size(size[0].toDouble(), size[1].toDouble()), {
       for (final l in layers) l.name: l,
-    });
+    }, await _image('water_beach.png'));
   }
 
   void dispose() {
     for (final l in layers.values) {
       l.image.dispose();
     }
+    water.dispose();
   }
 }
 
@@ -401,6 +411,7 @@ typedef _View = ({double scale, Offset origin});
 class _ScenePainter extends CustomPainter {
   new({
     required this.sea,
+    required this.shore,
     required this.scene,
     required this.time,
     required this.motion,
@@ -409,6 +420,7 @@ class _ScenePainter extends CustomPainter {
   }) : super(repaint: time);
 
   final ui.FragmentShader sea;
+  final ui.FragmentShader shore;
   final _Scene scene;
   final ValueNotifier<double> time;
   final bool motion;
@@ -416,7 +428,7 @@ class _ScenePainter extends CustomPainter {
   final int Function() jumpSeed;
 
   static const double _tau = math.pi * 2;
-  static const double _overscan = 1.07; // room for near layers to travel
+  static const double _overscan = 1.13; // room for near layers to travel
   final _paint = Paint()..filterQuality = FilterQuality.medium;
 
   @override
@@ -431,8 +443,8 @@ class _ScenePainter extends CustomPainter {
 
     // Camera: a slow drift sideways and up, and a slow breath in and out.
     final cam = Offset(
-      math.sin(_tau * t / 22) * size.width * 0.016,
-      math.sin(_tau * t / 15 + 0.6) * size.height * 0.005,
+      math.sin(_tau * t / 22) * size.width * 0.042,
+      math.sin(_tau * t / 15 + 0.6) * size.height * 0.008,
     );
     final breath = 0.5 - 0.5 * math.cos(_tau * t / 30);
 
@@ -454,7 +466,7 @@ class _ScenePainter extends CustomPainter {
     _sea(canvas, l['sea']!, view('sea'), t, m);
     _buoy(canvas, l['buoy']!, view('buoy'), t, m);
     _dolphin(canvas, l['dolphin']!, view('dolphin'), size);
-    _rigid(canvas, l['beach']!, view('beach'));
+    _beach(canvas, l['beach']!, view('beach'), t, m);
     _rigid(canvas, l['foreground']!, view('foreground'));
     _plants(canvas, l['grass']!, view('grass'), t, m, 26);
     _plants(canvas, l['flowers']!, view('flowers'), t, m, 22);
@@ -504,6 +516,20 @@ class _ScenePainter extends CustomPainter {
       ..setFloat(5, m)
       ..setImageSampler(0, l.image);
     canvas.drawRect(dst, Paint()..shader = sea);
+  }
+
+  void _beach(Canvas canvas, _Layer l, _View v, double t, double m) {
+    final dst = _dst(l, v);
+    shore
+      ..setFloat(0, dst.left)
+      ..setFloat(1, dst.top)
+      ..setFloat(2, dst.width)
+      ..setFloat(3, dst.height)
+      ..setFloat(4, t)
+      ..setFloat(5, m)
+      ..setImageSampler(0, l.image)
+      ..setImageSampler(1, scene.water);
+    canvas.drawRect(dst, Paint()..shader = shore);
   }
 
   /// The buoy bobs every 3 s and leans a little with the swell.
