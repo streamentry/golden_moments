@@ -339,7 +339,7 @@
         "assets/live/seaside-bay/bird_song_b.m4a",
         "assets/live/seaside-bay/bird_sparrow_a.m4a"
       ],
-      "source": "bgm.m4a: instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds made for this app, sea levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /263786, /827197, /853671, /861888).",
+      "source": "bgm.m4a: instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds made for this app, sea levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888).",
       "used_by": "lib/features/live_scene/live_scene_pilot.dart (living picture of Rocky bay, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
