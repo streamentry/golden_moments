@@ -301,6 +301,51 @@
       "missing": [
         "Publisher rights sign-off for the app UI and inherited catalog/font artwork appearing inside captures; see the existing catalog-images, font-roboto and icon groups."
       ]
+    },
+    {
+      "id": "moments-live-scene-pictures",
+      "paths": [
+        "assets/live/seaside-bay/layer_beach.webp",
+        "assets/live/seaside-bay/layer_branches.webp",
+        "assets/live/seaside-bay/layer_buoy.webp",
+        "assets/live/seaside-bay/layer_distance.webp",
+        "assets/live/seaside-bay/layer_dolphin.webp",
+        "assets/live/seaside-bay/layer_flowers.webp",
+        "assets/live/seaside-bay/layer_foreground.webp",
+        "assets/live/seaside-bay/layer_grass.webp",
+        "assets/live/seaside-bay/layer_sea.webp",
+        "assets/live/seaside-bay/layer_sky.webp",
+        "assets/live/seaside-bay/layers.json",
+        "assets/live/seaside-bay/water_beach.png"
+      ],
+      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer; layers.json is written for this app. Owned by the app owner.",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living picture of Rocky bay, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-live-scene-sound",
+      "paths": [
+        "assets/live/seaside-bay/amb.m4a",
+        "assets/live/seaside-bay/bgm.m4a",
+        "assets/live/seaside-bay/splash_in.m4a",
+        "assets/live/seaside-bay/splash_out.m4a",
+        "assets/live/seaside-bay/bird_gull_a.m4a",
+        "assets/live/seaside-bay/bird_gull_b.m4a",
+        "assets/live/seaside-bay/bird_gull_c.m4a",
+        "assets/live/seaside-bay/bird_song_a.m4a",
+        "assets/live/seaside-bay/bird_song_b.m4a",
+        "assets/live/seaside-bay/bird_sparrow_a.m4a"
+      ],
+      "source": "bgm.m4a: instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds made for this app, sea levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /263786, /827197, /853671, /861888).",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living picture of Rocky bay, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "Suno plan terms and the account's commercial-use right at the time of generation",
+        "a person's review date"
+      ]
     }
   ]
 }

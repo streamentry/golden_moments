@@ -27,9 +27,13 @@ class MomentsPictureMomentView extends StatefulWidget {
     this.title,
     this.showIdeas = true,
     this.foil = false,
+    this.livePicture,
   });
 
   final ImageProvider scene;
+
+  /// The scene's living version, shown in place of [scene] when it has one.
+  final Widget? livePicture;
 
   /// "Round 1 of 3".
   final String roundLabel;
@@ -66,6 +70,7 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
     return MomentsSceneLayout(
       scene: widget.scene,
       foil: widget.foil,
+      livePicture: widget.livePicture,
       cornerActions: [
         MomentsRoundIconButton(
           icon: GmMIcon.pause,

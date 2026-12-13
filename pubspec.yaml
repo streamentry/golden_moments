@@ -88,6 +88,11 @@ flutter:
     - assets/images/moments/
     - assets/images/scenes/
     - assets/sounds/
+    # Living picture of Rocky bay (Moments, scenes with sound and movement).
+    - assets/live/seaside-bay/
+  shaders:
+    - shaders/live_sea.frag
+    - shaders/live_shore.frag
 
 flutter_launcher_icons:
   android: "launcher_icon"
