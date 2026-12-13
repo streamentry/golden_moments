@@ -317,10 +317,21 @@
         "assets/live/seaside-bay/layer_sky.webp",
         "assets/live/seaside-bay/layers.json",
         "assets/live/seaside-bay/scene.json",
-        "assets/live/seaside-bay/water_beach.png"
+        "assets/live/seaside-bay/water_beach.png",
+        "assets/live/seaside-pier/layer_beach.webp",
+        "assets/live/seaside-pier/layer_blossom.webp",
+        "assets/live/seaside-pier/layer_distance.webp",
+        "assets/live/seaside-pier/layer_gulls.webp",
+        "assets/live/seaside-pier/layer_hydrangeas.webp",
+        "assets/live/seaside-pier/layer_promenade.webp",
+        "assets/live/seaside-pier/layer_sea.webp",
+        "assets/live/seaside-pier/layer_sky.webp",
+        "assets/live/seaside-pier/layer_table.webp",
+        "assets/live/seaside-pier/layers.json",
+        "assets/live/seaside-pier/scene.json"
       ],
-      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer; layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
-      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living picture of Rocky bay, GM_REDESIGN only).",
+      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene and nine depth layers of the Pier scene (seaside-pier) (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer's scene pipeline (pixels the model added that are not in the painting are cut); layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay and Pier, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "a person's review date"
@@ -338,10 +349,16 @@
         "assets/live/seaside-bay/bird_gull_c.m4a",
         "assets/live/seaside-bay/bird_song_a.m4a",
         "assets/live/seaside-bay/bird_song_b.m4a",
-        "assets/live/seaside-bay/bird_sparrow_a.m4a"
+        "assets/live/seaside-bay/bird_sparrow_a.m4a",
+        "assets/live/seaside-pier/amb.m4a",
+        "assets/live/seaside-pier/bgm.m4a",
+        "assets/live/seaside-pier/bird_gull_a.m4a",
+        "assets/live/seaside-pier/bird_gull_b.m4a",
+        "assets/live/seaside-pier/bird_gull_c.m4a",
+        "assets/live/seaside-pier/bird_sparrow_a.m4a"
       ],
-      "source": "bgm.m4a: instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds made for this app, sea levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888).",
-      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living picture of Rocky bay, GM_REDESIGN only).",
+      "source": "bgm.m4a (Rocky bay and Pier, one track each): instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds synthesised for this app, sea levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888).",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay and Pier, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
         "Suno plan terms and the account's commercial-use right at the time of generation",

@@ -90,6 +90,7 @@ flutter:
     - assets/sounds/
     # Living picture of Rocky bay (Moments, scenes with sound and movement).
     - assets/live/seaside-bay/
+    - assets/live/seaside-pier/
   shaders:
     - shaders/live_sea.frag
     - shaders/live_shore.frag
