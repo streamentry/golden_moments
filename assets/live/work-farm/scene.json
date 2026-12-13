@@ -32,19 +32,14 @@
    ]
   },
   {
-   "name": "props",
-   "depth": 0.6,
-   "motion": "rigid"
-  },
-  {
    "name": "stubble",
-   "depth": 0.9,
+   "depth": 0.4,
    "motion": "bend",
    "bend_px": 6
   },
   {
    "name": "grass_left",
-   "depth": 1.0,
+   "depth": 0.5,
    "motion": "bend",
    "bend_px": 8
   }
@@ -71,5 +66,32 @@
   "accent_balance": 0.7,
   "bgm": "bgm.m4a",
   "ambience": "amb.m4a"
- }
+ },
+ "effects": [
+  {
+   "type": "birds",
+   "after": "sky",
+   "from": [
+    -80,
+    560
+   ],
+   "to": [
+    1760,
+    490
+   ],
+   "arc": 30,
+   "first_s": 8,
+   "every_s": [
+    35,
+    55
+   ],
+   "duration_s": 8,
+   "count": 5,
+   "spacing": 30,
+   "size": 22,
+   "flap_s": 0.5,
+   "opacity": 0.8,
+   "color": "#4a3428"
+  }
+ ]
 }
