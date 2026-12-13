@@ -162,4 +162,22 @@ void main() {
     expect(size.width, greaterThanOrEqualTo(gmMTileMin));
     expect(size.height, greaterThanOrEqualTo(gmMTileMin));
   });
+
+  testWidgets('on an iPad on its side a drag in the margins scrolls too', (
+    tester,
+  ) async {
+    await _pump(tester, size: const Size(1180, 820));
+    final list = find.byType(Scrollable).first;
+    final position = tester.state<ScrollableState>(list).position;
+    final column = tester.getRect(find.text('Choose a scene'));
+    // Well outside the centred column, in the green margin.
+    final margin = Offset(column.left / 2, 500);
+    expect(margin.dx, lessThan(column.left - gmMSheetInset));
+    await tester.dragFrom(margin, const Offset(0, -300));
+    await tester.pumpAndSettle();
+    expect(position.pixels, greaterThan(100));
+    // The column keeps its width.
+    final card = tester.getRect(find.byType(MomentsThemeCard).first);
+    expect(card.left, greaterThanOrEqualTo((1180 - gmMSheetMaxWidth) / 2));
+  });
 }
