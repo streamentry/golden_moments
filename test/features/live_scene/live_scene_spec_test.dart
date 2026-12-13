@@ -105,21 +105,20 @@ void main() {
         d.uri.pathSegments.where((s) => s.isNotEmpty).last,
     ]..sort();
 
-    test(
-      'bundles Rocky bay, Pier, Lawn and pond, River ferry and Village pond',
-      () {
-        expect(
-          bundledIds,
-          containsAll([
-            'animals-pond',
-            'garden-pond',
-            'seaside-bay',
-            'seaside-pier',
-            'travel-ferry',
-          ]),
-        );
-      },
-    );
+    test('bundles Rocky bay, Pier, Lawn and pond, River ferry, Village pond '
+        'and Wildlife park', () {
+      expect(
+        bundledIds,
+        containsAll([
+          'animals-pond',
+          'animals-safari',
+          'garden-pond',
+          'seaside-bay',
+          'seaside-pier',
+          'travel-ferry',
+        ]),
+      );
+    });
 
     for (final id in bundledIds) {
       test('$id: every file its scene.json names is bundled and listed', () {
@@ -437,6 +436,7 @@ void main() {
       expect(LiveSceneCatalog.ids, contains('garden-pond'));
       expect(LiveSceneCatalog.ids, contains('travel-ferry'));
       expect(LiveSceneCatalog.ids, contains('animals-pond'));
+      expect(LiveSceneCatalog.ids, contains('animals-safari'));
       expect(hasLiveScene('travel-station', enabled: true), isFalse);
     });
   });
