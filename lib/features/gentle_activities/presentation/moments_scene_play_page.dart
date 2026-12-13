@@ -332,7 +332,11 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
               : null,
           title: null,
           idea: _idea(2),
-          primary: l10n.momentsAllForToday,
+          // Only the Today session ends "for today"; a scene chosen from
+          // the list is simply done.
+          primary: widget.progressStore != null
+              ? l10n.momentsAllForToday
+              : l10n.commonDone,
         );
       case MomentsSceneStep.end:
         final cards = [
