@@ -139,6 +139,8 @@ class MomentsPairsView extends StatelessWidget {
             final boardWidget = _Board(view: this, metrics: metrics);
             final List<Widget> content;
             Widget? dockedIdea;
+            // iPad upright: the end buttons sit in the bottom block.
+            var finishDocked = false;
             if (!tablet) {
               content = [
                 heading,
@@ -169,74 +171,85 @@ class MomentsPairsView extends StatelessWidget {
                 ),
               ];
               // As the hi-fi: the idea sits at the bottom of the sheet and
-              // the board is centred in the room above it.
-              if (ideaBox != null && finish == null) {
-                dockedIdea = Center(
-                  child: SizedBox(width: metrics.width, child: ideaBox),
-                );
-              }
-            } else {
-              final column = ideaBox != null && ideaOpen;
-              final groupWidth =
-                  metrics.width + (column ? gmMSheetInset + gmMIdeaColumn : 0);
-              // Folded: the board stays centred and a compact Show sits where
-              // the column was, at its end side, level with the top of the
-              // board.
-              final folded = !column;
-              content = [
-                if (folded)
-                  Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
+              // the board is centred in the room above it. The bottom block
+              // always keeps the room of the open idea and of the end
+              // buttons, whichever is taller, so folding the idea or
+              // finishing the board never moves a tile (hi-fi: tiles never
+              // move). The end buttons take the idea's place there.
+              Widget room(Widget child) => Visibility(
+                visible: false,
+                maintainSize: true,
+                maintainAnimation: true,
+                maintainState: true,
+                child: child,
+              );
+              finishDocked = true;
+              dockedIdea = Center(
+                child: SizedBox(
+                  width: metrics.width,
+                  child: Stack(
+                    alignment: Alignment.bottomCenter,
                     children: [
-                      Center(
-                        child: SizedBox(width: metrics.width, child: heading),
-                      ),
-                      const SizedBox(height: gmMSheetInset),
-                      Row(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Expanded(child: SizedBox.shrink()),
-                          SizedBox(width: metrics.width, child: boardWidget),
-                          Expanded(
-                            child: Align(
-                              alignment: AlignmentDirectional.topEnd,
-                              child: showIdeas
-                                  ? MomentsOutlineButton(
-                                      compact: true,
-                                      label: l10n.momentsShow,
-                                      onTap: onToggleIdea,
-                                    )
-                                  : null,
+                      if (ideaBox != null)
+                        room(
+                          MomentsPromptBox(
+                            title: l10n.momentsConversationIdea,
+                            body: idea,
+                            action: MomentsOutlineButton(
+                              compact: true,
+                              label: l10n.momentsHide,
+                              onTap: onToggleIdea,
                             ),
                           ),
-                        ],
-                      ),
+                        ),
+                      room(_finish(l10n, placeholder: true)),
+                      ?finish ?? ideaBox,
                     ],
-                  )
-                else
-                  Center(
-                    child: SizedBox(
-                      width: groupWidth,
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          heading,
-                          const SizedBox(height: gmMSheetInset),
-                          Row(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              SizedBox(
-                                width: metrics.width,
-                                child: boardWidget,
-                              ),
-                              const SizedBox(width: gmMSheetInset),
-                              SizedBox(width: gmMIdeaColumn, child: ideaBox),
-                            ],
-                          ),
-                        ],
+                  ),
+                ),
+              );
+            } else {
+              // The board and the idea column are one centred group while
+              // ideas are on, open or folded: folded, a compact Show sits at
+              // the top of the column's place, so the board never moves.
+              final column = ideaBox != null;
+              final groupWidth =
+                  metrics.width + (column ? gmMSheetInset + gmMIdeaColumn : 0);
+              final ideaSlot = !column
+                  ? null
+                  : ideaOpen
+                  ? ideaBox
+                  : Align(
+                      alignment: AlignmentDirectional.topStart,
+                      child: MomentsOutlineButton(
+                        compact: true,
+                        label: l10n.momentsShow,
+                        onTap: onToggleIdea,
                       ),
+                    );
+              content = [
+                Center(
+                  child: SizedBox(
+                    width: groupWidth,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        heading,
+                        const SizedBox(height: gmMSheetInset),
+                        Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            SizedBox(width: metrics.width, child: boardWidget),
+                            if (ideaSlot != null) ...[
+                              const SizedBox(width: gmMSheetInset),
+                              SizedBox(width: gmMIdeaColumn, child: ideaSlot),
+                            ],
+                          ],
+                        ),
+                      ],
                     ),
                   ),
+                ),
               ];
             }
             // The top bar and the end buttons are pinned outside the scroll
@@ -296,8 +309,8 @@ class MomentsPairsView extends StatelessWidget {
                                                 ),
                                               ),
                                               // The board sits centred above
-                                              // the idea, which keeps to the
-                                              // bottom.
+                                              // the bottom block, which keeps
+                                              // to the bottom.
                                               child: Column(
                                                 mainAxisAlignment:
                                                     MainAxisAlignment
@@ -320,7 +333,7 @@ class MomentsPairsView extends StatelessWidget {
                                     ),
                               ),
                             ),
-                            if (finish != null)
+                            if (finish != null && !finishDocked)
                               Padding(
                                 padding: const EdgeInsets.fromLTRB(
                                   gmMSheetInset,
@@ -349,9 +362,9 @@ class MomentsPairsView extends StatelessWidget {
     );
   }
 
-  Widget _finish(AppLocalizations l10n) {
+  Widget _finish(AppLocalizations l10n, {bool placeholder = false}) {
     return Column(
-      key: finishKey,
+      key: placeholder ? null : finishKey,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: onCarryOn != null
           ? [MomentsPrimaryButton(label: l10n.momentsCarryOn, onTap: onCarryOn)]

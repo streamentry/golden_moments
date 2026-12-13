@@ -1011,6 +1011,12 @@ puts its value on its own line under the title, with the chevron at the end.
 - Transition: 200 ms, same curve (`gmMDurationTransition`).
 - Reduced motion: 0 ms, fades only. No translate/scale/flip/rotate.
 - Nothing animates on a timer or loop, except the three loading dots (below). No confetti, streaks, countdowns, stars.
+- Player screens (Home → scene list → play, Today) fade in over 200 ms (`MomentsPlayerRoute`); the page below never moves. The iOS edge swipe still goes back, following the finger. Carer pages keep the standard iOS push.
+- Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
+- A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
+- A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
+- The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
+- Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
 
 ### Loading screen
 

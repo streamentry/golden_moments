@@ -8,6 +8,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_scenes.da
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -62,7 +63,7 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
 
   void _choose(BuildContext context, MomentsScene scene) {
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
+      MomentsPlayerRoute<void>(
         builder: (_) =>
             MomentsScenePlayPage(scene: scene, activity: widget.activity),
       ),

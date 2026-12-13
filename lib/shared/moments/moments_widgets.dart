@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
+import 'package:golden_moments/shared/moments/moments_motion.dart';
 import 'package:material_ui/material_ui.dart';
 
 // ── Shared building blocks ──────────
@@ -150,12 +151,48 @@ class _Pressable extends StatefulWidget {
   State<_Pressable> createState() => _PressableState();
 }
 
-class _PressableState extends State<_Pressable> {
+class _PressableState extends State<_Pressable>
+    with SingleTickerProviderStateMixin {
   bool _pressed = false;
   bool _focused = false;
 
+  /// 0 at rest, 1 sunk onto the ledge. Driven by the finger, never a timer.
+  late final AnimationController _sink = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: gmMDurationFeedback),
+  );
+
+  @override
+  void dispose() {
+    _sink.dispose();
+    super.dispose();
+  }
+
+  bool _sinks(BuildContext context) =>
+      widget.edge != null && !MediaQuery.disableAnimationsOf(context);
+
   void _setPressed(bool value) {
     if (mounted && _pressed != value) setState(() => _pressed = value);
+  }
+
+  void _down() {
+    _setPressed(true);
+    if (_sinks(context)) _sink.forward();
+  }
+
+  /// A quick tap still sinks all the way before it comes back up, so the
+  /// press is felt even when the finger lifts at once.
+  void _up() {
+    _setPressed(false);
+    if (!_sinks(context)) return;
+    _sink.forward().whenCompleteOrCancel(() {
+      if (mounted && !_pressed) _sink.reverse();
+    });
+  }
+
+  void _cancel() {
+    _setPressed(false);
+    _sink.reverse();
   }
 
   ShapeBorder _shape(BorderSide side) => widget.radius == null
@@ -185,12 +222,39 @@ class _PressableState extends State<_Pressable> {
       decoration: ShapeDecoration(
         color: _pressed && enabled ? widget.pressedFill : widget.fill,
         shape: _shape(side),
-        shadows: edge == null
-            ? null
-            : [BoxShadow(color: edge, offset: const Offset(0, gmMLedge))],
       ),
       child: widget.child,
     );
+
+    if (edge != null) {
+      // The ledge stays put behind the face; held, the face sinks onto it
+      // and covers it (DESIGN.md › Motion). With Reduce Motion only the
+      // colour changes.
+      face = Stack(
+        fit: StackFit.passthrough,
+        clipBehavior: Clip.none,
+        children: [
+          Positioned.fill(
+            child: DecoratedBox(
+              decoration: ShapeDecoration(
+                shape: _shape(BorderSide.none),
+                shadows: [
+                  BoxShadow(color: edge, offset: const Offset(0, gmMLedge)),
+                ],
+              ),
+            ),
+          ),
+          AnimatedBuilder(
+            animation: _sink,
+            builder: (context, child) => Transform.translate(
+              offset: Offset(0, gmMCurve.transform(_sink.value) * gmMLedge),
+              child: child,
+            ),
+            child: face,
+          ),
+        ],
+      );
+    }
 
     if (_focused) {
       face = CustomPaint(
@@ -216,9 +280,9 @@ class _PressableState extends State<_Pressable> {
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: widget.onTap,
-        onTapDown: enabled ? (_) => _setPressed(true) : null,
-        onTapUp: enabled ? (_) => _setPressed(false) : null,
-        onTapCancel: enabled ? () => _setPressed(false) : null,
+        onTapDown: enabled ? (_) => _down() : null,
+        onTapUp: enabled ? (_) => _up() : null,
+        onTapCancel: enabled ? _cancel : null,
         excludeFromSemantics: true,
         child: face,
       ),
@@ -650,7 +714,13 @@ class MomentsPictureTile extends StatelessWidget {
               ),
       ),
     );
-    if (matched) picture = Opacity(opacity: gmMDimmedOpacity, child: picture);
+    // A found pair dims over 200 ms (DESIGN.md › Motion).
+    picture = AnimatedOpacity(
+      opacity: matched ? gmMDimmedOpacity : 1,
+      duration: _transition(context),
+      curve: gmMCurve,
+      child: picture,
+    );
 
     Widget tile = _Pressable(
       fill: selected ? scheme.inverseSurface : scheme.surfaceContainerHighest,
@@ -685,6 +755,11 @@ class MomentsPictureTile extends StatelessWidget {
       ),
     );
 
+    // Turning a tile over is a flip in place: it never moves or resizes.
+    tile = _Flip(
+      child: KeyedSubtree(key: ValueKey(faceDown), child: tile),
+    );
+
     if (matched) {
       tile = Stack(
         children: [
@@ -693,16 +768,21 @@ class MomentsPictureTile extends StatelessWidget {
             top: gmMTileInset,
             end: gmMTileInset,
             child: ExcludeSemantics(
-              child: _Badge(fill: scheme.tertiary, tick: scheme.onTertiary),
+              child: _Appear(
+                child: _Badge(fill: scheme.tertiary, tick: scheme.onTertiary),
+              ),
             ),
           ),
         ],
       );
     }
 
-    if (state == MomentsTileState.dimmed) {
-      tile = Opacity(opacity: gmMDimmedOpacity, child: tile);
-    }
+    tile = AnimatedOpacity(
+      opacity: state == MomentsTileState.dimmed ? gmMDimmedOpacity : 1,
+      duration: _transition(context),
+      curve: gmMCurve,
+      child: tile,
+    );
     // Fill the parent's space; in an unbounded parent fall back to the
     // smallest tile, square.
     return LayoutBuilder(
@@ -992,12 +1072,7 @@ class MomentsPromptBox extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     return Container(
-      padding: EdgeInsets.fromLTRB(
-        gmMBoxInset,
-        gmMBoxInset,
-        gmMBoxInset,
-        body == null ? gmMBoxInset : gmMSection,
-      ),
+      padding: const EdgeInsets.all(gmMBoxInset),
       decoration: BoxDecoration(
         color: scheme.surfaceContainerHigh,
         borderRadius: BorderRadius.circular(gmMRadiusBox),
@@ -1028,14 +1103,33 @@ class MomentsPromptBox extends StatelessWidget {
               ],
             ],
           ),
-          if (body case final body?) ...[
-            const SizedBox(height: gmMStack),
-            MomentsCappedText(
-              body,
-              style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
-              cap: gmMCapBody,
-            ),
-          ],
+          // Opening and folding grow and shrink the box over 200 ms; a new
+          // idea cross-fades in. Both are instant with Reduce Motion.
+          AnimatedSize(
+            duration: MediaQuery.disableAnimationsOf(context)
+                ? Duration.zero
+                : const Duration(milliseconds: gmMDurationTransition),
+            curve: gmMCurve,
+            alignment: AlignmentDirectional.topStart,
+            child: body == null
+                ? const SizedBox(width: double.infinity)
+                : Padding(
+                    padding: const EdgeInsets.only(
+                      top: gmMStack,
+                      bottom: gmMSection - gmMBoxInset,
+                    ),
+                    child: MomentsCrossFade(
+                      child: MomentsCappedText(
+                        body!,
+                        key: ValueKey(body),
+                        style: text.bodyLarge?.copyWith(
+                          color: scheme.onSurfaceVariant,
+                        ),
+                        cap: gmMCapBody,
+                      ),
+                    ),
+                  ),
+          ),
         ],
       ),
     );
@@ -1628,6 +1722,86 @@ class MomentsInterestTile extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+}
+
+Duration _transition(BuildContext context) =>
+    MediaQuery.disableAnimationsOf(context)
+    ? Duration.zero
+    : const Duration(milliseconds: gmMDurationTransition);
+
+/// Turns a tile over in place when its child's key changes: the old face
+/// narrows to an edge around the vertical axis, the new face opens out
+/// from it. 200 ms in all; instant with Reduce Motion. Only the face that
+/// is arriving can be tapped or is announced.
+class _Flip extends StatelessWidget {
+  const new({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedSwitcher(
+      duration: _transition(context),
+      layoutBuilder: (current, previous) =>
+          Stack(fit: StackFit.passthrough, children: [...previous, ?current]),
+      transitionBuilder: (child, animation) => AnimatedBuilder(
+        animation: animation,
+        child: child,
+        builder: (context, child) {
+          final t = animation.value;
+          final leaving = animation.status == AnimationStatus.reverse;
+          // Both faces use the same turn: edge-on at the half-way point.
+          final angle = (1 - gmMCurve.transform(t)) * math.pi;
+          return IgnorePointer(
+            ignoring: leaving,
+            child: ExcludeSemantics(
+              excluding: leaving,
+              child: Visibility(
+                visible: t >= 0.5,
+                maintainSize: true,
+                maintainAnimation: true,
+                maintainState: true,
+                child: Transform(
+                  alignment: Alignment.center,
+                  transform: Matrix4.identity()
+                    ..setEntry(3, 2, 0.001)
+                    ..rotateY(angle),
+                  child: child,
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+      child: child,
+    );
+  }
+}
+
+/// Fades its child in and lets it grow the last little way (0.8 to 1, no
+/// overshoot) over 150 ms when it first appears: the gold tick of a match.
+/// Instant with Reduce Motion.
+class _Appear extends StatelessWidget {
+  const new({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final still = MediaQuery.disableAnimationsOf(context);
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: still ? 1 : 0, end: 1),
+      duration: still
+          ? Duration.zero
+          : const Duration(milliseconds: gmMDurationFeedback),
+      curve: gmMCurve,
+      child: child,
+      builder: (context, t, child) => Opacity(
+        opacity: t,
+        child: Transform.scale(scale: 0.8 + 0.2 * t, child: child),
+      ),
     );
   }
 }
