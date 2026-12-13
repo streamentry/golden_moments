@@ -316,9 +316,10 @@
         "assets/live/seaside-bay/layer_sea.webp",
         "assets/live/seaside-bay/layer_sky.webp",
         "assets/live/seaside-bay/layers.json",
+        "assets/live/seaside-bay/scene.json",
         "assets/live/seaside-bay/water_beach.png"
       ],
-      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer; layers.json is written for this app. Owned by the app owner.",
+      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer; layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
       "used_by": "lib/features/live_scene/live_scene_pilot.dart (living picture of Rocky bay, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [

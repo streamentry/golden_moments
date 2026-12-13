@@ -1,0 +1,225 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
+import 'package:golden_moments/features/live_scene/live_scene_spec.dart';
+import 'package:material_ui/material_ui.dart';
+
+Map<String, dynamic> _bundled(String id) =>
+    jsonDecode(File('assets/live/$id/scene.json').readAsStringSync())
+        as Map<String, dynamic>;
+
+Map<String, dynamic> _minimal({List<Object?>? layers}) => {
+  'version': 1,
+  'id': 'garden-pond',
+  'layers':
+      layers ??
+      [
+        {'name': 'sky', 'depth': 0, 'motion': 'sky_drift'},
+      ],
+};
+
+void main() {
+  group('LiveSceneSpec.fromJson', () {
+    test('reads the bundled Rocky bay scene as it plays today', () {
+      final spec = LiveSceneSpec.fromJson(_bundled('seaside-bay'));
+
+      expect(spec.id, 'seaside-bay');
+      expect(spec.layers.map((l) => l.name), [
+        'sky',
+        'distance',
+        'sea',
+        'buoy',
+        'dolphin',
+        'beach',
+        'foreground',
+        'grass',
+        'flowers',
+        'branches',
+      ]);
+      expect(spec.layers.map((l) => l.motion), [
+        LiveMotion.skyDrift,
+        LiveMotion.rigid,
+        LiveMotion.waterShader,
+        LiveMotion.bob,
+        LiveMotion.leap,
+        LiveMotion.shoreShader,
+        LiveMotion.rigid,
+        LiveMotion.bend,
+        LiveMotion.bend,
+        LiveMotion.sway,
+      ]);
+      expect(spec.layers.map((l) => l.depth), [
+        0,
+        0.08,
+        0.2,
+        0.25,
+        0.23,
+        0.4,
+        0.7,
+        0.85,
+        1,
+        1,
+      ]);
+      final byName = {for (final l in spec.layers) l.name: l};
+      expect(byName['grass']!.bendPx, 26);
+      expect(byName['flowers']!.bendPx, 22);
+      expect(byName['branches']!.pivot, const Offset(-80, -60));
+      expect(byName['beach']!.water, 'water_beach.png');
+      expect((spec.driftX, spec.driftY, spec.breath), (0.028, 0.0053, 0.0093));
+
+      final leap = spec.leaper!.leap!;
+      expect(leap.firstSeconds, 6);
+      expect((leap.everyMin, leap.everyMax), (30, 50));
+      expect(leap.waterline, 842);
+      expect(
+        (leap.soundOut, leap.soundIn),
+        ('splash_out.m4a', 'splash_in.m4a'),
+      );
+      // Same arc as the hand-written pilot: halfway up it is 170 px higher.
+      const painted = Rect.fromLTWH(0, 0, 100, 100);
+      expect(leap.pose(painted, 0).centre, const Offset(280, 170));
+      expect(leap.pose(painted, 0.5).centre, const Offset(170, 0));
+      expect(leap.pose(painted, 1).angle, closeTo(-0.95, 1e-9));
+
+      expect(spec.bgm, 'bgm.m4a');
+      expect(spec.ambience, 'amb.m4a');
+      expect(spec.accents.map((a) => (a.file, a.weight)), [
+        ('bird_gull_a.m4a', 3),
+        ('bird_gull_b.m4a', 3),
+        ('bird_gull_c.m4a', 2),
+        ('bird_song_a.m4a', 1),
+        ('bird_song_b.m4a', 1),
+        ('bird_sparrow_a.m4a', 1),
+      ]);
+      expect((spec.accentEveryMin, spec.accentEveryMax), (9, 25));
+      expect((spec.accentVolumeMin, spec.accentVolumeMax), (0.15, 0.7));
+      expect(spec.accentBalance, 0.7);
+    });
+
+    test('every file the bundled scene names is bundled', () {
+      final spec = LiveSceneSpec.fromJson(_bundled('seaside-bay'));
+      final dir = liveSceneDir('seaside-bay');
+      final files = [
+        'layers.json',
+        for (final l in spec.layers) 'layer_${l.name}.webp',
+        for (final l in spec.layers)
+          if (l.water != null) l.water!,
+        ?spec.bgm,
+        ?spec.ambience,
+        for (final a in spec.accents) a.file,
+        ?spec.leaper?.leap?.soundOut,
+        ?spec.leaper?.leap?.soundIn,
+      ];
+      for (final f in files) {
+        expect(File('$dir/$f').existsSync(), isTrue, reason: f);
+      }
+    });
+
+    test('fills in defaults for a scene without sound or camera', () {
+      final spec = LiveSceneSpec.fromJson(_minimal());
+      expect(spec.bgm, isNull);
+      expect(spec.accents, isEmpty);
+      expect(spec.leaper, isNull);
+      expect(spec.driftX, 0.028);
+    });
+
+    test('rejects files this app cannot play', () {
+      void rejects(Map<String, dynamic> json) => expect(
+        () => LiveSceneSpec.fromJson(json),
+        throwsA(isA<FormatException>()),
+      );
+
+      rejects({..._minimal(), 'version': 2});
+      rejects({..._minimal(), 'id': ''});
+      rejects(_minimal(layers: []));
+      rejects(
+        _minimal(
+          layers: [
+            {'name': 'sky', 'depth': 0, 'motion': 'spin'},
+          ],
+        ),
+      );
+      rejects(
+        _minimal(
+          layers: [
+            {'name': 'sky', 'depth': 'far', 'motion': 'rigid'},
+          ],
+        ),
+      );
+      rejects(
+        _minimal(
+          layers: [
+            {'name': 'a', 'depth': 0, 'motion': 'rigid'},
+            {'name': 'a', 'depth': 1, 'motion': 'rigid'},
+          ],
+        ),
+      );
+      rejects(
+        _minimal(
+          layers: [
+            {'name': 'beach', 'depth': 0.4, 'motion': 'shore_shader'},
+          ],
+        ),
+      );
+      rejects(
+        _minimal(
+          layers: [
+            {'name': 'fish', 'depth': 0.2, 'motion': 'leap'},
+          ],
+        ),
+      );
+      rejects(
+        _minimal(
+          layers: [
+            {'name': 'tree', 'depth': 1, 'motion': 'sway'},
+          ],
+        ),
+      );
+    });
+  });
+
+  group('liveSceneIdsIn', () {
+    test('finds scenes by their bundled scene.json only', () {
+      expect(
+        liveSceneIdsIn([
+          'assets/live/seaside-bay/scene.json',
+          'assets/live/seaside-bay/layer_sky.webp',
+          'assets/live/garden-pond/layer_sky.webp',
+          'assets/live/scene.json',
+          'assets/live/a/b/scene.json',
+          'assets/images/scenes/seaside-bay_full.webp',
+        ]),
+        {'seaside-bay'},
+      );
+    });
+  });
+
+  group('hasLiveScene', () {
+    tearDown(() => LiveSceneCatalog.ids = const {});
+
+    test('is true for a bundled scene when living pictures are on', () {
+      LiveSceneCatalog.ids = {'seaside-bay'};
+      expect(hasLiveScene('seaside-bay', enabled: true), isTrue);
+    });
+
+    test('is false for a scene without a scene.json', () {
+      LiveSceneCatalog.ids = {'seaside-bay'};
+      expect(hasLiveScene('garden-pond', enabled: true), isFalse);
+    });
+
+    test('is false when living pictures are off', () {
+      LiveSceneCatalog.ids = {'seaside-bay'};
+      expect(hasLiveScene('seaside-bay', enabled: false), isFalse);
+    });
+
+    test('the catalog reads the bundled asset manifest', () async {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      await LiveSceneCatalog.load();
+      expect(LiveSceneCatalog.ids, contains('seaside-bay'));
+      expect(hasLiveScene('seaside-bay', enabled: true), isTrue);
+      expect(hasLiveScene('garden-pond', enabled: true), isFalse);
+    });
+  });
+}

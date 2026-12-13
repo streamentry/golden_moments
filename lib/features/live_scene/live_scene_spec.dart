@@ -1,0 +1,329 @@
+// What a living picture does, read from assets/live/<id>/scene.json.
+// The file is written by the designer's scene pipeline (export_scene.py);
+// layer boxes stay in layers.json next to it.
+
+import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
+
+/// How a layer moves. Each value has a drawing routine in the painter.
+enum LiveMotion {
+  /// Clouds drift sideways; the layer repeats mirrored.
+  skyDrift('sky_drift'),
+
+  /// Moves only with the camera.
+  rigid('rigid'),
+
+  /// Ripples and glints through the sea shader.
+  waterShader('water_shader'),
+
+  /// Waves wash up the sand through the shore shader and its water field.
+  shoreShader('shore_shader'),
+
+  /// Bobs and leans on the swell.
+  bob('bob'),
+
+  /// Hidden, then now and then leaps out of the water and dives back.
+  leap('leap'),
+
+  /// Bends from its roots (the bottom of the layer) in the wind.
+  bend('bend'),
+
+  /// Swings from a pivot outside the picture, leaves fluttering.
+  sway('sway');
+
+  new(this.key);
+
+  /// The name used in scene.json.
+  final String key;
+
+  static LiveMotion parse(String key) => values.firstWhere(
+    (m) => m.key == key,
+    orElse: () => throw FormatException('Unknown motion "$key"'),
+  );
+}
+
+/// The leap of an animal out of the water, in canvas pixels, relative to
+/// the centre of where it is painted.
+@immutable
+class LiveLeap {
+  const new({
+    required this.firstSeconds,
+    required this.everyMin,
+    required this.everyMax,
+    required this.duration,
+    required this.waterline,
+    required this.fromDx,
+    required this.toDx,
+    required this.baseDy,
+    required this.rise,
+    required this.angleFrom,
+    required this.angleTo,
+    required this.exitDx,
+    required this.entryDx,
+    this.soundOut,
+    this.soundIn,
+  });
+
+  factory fromJson(Map<String, dynamic> j) {
+    final every = _pair(j['every_s'], 'every_s');
+    final angle = _pair(j['angle'], 'angle');
+    return LiveLeap(
+      firstSeconds: _num(j['first_s'], 'first_s'),
+      everyMin: every.$1,
+      everyMax: every.$2,
+      duration: _num(j['duration_s'], 'duration_s'),
+      waterline: _num(j['waterline_y'], 'waterline_y'),
+      fromDx: _num(j['from_dx'], 'from_dx'),
+      toDx: _num(j['to_dx'], 'to_dx'),
+      baseDy: _num(j['base_dy'], 'base_dy'),
+      rise: _num(j['rise'], 'rise'),
+      angleFrom: angle.$1,
+      angleTo: angle.$2,
+      exitDx: _num(j['exit_dx'], 'exit_dx'),
+      entryDx: _num(j['entry_dx'], 'entry_dx'),
+      soundOut: j['sound_out'] as String?,
+      soundIn: j['sound_in'] as String?,
+    );
+  }
+
+  final double firstSeconds;
+  final double everyMin;
+  final double everyMax;
+  final double duration;
+
+  /// The sea surface; the animal is hidden below it.
+  final double waterline;
+  final double fromDx;
+  final double toDx;
+  final double baseDy;
+
+  /// Height of the arc: dy = baseDy - rise * u * (1 - u).
+  final double rise;
+  final double angleFrom;
+  final double angleTo;
+  final double exitDx;
+  final double entryDx;
+  final String? soundOut;
+  final String? soundIn;
+
+  ({Offset centre, double angle}) pose(Rect painted, double u) => (
+    centre:
+        painted.center +
+        Offset(fromDx + (toDx - fromDx) * u, baseDy - rise * u * (1 - u)),
+    angle: angleFrom + (angleTo - angleFrom) * u,
+  );
+
+  Offset exitPoint(Rect painted) =>
+      Offset(painted.center.dx + exitDx, waterline);
+  Offset entryPoint(Rect painted) =>
+      Offset(painted.center.dx + entryDx, waterline);
+}
+
+/// One layer of a living picture, back to front.
+@immutable
+class LiveLayer {
+  const new({
+    required this.name,
+    required this.depth,
+    required this.motion,
+    this.bendPx = 22,
+    this.pivot = Offset.zero,
+    this.water,
+    this.leap,
+  });
+
+  factory fromJson(Map<String, dynamic> j) {
+    final name = j['name'];
+    if (name is! String || name.isEmpty) {
+      throw const FormatException('A layer has no name');
+    }
+    final motion = LiveMotion.parse(j['motion'] as String? ?? '');
+    final pivot = j['pivot'] == null ? null : _pair(j['pivot'], 'pivot');
+    final water = j['water'] as String?;
+    final leap = j['leap'];
+    if (motion == LiveMotion.shoreShader && water == null) {
+      throw FormatException('Layer "$name": shore_shader needs "water"');
+    }
+    if (motion == LiveMotion.leap && leap is! Map<String, dynamic>) {
+      throw FormatException('Layer "$name": leap needs "leap"');
+    }
+    if (motion == LiveMotion.sway && pivot == null) {
+      throw FormatException('Layer "$name": sway needs "pivot"');
+    }
+    return LiveLayer(
+      name: name,
+      depth: _num(j['depth'], 'depth'),
+      motion: motion,
+      bendPx: j['bend_px'] == null ? 22 : _num(j['bend_px'], 'bend_px'),
+      pivot: pivot == null ? Offset.zero : Offset(pivot.$1, pivot.$2),
+      water: water,
+      leap: leap is Map<String, dynamic> ? LiveLeap.fromJson(leap) : null,
+    );
+  }
+
+  final String name;
+
+  /// How far the layer travels with the camera: 0 still, 1 nearest.
+  final double depth;
+  final LiveMotion motion;
+
+  /// How far the tips of bending plants sway, in canvas pixels.
+  final double bendPx;
+
+  /// Where swaying branches hang from, in canvas pixels.
+  final Offset pivot;
+
+  /// The water field image for [LiveMotion.shoreShader].
+  final String? water;
+  final LiveLeap? leap;
+}
+
+/// A sound now and then (a bird call), picked by [weight].
+@immutable
+class LiveAccent {
+  const new(this.file, this.weight);
+
+  final String file;
+  final int weight;
+}
+
+/// Everything a living picture does, from its scene.json.
+@immutable
+class LiveSceneSpec {
+  const new({
+    required this.id,
+    required this.layers,
+    this.driftX = 0.028,
+    this.driftY = 0.0053,
+    this.breath = 0.0093,
+    this.bgm,
+    this.ambience,
+    this.accents = const [],
+    this.accentEveryMin = 9,
+    this.accentEveryMax = 25,
+    this.accentVolumeMin = 0.15,
+    this.accentVolumeMax = 0.7,
+    this.accentBalance = 0.7,
+  });
+
+  /// Parses scene.json (schema version 1). Throws [FormatException] when
+  /// the file is not one this app can play.
+  factory fromJson(Map<String, dynamic> j) {
+    if (j['version'] != 1) {
+      throw FormatException('Unsupported scene.json version ${j['version']}');
+    }
+    final id = j['id'];
+    if (id is! String || id.isEmpty) {
+      throw const FormatException('scene.json has no id');
+    }
+    final rawLayers = j['layers'];
+    if (rawLayers is! List || rawLayers.isEmpty) {
+      throw const FormatException('scene.json has no layers');
+    }
+    final layers = [
+      for (final l in rawLayers) LiveLayer.fromJson(l as Map<String, dynamic>),
+    ];
+    if (layers.map((l) => l.name).toSet().length != layers.length) {
+      throw const FormatException('scene.json repeats a layer name');
+    }
+    final camera = (j['camera'] as Map<String, dynamic>?) ?? const {};
+    final audio = (j['audio'] as Map<String, dynamic>?) ?? const {};
+    final every = audio['accent_every_s'] == null
+        ? (9.0, 25.0)
+        : _pair(audio['accent_every_s'], 'accent_every_s');
+    final volume = audio['accent_volume'] == null
+        ? (0.15, 0.7)
+        : _pair(audio['accent_volume'], 'accent_volume');
+    return LiveSceneSpec(
+      id: id,
+      layers: List.unmodifiable(layers),
+      driftX: _num(camera['drift_x'] ?? 0.028, 'drift_x'),
+      driftY: _num(camera['drift_y'] ?? 0.0053, 'drift_y'),
+      breath: _num(camera['breath'] ?? 0.0093, 'breath'),
+      bgm: audio['bgm'] as String?,
+      ambience: audio['ambience'] as String?,
+      accents: List.unmodifiable([
+        for (final a in (audio['accents'] as List?) ?? const [])
+          LiveAccent(
+            (a as Map<String, dynamic>)['file'] as String,
+            (a['weight'] as num? ?? 1).toInt(),
+          ),
+      ]),
+      accentEveryMin: every.$1,
+      accentEveryMax: every.$2,
+      accentVolumeMin: volume.$1,
+      accentVolumeMax: volume.$2,
+      accentBalance: _num(audio['accent_balance'] ?? 0.7, 'accent_balance'),
+    );
+  }
+
+  final String id;
+  final List<LiveLayer> layers;
+
+  /// Camera drift sideways and up, as a fraction of the screen.
+  final double driftX;
+  final double driftY;
+
+  /// Extra zoom of the nearest layer at the top of each breath.
+  final double breath;
+  final String? bgm;
+  final String? ambience;
+  final List<LiveAccent> accents;
+  final double accentEveryMin;
+  final double accentEveryMax;
+  final double accentVolumeMin;
+  final double accentVolumeMax;
+  final double accentBalance;
+
+  /// The leaping layer, if the picture has one.
+  LiveLayer? get leaper {
+    for (final l in layers) {
+      if (l.motion == LiveMotion.leap) return l;
+    }
+    return null;
+  }
+}
+
+/// The bundled folder of a living picture.
+String liveSceneDir(String sceneId) => 'assets/live/$sceneId';
+
+/// The scene ids that have a bundled scene.json among [assets].
+Set<String> liveSceneIdsIn(Iterable<String> assets) {
+  final pattern = RegExp(r'^assets/live/([a-z0-9-]+)/scene\.json$');
+  return {
+    for (final a in assets)
+      if (pattern.firstMatch(a) case final m?) m.group(1)!,
+  };
+}
+
+/// Living pictures bundled with the app, read once from the asset
+/// manifest at start-up.
+abstract final class LiveSceneCatalog {
+  static Set<String> _ids = const {};
+
+  /// Scene ids with a living picture.
+  static Set<String> get ids => _ids;
+
+  /// Reads the asset manifest. Leaves the catalog empty if it cannot.
+  static Future<void> load([AssetBundle? bundle]) async {
+    final manifest = await AssetManifest.loadFromAssetBundle(
+      bundle ?? rootBundle,
+    );
+    _ids = liveSceneIdsIn(manifest.listAssets());
+  }
+
+  @visibleForTesting
+  static set ids(Set<String> value) => _ids = value;
+}
+
+double _num(Object? v, String field) {
+  if (v is num) return v.toDouble();
+  throw FormatException('"$field" is not a number');
+}
+
+(double, double) _pair(Object? v, String field) {
+  if (v is List && v.length == 2 && v.every((e) => e is num)) {
+    return ((v[0] as num).toDouble(), (v[1] as num).toDouble());
+  }
+  throw FormatException('"$field" is not a pair of numbers');
+}
