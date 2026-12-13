@@ -1008,13 +1008,13 @@ const double gmMFoilSheenOpacity = 0.2;
 const double gmMRadiusFoilFrame = 40;
 const gmMFoilRimWhite = Color(0xFFF7FBFF); // the chrome highlight in the rim
 const double gmMFoilRim = 6; // the foil rim round a scene card
-const double gmMFoilWashOpacity = 0.3;
 // The light sweep of a foil scene card (holographic card): one 2.4 s pass,
 // then 3.6 s at rest. Stops under Reduce Motion. Tuấn, 2026-12-13.
 const int gmMDurationFoilSweep = 2400;
 const int gmMDurationFoilRest = 3600;
 const double gmMFoilSweepOpacity = 0.45;
-// The rainbow washed over a foil card's picture (decoration, never a signal).
+// The rainbow of the light passing over a foil scene card
+// (decoration, never a signal).
 const gmMFoilWashViolet = Color(0xFFB07CFF);
 const gmMFoilWashPink = Color(0xFFFF6FA8);
 const gmMFoilWashYellow = Color(0xFFFFD84D);

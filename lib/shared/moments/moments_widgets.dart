@@ -1150,22 +1150,6 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
           errorBuilder: (_, _, _) =>
               ColoredBox(color: scheme.surfaceContainerHigh),
         ),
-        // The rainbow wash: one soft diagonal band over the upper right.
-        DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.bottomLeft,
-              end: Alignment.topRight,
-              colors: [
-                const Color(0x00FFFFFF),
-                for (final c in momentsFoilWash)
-                  c.withValues(alpha: gmMFoilWashOpacity),
-                const Color(0x00FFFFFF),
-              ],
-              stops: const [0.4, 0.5, 0.58, 0.66, 0.74, 0.82, 0.95],
-            ),
-          ),
-        ),
         const CustomPaint(painter: _SparklePainter()),
         CustomPaint(painter: MomentsFoilSweepPainter(cycle: _cycle)),
         // The bottom fades into the sheet green under the words.
@@ -1227,45 +1211,36 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
           radius: gmMRadiusTile,
           rimWidth: gmMFoilRim,
         ),
-        child: DecoratedBox(
-          // The foil rim: the rainbow runs diagonally round the card.
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(gmMRadiusTile),
-            gradient: const LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment(-0.2, -0.4),
-              colors: [...momentsFoilColors, gmMFoilRimWhite],
-              tileMode: TileMode.mirror,
-            ),
-          ),
-          child: Padding(
-            padding: const EdgeInsets.all(gmMFoilRim),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(inner),
-              // The picture sets the height (width / 1.1); at large text the
-              // words may need more, and the card grows instead of clipping.
-              child: Stack(
-                children: [
-                  const AspectRatio(aspectRatio: gmMFoilCardAspect),
-                  Visibility(
-                    visible: false,
-                    maintainSize: true,
-                    maintainAnimation: true,
-                    maintainState: true,
-                    child: Padding(
-                      padding: const EdgeInsets.only(top: gmMTileMin),
-                      child: words,
-                    ),
+        // The foil rim: the rainbow runs diagonally round the card and
+        // flows along it while the light passes.
+        painter: MomentsFoilRimPainter(cycle: _cycle, radius: gmMRadiusTile),
+        child: Padding(
+          padding: const EdgeInsets.all(gmMFoilRim),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(inner),
+            // The picture sets the height (width / 1.1); at large text the
+            // words may need more, and the card grows instead of clipping.
+            child: Stack(
+              children: [
+                const AspectRatio(aspectRatio: gmMFoilCardAspect),
+                Visibility(
+                  visible: false,
+                  maintainSize: true,
+                  maintainAnimation: true,
+                  maintainState: true,
+                  child: Padding(
+                    padding: const EdgeInsets.only(top: gmMTileMin),
+                    child: words,
                   ),
-                  Positioned.fill(child: picture),
-                  Positioned.fill(
-                    child: Align(
-                      alignment: AlignmentDirectional.bottomStart,
-                      child: words,
-                    ),
+                ),
+                Positioned.fill(child: picture),
+                Positioned.fill(
+                  child: Align(
+                    alignment: AlignmentDirectional.bottomStart,
+                    child: words,
                   ),
-                ],
-              ),
+                ),
+              ],
             ),
           ),
         ),

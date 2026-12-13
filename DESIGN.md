@@ -1076,14 +1076,16 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
 
 - Scene list: in each theme the free scenes, then the ad ones, as usual
   cards; the two full set scenes follow as wide foil cards (frame C7), one to
-  a row on a phone, two on an iPad: the picture under a 6 pt rainbow rim, one
-  soft rainbow band (`moments-foil-wash-*`, 30 %) and three still sparkles,
-  with the name (Charis 28) and one line on what moves and sounds at the
-  bottom. A light passes over each foil card, rim and picture, as on a
-  holographic trading card: a soft white core with rainbow edges crossing
-  from the top start corner to the bottom end one in 2.4 s (ease in-out),
-  then 3.6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`,
-  `gmMFoilSweepOpacity` 45 % on the picture). Cards start at different
+  a row on a phone, two on an iPad: the picture, with no wash of its own,
+  under a 6 pt pastel rainbow rim and three still sparkles, with the name
+  (Charis 28) and one line on what moves and sounds at the bottom. A light
+  passes over each foil card as on a holographic trading card, crossing from
+  the top start corner to the bottom end one in 2.4 s (ease in-out), then
+  3.6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`). On the
+  picture it is a soft white core with rainbow edges (`moments-foil-wash-*`,
+  `gmMFoilSweepOpacity` 45 %, added as light); on the rim it turns the foil
+  vivid rainbow where it passes, and the rim's colours flow one full turn
+  along the card during the pass, so the rim rests as it started. Cards start at different
   points so they never shine together; it is decoration, carries no meaning
   and needs no tap. With Reduce Motion the light never passes. The only
   looping ornament in the redesign outside loading (product owner Tuấn,

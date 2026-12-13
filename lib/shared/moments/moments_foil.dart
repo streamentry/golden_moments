@@ -55,26 +55,42 @@ class MomentsFoilSweepPainter extends CustomPainter {
     final band = diagonal.distance * 0.5;
     // From fully before the top start corner to fully past the bottom end.
     final centre = Offset.lerp(-unit * band, diagonal + unit * band, at)!;
-    final strength = rim ? 0.9 : gmMFoilSweepOpacity;
+    // On the picture: a soft white core with rainbow edges, added as light.
+    // On the rim: the full rainbow at strength, so the foil visibly turns
+    // vivid where the light is.
+    final strength = rim ? 1.0 : gmMFoilSweepOpacity;
     Color w(Color c, double a) => c.withValues(alpha: a * strength);
     final shader = ui.Gradient.linear(
       centre - unit * band / 2,
       centre + unit * band / 2,
-      [
-        w(gmMFoilWashBlue, 0),
-        w(gmMFoilWashGreen, 0.5),
-        w(gmMFoilWashYellow, 0.7),
-        w(gmMFoilRimWhite, 1),
-        w(gmMFoilWashPink, 0.7),
-        w(gmMFoilWashViolet, 0.5),
-        w(gmMFoilWashViolet, 0),
-      ],
-      const [0, 0.2, 0.38, 0.5, 0.62, 0.8, 1],
+      rim
+          ? [
+              w(gmMFoilWashBlue, 0),
+              w(gmMFoilWashBlue, 0.9),
+              w(gmMFoilWashGreen, 1),
+              w(gmMFoilWashYellow, 1),
+              w(gmMFoilRimWhite, 1),
+              w(gmMFoilWashPink, 1),
+              w(gmMFoilWashViolet, 0.9),
+              w(gmMFoilWashViolet, 0),
+            ]
+          : [
+              w(gmMFoilWashBlue, 0),
+              w(gmMFoilWashGreen, 0.5),
+              w(gmMFoilWashYellow, 0.7),
+              w(gmMFoilRimWhite, 1),
+              w(gmMFoilWashPink, 0.7),
+              w(gmMFoilWashViolet, 0.5),
+              w(gmMFoilWashViolet, 0),
+            ],
+      rim
+          ? const [0, 0.15, 0.3, 0.42, 0.5, 0.6, 0.8, 1]
+          : const [0, 0.2, 0.38, 0.5, 0.62, 0.8, 1],
       TileMode.decal,
     );
     final paint = Paint()
       ..shader = shader
-      ..blendMode = BlendMode.plus;
+      ..blendMode = rim ? BlendMode.srcOver : BlendMode.plus;
     if (rim) {
       canvas.drawRRect(
         RRect.fromRectAndRadius(
@@ -95,14 +111,35 @@ class MomentsFoilSweepPainter extends CustomPainter {
       old.cycle != cycle || old.rim != rim;
 }
 
-/// The stronger rainbow washed over a foil scene card's picture.
-const List<Color> momentsFoilWash = [
-  gmMFoilWashViolet,
-  gmMFoilWashPink,
-  gmMFoilWashYellow,
-  gmMFoilWashGreen,
-  gmMFoilWashBlue,
-];
+/// The foil rim of a foil scene card: the pastel rainbow running
+/// diagonally round a [radius] rounded box. While the light passes it flows
+/// along by one full turn of colours, so it rests looking as it started.
+class MomentsFoilRimPainter extends CustomPainter {
+  new({required this.cycle, required this.radius}) : super(repaint: cycle);
+
+  final Animation<double> cycle;
+  final double radius;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    // One colour period runs from the top start corner to 40 % across and
+    // 30 % down; mirrored, two periods bring the colours back round.
+    final period = Offset(size.width * 0.4, size.height * 0.3);
+    final shift = period * 2 * (momentsFoilSweepAt(cycle.value) ?? 0);
+    final colors = [...momentsFoilColors, gmMFoilRimWhite];
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(Offset.zero & size, Radius.circular(radius)),
+      Paint()
+        ..shader = ui.Gradient.linear(shift, period + shift, colors, [
+          for (var i = 0; i < colors.length; i++) i / (colors.length - 1),
+        ], TileMode.mirror),
+    );
+  }
+
+  @override
+  bool shouldRepaint(MomentsFoilRimPainter old) =>
+      old.cycle != cycle || old.radius != radius;
+}
 
 /// How a foil edge fades along its height (DESIGN.md › Pictures with sound
 /// and movement).

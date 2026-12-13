@@ -665,11 +665,17 @@ void _foilSweepTests() {
       );
       final controllers = tester
           .widgetList<CustomPaint>(find.byType(CustomPaint))
-          .map((p) => p.painter ?? p.foregroundPainter)
+          .expand((p) => [p.painter, p.foregroundPainter])
           .whereType<MomentsFoilSweepPainter>()
           .toList();
       expect(controllers, hasLength(2));
       expect(controllers.where((p) => p.rim), hasLength(1));
+      expect(
+        find.byWidgetPredicate(
+          (w) => w is CustomPaint && w.painter is MomentsFoilRimPainter,
+        ),
+        findsOneWidget,
+      );
       final before = controllers.first.cycle.value;
       await tester.pump(const Duration(milliseconds: 500));
       expect(controllers.first.cycle.value, isNot(before));
@@ -680,7 +686,7 @@ void _foilSweepTests() {
       await _pump(tester, card, disableAnimations: true);
       final painter = tester
           .widgetList<CustomPaint>(find.byType(CustomPaint))
-          .map((p) => p.painter ?? p.foregroundPainter)
+          .expand((p) => [p.painter, p.foregroundPainter])
           .whereType<MomentsFoilSweepPainter>()
           .first;
       expect(painter.cycle.isAnimating, isFalse);
