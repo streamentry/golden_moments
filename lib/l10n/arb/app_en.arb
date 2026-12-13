@@ -3915,7 +3915,7 @@
   "@momentsSceneMotionGardenMountain": {
     "description": "One short line under a Moments scene with its own sound and movement (garden-mountain): what moves and sounds in it. No verb of command."
   },
-  "momentsSceneMotionKitchenFifties": "Steam and an old radio",
+  "momentsSceneMotionKitchenFifties": "Tea poured, birds at the window",
   "@momentsSceneMotionKitchenFifties": {
     "description": "One short line under a Moments scene with its own sound and movement (kitchen-fifties): what moves and sounds in it. No verb of command."
   },
