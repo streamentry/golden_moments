@@ -33,6 +33,7 @@ Widget _app({
   bool keepPictureOrder = false,
   String sessionKey = 'today-round-1',
   List<ActivityPicture>? pictures,
+  int? breakRound,
 }) => MaterialApp(
   localizationsDelegates: AppLocalizations.localizationsDelegates,
   theme: gmRedesign
@@ -44,6 +45,7 @@ Widget _app({
     roundLabel: roundLabel,
     onRoundFinished: onRoundFinished,
     keepPictureOrder: keepPictureOrder,
+    breakRound: breakRound,
   ),
 );
 
@@ -195,6 +197,45 @@ void main() {
       await tester.tap(find.text('Carry on'));
       await tester.pumpAndSettle();
       expect(await store.load('today-round-1'), isNull);
+      handle.dispose();
+    }, skip: !gmRedesign);
+
+    testWidgets('a break on a finished board names the next round', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      tester.view
+        ..devicePixelRatio = 1
+        ..physicalSize = const Size(390, 844);
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        _app(
+          roundLabel: 'Round 1 of 3',
+          onRoundFinished: () {},
+          keepPictureOrder: true,
+          breakRound: 1,
+        ),
+      );
+      await tester.pumpAndSettle();
+      Future<void> takeBreak() async {
+        await tester.tap(find.bySemanticsLabel('Take a break'));
+        await tester.pumpAndSettle();
+      }
+
+      // Unfinished, this round is the one waiting.
+      await _findPair(tester, 'Rose');
+      await tester.pumpAndSettle();
+      await takeBreak();
+      expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
+      await tester.tap(find.text('Carry on'));
+      await tester.pumpAndSettle();
+
+      // Finished, it is the next round that waits.
+      await _findPair(tester, 'Watering can');
+      await tester.pumpAndSettle();
+      await takeBreak();
+      expect(find.text('Round 1 of 3 is waiting.'), findsNothing);
+      expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
       handle.dispose();
     }, skip: !gmRedesign);
   });

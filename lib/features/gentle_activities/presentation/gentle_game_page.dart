@@ -8,6 +8,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_preference
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
@@ -696,6 +697,13 @@ class _GentleGamePageState extends State<GentleGamePage> {
       if (!mounted) return;
     }
     final round = widget.breakRound;
+    // A finished board is no longer waiting: the next round is, if there is
+    // one.
+    final waiting = round == null || !(board?.complete ?? false)
+        ? round
+        : round < todayRoundCount
+        ? round + 1
+        : null;
     final scene = widget.breakScene ?? widget.theme?.scene ?? momentsHomeScene;
     final again = await Navigator.of(context).push<bool>(
       PageRouteBuilder<bool>(
@@ -706,7 +714,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         pageBuilder: (context, _, _) => _MomentsBreakPage(
           scene: scene,
           foil: widget.soundAndMovement,
-          round: round,
+          round: waiting,
           onStartRoundAgain: round == null
               ? null
               : () => Navigator.of(context).pop(true),

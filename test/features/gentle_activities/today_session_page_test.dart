@@ -358,7 +358,9 @@ void main() {
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await _settle(tester);
       expect(find.text('Having a rest.'), findsOneWidget);
-      expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
+      // Round 1's board is finished; round 2 is the one waiting.
+      expect(find.text('Round 1 of 3 is waiting.'), findsNothing);
+      expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
       await tester.tap(find.text('Carry on'));
       await _settle(tester);
       expect(
@@ -372,6 +374,8 @@ void main() {
       await _open(tester, resume: _at(TodayStep.look3));
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await _settle(tester);
+      // On the whole scene no round is left to wait.
+      expect(find.textContaining('is waiting'), findsNothing);
       await tester.tap(find.text('Go home'));
       await tester.pumpAndSettle();
       expect(find.text('home screen'), findsOneWidget);
