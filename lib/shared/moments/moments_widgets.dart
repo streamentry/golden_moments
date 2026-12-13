@@ -1114,6 +1114,7 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    _resolve();
     final run =
         momentsFoilSweepEnabled && !MediaQuery.disableAnimationsOf(context);
     if (run && !_cycle.isAnimating) {
@@ -1125,8 +1126,31 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
     }
   }
 
+  /// The decoded picture, for the foil print
+  /// ([MomentsFoilSweepPainter.holo]).
+  ui.Image? _holo;
+  ImageStream? _stream;
+  late final ImageStreamListener _listener = ImageStreamListener((info, _) {
+    if (!mounted) return;
+    setState(() => _holo = info.image);
+  });
+
+  void _resolve() {
+    final stream = widget.image.resolve(createLocalImageConfiguration(context));
+    if (stream.key == _stream?.key) return;
+    _stream?.removeListener(_listener);
+    _stream = stream..addListener(_listener);
+  }
+
+  @override
+  void didUpdateWidget(MomentsFoilSceneCard old) {
+    super.didUpdateWidget(old);
+    if (old.image != widget.image) _resolve();
+  }
+
   @override
   void dispose() {
+    _stream?.removeListener(_listener);
     _cycle.dispose();
     super.dispose();
   }
@@ -1151,7 +1175,9 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
               ColoredBox(color: scheme.surfaceContainerHigh),
         ),
         const CustomPaint(painter: _SparklePainter()),
-        CustomPaint(painter: MomentsFoilSweepPainter(cycle: _cycle)),
+        CustomPaint(
+          painter: MomentsFoilSweepPainter(cycle: _cycle, holo: _holo),
+        ),
         // The bottom fades into the sheet green under the words.
         DecoratedBox(
           decoration: BoxDecoration(

@@ -36,12 +36,18 @@ class MomentsFoilSweepPainter extends CustomPainter {
   new({
     required this.cycle,
     this.rim = false,
+    this.holo,
     this.radius = 0,
     this.rimWidth = 0,
   }) : super(repaint: cycle);
 
   final Animation<double> cycle;
   final bool rim;
+
+  /// On the picture, the picture itself: the light shows only on its
+  /// bright parts (sky, water, light on leaves and petals), as if only
+  /// those were printed in foil. Nothing shines until it is decoded.
+  final ui.Image? holo;
   final double radius;
   final double rimWidth;
 
@@ -74,23 +80,54 @@ class MomentsFoilSweepPainter extends CustomPainter {
               w(gmMFoilWashViolet, 0.9),
               w(gmMFoilWashViolet, 0),
             ]
+          // On the foil print: a full rainbow with a thin bright core.
           : [
               w(gmMFoilWashBlue, 0),
-              w(gmMFoilWashGreen, 0.5),
-              w(gmMFoilWashYellow, 0.7),
+              w(gmMFoilWashBlue, 0.8),
+              w(gmMFoilWashGreen, 1),
+              w(gmMFoilWashYellow, 1),
               w(gmMFoilRimWhite, 1),
-              w(gmMFoilWashPink, 0.7),
-              w(gmMFoilWashViolet, 0.5),
+              w(gmMFoilWashPink, 1),
+              w(gmMFoilWashViolet, 0.8),
               w(gmMFoilWashViolet, 0),
             ],
-      rim
-          ? const [0, 0.15, 0.3, 0.42, 0.5, 0.6, 0.8, 1]
-          : const [0, 0.2, 0.38, 0.5, 0.62, 0.8, 1],
+      const [0, 0.15, 0.3, 0.42, 0.5, 0.6, 0.8, 1],
       TileMode.decal,
     );
     final paint = Paint()
       ..shader = shader
       ..blendMode = rim ? BlendMode.srcOver : BlendMode.plus;
+    if (!rim) {
+      final picture = holo;
+      if (picture == null) return;
+      // The foil print: the picture's light parts as an alpha mask, drawn
+      // the way the card shows the picture (cover), then the light kept
+      // only inside it and added onto the card.
+      final source = Size(picture.width.toDouble(), picture.height.toDouble());
+      final fitted = applyBoxFit(BoxFit.cover, source, size);
+      final src = Alignment.center.inscribe(
+        fitted.source,
+        Offset.zero & source,
+      );
+      canvas
+        ..saveLayer(box, Paint()..blendMode = BlendMode.plus)
+        ..drawImageRect(
+          picture,
+          src,
+          box,
+          Paint()
+            ..filterQuality = FilterQuality.low
+            ..colorFilter = const ColorFilter.matrix(_holoMask),
+        )
+        ..drawRect(
+          box,
+          Paint()
+            ..shader = shader
+            ..blendMode = BlendMode.srcIn,
+        )
+        ..restore();
+      return;
+    }
     if (rim) {
       canvas.drawRRect(
         RRect.fromRectAndRadius(
@@ -108,8 +145,22 @@ class MomentsFoilSweepPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(MomentsFoilSweepPainter old) =>
-      old.cycle != cycle || old.rim != rim;
+      old.cycle != cycle || old.rim != rim || old.holo != holo;
 }
+
+/// Turns a picture into its foil print: white, opaque where it is
+/// brighter than [gmMFoilHoloFrom] and clear below it, over a short ramp
+/// ([gmMFoilHoloRamp]) so the edges of the print are soft.
+const List<double> _holoMask = [
+  0, 0, 0, 0, 255, //
+  0, 0, 0, 0, 255, //
+  0, 0, 0, 0, 255, //
+  0.2126 / gmMFoilHoloRamp,
+  0.7152 / gmMFoilHoloRamp,
+  0.0722 / gmMFoilHoloRamp,
+  0,
+  -255 * gmMFoilHoloFrom / gmMFoilHoloRamp,
+];
 
 /// The foil rim of a foil scene card: the pastel rainbow running
 /// diagonally round a [radius] rounded box. While the light passes it flows
