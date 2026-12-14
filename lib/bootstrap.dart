@@ -8,6 +8,8 @@ import 'package:golden_moments/data/models/sound_setting.dart';
 import 'package:golden_moments/data/services/sound_service.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/telemetry/app_telemetry.dart';
+import 'package:golden_moments/features/telemetry/presentation/telemetry_lifecycle.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:provider/provider.dart';
@@ -60,6 +62,10 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
   final savedContrast =
       (await const GentlePreferencesStore().load()).highContrast;
 
+  // Optional usage counts: nothing happens unless this build was given an
+  // endpoint and key and the person has opted in. Never blocks the first frame.
+  final telemetry = await AppTelemetry.create();
+
   runApp(
     MultiProvider(
       providers: [
@@ -70,8 +76,9 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
         ChangeNotifierProvider(
           create: (_) => HighContrastSetting(initial: savedContrast),
         ),
+        ChangeNotifierProvider.value(value: telemetry),
       ],
-      child: await builder(),
+      child: TelemetryLifecycle(telemetry: telemetry, child: await builder()),
     ),
   );
 }
