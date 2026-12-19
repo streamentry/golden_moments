@@ -60,7 +60,7 @@ instead of silently treating any one of these as proof of the others.
   automatic mismatch timer. Keep visible-picture play and an easy way to stop. No
   screen anywhere shows a stopwatch, move count, streak, confetti, countdown or
   auto-closing dialog.
-- No new telemetry, SDK collection, permissions, cloud sync, or recurring cost without explicit approval and a documented privacy/product decision. Existing Firebase was removed; re-adding analytics or crash SDKs needs that decision.
+- Telemetry is first-party, on by default on iOS and Android with a Settings switch ("Share anonymous usage statistics", Help and privacy), by the owner's decision of 2026-12-19 (`docs/specs/telemetry.md`). Only the allowlisted lifecycle events (`first_open`, `session_start`, `session_end`, `active_day`, `telemetry_queue_loss`) are sent, never content, health or anything a person writes or chooses, and the switch must keep wiping the queue and install id and staying off. No third-party analytics or crash SDKs (Firebase stays removed). Any other event, data, SDK collection, permission beyond INTERNET, cloud sync, or recurring cost still needs explicit approval and a documented privacy/product decision. A release build must carry the telemetry config or fail (`scripts/release_build.sh`); never commit the key.
 - Do not put family photos, EXIF, diagnoses, secrets, or raw personal paths in logs, fixtures, commits, CI artifacts, or external AI/tool requests.
 - For the 500-improvement goal, changed user-facing text must appear in all 185 unique codes in docs/languages.csv; track source and translation counts separately.
   Machine translations must pass validation and remain marked unreviewed.
