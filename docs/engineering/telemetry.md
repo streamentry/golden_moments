@@ -1,5 +1,7 @@
 # Telemetry setup
 
+<!-- cspell:ignore xcprivacy -->
+
 
 Read the [spec](../specs/telemetry.md) and the canonical guide
 https://github.com/RunLumi/telemetry/blob/main/docs/ADOPTING.md first.
