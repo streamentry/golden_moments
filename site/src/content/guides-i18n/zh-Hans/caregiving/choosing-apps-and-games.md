@@ -144,7 +144,7 @@ health: false
 
 ### 有没有一个公开的误导性说法的例子？
 
-2016 年 1 月，FTC [宣布](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)与“大脑训练”项目 Lumosity 的制作方达成和解。FTC 指称，该公司在没有充分证据的情况下声称，其游戏可以延缓与年龄有关的认知衰退，并预防轻度认知障碍、认知症和阿尔茨海默病。该公司同意支付 200 万美元，并且今后作出这类宣称之前，必须拥有可靠且合格的科学证据。这个案例很好地提醒我们：营销用语不是证据。
+2016 年一月，FTC [宣布](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)与“大脑训练”项目 Lumosity 的制作方达成和解。FTC 指称，该公司在没有充分证据的情况下声称，其游戏可以延缓与年龄有关的认知衰退，并预防轻度认知障碍、认知症和阿尔茨海默病。该公司同意支付 两百万美元，并且今后作出这类宣称之前，必须拥有可靠且合格的科学证据。这个案例很好地提醒我们：营销用语不是证据。
 
 ### 哪些词是危险信号？
 

@@ -149,7 +149,7 @@ National Institute on Aging ꌠ [ꋍꄿꌠꃅꐙꄉꄉꄧꀋꉬꂷ](https://www.
 
 ### ꀋꄸꌠꎭꎁꌠꋍꊨꌠꇬꄷꌠꋍꊨ？
 
-2016 ꈎ 1 ꆪ，FTC [ꇬꇁꏢ](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program) 《ꋍꄿꌠꃅꐙ》Lumosity ꌠꁨꄻꃅꄷꌠꂷꌋꆀꌠꌤꇿꇬꇁ。FTC ꌠꇬꇁ，ꁨꄻꃅꄷꌠꋍꄿꌠꃅꐙꇬꀋꊿꎭ，ꃅꇴꌤꇿꄉꄧꌠꀋꉬꌠꃅꐙꇬꏢꁮꇁꌠꎭꎁꌠꇬꀋꈁ。ꁨꄻꃅꄷꌠꂷ 2 ꃅꃅꃅꃅꃅꃅꃅ ꇩꏦꌠ，ꉐꌠꋍꊨꌠꎭꎁꌠꋍꊨꉜꄷꌠꎭꎁꌠꇬꈁꌠꇬꇁ。ꎭꎁꌠꌤꇿꉜꄷꌠꎭꎁꌠꀋꄸꌠꇬꇱꌠꋍꊨ。
+2016 ꈎ January，FTC [ꇬꇁꏢ](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program) 《ꋍꄿꌠꃅꐙ》Lumosity ꌠꁨꄻꃅꄷꌠꂷꌋꆀꌠꌤꇿꇬꇁ。FTC ꌠꇬꇁ，ꁨꄻꃅꄷꌠꋍꄿꌠꃅꐙꇬꀋꊿꎭ，ꃅꇴꌤꇿꄉꄧꌠꀋꉬꌠꃅꐙꇬꏢꁮꇁꌠꎭꎁꌠꇬꀋꈁ。ꁨꄻꃅꄷꌠꂷ 2 ꃅꃅꃅꃅꃅꃅꃅ ꇩꏦꌠ，ꉐꌠꋍꊨꌠꎭꎁꌠꋍꊨꉜꄷꌠꎭꎁꌠꇬꈁꌠꇬꇁ。ꎭꎁꌠꌤꇿꉜꄷꌠꎭꎁꌠꀋꄸꌠꇬꇱꌠꋍꊨ。
 
 ### ꁱꌤꌠꌤꇿꌠꇬꀋꉆ？
 

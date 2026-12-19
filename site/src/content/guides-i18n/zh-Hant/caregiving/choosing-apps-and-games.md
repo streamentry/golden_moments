@@ -145,7 +145,7 @@ health: false
 
 ### 有哪個公開的誤導性宣稱的例子？
 
-2016 年 1 月，FTC [宣布](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)與「大腦訓練」程式 Lumosity 的製造商達成和解。FTC 指稱，該公司在沒有足夠證據的情況下宣稱，它的遊戲可以延緩與年齡相關的認知退化，並防止輕度認知障礙、失智症和阿茲海默症。該公司同意支付 200 萬美元，而且未來做出這類宣稱之前，必須有合格而可靠的科學證據。這個案例是很好的提醒：行銷用語不是證據。
+2016 年一月，FTC [宣布](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program)與「大腦訓練」程式 Lumosity 的製造商達成和解。FTC 指稱，該公司在沒有足夠證據的情況下宣稱，它的遊戲可以延緩與年齡相關的認知退化，並防止輕度認知障礙、失智症和阿茲海默症。該公司同意支付 兩百萬美元，而且未來做出這類宣稱之前，必須有合格而可靠的科學證據。這個案例是很好的提醒：行銷用語不是證據。
 
 ### 哪些字眼是警訊？
 
