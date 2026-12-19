@@ -66,7 +66,8 @@ class ReleaseBuildScriptTests(unittest.TestCase):
             '#!/bin/sh\n'
             'for a in "$@"; do case "$a" in\n'
             '  --dart-define-from-file=*) f="${a#*=}"; '
-            'echo "mode=$(stat -f %Lp "$f" 2>/dev/null || stat -c %a "$f")"; '
+            # GNU stat first: on Linux `stat -f` succeeds and prints filesystem info.
+            'echo "mode=$(stat -c %a "$f" 2>/dev/null || stat -f %Lp "$f")"; '
             'grep -c TELEMETRY_KID "$f" ;; esac; done\n'
             'echo "args=$*" | sed "s/=.*telemetry.*//" >&2\n')
         flutter.chmod(0o755)
