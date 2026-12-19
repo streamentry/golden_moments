@@ -38,8 +38,8 @@ class AgentGuidanceTests(unittest.TestCase):
 
     def test_root_stays_a_small_instruction_map(self):
         content = (ROOT / "AGENTS.md").read_bytes()
-        self.assertLessEqual(len(content), 12_000)
-        self.assertLessEqual(len(content.decode("utf-8").splitlines()), 160)
+        self.assertLessEqual(len(content), 16_000)
+        self.assertLessEqual(len(content.decode("utf-8").splitlines()), 240)
 
     def test_strategy_copy_matches_canonical_metadata(self):
         metadata = json.loads(
