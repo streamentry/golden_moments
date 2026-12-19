@@ -199,7 +199,7 @@ hoida, ehkäise tai mittaa dementiaa, eikä niissä esitetä väitteitä muistis
 
 Teemme myös ilmaisen sovelluksen, [Golden Moments iPhonelle, iPadille ja Androidille](/app/). Siinä on lempeä kuvien pariutus isoilla ruuduilla,
 pelejä omilla valitsemillanne perhekuvilla ja kuvapaketteja, jotka toimivat offline-tilassa, ilman tiliä, mainoksia, ajastinta tai pisteitä. Sama
-tarkistuslista pätee: sen App Store -tietosuojatarra on ”Data Not Collected”, ja [sovelluksen tietosuojakäytäntö](/app-privacy/) kertoo, mihin valokuvakopiot tallennetaan.
+tarkistuslista pätee: sen App Store -tietosuojatarrassa luetellaan vain nimettömät käyttötilastot ja satunnainen tunniste, joita ei yhdistetä sinuun. Ne voi kytkeä pois päältä sovelluksessa, ja [sovelluksen tietosuojakäytäntö](/app-privacy/) kertoo, mitä lähetetään ja mihin valokuvakopiot tallennetaan.
 
 Mieluummin arvioitte meidät kuin luotatte meihin. Käyttäkää tämän sivun tarkistuslistaa, lukekaa [tietosuojasivumme](/privacy/) ja
 [lääketieteellinen vastuuvapauslausekkeemme](/medical-disclaimer/), ja lopettakaa minkä tahansa käyttö, myös meidän, jos se ei sovi hoidettavallenne.

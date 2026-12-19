@@ -214,8 +214,8 @@ diagnosticirajo, ne zdravijo, ne preprečujejo in ne merijo demence, prav tako p
 
 Ponujamo tudi brezplačno aplikacijo [Golden Moments za iPhone, iPad in Android](/app/). Ima nežno ujemanje slik z velikimi
 ploščicami, igre z družinskimi fotografijami, ki jih izberete, in sklope slik, ki delujejo brez povezave, brez računa, oglasov,
-časovnika ali točk. Isti kontrolni seznam velja tudi zanjo: oznaka zasebnosti v App Storu pravi „Data Not Collected“, [politika
-zasebnosti aplikacije](/app-privacy/) pa pojasnjuje, kje se hranijo kopije fotografij.
+časovnika ali točk. Isti kontrolni seznam velja tudi zanjo: oznaka zasebnosti v App Storu navaja samo anonimno statistiko uporabe in naključni identifikator, ki nista povezana z vami, izključite pa ju lahko v aplikaciji. [Politika
+zasebnosti aplikacije](/app-privacy/) pojasnjuje, kaj se pošilja in kje se hranijo kopije fotografij.
 
 Raje bi, da nas presodite, kot da nam zaupate. Uporabite kontrolni seznam s te strani, preberite našo [stran o zasebnosti](/privacy/)
 in [obvestilo o zdravstvenih informacijah](/medical-disclaimer/) ter nehajte uporabljati karkoli, tudi naše stvari, če ne ustreza
