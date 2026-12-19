@@ -221,8 +221,8 @@ neteikiame jokių teiginių apie atmintį ar mąstymą.
 Taip pat kuriame nemokamą programėlę [Golden Moments iPhone, iPad ir Android įrenginiams](/app/). Joje yra
 švelnus paveikslėlių atitikimas su dideliais langeliais, žaidimai su jūsų pasirinktomis šeimos nuotraukomis ir
 paveikslėlių paketai, veikiantys neprisijungus, be paskyros, reklamų, laikmačio ar taškų. Tas pats kontrolinis
-sąrašas taikomas ir jai: jos App Store privatumo etiketėje nurodyta „Data Not Collected“ (nerenkami duomenys),
-o [programėlės privatumo politika](/app-privacy/) paaiškina, kur laikomos nuotraukų kopijos.
+sąrašas taikomas ir jai: jos App Store privatumo etiketėje nurodyta tik anoniminė naudojimo statistika ir atsitiktinis identifikatorius, nesusieti su jumis, ir juos galite išjungti programėlėje,
+o [programėlės privatumo politika](/app-privacy/) paaiškina, kas siunčiama ir kur laikomos nuotraukų kopijos.
 
 Geriau, kad mus įvertintumėte patys, o ne pasitikėtumėte mumis. Naudokite šiame puslapyje pateiktą sąrašą,
 perskaitykite mūsų [privatumo puslapį](/privacy/) ir [medicininį atsakomybės apribojimą](/medical-disclaimer/) ir

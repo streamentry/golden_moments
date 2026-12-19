@@ -179,7 +179,7 @@
   "helpTroubleGame": "Dolanan boten wonten ing panggenan ingkang dipuntilar: pilih Wiwiti énggal. Foto lan pangaturan panjenengan boten dipunowahi.",
   "helpTroubleTextSize": "Tulisan utawi tombol awrat dipunginakaken: ewahi ukuran tulisan wonten pangaturan telepon panjenengan. Aplikasi menika nututi.",
   "helpReachHeading": "Ngubungi kawula",
-  "helpReachEmail": "Panjenengan saged ngirim email dhateng {email} (dipunsalin rumiyin; aplikasi menika boten mbikak surat panjenengan), utawi ngirim cathetan utawi laporan masalah ing ngandhap. Panjenengan mriksa persis punapa ingkang badhe dipunkirim. Boten wonten ingkang dipunkirim kanthi otomatis.",
+  "helpReachEmail": "Panjenengan saged ngirim email dhateng {email} (dipunsalin rumiyin; aplikasi menika boten mbikak surat panjenengan), utawi ngirim cathetan utawi laporan masalah ing ngandhap. Panjenengan mriksa persis punapa ingkang badhe dipunkirim. Cathetan utawi laporan namung dipunkirim menawi panjenengan milih ngirim.",
   "helpOnlineHelp": "Pitulungan online, manawi panjenengan nyambung internet (dipunsalin dhateng browser; aplikasi menika boten mbikakipun):",
   "helpPolicyLinks": "Kabijakan privasi lan katemtuan panggunaan (ugi namung kangge dipunsalin; aplikasi menika boten mbikakipun):",
   "helpWriteNote": "Nyerat cathetan",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Boten wonten akun Golden Moments utawi server foto kulawarga. Manawi panjenengan milih foto kulawarga, aplikasi nyimpen salinan ingkang dipunginakaken wonten piranti menika. Serep piranti saged kalebet salinan menika.",
   "legalBuiltInPictures": "Panjenengan saged ngginakaken kegiatan gambar ingkang sampun wonten tanpa milih foto pribadi.",
   "legalPrivacyPolicyLink": "Kabijakan privasi aplikasi seluler",
-  "legalPrivacyPolicyDescription": "Punapa ingkang tetep wonten piranti panjenengan, layanan njawi, email dhukungan, lan panyimpenan data.",
+  "legalPrivacyPolicyDescription": "Punapa ingkang tetep wonten piranti panjenengan, statistik panggunaan, layanan njawi, email dhukungan, lan panyimpenan data.",
   "legalPrivacyChoicesLink": "Pilihan privasi lan pambusakan",
   "legalPrivacyChoicesDescription": "Cara mbusak salinan wonten piranti tanpa mbusak foto asli, lan ngatur serep piranti.",
   "legalTermsLink": "Katemtuan lan lisensi aplikasi",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Cathetan menika boten saged kasimpen wonten piranti menika. Panjenengan taksih saged mbagekaken sapunika.",
   "todayNotesHeading": "Cathetan panjenengan",
   "todayNotesEmpty": "Dereng wonten. Sasampunipun panjenengan nyobi satunggal bab, pencet kados pundi kedadosanipun lan badhe katingal mriki, miturut dinten.",
-  "todayNotesPrivacy": "Cathetan panjenengan tetep wonten piranti menika. Boten wonten ingkang dipunkirim dhateng kawula. Mbusak aplikasi ugi mbusak cathetan.",
+  "todayNotesPrivacy": "Cathetan panjenengan tetep wonten piranti menika. Boten naté dipunkirim dhateng kawula. Mbusak aplikasi ugi mbusak cathetan.",
   "todayRemove": "Busak",
   "todayShare": "Bagekaken cathetan kangge pepanggihan",
   "todayShareTitle": "Cathetan kangge dipunbeta dhateng pepanggihan",
@@ -507,5 +507,9 @@
   "nudgeR2": "Ora ana kabar anyar ing kene, lan iku tujuané. Gambar-gambar sing tenang padha.",
   "nudgeR3": "Isih ana, isih gampang. Siji gambar kapan wae sing pas.",
   "nudgeL1": "Iki cathetan pungkasan kanggo saiki. Bukak aplikasi kapan wae, lan kabeh bakal diwiwiti maneh.",
-  "nudgeL2": "Cathetan mandheg ing kene supaya ora numpuk. Gambar-gambar tetep ana."
+  "nudgeL2": "Cathetan mandheg ing kene supaya ora numpuk. Gambar-gambar tetep ana.",
+  "telemetryHeading": "Statistik panggunaan",
+  "telemetrySwitchTitle": "Kirim statistik panggunaan anonim",
+  "telemetrySwitchSubtitle": "Ngetang pinten kaping aplikasi dipunbikak lan pinten dangunipun panjenengan ngagem. Boten naté kalebet punapa ingkang panjenengan serat utawi pilih.",
+  "telemetryExplain": "Aplikasi menika ngirim statistik panggunaan anonim dhateng server kawula piyambak: kapan aplikasi dipunbikak lan pinten dangunipun. Statistik menika boten kaiket kaliyan panjenengan lan boten kangge nglacak. Statistik menika boten naté kalebet punapa ingkang panjenengan serat utawi pilih ing aplikasi, kados foto, cathetan, utawi wangsulan. Wiwitanipun menika dipunurupaken. Panjenengan saged mateni kapan kemawon, lan aplikasi lajeng boten ngirim malih."
 }
