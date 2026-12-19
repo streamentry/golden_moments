@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/telemetry/presentation/telemetry_settings_section.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
 import 'package:golden_moments/shared/utils/support_info.dart';
@@ -44,10 +45,10 @@ Future<bool> openStorePage(String url) async {
 }
 
 /// Offline help, privacy and support (GM-031, GM-034). Everything here is
-/// local text. Nothing leaves the app unless the person reviews it and
-/// chooses a destination in the system share sheet; reaching support is
-/// separate from the optional rating link, and nothing here changes saved
-/// data.
+/// local text. A note or report leaves the app only when the person reviews
+/// it and chooses a destination in the system share sheet; reaching support
+/// is separate from the optional rating link. The one setting here is the
+/// anonymous usage statistics switch; nothing else changes saved data.
 class HelpPrivacyPage extends StatefulWidget {
   const new({
     this.sharer = shareText,
@@ -146,6 +147,7 @@ class _HelpPrivacyPageState extends State<HelpPrivacyPage> {
                 para(l10n.helpPhotosChoose),
                 para(l10n.helpPhotosBackups),
                 para(l10n.helpPhotosLibrary),
+                const TelemetrySettingsSection(),
                 heading(l10n.helpTroubleHeading),
                 para(l10n.helpTroublePhotos),
                 para(l10n.helpTroubleGame),

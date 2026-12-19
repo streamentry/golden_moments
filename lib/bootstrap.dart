@@ -62,8 +62,10 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
   final savedContrast =
       (await const GentlePreferencesStore().load()).highContrast;
 
-  // Optional usage counts: nothing happens unless this build was given an
-  // endpoint and key and the person has opted in. Never blocks the first frame.
+  // Anonymous usage statistics: on by default, with a switch in Help and
+  // privacy. Nothing happens unless this build was given an endpoint and key
+  // and the person has not turned it off. Never waits on the network, so it
+  // cannot hold up the first frame.
   final telemetry = await AppTelemetry.create();
 
   runApp(

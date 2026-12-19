@@ -17,8 +17,8 @@ Widget _host(AppTelemetry telemetry, {double textScale = 1}) =>
           child: const Scaffold(
             body: SingleChildScrollView(
               child: TelemetryConsentTile(
-                title: 'Share anonymous usage counts',
-                subtitle: 'Helps the makers see that the app is used.',
+                title: 'Share anonymous usage statistics',
+                subtitle: 'Counts app opens.',
               ),
             ),
           ),
@@ -32,35 +32,35 @@ void main() {
   testWidgets('shows nothing where telemetry is unavailable', (tester) async {
     await tester.pumpWidget(_host(AppTelemetry.unavailable()));
     expect(find.byType(SwitchListTile), findsNothing);
-    expect(find.text('Share anonymous usage counts'), findsNothing);
+    expect(find.text('Share anonymous usage statistics'), findsNothing);
   });
 
-  testWidgets('is off by default, turns on and off, and saves each answer', (
+  testWidgets('is on by default, turns off and on, and saves each answer', (
     tester,
   ) async {
     final built = (await tester.runAsync(buildTelemetry))!;
     await tester.pumpWidget(_host(built.telemetry));
     expect(
       tester.widget<SwitchListTile>(find.byType(SwitchListTile)).value,
-      isFalse,
-    );
-
-    await tester.tap(find.byType(SwitchListTile));
-    await tester.runAsync(settle);
-    await tester.pump();
-    expect(built.telemetry.isEnabled, isTrue);
-    expect(
-      tester.widget<SwitchListTile>(find.byType(SwitchListTile)).value,
       isTrue,
     );
-    final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
-    expect(prefs.getBool(TelemetryConsentStore.key), isTrue);
 
     await tester.tap(find.byType(SwitchListTile));
     await tester.runAsync(settle);
     await tester.pump();
     expect(built.telemetry.isEnabled, isFalse);
+    expect(
+      tester.widget<SwitchListTile>(find.byType(SwitchListTile)).value,
+      isFalse,
+    );
+    final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
     expect(prefs.getBool(TelemetryConsentStore.key), isFalse);
+
+    await tester.tap(find.byType(SwitchListTile));
+    await tester.runAsync(settle);
+    await tester.pump();
+    expect(built.telemetry.isEnabled, isTrue);
+    expect(prefs.getBool(TelemetryConsentStore.key), isTrue);
   });
 
   testWidgets('keeps a 48 point target and fits at 200% text', (tester) async {
@@ -69,5 +69,27 @@ void main() {
     expect(tester.takeException(), isNull);
     final size = tester.getSize(find.byType(SwitchListTile));
     expect(size.height, greaterThanOrEqualTo(48));
+  });
+
+  testWidgets('the screen reader hears the label, the state and a toggle', (
+    tester,
+  ) async {
+    final handle = tester.ensureSemantics();
+    final built = (await tester.runAsync(buildTelemetry))!;
+    await tester.pumpWidget(_host(built.telemetry));
+    expect(
+      tester.getSemantics(find.byType(SwitchListTile)),
+      isSemantics(
+        label: 'Share anonymous usage statistics\nCounts app opens.',
+        hasToggledState: true,
+        isToggled: true,
+        hasTapAction: true,
+        hasFocusAction: true,
+        isFocusable: true,
+        hasEnabledState: true,
+        isEnabled: true,
+      ),
+    );
+    handle.dispose();
   });
 }

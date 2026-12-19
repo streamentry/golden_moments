@@ -4,14 +4,15 @@ import 'package:flutter/material.dart';
 import 'package:golden_moments/features/telemetry/app_telemetry.dart';
 import 'package:provider/provider.dart';
 
-/// The one switch for anonymous usage counts. Off until the person turns it on.
+/// The one switch for anonymous usage statistics. On from the first launch of
+/// a configured build; turning it off wipes what was not yet sent and the
+/// install id, and keeps it off.
 ///
-/// NOT mounted anywhere yet. Mounting it is a product and privacy decision:
-/// the Help and privacy text, store listing and privacy label must change
-/// first, and its words must exist in every app language (AGENTS.md). The
-/// caller supplies [title] and [subtitle] so no untranslated text lives here.
-/// Shows nothing in builds where telemetry is unavailable. Place it where the
-/// comfort switches are, as a [SwitchListTile] like theirs.
+/// The caller supplies [title] and [subtitle] so no untranslated text lives
+/// here; see `TelemetrySettingsSection` for the translated version that the
+/// Help and privacy page and the guide sheet show. Shows nothing in builds
+/// where telemetry is unavailable (no endpoint and key, web, desktop). A
+/// [SwitchListTile] like the comfort switches: the whole row is the target.
 class TelemetryConsentTile extends StatelessWidget {
   const new({required this.title, required this.subtitle, super.key});
 

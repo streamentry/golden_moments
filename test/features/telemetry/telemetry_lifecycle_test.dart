@@ -33,7 +33,6 @@ void main() {
     tester,
   ) async {
     final built = (await tester.runAsync(buildTelemetry))!;
-    await tester.runAsync(() => built.telemetry.setConsent(consent: true));
     await tester.pumpWidget(_host(built.telemetry));
     await tester.runAsync(settle);
     expect(built.transport.names, ['first_open', 'session_start']);
@@ -62,7 +61,6 @@ void main() {
     final built = (await tester.runAsync(
       () => buildTelemetry(now: DateTime.utc(2026, 12, 14, 23, 59)),
     ))!;
-    await tester.runAsync(() => built.telemetry.setConsent(consent: true));
     await tester.pumpWidget(_host(built.telemetry));
     await tester.runAsync(settle);
 
@@ -77,7 +75,6 @@ void main() {
     final built = (await tester.runAsync(
       () => buildTelemetry(now: DateTime.utc(2026, 12, 14, 23, 59)),
     ))!;
-    await tester.runAsync(() => built.telemetry.setConsent(consent: true));
     await tester.pumpWidget(_host(built.telemetry));
     tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
     await tester.runAsync(settle);
@@ -89,11 +86,23 @@ void main() {
     expect(built.transport.names, hasLength(before));
   });
 
+  testWidgets('does nothing at all once the person has turned it off', (
+    tester,
+  ) async {
+    final built = (await tester.runAsync(buildTelemetry))!;
+    await tester.runAsync(() => built.telemetry.setConsent(consent: false));
+    await tester.pumpWidget(_host(built.telemetry));
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+    tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await tester.pump(const Duration(minutes: 5));
+    await tester.runAsync(settle);
+    expect(built.transport.batches, isEmpty);
+  });
+
   testWidgets('leaving the tree stops the beat and ends the visit', (
     tester,
   ) async {
     final built = (await tester.runAsync(buildTelemetry))!;
-    await tester.runAsync(() => built.telemetry.setConsent(consent: true));
     await tester.pumpWidget(_host(built.telemetry));
     await tester.pumpWidget(const SizedBox());
     await tester.runAsync(settle);

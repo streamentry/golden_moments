@@ -6,37 +6,29 @@ import 'package:golden_moments/features/telemetry/data/telemetry_identity.dart';
 import 'package:runlumi_telemetry/runlumi_telemetry.dart';
 
 void main() {
-  group('application ids', () {
-    test('the Android id matches applicationId in build.gradle', () {
-      final gradle = File('android/app/build.gradle').readAsStringSync();
-      final match = RegExp('applicationId "([^"]+)"').firstMatch(gradle);
-      expect(match, isNotNull);
-      expect(androidAppId, match!.group(1)!.toLowerCase());
-    });
-
-    test('the iOS id matches the Runner bundle identifier', () {
+  group('application id', () {
+    test('is the iOS bundle identifier of the Runner target', () {
       final project = File('ios/Runner.xcodeproj/project.pbxproj')
           .readAsStringSync();
       final ids = RegExp('PRODUCT_BUNDLE_IDENTIFIER = ([^;]+);')
           .allMatches(project)
           .map((m) => m.group(1)!)
           .toSet();
-      expect(ids, contains(iosAppId));
+      expect(ids, contains(telemetryAppId));
     });
 
-    test('both ids satisfy the service pattern', () {
-      final pattern = RegExp(r'^[a-z0-9][a-z0-9._-]{0,127}$');
-      expect(androidAppId, matches(pattern));
-      expect(iosAppId, matches(pattern));
-      expect(telemetryAppId(TelemetryPlatform.android), androidAppId);
-      expect(telemetryAppId(TelemetryPlatform.ios), iosAppId);
+    test('is one id for both phone apps, in step with Android', () {
+      // Android's applicationId keeps an underscore that iOS bundle ids cannot
+      // have. They are the same name apart from that, so one id is used and
+      // the event's own platform field tells the two apart.
+      final gradle = File('android/app/build.gradle').readAsStringSync();
+      final match = RegExp('applicationId "([^"]+)"').firstMatch(gradle);
+      expect(match, isNotNull);
+      expect(match!.group(1)!.replaceAll('_', ''), telemetryAppId);
     });
 
-    test('other platforms have no id', () {
-      expect(
-        () => telemetryAppId(TelemetryPlatform.linux),
-        throwsArgumentError,
-      );
+    test('satisfies the service pattern', () {
+      expect(telemetryAppId, matches(RegExp(r'^[a-z0-9][a-z0-9._-]{0,127}$')));
     });
   });
 

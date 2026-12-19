@@ -2,9 +2,11 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
-/// Guards the promise that telemetry carries no content: the telemetry code
-/// reaches into no feature that holds activities, photos, notes or names, and
-/// no other code can add an event.
+/// Guards the promise that anonymous usage statistics carry no content: the
+/// telemetry code reaches into no feature that holds activities, photos, notes
+/// or names, and no other code can add an event. These tests are part of the
+/// default-on policy (docs/specs/telemetry.md): do not loosen them to ship a
+/// new event.
 void main() {
   final telemetryFiles = Directory('lib/features/telemetry')
       .listSync(recursive: true)
@@ -23,6 +25,8 @@ void main() {
       RegExp('^package:(provider|shared_preferences|runlumi_telemetry)/'),
       RegExp('^package:golden_moments/features/telemetry/'),
       RegExp(r'^package:golden_moments/shared/utils/support_info\.dart$'),
+      // Only the words and the look of the settings switch.
+      RegExp(r'^package:golden_moments/(design_system|l10n/l10n)\.dart$'),
     ];
     for (final file in telemetryFiles) {
       final imports = RegExp(
