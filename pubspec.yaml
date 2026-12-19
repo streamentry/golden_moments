@@ -20,7 +20,7 @@ dependencies:
   image_picker: ^1.2.4
   intl: ^0.20.2
   path_provider: ^2.1.4
-  provider: ^6.1.5
+  provider: ^6.1.6
   runlumi_telemetry:
     path: packages/runlumi_telemetry
   share_plus: ^13.3.1
