@@ -140,9 +140,31 @@ void main() {
     );
     final gradient =
         (shades.single.decoration as BoxDecoration).gradient! as LinearGradient;
-    expect(gradient.stops, [0, gmMPictureShadeEnd]);
-    expect(gradient.colors.first.a, closeTo(gmMPictureShadeOpacity, 0.01));
+    expect(gradient.colors.first.a, closeTo(gmMSceneShadeOpacity, 0.01));
     expect(gradient.colors.last.a, 0);
+  });
+
+  testWidgets('the shade is even under the status bar, then ends 44 below', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: MediaQuery(
+          data: MediaQueryData(padding: EdgeInsets.only(top: 56)),
+          child: Stack(children: [MomentsTopShade()]),
+        ),
+      ),
+    );
+    final box = find.descendant(
+      of: find.byType(MomentsTopShade),
+      matching: find.byType(DecoratedBox),
+    );
+    expect(tester.getSize(box).height, 100);
+    final gradient =
+        (tester.widget<DecoratedBox>(box).decoration as BoxDecoration).gradient!
+            as LinearGradient;
+    expect(gradient.stops, [0, closeTo(0.56, 0.001), 1]);
+    expect(gradient.colors[1], gradient.colors[0]);
   });
 
   testWidgets('on a phone at 100% the picture fills the rest of the screen', (

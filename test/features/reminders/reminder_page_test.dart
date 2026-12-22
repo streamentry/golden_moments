@@ -2,6 +2,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_home_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/features/reminders/presentation/reminder_page.dart';
@@ -285,15 +287,20 @@ void main() {
       await home(tester);
       expect(
         find.byWidgetPredicate(
-          (w) => w is DailyMomentPage || w is PhotoTogetherPage,
+          (w) =>
+              w is DailyMomentPage ||
+              w is PhotoTogetherPage ||
+              w is MomentsDailyMomentPage ||
+              w is MomentsThemePickerPage,
         ),
         findsOneWidget,
       );
       // Back to Home, and the tap is not replayed.
-      await tester.pageBack();
+      tester.state<NavigatorState>(find.byType(Navigator).first).pop();
       await tester.pumpAndSettle();
       expect(find.byType(GentleHomePage), findsOneWidget);
       expect(find.byType(DailyMomentPage), findsNothing);
+      expect(find.byType(MomentsDailyMomentPage), findsNothing);
     });
 
     testWidgets('a reminder tapped while the app runs opens it once, and '
@@ -314,7 +321,11 @@ void main() {
       ios.tapped = true;
       await tapEvent();
       final activity = find.byWidgetPredicate(
-        (w) => w is DailyMomentPage || w is PhotoTogetherPage,
+        (w) =>
+            w is DailyMomentPage ||
+            w is PhotoTogetherPage ||
+            w is MomentsDailyMomentPage ||
+            w is MomentsThemePickerPage,
       );
       expect(activity, findsOneWidget);
       // Already in an activity: a second tap opens nothing more.

@@ -148,18 +148,26 @@ class MomentsScene {
 /// The scene Start plays: a random one that is [MomentsScene.ready], from the
 /// themes in [interests] when any of them has a scene, otherwise from all.
 /// It avoids [lastSceneId] whenever another scene is left to pick. The app
-/// passes `momentsUsableScenes`, so a hidden scene is never picked.
+/// passes `momentsUsableScenes`, so a hidden scene is never picked. The
+/// scenes in [avoid] (the day's Daily moment) are picked only when no other
+/// is left.
 MomentsScene pickMomentsScene({
   required List<String> interests,
   String? lastSceneId,
   Random? random,
   List<MomentsScene> scenes = momentsScenes,
+  Set<String> avoid = const {},
 }) {
-  final ready = [
+  var ready = [
     for (final scene in scenes)
       if (scene.ready) scene,
   ];
   if (ready.isEmpty) return scenes.first;
+  final free = [
+    for (final scene in ready)
+      if (!avoid.contains(scene.id)) scene,
+  ];
+  if (free.isNotEmpty) ready = free;
   final liked = [
     for (final scene in ready)
       if (interests.contains(scene.themeId)) scene,

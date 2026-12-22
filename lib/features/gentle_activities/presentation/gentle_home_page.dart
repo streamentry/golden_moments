@@ -6,6 +6,7 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
@@ -18,6 +19,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/help_priv
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
@@ -130,12 +132,17 @@ class _GentleHomePageState extends State<GentleHomePage>
     if (state == AppLifecycleState.resumed) unawaited(_onAppOpened());
   }
 
+  void _planReminders() =>
+      unawaited(ReminderScheduler(native: widget.native).refresh(context.l10n));
+
   /// Each time the app is opened: plan the reminders afresh (none today,
   /// in the current language), and open the day's activity if a reminder
   /// was tapped to get here.
   Future<void> _onAppOpened() async {
     if (!mounted) return;
-    unawaited(ReminderScheduler(native: widget.native).refresh(context.l10n));
+    _planReminders();
+    // The day may have changed while the app was away.
+    if (gmRedesign && _todayLoaded) unawaited(_loadToday());
     if (await widget.native.takeReminderTap()) await _openFromReminder();
   }
 
@@ -168,7 +175,12 @@ class _GentleHomePageState extends State<GentleHomePage>
           .then((_) {
             if (!mounted) return null;
             // Continue appears or goes away with what the person did there.
-            if (gmRedesign) unawaited(_loadToday());
+            if (gmRedesign) {
+              unawaited(_loadToday());
+              // The day's pictures step aside for an unfinished session, and
+              // the reminders name them.
+              _planReminders();
+            }
             return askForReviewOnReturnHome();
           }),
     );
@@ -201,14 +213,17 @@ class _GentleHomePageState extends State<GentleHomePage>
     final last = await const TodayProgressStore().loadLastScene();
     final interests = await const MomentsFirstRunStore().loadInterests();
     final pickedFor = interests.join(',');
+    final daily = await _dailySceneIds();
     if (upcoming == null ||
         upcoming.id == last ||
         pickedFor != _upcomingFor ||
+        daily.contains(upcoming.id) ||
         !canUse(upcoming.id)) {
       upcoming = pickMomentsScene(
         interests: interests,
         lastSceneId: last,
         scenes: usable,
+        avoid: daily,
       );
     }
     final shown = unfinished ? _sceneById(progress.sceneId) : upcoming;
@@ -224,6 +239,12 @@ class _GentleHomePageState extends State<GentleHomePage>
       _todayLoaded = true;
     });
   }
+
+  /// Start leaves the day's three pictures to Daily moment.
+  static Future<Set<String>> _dailySceneIds() async => {
+    for (final scene in await const DailyMomentStore().peek(DateTime.now()))
+      scene.id,
+  };
 
   static MomentsScene? _sceneById(String? id) {
     for (final scene in momentsScenes) {
@@ -245,6 +266,7 @@ class _GentleHomePageState extends State<GentleHomePage>
   Future<void> _startAfterFirstRun() async {
     final interests = await const MomentsFirstRunStore().loadInterests();
     final saved = await const ScenePreferencesStore().load();
+    final daily = await _dailySceneIds();
     if (!mounted) return;
     final pickedFor = interests.join(',');
     if (pickedFor != _upcomingFor) {
@@ -253,6 +275,7 @@ class _GentleHomePageState extends State<GentleHomePage>
           interests: interests,
           lastSceneId: _upcoming?.id,
           scenes: momentsUsableScenes(saved.preferences),
+          avoid: daily,
         );
         _upcomingFor = pickedFor;
       });
@@ -273,6 +296,11 @@ class _GentleHomePageState extends State<GentleHomePage>
   }
 
   void _openTodaysActivity(TodaysActivity activity) => _open(switch (activity) {
+    TodaysActivity.dailyMoment when gmRedesign =>
+      const MomentsDailyMomentPage(),
+    TodaysActivity.lookTogether when gmRedesign => const MomentsThemePickerPage(
+      activity: MomentsThemeActivity.lookTogether,
+    ),
     TodaysActivity.dailyMoment => const DailyMomentPage(
       pictures: ActivityPicture.samples,
     ),
@@ -450,6 +478,7 @@ class _GentleHomePageState extends State<GentleHomePage>
               activity: MomentsThemeActivity.lookTogether,
             ),
           ),
+          onDailyMoment: () => _open(const MomentsDailyMomentPage()),
           onForCarers: () => unawaited(_openCarerArea()),
         ),
       );

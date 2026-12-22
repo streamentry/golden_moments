@@ -23,7 +23,8 @@ export 'moments_motion.dart'
         MomentsHaptics,
         MomentsPlayerRoute;
 export 'moments_scene_layout.dart'
-    show MomentsSceneLayout, momentsSceneMinFraction;
+    show MomentsSceneLayout, MomentsTopShade, momentsSceneMinFraction;
+export 'moments_step_buttons.dart' show MomentsPlayerNotice, MomentsStepButtons;
 export 'moments_top_blur.dart' show MomentsTopBlur, momentsTopBlurSigma;
 export 'moments_widgets.dart'
     show

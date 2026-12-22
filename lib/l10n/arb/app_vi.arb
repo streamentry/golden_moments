@@ -907,5 +907,9 @@
   "momentsHistoryClearBody": "Các ngày ở đây sẽ bị xóa khỏi thiết bị này. Không thể hoàn tác. Ảnh và các hoạt động khác của bạn không thay đổi.",
   "momentsHistoryClearUnreadableBody": "Không đọc được lịch sử đã lưu. Xóa sẽ bỏ toàn bộ khỏi thiết bị này, kể cả những ngày bạn không thấy ở đây. Không thể hoàn tác.",
   "momentsHistoryClearFailed": "Không xóa được lịch sử. Không có gì bị thay đổi. Vui lòng thử lại.",
-  "momentsTodaysSession": "Buổi hôm nay"
+  "momentsTodaysSession": "Buổi hôm nay",
+  "momentsDailyEnd": "Một khoảnh khắc đẹp bên nhau.",
+  "momentsDailySaved": "Đã lưu trên thiết bị này. Người chăm sóc xem được ngày này trong Lịch sử.",
+  "momentsDailyNotSaved": "Không lưu được ngày này. Không có gì bị thay đổi.",
+  "momentsFinish": "Xong"
 }

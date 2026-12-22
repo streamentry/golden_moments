@@ -60,6 +60,7 @@ Future<void> _pump(
             onStart: () => _calls.add('start'),
             onPicturePairs: () => _calls.add('pairs'),
             onLookTogether: () => _calls.add('look'),
+            onDailyMoment: () => _calls.add('daily'),
             onForCarers: () => _calls.add('carers'),
             todayRound: todayRound,
             onContinue: todayRound == null
@@ -79,13 +80,14 @@ void main() {
   setUpAll(_loadMomentsFonts);
   setUp(_calls.clear);
 
-  testWidgets('shows one Start, the two activities and the carer chip', (
+  testWidgets('shows one Start, the three activities and the carer chip', (
     tester,
   ) async {
     await _pump(tester);
     expect(find.text('Start'), findsOneWidget);
     expect(find.text('Picture pairs'), findsOneWidget);
     expect(find.text('Look together'), findsOneWidget);
+    expect(find.text('Daily moment'), findsOneWidget);
     expect(find.text('For carers'), findsOneWidget);
     expect(find.byType(MomentsPrimaryButton), findsOneWidget);
   });
@@ -96,11 +98,12 @@ void main() {
       'Start',
       'Picture pairs',
       'Look together',
+      'Daily moment',
       'For carers',
     ]) {
       await tester.tap(find.text(label));
     }
-    expect(_calls, ['start', 'pairs', 'look', 'carers']);
+    expect(_calls, ['start', 'pairs', 'look', 'daily', 'carers']);
   });
 
   testWidgets('shows the picture it is given behind the sheet', (tester) async {
@@ -240,6 +243,45 @@ void main() {
       expect((above - below).abs(), lessThan(60));
       // For carers stays at the top end.
       expect(tester.getRect(find.text('For carers')).top, lessThan(80));
+    });
+
+    testWidgets('a phone shows the whole picture at the top, as wide as the '
+        'screen', (tester) async {
+      await _pump(tester);
+      expect(
+        tester.getRect(find.byType(Image)),
+        const Rect.fromLTWH(0, 0, 390, 585),
+      );
+    });
+
+    testWidgets('a phone: two equal tiles, Daily moment a row under them', (
+      tester,
+    ) async {
+      await _pump(tester, locale: const Locale('de'));
+      final tiles = find.byType(MomentsActivityTile);
+      expect(tiles, findsNWidgets(2));
+      expect(tester.getSize(tiles.first), tester.getSize(tiles.last));
+      final row = tester.getRect(find.byType(MomentsActivityRow));
+      expect(row.top, greaterThan(tester.getRect(tiles.first).bottom));
+      expect(row.height, closeTo(78, 1));
+    });
+
+    testWidgets('an iPad: three equal tiles in a row', (tester) async {
+      await _pump(tester, size: const Size(834, 1210));
+      final tiles = find.byType(MomentsActivityTile);
+      expect(tiles, findsNWidgets(3));
+      expect(find.byType(MomentsActivityRow), findsNothing);
+      expect(tester.getRect(tiles.at(0)).top, tester.getRect(tiles.at(2)).top);
+      expect(tester.getSize(tiles.at(0)), tester.getSize(tiles.at(2)));
+    });
+
+    testWidgets('large text: one above the other', (tester) async {
+      await _pump(tester, textScale: 2);
+      final tiles = find.byType(MomentsActivityTile);
+      expect(
+        tester.getRect(tiles.last).top,
+        greaterThan(tester.getRect(tiles.first).bottom),
+      );
     });
 
     testWidgets('a phone keeps the 390 wide phone sheet', (tester) async {

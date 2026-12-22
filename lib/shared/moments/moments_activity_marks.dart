@@ -31,14 +31,17 @@ class MomentsLookTogetherMark extends StatelessWidget {
 }
 
 /// The Home mark for Daily moment: three prints, one behind the other, the
-/// front one with a speech bubble.
+/// front one with a speech bubble. [height] is a row's; a tile uses
+/// [gmMActivityTileMark].
 class MomentsDailyMomentMark extends StatelessWidget {
-  const new({super.key});
+  const new({super.key, this.height = gmMActivityRowMark});
+
+  final double height;
 
   @override
-  Widget build(BuildContext context) => const CustomPaint(
-    size: Size(gmMActivityRowMark * 108.9 / 62.84, gmMActivityRowMark),
-    painter: _DailyMomentPainter(),
+  Widget build(BuildContext context) => CustomPaint(
+    size: Size(height * 108.9 / 62.84, height),
+    painter: const _DailyMomentPainter(),
   );
 }
 

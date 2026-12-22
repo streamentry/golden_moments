@@ -105,7 +105,6 @@ class _MomentsLookViewState extends State<MomentsLookView> {
           l10n.momentsIdeaTalkOrMove,
         ];
     final idea = ideas[_index % ideas.length];
-    final stacked = MediaQuery.textScalerOf(context).scale(17) / 17 >= 1.5;
 
     final List<Widget> children;
     if (_ended) {
@@ -131,19 +130,6 @@ class _MomentsLookViewState extends State<MomentsLookView> {
         MomentsOutlineButton(label: l10n.momentsGoHome, onTap: widget.onGoHome),
       ];
     } else {
-      final previous = Opacity(
-        opacity: _index == 0 ? gmMDimmedOpacity : 1,
-        child: MomentsOutlineButton(
-          label: l10n.togetherPrevious,
-          icon: GmMIcon.arrowLeft,
-          onTap: _index == 0 ? null : _previous,
-        ),
-      );
-      final next = MomentsPrimaryButton(
-        label: l10n.togetherNext,
-        icon: GmMIcon.arrowRight,
-        onTap: _next,
-      );
       children = [
         MomentsCappedText(
           l10n.momentsLookCount(
@@ -169,18 +155,12 @@ class _MomentsLookViewState extends State<MomentsLookView> {
           ),
           const SizedBox(height: gmMSheetInset),
         ],
-        if (stacked) ...[
-          next,
-          const SizedBox(height: gmMBoxInset),
-          previous,
-        ] else
-          Row(
-            children: [
-              Expanded(child: previous),
-              const SizedBox(width: gmMBoxInset),
-              Expanded(child: next),
-            ],
-          ),
+        MomentsStepButtons(
+          previousLabel: l10n.togetherPrevious,
+          nextLabel: l10n.togetherNext,
+          onPrevious: _index == 0 ? null : _previous,
+          onNext: _next,
+        ),
       ];
     }
 

@@ -58,6 +58,7 @@ PlannedReminder reminderFor(
   AppLocalizations l10n, {
   List<ActivityPicture> pictures = ActivityPicture.samples,
   Nudge? line,
+  DayPictureNames? pictureNames,
 }) {
   final activity = TodaysActivity.forDay(at);
   final part = DayPart.of(at.hour);
@@ -79,6 +80,7 @@ PlannedReminder reminderFor(
     at,
     l10n,
     pictures: pictures,
+    pictureNames: pictureNames,
   );
   return (at: at, title: title, body: body);
 }
@@ -92,6 +94,7 @@ List<PlannedReminder> planReminders(
   AppLocalizations l10n, {
   List<ActivityPicture> pictures = ActivityPicture.samples,
   NudgeInputs inputs = const NudgeInputs(),
+  DayPictureNames? pictureNames,
 }) {
   final dates = reminderDates(settings, now);
   final picker = NudgePicker(inputs: inputs, part: DayPart.of(settings.hour));
@@ -101,6 +104,7 @@ List<PlannedReminder> planReminders(
         at,
         l10n,
         pictures: pictures,
+        pictureNames: pictureNames,
         line: picker.lineFor(
           at,
           pictures: pictures,
