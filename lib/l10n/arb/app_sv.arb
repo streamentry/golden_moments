@@ -179,7 +179,7 @@
   "helpTroubleGame": "Ett spel var inte där du lämnade det: välj Börja på nytt. Dina foton och inställningar påverkas inte.",
   "helpTroubleTextSize": "Text eller knappar är svåra att använda: ändra textstorleken i telefonens inställningar. Appen följer den.",
   "helpReachHeading": "Kontakta oss",
-  "helpReachEmail": "Du kan mejla {email} (kopiera adressen, appen öppnar inte din e-post) eller skicka ett meddelande eller en problemrapport nedan. Du ser exakt vad som skickas. Inget skickas automatiskt.",
+  "helpReachEmail": "Du kan mejla {email} (kopiera adressen, appen öppnar inte din e-post) eller skicka ett meddelande eller en problemrapport nedan. Du ser exakt vad som skickas. Ett meddelande eller en rapport skickas bara om du väljer att skicka.",
   "helpOnlineHelp": "Hjälp på nätet, när du är uppkopplad (kopiera adressen till din webbläsare, appen öppnar den inte):",
   "helpPolicyLinks": "Integritetspolicy och användarvillkor (också bara för kopiering, appen öppnar dem inte):",
   "helpWriteNote": "Skriv ett meddelande",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Det finns inget konto för Golden Moments och ingen server för familjefoton. När du väljer familjefoton sparar appen arbetskopior på den här enheten. Säkerhetskopior av enheten kan innehålla de kopiorna.",
   "legalBuiltInPictures": "Du kan använda bildaktiviteterna som följer med appen utan att välja några personliga foton.",
   "legalPrivacyPolicyLink": "Integritetspolicy för mobilappen",
-  "legalPrivacyPolicyDescription": "Vad som stannar på din enhet, externa tjänster, supportmejl och hur länge uppgifter sparas.",
+  "legalPrivacyPolicyDescription": "Vad som stannar på din enhet, användningsstatistik, externa tjänster, supportmejl och hur länge uppgifter sparas.",
   "legalPrivacyChoicesLink": "Integritetsval och radering",
   "legalPrivacyChoicesDescription": "Så tar du bort lokala kopior utan att ta bort originalen, och hanterar säkerhetskopior av enheten.",
   "legalTermsLink": "Villkor och applicens",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Anteckningarna kunde inte sparas på den här enheten. Du kan fortfarande dela dem nu.",
   "todayNotesHeading": "Dina anteckningar",
   "todayNotesEmpty": "Inget än. När du har provat något trycker du på hur det gick, så visas det här, sorterat efter dag.",
-  "todayNotesPrivacy": "Dina anteckningar stannar på den här enheten. Inget skickas till oss. Om du tar bort appen raderas de.",
+  "todayNotesPrivacy": "Dina anteckningar stannar på den här enheten. De skickas aldrig till oss. Om du tar bort appen raderas de.",
   "todayRemove": "Ta bort",
   "todayShare": "Dela anteckningar inför ett besök",
   "todayShareTitle": "Anteckningar att ta med till ett besök",
@@ -507,5 +507,9 @@
   "nudgeR2": "Inga nyheter här, och det är meningen. Samma lugna bilder.",
   "nudgeR3": "Fortfarande här, fortfarande enkelt. En bild när det passar dig.",
   "nudgeL1": "Det här är den sista notisen för tillfället. Öppna appen när som helst så börjar de igen.",
-  "nudgeL2": "Notiserna slutar här så att de aldrig staplas på varandra. Bilderna finns kvar."
+  "nudgeL2": "Notiserna slutar här så att de aldrig staplas på varandra. Bilderna finns kvar.",
+  "telemetryHeading": "Användningsstatistik",
+  "telemetrySwitchTitle": "Dela anonym användningsstatistik",
+  "telemetrySwitchSubtitle": "Räknar hur ofta appen öppnas och hur länge du använder den. Aldrig något du skriver eller väljer.",
+  "telemetryExplain": "Appen skickar anonym användningsstatistik till vår egen server: när appen öppnas och hur länge. Den är inte kopplad till dig och används inte för spårning. Den innehåller aldrig något du skriver eller väljer i appen, till exempel foton, anteckningar eller svar. Det är påslaget från början. Du kan stänga av det när som helst, och då slutar appen skicka."
 }

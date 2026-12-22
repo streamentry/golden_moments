@@ -211,8 +211,8 @@ Dei diagnostiserer, behandlar, førebyggjer eller måler ikkje demens, og vi kje
 
 Vi lagar òg ein gratis app, [Golden Moments for iPhone, iPad og Android](/app/). Han har mild biletparing med store
 felt, spel med familiebilete du sjølv vel, og biletpakkar som verkar offline, utan konto, annonsar, tidtakar eller
-poeng. Den same sjekklista gjeld: App Store-etiketten hans seier «Data Not Collected», og
-[personvernerklæringa for appen](/app-privacy/) forklarar kvar kopiar av bilete blir lagra.
+poeng. Den same sjekklista gjeld: App Store-etiketten hans viser berre anonym bruksstatistikk og ein tilfeldig identifikator, som ikkje er knytt til deg, og du kan slå dei av i appen.
+[Personvernerklæringa for appen](/app-privacy/) forklarar kva som blir sendt og kvar kopiar av bilete blir lagra.
 
 Vi vil heller at du vurderer oss enn at du stolar på oss. Bruk sjekklista på denne sida, les [personvernsida vår](/privacy/)
 og [medisinske ansvarsfråskrivinga](/medical-disclaimer/), og stopp å bruke alt som ikkje passar for personen du har

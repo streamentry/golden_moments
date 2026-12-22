@@ -179,7 +179,7 @@
   "helpTroubleGame": "Permainan tidak ada di tempat terakhir Anda tinggalkan: pilih Mulai dari awal. Foto dan pengaturan Anda tidak terpengaruh.",
   "helpTroubleTextSize": "Teks atau tombol sulit dipakai: ubah ukuran teks di pengaturan ponsel Anda. Aplikasi akan mengikutinya.",
   "helpReachHeading": "Hubungi kami",
-  "helpReachEmail": "Anda bisa mengirim email ke {email} (salin alamatnya; aplikasi tidak membuka email Anda), atau kirim catatan atau laporan masalah di bawah. Anda melihat dulu persis apa yang akan dikirim. Tidak ada yang dikirim secara otomatis.",
+  "helpReachEmail": "Anda bisa mengirim email ke {email} (salin alamatnya; aplikasi tidak membuka email Anda), atau kirim catatan atau laporan masalah di bawah. Anda melihat dulu persis apa yang akan dikirim. Catatan atau laporan hanya dikirim jika Anda memilih untuk mengirimnya.",
   "helpOnlineHelp": "Bantuan online, saat Anda tersambung ke internet (salin ini ke peramban Anda; aplikasi tidak membukanya):",
   "helpPolicyLinks": "Kebijakan privasi dan ketentuan penggunaan (juga hanya untuk disalin; aplikasi tidak membukanya):",
   "helpWriteNote": "Tulis catatan",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Tidak ada akun Golden Moments atau server foto keluarga. Saat Anda memilih foto keluarga, aplikasi menyimpan salinan kerja di perangkat ini. Cadangan perangkat mungkin menyertakan salinan tersebut.",
   "legalBuiltInPictures": "Anda bisa memakai kegiatan gambar bawaan tanpa memilih foto pribadi apa pun.",
   "legalPrivacyPolicyLink": "Kebijakan privasi aplikasi seluler",
-  "legalPrivacyPolicyDescription": "Apa yang tetap di perangkat Anda, layanan eksternal, email dukungan, dan penyimpanan data.",
+  "legalPrivacyPolicyDescription": "Apa yang tetap di perangkat Anda, statistik penggunaan, layanan eksternal, email dukungan, dan penyimpanan data.",
   "legalPrivacyChoicesLink": "Pilihan privasi dan penghapusan",
   "legalPrivacyChoicesDescription": "Cara menghapus salinan lokal tanpa menghapus foto asli, dan cara mengelola cadangan perangkat.",
   "legalTermsLink": "Ketentuan dan lisensi aplikasi",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Catatan ini tidak dapat disimpan di perangkat ini. Anda masih bisa membagikannya sekarang.",
   "todayNotesHeading": "Catatan Anda",
   "todayNotesEmpty": "Belum ada. Setelah mencoba sesuatu, ketuk bagaimana hasilnya dan akan muncul di sini, per hari.",
-  "todayNotesPrivacy": "Catatan Anda tetap di perangkat ini. Tidak ada yang dikirim kepada kami. Menghapus aplikasi akan menghapus catatan ini.",
+  "todayNotesPrivacy": "Catatan Anda tetap di perangkat ini. Catatan tidak pernah dikirim kepada kami. Menghapus aplikasi akan menghapus catatan ini.",
   "todayRemove": "Hapus",
   "todayShare": "Bagikan catatan untuk janji temu",
   "todayShareTitle": "Catatan untuk dibawa ke janji temu",
@@ -507,5 +507,9 @@
   "nudgeR2": "Tidak ada kabar baru di sini, dan itulah intinya. Gambar yang sama dan tenang.",
   "nudgeR3": "Masih di sini, masih sederhana. Satu gambar kapan pun Anda mau.",
   "nudgeL1": "Ini pemberitahuan terakhir untuk sekarang. Buka aplikasi kapan saja dan pemberitahuan akan dimulai lagi.",
-  "nudgeL2": "Pemberitahuan berhenti di sini agar tidak menumpuk. Gambarnya tetap ada."
+  "nudgeL2": "Pemberitahuan berhenti di sini agar tidak menumpuk. Gambarnya tetap ada.",
+  "telemetryHeading": "Statistik penggunaan",
+  "telemetrySwitchTitle": "Bagikan statistik penggunaan anonim",
+  "telemetrySwitchSubtitle": "Menghitung berapa kali aplikasi dibuka dan berapa lama Anda memakainya. Tidak pernah apa pun yang Anda tulis atau pilih.",
+  "telemetryExplain": "Aplikasi mengirim statistik penggunaan anonim ke server kami sendiri: kapan aplikasi dibuka dan berapa lama. Statistik ini tidak terhubung dengan Anda dan tidak dipakai untuk pelacakan. Statistik ini tidak pernah memuat apa pun yang Anda tulis atau pilih di aplikasi, seperti foto, catatan, atau jawaban. Ini aktif sejak awal. Anda dapat mematikannya kapan saja, lalu aplikasi berhenti mengirim."
 }

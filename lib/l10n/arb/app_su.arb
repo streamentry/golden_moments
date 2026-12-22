@@ -179,7 +179,7 @@
   "helpTroubleGame": "Kaulinan teu aya di tempat anjeun eureun: pilih Mimitian anyar. Poto sareng pangaturan anjeun teu kapangaruhan.",
   "helpTroubleTextSize": "Tulisan atanapi tombol hésé dianggo: robah ukuran tulisan dina pangaturan telepon anjeun. Aplikasi nurutan éta.",
   "helpReachHeading": "Hubungi kami",
-  "helpReachEmail": "Anjeun tiasa ngirim surélék ka {email} (salin; aplikasi teu muka surat anjeun), atanapi ngirim catetan atanapi laporan masalah di handap. Anjeun ningali persis naon anu bakal dikirim. Teu aya anu dikirim sacara otomatis.",
+  "helpReachEmail": "Anjeun tiasa ngirim surélék ka {email} (salin; aplikasi teu muka surat anjeun), atanapi ngirim catetan atanapi laporan masalah di handap. Anjeun ningali persis naon anu bakal dikirim. Catetan atanapi laporan ngan dikirim upami anjeun milih ngirimna.",
   "helpOnlineHelp": "Pitulung online, upami anjeun nyambung ka internét (salin ieu kana browser anjeun; aplikasi teu muka éta):",
   "helpPolicyLinks": "Kawijakan privasi sareng katangtuan pamakéan (ogé kedah disalin; aplikasi teu muka éta):",
   "helpWriteNote": "Tulis catetan",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Teu aya akun Golden Moments atanapi server poto kulawarga. Upami anjeun milih poto kulawarga, aplikasi nyimpen salinan anu dianggo dina alat ieu. Cadangan alat tiasa kaasup salinan éta.",
   "legalBuiltInPictures": "Anjeun tiasa maké kagiatan gambar bawaan tanpa milih poto pribadi nanaon.",
   "legalPrivacyPolicyLink": "Kawijakan privasi aplikasi mobile",
-  "legalPrivacyPolicyDescription": "Naon anu tetep dina alat anjeun, jasa éksternal, surélék pitulung sareng lilana data disimpen.",
+  "legalPrivacyPolicyDescription": "Naon anu tetep dina alat anjeun, statistik pamakéan, jasa éksternal, surélék pitulung sareng lilana data disimpen.",
   "legalPrivacyChoicesLink": "Pilihan privasi sareng pamupusan",
   "legalPrivacyChoicesDescription": "Kumaha cara mupus salinan lokal tanpa mupus poto asli, sarta ngatur cadangan alat.",
   "legalTermsLink": "Katangtuan sareng lisénsi aplikasi",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Catetan ieu teu tiasa disimpen dina alat ieu. Anjeun tiasa tetep ngabagikeunana ayeuna.",
   "todayNotesHeading": "Catetan anjeun",
   "todayNotesEmpty": "Can aya nanaon. Saatos anjeun nyobian hiji hal, pencét kumaha lumangsungna sarta éta bakal muncul di dieu, dumasar poé.",
-  "todayNotesPrivacy": "Catetan anjeun tetep dina alat ieu. Teu aya anu dikirim ka kami. Mupus aplikasi bakal mupus catetan éta.",
+  "todayNotesPrivacy": "Catetan anjeun tetep dina alat ieu. Éta moal kantos dikirim ka kami. Mupus aplikasi bakal mupus catetan éta.",
   "todayRemove": "Pupus",
   "todayShare": "Bagikeun catetan kanggo janjian",
   "todayShareTitle": "Catetan kanggo dibawa ka janjian",
@@ -507,5 +507,9 @@
   "nudgeR2": "Teu aya warta di dieu, éta ogé tujuanna. Gambar nu tenang nu sarua.",
   "nudgeR3": "Masih di dieu, masih basajan. Hiji gambar iraha bae anjeun hayang.",
   "nudgeL1": "Ieu catetan panungtungan pikeun ayeuna. Bukaan aplikasi iraha bae, bakal mimiti deui.",
-  "nudgeL2": "Catetan eureun di dieu supaya teu numpuk. Gambar tetep aya."
+  "nudgeL2": "Catetan eureun di dieu supaya teu numpuk. Gambar tetep aya.",
+  "telemetryHeading": "Statistik pamakéan",
+  "telemetrySwitchTitle": "Bagikeun statistik pamakéan anonim",
+  "telemetrySwitchSubtitle": "Ngitung sabaraha kali aplikasi dibuka sareng sabaraha lami anjeun ngagunakeunana. Moal kantos naon waé anu anjeun tulis atanapi pilih.",
+  "telemetryExplain": "Aplikasi ngirim statistik pamakéan anonim ka server kami nyalira: iraha aplikasi dibuka sareng sabaraha lami. Éta teu dihubungkeun sareng anjeun sareng teu dipaké pikeun ngalacak. Éta moal kantos ngandung naon waé anu anjeun tulis atanapi pilih dina aplikasi, saperti poto, catetan atanapi jawaban. Ieu hurung ti awal. Anjeun tiasa mareuman éta iraha waé, tuluy aplikasi eureun ngirim."
 }

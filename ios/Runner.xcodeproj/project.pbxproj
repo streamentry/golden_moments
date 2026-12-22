@@ -586,7 +586,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build";
+			shellScript = "# A Release build must carry the usage statistics config (TELEMETRY_ENDPOINT,\n# TELEMETRY_KEY, TELEMETRY_KID as --dart-define), or the app would silently\n# send nothing. See docs/specs/telemetry.md. The values are never printed.\nif [ \"$CONFIGURATION\" = \"Release\" ] && [ -z \"$GM_ALLOW_RELEASE_WITHOUT_TELEMETRY\" ]; then\n  gm_defines=$(printf '%s\\n' \"$DART_DEFINES\" | tr ',' '\\n' | while read -r gm_d; do printf '%s' \"$gm_d\" | base64 -D 2>/dev/null; echo; done)\n  for gm_name in TELEMETRY_ENDPOINT TELEMETRY_KEY TELEMETRY_KID; do\n    if ! printf '%s\\n' \"$gm_defines\" | grep -q \"^${gm_name}=.\"; then\n      echo \"error: Release build without usage statistics config: ${gm_name} is missing. Run scripts/release_build.sh ios-config first, or set GM_ALLOW_RELEASE_WITHOUT_TELEMETRY=1 for a release that intentionally sends nothing. See docs/specs/telemetry.md.\" >&2\n      exit 1\n    fi\n  done\nfi\n/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build\n";
 		};
 		B0B9A2DE69404057C2393FF3 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;

@@ -169,7 +169,7 @@
   "helpTroubleGame": "Papali e ne e se moo u e siileng teng: khetha Qala bocha. Litšoantšo le litlhophiso tsa hau ha li amehe.",
   "helpTroubleTextSize": "Mongolo kapa likonopo li thata ho sebelisa: fetola boholo ba mongolo litlhophisong tsa mohala oa hau. App e ea latela.",
   "helpReachHeading": "Re fihlele",
-  "helpReachEmail": "U ka romella lengolo-tsoibila ho {email}. Kopitsa aterese, hobane app ha e bule lengolo-tsoibila la hau. Kapa u romele lengolo kapa tlaleho ea bothata ka tlase. U sheba ka ho hlaka seo se tla romelloang. Ha ho letho le romelloang ka bohona.",
+  "helpReachEmail": "U ka romella lengolo-tsoibila ho {email}. Kopitsa aterese, hobane app ha e bule lengolo-tsoibila la hau. Kapa u romele lengolo kapa tlaleho ea bothata ka tlase. U sheba ka ho hlaka seo se tla romelloang. Lengolo kapa tlaleho e romelloa feela haeba u khetha ho e romella.",
   "helpOnlineHelp": "Thuso inthaneteng, ha u hokahane (kopitsa sena sebatlinging sa hau; app ha e se bule):",
   "helpPolicyLinks": "Leano la lekunutu le melao ea tšebeliso (le tsona ke tsa ho kopitsa feela; app ha e li bule):",
   "helpWriteNote": "Ngola lengolo",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Ha ho akhaonte ea Golden Moments kapa seva ea litšoantšo tsa lelapa. Ha u khetha litšoantšo tsa lelapa, app e boloka likopi tsa ho sebetsa sesebelisoeng sena. Likopi tsa polokelo ea sesebelisoa li kanna tsa kenyelletsa likopi tseo.",
   "legalBuiltInPictures": "U ka sebelisa mesebetsi ea litšoantšo e kenyellelitsoeng ntle le ho khetha litšoantšo leha e le life tsa hau.",
   "legalPrivacyPolicyLink": "Leano la lekunutu la app ea mohala",
-  "legalPrivacyPolicyDescription": "Se salang sesebelisoeng sa hau, litšebeletso tsa kantle, lengolo-tsoibila la thuso le ho bolokoa ha lintlha.",
+  "legalPrivacyPolicyDescription": "Se salang sesebelisoeng sa hau, lipalo-palo tsa tšebeliso, litšebeletso tsa kantle, lengolo-tsoibila la thuso le ho bolokoa ha lintlha.",
   "legalPrivacyChoicesLink": "Likhetho tsa lekunutu le ho hlakola",
   "legalPrivacyChoicesDescription": "Mokhoa oa ho tlosa likopi tsa lehae ntle le ho tlosa tsa mantlha, le ho laola likopi tsa polokelo tsa sesebelisoa.",
   "legalTermsLink": "Melao le laesense ea app",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Lintlha tsena ha lea ka la bolokoa sesebelisoeng sena. U ntse u ka li arolelana hona joale.",
   "todayNotesHeading": "Lintlha tsa hau",
   "todayNotesEmpty": "Ha ho letho ho fihlela jwale. Kamora hore u leke ntho, tobetsa hore na ho tsamaile joang ’me e tla hlaha mona, ka letsatsi.",
-  "todayNotesPrivacy": "Lintlha tsa hau li lula sesebelisoeng sena. Ha ho letho le romelloang ho rona. Ho hlakola app ho li hlakola.",
+  "todayNotesPrivacy": "Lintlha tsa hau li lula sesebelisoeng sena. Ha li ke li romelloe ho rona. Ho hlakola app ho li hlakola.",
   "todayRemove": "Tlosa",
   "todayShare": "Arolelana lintlha bakeng sa kopano ea bongaka",
   "todayShareTitle": "Lintlha tsa ho isa kopanong",
@@ -497,5 +497,9 @@
   "nudgeR2": "Ha ho litaba mona, eo ke yona sepheo. Litšoantšo tse khutsitseng tse tšoanang.",
   "nudgeR3": "Ha ke sa le mona, ha ke sa le bonolo. Setšoantšo se le seng ha u loketse.",
   "nudgeL1": "Ena ke tsebiso ea ho qetela ha joale. Bula app nako efe kapa efe, ba qala hape.",
-  "nudgeL2": "Litsebiso li emisa mona ho sa tsoa li bokellana. Litšoantšo li lula."
+  "nudgeL2": "Litsebiso li emisa mona ho sa tsoa li bokellana. Litšoantšo li lula.",
+  "telemetryHeading": "Lipalo-palo tsa tšebeliso",
+  "telemetrySwitchTitle": "Romella lipalo-palo tsa tšebeliso ntle le lebitso",
+  "telemetrySwitchSubtitle": "E bala hore na app e buloa neng le hore na u e sebelisa nako e kae. Ha e ke e nke letho leo u le ngolang kapa u le khethang.",
+  "telemetryExplain": "App e romella lipalo-palo tsa tšebeliso ntle le lebitso ho seva ea rona: hore na app e buloa neng le hore na ka nako e kae. Ha li hokahane le uena 'me ha li sebelisetsoe ho u latela. Ha li ke li kenyelletsa letho leo u le ngolang kapa u le khethang ho app, joalo ka litšoantšo, lintlha kapa likarabo. Sena se bulehile qalong. U ka se tima nako efe kapa efe, 'me app e tla khaotsa ho romella."
 }
