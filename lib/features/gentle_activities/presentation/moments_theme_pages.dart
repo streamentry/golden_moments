@@ -1,0 +1,76 @@
+import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_look_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_picker_view.dart';
+import 'package:golden_moments/l10n/l10n.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
+
+/// The player theme for a pushed Moments screen, following high contrast.
+Widget _inPlayerTheme(BuildContext context, Widget child) {
+  final highContrast = context.watch<HighContrastSetting?>()?.enabled;
+  return Theme(
+    data: gmBuildMomentsTheme(
+      highContrast: highContrast ?? false,
+      area: GmMomentsArea.player,
+    ),
+    child: child,
+  );
+}
+
+/// "Choose a theme" for [activity] (`GM_REDESIGN`): a theme opens Picture
+/// pairs or Look together with that theme's drawings only.
+class MomentsThemePickerPage extends StatelessWidget {
+  const new({required this.activity, super.key});
+
+  final MomentsThemeActivity activity;
+
+  void _choose(BuildContext context, MomentsTheme theme) {
+    final page = switch (activity) {
+      // Each theme keeps its own saved board, so opening one theme never
+      // clears the board saved for another.
+      MomentsThemeActivity.picturePairs => GentleGamePage(
+        pictures: theme.pictures,
+        sessionKey: 'moments-${theme.id}',
+      ),
+      MomentsThemeActivity.lookTogether => MomentsLookPage(theme: theme),
+    };
+    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return _inPlayerTheme(
+      context,
+      MomentsThemePickerView(
+        activity: activity,
+        onBack: () => Navigator.of(context).pop(),
+        onChoose: (theme) => _choose(context, theme),
+      ),
+    );
+  }
+}
+
+/// Look together for one theme (`GM_REDESIGN`), bundled drawings only.
+class MomentsLookPage extends StatelessWidget {
+  const new({required this.theme, super.key});
+
+  final MomentsTheme theme;
+
+  @override
+  Widget build(BuildContext context) {
+    return _inPlayerTheme(
+      context,
+      MomentsLookView(
+        themeName: theme.name(context.l10n),
+        pictures: theme.pictures,
+        onBack: () => Navigator.of(context).pop(),
+        // The picker is the screen underneath.
+        onChooseAnother: () => Navigator.of(context).pop(),
+        onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+      ),
+    );
+  }
+}

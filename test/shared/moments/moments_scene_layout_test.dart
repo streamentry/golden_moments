@@ -150,4 +150,73 @@ void main() {
       expect(tester.getRect(_scene).width, 1180);
     });
   });
+
+  group('optional picture settings', () {
+    Future<void> pumpWith(
+      WidgetTester tester, {
+      VoidCallback? onBack,
+      String? sceneLabel,
+    }) async {
+      tester.view
+        ..devicePixelRatio = 1
+        ..physicalSize = const Size(390, 844);
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: gmBuildMomentsTheme(
+            highContrast: false,
+            area: GmMomentsArea.player,
+          ),
+          home: MomentsSceneLayout(
+            scene: momentsHomeScene,
+            sceneFit: BoxFit.contain,
+            sceneBackground: gmMPlayerTextSecondary,
+            sceneLabel: sceneLabel,
+            onBack: onBack,
+            backLabel: 'Back',
+            children: [MomentsPrimaryButton(label: 'First', onTap: () {})],
+          ),
+        ),
+      );
+      await tester.pump();
+    }
+
+    testWidgets('fit and paper colour reach the picture', (tester) async {
+      await pumpWith(tester);
+      final decoration =
+          tester.widget<DecoratedBox>(_scene).decoration as BoxDecoration;
+      expect(decoration.image?.fit, BoxFit.contain);
+      expect(decoration.color, gmMPlayerTextSecondary);
+    });
+
+    testWidgets('a label names the picture; without one it is silent', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await pumpWith(tester, sceneLabel: 'Sunflower');
+      expect(find.bySemanticsLabel('Sunflower'), findsOneWidget);
+      await pumpWith(tester);
+      expect(find.bySemanticsLabel('Sunflower'), findsNothing);
+      handle.dispose();
+    });
+
+    testWidgets('Back is a round 60+ button at the picture corner', (
+      tester,
+    ) async {
+      var backs = 0;
+      await pumpWith(tester, onBack: () => backs++);
+      final button = find.byType(MomentsRoundIconButton);
+      final size = tester.getSize(button);
+      expect(size.width, greaterThanOrEqualTo(60));
+      expect(size.height, greaterThanOrEqualTo(60));
+      expect(tester.getTopLeft(button).dx, lessThan(32));
+      await tester.tap(button);
+      expect(backs, 1);
+    });
+
+    testWidgets('no Back button unless asked for', (tester) async {
+      await pumpWith(tester);
+      expect(find.byType(MomentsRoundIconButton), findsNothing);
+    });
+  });
 }

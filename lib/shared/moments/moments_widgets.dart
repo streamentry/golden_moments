@@ -227,13 +227,13 @@ class _IconLabel extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // A forward arrow follows its word ("Next →"); every other icon leads.
+    final trailing = icon == GmMIcon.arrowRight || icon == GmMIcon.chevronRight;
+    final mark = icon == null ? null : MomentsIcon(icon!, color: color);
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (icon != null) ...[
-          MomentsIcon(icon!, color: color),
-          SizedBox(width: gap),
-        ],
+        if (mark != null && !trailing) ...[mark, SizedBox(width: gap)],
         Flexible(
           child: MomentsCappedText(
             label,
@@ -242,6 +242,7 @@ class _IconLabel extends StatelessWidget {
             textAlign: TextAlign.center,
           ),
         ),
+        if (mark != null && trailing) ...[SizedBox(width: gap), mark],
       ],
     );
   }
@@ -415,6 +416,39 @@ class MomentsChip extends StatelessWidget {
       onTap: onTap,
       padding: padding,
       child: content,
+    );
+  }
+}
+
+/// A round icon-only player button (Back over a picture): sheet green with
+/// a raised-green ledge, 64 across, announced as a button named by [label].
+class MomentsRoundIconButton extends StatelessWidget {
+  const new({
+    required this.icon,
+    required this.label,
+    required this.onTap,
+    super.key,
+  });
+
+  final GmMIcon icon;
+
+  /// The spoken name; the icon is silent.
+  final String label;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: scheme.surfaceContainerHigh,
+      onTap: onTap,
+      minHeight: gmTargetHero,
+      minWidth: gmTargetHero,
+      semanticsLabel: label,
+      excludeChildSemantics: true,
+      child: Center(child: MomentsIcon(icon, color: scheme.onSurface)),
     );
   }
 }
@@ -646,6 +680,90 @@ class MomentsActivityTile extends StatelessWidget {
                 ?.copyWith(color: scheme.onSurface),
             cap: gmMCapLabel,
             textAlign: TextAlign.center,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A theme card on the theme picker: dark tile with a ledge, the theme's
+/// scene picture cover-cropped in a rounded frame and its name below, which
+/// wraps rather than truncating. Announced as a button named by [label].
+class MomentsThemeCard extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.image,
+    required this.onTap,
+    super.key,
+  });
+
+  final String label;
+  final ImageProvider image;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final labelStyle = Theme.of(context).textTheme.titleMedium
+        ?.copyWith(color: scheme.onSurface);
+    return _Pressable(
+      fill: scheme.surfaceContainerHighest,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      padding: const EdgeInsets.all(gmMTileInset),
+      semanticsLabel: label,
+      excludeChildSemantics: true,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          AspectRatio(
+            aspectRatio: 1,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: ColoredBox(
+                color: scheme.surfaceContainerHigh,
+                child: Image(
+                  image: image,
+                  fit: BoxFit.cover,
+                  excludeFromSemantics: true,
+                  // A missing picture leaves a plain frame, never a broken
+                  // image.
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: gmMStackTight),
+          // Room for two lines is always kept, so a short name and a
+          // wrapping one give cards of the same height and a picker that
+          // swaps its themes never shifts. A one-line name sits in the
+          // middle of that room.
+          Stack(
+            alignment: Alignment.center,
+            children: [
+              Opacity(
+                opacity: 0,
+                child: ExcludeSemantics(
+                  child: MomentsCappedText(
+                    '\n',
+                    style: labelStyle,
+                    cap: gmMCapLabel,
+                  ),
+                ),
+              ),
+              MomentsCappedText(
+                label,
+                style: labelStyle,
+                cap: gmMCapLabel,
+                textAlign: TextAlign.center,
+              ),
+            ],
           ),
         ],
       ),
