@@ -11,7 +11,7 @@ Updated 2026-12-02 (website localization and senior-first R0/R1 continuation). S
 | Shared viewing and optional prompts | Implemented; caregiver/device review pending |
 | Included picture library with no download flow | 121 bundled images; local first-launch/browser and all-pack tests passed |
 | Resolved dependency lockfile | Committed by SDK resolver, not hand-edited |
-| Analytics deactivation and crash-reporting defaults | Configured; native privacy audit pending |
+| Third-party analytics and crash reporting | Removed (Firebase). First-party anonymous usage statistics are on by default with a Settings switch since 2026-12-19 (see the telemetry decision below); native privacy audit pending |
 | Product, architecture, safety and ASO specs | Documented |
 | DESIGN.md design system applied app-wide (contrast-safe gold, 16px text floor, calm legacy game) | Implemented; automated contrast/target/text-scale tests; device review pending |
 | Senior-first feature plan | Specified in docs/specs/senior-first; not newly implemented or release-approved |
@@ -199,7 +199,7 @@ Recorded at the maintainer's instruction; each is scoped and reversible.
 - **Coverage gate loosened.** `min_coverage` is 62 in `.github/workflows/main.yaml` (template default 100, which this codebase could never meet; first set to 45, then ratcheted after the dead downloader was removed and 64.93% was measured). It is a floor just under the measured level, to be raised as coverage grows and never lowered silently.
 - **Spell-check scope.** The legacy translated store descriptions in `docs/store-description/` are excluded because an English dictionary cannot check them (and their non-English medical claims are not reused); about 28 genuine technical words were added to the dictionary.
 - **Legacy downloader removed** (35 unreachable files and seven unused packages). Stored files from older installs are not touched. Native iOS/Android builds still need to confirm the plugin removal.
-- **Firebase removed.** The maintainer first kept Firebase for possible engagement measurement, then decided to remove it. `firebase_core`, `firebase_analytics` and `firebase_crashlytics`, the Android Google-services plugin and `google-services.json`, iOS `GoogleService-Info.plist` and its Xcode references, and the collection flags are gone; `tests/test_network_boundary.py` keeps them gone. Engagement is measured by consented diaries and interviews per `docs/specs/senior-first/validation.md`. On 2026-10-18 the iOS lock files were regenerated on a Mac (no pods besides Flutter; both `Package.resolved` files removed, Firebase was the only remote Swift package) and an unsigned release build was inspected: no Firebase or Google measurement code is linked (details in `docs/release/network-privacy-audit.md`; the lock files are now guard-tested). A signed archive, the merged Android manifest and an app-level privacy manifest decision remain open.
+- **Firebase removed.** The maintainer first kept Firebase for possible engagement measurement, then decided to remove it. `firebase_core`, `firebase_analytics` and `firebase_crashlytics`, the Android Google-services plugin and `google-services.json`, iOS `GoogleService-Info.plist` and its Xcode references, and the collection flags are gone; `tests/test_network_boundary.py` keeps them gone. Engagement is measured by consented diaries and interviews per `docs/specs/senior-first/validation.md`. On 2026-10-18 the iOS lock files were regenerated on a Mac (no pods besides Flutter; both `Package.resolved` files removed, Firebase was the only remote Swift package) and an unsigned release build was inspected: no Firebase or Google measurement code is linked (details in `docs/release/network-privacy-audit.md`; the lock files are now guard-tested). A signed archive, the merged Android manifest and an app-level privacy manifest decision remain open. Updated 2026-12-19: Firebase stays removed, but the claim that no analytics exists is superseded by the first-party anonymous usage statistics decision below.
 - **PR #54 merged** at the maintainer's instruction after its own checks passed.
 - **Support contact:** the Help page shows, as copyable text (never opened by the app), the `support_url` and `terms_url` from the store metadata, the mobile-app privacy policy (`/app-privacy/` on the same site) and the support address the maintainer publishes (`apple@locuno.com`). Open findings for the maintainer: (1) the metadata `privacy_policy_url` points at the general website notice (`/privacy/`), not the app policy; (2) the site's privacy-choices page says to choose "Remove" while the app says "Remove this copy"; (3) the iOS share link stays unset because the published App Store listing is named "Memento Maze" and I cannot confirm it is this app and bundle.
 - **Not decided by the assistant:** the image rights review needs the maintainer or a qualified reviewer; nothing was marked reviewed.
@@ -241,7 +241,7 @@ New journeys J8 (help and privacy offline, a note sent nowhere) and J9a/J9b (con
 
 Maintainer decisions, made on 2026-10-19 at the owner's request ("make the right decision"):
 - **Sound default:** keep library music and sounds off for installs that never chose; stored choices are kept. The release notes now say so.
-- **App-level privacy manifest:** added `ios/Runner/PrivacyInfo.xcprivacy`. It declares no tracking, no collected data, and the app's own reasons for file timestamps in its container (C617.1) and its preferences (CA92.1), and it is built into the app. Flutter.framework and the plugin bundles keep their own manifests. The signed-archive privacy report remains a release gate.
+- **App-level privacy manifest:** added `ios/Runner/PrivacyInfo.xcprivacy`. It declares no tracking, no collected data, and the app's own reasons for file timestamps in its container (C617.1) and its preferences (CA92.1), and it is built into the app. Flutter.framework and the plugin bundles keep their own manifests. The signed-archive privacy report remains a release gate. Updated 2026-12-19: it now also declares the two data types of the anonymous usage statistics (Product Interaction and Device ID, not linked, not tracking); see `docs/specs/telemetry.md`.
 - **Corrupt photo list:** a "keep what can be verified" recovery, only on request. The damaged list is set aside, never deleted, and the copies whose content matches their names come back with their details. A list from a newer app version is never moved.
 - **Car pack content:** named for what it shows, as *Cars and Trucks* under the *Cars* topic. Its cover, preview and topic icon are the pack's own photos. Genuinely vintage car photos would be new content for the GM-025 rights review. The 12 store screenshots were then recaptured from main at `fce00d7` and placed in the approved frames (GM-033); see `assets/screenshots/en-US/README.md`.
 
@@ -322,6 +322,8 @@ neither upload acceptance nor a saved rollout is a review submission or release.
 
 ## Today's activity and measurement without app analytics (2026-11-07)
 
+Superseded in part on 2026-12-19: see "Anonymous usage statistics on by default (2026-12-19)" below. The Firebase removal still stands; the statement that the app stays free of all analytics no longer does.
+
 Maintainer decision (2026-11-07): the app stays free of analytics SDKs. A request
 to re-add Firebase Analytics was declined in favour of App Store Connect
 Analytics and consented pilot diaries; the 2026-10-18 Firebase removal stands.
@@ -333,6 +335,24 @@ How to read DAU/WAU/MAU, D1/D7/D28 retention and the limits of each figure:
 | Today's activity card on Home (`lib/features/todays_activity/`): one existing activity per calendar day (Daily moment or Look together), "Something else" remembered for the day only, no counts or streaks, outlined Begin so Home keeps one filled button; off with `--dart-define=GM_TODAYS_ACTIVITY=false` | Implemented; unit and widget tests (rotation, persistence, damaged value, 200% text, Home navigation); simulator check pending at time of writing; new strings English only (other languages fall back to English) |
 | Optional reminders (GM-038) | Already implemented 2026-10-30; reviewed, unchanged: opt-in, weekday + time, previous requests cancelled before rescheduling, calendar triggers follow the device time zone |
 | Measurement guide and first experiment (baseline 4 weeks on 1.8.0, primary D7) | Documented; no data observed yet |
+
+## Anonymous usage statistics on by default (2026-12-19)
+
+Owner decision (2026-12-19): first-party usage telemetry, on by default with an
+off switch, as part of setting up telemetry across their apps for analytics.
+This supersedes the 2026-11-07 decision above that the app stays free of
+analytics. Full record, limits and the list of changed statements:
+[telemetry](docs/specs/telemetry.md). Branch `feat/telemetry-factory`, not
+pushed or merged by the agent that wrote it.
+
+| Deliverable | Status |
+| --- | --- |
+| Allowlisted lifecycle events to the RunLumi telemetry service (`lib/features/telemetry/`, vendored `packages/runlumi_telemetry`), iOS and Android only, app id `com.mindfulness.goldenmoments` | Implemented; 60 plus unit and widget tests pass; no device run, no signed build, no traffic capture |
+| Switch "Share anonymous usage statistics" in Help and privacy and in the Home guide; on by default; off wipes queue and install id and stays off; hidden without build config | Implemented; widget tests at 200% text; no screen-reader or device review |
+| Strings in all 116 ARB files and the store text in all 116 locales; privacy and store claims rewritten | English reviewed here; the 115 translations are machine drafts, unreviewed, and some are much longer than English |
+| Android INTERNET permission; iOS privacy manifest (Product Interaction, Device ID, not linked, no tracking) | Implemented; App Store and Play labels must be entered by hand before release |
+| Release build guard (`scripts/release_build.sh`, Gradle and Xcode checks) | Android failure checked with a real Gradle run; iOS script logic run with fake inputs; no iOS archive built |
+| Translation gate `app-copy-coverage` | Red, as for earlier copy changes: it needs every changed key in all 185 registry codes, but the app ships 116 ARB files and 72 registry codes have none (see the exceptions recorded above). The 115 shipped locales and English are complete. |
 
 ## Shared picture library for app and website (2026-11-07)
 
