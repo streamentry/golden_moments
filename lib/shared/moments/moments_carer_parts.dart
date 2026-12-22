@@ -31,10 +31,13 @@ class MomentsNotice extends StatelessWidget {
   const new(
     this.text, {
     super.key,
+    this.title,
     this.kind = MomentsNoticeKind.note,
     this.actions = const [],
   });
 
+  /// A bold line above [text], for a notice without an icon.
+  final String? title;
   final String text;
   final MomentsNoticeKind kind;
   final List<Widget> actions;
@@ -55,12 +58,29 @@ class MomentsNotice extends StatelessWidget {
             .clamp(maxScaleFactor: gmMCarerTextScaleMax)
             .scale(style?.fontSize ?? gmMCapSmall) *
         (style?.height ?? 1);
-    final words = MomentsCappedText(
+    final title = this.title;
+    final sentence = MomentsCappedText(
       text,
       carer: true,
       style: style,
       cap: gmMCapSmall,
     );
+    final words = title == null
+        ? sentence
+        : Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              MomentsCappedText(
+                title,
+                carer: true,
+                style: Theme.of(context).textTheme.titleMedium
+                    ?.copyWith(color: scheme.onTertiaryContainer),
+                cap: gmMCapLabel,
+              ),
+              const SizedBox(height: gmMStackTight),
+              sentence,
+            ],
+          );
     return DecoratedBox(
       decoration: BoxDecoration(
         color: scheme.tertiaryContainer,
@@ -101,6 +121,37 @@ class MomentsNotice extends StatelessWidget {
               action,
             ],
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// How far something has come, for a [MomentsNotice]: it moves only when a
+/// step is done. Read as a percentage.
+class MomentsProgressBar extends StatelessWidget {
+  const new({required this.value, super.key});
+
+  /// From 0 to 1.
+  final double value;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Semantics(
+      value: '${(value * 100).round()}%',
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(gmMStackTight),
+        child: SizedBox(
+          height: gmMStackTight,
+          child: ColoredBox(
+            color: scheme.surface,
+            child: FractionallySizedBox(
+              alignment: AlignmentDirectional.centerStart,
+              widthFactor: value.clamp(0, 1),
+              child: ColoredBox(color: scheme.onTertiaryContainer),
+            ),
+          ),
         ),
       ),
     );
@@ -787,8 +838,12 @@ class MomentsQuestionCard extends StatefulWidget {
     required this.onCancel,
     required this.onAction,
     super.key,
+    this.removes = true,
   });
 
+  /// False for a question that takes nothing away: the action is then the
+  /// main button, on top, and the way out is below it.
+  final bool removes;
   final String title;
   final String body;
   final String cancelLabel;
@@ -847,13 +902,23 @@ class _MomentsQuestionCardState extends State<MomentsQuestionCard> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        MomentsCarerButton(label: widget.cancelLabel, onTap: widget.onCancel),
-        const SizedBox(height: gmMBoxInset),
+        if (!widget.removes) ...[
+          MomentsCarerButton(label: widget.actionLabel, onTap: widget.onAction),
+          const SizedBox(height: gmMBoxInset),
+        ],
         MomentsCarerButton(
-          label: widget.actionLabel,
-          danger: true,
-          onTap: widget.onAction,
+          label: widget.cancelLabel,
+          outlined: !widget.removes,
+          onTap: widget.onCancel,
         ),
+        if (widget.removes) ...[
+          const SizedBox(height: gmMBoxInset),
+          MomentsCarerButton(
+            label: widget.actionLabel,
+            danger: true,
+            onTap: widget.onAction,
+          ),
+        ],
       ],
     );
     return DecoratedBox(
@@ -957,6 +1022,80 @@ class MomentsActivityRow extends StatelessWidget {
                 color: scheme.onSurface,
               ),
               cap: gmMCapLabel,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The family photos above the scenes to choose from: the first photo, the
+/// name and how many there are, from edge to edge.
+class MomentsPhotosTile extends StatelessWidget {
+  const new({
+    required this.name,
+    required this.detail,
+    required this.image,
+    required this.onTap,
+    super.key,
+  });
+
+  final String name;
+  final String detail;
+  final ImageProvider image;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return _Pressable(
+      fill: scheme.surfaceContainerHighest,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      padding: const EdgeInsetsDirectional.fromSTEB(
+        gmMTileInset,
+        gmMTileInset,
+        gmMBoxInset,
+        gmMTileInset,
+      ),
+      semanticsLabel: '$name, $detail',
+      excludeChildSemantics: true,
+      child: Row(
+        spacing: gmMBoxInset,
+        children: [
+          SizedBox.square(
+            dimension: gmMPhotosTilePicture,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: ColoredBox(
+                color: scheme.surfaceContainerHigh,
+                child: _CardImage(image),
+              ),
+            ),
+          ),
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: gmMLedge,
+              children: [
+                MomentsCappedText(
+                  name,
+                  style: theme.textTheme.titleMedium?.copyWith(
+                    color: scheme.onSurface,
+                  ),
+                  cap: gmMCapLabel,
+                ),
+                MomentsCappedText(
+                  detail,
+                  style: _smallRegular(context, scheme.onSurfaceVariant),
+                  cap: gmMCapSmall,
+                ),
+              ],
             ),
           ),
         ],

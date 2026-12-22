@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/rendering.dart';
+import 'package:golden_moments/design_system.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Children side by side, equally wide and all as tall as the tallest.
@@ -97,4 +98,43 @@ class _RenderEqualRow extends RenderBox
   @override
   bool hitTestChildren(BoxHitTestResult result, {required Offset position}) =>
       defaultHitTestChildren(result, position: position);
+}
+
+/// Two cards to a row, three on a wide page and one at large text. The cards
+/// of a row are equally tall.
+class MomentsCardGrid extends StatelessWidget {
+  const new(this.cards, {super.key});
+
+  final List<Widget> cards;
+
+  @override
+  Widget build(BuildContext context) {
+    final large =
+        MediaQuery.textScalerOf(context).scale(gmMCapSmall) / gmMCapSmall >=
+        gmMCarerStackedScale;
+    return LayoutBuilder(
+      builder: (context, box) {
+        final perRow = large
+            ? 1
+            : box.maxWidth >= gmMCarerThreeCardWidth
+            ? 3
+            : 2;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          spacing: gmMTileGap,
+          children: [
+            for (var first = 0; first < cards.length; first += perRow)
+              if (perRow == 1)
+                cards[first]
+              else
+                MomentsEqualRow(
+                  columns: perRow,
+                  spacing: gmMTileGap,
+                  children: cards.skip(first).take(perRow).toList(),
+                ),
+          ],
+        );
+      },
+    );
+  }
 }

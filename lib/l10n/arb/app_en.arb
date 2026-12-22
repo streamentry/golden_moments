@@ -4204,5 +4204,96 @@
   "momentsLibraryNotSaved": "Your choice could not be saved. It will apply until you close the app.",
   "@momentsLibraryNotSaved": {
     "description": "Notice when a favorite or hide choice could not be saved on the device."
+  },
+  "momentsPhotosIntro": "Choose photos you would enjoy looking at together. Tap the heart to make one a favorite. Tap a photo for more choices.",
+  "@momentsPhotosIntro": {
+    "description": "Family photos in the carer area, once there are photos: line under the title."
+  },
+  "momentsPhotosAdding": "Adding photos…",
+  "@momentsPhotosAdding": {
+    "description": "Family photos: the Choose photos button while chosen photos are copied. Short."
+  },
+  "momentsPhotosAddingTitle": "Adding your photos",
+  "@momentsPhotosAddingTitle": {
+    "description": "Family photos: heading of the box shown while chosen photos are copied."
+  },
+  "momentsPhotosAddingBody": "You can keep using the app. This may take a moment.",
+  "@momentsPhotosAddingBody": {
+    "description": "Family photos: under the heading while chosen photos are copied."
+  },
+  "momentsPhotosFull": "The collection is full. To add one, tap a photo and choose Remove this copy.",
+  "@momentsPhotosFull": {
+    "description": "Family photos when the most photos are saved. 'Remove this copy' is the button photosRemoveThisCopy."
+  },
+  "momentsPhotosRemovedOne": "Photo copy removed.",
+  "@momentsPhotosRemovedOne": {
+    "description": "Family photos: shown after one photo's copy was removed."
+  },
+  "momentsPhotosRemovedAll": "All photo copies removed.",
+  "@momentsPhotosRemovedAll": {
+    "description": "Family photos: shown after every photo's copy was removed."
+  },
+  "momentsPhotoOptionsIntro": "All of this is optional and stays on this device. Changes are saved as you go.",
+  "@momentsPhotoOptionsIntro": {
+    "description": "Options of one family photo: line under the title."
+  },
+  "momentsPhotoCaptionHelp": "Shown under the photo when you look together. Up to {count} characters.",
+  "@momentsPhotoCaptionHelp": {
+    "description": "Options of one family photo: help under the caption field.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPhotoDescriptionHelp": "Read aloud while the picture is showing. Up to {count} characters.",
+  "@momentsPhotoDescriptionHelp": {
+    "description": "Options of one family photo: help under the description for screen readers.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPhotoShowHelp": "It can appear when you look together.",
+  "@momentsPhotoShowHelp": {
+    "description": "Options of one family photo: under the switch Show in activities when it is on."
+  },
+  "momentsPhotoShowOff": "It stays hidden when you look together.",
+  "@momentsPhotoShowOff": {
+    "description": "Options of one family photo: under the switch Show in activities when it is off."
+  },
+  "momentsPhotoCount": "{count, plural, =1{1 photo} other{{count} photos}}",
+  "@momentsPhotoCount": {
+    "description": "Under Family photos when choosing what to look at: how many there are. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPhotoHiddenNote": "Hidden. You can show it again in the carer area, under Family photos.",
+  "@momentsPhotoHiddenNote": {
+    "description": "Looking at family photos: shown after Hide this picture."
+  },
+  "momentsUndo": "Undo",
+  "@momentsUndo": {
+    "description": "Button that brings back the photo just hidden. Short."
+  },
+  "momentsPhotosEnd": "That’s all the family photos.",
+  "@momentsPhotosEnd": {
+    "description": "Heading after the last family photo."
+  },
+  "momentsLookCloser": "Look closer",
+  "@momentsLookCloser": {
+    "description": "Spoken name of the button that shows a family photo on the whole screen."
+  },
+  "momentsMakeBigger": "Make bigger",
+  "@momentsMakeBigger": {
+    "description": "Button on a family photo shown on the whole screen. Short."
+  },
+  "momentsMakeSmaller": "Make smaller",
+  "@momentsMakeSmaller": {
+    "description": "Button that shows the whole family photo again after Make bigger. Short."
   }
 }

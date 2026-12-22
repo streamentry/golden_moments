@@ -1198,6 +1198,30 @@ Saved choices that cannot be read are never written over: everything shows, the
 switches are off, and "Clear these choices" asks first. A choice the device does not
 take holds until the app is closed, and the page says so.
 
+### Family photos
+
+**Carer area.** "Your family photos" holds one button (Choose photos), how many of
+the 24 there are, and the photos as the same cards as the library, in the order they
+were added. While photos are copied the button waits and a notice shows how far it
+is; a full collection says how to make room instead of showing the button. "Photo
+options" has no Save: a caption, a description for screen readers, Favorite and Show
+in activities are kept as they change, each on its own, so details that cannot be
+read are never written over. A change that was not saved stays on the page with "Try
+again". A list that cannot be read, or that a newer version wrote, says so and is
+never shown as an empty collection.
+
+**Looking together.** "Family photos" stands first under Look together, only when a
+photo can be shown; favorites come first and hidden ones are left out. A photo is
+always shown whole (`BoxFit.contain`) on the darkest green, with nothing drawn over
+it: Back, Look closer and Hide this picture stand above it, and it keeps at least
+224 of height. The caption is the title; without one there is none. On a short
+screen and from 130 % text the conversation idea starts folded. Hide this picture
+moves on to the next photo and says where to bring it back, with Undo; it asks
+nothing. Look closer, or a touch on the photo, opens it alone on the whole screen
+without the status bar, whole at first; "Make bigger" fills the screen, a touch
+enlarges around that spot, and a finger moves it, never past the photo's edges.
+Finish on the last photo records the day in History (product owner Tuấn, 2026-12-23).
+
 ### Loading screen
 
 The app opens offline in about a second, so loading is one calm screen: the Home

@@ -55,6 +55,7 @@ class MomentsSceneLayout extends StatelessWidget {
     this.cornerActions = const [],
     this.foil = false,
     this.holdButtons = false,
+    this.pictureArea,
   }) : assert(
          onBack == null || backLabel != null,
          'A Back button needs its spoken label.',
@@ -96,6 +97,11 @@ class MomentsSceneLayout extends StatelessWidget {
   /// centred.
   final bool holdButtons;
 
+  /// Takes the place of the picture, with its Back button and corner actions,
+  /// on [sceneBackground] (a family photo shown whole). It is measured with
+  /// intrinsic sizes, like the [children].
+  final Widget? pictureArea;
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
@@ -117,6 +123,20 @@ class MomentsSceneLayout extends StatelessWidget {
     required bool rounded,
     bool withPicture = true,
   }) {
+    final area = pictureArea;
+    if (area != null) {
+      return DecoratedBox(
+        decoration: BoxDecoration(
+          color: sceneBackground,
+          borderRadius: rounded
+              ? const BorderRadius.vertical(
+                  bottom: Radius.circular(gmMRadiusSheet),
+                )
+              : null,
+        ),
+        child: area,
+      );
+    }
     final topInset = MediaQuery.paddingOf(context).top;
     return Stack(
       fit: StackFit.expand,
@@ -151,7 +171,7 @@ class MomentsSceneLayout extends StatelessWidget {
   /// docked at the bottom centre. Back and the corner actions sit on the
   /// picture above the sheet. Too little room scrolls the page.
   Widget _docked(BuildContext context) {
-    final whole = sceneFit != BoxFit.cover;
+    final whole = sceneFit != BoxFit.cover || pictureArea != null;
     return Stack(
       fit: StackFit.expand,
       children: [

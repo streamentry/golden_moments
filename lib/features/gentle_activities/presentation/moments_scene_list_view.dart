@@ -29,6 +29,7 @@ class MomentsSceneListView extends StatelessWidget {
     this.themes = momentsThemes,
     this.scenesOf = momentsScenesOf,
     this.favorites = const [],
+    this.familyPhotos,
     super.key,
   });
 
@@ -43,6 +44,10 @@ class MomentsSceneListView extends StatelessWidget {
   /// The carer's favorites, in a group of their own above the themes. Each is
   /// also in its theme, where it always was.
   final List<MomentsScene> favorites;
+
+  /// The way to the family photos, above everything; null when there are none
+  /// to look at.
+  final Widget? familyPhotos;
 
   @override
   Widget build(BuildContext context) {
@@ -126,6 +131,10 @@ class MomentsSceneListView extends StatelessWidget {
           cap: gmMCapDisplay,
         ),
       ),
+      if (familyPhotos != null) ...[
+        const SizedBox(height: gmMSection),
+        familyPhotos!,
+      ],
       for (final (name, scenes, key) in [
         if (favorites.isNotEmpty)
           (l10n.momentsFavorites, favorites, 'favorite'),

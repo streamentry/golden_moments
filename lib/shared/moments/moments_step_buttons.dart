@@ -33,8 +33,11 @@ class MomentsStepButtons extends StatelessWidget {
       MediaQuery.sizeOf(context),
     );
     final half = (content - gmMBoxInset) / 2;
+    // Previous has an outline inside its box, the main button none.
     final previousRoom =
-        half - 2 * gmMChipInsetX - _width(context, previousLabel);
+        half -
+        2 * (gmMChipInsetX + gmMStrokeControl) -
+        _width(context, previousLabel);
     final nextRoom = half - 2 * gmMSheetInset - _width(context, nextLabel);
     const icon = gmMIconSize + gmMStackTight;
     final sideBySide = previousRoom >= 0 && nextRoom >= 0;

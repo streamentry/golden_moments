@@ -1,13 +1,18 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/family_album.dart';
+import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
+import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
@@ -38,8 +43,11 @@ class MomentsThemePickerPage extends StatefulWidget {
     this.scenePreferencesStore = const ScenePreferencesStore(),
     this.scenesOf = momentsScenesOf,
     this.onDone,
+    this.photoDirectory = appFamilyPhotoDirectory,
   });
 
+  /// Where the family photos are; only Look together shows them.
+  final Future<Directory> Function() photoDirectory;
   final MomentsThemeActivity activity;
   final MomentsFirstRunStore store;
 
@@ -64,6 +72,35 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   void initState() {
     super.initState();
     unawaited(_load());
+    unawaited(_loadPhotos());
+  }
+
+  /// Empty until read, when there are none to show and when they cannot be
+  /// opened (the carer area says so).
+  List<FamilyPhoto> _photos = const [];
+
+  Future<void> _loadPhotos() async {
+    if (widget.activity != MomentsThemeActivity.lookTogether) return;
+    List<FamilyPhoto> photos;
+    try {
+      photos = await shownFamilyPhotos(await widget.photoDirectory());
+    } on Object {
+      photos = const [];
+    }
+    if (mounted) setState(() => _photos = photos);
+  }
+
+  Future<void> _openPhotos() async {
+    await Navigator.of(context).push(
+      MomentsPlayerRoute<void>(
+        builder: (_) => MomentsFamilyPhotosView(
+          directory: widget.photoDirectory,
+          onDone: widget.onDone,
+        ),
+      ),
+    );
+    // Some may have been hidden there.
+    if (mounted) await _loadPhotos();
   }
 
   /// Null until read, so a hidden scene never shows for a moment.
@@ -118,6 +155,14 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
             for (final scene in _shown(theme))
               if (scene.ready && (_choices?.isFavorite(scene) ?? false)) scene,
         ],
+        familyPhotos: _choices == null || _photos.isEmpty
+            ? null
+            : MomentsPhotosTile(
+                name: context.l10n.momentsFamilyPhotos,
+                detail: context.l10n.momentsPhotoCount(_photos.length),
+                image: FileImage(_photos.first.file),
+                onTap: () => unawaited(_openPhotos()),
+              ),
         onBack: () => Navigator.of(context).pop(),
         onChoose: (scene) => _choose(context, scene),
       ),

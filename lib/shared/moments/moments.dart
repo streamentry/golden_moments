@@ -11,7 +11,7 @@ export 'moments_activity_marks.dart'
         MomentsLandscapePrint,
         MomentsLookTogetherMark,
         MomentsPairsMark;
-export 'moments_equal_row.dart' show MomentsEqualRow;
+export 'moments_equal_row.dart' show MomentsCardGrid, MomentsEqualRow;
 export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
@@ -23,6 +23,8 @@ export 'moments_motion.dart'
         MomentsFadeThrough,
         MomentsHaptics,
         MomentsPlayerRoute;
+export 'moments_photo_parts.dart'
+    show MomentsPhotoArea, MomentsPhotoMessage, MomentsWholePhoto;
 export 'moments_scene_layout.dart'
     show MomentsSceneLayout, MomentsTopShade, momentsSceneMinFraction;
 export 'moments_step_buttons.dart' show MomentsPlayerNotice, MomentsStepButtons;
@@ -46,9 +48,11 @@ export 'moments_widgets.dart'
         MomentsNotice,
         MomentsNoticeKind,
         MomentsOutlineButton,
+        MomentsPhotosTile,
         MomentsPictureCard,
         MomentsPictureTile,
         MomentsPrimaryButton,
+        MomentsProgressBar,
         MomentsPromptBox,
         MomentsQuestionCard,
         MomentsRoundIconButton,

@@ -12,7 +12,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_c
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_history_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_library_pages.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
 import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -66,6 +66,7 @@ enum _Pane {
   conversationIdeas,
   interests,
   library,
+  photos,
   reminders,
   history,
   settings,
@@ -257,6 +258,10 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
         }
       },
     ),
+    _Pane.photos => MomentsPhotosPage(
+      directory: widget.photoDirectory,
+      onChanged: () => unawaited(_load()),
+    ),
     _Pane.reminders => MomentsRemindersPage(
       native: widget.native,
       store: widget.reminderStore,
@@ -335,19 +340,16 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       MomentsCarerGroup(
         label: l10n.momentsGroupAboutThem,
         rows: [
-          MomentsCarerRow(
+          _row(
+            _Pane.photos,
             title: l10n.momentsFamilyPhotos,
-            leadingIcon: GmMIcon.photo,
+            icon: GmMIcon.photo,
             value: photos == null
                 ? null
                 : photos == 0
                 ? l10n.momentsNone
                 : '$photos',
-            onTap: () => unawaited(
-              _open(
-                PhotoCollectionPage(directoryProvider: widget.photoDirectory),
-              ),
-            ),
+            split: split,
           ),
           if (widget.showReminder)
             _row(

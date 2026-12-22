@@ -8,7 +8,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_first_run
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_home_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -26,8 +26,7 @@ Widget _gate({bool enabled = true}) => MomentsFirstRunGate(
   enabled: enabled,
   home: const Scaffold(body: Text('player home')),
   onStartPlaying: () => _started++,
-  photosPageBuilder: () =>
-      PhotoCollectionPage(directoryProvider: () async => _photoDir),
+  photosPageBuilder: () => MomentsPhotosPage(directory: () async => _photoDir),
 );
 
 Future<void> _pump(
@@ -377,12 +376,12 @@ void main() {
       await tester.tap(find.text('Add family photos'));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 500));
-      expect(find.byType(PhotoCollectionPage), findsOneWidget);
+      expect(find.byType(MomentsPhotosPage), findsOneWidget);
       // Opening photos does not finish the first run.
       expect(await _store.isDone(), isFalse);
       expect(_started, 0);
 
-      await tester.pageBack();
+      await tester.tap(find.text('Carer area'));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 500));
       expect(find.text('Step 3 of 3'), findsOneWidget);
