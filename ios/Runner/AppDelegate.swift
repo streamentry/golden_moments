@@ -91,7 +91,7 @@ enum GoldenMomentsNative {
   static func languageNames(_ args: [String: Any]?) -> [String: String] {
     guard let tags = args?["tags"] as? [String], let inside = args?["in"] as? String,
       let code = Locale(identifier: inside).languageCode,
-      Locale.availableIdentifiers.contains(where: { Locale(identifier: $0).languageCode == code })
+      Locale.availableIdentifiers.contains(where: { $0 == code || $0.hasPrefix(code + "_") })
     else { return [:] }
     let locale = Locale(identifier: inside)
     var names: [String: String] = [:]

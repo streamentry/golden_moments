@@ -153,22 +153,31 @@ class _MomentsLanguagePageState extends State<MomentsLanguagePage> {
         if (languageMatches(_search.text, [_own(locale), _called(locale)]))
           locale,
     ];
-    return Semantics(
-      container: true,
-      liveRegion: true,
-      label: found.isEmpty
-          ? l10n.momentsLanguageNone
-          : l10n.momentsLanguageFound(found.length),
-      explicitChildNodes: true,
-      child: found.isEmpty
-          ? MomentsNotice(
-              l10n.momentsLanguageNoneBody,
-              title: l10n.momentsLanguageNone,
-            )
-          : MomentsCarerGroup(
-              label: l10n.momentsLanguageFound(found.length),
-              rows: [for (final locale in found) _row(language, locale)],
-            ),
+    // The heading alone is announced as the search changes, not every row.
+    if (found.isEmpty) {
+      return Semantics(
+        container: true,
+        liveRegion: true,
+        child: MomentsNotice(
+          l10n.momentsLanguageNoneBody,
+          title: l10n.momentsLanguageNone,
+        ),
+      );
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Semantics(
+          container: true,
+          liveRegion: true,
+          child: MomentsCarerGroupLabel(
+            l10n.momentsLanguageFound(found.length),
+          ),
+        ),
+        MomentsCarerGroup(
+          rows: [for (final locale in found) _row(language, locale)],
+        ),
+      ],
     );
   }
 }
