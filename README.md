@@ -1,6 +1,6 @@
 # Golden Moments
 
-Gentle picture matching and shared photo activities. Flutter, local-first on iOS/Android, no account or custom photo backend.
+Gentle picture matching and shared photo activities. Flutter, local-first on iOS/Android, no account or custom photo backend. Sends anonymous usage statistics (on by default, with a switch in Help and privacy; see `docs/specs/telemetry.md`).
 
 **US App Store candidate:** `Dementia Games: Golden Moments`  
 **Subtitle:** `Alzheimer's Photo Activities`  
@@ -29,7 +29,7 @@ On iOS/Android, the new home opens local activities without any backend or pack 
 
 All eight picture packs are now included with the app: 121 bundled images cover game pictures, category icons, thumbnails, and previews. The explicit mobile library action opens immediately. Browser and desktop use the same included catalog with no download tab, startup downloads, or image CDN. Family-photo storage is not a new browser capability.
 
-Firebase (analytics, crash reporting and core) was removed at the maintainer's instruction: no analytics or crash SDK is linked, and no Firebase configuration file ships. The app has no network code. A native iOS/Android build is still needed to confirm the regenerated projects link no other collection SDK (see `docs/release/network-privacy-audit.md`).
+Firebase (analytics, crash reporting and core) was removed at the maintainer's instruction: no analytics or crash SDK is linked, and no Firebase configuration file ships. The only network code is the first-party anonymous usage statistics client (`packages/runlumi_telemetry`, on by default with a switch, since 2026-12-19; `docs/specs/telemetry.md`). A native iOS/Android build is still needed to confirm the regenerated projects link no other collection SDK (see `docs/release/network-privacy-audit.md`).
 
 Code completion is not verification. See [release-status.json](docs/specs/release-status.json). Sync, photo-deck exchange, recordings, payments and medical functionality are excluded from this upgrade.
 

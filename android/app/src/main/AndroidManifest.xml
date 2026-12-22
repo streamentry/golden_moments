@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Needed only to send anonymous usage statistics (lib/features/telemetry,
+         docs/specs/telemetry.md). Without it a release build cannot reach the
+         network. Added by the maintainer decision of 2026-12-19. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application android:label="${appName}" android:name="${applicationName}" android:icon="@mipmap/launcher_icon" android:localeConfig="@xml/locales_config">
         <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask" android:theme="@style/LaunchTheme" android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode" android:hardwareAccelerated="true" android:windowSoftInputMode="adjustResize">
             <meta-data android:name="io.flutter.embedding.android.NormalTheme" android:resource="@style/NormalTheme" />

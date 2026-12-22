@@ -179,7 +179,7 @@
   "helpTroubleGame": "Taphni bakka dhiistan hin jiru: ‘Haaraa jalqabaa’ filadhaa. Suuraawwan fi qindaa’inootni keessan hin tuqamu.",
   "helpTroubleTextSize": "Barreeffamni ykn qabduun fayyadamuuf ulfaata: qindaa’ina bilbila keessanii keessatti bal’ina barreeffamaa jijjiiraa. Appiin isa hordofa.",
   "helpReachHeading": "Nu qunnamaa",
-  "helpReachEmail": "{email} irratti imeelii nuuf ergaa (koppii godhaa; appiin imeelii keessan hin banu), ykn gara gadiitti ergaa ykn gabaasa rakkoo ergaa. Wanta ergamu guutummaatti ilaaltu. Ofumaan wanti tokko hin ergamu.",
+  "helpReachEmail": "{email} irratti imeelii nuuf ergaa (koppii godhaa; appiin imeelii keessan hin banu), ykn gara gadiitti ergaa ykn gabaasa rakkoo ergaa. Wanta ergamu guutummaatti ilaaltu. Yaadannoon ykn gabaasni kan ergamu yoo erguu filattan qofa.",
   "helpOnlineHelp": "Gargaarsa onlaayinii, yeroo intarneetii qabdan (kana biraawzara keessanitti koppii godhaa; appiin hin banu):",
   "helpPolicyLinks": "Imaammata iccitii fi haalawwan fayyadamaa (isaanis koppii qofa; appiin hin banu):",
   "helpWriteNote": "Ergaa barreessaa",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Akkaawuntiin Golden Moments ykn sarvariin suuraa maatii hin jiru. Suuraa maatii yeroo filattan, appiin koppii hojii meeshaa kana irratti qabata. Kuusaan dabalataa meeshaa koppiiwwan kana hammachuu danda’a.",
   "legalBuiltInPictures": "Suuraa dhuunfaa tokko illee osoo hin filatin hojiiwwan suuraa appii keessa jiran fayyadamuu dandeessu.",
   "legalPrivacyPolicyLink": "Imaammata iccitii appii mobaayilaa",
-  "legalPrivacyPolicyDescription": "Wanti meeshaa keessan irra hafu, tajaajila alaa, imeelii deeggarsaa fi turtii kuusaa.",
+  "legalPrivacyPolicyDescription": "Wanti meeshaa keessan irra hafu, istaatistiksii fayyadamaa, tajaajila alaa, imeelii deeggarsaa fi turtii kuusaa.",
   "legalPrivacyChoicesLink": "Filannoowwan iccitii fi haquu",
   "legalPrivacyChoicesDescription": "Suuraawwan jalqabaa osoo hin baasin koppiiwwan naannoo akkamitti akka baasan, kuusaa dabalataa meeshaa akkamitti akka bulchan.",
   "legalTermsLink": "Haalawwan fi hayyama appii",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Yaadannoon kun meeshaa kana irratti olkaa’amuu hin dandeenye. Amma illee qooduu dandeessu.",
   "todayNotesHeading": "Yaadannoo keessan",
   "todayNotesEmpty": "Amma wanti hin jiru. Wanta yaaltan booda, akkamitti akka ta’e tuqaa; guyyaadhaan as mul’ata.",
-  "todayNotesPrivacy": "Yaadannoon keessan meeshaa kana irra hafa. Wanti tokko illee nuuf hin ergamu. Appii haquun isaan haqa.",
+  "todayNotesPrivacy": "Yaadannoon keessan meeshaa kana irra hafa. Gonkumaa nuuf hin ergamu. Appii haquun isaan haqa.",
   "todayRemove": "Baasaa",
   "todayShare": "Yaadannoo beellamaaf qoodaa",
   "todayShareTitle": "Yaadannoo beellamatti fayyadamuuf",
@@ -507,5 +507,9 @@
   "nudgeR2": "Odeen haaraan hin jiru, kunis kaayyoo dha. Suuraawwan callisaa isaanuu.",
   "nudgeR3": "Ammallee as jirra, ammallee salphaa dha. Yeroo sitti fakkaatu suuraa tokko.",
   "nudgeL1": "Kun hubachiisa dhumaa amma. Yeroo kamiyyuu appii banaa, isaanis deebi'anii jalqabu.",
-  "nudgeL2": "Hubachiisoonni as dhaabbatu, akkuma hin walitti qabamne. Suuraawwan ni jiru."
+  "nudgeL2": "Hubachiisoonni as dhaabbatu, akkuma hin walitti qabamne. Suuraawwan ni jiru.",
+  "telemetryHeading": "Istaatistiksii fayyadamaa",
+  "telemetrySwitchTitle": "Istaatistiksii fayyadamaa maqaa hin qabne ergi",
+  "telemetrySwitchSubtitle": "Altokko appiin banamu fi yeroo hammamii itti fayyadamtan ni lakkaa'a. Wanti isin barreessitan yookaan filattan gonkumaa hin ergamu.",
+  "telemetryExplain": "Appiin istaatistiksii fayyadamaa maqaa hin qabne sarvarii keenya mataa keenyaatti ni erga: yeroo appiin banamu fi hamma yeroo turuu isaa. Isaan isin waliin hin walqabatan, hordoffiif illee hin fayyadaman. Wanti isin appii keessatti barreessitan yookaan filattan, akka suuraa, yaadannoo yookaan deebii, gonkumaa isaan keessatti hin argamu. Kun jalqabarratti banaadha. Yeroo barbaaddan hundatti cufuu dandeessu, itti aansuun appiin erguu ni dhiisa."
 }

@@ -169,7 +169,7 @@
   "helpTroubleGame": "Eit spel var ikkje der du slapp det: vel Begynn på nytt. Fotoa og innstillingane dine er ikkje påverka.",
   "helpTroubleTextSize": "Tekst eller knappar er vanskelege å bruke: endre tekststorleiken i innstillingane på telefonen. Appen følgjer han.",
   "helpReachHeading": "Ta kontakt",
-  "helpReachEmail": "Du kan sende e-post til {email}. Kopier adressa, for appen opnar ikkje e-postprogrammet ditt. Du kan også sende ei melding eller ei problemmelding nedanfor. Du ser nøyaktig kva som blir sendt. Ingenting blir sendt automatisk.",
+  "helpReachEmail": "Du kan sende e-post til {email}. Kopier adressa, for appen opnar ikkje e-postprogrammet ditt. Du kan også sende ei melding eller ei problemmelding nedanfor. Du ser nøyaktig kva som blir sendt. Ei melding eller ei problemmelding blir berre sendt viss du vel å sende ho.",
   "helpOnlineHelp": "Hjelp på nett, når du er kopla til (kopier dette inn i nettlesaren; appen opnar det ikkje):",
   "helpPolicyLinks": "Personvernerklæring og brukarvilkår (også berre til kopiering; appen opnar dei ikkje):",
   "helpWriteNote": "Skriv ei melding",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Det finst ingen Golden Moments-konto eller tenar for familiefoto. Når du vel familiefoto, held appen arbeidskopiar på denne eininga. Tryggingskopiar av eininga kan innehalde desse kopiane.",
   "legalBuiltInPictures": "Du kan bruke innebygde biletaktivitetar utan å velje personlege foto.",
   "legalPrivacyPolicyLink": "Personvernerklæring for mobilappen",
-  "legalPrivacyPolicyDescription": "Kva som blir verande på eininga di, eksterne tenester, støtte-e-post og lagring av data.",
+  "legalPrivacyPolicyDescription": "Kva som blir verande på eininga di, bruksstatistikk, eksterne tenester, støtte-e-post og lagring av data.",
   "legalPrivacyChoicesLink": "Personvernval og sletting",
   "legalPrivacyChoicesDescription": "Korleis du fjernar lokale kopiar utan å fjerne originalar, og styrer tryggingskopiar av eininga.",
   "legalTermsLink": "Vilkår og applisens",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Desse notata kunne ikkje lagrast på denne eininga. Du kan framleis dele dei no.",
   "todayNotesHeading": "Notata dine",
   "todayNotesEmpty": "Ingenting enno. Når du har prøvd noko, trykk på korleis det gjekk, så dukkar det opp her, etter dag.",
-  "todayNotesPrivacy": "Notata dine blir på denne eininga. Ingenting blir sendt til oss. Når du slettar appen, blir dei sletta.",
+  "todayNotesPrivacy": "Notata dine blir på denne eininga. Dei blir aldri sende til oss. Når du slettar appen, blir dei sletta.",
   "todayRemove": "Fjern",
   "todayShare": "Del notat til ein avtale",
   "todayShareTitle": "Notat å ta med til ein avtale",
@@ -497,5 +497,9 @@
   "nudgeR2": "Ingen nyheiter her, og det er poenget. Dei same stille bileta.",
   "nudgeR3": "Framleis her, framleis enkelt. Eitt bilete når det passar deg.",
   "nudgeL1": "Dette er siste melding for no. Opne appen når som helst, so startar dei på nytt.",
-  "nudgeL2": "Meldingane stoppar her, so dei aldri hopar seg opp. Bileta står att."
+  "nudgeL2": "Meldingane stoppar her, so dei aldri hopar seg opp. Bileta står att.",
+  "telemetryHeading": "Bruksstatistikk",
+  "telemetrySwitchTitle": "Del anonym bruksstatistikk",
+  "telemetrySwitchSubtitle": "Tel kor mange gonger appen blir opna og kor lenge du brukar appen. Aldri noko du skriv eller vel.",
+  "telemetryExplain": "Appen sender anonym bruksstatistikk til vår eigen tenar: når appen blir opna og kor lenge. Statistikken er ikkje knytt til deg og blir ikkje brukt til sporing. Han inneheld aldri noko du skriv eller vel i appen, som foto, notat eller svar. Dette er slått på frå start. Du kan slå det av når som helst, og då sluttar appen å sende."
 }
