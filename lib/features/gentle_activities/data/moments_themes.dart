@@ -188,3 +188,16 @@ String _animals(AppLocalizations l10n) => l10n.momentsThemeAnimals;
 String _travel(AppLocalizations l10n) => l10n.momentsThemeTravel;
 String _homeLife(AppLocalizations l10n) => l10n.momentsThemeHomeLife;
 String _work(AppLocalizations l10n) => l10n.momentsThemeWork;
+
+/// [themes] with the ones whose id is in [interests] first; within each part
+/// the usual order is kept. With no interests the list is returned as it is.
+List<MomentsTheme> momentsThemesInterestsFirst(
+  List<MomentsTheme> themes,
+  List<String> interests,
+) {
+  if (interests.isEmpty) return themes;
+  return [
+    ...themes.where((t) => interests.contains(t.id)),
+    ...themes.where((t) => !interests.contains(t.id)),
+  ];
+}

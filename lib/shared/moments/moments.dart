@@ -18,6 +18,8 @@ export 'moments_widgets.dart'
         MomentsCarerGroupLabel,
         MomentsCarerRow,
         MomentsChip,
+        MomentsChoiceCard,
+        MomentsInterestTile,
         MomentsOutlineButton,
         MomentsPictureTile,
         MomentsPrimaryButton,

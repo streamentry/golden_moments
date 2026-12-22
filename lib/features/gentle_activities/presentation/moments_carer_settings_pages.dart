@@ -4,8 +4,11 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_interests.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
 import 'package:golden_moments/features/language/presentation/language_page.dart';
 import 'package:golden_moments/features/legal/presentation/legal_info_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -179,6 +182,62 @@ class _MomentsConversationIdeasPageState
             ),
           ),
         ],
+      ],
+    );
+  }
+}
+
+/// "Their interests": the six tiles of the first run's second step. Each tap
+/// saves at once; the tile changes only once the choice is kept.
+class MomentsInterestsPage extends StatefulWidget {
+  const new({super.key, this.store = const MomentsFirstRunStore()});
+
+  final MomentsFirstRunStore store;
+
+  @override
+  State<MomentsInterestsPage> createState() => _MomentsInterestsPageState();
+}
+
+class _MomentsInterestsPageState extends State<MomentsInterestsPage> {
+  List<String>? _chosen;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(_load());
+  }
+
+  Future<void> _load() async {
+    final saved = await widget.store.loadInterests();
+    if (mounted) setState(() => _chosen = saved);
+  }
+
+  Future<void> _toggle(String themeId) async {
+    final current = _chosen;
+    if (current == null) return;
+    // Kept in the order the tiles are shown.
+    final next = [
+      for (final i in momentsInterests)
+        if ((i.themeId == themeId) != current.contains(i.themeId)) i.themeId,
+    ];
+    final saved = await widget.store.saveInterests(next);
+    if (mounted && saved) setState(() => _chosen = next);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final chosen = _chosen;
+    return MomentsCarerScaffold(
+      title: l10n.momentsTheirInterests,
+      intro: l10n.momentsWhatEnjoyLine,
+      back: true,
+      children: [
+        if (chosen != null)
+          MomentsInterestGrid(
+            selected: chosen,
+            onToggle: (id) => unawaited(_toggle(id)),
+          ),
       ],
     );
   }

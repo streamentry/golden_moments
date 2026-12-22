@@ -124,9 +124,9 @@ void main() {
     expect(find.text('1 · 4 face up'), findsOneWidget);
     expect(find.text('On'), findsOneWidget);
     expect(find.text('3'), findsOneWidget);
+    expect(find.text('Their interests'), findsOneWidget);
     // Not built yet.
     expect(find.text('Activity log'), findsNothing);
-    expect(find.text('Their interests'), findsNothing);
   });
 
   testWidgets('values follow the saved choices', (tester) async {
@@ -137,8 +137,8 @@ void main() {
     await _pump(tester);
     expect(find.text('4 · 6 face down'), findsOneWidget);
     expect(find.text('Off'), findsOneWidget);
-    // No photos yet.
-    expect(find.text('None'), findsOneWidget);
+    // No photos yet and no interests chosen: both rows say None.
+    expect(find.text('None'), findsNWidgets(2));
   });
 
   testWidgets('a photo count that cannot be read leaves the value out', (
@@ -146,7 +146,8 @@ void main() {
   ) async {
     await _pump(tester, area: _area(count: () async => throw Exception('x')));
     expect(find.text('Family photos'), findsOneWidget);
-    expect(find.text('None'), findsNothing);
+    // Only the interests row says None; the unreadable count says nothing.
+    expect(find.text('None'), findsOneWidget);
   });
 
   testWidgets('Reminders are left out where the platform has none', (
@@ -174,6 +175,7 @@ void main() {
     final destinations = <String, Type>{
       'Support level': MomentsSupportLevelPage,
       'Conversation ideas': MomentsConversationIdeasPage,
+      'Their interests': MomentsInterestsPage,
       'Family photos': PhotoCollectionPage,
       'Reminders': ReminderPage,
       'Language · Display · Privacy': MomentsSettingsGroupPage,
@@ -280,7 +282,9 @@ void main() {
     expect(find.text('Mức hỗ trợ'), findsOneWidget);
     expect(find.text('Gợi ý trò chuyện'), findsOneWidget);
     expect(find.text('Bật'), findsOneWidget);
-    expect(find.text('Chưa có'), findsOneWidget);
+    // No photos and no interests.
+    expect(find.text('Chưa có'), findsNWidgets(2));
+    expect(find.text('Sở thích của họ'), findsOneWidget);
     expect(find.text('Hoạt động khác'), findsOneWidget);
     expect(find.text('Xong'), findsOneWidget);
   });

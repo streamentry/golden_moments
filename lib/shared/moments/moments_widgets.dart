@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:material_ui/material_ui.dart';
@@ -56,6 +58,7 @@ class _Pressable extends StatefulWidget {
     required this.child,
     this.edge,
     this.outline,
+    this.outlineWidth = gmMStrokeControl,
     this.radius,
     this.minHeight = gmTargetPrimary,
     this.minWidth = gmTargetMin,
@@ -72,6 +75,7 @@ class _Pressable extends StatefulWidget {
   final Widget child;
   final Color? edge;
   final Color? outline;
+  final double outlineWidth;
 
   /// Corner radius; null draws a pill.
   final double? radius;
@@ -110,7 +114,7 @@ class _PressableState extends State<_Pressable> {
     final outline = widget.outline;
     final side = outline == null
         ? BorderSide.none
-        : BorderSide(color: outline, width: gmMStrokeControl);
+        : BorderSide(color: outline, width: widget.outlineWidth);
     final edge = widget.edge;
 
     Widget face = AnimatedContainer(
@@ -1117,6 +1121,195 @@ class MomentsCarerButton extends StatelessWidget {
           color: color,
         ),
       ),
+    );
+  }
+}
+
+// ── First run ──────────
+
+/// A choice card of the first run (`GM_REDESIGN`, carer look): a person's
+/// illustration on the start side (about 40% of the card), then a bold label
+/// and one line under it. One button, announced as the label and the line.
+/// The illustration is decorative.
+class MomentsChoiceCard extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.line,
+    required this.illustration,
+    required this.onTap,
+    super.key,
+  });
+
+  final String label;
+  final String line;
+  final ImageProvider illustration;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    // The picture side is at most a square of the card's least height, so
+    // a wide card (iPad) never enlarges the person and crops their head.
+    return LayoutBuilder(
+      builder: (context, constraints) => _Pressable(
+        fill: scheme.surface,
+        pressedFill: scheme.primaryContainer,
+        edge: scheme.outlineVariant,
+        outline: scheme.outlineVariant,
+        onTap: onTap,
+        radius: gmMRadiusBox,
+        minHeight: gmMTileMin,
+        // The person stands on the card's bottom edge, as in the hi-fi: no
+        // inset on the picture side, so the illustration bleeds to the edge.
+        padding: const EdgeInsetsDirectional.only(end: gmMStack),
+        semanticsLabel: '$label, $line',
+        excludeChildSemantics: true,
+        // The card is as tall as its words need (at least a tile); the
+        // picture fills its side without adding height of its own.
+        child: IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              SizedBox(
+                width: math.min(constraints.maxWidth * 2 / 5, gmMTileMin),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(minHeight: gmMTileMin),
+                  child: Stack(
+                    children: [
+                      Positioned.fill(
+                        child: ClipRRect(
+                          borderRadius:
+                              const BorderRadiusDirectional.horizontal(
+                                start: Radius.circular(gmMRadiusBox),
+                              ).resolve(Directionality.of(context)),
+                          child: Image(
+                            image: illustration,
+                            fit: BoxFit.cover,
+                            alignment: Alignment.bottomCenter,
+                            excludeFromSemantics: true,
+                            // A missing picture leaves a gap, never a broken
+                            // image.
+                            errorBuilder: (_, _, _) => const SizedBox.expand(),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(width: gmMBoxInset),
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: gmMStack),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      MomentsCappedText(
+                        label,
+                        style: text.titleMedium?.copyWith(
+                          color: scheme.onSurface,
+                        ),
+                        cap: gmMCapLabel,
+                      ),
+                      const SizedBox(height: gmMLedge),
+                      MomentsCappedText(
+                        line,
+                        style: text.bodyLarge?.copyWith(
+                          color: scheme.onSurfaceVariant,
+                        ),
+                        cap: gmMCapBody,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A picture tile that can be switched on or off (carer look): the painted
+/// object on cream with its label under it. Chosen: light-green fill, a 4 pt
+/// green inner line and a tick. The tile never changes size; the line is
+/// always 4 pt, only its colour differs. Announced as a button that is
+/// selected or not.
+class MomentsInterestTile extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.image,
+    required this.selected,
+    required this.onTap,
+    super.key,
+  });
+
+  final String label;
+  final ImageProvider image;
+  final bool selected;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final tile = _Pressable(
+      fill: selected ? scheme.primaryContainer : scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      edge: scheme.outlineVariant,
+      // Unchosen: the line is there but in the fill colour, so it is unseen.
+      outline: selected ? scheme.primary : scheme.surface,
+      outlineWidth: gmMStrokeSelected,
+      onTap: onTap,
+      radius: gmMRadiusBox,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      padding: const EdgeInsets.all(gmMTileInset),
+      selected: selected,
+      semanticsLabel: label,
+      excludeChildSemantics: true,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          AspectRatio(
+            aspectRatio: 1,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: Image(
+                image: image,
+                fit: BoxFit.cover,
+                excludeFromSemantics: true,
+                errorBuilder: (_, _, _) => const SizedBox.expand(),
+              ),
+            ),
+          ),
+          const SizedBox(height: gmMStackTight),
+          MomentsCappedText(
+            label,
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: scheme.onSurface),
+            cap: gmMCapLabel,
+            textAlign: TextAlign.center,
+          ),
+        ],
+      ),
+    );
+    if (!selected) return tile;
+    return Stack(
+      children: [
+        tile,
+        PositionedDirectional(
+          top: gmMTileInset + gmMStrokeSelected,
+          end: gmMTileInset + gmMStrokeSelected,
+          child: ExcludeSemantics(
+            child: _Badge(fill: scheme.primary, tick: scheme.onPrimary),
+          ),
+        ),
+      ],
     );
   }
 }

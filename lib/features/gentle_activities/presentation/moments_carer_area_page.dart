@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
@@ -33,6 +34,7 @@ class MomentsCarerAreaPage extends StatefulWidget {
     this.native = const GmNative(),
     this.preferencesStore = const GentlePreferencesStore(),
     this.ideasStore = const ConversationIdeasStore(),
+    this.firstRunStore = const MomentsFirstRunStore(),
     this.reminderStore = const ReminderSettingsStore(),
     this.countPhotos = countFamilyPhotos,
     this.photoDirectory = appFamilyPhotoDirectory,
@@ -48,6 +50,7 @@ class MomentsCarerAreaPage extends StatefulWidget {
   final GmNative native;
   final GentlePreferencesStore preferencesStore;
   final ConversationIdeasStore ideasStore;
+  final MomentsFirstRunStore firstRunStore;
   final ReminderSettingsStore reminderStore;
   final Future<int> Function() countPhotos;
   final Future<Directory> Function() photoDirectory;
@@ -60,6 +63,7 @@ class MomentsCarerAreaPage extends StatefulWidget {
 class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
   GentlePreferences? _prefs;
   bool? _ideas;
+  List<String>? _interests;
   int? _photos;
   bool? _reminders;
 
@@ -74,6 +78,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
   Future<void> _load() async {
     final prefs = await widget.preferencesStore.load();
     final ideas = await widget.ideasStore.load();
+    final interests = await widget.firstRunStore.loadInterests();
     int? photos;
     try {
       photos = await widget.countPhotos();
@@ -92,6 +97,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
     setState(() {
       _prefs = prefs;
       _ideas = ideas;
+      _interests = interests;
       _photos = photos;
       _reminders = reminders;
     });
@@ -110,6 +116,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
     final l10n = context.l10n;
     final prefs = _prefs;
     final photos = _photos;
+    final interests = _interests;
     String onOff(bool on) => on ? l10n.momentsOn : l10n.momentsOff;
     return MomentsCarerScaffold(
       title: l10n.momentsCarerArea,
@@ -133,6 +140,18 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
               value: _ideas == null ? null : onOff(_ideas!),
               onTap: () =>
                   unawaited(_open(const MomentsConversationIdeasPage())),
+            ),
+            MomentsCarerRow(
+              title: l10n.momentsTheirInterests,
+              leadingIcon: GmMIcon.eye,
+              value: interests == null
+                  ? null
+                  : interests.isEmpty
+                  ? l10n.momentsNone
+                  : l10n.momentsChosenCount(interests.length),
+              onTap: () => unawaited(
+                _open(MomentsInterestsPage(store: widget.firstRunStore)),
+              ),
             ),
           ],
         ),

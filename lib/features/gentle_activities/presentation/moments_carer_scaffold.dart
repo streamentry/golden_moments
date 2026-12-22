@@ -17,7 +17,9 @@ class MomentsCarerScaffold extends StatelessWidget {
     super.key,
     this.back = false,
     this.topEnd,
+    this.topStart,
     this.intro,
+    this.bottom,
   });
 
   final String title;
@@ -25,6 +27,13 @@ class MomentsCarerScaffold extends StatelessWidget {
 
   /// Show the back link to the carer area.
   final bool back;
+
+  /// Plain text at the top start instead of the back link ("Step 1 of 3").
+  final Widget? topStart;
+
+  /// A fixed bar under the scrolling page (the first run's "Continue"); the
+  /// page scrolls above it.
+  final Widget? bottom;
 
   /// A text button at the top end.
   final Widget? topEnd;
@@ -40,6 +49,55 @@ class MomentsCarerScaffold extends StatelessWidget {
         builder: (context) {
           final theme = Theme.of(context);
           final scheme = theme.colorScheme;
+          final page = SingleChildScrollView(
+            padding: const EdgeInsets.all(gmMSheetInset),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (back || topStart != null || topEnd != null)
+                  Row(
+                    children: [
+                      if (back) const Flexible(child: _BackToCarerArea()),
+                      if (topStart != null) Flexible(child: topStart!),
+                      const Spacer(),
+                      // Pinned to the end: a loose Flexible alone
+                      // would leave "Done" floating mid-row.
+                      if (topEnd != null)
+                        Flexible(
+                          child: Align(
+                            alignment: AlignmentDirectional.centerEnd,
+                            child: topEnd,
+                          ),
+                        ),
+                    ],
+                  ),
+                const SizedBox(height: gmMStackTight),
+                Semantics(
+                  header: true,
+                  child: MomentsCappedText(
+                    title,
+                    style: theme.textTheme.titleLarge?.copyWith(
+                      color: scheme.onSurface,
+                    ),
+                    cap: gmMCapTitle,
+                  ),
+                ),
+                if (intro != null) ...[
+                  const SizedBox(height: gmMStackTight),
+                  MomentsCappedText(
+                    intro!,
+                    style: theme.textTheme.bodyLarge?.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+                    cap: gmMCapBody,
+                  ),
+                ],
+                const SizedBox(height: gmMSheetInset),
+                ...children,
+              ],
+            ),
+          );
+          final bar = bottom;
           return Scaffold(
             backgroundColor: theme.scaffoldBackgroundColor,
             body: SafeArea(
@@ -48,54 +106,27 @@ class MomentsCarerScaffold extends StatelessWidget {
                 alignment: Alignment.topCenter,
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: gmMSheetMaxWidth),
-                  child: SingleChildScrollView(
-                    padding: const EdgeInsets.all(gmMSheetInset),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        if (back || topEnd != null)
-                          Row(
-                            children: [
-                              if (back)
-                                const Flexible(child: _BackToCarerArea()),
-                              const Spacer(),
-                              // Pinned to the end: a loose Flexible alone
-                              // would leave "Done" floating mid-row.
-                              if (topEnd != null)
-                                Flexible(
-                                  child: Align(
-                                    alignment: AlignmentDirectional.centerEnd,
-                                    child: topEnd,
-                                  ),
+                  child: bar == null
+                      ? page
+                      : Column(
+                          children: [
+                            Expanded(child: page),
+                            // Paper behind the bar, so tiles scrolling under it
+                            // never show beside the button.
+                            ColoredBox(
+                              color: theme.scaffoldBackgroundColor,
+                              child: Padding(
+                                padding: const EdgeInsets.fromLTRB(
+                                  gmMSheetInset,
+                                  gmMStackTight,
+                                  gmMSheetInset,
+                                  gmMSheetInset,
                                 ),
-                            ],
-                          ),
-                        const SizedBox(height: gmMStackTight),
-                        Semantics(
-                          header: true,
-                          child: MomentsCappedText(
-                            title,
-                            style: theme.textTheme.titleLarge?.copyWith(
-                              color: scheme.onSurface,
+                                child: bar,
+                              ),
                             ),
-                            cap: gmMCapTitle,
-                          ),
+                          ],
                         ),
-                        if (intro != null) ...[
-                          const SizedBox(height: gmMStackTight),
-                          MomentsCappedText(
-                            intro!,
-                            style: theme.textTheme.bodyLarge?.copyWith(
-                              color: scheme.onSurfaceVariant,
-                            ),
-                            cap: gmMCapBody,
-                          ),
-                        ],
-                        const SizedBox(height: gmMSheetInset),
-                        ...children,
-                      ],
-                    ),
-                  ),
                 ),
               ),
             ),
