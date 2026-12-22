@@ -38,6 +38,7 @@ class MomentsPairsView extends StatelessWidget {
     this.roundLabel,
     this.onCarryOn,
     this.showIdeas = true,
+    this.previewing = false,
   });
 
   final GentleBoard board;
@@ -69,34 +70,70 @@ class MomentsPairsView extends StatelessWidget {
   /// False when a carer turned conversation ideas off.
   final bool showIdeas;
 
+  /// A new face-down board is showing its pictures before it turns over:
+  /// the title invites a look and the tiles cannot be picked yet.
+  final bool previewing;
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final form = MomentsFormFactor.from(context);
-    final title = board.complete
+    final title = previewing
+        ? l10n.momentsPairsPreview
+        : board.complete
         ? l10n.gentleGameAllPairsTogether
         : board.waitingForNextTurn
         ? l10n.momentsPairsLookAgain
         : l10n.momentsPairsTitle;
-    final heading = Semantics(
-      header: true,
-      liveRegion: true,
-      // "Have another look." comes and goes with a soft cross-fade.
-      child: MomentsCrossFade(
-        child: SizedBox(
-          key: ValueKey(title),
-          width: double.infinity,
-          child: MomentsCappedText(
-            title,
-            style: theme.textTheme.titleLarge?.copyWith(
-              color: scheme.onSurface,
+    final titleStyle = theme.textTheme.titleLarge?.copyWith(
+      color: scheme.onSurface,
+    );
+    final titles = [
+      l10n.momentsPairsTitle,
+      l10n.momentsPairsLookAgain,
+      l10n.gentleGameAllPairsTogether,
+      l10n.momentsPairsPreview,
+    ];
+    final titleScaler = MediaQuery.textScalerOf(context).clamp(
+      maxScaleFactor: gmMCapTitle / (titleStyle?.fontSize ?? gmMCapTitle),
+    );
+    final heading = LayoutBuilder(
+      builder: (context, box) {
+        // The heading keeps the room of its longest title, so the board
+        // never moves when the title changes (on a narrow phone or at a
+        // large text size one of them may take two lines).
+        var room = 0.0;
+        for (final t in titles) {
+          final painter = TextPainter(
+            text: TextSpan(text: t, style: titleStyle),
+            textDirection: Directionality.of(context),
+            textScaler: titleScaler,
+          )..layout(maxWidth: box.maxWidth);
+          room = max(room, painter.height);
+          painter.dispose();
+        }
+        return ConstrainedBox(
+          constraints: BoxConstraints(minHeight: room),
+          child: Semantics(
+            header: true,
+            liveRegion: true,
+            // "Have another look." comes and goes with a soft cross-fade.
+            child: MomentsCrossFade(
+              child: SizedBox(
+                key: ValueKey(title),
+                width: double.infinity,
+                child: MomentsCappedText(
+                  title,
+                  style: titleStyle,
+                  cap: gmMCapTitle,
+                ),
+              ),
             ),
-            cap: gmMCapTitle,
           ),
-        ),
-      ),
+        );
+      },
     );
     final ideaBox = showIdeas
         ? MomentsPromptBox(
@@ -453,6 +490,7 @@ class MomentsPairsView extends StatelessWidget {
       l10n.momentsPairsTitle,
       l10n.momentsPairsLookAgain,
       l10n.gentleGameAllPairsTogether,
+      l10n.momentsPairsPreview,
     ].map((t) => measure(t, theme.textTheme.titleLarge, inner));
     final ideaHeader = max(
       gmTargetPrimary,
@@ -619,7 +657,7 @@ class _Board extends StatelessWidget {
       image: _image(picture),
       state: state,
       semanticsLabel: matched ? '$name, ${l10n.commonMatched}' : name,
-      onTap: matched ? null : () => view.onTile(index),
+      onTap: matched || view.previewing ? null : () => view.onTile(index),
     );
   }
 

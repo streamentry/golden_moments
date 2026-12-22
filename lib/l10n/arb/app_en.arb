@@ -2286,6 +2286,10 @@
     "description": "Moments redesign. Picture pairs heading while playing. An invitation, not a test."
   },
   "momentsPairsLookAgain": "Have another look.",
+  "momentsPairsPreview": "Have a look first.",
+  "@momentsPairsPreview": {
+    "description": "Moments, face-down levels: title while a new board shows its pictures, before they turn over on their own. An invitation, never an instruction to remember."
+  },
   "@momentsPairsLookAgain": {
     "description": "Moments redesign. Picture pairs heading after two pictures that do not match. Never says wrong."
   },
