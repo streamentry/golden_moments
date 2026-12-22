@@ -31,6 +31,7 @@ Future<void> _pump(
   HighContrastSetting? contrast,
   int? todayRound,
   String Function(AppLocalizations)? todayTitle,
+  ImageProvider scene = momentsHomeScene,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -53,6 +54,7 @@ Future<void> _pump(
             area: GmMomentsArea.carer,
           ),
           home: MomentsHomeView(
+            scene: scene,
             todayTitle: todayTitle,
             now: now ?? DateTime(2026, 12, 12, 15),
             onStart: () => _calls.add('start'),
@@ -99,6 +101,16 @@ void main() {
       await tester.tap(find.text(label));
     }
     expect(_calls, ['start', 'pairs', 'look', 'carers']);
+  });
+
+  testWidgets('shows the picture it is given behind the sheet', (tester) async {
+    const corner = AssetImage(
+      'assets/images/scenes/garden-cottage_corner1.webp',
+    );
+    await _pump(tester, scene: corner);
+    final images = tester.widgetList<Image>(find.byType(Image));
+    expect(images.map((i) => i.image), contains(corner));
+    expect(images.map((i) => i.image), isNot(contains(momentsHomeScene)));
   });
 
   testWidgets('the greeting follows the time of day', (tester) async {

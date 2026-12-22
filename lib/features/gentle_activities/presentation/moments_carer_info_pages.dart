@@ -39,7 +39,7 @@ class MomentsLanguagePage extends StatelessWidget {
       title: l10n.languageTitle,
       intro: l10n.languageIntro,
       back: true,
-      backLabel: l10n.commonSettings,
+      backLabel: l10n.momentsSettingsGroup,
       children: [
         MomentsCarerGroup(
           rows: [
@@ -84,7 +84,7 @@ class MomentsPrivacyPage extends StatelessWidget {
       title: l10n.momentsPrivacy,
       intro: l10n.legalNoAccount,
       back: true,
-      backLabel: l10n.commonSettings,
+      backLabel: l10n.momentsSettingsGroup,
       children: [
         MomentsCarerGroup(
           rows: [

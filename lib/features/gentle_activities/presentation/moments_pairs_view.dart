@@ -164,7 +164,7 @@ class MomentsPairsView extends StatelessWidget {
         : null;
     final finish = !board.complete ? null : _finish(l10n);
 
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
       body: SafeArea(
         bottom: false,
@@ -272,23 +272,13 @@ class MomentsPairsView extends StatelessWidget {
               );
             } else {
               // The board and the idea column are one centred group while
-              // ideas are on, open or folded: folded, a compact Show sits at
-              // the top of the column's place, so the board never moves.
+              // ideas are on, open or folded: folded, the box keeps its
+              // "Conversation idea" line with Show, as upright, so Show is
+              // never alone, and the board never moves.
               final column = ideaBox != null;
               final groupWidth =
                   metrics.width + (column ? gmMSheetInset + gmMIdeaColumn : 0);
-              final ideaSlot = !column
-                  ? null
-                  : ideaOpen
-                  ? ideaBox
-                  : Align(
-                      alignment: AlignmentDirectional.topStart,
-                      child: MomentsOutlineButton(
-                        compact: true,
-                        label: l10n.momentsShow,
-                        onTap: onToggleIdea,
-                      ),
-                    );
+              final ideaSlot = ideaBox;
               content = [
                 Center(
                   child: SizedBox(
@@ -439,6 +429,10 @@ class MomentsPairsView extends StatelessWidget {
         ),
       ),
     );
+    return MomentsStatusBar(
+      background: scheme.surfaceContainerLowest,
+      child: page,
+    );
   }
 
   Widget _finish(AppLocalizations l10n, {bool placeholder = false}) {
@@ -489,10 +483,10 @@ class MomentsPairsView extends StatelessWidget {
   }
 
   /// Height everything but the board takes while playing, so the board can
-  /// fill the rest. Measured at the standard text size with the idea open
+  /// fill the rest. Measured at the text size in use with the idea open
   /// over a single line, so the tiles are the same size whatever the idea
-  /// says, at every text size and whether it is shown or folded: larger text
-  /// or a longer idea scrolls the page instead of shrinking the board. With
+  /// says and whether it is shown or folded; at large text the board leaves
+  /// room for the larger bars (a longer idea still scrolls the page). With
   /// the idea beside the board ([ideaBelow] false) it takes no height.
   double _reserved(
     BuildContext context,
@@ -502,10 +496,15 @@ class MomentsPairsView extends StatelessWidget {
     final theme = Theme.of(context);
     final l10n = context.l10n;
     final inner = width - gmMSheetInset * 2;
-    double measure(String text, TextStyle? style, double max) {
+    final scaler = MediaQuery.textScalerOf(context);
+    // At the text size in use, up to each text's cap, so at large text the
+    // board leaves room for the bars and labels that grow with it.
+    double measure(String text, TextStyle? style, double max, double cap) {
+      final size = style?.fontSize ?? gmMCapSmall;
       final painter = TextPainter(
         text: TextSpan(text: text, style: style),
         textDirection: Directionality.of(context),
+        textScaler: scaler.clamp(maxScaleFactor: cap / size),
       )..layout(maxWidth: max);
       final height = painter.height;
       painter.dispose();
@@ -516,6 +515,7 @@ class MomentsPairsView extends StatelessWidget {
       l10n.momentsTakeABreak,
       theme.textTheme.titleMedium,
       inner,
+      gmMCapLabel,
     );
     final topRow =
         gmMBoxInset * 2 + max(gmTargetPrimary, label + gmMStackTight * 2);
@@ -524,12 +524,18 @@ class MomentsPairsView extends StatelessWidget {
       l10n.momentsPairsLookAgain,
       l10n.gentleGameAllPairsTogether,
       l10n.momentsPairsPreview,
-    ].map((t) => measure(t, theme.textTheme.titleLarge, inner));
+    ].map((t) => measure(t, theme.textTheme.titleLarge, inner, gmMCapTitle));
     final ideaHeader = max(
       gmTargetPrimary,
-      measure(l10n.momentsConversationIdea, theme.textTheme.labelSmall, inner),
+      measure(
+        l10n.momentsConversationIdea,
+        theme.textTheme.labelSmall,
+        inner,
+        gmMCapSmall,
+      ),
     );
-    final ideaBody = gmMStack + measure('x', theme.textTheme.bodyLarge, inner);
+    final ideaBody =
+        gmMStack + measure('x', theme.textTheme.bodyLarge, inner, gmMCapBody);
     final below = showIdeas && ideaBelow;
     final ideaBox = below
         ? gmMBoxInset + ideaHeader + ideaBody + gmMSection + 16
@@ -545,6 +551,7 @@ class MomentsPairsView extends StatelessWidget {
                       l10n.momentsCarryOn,
                       theme.textTheme.labelLarge,
                       inner,
+                      gmMCapButton,
                     ) +
                     gmMStackTight * 2,
               ) +
@@ -600,9 +607,9 @@ class _BoardMetrics {
           labelSize,
     );
     final byWidth = (width - gmMTileGap * (columns - 1)) / columns;
-    // The tile is sized for the standard label, so larger text keeps the
-    // board's size and the page scrolls.
-    final byHeight = (maxHeight - gmMTileGap * (rows - 1)) / rows - extraFor(1);
+    // The tile is sized for its label at the text size in use, so at large
+    // text the board makes room for it rather than running under the bar.
+    final byHeight = (maxHeight - gmMTileGap * (rows - 1)) / rows - extra;
     // iPad keeps square pictures. On a phone the tiles fill the board's
     // width as in the hi-fi (six tiles: two wide columns), and the picture
     // is as tall as the room allows, up to square.

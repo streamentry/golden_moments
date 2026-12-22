@@ -74,6 +74,7 @@ Future<void> _open(
   Locale locale = const Locale('en'),
   Random? random,
   List<MomentsScene> scenes = momentsScenes,
+  MomentsScene? scene,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -100,6 +101,7 @@ Future<void> _open(
                 MaterialPageRoute(
                   builder: (_) => TodaySessionPage(
                     resume: resume,
+                    scene: scene,
                     random: random,
                     scenes: scenes,
                     pairsBuilder: _fakePairs,
@@ -146,6 +148,14 @@ void main() {
       final saved = (await _saved())!;
       expect(momentsScenes.map((s) => s.id), contains(saved.sceneId));
       expect(saved.step, TodayStep.round1);
+    });
+
+    testWidgets('or plays the one Home already shows', (tester) async {
+      await const MomentsFirstRunStore().saveInterests(['music']);
+      final cottage = momentsScenes.firstWhere((s) => s.id == _cottage);
+      await _open(tester, random: Random(3), scene: cottage);
+      expect((await _saved())!.sceneId, _cottage);
+      expect(await const TodayProgressStore().loadLastScene(), _cottage);
     });
 
     testWidgets('and remembers it, so the next Start can pick another', (
@@ -348,7 +358,9 @@ void main() {
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await _settle(tester);
       expect(find.text('Having a rest.'), findsOneWidget);
-      expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
+      // Round 1's board is finished; round 2 is the one waiting.
+      expect(find.text('Round 1 of 3 is waiting.'), findsNothing);
+      expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
       await tester.tap(find.text('Carry on'));
       await _settle(tester);
       expect(
@@ -362,6 +374,8 @@ void main() {
       await _open(tester, resume: _at(TodayStep.look3));
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await _settle(tester);
+      // On the whole scene no round is left to wait.
+      expect(find.textContaining('is waiting'), findsNothing);
       await tester.tap(find.text('Go home'));
       await tester.pumpAndSettle();
       expect(find.text('home screen'), findsOneWidget);

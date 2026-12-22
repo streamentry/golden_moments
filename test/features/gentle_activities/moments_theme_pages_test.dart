@@ -111,7 +111,9 @@ void main() {
     await _tapText(tester, 'Next round');
     await _settle(tester);
     expect(find.text('Round 3 of 3'), findsOneWidget);
-    await _tapText(tester, 'That’s all for today');
+    // Not a Today session: the last step is simply Done.
+    expect(find.text('That’s all for today'), findsNothing);
+    await _tapText(tester, 'Done');
     await _settle(tester);
 
     // The end: the two corners with their things, and back to the list.
@@ -132,7 +134,9 @@ void main() {
       await _tapText(tester, 'Next round');
       await _settle(tester);
     }
-    await _tapText(tester, 'That’s all for today');
+    // Not a Today session: the last step is simply Done.
+    expect(find.text('That’s all for today'), findsNothing);
+    await _tapText(tester, 'Done');
     await _settle(tester);
     await _tapText(tester, 'Back to home');
     await tester.pumpAndSettle();
@@ -223,7 +227,9 @@ void main() {
       await _tapText(tester, 'Next round');
       await _settle(tester);
       expect(find.text('Round 3 of 3'), findsOneWidget);
-      await _tapText(tester, 'That’s all for today');
+      // Not a Today session: the last step is simply Done.
+      expect(find.text('That’s all for today'), findsNothing);
+      await _tapText(tester, 'Done');
       await _settle(tester);
       expect(find.text('Choose another scene'), findsOneWidget);
       // The end names the same things as the corners did.

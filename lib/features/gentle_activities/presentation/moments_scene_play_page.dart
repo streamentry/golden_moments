@@ -184,6 +184,16 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
 
   String get _roundLabel => context.l10n.momentsRoundOf(_round, 3);
 
+  /// The round the break screen says is waiting: on a picture moment the
+  /// round's board is already finished, so it is the next round; after the
+  /// whole scene no round is left, so nothing is said.
+  int? get _waitingRound => switch (_step) {
+    MomentsSceneStep.round1 => 1,
+    MomentsSceneStep.round2 || MomentsSceneStep.moment1 => 2,
+    MomentsSceneStep.moment2 => 3,
+    MomentsSceneStep.look3 || MomentsSceneStep.end => null,
+  };
+
   void _next() {
     const steps = MomentsSceneStep.values;
     var next = steps[_step.index + 1];
@@ -213,7 +223,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           MomentsBreakView(
             scene: _roundScene,
             foil: widget.scene.soundAndMovement,
-            round: _round,
+            round: _waitingRound,
             onCarryOn: () => Navigator.of(context).pop(),
             onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
           ),
@@ -247,6 +257,8 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       sessionKey: key,
       roundLabel: _roundLabel,
       keepPictureOrder: true,
+      // Today: Continue on Home brings back this very layout.
+      keepUntouchedBoard: widget.progressStore != null,
       onRoundFinished: _next,
       // The last pair found moves the saved step on, so a break (or leaving)
       // on the finished board never brings the round back.
@@ -322,7 +334,11 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
               : null,
           title: null,
           idea: _idea(2),
-          primary: l10n.momentsAllForToday,
+          // Only the Today session ends "for today"; a scene chosen from
+          // the list is simply done.
+          primary: widget.progressStore != null
+              ? l10n.momentsAllForToday
+              : l10n.commonDone,
         );
       case MomentsSceneStep.end:
         final cards = [

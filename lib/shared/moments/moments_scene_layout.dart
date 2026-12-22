@@ -3,6 +3,7 @@ import 'package:golden_moments/shared/moments/moments_foil.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_loading_widgets.dart';
+import 'package:golden_moments/shared/moments/moments_top_blur.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -90,7 +91,7 @@ class MomentsSceneLayout extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final form = MomentsFormFactor.from(context);
-    return Scaffold(
+    final page = Scaffold(
       backgroundColor: scheme.surface,
       body: switch (form) {
         MomentsFormFactor.tabletLandscape => _split(context),
@@ -98,6 +99,7 @@ class MomentsSceneLayout extends StatelessWidget {
         MomentsFormFactor.phone => _stacked(context),
       },
     );
+    return MomentsStatusBar(overPicture: true, child: page);
   }
 
   /// The picture's Back button and corner actions, laid over it.
@@ -111,6 +113,7 @@ class MomentsSceneLayout extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         if (withPicture) _picture(rounded: rounded),
+        if (withPicture) ...const [MomentsTopBlur(), _TopShade()],
         if (onBack != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
@@ -143,9 +146,11 @@ class MomentsSceneLayout extends StatelessWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        if (!whole)
-          _picture(rounded: false)
-        else if (sceneBackground != null)
+        if (!whole) ...[
+          _picture(rounded: false),
+          const MomentsTopBlur(),
+          const _TopShade(),
+        ] else if (sceneBackground != null)
           ColoredBox(color: sceneBackground!),
         LayoutBuilder(
           builder: (context, viewport) => SingleChildScrollView(
@@ -262,8 +267,11 @@ class MomentsSceneLayout extends StatelessWidget {
       children: [
         Expanded(child: _pictureStack(context, rounded: false)),
         if (foil)
+          // Full height: on its own in the row the painter had no height,
+          // so the line was never drawn and only the gap showed.
           const SizedBox(
             width: gmMStrokeFoil * 2,
+            height: double.infinity,
             child: CustomPaint(
               painter: MomentsFoilPainter(
                 fade: MomentsFoilFade.ends,
@@ -334,5 +342,31 @@ class MomentsSceneLayout extends StatelessWidget {
     return label == null
         ? ExcludeSemantics(child: picture)
         : Semantics(label: label, image: true, child: picture);
+  }
+}
+
+/// A shade under the status bar at the top of a scene picture (hi-fi 3b), so
+/// the time and the Back button stay legible on a bright picture.
+class _TopShade extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
+    final shade = Theme.of(context).colorScheme.surfaceContainerLowest;
+    return IgnorePointer(
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [
+              shade.withValues(alpha: gmMPictureShadeOpacity),
+              shade.withValues(alpha: 0),
+            ],
+            stops: const [0, gmMPictureShadeEnd],
+          ),
+        ),
+      ),
+    );
   }
 }

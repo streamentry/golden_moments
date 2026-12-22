@@ -26,6 +26,9 @@ void main() {
     final handle = tester.ensureSemantics();
     await pumpCarer(tester, const MomentsDisplayPage());
     expect(find.text('Display'), findsOneWidget);
+    // Back names the real parent page, not "Settings".
+    expect(find.text('Language · Display · Privacy'), findsOneWidget);
+    expect(find.text('Settings'), findsNothing);
     expect(find.text('Contrast'), findsOneWidget);
     expect(find.text('Standard'), findsOneWidget);
     expect(find.text('Higher contrast'), findsOneWidget);

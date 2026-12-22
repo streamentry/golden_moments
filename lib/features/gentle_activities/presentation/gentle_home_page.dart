@@ -72,6 +72,14 @@ class _GentleHomePageState extends State<GentleHomePage>
   /// Moments redesign: the unfinished Today session, if one is saved.
   TodayProgress? _today;
 
+  /// Moments redesign: the scene Start plays next, picked ahead so Home can
+  /// show its first corner picture.
+  MomentsScene? _upcoming;
+
+  /// The interests [_upcoming] was picked for: when they change (the first
+  /// run or the carer area saves new ones) Start picks again.
+  String? _upcomingFor;
+
   /// Moments redesign: Home is ready once the saved Today session is read
   /// and the scene is decoded; the loading screen shows until then.
   bool _todayLoaded = false;
@@ -181,20 +189,70 @@ class _GentleHomePageState extends State<GentleHomePage>
     if (!mounted) return;
     final unfinished =
         progress != null && progress.unfinished && progress.sceneId != null;
+    // Keep the scene Home already shows until it has been played.
+    var upcoming = _upcoming;
+    final last = await const TodayProgressStore().loadLastScene();
+    final interests = await const MomentsFirstRunStore().loadInterests();
+    final pickedFor = interests.join(',');
+    if (upcoming == null || upcoming.id == last || pickedFor != _upcomingFor) {
+      upcoming = pickMomentsScene(interests: interests, lastSceneId: last);
+    }
+    final shown = unfinished ? _sceneById(progress.sceneId) : upcoming;
+    if (shown != null && mounted) {
+      // Home appears with its picture ready, not fading in from paper.
+      await precacheImage(shown.corner1, context).catchError((Object _) {});
+    }
+    if (!mounted) return;
     setState(() {
       _today = unfinished ? progress : null;
+      _upcoming = upcoming;
+      _upcomingFor = pickedFor;
       _todayLoaded = true;
     });
   }
 
+  static MomentsScene? _sceneById(String? id) {
+    for (final scene in momentsScenes) {
+      if (scene.id == id && scene.ready) return scene;
+    }
+    return null;
+  }
+
+  /// The picture behind Home: the first corner of the saved scene, or of
+  /// the scene Start plays next.
+  ImageProvider get _homeScene =>
+      (_today != null ? _sceneById(_today?.sceneId) : _upcoming)?.corner1 ??
+      momentsHomeScene;
+
   /// Start opens a random scene; Continue opens the saved one at its step.
   void _openToday([TodayProgress? resume]) =>
-      _open(TodaySessionPage(resume: resume));
+      _open(TodaySessionPage(resume: resume, scene: _upcoming));
 
+  Future<void> _startAfterFirstRun() async {
+    final interests = await const MomentsFirstRunStore().loadInterests();
+    if (!mounted) return;
+    final pickedFor = interests.join(',');
+    if (pickedFor != _upcomingFor) {
+      setState(() {
+        _upcoming = pickMomentsScene(
+          interests: interests,
+          lastSceneId: _upcoming?.id,
+        );
+        _upcomingFor = pickedFor;
+      });
+    }
+    _openToday(_today);
+  }
+
+  /// Starts the scene Home shows again from round 1, not another one.
   Future<void> _startTodayAgain() async {
+    final shown = _sceneById(_today?.sceneId);
     await TodaySessionPage.reset();
     if (!mounted) return;
-    setState(() => _today = null);
+    setState(() {
+      _today = null;
+      if (shown != null) _upcoming = shown;
+    });
     _openToday();
   }
 
@@ -356,9 +414,11 @@ class _GentleHomePageState extends State<GentleHomePage>
       // step when one is unfinished, so nothing already saved is lost).
       return MomentsFirstRunGate(
         homeReady: _todayLoaded && _sceneReady,
-        onStartPlaying: () => _openToday(_today),
+        // The interests were saved a moment ago: pick for them first.
+        onStartPlaying: () => unawaited(_startAfterFirstRun()),
         home: MomentsHomeView(
           riseIn: true,
+          scene: _homeScene,
           onStart: _openToday,
           todayRound: _today?.step.round,
           todayTitle: _todayTheme?.name,

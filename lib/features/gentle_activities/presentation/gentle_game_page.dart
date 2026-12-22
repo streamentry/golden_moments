@@ -8,6 +8,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_preference
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
@@ -36,6 +37,7 @@ class GentleGamePage extends StatefulWidget {
     this.roundLabel,
     this.onRoundFinished,
     this.onBoardComplete,
+    this.keepUntouchedBoard = false,
     this.keepPictureOrder = false,
     this.theme,
     this.ideas,
@@ -72,6 +74,12 @@ class GentleGamePage extends StatefulWidget {
   /// before "Carry on" is tapped, so a break taken on the finished board
   /// does not bring the round back.
   final VoidCallback? onBoardComplete;
+
+  /// Today session (Moments only): the board is kept from the moment it is
+  /// laid out, not only once a picture is turned, so Continue on Home
+  /// brings back the very same layout. Only the picture ids and positions
+  /// are kept, in the existing saved-board format.
+  final bool keepUntouchedBoard;
 
   /// Takes the first pictures in the order given instead of choosing among
   /// them at random.
@@ -200,6 +208,8 @@ class _GentleGamePageState extends State<GentleGamePage> {
     } finally {
       _resumeSettled = true;
     }
+    // The layout on screen now is the one Continue should bring back.
+    if (widget.keepUntouchedBoard && mounted) _persist();
   }
 
   bool get _untouched {
@@ -265,8 +275,13 @@ class _GentleGamePageState extends State<GentleGamePage> {
         _settleInvitation();
         setState(() {
           _board = restored;
-          // A board taken up again goes straight on, face down.
-          _endPreview();
+          // A board taken up again goes straight on, face down; one that was
+          // only laid out still gets its first look.
+          if (restored.hasProgress) {
+            _endPreview();
+          } else {
+            _beginPreview();
+          }
         });
         _scheduleTurnBack();
       }
@@ -282,7 +297,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
   void _persist() {
     if (!_resumeSettled) return;
     final board = _board;
-    if (board == null || board.complete || !board.hasProgress) {
+    if (board == null ||
+        board.complete ||
+        !(board.hasProgress || widget.keepUntouchedBoard)) {
       unawaited(widget.sessionStore.clear(widget.sessionKey));
     } else {
       unawaited(
@@ -296,11 +313,15 @@ class _GentleGamePageState extends State<GentleGamePage> {
 
   /// A deliberate new board forgets the saved one.
   void _restart() {
-    unawaited(widget.sessionStore.clear(widget.sessionKey));
+    if (!widget.keepUntouchedBoard) {
+      unawaited(widget.sessionStore.clear(widget.sessionKey));
+    }
     setState(() {
       _showEnd = false;
       _start();
     });
+    // A Today round keeps the new layout in place of the old board.
+    if (widget.keepUntouchedBoard) _persist();
   }
 
   void _tap(int index) {
@@ -687,7 +708,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     // A board with nothing to keep is simply left as it is.
     if (_resumeSettled &&
         board != null &&
-        board.hasProgress &&
+        (board.hasProgress || widget.keepUntouchedBoard) &&
         !board.complete) {
       await widget.sessionStore.save(
         widget.sessionKey,
@@ -696,6 +717,13 @@ class _GentleGamePageState extends State<GentleGamePage> {
       if (!mounted) return;
     }
     final round = widget.breakRound;
+    // A finished board is no longer waiting: the next round is, if there is
+    // one.
+    final waiting = round == null || !(board?.complete ?? false)
+        ? round
+        : round < todayRoundCount
+        ? round + 1
+        : null;
     final scene = widget.breakScene ?? widget.theme?.scene ?? momentsHomeScene;
     final again = await Navigator.of(context).push<bool>(
       PageRouteBuilder<bool>(
@@ -706,7 +734,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         pageBuilder: (context, _, _) => _MomentsBreakPage(
           scene: scene,
           foil: widget.soundAndMovement,
-          round: round,
+          round: waiting,
           onStartRoundAgain: round == null
               ? null
               : () => Navigator.of(context).pop(true),

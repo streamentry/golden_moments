@@ -339,7 +339,7 @@ class _MomentsDisplayPageState extends State<MomentsDisplayPage> {
     return MomentsCarerScaffold(
       title: l10n.momentsDisplay,
       back: true,
-      backLabel: l10n.commonSettings,
+      backLabel: l10n.momentsSettingsGroup,
       children: [
         if (prefs != null)
           MomentsCarerGroup(

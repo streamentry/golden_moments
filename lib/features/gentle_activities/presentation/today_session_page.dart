@@ -27,6 +27,7 @@ import 'package:provider/provider.dart';
 class TodaySessionPage extends StatefulWidget {
   const new({
     this.resume,
+    this.scene,
     this.store = const TodayProgressStore(),
     this.sessionStore = const GentleSessionStore(),
     this.firstRunStore = const MomentsFirstRunStore(),
@@ -39,6 +40,11 @@ class TodaySessionPage extends StatefulWidget {
   /// The saved session to carry on with. Null, or a record without a scene
   /// (saved before scenes were picked), starts a fresh random scene.
   final TodayProgress? resume;
+
+  /// A fresh session's scene when Home already picked it (its first corner
+  /// picture is Home's background); null picks one here. Ignored when
+  /// [resume] carries on a saved scene.
+  final MomentsScene? scene;
   final TodayProgressStore store;
   final GentleSessionStore sessionStore;
 
@@ -104,18 +110,20 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         }
       }
     }
-    await _pick();
+    final chosen = widget.scene;
+    await _pick(chosen != null && chosen.ready ? chosen : null);
   }
 
-  Future<void> _pick() async {
-    final interests = await widget.firstRunStore.loadInterests();
-    final last = await widget.store.loadLastScene();
-    final scene = pickMomentsScene(
-      interests: interests,
-      lastSceneId: _scene?.id ?? last,
-      random: _random,
-      scenes: widget.scenes,
-    );
+  /// Starts [chosen], or a scene picked from the interests when null.
+  Future<void> _pick([MomentsScene? chosen]) async {
+    final scene =
+        chosen ??
+        pickMomentsScene(
+          interests: await widget.firstRunStore.loadInterests(),
+          lastSceneId: _scene?.id ?? await widget.store.loadLastScene(),
+          random: _random,
+          scenes: widget.scenes,
+        );
     await widget.store.saveLastScene(scene.id);
     if (!mounted) return;
     setState(() {
