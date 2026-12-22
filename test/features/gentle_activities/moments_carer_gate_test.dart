@@ -1,0 +1,165 @@
+import 'package:flutter/semantics.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'moments_carer_harness.dart';
+
+bool? _result;
+
+/// A page with one button that opens the gate and records how it closed.
+class _Opener extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    body: Center(
+      child: TextButton(
+        onPressed: () async => _result = await showMomentsCarerGate(context),
+        child: const Text('open gate'),
+      ),
+    ),
+  );
+}
+
+Future<void> _openGate(
+  WidgetTester tester, {
+  Size size = const Size(390, 844),
+  double textScale = 1,
+}) async {
+  await pumpCarer(tester, const _Opener(), size: size, textScale: textScale);
+  await tester.tap(find.text('open gate'));
+  await tester.pumpAndSettle();
+}
+
+Finder get _hold => find.bySemanticsLabel('Open carer area');
+
+void main() {
+  setUpAll(loadMomentsFonts);
+  setUp(() => _result = null);
+
+  testWidgets('shows the title, the instruction, Hold and Cancel', (
+    tester,
+  ) async {
+    await _openGate(tester);
+    expect(find.text('For carers'), findsOneWidget);
+    expect(find.text('Press and hold for 2 seconds'), findsOneWidget);
+    expect(find.text('Hold'), findsOneWidget);
+    expect(find.text('Cancel'), findsOneWidget);
+    // No number, no countdown.
+    expect(find.textContaining(RegExp(r'^\d+$')), findsNothing);
+  });
+
+  testWidgets('the Hold button is at least 96 across', (tester) async {
+    final handle = tester.ensureSemantics();
+    await _openGate(tester);
+    final size = tester.getSemantics(_hold).rect.size;
+    expect(size.shortestSide, greaterThanOrEqualTo(96));
+    handle.dispose();
+  });
+
+  testWidgets('a short press does not open the carer area', (tester) async {
+    await _openGate(tester);
+    await tester.tap(find.text('Hold'));
+    await tester.pumpAndSettle();
+    expect(find.text('Press and hold for 2 seconds'), findsOneWidget);
+    expect(_result, isNull);
+  });
+
+  testWidgets('holding for 2 seconds opens it', (tester) async {
+    await _openGate(tester);
+    final gesture = await tester.startGesture(
+      tester.getCenter(find.text('Hold')),
+    );
+    await tester.pump(const Duration(milliseconds: 1900));
+    expect(_result, isNull, reason: 'not yet 2 seconds');
+    await tester.pump(const Duration(milliseconds: 200));
+    await tester.pumpAndSettle();
+    expect(_result, isTrue);
+    expect(find.text('Press and hold for 2 seconds'), findsNothing);
+    await gesture.up();
+  });
+
+  testWidgets('releasing early empties the ring and opens nothing', (
+    tester,
+  ) async {
+    await _openGate(tester);
+    final state = tester.state<State>(find.byType(MomentsCarerGateSheet));
+    final gesture = await tester.startGesture(
+      tester.getCenter(find.text('Hold')),
+    );
+    await tester.pump(const Duration(milliseconds: 1000));
+    await gesture.up();
+    await tester.pump(const Duration(milliseconds: 100));
+    // Emptying takes under a second; then holding again starts from empty.
+    await tester.pump(const Duration(seconds: 1));
+    final again = await tester.startGesture(
+      tester.getCenter(find.text('Hold')),
+    );
+    await tester.pump(const Duration(milliseconds: 1500));
+    expect(_result, isNull, reason: 'the first second was not kept');
+    await again.up();
+    await tester.pumpAndSettle();
+    expect(state.mounted, isTrue);
+    expect(_result, isNull);
+  });
+
+  testWidgets('with reduced motion the ring still fills', (tester) async {
+    tester.platformDispatcher.accessibilityFeaturesTestValue =
+        const FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    await _openGate(tester);
+    final gesture = await tester.startGesture(
+      tester.getCenter(find.text('Hold')),
+    );
+    await tester.pump(const Duration(milliseconds: 2100));
+    await tester.pumpAndSettle();
+    expect(_result, isTrue);
+    await gesture.up();
+  });
+
+  testWidgets('assistive technology has one tap action that opens it', (
+    tester,
+  ) async {
+    final handle = tester.ensureSemantics();
+    await _openGate(tester);
+    final node = tester.getSemantics(_hold);
+    // A button named "Open carer area" with a tap action; the visual word
+    // stays "Hold".
+    expect(node.flagsCollection.isButton, isTrue);
+    expect(node.getSemanticsData().hasAction(SemanticsAction.tap), isTrue);
+    tester.semantics.tap(find.semantics.byLabel('Open carer area'));
+    await tester.pumpAndSettle();
+    expect(_result, isTrue);
+    handle.dispose();
+  });
+
+  testWidgets('Cancel closes the gate', (tester) async {
+    await _openGate(tester);
+    await tester.tap(find.text('Cancel'));
+    await tester.pumpAndSettle();
+    expect(_result, isFalse);
+    expect(find.text('Press and hold for 2 seconds'), findsNothing);
+  });
+
+  testWidgets('Vietnamese copy is used', (tester) async {
+    await pumpCarer(tester, const _Opener(), locale: const Locale('vi'));
+    await tester.tap(find.text('open gate'));
+    await tester.pumpAndSettle();
+    expect(find.text('Nhấn giữ trong 2 giây'), findsOneWidget);
+    expect(find.text('Giữ'), findsOneWidget);
+  });
+
+  for (final size in carerSizes) {
+    for (final scale in [1.0, 2.0]) {
+      testWidgets('no overflow at ${size.width}x${size.height} ×$scale', (
+        tester,
+      ) async {
+        await _openGate(tester, size: size, textScale: scale);
+        expect(tester.takeException(), isNull);
+        expect(find.byType(MomentsOutlineButton), findsOneWidget);
+      });
+    }
+  }
+}

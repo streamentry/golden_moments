@@ -889,7 +889,12 @@ class MomentsCarerCard extends StatelessWidget {
 
 /// A carer list row, at least 56 high: optional leading icon, a 19/400
 /// title, an optional 17 subtitle and a trailing widget. A tappable row
-/// without a trailing widget shows a chevron.
+/// without a trailing widget shows its [value] (if any) and a chevron.
+///
+/// A row that offers a choice sets [selected]: the chosen one shows a check
+/// and is announced as selected. A [disabled] row stays visible, dimmed and
+/// announced as unavailable. Pressable rows are one button whose spoken label
+/// is the title, the value and the subtitle together.
 class MomentsCarerRow extends StatelessWidget {
   const new({
     required this.title,
@@ -897,6 +902,9 @@ class MomentsCarerRow extends StatelessWidget {
     this.subtitle,
     this.leadingIcon,
     this.trailing,
+    this.value,
+    this.selected,
+    this.disabled = false,
     this.onTap,
   });
 
@@ -904,20 +912,68 @@ class MomentsCarerRow extends StatelessWidget {
   final String? subtitle;
   final GmMIcon? leadingIcon;
   final Widget? trailing;
+
+  /// The setting's current value, shown before the chevron.
+  final String? value;
+
+  /// Null for a plain row; true or false for one choice among several.
+  final bool? selected;
+
+  /// A choice that exists but cannot be used here; [onTap] is ignored.
+  final bool disabled;
   final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, box) => _build(
+        context,
+        box.hasBoundedWidth ? box.maxWidth / 2 : double.infinity,
+      ),
+    );
+  }
+
+  Widget _build(BuildContext context, double maxTrailing) {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
-    final trailingWidget =
-        trailing ??
-        (onTap == null
-            ? null
-            : MomentsIcon(
-                GmMIcon.chevronRight,
-                color: scheme.onSurfaceVariant,
-              ));
+    final tap = disabled ? null : onTap;
+    final Widget? trailingWidget;
+    if (trailing != null) {
+      trailingWidget = trailing;
+    } else if (selected != null) {
+      // Always the same width, so a choice never shifts its neighbours.
+      trailingWidget = SizedBox(
+        width: gmMIconSize,
+        child: selected!
+            ? MomentsIcon(GmMIcon.check, color: scheme.primary)
+            : null,
+      );
+    } else if (value != null || tap != null) {
+      trailingWidget = Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (value != null)
+            Flexible(
+              child: MomentsCappedText(
+                value!,
+                style: text.bodyLarge?.copyWith(
+                  color: scheme.onSurfaceVariant,
+                  fontWeight: FontWeight.w400,
+                  fontVariations: const [FontVariation.weight(400)],
+                ),
+                cap: gmMCapBody,
+                textAlign: TextAlign.end,
+              ),
+            ),
+          if (value != null && tap != null)
+            const SizedBox(width: gmMStackTight),
+          if (tap != null)
+            MomentsIcon(GmMIcon.chevronRight, color: scheme.onSurfaceVariant),
+        ],
+      );
+    } else {
+      trailingWidget = null;
+    }
     final content = Row(
       children: [
         if (leadingIcon != null) ...[
@@ -949,7 +1005,11 @@ class MomentsCarerRow extends StatelessWidget {
         ),
         if (trailingWidget != null) ...[
           const SizedBox(width: gmMStack),
-          trailingWidget,
+          // At most half the line, so a long value wraps beside its title.
+          ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: maxTrailing),
+            child: trailingWidget,
+          ),
         ],
       ],
     );
@@ -957,24 +1017,39 @@ class MomentsCarerRow extends StatelessWidget {
       horizontal: gmMBoxInset,
       vertical: gmMStackTight,
     );
-    if (onTap == null) {
-      return Container(
+    if (tap == null) {
+      final plain = Container(
         constraints: const BoxConstraints(minHeight: gmTargetPrimary),
         padding: padding,
         alignment: AlignmentDirectional.centerStart,
-        child: MergeSemantics(child: content),
+        child: content,
+      );
+      if (!disabled) return MergeSemantics(child: plain);
+      return Semantics(
+        container: true,
+        button: true,
+        enabled: false,
+        selected: selected,
+        label: _spoken,
+        excludeSemantics: true,
+        child: Opacity(opacity: gmMDimmedOpacity, child: plain),
       );
     }
     return _Pressable(
       fill: scheme.surface,
       pressedFill: scheme.primaryContainer,
-      onTap: onTap,
+      onTap: tap,
       radius: 0,
       padding: padding,
       ringInside: true,
+      selected: selected,
+      semanticsLabel: _spoken,
+      excludeChildSemantics: true,
       child: Align(alignment: AlignmentDirectional.centerStart, child: content),
     );
   }
+
+  String get _spoken => [title, ?value, ?subtitle].join(', ');
 }
 
 /// A carer group heading in sentence case, 17/700 secondary text.
