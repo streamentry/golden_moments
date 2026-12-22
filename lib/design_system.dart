@@ -935,6 +935,7 @@ const gmMPlayerChip = Color(0xFF1E5A39); // chip background
 const gmMPlayerChipEdge = Color(0xFF13422C); // chip border
 const gmMPlayerMatchedBadge = Color(0xFFFFD86C); // match checkmark circle
 const gmMPlayerFocus = Color(0xFFFFD86C); // focus ring
+const gmMPlayerCardBack = Color(0xFF2C7444); // face-down card panel
 
 // ── Player area – high-contrast overrides ─────────────────────────────────
 const gmMPlayerSheetHc = Color(0xFF13422C);
@@ -1003,6 +1004,10 @@ const double gmMStack = 12;
 const double gmMSection = 20;
 const double gmMTileGap = 12;
 const double gmMTileInset = 8;
+// Face-down card back (hi-fi 49): the lattice's spacing along a row and the
+// largest emblem disc.
+const double gmMCardBackLatticeStep = 18.3;
+const double gmMCardBackEmblem = 76;
 const double gmMChipInsetX = 16;
 const double gmMLedge = 4; // hard bottom edge on every Moments pressable block
 const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
