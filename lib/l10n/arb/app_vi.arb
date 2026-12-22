@@ -899,5 +899,13 @@
   "telemetryHeading": "Thống kê sử dụng",
   "telemetrySwitchTitle": "Chia sẻ thống kê sử dụng ẩn danh",
   "telemetrySwitchSubtitle": "Đếm số lần mở ứng dụng và thời gian bạn dùng. Không bao giờ có điều bạn viết hay chọn.",
-  "telemetryExplain": "Ứng dụng gửi thống kê sử dụng ẩn danh đến máy chủ riêng của chúng tôi: khi nào ứng dụng được mở và trong bao lâu. Chúng không liên kết với bạn và không được dùng để theo dõi. Chúng không bao giờ gồm bất cứ điều gì bạn viết hay chọn trong ứng dụng, chẳng hạn ảnh, ghi chú hoặc câu trả lời. Ban đầu tính năng này được bật. Bạn có thể tắt bất cứ lúc nào, và ứng dụng sẽ ngừng gửi."
+  "telemetryExplain": "Ứng dụng gửi thống kê sử dụng ẩn danh đến máy chủ riêng của chúng tôi: khi nào ứng dụng được mở và trong bao lâu. Chúng không liên kết với bạn và không được dùng để theo dõi. Chúng không bao giờ gồm bất cứ điều gì bạn viết hay chọn trong ứng dụng, chẳng hạn ảnh, ghi chú hoặc câu trả lời. Ban đầu tính năng này được bật. Bạn có thể tắt bất cứ lúc nào, và ứng dụng sẽ ngừng gửi.",
+  "momentsHistory": "Lịch sử",
+  "momentsHistoryIntro": "Những ngày hai người đã làm xong một hoạt động cùng nhau, lưu trên thiết bị này. Ở đây không chấm điểm, và ngày bỏ lỡ không được hiện.",
+  "momentsHistoryEmpty": "Chưa có ngày nào. Khi hai người làm xong một hoạt động cùng nhau, ngày đó sẽ hiện ở đây.",
+  "momentsHistoryUnreadable": "Không đọc được lịch sử đã lưu nên không hiện gì. Không có gì bị thay đổi. Chưa thể lưu ngày mới cho đến khi bạn xóa lịch sử này và bắt đầu lại.",
+  "momentsHistoryClearBody": "Các ngày ở đây sẽ bị xóa khỏi thiết bị này. Không thể hoàn tác. Ảnh và các hoạt động khác của bạn không thay đổi.",
+  "momentsHistoryClearUnreadableBody": "Không đọc được lịch sử đã lưu. Xóa sẽ bỏ toàn bộ khỏi thiết bị này, kể cả những ngày bạn không thấy ở đây. Không thể hoàn tác.",
+  "momentsHistoryClearFailed": "Không xóa được lịch sử. Không có gì bị thay đổi. Vui lòng thử lại.",
+  "momentsTodaysSession": "Buổi hôm nay"
 }

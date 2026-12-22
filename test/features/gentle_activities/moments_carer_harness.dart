@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/l10n/fallback_localizations.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
@@ -35,6 +36,7 @@ Future<HighContrastSetting> pumpCarer(
   double textScale = 1,
   Locale locale = const Locale('en'),
   HighContrastSetting? contrast,
+  bool settle = true,
   Widget Function(Widget app)? wrap,
 }) async {
   tester.view
@@ -46,7 +48,10 @@ Future<HighContrastSetting> pumpCarer(
     data: MediaQueryData(size: size, textScaler: TextScaler.linear(textScale)),
     child: MaterialApp(
       locale: locale,
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: const [
+        ...AppLocalizations.localizationsDelegates,
+        ...fallbackLocalizationsDelegates,
+      ],
       supportedLocales: AppLocalizations.supportedLocales,
       theme: gmBuildMomentsTheme(
         highContrast: false,
@@ -61,7 +66,8 @@ Future<HighContrastSetting> pumpCarer(
       child: wrap == null ? app : wrap(app),
     ),
   );
-  await tester.pumpAndSettle();
+  // A screen whose picture is still loading shows moving dots.
+  settle ? await tester.pumpAndSettle() : await tester.pump();
   return setting;
 }
 
