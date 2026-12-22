@@ -169,7 +169,7 @@
   "helpTroubleGame": "Un ghjocu ùn era induve l’aviate lasciatu: sceglite Principià novu. E vostre foto è rigulazioni ùn sò micca tocche.",
   "helpTroubleTextSize": "U testu o i buttoni sò difficiuli à usà: cambiate a dimensione di u testu in e rigulazioni di u vostru telefonu. L’app a seguita.",
   "helpReachHeading": "Cuntattateci",
-  "helpReachEmail": "Pudete scrive à {email}. Copiate l’indirizzu, perchè l’app ùn apre micca a vostra messageria. O mandate una nota o un signalamentu di prublemu quì sottu. Vedete esattamente ciò chì serà mandatu. Nunda hè mandatu autumaticamente.",
+  "helpReachEmail": "Pudete scrive à {email}. Copiate l’indirizzu, perchè l’app ùn apre micca a vostra messageria. O mandate una nota o un signalamentu di prublemu quì sottu. Vedete esattamente ciò chì serà mandatu. Una nota o un signalamentu hè mandatu solu s’è voi sceglite di mandallu.",
   "helpOnlineHelp": "Aiutu in linea, quand’ellu ci hè cunnessione (copiate què in u vostru navigatore; l’app ùn l’apre micca):",
   "helpPolicyLinks": "Pulitica di vita privata è cundizioni d’usu (ancu da copià soli; l’app ùn l’apre micca):",
   "helpWriteNote": "Scrive una nota",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Ùn ci hè nisun contu Golden Moments nè servitore di foto di famiglia. Quandu sceglite foto di famiglia, l’app tene copie di travagliu nantu à st’apparechju. E copie di salvamentu di l’apparechju ponu include ste copie.",
   "legalBuiltInPictures": "Pudete usà l’attività d’imagine integrate senza sceglie nisuna foto persunale.",
   "legalPrivacyPolicyLink": "Pulitica di vita privata di l’app mobile",
-  "legalPrivacyPolicyDescription": "Ciò chì firma nantu à u vostru apparechju, i servizii esterni, l’email di sustegnu è a cunservazione di e dati.",
+  "legalPrivacyPolicyDescription": "Ciò chì firma nantu à u vostru apparechju, e statistiche d’usu, i servizii esterni, l’email di sustegnu è a cunservazione di e dati.",
   "legalPrivacyChoicesLink": "Scelte di vita privata è sguassamentu",
   "legalPrivacyChoicesDescription": "Cumu caccià e copie lucali senza caccià l’originali, è gestisce e copie di salvamentu di l’apparechju.",
   "legalTermsLink": "Cundizioni è licenza di l’app",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Ste note ùn anu pussutu esse arregistrate nantu à st’apparechju. Pudete sempre sparte le avà.",
   "todayNotesHeading": "E vostre note",
   "todayNotesEmpty": "Nunda per avà. Dopu avè pruvatu qualcosa, tuccate cumu hè andatu è apparisce quì, ghjornu per ghjornu.",
-  "todayNotesPrivacy": "E vostre note firmanu nantu à st’apparechju. Nunda ci hè mandatu. Sguassà l’app e sguassa.",
+  "todayNotesPrivacy": "E vostre note firmanu nantu à st’apparechju. Ùn ci sò mai mandate. Sguassà l’app e sguassa.",
   "todayRemove": "Caccià",
   "todayShare": "Sparte note per un appuntamentu",
   "todayShareTitle": "Note da purtà à un appuntamentu",
@@ -498,5 +498,9 @@
   "nudgeR3": "Sempre quì, sempre simplice. Un’imagine quandu vi pare.",
   "nudgeL1": "Questa hè l’ultima nota per avà. Aprite l’applicazione quandu vulete è ricuminciaranu.",
   "nudgeL2": "E note si fermanu quì, cusì ùn s’accumulanu mai. E imagine restanu.",
-  "momentsLoadingLine": "Preparendu oghje"
+  "momentsLoadingLine": "Preparendu oghje",
+  "telemetryHeading": "Statistiche d’usu",
+  "telemetrySwitchTitle": "Mandà statistiche d’usu anonime",
+  "telemetrySwitchSubtitle": "Conta l’apertura di l’app è u tempu chì a usate. Mai nunda ch’è voi scrivite o sceglite.",
+  "telemetryExplain": "L’app manda statistiche d’usu anonime à u nostru propiu servitore: quandu l’app hè aperta è per quantu tempu. Ùn sò micca ligate à voi è ùn sò micca aduprate per u tracciamentu. Ùn includenu mai nunda ch’è voi scrivite o sceglite in l’app, cum’è foto, note o risposte. Hè attivu à u principiu. Pudete disattivallu in ogni mumentu, è tandu l’app ferma di mandà."
 }

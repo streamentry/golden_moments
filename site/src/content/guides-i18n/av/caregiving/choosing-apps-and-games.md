@@ -167,7 +167,7 @@ National Institute on Aging-ул [cognitive health and older adults](https://www
 
 Golden Moments сабру ва кӀалъиялъ гьабулеб ццин гьабиялъ, память тест ё дарман ца. [Picture Pairs](/games/picture-pairs/), [Conversation Cards](/games/conversation-cards/), [Photo Pairs](/games/photo-pairs/), [Picture Bingo](/games/picture-bingo/) ва [Calm Breathing](/games/calm-breathing/) гьабулеб: сабру ва кӀалъиялъ тӀарикӀе. Гьеб деменция тӀалъи ца, дарман ца, тӀарикӀе ца, кьурхьизе ца, ва память ё хьиялъ гьоркьоб тӀасдикь ца.
 
-Нашей бакьаб [Golden Moments for iPhone, iPad and Android](/app/) приложение гьабулеб. Гьеб гьабулеб сурат гӀемер, ўинаех гьабулеб тӀарикӀе; ўиналъ ругӀуб инсаналъ сурат ва пакетал; оффлайн гьабулеб; аккаунт ца, реклама ца, таймер ца, балл ца. Гьабизабиялъ гьоркьоб: App Store-ул privacy label гьабулеб «Data Not Collected», ва [app privacy policy](/app-privacy/) гьабулеб сурат копиял гьабулеб.
+Нашей бакьаб [Golden Moments for iPhone, iPad and Android](/app/) приложение гьабулеб. Гьеб гьабулеб сурат гӀемер, ўинаех гьабулеб тӀарикӀе; ўиналъ ругӀуб инсаналъ сурат ва пакетал; оффлайн гьабулеб; аккаунт ца, реклама ца, таймер ца, балл ца. Гьабизабиялъ гьоркьоб: App Store-ул privacy label-алда анонимияб пайдаби статистика ва рандомияб идентификатор бокьарай рихьизарун руго, гьел дуда гьоркьоб рақӀалъун гьечӀо, ва гьел приложениялда къватӀизабизе бегьула. [app privacy policy](/app-privacy/) гьабулеб ва сурат копиял гьабулеб.
 
 Нашей гьабулеб ццин ца, гьабизабе ккун. Гьабизабиялъ гьоркьоб гьабе: [privacy page](/privacy/) ва [medical disclaimer](/medical-disclaimer/). Инсан гьабулеб кинаб ца бугеб, нашей бугеб кинабго кӀурулеб.
 

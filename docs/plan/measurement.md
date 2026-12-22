@@ -1,6 +1,13 @@
 # Measuring use and return without app analytics
 
 Decided 2026-11-07 by the maintainer: the app stays free of analytics SDKs.
+**Updated 2026-12-19 by the owner:** the app also sends first-party anonymous
+usage statistics (opens, session length, active day), on by default with a
+switch in Help and privacy; see [telemetry](../specs/telemetry.md). That
+supersedes the statement that the app has no analytics; it adds no third-party
+SDK, and the store-side measurement below is still valid. Compare the two
+sources with care: the app's counts cover only people who left it on and
+only builds that carry the config.
 Firebase stays removed (WORKBOARD › Maintainer decisions, 2026-10-18), and
 `tests/test_network_boundary.py` keeps it out. Engagement and retention are
 read from what Apple and Google already measure for every app, plus consented
@@ -85,13 +92,14 @@ It stores only a day key and the other activity's id when someone chooses
 "Something else" (`todays_activity.day`, `todays_activity.id` in shared
 preferences). Removing the card leaves those two keys unused and harmless.
 
-## If in-app analytics is ever reconsidered
+## In-app analytics (decided 2026-12-19)
 
-It would need a new maintainer decision recorded in WORKBOARD, a caregiver
-consent screen with collection off by default, updates to `/app-privacy/`
-(which today says the app has no analytics), the App Privacy label
-("Product Interaction" and "Device ID" linked or not), the privacy manifest,
-`tests/test_network_boundary.py`, and a fresh App Review. Event parameters
-would be limited to activity id, completion status, duration bucket and app
-version. No names, photos, notes, diagnoses or anything inferred about health.
-Advertising SDKs would need a separate decision and ATT review.
+Done as first-party anonymous usage statistics (`docs/specs/telemetry.md`):
+on by default with a switch (not the opt-in consent screen this section first
+asked for, by the owner's decision), `/app-privacy/` updated, App Privacy label
+"Product Interaction" and "Device ID", not linked, privacy manifest and
+`tests/test_network_boundary.py` updated. Events are limited to `first_open`,
+`session_start`, `session_end` (duration), `active_day` and
+`telemetry_queue_loss`. No activity ids, photos, notes, diagnoses or anything
+inferred about health. Advertising SDKs would still need a separate decision
+and ATT review.

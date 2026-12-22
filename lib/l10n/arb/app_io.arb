@@ -169,7 +169,7 @@
   "helpTroubleGame": "Ludo ne esis ube vu lasis ol: selektez Komencez nove. Vua foti e ajusti ne tushesas.",
   "helpTroubleTextSize": "Texto o butoni esas desfacila uzar: chanjez la grandeso di texto en la ajusti di vua telefono. L’apliko sequas ol.",
   "helpReachHeading": "Kontaktez ni",
-  "helpReachEmail": "Vu povas sendar e-posto a {email}. Kopiez la adreso, nam l’apliko ne apertas vua e-posto. O sendez noto o raporto pri problemo hike infre. Vu kontrolas exakte quo sendesos. Nulo sendesas automate.",
+  "helpReachEmail": "Vu povas sendar e-posto a {email}. Kopiez la adreso, nam l’apliko ne apertas vua e-posto. O sendez noto o raporto pri problemo hike infre. Vu kontrolas exakte quo sendesos. Noto o raporto sendesas nur se vu selektas sendar ol.",
   "helpOnlineHelp": "Reta helpo, kande vu esas konektita (kopiez ico en vua navigilo; l’apliko ne apertas ol):",
   "helpPolicyLinks": "Privateso-politiko e uzo-kondicioni (anke nur por kopiar; l’apliko ne apertas li):",
   "helpWriteNote": "Skribez noto",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Existas nula konto di Golden Moments o servilo por familiala foti. Kande vu selektas familiala foti, l’apliko retenas laborkopii en ca aparato. Sekurkopii di l’aparato povas inkluzar ta kopii.",
   "legalBuiltInPictures": "Vu povas uzar la integrita piktur-aktivaji sen selektar irga personala foti.",
   "legalPrivacyPolicyLink": "Privateso-politiko di la mobila apliko",
-  "legalPrivacyPolicyDescription": "Quo restas en vua aparato, extera servi, helpo-e-posto e daten-retenado.",
+  "legalPrivacyPolicyDescription": "Quo restas en vua aparato, statistiki di uzo, extera servi, helpo-e-posto e daten-retenado.",
   "legalPrivacyChoicesLink": "Privateso-chuzi e forigo",
   "legalPrivacyChoicesDescription": "Quale forigar lokala kopii sen forigar originali, e quale guvernar sekurkopii di l’aparato.",
   "legalTermsLink": "Kondicioni e licenco di l’apliko",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Ca noti ne povis registresar en ca aparato. Vu ankore povas partigar li nun.",
   "todayNotesHeading": "Vua noti",
   "todayNotesEmpty": "Ankore nulo. Pos ke vu probis ulo, tushez quale ol iris e ol aparos hike, segun dio.",
-  "todayNotesPrivacy": "Vua noti restas en ca aparato. Nulo sendesas a ni. Forigar l’apliko forigas li.",
+  "todayNotesPrivacy": "Vua noti restas en ca aparato. Li nultempe sendesas a ni. Forigar l’apliko forigas li.",
   "todayRemove": "Forigez",
   "todayShare": "Partigez noti por konsulto",
   "todayShareTitle": "Noti por prenar a konsulto",
@@ -498,5 +498,9 @@
   "nudgeR3": "Ankore hike, ankore simpla. Un pikturo kande ol konvenas a vu.",
   "nudgeL1": "Ito esas la lasta noto por nun. Apertez la aplikaco irgatempe e li rekomencos.",
   "nudgeL2": "La noti haltas hike por ne akumulesar. La pikturi restas.",
-  "momentsLoadingLine": "Preparas hodie"
+  "momentsLoadingLine": "Preparas hodie",
+  "telemetryHeading": "Statistiki di uzo",
+  "telemetrySwitchTitle": "Partigar anonima statistiki di uzo",
+  "telemetrySwitchSubtitle": "Konto la apertaji di l’apliko e quant longe vu uzas ol. Nultempe irgo quo vu skribas o selektas.",
+  "telemetryExplain": "L’apliko sendas anonima statistiki di uzo a nia propra servilo: kande l’apliko apertesas e dum quant tempo. Li ne esas ligita a vu e ne uzesas por sequar vu. Li nultempe inkluzas irgo quo vu skribas o selektas en l’apliko, tale kom foti, noti o respondi. To esas aktiva ye la komenco. Vu povas desaktivigar to irgatempe, e l’apliko pose cesas sendar."
 }
