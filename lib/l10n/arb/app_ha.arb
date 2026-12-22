@@ -179,7 +179,7 @@
   "helpTroubleGame": "Wasa bai kasance a inda kuka bar shi ba: ku zaɓi “A fara sabo”. Hotunanku da saitunanku ba su shafu ba.",
   "helpTroubleTextSize": "Rubutu ko maɓallai suna da wuyar amfani: ku canza girman rubutu a saitunan wayarku. Manhajar tana bin sa.",
   "helpReachHeading": "Ku tuntuɓe mu",
-  "helpReachEmail": "Kuna iya aika imel zuwa {email} (ku kwafa shi; manhajar ba ta buɗe imel ɗinku), ko ku aika saƙo ko rahoton matsala a ƙasa. Kuna dubawa daidai abin da za a aika. Ba a aika komai kai tsaye ba.",
+  "helpReachEmail": "Kuna iya aika imel zuwa {email} (ku kwafa shi; manhajar ba ta buɗe imel ɗinku), ko ku aika saƙo ko rahoton matsala a ƙasa. Kuna dubawa daidai abin da za a aika. Ana aika saƙo ko rahoto ne kawai idan kun zaɓi aikawa.",
   "helpOnlineHelp": "Taimako ta intanet, idan kuna da intanet (ku kwafa wannan cikin burauzarku; manhajar ba ta buɗe shi):",
   "helpPolicyLinks": "Manufar sirri da sharuɗɗan amfani (kwafa kawai; manhajar ba ta buɗe su):",
   "helpWriteNote": "Rubuta saƙo",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Babu asusun Golden Moments ko sabar hotunan iyali. Idan kuka zaɓi hotunan iyali, manhajar tana ajiye kwafin aiki a wannan na’ura. Ajiyar bayanan na’ura na iya haɗawa da waɗannan kwafi.",
   "legalBuiltInPictures": "Kuna iya amfani da ayyukan hotuna da ke cikin manhajar ba tare da zaɓar wasu hotuna na kanku ba.",
   "legalPrivacyPolicyLink": "Manufar sirri ta manhajar wayar hannu",
-  "legalPrivacyPolicyDescription": "Abin da ke zama a na’urarku, ayyukan waje, imel ɗin taimako da tsawon lokacin ajiyar bayanai.",
+  "legalPrivacyPolicyDescription": "Abin da ke zama a na’urarku, ƙididdigar amfani, ayyukan waje, imel ɗin taimako da tsawon lokacin ajiyar bayanai.",
   "legalPrivacyChoicesLink": "Zaɓukan sirri da gogewa",
   "legalPrivacyChoicesDescription": "Yadda ake cire kwafi na gida ba tare da cire hotunan asali ba, da sarrafa ajiyar bayanan na’ura.",
   "legalTermsLink": "Sharuɗɗa da lasisin manhaja",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Ba a iya ajiye waɗannan bayanai a wannan na’ura ba. Har yanzu kuna iya raba su yanzu.",
   "todayNotesHeading": "Bayananku",
   "todayNotesEmpty": "Babu komai tukuna. Bayan kun gwada wani abu, ku taɓa yadda ya kasance, sai ya bayyana a nan, bisa kwana.",
-  "todayNotesPrivacy": "Bayananku suna zama a wannan na’ura. Ba a aika komai zuwa gare mu. Goge manhajar yana goge su.",
+  "todayNotesPrivacy": "Bayananku suna zama a wannan na’ura. Ba a taɓa aika su zuwa gare mu ba. Goge manhajar yana goge su.",
   "todayRemove": "Cire",
   "todayShare": "Raba bayanai don alƙawari",
   "todayShareTitle": "Bayanan da za a kai alƙawari",
@@ -507,5 +507,9 @@
   "nudgeR2": "Babu sabon abu a nan, kuma shi ne manufar. Hotuna masu natsuwa iri ɗaya.",
   "nudgeR3": "Har yanzu yana nan, har yanzu mai sauƙi. Hoto ɗaya duk lokacin da ya dace muku.",
   "nudgeL1": "Wannan shi ne sanarwa ta ƙarshe a yanzu. Buɗe manhaja a kowane lokaci, za su sake farawa.",
-  "nudgeL2": "Sanarwa tana tsayawa a nan don kada su taru. Hotuna suna nan."
+  "nudgeL2": "Sanarwa tana tsayawa a nan don kada su taru. Hotuna suna nan.",
+  "telemetryHeading": "Ƙididdigar amfani",
+  "telemetrySwitchTitle": "Raba ƙididdigar amfani ba tare da suna ba",
+  "telemetrySwitchSubtitle": "Tana ƙirga sau nawa ake buɗe manhajar da tsawon lokacin da kuke amfani da ita. Ba ta taɓa ɗaukar abin da kuka rubuta ko kuka zaɓa ba.",
+  "telemetryExplain": "Manhajar tana aika ƙididdigar amfani ba tare da suna ba zuwa sabar mu: lokacin da aka buɗe manhajar da tsawon lokacin. Ba a haɗa ta da ku ba, kuma ba a amfani da ita don bin diddiginku. Ba ta taɓa ƙunsar abin da kuka rubuta ko kuka zaɓa a cikin manhajar ba, kamar hotuna, bayanai ko amsoshi. Tana a kunne tun farko. Kuna iya kashe ta a kowane lokaci, sannan manhajar za ta daina aikawa."
 }

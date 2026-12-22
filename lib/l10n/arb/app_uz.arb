@@ -179,7 +179,7 @@
   "helpTroubleGame": "Oʻyin qoldirgan joyingizda emas: «Yangidan boshlash»ni tanlang. Suratlaringiz va sozlamalaringizga ta’sir qilmaydi.",
   "helpTroubleTextSize": "Matn yoki tugmalardan foydalanish qiyin: telefoningiz sozlamalarida matn oʻlchamini oʻzgartiring. Ilova unga ergashadi.",
   "helpReachHeading": "Biz bilan bogʻlanish",
-  "helpReachEmail": "{email} manziliga xat yozishingiz mumkin (manzilni nusxalang; ilova pochtangizni ochmaydi) yoki quyida izoh yoki muammo haqida xabar yuboring. Aynan nima yuborilishini oʻzingiz koʻrib chiqasiz. Hech narsa avtomatik yuborilmaydi.",
+  "helpReachEmail": "{email} manziliga xat yozishingiz mumkin (manzilni nusxalang; ilova pochtangizni ochmaydi) yoki quyida izoh yoki muammo haqida xabar yuboring. Aynan nima yuborilishini oʻzingiz koʻrib chiqasiz. Izoh yoki xabar faqat siz yuborishni tanlasangizgina yuboriladi.",
   "helpOnlineHelp": "Internetga ulangan paytda onlayn yordam (buni brauzeringizga nusxalang; ilova uni ochmaydi):",
   "helpPolicyLinks": "Maxfiylik siyosati va foydalanish shartlari (bular ham faqat nusxalash uchun; ilova ularni ochmaydi):",
   "helpWriteNote": "Izoh yozish",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Golden Moments akkaunti ham, oilaviy suratlar serveri ham yoʻq. Oilaviy suratlarni tanlaganingizda, ilova shu qurilmada ishchi nusxalarni saqlaydi. Qurilmaning zaxira nusxalari bu nusxalarni oʻz ichiga olishi mumkin.",
   "legalBuiltInPictures": "Shaxsiy suratlarni tanlamasdan ham ilovaga kiritilgan rasm mashgʻulotlaridan foydalanishingiz mumkin.",
   "legalPrivacyPolicyLink": "Mobil ilovaning maxfiylik siyosati",
-  "legalPrivacyPolicyDescription": "Qurilmangizda nima qoladi, tashqi xizmatlar, yordam elektron pochtasi va ma’lumotlarni saqlash.",
+  "legalPrivacyPolicyDescription": "Qurilmangizda nima qoladi, foydalanish statistikasi, tashqi xizmatlar, yordam elektron pochtasi va ma’lumotlarni saqlash.",
   "legalPrivacyChoicesLink": "Maxfiylik tanlovlari va oʻchirish",
   "legalPrivacyChoicesDescription": "Asl suratlarni olib tashlamasdan mahalliy nusxalarni qanday olib tashlash va qurilma zaxira nusxalarini boshqarish.",
   "legalTermsLink": "Shartlar va ilova litsenziyasi",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Bu yozuvlarni shu qurilmada saqlab boʻlmadi. Ularni hozir ulashishingiz mumkin.",
   "todayNotesHeading": "Yozuvlaringiz",
   "todayNotesEmpty": "Hozircha hech narsa yoʻq. Biror narsani sinab koʻrgach, qanday oʻtganini bosing, u shu yerda kun boʻyicha koʻrinadi.",
-  "todayNotesPrivacy": "Yozuvlaringiz shu qurilmada qoladi. Bizga hech narsa yuborilmaydi. Ilovani oʻchirsangiz, ular ham oʻchadi.",
+  "todayNotesPrivacy": "Yozuvlaringiz shu qurilmada qoladi. Ular bizga hech qachon yuborilmaydi. Ilovani oʻchirsangiz, ular ham oʻchadi.",
   "todayRemove": "Olib tashlash",
   "todayShare": "Shifokor qabuli uchun yozuvlarni ulashish",
   "todayShareTitle": "Shifokor qabuliga olib boriladigan yozuvlar",
@@ -507,5 +507,9 @@
   "nudgeR2": "Yangilik yoʻq, va bu aynan shunday boʻlishi kerak. Oʻsha xotirjam rasmlar.",
   "nudgeR3": "Hali ham shu yerda, hali ham oddiy. Qulay boʻlganda bitta rasm.",
   "nudgeL1": "Hozircha bu oxirgi eslatma. Ilovani istalgan vaqt oching, ular yana boshlanadi.",
-  "nudgeL2": "Eslatmalar shu yerda toʻxtaydi, toʻplanib qolmasin uchun. Rasmlar qoladi."
+  "nudgeL2": "Eslatmalar shu yerda toʻxtaydi, toʻplanib qolmasin uchun. Rasmlar qoladi.",
+  "telemetryHeading": "Foydalanish statistikasi",
+  "telemetrySwitchTitle": "Anonim foydalanish statistikasini yuborish",
+  "telemetrySwitchSubtitle": "Ilova necha marta ochilishi va qancha vaqt foydalanishingizni sanaydi. Yozgan yoki tanlaganingiz hech qachon yuborilmaydi.",
+  "telemetryExplain": "Ilova oʻzimizning serverga anonim foydalanish statistikasini yuboradi: ilova qachon ochilgani va qancha vaqt ochiq boʻlgani. U siz bilan bogʻlanmagan va kuzatuv uchun ishlatilmaydi. Unda ilovada yozgan yoki tanlaganingiz, masalan suratlar, yozuvlar yoki javoblar hech qachon boʻlmaydi. Bu boshida yoqilgan. Uni istalgan vaqtda oʻchirishingiz mumkin, shundan keyin ilova yuborishni toʻxtatadi."
 }

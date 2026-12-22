@@ -169,7 +169,7 @@
   "helpTroubleGame": "In spultsje stie net mear sa't jo it litten hawwe: kies Fris begjinne. Jo foto's en ynstellingen wurde net rekke.",
   "helpTroubleTextSize": "Tekst of knoppen binne dreech te brûken: feroarje de tekstgrutte yn de ynstellingen fan jo tillefoan. De app folget dy.",
   "helpReachHeading": "Nim kontakt op",
-  "helpReachEmail": "Jo kinne {email} mailje. Kopiearje it adres, want de app iepenet jo e-mail net. Of stjoer hjirûnder in notysje of in probleemrapport. Jo sjogge krekt wat ferstjoerd wurdt. Der wurdt neat automatysk ferstjoerd.",
+  "helpReachEmail": "Jo kinne {email} mailje. Kopiearje it adres, want de app iepenet jo e-mail net. Of stjoer hjirûnder in notysje of in probleemrapport. Jo sjogge krekt wat ferstjoerd wurdt. In notysje of rapport wurdt allinnich ferstjoerd as jo it ferstjoere wolle.",
   "helpOnlineHelp": "Online help, as jo ferbûn binne (kopiearje dit yn jo browser; de app iepenet it net):",
   "helpPolicyLinks": "Privacybelied en gebrûksbetingsten (ek allinnich om te kopiearjen; de app iepenet se net):",
   "helpWriteNote": "In notysje skriuwe",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Der is gjin Golden Moments-account of tsjinner foar famyljefoto's. As jo famyljefoto's kieze, bewarret de app wurkkopyen op dit apparaat. Reservekopyen fan it apparaat kinne dy kopyen befetsje.",
   "legalBuiltInPictures": "Jo kinne de ynboude plaatsjeaktiviteiten brûke sûnder persoanlike foto's te kiezen.",
   "legalPrivacyPolicyLink": "Privacybelied fan de mobile app",
-  "legalPrivacyPolicyDescription": "Wat op jo apparaat bliuwt, eksterne tsjinsten, stipe-e-mail en it bewarjen fan gegevens.",
+  "legalPrivacyPolicyDescription": "Wat op jo apparaat bliuwt, gebrûkssteatistiken, eksterne tsjinsten, stipe-e-mail en it bewarjen fan gegevens.",
   "legalPrivacyChoicesLink": "Privacykeuzes en wiskjen",
   "legalPrivacyChoicesDescription": "Hoe't jo lokale kopyen wiskje sûnder de oarspronklike foto's, en reservekopyen fan it apparaat beheare.",
   "legalTermsLink": "Betingsten en app-lisinsje",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Dizze notysjes koene net op dit apparaat bewarre wurde. Jo kinne se no noch dielen.",
   "todayNotesHeading": "Jo notysjes",
   "todayNotesEmpty": "Noch neat. Tik nei it besykjen fan wat oan hoe't it gie en it ferskynt hjir, per dei.",
-  "todayNotesPrivacy": "Jo notysjes bliuwe op dit apparaat. Der wurdt neat nei ús stjoerd. As jo de app wiskje, wurde se ek wiske.",
+  "todayNotesPrivacy": "Jo notysjes bliuwe op dit apparaat. Der wurdt nea wat nei ús stjoerd. As jo de app wiskje, wurde se ek wiske.",
   "todayRemove": "Wiskje",
   "todayShare": "Notysjes diele foar in ôfspraak",
   "todayShareTitle": "Notysjes om mei te nimmen nei in ôfspraak",
@@ -497,5 +497,9 @@
   "nudgeR2": "Gjin nijs hjir, en dat is it doel. De deselde rêstige plaatsjes.",
   "nudgeR3": "Noch hjir, noch ienfâldich. Ien plaatsje wannear't it jo past.",
   "nudgeL1": "Dit is foarlopich it lêste berjocht. Iepenje de app wannear't jo wolle, dan begjinne se wer.",
-  "nudgeL2": "De berjochten stopje hjir, sadat se har net opstapelje. De plaatsjes bliuwe."
+  "nudgeL2": "De berjochten stopje hjir, sadat se har net opstapelje. De plaatsjes bliuwe.",
+  "telemetryHeading": "Gebrûkssteatistiken",
+  "telemetrySwitchTitle": "Anonime gebrûkssteatistiken diele",
+  "telemetrySwitchSubtitle": "Telt hoe faak de app iepene wurdt en hoe lang jo him brûke. Nea wat jo skriuwe of kieze.",
+  "telemetryExplain": "De app stjoert anonime gebrûkssteatistiken nei ús eigen tsjinner: wannear't de app iepene wurdt en hoe lang. Se binne net oan jo keppele en wurde net brûkt foar folgjen. Se befetsje nea wat jo yn de app skriuwe of kieze, lykas foto's, notysjes of antwurden. Dit stiet oan by it begjin. Jo kinne it op elk momint útsette, en dan stoppet de app mei ferstjoeren."
 }
