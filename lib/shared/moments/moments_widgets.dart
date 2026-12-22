@@ -1,0 +1,920 @@
+import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/shared/moments/moments_icon.dart';
+import 'package:material_ui/material_ui.dart';
+
+// ── Shared building blocks ──────────
+
+/// Press-feedback duration: zero when the system asks for reduced motion.
+Duration _feedback(BuildContext context) =>
+    MediaQuery.disableAnimationsOf(context)
+    ? Duration.zero
+    : const Duration(milliseconds: gmMDurationFeedback);
+
+/// The player area runs a dark color scheme; the carer area a light one.
+bool _isPlayer(BuildContext context) =>
+    Theme.of(context).colorScheme.brightness == Brightness.dark;
+
+/// Text that follows the system text size up to its role's Dynamic Type cap.
+///
+/// It never truncates: long labels wrap and the parent grows.
+class _CappedText extends StatelessWidget {
+  const new(
+    this.data, {
+    required this.style,
+    required this.cap,
+    this.textAlign,
+  });
+
+  final String data;
+  final TextStyle? style;
+  final double cap;
+  final TextAlign? textAlign;
+
+  @override
+  Widget build(BuildContext context) {
+    final size = style?.fontSize ?? gmMCapSmall;
+    return Text(
+      data,
+      style: style,
+      textAlign: textAlign,
+      textScaler: MediaQuery.textScalerOf(context)
+          .clamp(maxScaleFactor: cap / size),
+    );
+  }
+}
+
+/// One pressable block: fill, optional 4 pt solid ledge, optional outline,
+/// colour-only press feedback, keyboard focus ring and button semantics.
+///
+/// The ledge is a hard, unblurred shadow offset by [gmMLedge], with the same
+/// space reserved below the block, so the block grows with its content.
+class _Pressable extends StatefulWidget {
+  const new({
+    required this.fill,
+    required this.pressedFill,
+    required this.onTap,
+    required this.child,
+    this.edge,
+    this.outline,
+    this.radius,
+    this.minHeight = gmTargetPrimary,
+    this.minWidth = gmTargetMin,
+    this.padding = EdgeInsets.zero,
+    this.ringInside = false,
+    this.selected,
+    this.semanticsLabel,
+    this.excludeChildSemantics = false,
+  });
+
+  final Color fill;
+  final Color pressedFill;
+  final VoidCallback? onTap;
+  final Widget child;
+  final Color? edge;
+  final Color? outline;
+
+  /// Corner radius; null draws a pill.
+  final double? radius;
+  final double minHeight;
+  final double minWidth;
+  final EdgeInsetsGeometry padding;
+
+  /// Draws the focus ring inside the block (rows inside a clipped card).
+  final bool ringInside;
+  final bool? selected;
+  final String? semanticsLabel;
+  final bool excludeChildSemantics;
+
+  @override
+  State<_Pressable> createState() => _PressableState();
+}
+
+class _PressableState extends State<_Pressable> {
+  bool _pressed = false;
+  bool _focused = false;
+
+  void _setPressed(bool value) {
+    if (mounted && _pressed != value) setState(() => _pressed = value);
+  }
+
+  ShapeBorder _shape(BorderSide side) => widget.radius == null
+      ? StadiumBorder(side: side)
+      : RoundedRectangleBorder(
+          side: side,
+          borderRadius: BorderRadius.circular(widget.radius!),
+        );
+
+  @override
+  Widget build(BuildContext context) {
+    final enabled = widget.onTap != null;
+    final outline = widget.outline;
+    final side = outline == null
+        ? BorderSide.none
+        : BorderSide(color: outline, width: gmMStrokeControl);
+    final edge = widget.edge;
+
+    Widget face = AnimatedContainer(
+      duration: _feedback(context),
+      curve: gmMCurve,
+      constraints: BoxConstraints(
+        minHeight: widget.minHeight,
+        minWidth: widget.minWidth,
+      ),
+      padding: widget.padding,
+      decoration: ShapeDecoration(
+        color: _pressed && enabled ? widget.pressedFill : widget.fill,
+        shape: _shape(side),
+        shadows: edge == null
+            ? null
+            : [BoxShadow(color: edge, offset: const Offset(0, gmMLedge))],
+      ),
+      child: widget.child,
+    );
+
+    if (_focused) {
+      face = CustomPaint(
+        foregroundPainter: _FocusRingPainter(
+          color: _isPlayer(context)
+              ? gmMPlayerFocus
+              : Theme.of(context).colorScheme.secondary,
+          shape: _shape(BorderSide.none),
+          inside: widget.ringInside,
+        ),
+        child: face,
+      );
+    }
+
+    face = Semantics(
+      container: true,
+      button: true,
+      enabled: enabled,
+      selected: widget.selected,
+      label: widget.semanticsLabel,
+      excludeSemantics: widget.excludeChildSemantics,
+      onTap: widget.onTap,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: widget.onTap,
+        onTapDown: enabled ? (_) => _setPressed(true) : null,
+        onTapUp: enabled ? (_) => _setPressed(false) : null,
+        onTapCancel: enabled ? () => _setPressed(false) : null,
+        excludeFromSemantics: true,
+        child: face,
+      ),
+    );
+
+    return Padding(
+      padding: EdgeInsets.only(bottom: edge == null ? 0 : gmMLedge),
+      child: FocusableActionDetector(
+        enabled: enabled,
+        onShowFocusHighlight: (value) => setState(() => _focused = value),
+        actions: {
+          ActivateIntent: CallbackAction<ActivateIntent>(
+            onInvoke: (_) => widget.onTap?.call(),
+          ),
+        },
+        child: face,
+      ),
+    );
+  }
+}
+
+/// Keyboard focus: a 4 pt ring with a 3 pt gap, outside the block by default.
+class _FocusRingPainter extends CustomPainter {
+  const new({required this.color, required this.shape, required this.inside});
+
+  final Color color;
+  final ShapeBorder shape;
+  final bool inside;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    const offset = gmMStrokeFocusGap + gmMStrokeFocus / 2;
+    final rect = inside
+        ? (Offset.zero & size).deflate(offset)
+        : (Offset.zero & size).inflate(offset);
+    canvas.drawPath(
+      shape.getOuterPath(rect),
+      Paint()
+        ..color = color
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = gmMStrokeFocus,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_FocusRingPainter old) =>
+      old.color != color || old.shape != shape || old.inside != inside;
+}
+
+/// Icon and label side by side; the label wraps rather than overflowing.
+class _IconLabel extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.style,
+    required this.cap,
+    required this.color,
+    this.icon,
+    this.gap = gmMStackTight,
+  });
+
+  final String label;
+  final TextStyle? style;
+  final double cap;
+  final Color color;
+  final GmMIcon? icon;
+  final double gap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (icon != null) ...[
+          MomentsIcon(icon!, color: color),
+          SizedBox(width: gap),
+        ],
+        Flexible(
+          child: _CappedText(
+            label,
+            style: style?.copyWith(color: color),
+            cap: cap,
+            textAlign: TextAlign.center,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+// ── Player buttons and chips ──────────
+
+/// The one main player action ("Start"): gold pill with an amber ledge.
+///
+/// At least 64 high, full width up to 400 so it never stretches on iPad.
+class MomentsPrimaryButton extends StatelessWidget {
+  const new({required this.label, super.key, this.onTap, this.icon});
+
+  final String label;
+  final VoidCallback? onTap;
+  final GmMIcon? icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    // Align loosens a parent's stretch so the 400 cap holds inside sheets.
+    return Align(
+      heightFactor: 1,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
+        child: SizedBox(
+          width: double.infinity,
+          child: _Pressable(
+            fill: scheme.primary,
+            pressedFill: scheme.primaryContainer,
+            edge: gmMPlayerActionEdge,
+            onTap: onTap,
+            minHeight: gmTargetHero,
+            padding: const EdgeInsets.symmetric(
+              horizontal: gmMSheetInset,
+              vertical: gmMStackTight,
+            ),
+            child: Center(
+              child: _IconLabel(
+                label: label,
+                icon: icon,
+                style: Theme.of(context).textTheme.labelLarge,
+                cap: gmMCapButton,
+                color: scheme.onPrimary,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A player control during play, such as "Take a break".
+///
+/// Sheet-green pill with a raised-green ledge, icon and label, at least 56
+/// high.
+class MomentsSecondaryButton extends StatelessWidget {
+  const new({required this.label, required this.icon, super.key, this.onTap});
+
+  final String label;
+  final GmMIcon icon;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: scheme.surfaceContainerHigh,
+      onTap: onTap,
+      padding: const EdgeInsets.symmetric(
+        horizontal: gmMSection,
+        vertical: gmMStackTight,
+      ),
+      child: Center(
+        widthFactor: 1,
+        child: _IconLabel(
+          label: label,
+          icon: icon,
+          gap: gmMButtonGap,
+          style: Theme.of(context).textTheme.titleMedium,
+          cap: gmMCapLabel,
+          color: scheme.onSurface,
+        ),
+      ),
+    );
+  }
+}
+
+/// A quiet secondary action ("Hide"): a 2 pt outline in the area's text
+/// colour, no fill, at least 56 high. Works in both areas.
+class MomentsOutlineButton extends StatelessWidget {
+  const new({required this.label, super.key, this.onTap, this.icon});
+
+  final String label;
+  final VoidCallback? onTap;
+  final GmMIcon? icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final player = _isPlayer(context);
+    final color = player ? scheme.onSurfaceVariant : scheme.primary;
+    return _Pressable(
+      fill: player ? scheme.surfaceContainerHigh : scheme.surface,
+      pressedFill: player ? scheme.surface : scheme.primaryContainer,
+      outline: color,
+      onTap: onTap,
+      padding: const EdgeInsets.symmetric(
+        horizontal: gmMChipInsetX,
+        vertical: gmMStackTight,
+      ),
+      child: Center(
+        widthFactor: 1,
+        child: _IconLabel(
+          label: label,
+          icon: icon,
+          style: Theme.of(context).textTheme.labelSmall,
+          cap: gmMCapSmall,
+          color: color,
+        ),
+      ),
+    );
+  }
+}
+
+/// A player chip. With [onTap] it is a button ("For carers": ledge, at least
+/// 56 high); without it, a status label ("Round 1 of 3": no ledge, at least
+/// 48 high, not announced as a button).
+class MomentsChip extends StatelessWidget {
+  const new({required this.label, super.key, this.icon, this.onTap});
+
+  final String label;
+  final GmMIcon? icon;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final content = Center(
+      widthFactor: 1,
+      child: _IconLabel(
+        label: label,
+        icon: icon,
+        style: Theme.of(context).textTheme.labelSmall,
+        cap: gmMCapSmall,
+        color: scheme.onSurface,
+      ),
+    );
+    const padding = EdgeInsets.symmetric(
+      horizontal: gmMChipInsetX,
+      vertical: gmMStackTight,
+    );
+    if (onTap == null) {
+      return Container(
+        constraints: const BoxConstraints(minHeight: gmTargetMin),
+        padding: padding,
+        decoration: ShapeDecoration(
+          color: scheme.surface,
+          shape: const StadiumBorder(),
+        ),
+        child: content,
+      );
+    }
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: scheme.outlineVariant,
+      onTap: onTap,
+      padding: padding,
+      child: content,
+    );
+  }
+}
+
+// ── Player surfaces ──────────
+
+/// The green player sheet that holds a screen's content.
+///
+/// Radius 48 on every corner, or on the top corners only with [topOnly].
+/// Children stack in a column inset by 24.
+class MomentsSheet extends StatelessWidget {
+  const new({required this.children, super.key, this.topOnly = false});
+
+  final List<Widget> children;
+  final bool topOnly;
+
+  @override
+  Widget build(BuildContext context) {
+    const radius = Radius.circular(gmMRadiusSheet);
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Theme.of(context).colorScheme.surface,
+        borderRadius: topOnly
+            ? const BorderRadius.vertical(top: radius)
+            : const BorderRadius.all(radius),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(gmMSheetInset),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: children,
+        ),
+      ),
+    );
+  }
+}
+
+/// How a [MomentsPictureTile] is shown.
+enum MomentsTileState {
+  /// Resting: dark tile, picture and white label.
+  idle,
+
+  /// The first pick of a pair: white tile, dark label and a tick badge.
+  selected,
+
+  /// Part of a found pair: resting colours plus a gold tick badge.
+  matched,
+
+  /// Faded by the optional idle hint; still visible and tappable.
+  dimmed,
+
+  /// The picture is hidden; neither the picture nor its name is shown.
+  faceDown,
+}
+
+/// A picture tile for pairs and look-together boards.
+///
+/// It fills the space its parent gives (at least 120 × 120): a square
+/// picture on paper above a wrapping 19/700 label. The caller supplies a
+/// localized [semanticsLabel] that already describes the state; for a
+/// face-down tile it must not contain the picture name.
+class MomentsPictureTile extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.image,
+    required this.state,
+    required this.semanticsLabel,
+    super.key,
+    this.onTap,
+  });
+
+  final String label;
+  final ImageProvider? image;
+  final MomentsTileState state;
+  final String semanticsLabel;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final faceDown = state == MomentsTileState.faceDown;
+    final selected = state == MomentsTileState.selected;
+    final labelColor = selected ? scheme.onInverseSurface : scheme.onSurface;
+
+    final picture = ClipRRect(
+      borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+      child: ColoredBox(
+        color: faceDown ? scheme.surfaceContainerHigh : gmMPlayerTextSecondary,
+        child: faceDown || image == null
+            ? const SizedBox.expand()
+            : Image(
+                image: image!,
+                fit: BoxFit.contain,
+                excludeFromSemantics: true,
+              ),
+      ),
+    );
+
+    Widget tile = _Pressable(
+      fill: selected ? scheme.inverseSurface : scheme.surfaceContainerHighest,
+      pressedFill: selected
+          ? scheme.inverseSurface
+          : scheme.surfaceContainerHigh,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      padding: const EdgeInsets.all(gmMTileInset),
+      selected: selected,
+      semanticsLabel: semanticsLabel,
+      excludeChildSemantics: true,
+      child: Column(
+        children: [
+          Expanded(
+            child: Center(child: AspectRatio(aspectRatio: 1, child: picture)),
+          ),
+          if (!faceDown) ...[
+            const SizedBox(height: gmMStackTight),
+            _CappedText(
+              label,
+              style: Theme.of(context).textTheme.titleMedium
+                  ?.copyWith(color: labelColor),
+              cap: gmMCapLabel,
+              textAlign: TextAlign.center,
+            ),
+          ],
+        ],
+      ),
+    );
+
+    if (selected || state == MomentsTileState.matched) {
+      tile = Stack(
+        children: [
+          tile,
+          PositionedDirectional(
+            top: gmMTileInset,
+            end: gmMTileInset,
+            child: ExcludeSemantics(
+              child: _Badge(
+                fill: selected
+                    ? scheme.surfaceContainerHighest
+                    : scheme.tertiary,
+                tick: selected ? scheme.onSurface : scheme.onTertiary,
+              ),
+            ),
+          ),
+        ],
+      );
+    }
+
+    if (state == MomentsTileState.dimmed) {
+      tile = Opacity(opacity: gmMDimmedOpacity, child: tile);
+    }
+    // Fill the parent's space; in an unbounded parent fall back to the
+    // smallest tile, square.
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final width = constraints.hasBoundedWidth
+            ? constraints.maxWidth
+            : gmMTileMin;
+        final height = constraints.hasBoundedHeight
+            ? constraints.maxHeight
+            : width;
+        return SizedBox(width: width, height: height, child: tile);
+      },
+    );
+  }
+}
+
+class _Badge extends StatelessWidget {
+  const new({required this.fill, required this.tick});
+
+  final Color fill;
+  final Color tick;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: gmMBadgeSize,
+      height: gmMBadgeSize,
+      decoration: BoxDecoration(color: fill, shape: BoxShape.circle),
+      alignment: Alignment.center,
+      child: MomentsIcon(GmMIcon.check, color: tick),
+    );
+  }
+}
+
+/// A Home activity tile ("Picture pairs", "Look together"): dark tile with a
+/// ledge, an illustration slot and a wrapping 19/700 label. At least 120.
+class MomentsActivityTile extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.illustration,
+    super.key,
+    this.onTap,
+  });
+
+  final String label;
+  final Widget illustration;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surfaceContainerHighest,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      padding: const EdgeInsets.all(gmMStack),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ExcludeSemantics(child: illustration),
+          const SizedBox(height: gmMStackTight),
+          _CappedText(
+            label,
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: scheme.onSurface),
+            cap: gmMCapLabel,
+            textAlign: TextAlign.center,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The "Conversation idea" box beside a board or picture.
+///
+/// Raised green, radius 24. A header with the chat icon, a title and an
+/// optional [action] (usually a [MomentsOutlineButton] "Hide"), then the
+/// idea itself. All text comes from the caller.
+class MomentsPromptBox extends StatelessWidget {
+  const new({required this.title, required this.body, super.key, this.action});
+
+  final String title;
+  final String body;
+  final Widget? action;
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(
+        gmMBoxInset,
+        gmMBoxInset,
+        gmMBoxInset,
+        gmMSection,
+      ),
+      decoration: BoxDecoration(
+        color: scheme.surfaceContainerHigh,
+        borderRadius: BorderRadius.circular(gmMRadiusBox),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              MomentsIcon(GmMIcon.chat, color: scheme.onSurfaceVariant),
+              const SizedBox(width: gmMStackTight),
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: _CappedText(
+                    title,
+                    style: text.labelSmall?.copyWith(
+                      color: scheme.onSurfaceVariant,
+                    ),
+                    cap: gmMCapSmall,
+                  ),
+                ),
+              ),
+              if (action != null) ...[
+                const SizedBox(width: gmMStackTight),
+                action!,
+              ],
+            ],
+          ),
+          const SizedBox(height: gmMStack),
+          _CappedText(
+            body,
+            style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
+            cap: gmMCapBody,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+// ── Carer area ──────────
+
+/// A white carer card with a 1 pt border, radius 24, a 4 pt ledge and
+/// dividers between its rows.
+class MomentsCarerCard extends StatelessWidget {
+  const new({required this.rows, super.key});
+
+  final List<Widget> rows;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final divider = scheme.outlineVariant;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: gmMLedge),
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: scheme.surface,
+          borderRadius: BorderRadius.circular(gmMRadiusBox),
+          border: Border.all(color: divider),
+          boxShadow: [
+            BoxShadow(color: divider, offset: const Offset(0, gmMLedge)),
+          ],
+        ),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(gmMRadiusBox),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (var i = 0; i < rows.length; i++) ...[
+                if (i > 0)
+                  Divider(
+                    height: gmMStrokeHairline,
+                    thickness: gmMStrokeHairline,
+                    color: divider,
+                  ),
+                rows[i],
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A carer list row, at least 56 high: optional leading icon, a 19/400
+/// title, an optional 17 subtitle and a trailing widget. A tappable row
+/// without a trailing widget shows a chevron.
+class MomentsCarerRow extends StatelessWidget {
+  const new({
+    required this.title,
+    super.key,
+    this.subtitle,
+    this.leadingIcon,
+    this.trailing,
+    this.onTap,
+  });
+
+  final String title;
+  final String? subtitle;
+  final GmMIcon? leadingIcon;
+  final Widget? trailing;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+    final trailingWidget =
+        trailing ??
+        (onTap == null
+            ? null
+            : MomentsIcon(
+                GmMIcon.chevronRight,
+                color: scheme.onSurfaceVariant,
+              ));
+    final content = Row(
+      children: [
+        if (leadingIcon != null) ...[
+          MomentsIcon(leadingIcon!, color: scheme.primary),
+          const SizedBox(width: gmMStack),
+        ],
+        Expanded(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _CappedText(
+                title,
+                style: text.bodyLarge?.copyWith(color: scheme.onSurface),
+                cap: gmMCapBody,
+              ),
+              if (subtitle != null)
+                _CappedText(
+                  subtitle!,
+                  style: text.bodySmall?.copyWith(
+                    color: scheme.onSurfaceVariant,
+                    fontWeight: FontWeight.w400,
+                    fontVariations: const [FontVariation.weight(400)],
+                  ),
+                  cap: gmMCapSmall,
+                ),
+            ],
+          ),
+        ),
+        if (trailingWidget != null) ...[
+          const SizedBox(width: gmMStack),
+          trailingWidget,
+        ],
+      ],
+    );
+    const padding = EdgeInsets.symmetric(
+      horizontal: gmMBoxInset,
+      vertical: gmMStackTight,
+    );
+    if (onTap == null) {
+      return Container(
+        constraints: const BoxConstraints(minHeight: gmTargetPrimary),
+        padding: padding,
+        alignment: AlignmentDirectional.centerStart,
+        child: MergeSemantics(child: content),
+      );
+    }
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      onTap: onTap,
+      radius: 0,
+      padding: padding,
+      ringInside: true,
+      child: Align(alignment: AlignmentDirectional.centerStart, child: content),
+    );
+  }
+}
+
+/// A carer group heading in sentence case, 17/700 secondary text.
+class MomentsCarerGroupLabel extends StatelessWidget {
+  const new(this.label, {super.key});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(
+        start: gmMBoxInset,
+        bottom: gmMStackTight,
+      ),
+      child: Semantics(
+        header: true,
+        child: _CappedText(
+          label,
+          style: Theme.of(context).textTheme.labelSmall
+              ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),
+          cap: gmMCapSmall,
+        ),
+      ),
+    );
+  }
+}
+
+/// A carer action: green pill with a white label, at least 56 high.
+/// [outlined] gives the quieter green-outline variant.
+class MomentsCarerButton extends StatelessWidget {
+  const new({
+    required this.label,
+    super.key,
+    this.onTap,
+    this.outlined = false,
+    this.icon,
+  });
+
+  final String label;
+  final VoidCallback? onTap;
+  final bool outlined;
+  final GmMIcon? icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final color = outlined ? scheme.primary : scheme.onPrimary;
+    return _Pressable(
+      fill: outlined ? scheme.surface : scheme.primary,
+      pressedFill: outlined ? scheme.primaryContainer : scheme.onSurface,
+      outline: outlined ? scheme.primary : null,
+      onTap: onTap,
+      padding: const EdgeInsets.symmetric(
+        horizontal: gmMSheetInset,
+        vertical: gmMStackTight,
+      ),
+      child: Center(
+        widthFactor: 1,
+        child: _IconLabel(
+          label: label,
+          icon: icon,
+          style: Theme.of(context).textTheme.labelMedium,
+          cap: gmMCapLabel,
+          color: color,
+        ),
+      ),
+    );
+  }
+}

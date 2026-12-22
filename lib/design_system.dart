@@ -881,6 +881,10 @@ extension GmAccessible on BuildContext {
 // When false (default) the app looks exactly as before this PR.
 const bool gmRedesign = bool.fromEnvironment('GM_REDESIGN');
 
+/// Developer widget gallery (--dart-define=GM_GALLERY=true).
+/// Only active when [gmRedesign] is also true; never shipped.
+const bool gmGallery = bool.fromEnvironment('GM_GALLERY');
+
 /// Which half of the screen the Moments theme is being applied to.
 /// Player: dark forest-green surfaces, gold actions.
 /// Carer: warm parchment surfaces, forest-green actions.
@@ -980,6 +984,12 @@ const double gmMSection = 20;
 const double gmMTileGap = 12;
 const double gmMTileInset = 8;
 const double gmMChipInsetX = 16;
+const double gmMLedge = 4; // hard bottom edge on every Moments pressable block
+const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
+// Idle-hint fade for the other tiles: still clearly visible and tappable.
+const double gmMDimmedOpacity = 0.45;
+// Buttons never stretch past this width on iPad.
+const double gmMButtonMaxWidth = 400;
 
 // ── Radii ──────────────────────────────────────────────────────────────────
 const double gmMRadiusSheet = 48;

@@ -949,5 +949,36 @@ void main() {
         expect(tester.takeException(), isNull);
       },
     );
+
+    test(
+      'spacing tokens match DESIGN.md (moments-ledge, moments-button-gap)',
+      () {
+        // Read spacing: block from DESIGN.md front matter.
+        final text = File('DESIGN.md').readAsStringSync();
+        final front = text.split(RegExp(r'^---\s*$', multiLine: true))[1];
+        final block = RegExp(
+          r'^spacing:\n((?:  .+\n)+)',
+          multiLine: true,
+        ).firstMatch(front)!.group(1)!;
+        double? sp(String key) {
+          final m = RegExp(
+            '^  $key: (\\d+(?:\\.\\d+)?)px',
+            multiLine: true,
+          ).firstMatch(block);
+          return m == null ? null : double.parse(m.group(1)!);
+        }
+
+        expect(
+          sp('moments-ledge'),
+          gmMLedge,
+          reason: 'spacing.moments-ledge drifted from gmMLedge',
+        );
+        expect(
+          sp('moments-button-gap'),
+          gmMButtonGap,
+          reason: 'spacing.moments-button-gap drifted from gmMButtonGap',
+        );
+      },
+    );
   });
 }
