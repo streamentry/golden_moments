@@ -179,7 +179,7 @@
   "helpTroubleGame": "Umdlalo awukho lapho nawushiya khona: khethani Qala kabusha. Izithombe zenu nezilungiselelo azithinteki.",
   "helpTroubleTextSize": "Umbhalo noma izinkinobho kunzima ukuzisebenzisa: shintshani usayizi wombhalo ezilungiselelweni zefoni yenu. I-app iyawulandela.",
   "helpReachHeading": "Xhumanani nathi",
-  "helpReachEmail": "Ningathumela i-imeyili ku-{email} (yikopisheni; i-app ayivuli i-imeyili yenu), noma nithumele inothi noma umbiko wenkinga ngezansi. Nibuyekeza ngqo lokho okuzothunyelwa. Akukho okuthunyelwa ngokuzenzakalelayo.",
+  "helpReachEmail": "Ningathumela i-imeyili ku-{email} (yikopisheni; i-app ayivuli i-imeyili yenu), noma nithumele inothi noma umbiko wenkinga ngezansi. Nibuyekeza ngqo lokho okuzothunyelwa. Inothi noma umbiko kuthunyelwa kuphela uma nikhetha ukukuthumela.",
   "helpOnlineHelp": "Usizo lwe-inthanethi, uma nixhumiwe (lukopisheni ku-browser yenu; i-app ayilivuli):",
   "helpPolicyLinks": "Inqubomgomo yobumfihlo nemigomo yokusetshenziswa (nakho kukopishwa kuphela; i-app ayikuvuli):",
   "helpWriteNote": "Bhalani inothi",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Akukho akhawunti ye-Golden Moments noma iseva yezithombe zomndeni. Uma nikhetha izithombe zomndeni, i-app igcina amakhophi okusebenza kule divayisi. Ama-backup edivayisi angafaka lawo makhophi.",
   "legalBuiltInPictures": "Ningasebenzisa imisebenzi yezithombe efakiwe ngaphandle kokukhetha noma yiziphi izithombe zomuntu siqu.",
   "legalPrivacyPolicyLink": "Inqubomgomo yobumfihlo ye-app yefoni",
-  "legalPrivacyPolicyDescription": "Lokho okuhlala kule divayisi yenu, amasevisi angaphandle, i-imeyili yosizo nokugcinwa kwedatha.",
+  "legalPrivacyPolicyDescription": "Lokho okuhlala kule divayisi yenu, izibalo zokusetshenziswa, amasevisi angaphandle, i-imeyili yosizo nokugcinwa kwedatha.",
   "legalPrivacyChoicesLink": "Ukukhetha kobumfihlo nokususa",
   "legalPrivacyChoicesDescription": "Ukuthi ningasusa kanjani amakhophi endawo ngaphandle kokususa izithombe zangempela, nokuphatha ama-backup edivayisi.",
   "legalTermsLink": "Imigomo nelayisense ye-app",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Lawa manothi awakwazanga ukugcinwa kule divayisi. Namanje ningawabelana nawo manje.",
   "todayNotesHeading": "Amanothi enu",
   "todayNotesEmpty": "Akukabikho lutho. Ngemva kokuzama okuthile, thintani ukuthi kuhambe kanjani futhi kuzovela lapha, ngosuku.",
-  "todayNotesPrivacy": "Amanothi enu ahlala kule divayisi. Akukho okuthunyelwa kithi. Ukusula i-app kuyawasusa.",
+  "todayNotesPrivacy": "Amanothi enu ahlala kule divayisi. Awasoze athunyelwa kithi. Ukusula i-app kuyawasusa.",
   "todayRemove": "Susa",
   "todayShare": "Yabelani ngamanothi esikhathini sokubonana",
   "todayShareTitle": "Amanothi okuzoletha esikhathini sokubonana",
@@ -507,5 +507,9 @@
   "nudgeR2": "Azikho izindaba lapha, nokuthi yileyo ndaba. Izithombe ezithulile zifanayo.",
   "nudgeR3": "Sisekhona, kusalula. Isithombe esisodwa nanoma nini osifisayo.",
   "nudgeL1": "Lesi yisikhumbuzo sokugcina okwamanje. Vula uhlelo nanoma nini, luzaqala futhi.",
-  "nudgeL2": "Izikhumbuzo zima lapha ukuze zingagcwali. Izithombe ziyahlala."
+  "nudgeL2": "Izikhumbuzo zima lapha ukuze zingagcwali. Izithombe ziyahlala.",
+  "telemetryHeading": "Izibalo zokusetshenziswa",
+  "telemetrySwitchTitle": "Yabelanani ngezibalo zokusetshenziswa ezingaziwa",
+  "telemetrySwitchSubtitle": "Ibala ukuvulwa kwe-app nesikhathi enisisebenzisa ngaso. Akusoze kube khona lutho enilubhalayo noma enikhetha lona.",
+  "telemetryExplain": "I-app ithumela izibalo zokusetshenziswa ezingaziwa kuseva yethu uqobo: ukuthi i-app ivulwa nini nokuthi isikhathi esingakanani. Azixhunyiwe nani futhi azisetshenziselwa ukulandelela. Azisoze zafaka lutho enilubhalayo noma enikhetha lona ku-app, njengezithombe, amanothi noma izimpendulo. Lokhu kuvuliwe ekuqaleni. Ningakuvala noma nini, bese i-app iyayeka ukuthumela."
 }
