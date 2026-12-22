@@ -169,7 +169,7 @@
   "helpTroubleGame": "Ludus non erat ubi eum reliqueras: elige Novum incipe. Photographiae et optiones tuae non afficiuntur.",
   "helpTroubleTextSize": "Textus vel bullae difficiles sunt ad usum: muta magnitudinem textus in optionibus telephoni tui. Applicatio eam sequitur.",
   "helpReachHeading": "Nobiscum communica",
-  "helpReachEmail": "Epistulam mittere potes ad {email}. Inscriptionem exscribe, quia applicatio programma epistularum non aperit. Vel mitte notam aut nuntium problematis infra. Tu recensere potes quid mittatur. Nihil sponte mittitur.",
+  "helpReachEmail": "Epistulam mittere potes ad {email}. Inscriptionem exscribe, quia applicatio programma epistularum non aperit. Vel mitte notam aut nuntium problematis infra. Tu recensere potes quid mittatur. Nota vel nuntius tantum mittitur si eum mittere eligis.",
   "helpOnlineHelp": "Auxilium in rete, cum conexus es (exscribe hoc in navigatrum tuum; applicatio id non aperit):",
   "helpPolicyLinks": "Consilium secreti et condiciones usus (etiam exscribenda tantum; applicatio ea non aperit):",
   "helpWriteNote": "Scribe notam",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Nulla ratio Golden Moments nec servitor photographiarum familiae est. Cum photographias familiae eligis, applicatio exemplaria operis in hoc instrumento servat. Copiae subsidiariae instrumenti haec exemplaria includere possunt.",
   "legalBuiltInPictures": "Actionibus imaginum insitarum uti potes sine ullis photographiis personalibus eligendis.",
   "legalPrivacyPolicyLink": "Consilium secreti applicationis mobilis",
-  "legalPrivacyPolicyDescription": "Quid in instrumento tuo maneat, servitia externa, epistula auxilii et retentio datorum.",
+  "legalPrivacyPolicyDescription": "Quid in instrumento tuo maneat, statistica usus, servitia externa, epistula auxilii et retentio datorum.",
   "legalPrivacyChoicesLink": "Electiones secreti et deletio",
   "legalPrivacyChoicesDescription": "Quomodo exemplaria localia removeas sine originalibus removendis, et copias subsidiarias instrumenti administres.",
   "legalTermsLink": "Condiciones et licentia applicationis",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Hae notae in hoc instrumento servari non potuerunt. Adhuc eas nunc communicare potes.",
   "todayNotesHeading": "Notae tuae",
   "todayNotesEmpty": "Nihil adhuc. Postquam aliquid temptaveris, tange quomodo cesserit et hic apparebit, per diem.",
-  "todayNotesPrivacy": "Notae tuae in hoc instrumento manent. Nihil ad nos mittitur. Applicatione deleta, delentur.",
+  "todayNotesPrivacy": "Notae tuae in hoc instrumento manent. Numquam ad nos mittuntur. Applicatione deleta, delentur.",
   "todayRemove": "Tolle",
   "todayShare": "Communica notas ad congressum",
   "todayShareTitle": "Notae ad congressum afferendae",
@@ -497,5 +497,9 @@
   "nudgeR2": "Nulla nova hic sunt, quod est propositum. Eaedem imagines tranquillae.",
   "nudgeR3": "Adhuc hic sumus, adhuc simplices. Una imago, quandocumque tibi placet.",
   "nudgeL1": "Haec nota ultima est nunc. Aperi applicationem quandocumque, et denuo incipient.",
-  "nudgeL2": "Notae hic desinunt ne accumulentur. Imagines manent."
+  "nudgeL2": "Notae hic desinunt ne accumulentur. Imagines manent.",
+  "telemetryHeading": "Statistica usus",
+  "telemetrySwitchTitle": "Statistica usus anonyma mittere",
+  "telemetrySwitchSubtitle": "Numerat quotiens applicatio aperiatur et quamdiu ea utaris. Numquam quidquam quod scribis vel eligis.",
+  "telemetryExplain": "Applicatio statistica usus anonyma ad servitorem nostrum mittit: quando aperiatur et quamdiu. Haec tibi non coniunguntur neque ad vestigandum adhibentur. Numquam quidquam includunt quod in applicatione scribis vel eligis, ut photographias, notas aut responsa. Hoc a principio accensum est. Quovis tempore exstinguere potes, et applicatio tum mittere desinit."
 }

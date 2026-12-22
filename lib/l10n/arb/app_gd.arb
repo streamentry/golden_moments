@@ -169,7 +169,7 @@
   "helpTroubleGame": "Cha robh geama far an d’ fhàg thu e: tagh Tòisich às ùr. Chan eil buaidh air na dealbhan no na roghainnean agad.",
   "helpTroubleTextSize": "Tha an teacsa no na putanan doirbh a chleachdadh: atharraich meud an teacsa ann an roghainnean an fhòn agad. Bidh an aplacaid ga leantainn.",
   "helpReachHeading": "Cuir fios thugainn",
-  "helpReachEmail": "Faodaidh tu post-d a chur gu {email}. Dèan lethbhreac dhen t-seòladh, oir chan fhosgail an aplacaid do phost. No cuir nòta no aithisg air duilgheadas gu h-ìosal. Bidh thu a’ sgrùdadh dìreach na thèid a chur. Chan eil dad air a chur gu fèin-obrachail.",
+  "helpReachEmail": "Faodaidh tu post-d a chur gu {email}. Dèan lethbhreac dhen t-seòladh, oir chan fhosgail an aplacaid do phost. No cuir nòta no aithisg air duilgheadas gu h-ìosal. Bidh thu a’ sgrùdadh dìreach na thèid a chur. Chan eil nòta no aithisg air a chur ach ma roghnaicheas tu a chur.",
   "helpOnlineHelp": "Cuideachadh air-loidhne, nuair a tha thu ceangailte (dèan lethbhreac dheth dhan bhrobhsair agad; chan fhosgail an aplacaid e):",
   "helpPolicyLinks": "Poileasaidh prìobhaideachd agus teirmichean cleachdaidh (dèan lethbhreac dhiubh cuideachd; chan fhosgail an aplacaid iad):",
   "helpWriteNote": "Sgrìobh nòta",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Chan eil cunntas Golden Moments no frithealaiche airson dealbhan teaghlaich ann. Nuair a thaghas tu dealbhan teaghlaich, cumaidh an aplacaid lethbhric-obrach air an inneal seo. Faodaidh lethbhric-glèidhidh an inneil na lethbhric sin a ghabhail a-steach.",
   "legalBuiltInPictures": "Faodaidh tu gnìomhachdan dealbhan a tha air an togail a-steach a chleachdadh gun dealbh pearsanta sam bith a thaghadh.",
   "legalPrivacyPolicyLink": "Poileasaidh prìobhaideachd na h-aplacaid fòn-làimhe",
-  "legalPrivacyPolicyDescription": "Na dh’fhuiricheas air an inneal agad, seirbheisean taobh a-muigh, post-d taic agus cumail dàta.",
+  "legalPrivacyPolicyDescription": "Na dh’fhuiricheas air an inneal agad, staitistigean cleachdaidh, seirbheisean taobh a-muigh, post-d taic agus cumail dàta.",
   "legalPrivacyChoicesLink": "Roghainnean prìobhaideachd agus sguabadh às",
   "legalPrivacyChoicesDescription": "Mar a bheir thu air falbh lethbhric ionadail gun na dealbhan tùsail a thoirt air falbh, agus mar a stiùiricheas tu lethbhric-glèidhidh an inneil.",
   "legalTermsLink": "Teirmichean agus cead na h-aplacaid",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Cha do ghabh na notaichean seo a shàbhaladh air an inneal seo. Faodaidh tu an co-roinn fhathast an-dràsta.",
   "todayNotesHeading": "Na notaichean agad",
   "todayNotesEmpty": "Chan eil dad ann fhathast. Às dèidh dhut rudeigin fheuchainn, thoir tap air mar a chaidh e agus nochdaidh e an seo, a rèir latha.",
-  "todayNotesPrivacy": "Fuiridh na notaichean agad air an inneal seo. Chan eil dad air a chur thugainn. Ma sguabas tu às an aplacaid, thèid na notaichean a sguabadh às.",
+  "todayNotesPrivacy": "Fuiridh na notaichean agad air an inneal seo. Cha tèid an cur thugainn gu bràth. Ma sguabas tu às an aplacaid, thèid na notaichean a sguabadh às.",
   "todayRemove": "Thoir air falbh",
   "todayShare": "Co-roinn notaichean airson coinneamh",
   "todayShareTitle": "Notaichean ri thoirt gu coinneamh",
@@ -497,5 +497,9 @@
   "nudgeR2": "Gun naidheachd an seo, agus sin am beachd. Na dealbhan sàmhach ceudna.",
   "nudgeR3": "Fhathast an seo, fhathast sìmplidh. Aon dealbh nuair a bhios e freagarrach dhut.",
   "nudgeL1": "Is e seo an nota mu dheireadh airson nis. Fosgail an aplacaid àm sam bith agus tòisichidh iad a-rithist.",
-  "nudgeL2": "Stadaidh na notaichean an seo gus nach cruinnich iad. Fanaidh na dealbhan."
+  "nudgeL2": "Stadaidh na notaichean an seo gus nach cruinnich iad. Fanaidh na dealbhan.",
+  "telemetryHeading": "Staitistigean cleachdaidh",
+  "telemetrySwitchTitle": "Co-roinn staitistigean cleachdaidh gun ainm",
+  "telemetrySwitchSubtitle": "Cunntaidh e cuin a thèid an aplacaid fhosgladh agus dè cho fada ’s a chleachdas tu i. Chan eil e a’ cunntadh dad a sgrìobhas no a thaghas tu.",
+  "telemetryExplain": "Bidh an aplacaid a’ cur staitistigean cleachdaidh gun ainm chun an fhrithealaiche againn fhèin: cuin a thèid an aplacaid fhosgladh agus airson dè cho fada. Chan eil iad ceangailte riut agus chan eil iad air an cleachdadh airson tracaidh. Chan eil dad a sgrìobhas no a thaghas tu san aplacaid nam measg, can dealbhan, notaichean no freagairtean. Tha seo air nuair a thòisicheas tu. Faodaidh tu a chur dheth uair sam bith, agus stadaidh an aplacaid a’ cur an uairsin."
 }

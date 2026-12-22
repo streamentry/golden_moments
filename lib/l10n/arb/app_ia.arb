@@ -169,7 +169,7 @@
   "helpTroubleGame": "Un joco non esseva ubi vos lo cessava: selige Comenciar nove. Vostre photos e configuration non es affectate.",
   "helpTroubleTextSize": "Le texto o le buttones es difficile a usar: cambia le dimension del texto in le configuration de vostre telephono. Le application lo seque.",
   "helpReachHeading": "Contactar nos",
-  "helpReachEmail": "Vos pote scriber a {email}. Copia le adresse, perque le application non aperi vostre e-mail. O invia un nota o un reporto de problema hic infra. Vos revide exactemente lo que essera inviate. Nihil es inviate automaticamente.",
+  "helpReachEmail": "Vos pote scriber a {email}. Copia le adresse, perque le application non aperi vostre e-mail. O invia un nota o un reporto de problema hic infra. Vos revide exactemente lo que essera inviate. Un nota o reporto es inviate solmente si vos decide inviar lo.",
   "helpOnlineHelp": "Adjuta in linea, quando vos es connectite (copia isto in vostre navigator; le application non lo aperi):",
   "helpPolicyLinks": "Politica de confidentialitate e conditiones de uso (anque a copiar solmente; le application non los aperi):",
   "helpWriteNote": "Scriber un nota",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Il non ha conto de Golden Moments ni servitor de photos de familia. Quando vos selige photos de familia, le application conserva copias de travalio in iste apparato. Le copias de securitate del apparato pote includer iste copias.",
   "legalBuiltInPictures": "Vos pote usar le activitates de imagines integrate sin seliger alcun photo personal.",
   "legalPrivacyPolicyLink": "Politica de confidentialitate del application mobile",
-  "legalPrivacyPolicyDescription": "Lo que remane in vostre apparato, servicios externe, e-mail de supporto e retention de datos.",
+  "legalPrivacyPolicyDescription": "Lo que remane in vostre apparato, statisticas de uso, servicios externe, e-mail de supporto e retention de datos.",
   "legalPrivacyChoicesLink": "Electiones de confidentialitate e deletion",
   "legalPrivacyChoicesDescription": "Como remover copias local sin remover le originales, e gerer le copias de securitate del apparato.",
   "legalTermsLink": "Conditiones e licentia del application",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Iste notas non poteva esser salvate in iste apparato. Vos pote ancora compartir los ora.",
   "todayNotesHeading": "Vostre notas",
   "todayNotesEmpty": "Ancora nihil. Post que vos proba alco, tocca como illo ha passate e illo apparera hic, per die.",
-  "todayNotesPrivacy": "Vostre notas remane in iste apparato. Nihil es inviate a nos. Si vos dele le application, vos dele anque le notas.",
+  "todayNotesPrivacy": "Vostre notas remane in iste apparato. Illes nunquam es inviate a nos. Si vos dele le application, vos dele anque le notas.",
   "todayRemove": "Remover",
   "todayShare": "Compartir notas pro un appuntamento",
   "todayShareTitle": "Notas a portar a un appuntamento",
@@ -497,5 +497,9 @@
   "nudgeR2": "Nulle novitate hic, e isto es le puncto. Le mesme calme imagines.",
   "nudgeR3": "Ancora hic, ancora simple. Un imagine quando vos convenira.",
   "nudgeL1": "Isto es le ultime nota pro ora. Aperi le application a qualcunque tempore, e illes recommenciara.",
-  "nudgeL2": "Le notas cessa hic pro non accumular se. Le imagines remane."
+  "nudgeL2": "Le notas cessa hic pro non accumular se. Le imagines remane.",
+  "telemetryHeading": "Statisticas de uso",
+  "telemetrySwitchTitle": "Condivider statisticas de uso anonyme",
+  "telemetrySwitchSubtitle": "Conta quando le application se aperi e quanto tempore vos lo usa. Nunquam alco que vos scribe o selige.",
+  "telemetryExplain": "Le application invia statisticas de uso anonyme a nostre proprie servitor: quando le application se aperi e pro quanto tempore. Illes non es ligate a vos e non es usate pro seguimento. Illes nunquam include alco que vos scribe o selige in le application, como photos, notas o responsas. Isto es activate al initio. Vos pote disactivar lo a cata momento, e alora le application cessa de inviar."
 }

@@ -23,6 +23,8 @@ dependencies:
   material_ui: ^1.13.0
   path_provider: ^2.1.6
   provider: ^6.1.6
+  runlumi_telemetry:
+    path: packages/runlumi_telemetry
   share_plus: ^13.3.1
   shared_preferences: ^2.5.6
   url_launcher: ^6.3.3

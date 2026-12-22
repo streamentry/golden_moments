@@ -1,4 +1,11 @@
-"""Source-level guard for the no-backend / no-upload boundary (GM-028).
+"""Source-level guard for the network boundary (GM-028).
+
+The app has no account, no photo backend and no third-party analytics. Its
+only network code is the vendored usage statistics client in
+`packages/runlumi_telemetry`, started through `lib/features/telemetry/` (see
+docs/specs/telemetry.md). This test pins that: no other Dart code in `lib/` or
+`packages/` may use the network, and nothing in the content of a photo, note
+or answer can reach the client because only that feature may import it.
 
 This reads source and manifests. It is NOT a runtime traffic capture and does
 not prove what a native binary transmits: merged Android manifests and linked
@@ -13,6 +20,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LIB = ROOT / 'lib'
+PACKAGES = ROOT / 'packages'
+TELEMETRY_PACKAGE = 'packages/runlumi_telemetry'
+TELEMETRY_FEATURE = 'lib/features/telemetry/'
 
 NETWORK_IMPORT = re.compile(
     r"import\s+'package:(http|cached_network_image|dio|firebase_[a-z_]+)/")
@@ -42,6 +52,14 @@ def dart_files():
             yield rel, path.read_text(encoding='utf-8')
 
 
+def package_files():
+    """Dart files of vendored packages, as (relative path, text)."""
+    for path in sorted(PACKAGES.rglob('*.dart')):
+        rel = path.relative_to(ROOT).as_posix()
+        if '/.dart_tool/' not in rel and '/build/' not in rel:
+            yield rel, path.read_text(encoding='utf-8')
+
+
 def code_lines(text):
     return [line for line in text.splitlines()
             if not line.lstrip().startswith('//')]
@@ -57,6 +75,48 @@ class NetworkBoundaryTests(unittest.TestCase):
         users = {rel for rel, text in dart_files()
                  if NETWORK_IO.search('\n'.join(code_lines(text)))}
         self.assertEqual(users, set())
+
+    def test_only_the_telemetry_client_package_uses_the_network(self):
+        importers = {rel for rel, text in package_files()
+                     if NETWORK_IMPORT.search(text)}
+        self.assertTrue(importers, 'the telemetry client should use http')
+        self.assertTrue(
+            all(rel.startswith(TELEMETRY_PACKAGE + '/') for rel in importers),
+            importers)
+        packages = {p.name for p in PACKAGES.iterdir() if p.is_dir()}
+        self.assertEqual(packages, {'runlumi_telemetry'})
+        for rel, text in package_files():
+            with self.subTest(file=rel):
+                self.assertFalse(
+                    NETWORK_IO.search('\n'.join(code_lines(text))))
+                self.assertNotIn('firebase', text.lower())
+
+    def test_telemetry_client_package_declares_only_expected_dependencies(self):
+        pubspec = (ROOT / TELEMETRY_PACKAGE / 'pubspec.yaml').read_text()
+        deps = set(re.findall(
+            r'^  ([a-z_]+):', pubspec.split('dev_dependencies')[0], re.M))
+        deps -= {'flutter', 'sdk'}
+        # The client talks HTTPS with `http` and seals events with
+        # `pointycastle`; no analytics or advertising package.
+        self.assertTrue(deps <= {'http', 'pointycastle', 'crypto', 'meta',
+                                 'shared_preferences', 'path_provider'}, deps)
+        self.assertIn('http', deps)
+
+    def test_only_the_telemetry_feature_imports_the_client(self):
+        importers = {
+            rel for rel, text in dart_files()
+            if re.search(r"package:runlumi_telemetry/", text)
+            and not rel.startswith(TELEMETRY_FEATURE)}
+        self.assertEqual(importers, set())
+
+    def test_the_client_is_a_path_dependency_not_a_hosted_one(self):
+        pubspec = (ROOT / 'pubspec.yaml').read_text()
+        self.assertRegex(
+            pubspec,
+            r'runlumi_telemetry:\n\s+path: packages/runlumi_telemetry')
+        lock = (ROOT / 'pubspec.lock').read_text()
+        self.assertRegex(
+            lock, r'runlumi_telemetry:\n(?:.*\n)*?\s+source: path')
 
     def test_the_remote_pack_downloader_stays_removed(self):
         names = [p.relative_to(ROOT).as_posix() for p in LIB.rglob('*.dart')]
@@ -125,6 +185,10 @@ class NetworkBoundaryTests(unittest.TestCase):
             'android.permission.POST_NOTIFICATIONS',
         }
         self.assertEqual(permissions & forbidden, set())
+        # INTERNET is declared for the anonymous usage statistics only
+        # (docs/specs/telemetry.md); anything else needs a new decision.
+        self.assertEqual(permissions, {'android.permission.INTERNET'})
+        self.assertNotIn('ACCESS_NETWORK_STATE', manifest)
 
     def test_ios_plist_asks_only_for_the_picker(self):
         plist = (ROOT / 'ios/Runner/Info.plist').read_text()
