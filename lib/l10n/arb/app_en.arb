@@ -2408,7 +2408,7 @@
   "@momentsIdeaRoses": {
     "description": "Moments redesign. Conversation idea of the first picture moment."
   },
-  "momentsIdeaFlowers": "Ask: “What colour flowers do you like best?”",
+  "momentsIdeaFlowers": "Ask: “What color flowers do you like best?”",
   "@momentsIdeaFlowers": {
     "description": "Moments redesign. Conversation idea of the garden pairs rounds."
   },
@@ -2672,7 +2672,7 @@
   "@momentsWhoSomeone": {
     "description": "Moments redesign. First run step 1 choice."
   },
-  "momentsWhoSomeoneLine": "A friend, neighbour or relative",
+  "momentsWhoSomeoneLine": "A friend, neighbor or relative",
   "@momentsWhoSomeoneLine": {
     "description": "Moments redesign. First run step 1: line under the Someone else choice."
   },
@@ -2828,7 +2828,7 @@
   "@momentsIdeaThemeGarden3": {
     "description": "Moments redesign. Conversation idea 3 for the garden theme (Picture pairs and Look together)."
   },
-  "momentsIdeaThemeKitchen1": "Ask: “What was your favourite thing to cook?”",
+  "momentsIdeaThemeKitchen1": "Ask: “What was your favorite thing to cook?”",
   "@momentsIdeaThemeKitchen1": {
     "description": "Moments redesign. Conversation idea 1 for the kitchen theme (Picture pairs and Look together)."
   },
@@ -2864,7 +2864,7 @@
   "@momentsIdeaThemeMusic3": {
     "description": "Moments redesign. Conversation idea 3 for the music theme (Picture pairs and Look together)."
   },
-  "momentsIdeaThemeAnimals1": "Ask: “Did you have a pet or a favourite animal?”",
+  "momentsIdeaThemeAnimals1": "Ask: “Did you have a pet or a favorite animal?”",
   "@momentsIdeaThemeAnimals1": {
     "description": "Moments redesign. Conversation idea 1 for the animals theme (Picture pairs and Look together)."
   },
@@ -2888,7 +2888,7 @@
   "@momentsIdeaThemeTravel3": {
     "description": "Moments redesign. Conversation idea 3 for the travel theme (Picture pairs and Look together)."
   },
-  "momentsIdeaThemeHome1": "Ask: “Where was your favourite place to sit at home?”",
+  "momentsIdeaThemeHome1": "Ask: “Where was your favorite place to sit at home?”",
   "@momentsIdeaThemeHome1": {
     "description": "Moments redesign. Conversation idea 1 for the home theme (Picture pairs and Look together)."
   },
@@ -2990,7 +2990,7 @@
   "@momentsSceneSeasideBeach": {
     "description": "Short name of a Moments scene picture: seaside-beach."
   },
-  "momentsSceneSeasideHarbour": "Fishing harbour",
+  "momentsSceneSeasideHarbour": "Fishing harbor",
   "@momentsSceneSeasideHarbour": {
     "description": "Short name of a Moments scene picture: seaside-harbour."
   },

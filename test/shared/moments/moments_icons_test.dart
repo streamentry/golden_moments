@@ -10,8 +10,8 @@ Widget _wrap(Widget child) => MaterialApp(
 
 void main() {
   group('GmMIcon', () {
-    test('has 27 values', () {
-      expect(GmMIcon.values.length, 27);
+    test('has 38 values', () {
+      expect(GmMIcon.values.length, 38);
     });
 
     test('all expected icon names are present', () {
@@ -44,6 +44,17 @@ void main() {
         'share',
         'trash',
         'pencil',
+        'library',
+        'calendar',
+        'idea',
+        'leaf',
+        'heart',
+        'heartFilled',
+        'eyeOff',
+        'search',
+        'alert',
+        'done',
+        'expand',
       ]) {
         expect(names, contains(expected), reason: 'Missing icon: $expected');
       }

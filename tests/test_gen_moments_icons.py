@@ -21,8 +21,8 @@ from gen_moments_icons import (  # noqa: E402
 
 
 class TestIconOrder(unittest.TestCase):
-    def test_has_27_entries(self):
-        self.assertEqual(len(ICON_ORDER), 27)
+    def test_has_38_entries(self):
+        self.assertEqual(len(ICON_ORDER), 38)
 
     def test_no_duplicate_svg_names(self):
         svg_names = [svg for svg, _ in ICON_ORDER]
@@ -69,8 +69,25 @@ class TestParsePath(unittest.TestCase):
 
     def test_unsupported_command_raises(self):
         with self.assertRaises(ValueError) as ctx:
-            _parse_path("M 0 0 C 1 1 2 2 3 3")
-        self.assertIn("C", str(ctx.exception))
+            _parse_path("M 0 0 Q 1 1 2 2")
+        self.assertIn("Q", str(ctx.exception))
+
+    def test_relative_command_raises(self):
+        with self.assertRaises(ValueError):
+            _parse_path("M 0 0 c 1 1 2 2 3 3")
+
+    def test_horizontal_and_vertical_become_lines(self):
+        segs = _parse_path("M3 4H10V20")
+        self.assertEqual(
+            [(s["cmd"], s["args"]) for s in segs],
+            [("M", [3.0, 4.0]), ("L", [10.0, 4.0]), ("L", [10.0, 20.0])],
+        )
+
+    def test_cubic_curve(self):
+        segs = _parse_path("M0 0C1 2 3 4 5 6V9")
+        self.assertEqual(segs[1]["cmd"], "C")
+        self.assertEqual(segs[1]["args"], [1.0, 2.0, 3.0, 4.0, 5.0, 6.0])
+        self.assertEqual(segs[2]["args"], [5.0, 9.0])
 
     def test_full_path_with_arc(self):
         d = "M 12 2 A 10 10 0 1 0 12 22 A 10 10 0 1 0 12 2 Z"

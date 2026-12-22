@@ -30,6 +30,74 @@ class MomentsLookTogetherMark extends StatelessWidget {
   }
 }
 
+/// The Home mark for Daily moment: three prints, one behind the other, the
+/// front one with a speech bubble.
+class MomentsDailyMomentMark extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) => const CustomPaint(
+    size: Size(gmMActivityRowMark * 108.9 / 62.84, gmMActivityRowMark),
+    painter: _DailyMomentPainter(),
+  );
+}
+
+class _DailyMomentPainter extends CustomPainter {
+  const new();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.height / 62.84);
+    final fill = Paint()..isAntiAlias = true;
+    final gap = Paint()
+      ..isAntiAlias = true
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 3
+      ..color = gmMPlayerTile;
+    for (final (left, top, picture) in const [
+      (34.0, 10.0, gmMMarkSky),
+      (17.0, 5.0, gmMMarkSky),
+      (0.0, 0.0, gmMMarkHillBack),
+    ]) {
+      final print = Rect.fromLTRB(left, top, left + 74.9, 62.84 - top);
+      final mat = RRect.fromRectAndRadius(print, const Radius.circular(9));
+      canvas
+        ..drawRRect(mat, fill..color = gmMMarkMat)
+        ..drawRRect(mat, gap)
+        ..drawRRect(
+          RRect.fromRectAndRadius(
+            print.deflate(5.24),
+            const Radius.circular(4.19),
+          ),
+          fill..color = picture,
+        );
+    }
+    final bubble = Path()
+      ..addRRect(
+        RRect.fromRectAndRadius(
+          const Rect.fromLTRB(13, 15, 61, 41),
+          const Radius.circular(9),
+        ),
+      );
+    final tail = Path()
+      ..moveTo(20, 38)
+      ..lineTo(20, 50.5)
+      ..lineTo(31, 41)
+      ..lineTo(31, 38)
+      ..close();
+    canvas.drawPath(
+      Path.combine(PathOperation.union, bubble, tail),
+      fill..color = gmMMarkMat,
+    );
+    for (final x in const [26.0, 37.0, 48.0]) {
+      canvas.drawCircle(Offset(x, 28), 3.2, fill..color = gmMMarkHillFront);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_DailyMomentPainter old) => false;
+}
+
 /// A print with a pale mat around a landscape: sky, an orange sun and two
 /// green hills. Drawn to the hi-fi's proportions; [wide] is the Look
 /// together print, a little over twice as wide.

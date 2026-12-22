@@ -92,7 +92,7 @@ Widget _playerSamples() => MomentsSheet(
     const SizedBox(height: gmMStack),
     const MomentsPromptBox(
       title: 'Conversation idea',
-      body: 'Ask: “What colour flowers do you like best?”',
+      body: 'Ask: “What color flowers do you like best?”',
       action: MomentsOutlineButton(label: 'Hide', onTap: _noop),
     ),
   ],

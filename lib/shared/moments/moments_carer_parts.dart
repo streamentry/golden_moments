@@ -1,0 +1,777 @@
+part of 'moments_widgets.dart';
+
+/// The small size at regular weight: helper lines, notes and notices.
+TextStyle? _smallRegular(BuildContext context, Color color) {
+  final text = Theme.of(context).textTheme;
+  return text.bodySmall?.copyWith(
+    color: color,
+    fontWeight: FontWeight.w400,
+    fontVariations: const [FontVariation.weight(400)],
+    height: 1.3,
+  );
+}
+
+// ── Notice ──────────
+
+/// Why a [MomentsNotice] is on the page; it only changes the leading icon.
+enum MomentsNoticeKind {
+  /// Something to read. No icon, and not announced on its own.
+  note,
+
+  /// Something just finished well.
+  done,
+
+  /// Something did not work, or cannot be read.
+  problem,
+}
+
+/// A blue block that tells the carer one thing, with any [actions] inside
+/// it, the main one first. The words carry the meaning; the icon repeats it.
+class MomentsNotice extends StatelessWidget {
+  const new(
+    this.text, {
+    super.key,
+    this.kind = MomentsNoticeKind.note,
+    this.actions = const [],
+  });
+
+  final String text;
+  final MomentsNoticeKind kind;
+  final List<Widget> actions;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final style = _smallRegular(context, scheme.onTertiaryContainer);
+    final icon = switch (kind) {
+      MomentsNoticeKind.note => null,
+      MomentsNoticeKind.done => GmMIcon.done,
+      MomentsNoticeKind.problem => GmMIcon.alert,
+    };
+    // The icon's box is one line of text high, so it stays level with the
+    // first line at every text size.
+    final line =
+        MediaQuery.textScalerOf(context)
+            .clamp(maxScaleFactor: gmMCarerTextScaleMax)
+            .scale(style?.fontSize ?? gmMCapSmall) *
+        (style?.height ?? 1);
+    final words = MomentsCappedText(
+      text,
+      carer: true,
+      style: style,
+      cap: gmMCapSmall,
+    );
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: scheme.tertiaryContainer,
+        borderRadius: BorderRadius.circular(gmMRadiusThumb),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(gmMBoxInset),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Semantics(
+              container: true,
+              liveRegion: kind != MomentsNoticeKind.note,
+              child: icon == null
+                  ? words
+                  : Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        SizedBox(
+                          width: gmMIconSize,
+                          height: line,
+                          child: OverflowBox(
+                            minHeight: 0,
+                            maxHeight: gmMIconSize,
+                            child: MomentsIcon(
+                              icon,
+                              color: scheme.onTertiaryContainer,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: gmMStackTight),
+                        Expanded(child: words),
+                      ],
+                    ),
+            ),
+            for (final action in actions) ...[
+              const SizedBox(height: gmMBoxInset),
+              action,
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// ── Switch ──────────
+
+/// The carer switch: green with a white knob when on, white with an outline
+/// and a grey knob when off, and the same dimmed when it cannot be changed.
+/// The position of the knob, not only the colour, tells the two apart.
+class MomentsCarerSwitch extends StatelessWidget {
+  const new({required this.value, required this.onChanged, super.key});
+
+  final bool value;
+  final ValueChanged<bool>? onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final line = value ? scheme.primary : scheme.outline;
+    return Opacity(
+      opacity: onChanged == null ? gmMDimmedOpacity : 1,
+      child: Switch(
+        value: value,
+        onChanged: onChanged,
+        padding: EdgeInsets.zero,
+        // An empty icon keeps the knob the same size on and off.
+        thumbIcon: const WidgetStatePropertyAll(Icon(null)),
+        thumbColor: WidgetStatePropertyAll(
+          value ? scheme.surface : scheme.outline,
+        ),
+        trackColor: WidgetStatePropertyAll(
+          value ? scheme.primary : scheme.surface,
+        ),
+        trackOutlineColor: WidgetStatePropertyAll(line),
+        trackOutlineWidth: const WidgetStatePropertyAll(gmMStrokeControl),
+      ),
+    );
+  }
+}
+
+/// A setting that is on or off. The whole row is the target and is read as
+/// one switch; with [onChanged] null it is locked, dimmed and says so.
+class MomentsCarerSwitchRow extends StatelessWidget {
+  const new({
+    required this.title,
+    required this.value,
+    required this.onChanged,
+    super.key,
+    this.subtitle,
+  });
+
+  final String title;
+  final String? subtitle;
+  final bool value;
+  final ValueChanged<bool>? onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final change = onChanged;
+    final subtitle = this.subtitle;
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      onTap: change == null ? null : () => change(!value),
+      radius: 0,
+      minHeight: gmMCarerSwitchRowHeight,
+      padding: const EdgeInsets.symmetric(
+        horizontal: gmMBoxInset,
+        vertical: gmMStack,
+      ),
+      ringInside: true,
+      toggled: value,
+      semanticsLabel: [title, ?subtitle].join(', '),
+      excludeChildSemantics: true,
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                MomentsCappedText(
+                  title,
+                  carer: true,
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    color: scheme.onSurface,
+                  ),
+                  cap: gmMCapBody,
+                ),
+                if (subtitle != null) ...[
+                  const SizedBox(height: gmMLedge),
+                  MomentsCappedText(
+                    subtitle,
+                    carer: true,
+                    style: _smallRegular(context, scheme.onSurfaceVariant),
+                    cap: gmMCapSmall,
+                  ),
+                ],
+              ],
+            ),
+          ),
+          const SizedBox(width: gmMBoxInset),
+          ExcludeFocus(
+            child: IgnorePointer(
+              child: MomentsCarerSwitch(value: value, onChanged: change),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+// ── Fields ──────────
+
+OutlineInputBorder _fieldBorder(Color color, double width, double radius) =>
+    OutlineInputBorder(
+      borderRadius: BorderRadius.circular(radius),
+      borderSide: BorderSide(color: color, width: width),
+    );
+
+/// A labelled text field: bold label above, one help line below. The outline
+/// turns green and thicker while it is being typed in.
+class MomentsTextField extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.controller,
+    super.key,
+    this.help,
+    this.focusNode,
+    this.maxLines = 1,
+    this.maxLength,
+    this.onChanged,
+    this.textInputAction,
+  });
+
+  final String label;
+  final TextEditingController controller;
+  final String? help;
+  final FocusNode? focusNode;
+
+  /// How many lines it grows to before it scrolls.
+  final int maxLines;
+
+  /// Typing stops here; no counter is shown.
+  final int? maxLength;
+  final ValueChanged<String>? onChanged;
+  final TextInputAction? textInputAction;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final help = this.help;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        ExcludeSemantics(
+          child: MomentsCappedText(
+            label,
+            carer: true,
+            style: theme.textTheme.labelSmall?.copyWith(
+              color: scheme.onSurface,
+            ),
+            cap: gmMCapSmall,
+          ),
+        ),
+        const SizedBox(height: gmMStackTight),
+        Semantics(
+          label: label,
+          child: TextField(
+            controller: controller,
+            focusNode: focusNode,
+            minLines: 1,
+            maxLines: maxLines,
+            maxLength: maxLength,
+            onChanged: onChanged,
+            textInputAction: textInputAction,
+            textCapitalization: TextCapitalization.sentences,
+            style: theme.textTheme.bodyLarge?.copyWith(color: scheme.onSurface),
+            decoration: InputDecoration(
+              counterText: '',
+              filled: true,
+              fillColor: scheme.surface,
+              constraints: const BoxConstraints(minHeight: gmTargetPrimary),
+              contentPadding: const EdgeInsets.symmetric(
+                horizontal: gmMBoxInset,
+                vertical: gmMBoxInset,
+              ),
+              enabledBorder: _fieldBorder(
+                scheme.outline,
+                gmMStrokeHairline,
+                gmMRadiusField,
+              ),
+              focusedBorder: _fieldBorder(
+                scheme.primary,
+                gmMStrokeControl,
+                gmMRadiusField,
+              ),
+            ),
+          ),
+        ),
+        if (help != null) ...[
+          const SizedBox(height: gmMStackTight),
+          MomentsCappedText(
+            help,
+            carer: true,
+            style: _smallRegular(context, scheme.onSurfaceVariant),
+            cap: gmMCapSmall,
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+/// A search pill: the magnifier, what to look for, and a clear button once
+/// something is typed.
+class MomentsSearchField extends StatelessWidget {
+  const new({
+    required this.hint,
+    required this.clearLabel,
+    required this.controller,
+    super.key,
+    this.onChanged,
+  });
+
+  final String hint;
+
+  /// The spoken name of the clear button.
+  final String clearLabel;
+  final TextEditingController controller;
+
+  /// Also called, with an empty text, by the clear button.
+  final ValueChanged<String>? onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return ValueListenableBuilder(
+      valueListenable: controller,
+      builder: (context, value, _) => TextField(
+        controller: controller,
+        onChanged: onChanged,
+        autocorrect: false,
+        textInputAction: TextInputAction.search,
+        style: theme.textTheme.bodyLarge?.copyWith(color: scheme.onSurface),
+        decoration: InputDecoration(
+          hintText: hint,
+          hintStyle: theme.textTheme.bodyLarge?.copyWith(
+            color: scheme.onSurfaceVariant,
+          ),
+          filled: true,
+          fillColor: scheme.surface,
+          constraints: const BoxConstraints(minHeight: gmTargetPrimary),
+          contentPadding: const EdgeInsets.symmetric(vertical: gmMBoxInset),
+          prefixIcon: Padding(
+            padding: const EdgeInsetsDirectional.only(
+              start: gmMBoxInset,
+              end: gmMStackTight,
+            ),
+            child: MomentsIcon(GmMIcon.search, color: scheme.primary),
+          ),
+          prefixIconConstraints: const BoxConstraints(),
+          suffixIcon: value.text.isEmpty
+              ? null
+              : Padding(
+                  padding: const EdgeInsetsDirectional.only(end: gmMLedge),
+                  child: IconButton(
+                    constraints: const BoxConstraints.tightFor(
+                      width: gmTargetMin,
+                      height: gmTargetMin,
+                    ),
+                    tooltip: clearLabel,
+                    onPressed: () {
+                      controller.clear();
+                      onChanged?.call('');
+                    },
+                    icon: MomentsIcon(GmMIcon.close, color: scheme.primary),
+                  ),
+                ),
+          suffixIconConstraints: const BoxConstraints(),
+          enabledBorder: _fieldBorder(
+            scheme.outline,
+            gmMStrokeHairline,
+            gmMRadiusSheet,
+          ),
+          focusedBorder: _fieldBorder(
+            scheme.primary,
+            gmMStrokeControl,
+            gmMRadiusSheet,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+// ── Picture card ──────────
+
+/// A picture in the carer's library: square, with its name on a row below.
+/// Nothing is drawn over the picture itself.
+///
+/// The heart at the end of the row is its own button ([onFavorite]); without
+/// it there is no heart. A hidden picture is veiled and its row says
+/// [hiddenLabel] with an icon instead.
+class MomentsPictureCard extends StatelessWidget {
+  const new({
+    required this.name,
+    required this.image,
+    required this.onTap,
+    super.key,
+    this.favorite = false,
+    this.favoriteLabel,
+    this.onFavorite,
+    this.hiddenLabel,
+    this.stateLabel,
+  });
+
+  final String name;
+
+  /// Null leaves a plain frame.
+  final ImageProvider? image;
+  final VoidCallback? onTap;
+  final bool favorite;
+
+  /// The spoken name of the heart button, such as "Favorite, Rose garden".
+  final String? favoriteLabel;
+  final VoidCallback? onFavorite;
+
+  /// Set when the picture is hidden: the word shown on the row.
+  final String? hiddenLabel;
+
+  /// Read after the name when it is not [hiddenLabel].
+  final String? stateLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final image = this.image;
+    final hidden = hiddenLabel;
+    final nameStyle = theme.textTheme.labelSmall?.copyWith(
+      color: hidden == null ? scheme.onSurface : scheme.onSurfaceVariant,
+    );
+    final picture = ExcludeSemantics(
+      child: AspectRatio(
+        aspectRatio: 1,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              ColoredBox(color: scheme.surfaceContainerLowest),
+              if (image != null)
+                Image(
+                  image: image,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
+              if (hidden != null)
+                ColoredBox(
+                  color: scheme.surface.withValues(alpha: gmMHiddenVeilOpacity),
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+    final words = ExcludeSemantics(
+      child: Padding(
+        padding: const EdgeInsetsDirectional.only(start: gmMStackTight),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            MomentsCappedText(
+              name,
+              carer: true,
+              style: nameStyle,
+              cap: gmMCapSmall,
+            ),
+            if (hidden != null)
+              Row(
+                children: [
+                  MomentsIcon(
+                    GmMIcon.eyeOff,
+                    size: gmMSection,
+                    color: scheme.onSurfaceVariant,
+                  ),
+                  const SizedBox(width: gmMLedge),
+                  Expanded(
+                    child: MomentsCappedText(
+                      hidden,
+                      carer: true,
+                      style: nameStyle,
+                      cap: gmMCapSmall,
+                    ),
+                  ),
+                ],
+              ),
+          ],
+        ),
+      ),
+    );
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      edge: scheme.outlineVariant,
+      outline: scheme.outlineVariant,
+      outlineWidth: gmMStrokeHairline,
+      radius: gmMRadiusTile,
+      onTap: onTap,
+      padding: const EdgeInsets.fromLTRB(
+        gmMTileInset,
+        gmMTileInset,
+        gmMTileInset,
+        gmMStack,
+      ),
+      semanticsLabel: [name, ?hidden, ?stateLabel].join(', '),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          picture,
+          const SizedBox(height: gmMStackTight),
+          ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: gmTargetMin),
+            child: Row(
+              children: [
+                Expanded(child: words),
+                if (onFavorite != null && hidden == null)
+                  _Heart(
+                    filled: favorite,
+                    label: favoriteLabel ?? '',
+                    onTap: onFavorite!,
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Heart extends StatelessWidget {
+  const new({required this.filled, required this.label, required this.onTap});
+
+  final bool filled;
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surface.withValues(alpha: 0),
+      pressedFill: scheme.primaryContainer,
+      onTap: onTap,
+      minHeight: gmTargetMin,
+      toggled: filled,
+      semanticsLabel: label,
+      excludeChildSemantics: true,
+      child: Center(
+        widthFactor: 1,
+        child: MomentsIcon(
+          filled ? GmMIcon.heartFilled : GmMIcon.heart,
+          color: scheme.primary,
+        ),
+      ),
+    );
+  }
+}
+
+// ── Question ──────────
+
+/// The card of a question that removes something: what is lost in plain
+/// words, the safe answer first, the removing one below it.
+///
+/// The buttons always stay in view. When the words do not fit above them
+/// they scroll, fading at the bottom until the end is reached. On a screen
+/// too low for that (a phone on its side) the whole card scrolls.
+class MomentsQuestionCard extends StatefulWidget {
+  const new({
+    required this.title,
+    required this.body,
+    required this.cancelLabel,
+    required this.actionLabel,
+    required this.onCancel,
+    required this.onAction,
+    super.key,
+  });
+
+  final String title;
+  final String body;
+  final String cancelLabel;
+  final String actionLabel;
+  final VoidCallback onCancel;
+  final VoidCallback onAction;
+
+  @override
+  State<MomentsQuestionCard> createState() => _MomentsQuestionCardState();
+}
+
+class _MomentsQuestionCardState extends State<MomentsQuestionCard> {
+  bool _more = false;
+
+  bool _measure(ScrollMetrics metrics) {
+    final more = metrics.extentAfter > 1;
+    if (more != _more) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) setState(() => _more = more);
+      });
+    }
+    return false;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final words = Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Semantics(
+          header: true,
+          child: MomentsCappedText(
+            widget.title,
+            carer: true,
+            style: theme.textTheme.titleLarge?.copyWith(
+              color: scheme.onSurface,
+            ),
+            cap: gmMCapTitle,
+          ),
+        ),
+        const SizedBox(height: gmMStackTight),
+        MomentsCappedText(
+          widget.body,
+          carer: true,
+          style: theme.textTheme.bodyLarge?.copyWith(
+            color: scheme.onSurfaceVariant,
+          ),
+          cap: gmMCapBody,
+        ),
+      ],
+    );
+    final buttons = Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        MomentsCarerButton(label: widget.cancelLabel, onTap: widget.onCancel),
+        const SizedBox(height: gmMBoxInset),
+        MomentsCarerButton(
+          label: widget.actionLabel,
+          danger: true,
+          onTap: widget.onAction,
+        ),
+      ],
+    );
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: scheme.surface,
+        borderRadius: BorderRadius.circular(gmMRadiusTile),
+      ),
+      child: LayoutBuilder(
+        builder: (context, box) {
+          if (box.maxHeight < gmMDialogPinnedMinHeight) {
+            return SingleChildScrollView(
+              padding: const EdgeInsets.all(gmMSheetInset),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  words,
+                  const SizedBox(height: gmMSheetInset),
+                  buttons,
+                ],
+              ),
+            );
+          }
+          return Padding(
+            padding: const EdgeInsets.all(gmMSheetInset),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Flexible(
+                  child: NotificationListener<ScrollMetricsNotification>(
+                    onNotification: (n) => _measure(n.metrics),
+                    child: NotificationListener<ScrollNotification>(
+                      onNotification: (n) => _measure(n.metrics),
+                      child: ShaderMask(
+                        blendMode: BlendMode.dstIn,
+                        shaderCallback: (bounds) => LinearGradient(
+                          begin: Alignment.topCenter,
+                          end: Alignment.bottomCenter,
+                          stops: [
+                            0,
+                            math.max(0, 1 - gmMDialogFade / bounds.height),
+                            1,
+                          ],
+                          colors: [
+                            scheme.surface,
+                            scheme.surface,
+                            scheme.surface.withValues(alpha: _more ? 0 : 1),
+                          ],
+                        ).createShader(bounds),
+                        child: SingleChildScrollView(child: words),
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: gmMSheetInset),
+                buttons,
+              ],
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+// ── Home ──────────
+
+/// A full-width activity on Home (Daily moment): its mark, then its name.
+class MomentsActivityRow extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.illustration,
+    super.key,
+    this.onTap,
+  });
+
+  final String label;
+  final Widget illustration;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return _Pressable(
+      fill: scheme.surfaceContainerHighest,
+      pressedFill: scheme.surfaceContainerHigh,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      padding: const EdgeInsets.all(gmMBoxInset),
+      child: Row(
+        children: [
+          ExcludeSemantics(child: illustration),
+          const SizedBox(width: gmMBoxInset),
+          Expanded(
+            child: MomentsCappedText(
+              label,
+              style: theme.textTheme.titleMedium?.copyWith(
+                color: scheme.onSurface,
+              ),
+              cap: gmMCapLabel,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

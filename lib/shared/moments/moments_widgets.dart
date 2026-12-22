@@ -8,6 +8,8 @@ import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_motion.dart';
 import 'package:material_ui/material_ui.dart';
 
+part 'moments_carer_parts.dart';
+
 // ── Shared building blocks ──────────
 
 /// Press-feedback duration: zero when the system asks for reduced motion.
@@ -125,6 +127,7 @@ class _Pressable extends StatefulWidget {
     this.padding = EdgeInsets.zero,
     this.ringInside = false,
     this.selected,
+    this.toggled,
     this.semanticsLabel,
     this.excludeChildSemantics = false,
     this.foreground,
@@ -147,6 +150,9 @@ class _Pressable extends StatefulWidget {
   /// Draws the focus ring inside the block (rows inside a clipped card).
   final bool ringInside;
   final bool? selected;
+
+  /// Set for a switch: it is announced as on or off, not as a button.
+  final bool? toggled;
   final String? semanticsLabel;
   final bool excludeChildSemantics;
 
@@ -281,9 +287,10 @@ class _PressableState extends State<_Pressable>
 
     face = Semantics(
       container: true,
-      button: true,
+      button: widget.toggled == null,
       enabled: enabled,
       selected: widget.selected,
+      toggled: widget.toggled,
       label: widget.semanticsLabel,
       excludeSemantics: widget.excludeChildSemantics,
       onTap: widget.onTap,
@@ -1730,11 +1737,7 @@ class MomentsCarerRow extends StatelessWidget {
         : MomentsCappedText(
             subtitle!,
             carer: true,
-            style: text.bodySmall?.copyWith(
-              color: scheme.onSurfaceVariant,
-              fontWeight: FontWeight.w400,
-              fontVariations: const [FontVariation.weight(400)],
-            ),
+            style: _smallRegular(context, scheme.onSurfaceVariant),
             cap: gmMCapSmall,
           );
     final valueText = !stacked
@@ -1759,7 +1762,14 @@ class MomentsCarerRow extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
-              children: [titleText, ?subtitleText, ?valueText],
+              children: [
+                titleText,
+                if (subtitleText != null) ...[
+                  const SizedBox(height: gmMLedge),
+                  subtitleText,
+                ],
+                ?valueText,
+              ],
             ),
           ),
           if (trailingWidget != null) ...[
@@ -1779,7 +1789,13 @@ class MomentsCarerRow extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
-              children: [titleText, ?subtitleText],
+              children: [
+                titleText,
+                if (subtitleText != null) ...[
+                  const SizedBox(height: gmMLedge),
+                  subtitleText,
+                ],
+              ],
             ),
           ),
           if (trailingWidget != null) ...[
@@ -1795,7 +1811,7 @@ class MomentsCarerRow extends StatelessWidget {
     }
     const padding = EdgeInsets.symmetric(
       horizontal: gmMBoxInset,
-      vertical: gmMStackTight,
+      vertical: gmMStack,
     );
     if (tap == null) {
       final plain = Container(
@@ -1858,29 +1874,38 @@ class MomentsCarerGroupLabel extends StatelessWidget {
 }
 
 /// A carer action: green pill with a white label, at least 56 high.
-/// [outlined] gives the quieter green-outline variant.
+/// [outlined] gives the quieter green-outline variant; [danger] the brick
+/// outline of an action that removes something for good.
 class MomentsCarerButton extends StatelessWidget {
   const new({
     required this.label,
     super.key,
     this.onTap,
     this.outlined = false,
+    this.danger = false,
     this.icon,
   });
 
   final String label;
   final VoidCallback? onTap;
   final bool outlined;
+  final bool danger;
   final GmMIcon? icon;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final color = outlined ? scheme.primary : scheme.onPrimary;
+    final outlined = this.outlined || danger;
+    final line = danger ? scheme.error : scheme.primary;
+    final color = outlined ? line : scheme.onPrimary;
     return _Pressable(
       fill: outlined ? scheme.surface : scheme.primary,
-      pressedFill: outlined ? scheme.primaryContainer : scheme.onSurface,
-      outline: outlined ? scheme.primary : null,
+      pressedFill: danger
+          ? scheme.errorContainer
+          : outlined
+          ? scheme.primaryContainer
+          : scheme.onSurface,
+      outline: outlined ? line : null,
       onTap: onTap,
       padding: const EdgeInsets.symmetric(
         horizontal: gmMSheetInset,

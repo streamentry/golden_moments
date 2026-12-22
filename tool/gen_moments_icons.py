@@ -5,7 +5,7 @@ Run from the repository root:
     python3 tool/gen_moments_icons.py
 
 The output is a Dart `part of` file for moments_icon.dart.
-Each SVG must use only M, L, A and Z path commands.
+Each SVG must use only absolute M, L, H, V, C, A and Z path commands.
 """
 import re
 import sys
@@ -44,9 +44,20 @@ ICON_ORDER = [
     ("share",        "share"),
     ("trash",        "trash"),
     ("pencil",       "pencil"),
+    ("library",      "library"),
+    ("calendar",     "calendar"),
+    ("idea",         "idea"),
+    ("leaf",         "leaf"),
+    ("heart",        "heart"),
+    ("heart-filled", "heartFilled"),
+    ("eye-off",      "eyeOff"),
+    ("search",       "search"),
+    ("alert",        "alert"),
+    ("done",         "done"),
+    ("expand",       "expand"),
 ]
 
-SUPPORTED_CMDS = frozenset("MLAZ")
+SUPPORTED_CMDS = frozenset("MLHVCAZ")
 
 
 # ── SVG parser ────────────────────────────────────────────────────────────────
@@ -57,10 +68,18 @@ def _tokenise(d: str) -> list[str]:
     return re.findall(r'[A-DF-Za-df-z]|[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?', d)
 
 
+def _end(segments: list[dict]) -> tuple[float, float]:
+    """The point the last segment ends on; H and V need it."""
+    if not segments or segments[-1]["cmd"] == "Z":
+        raise ValueError("H or V must follow a drawn segment")
+    return tuple(segments[-1]["args"][-2:])
+
+
 def _parse_path(d: str) -> list[dict]:
     """Parse SVG path data into a list of segment dicts.
 
-    Supported commands: M (moveto), L (lineto), A (arcto absolute), Z (close).
+    Supported commands, absolute only: M (moveto), L, H and V (lineto),
+    C (cubic curve), A (arc), Z (close). H and V become L.
     Returns list of dicts with keys: cmd (str), args (list of float).
     Raises ValueError for unsupported commands.
     """
@@ -71,7 +90,7 @@ def _parse_path(d: str) -> list[dict]:
     while i < len(tokens):
         t = tokens[i]
         if t.isalpha():
-            cmd = t.upper()
+            cmd = "Z" if t == "z" else t
             if cmd not in SUPPORTED_CMDS:
                 raise ValueError(f"Unsupported SVG command: {t!r}")
             current_cmd = cmd
@@ -91,6 +110,16 @@ def _parse_path(d: str) -> list[dict]:
             args = [float(tokens[i]), float(tokens[i + 1])]
             i += 2
             segments.append({"cmd": "L", "args": args})
+        elif cmd in "HV":
+            value = float(tokens[i])
+            i += 1
+            x, y = _end(segments)
+            args = [value, y] if cmd == "H" else [x, value]
+            segments.append({"cmd": "L", "args": args})
+        elif cmd == "C":
+            args = [float(token) for token in tokens[i:i + 6]]
+            i += 6
+            segments.append({"cmd": "C", "args": args})
         elif cmd == "A":
             # rx ry x-rotation large-arc-flag sweep-flag x y
             args = [
@@ -161,6 +190,8 @@ def _fmt_seg(seg: dict) -> str:
         return f"_GmSeg.moveTo({_fmt_num(a[0])}, {_fmt_num(a[1])})"
     if cmd == "L":
         return f"_GmSeg.lineTo({_fmt_num(a[0])}, {_fmt_num(a[1])})"
+    if cmd == "C":
+        return f"_GmSeg.cubicTo({', '.join(_fmt_num(n) for n in a)})"
     if cmd == "A":
         return (
             f"_GmSeg.arc({_fmt_num(a[0])}, {_fmt_num(a[1])}, "
