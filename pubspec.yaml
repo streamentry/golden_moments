@@ -98,7 +98,9 @@ flutter_launcher_icons:
 
 flutter_native_splash:
   android: true
-  ios: true
+  # iOS has its own launch screen (ios/Runner/Base.lproj/LaunchScreen.storyboard,
+  # hi-fi 53): the Home scene with the mark and the name. Do not regenerate it.
+  ios: false
   web: false
   color: "#FFF5DE"
   image: assets/icons/app_icon_padded.png

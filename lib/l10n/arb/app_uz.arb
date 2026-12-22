@@ -508,6 +508,7 @@
   "nudgeR3": "Hali ham shu yerda, hali ham oddiy. Qulay boʻlganda bitta rasm.",
   "nudgeL1": "Hozircha bu oxirgi eslatma. Ilovani istalgan vaqt oching, ular yana boshlanadi.",
   "nudgeL2": "Eslatmalar shu yerda toʻxtaydi, toʻplanib qolmasin uchun. Rasmlar qoladi.",
+  "momentsLoadingLine": "Bugun tayyorlanmoqda",
   "telemetryHeading": "Foydalanish statistikasi",
   "telemetrySwitchTitle": "Anonim foydalanish statistikasini yuborish",
   "telemetrySwitchSubtitle": "Ilova necha marta ochilishi va qancha vaqt foydalanishingizni sanaydi. Yozgan yoki tanlaganingiz hech qachon yuborilmaydi.",

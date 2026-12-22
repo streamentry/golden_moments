@@ -508,6 +508,7 @@
   "nudgeR3": "Fortfarande här, fortfarande enkelt. En bild när det passar dig.",
   "nudgeL1": "Det här är den sista notisen för tillfället. Öppna appen när som helst så börjar de igen.",
   "nudgeL2": "Notiserna slutar här så att de aldrig staplas på varandra. Bilderna finns kvar.",
+  "momentsLoadingLine": "Gör dagen redo",
   "telemetryHeading": "Användningsstatistik",
   "telemetrySwitchTitle": "Dela anonym användningsstatistik",
   "telemetrySwitchSubtitle": "Räknar hur ofta appen öppnas och hur länge du använder den. Aldrig något du skriver eller väljer.",

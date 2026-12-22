@@ -508,6 +508,7 @@
   "nudgeR3": "Nadal tu jesteśmy, nadal prosto. Jeden obrazek, kiedy zechcesz.",
   "nudgeL1": "To ostatnia wiadomość na razie. Otwórz aplikację w każdej chwili, a wiadomości znów się zaczną.",
   "nudgeL2": "Wiadomości kończą się tutaj, żeby się nie piętrzyły. Obrazki zostają.",
+  "momentsLoadingLine": "Przygotowujemy dzisiejszy dzień",
   "telemetryHeading": "Statystyki użycia",
   "telemetrySwitchTitle": "Wysyłaj anonimowe statystyki użycia",
   "telemetrySwitchSubtitle": "Liczy otwarcia aplikacji i czas jej używania. Nigdy niczego, co piszesz lub wybierasz.",

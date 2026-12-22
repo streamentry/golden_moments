@@ -6,6 +6,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_first_run
 import 'package:golden_moments/features/gentle_activities/data/moments_interests.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
+import 'package:golden_moments/features/home/presentation/moments_loading_view.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -27,6 +28,7 @@ class MomentsFirstRunGate extends StatefulWidget {
     required this.onStartPlaying,
     super.key,
     this.enabled = gmRedesign,
+    this.homeReady = true,
     this.store = const MomentsFirstRunStore(),
     this.photosPageBuilder = _familyPhotosPage,
   });
@@ -34,6 +36,11 @@ class MomentsFirstRunGate extends StatefulWidget {
   final Widget home;
   final VoidCallback onStartPlaying;
   final bool enabled;
+
+  /// False while [home] is still getting ready (its saved state is being
+  /// read, its picture decoded): the loading screen shows until it is true.
+  /// Only Home waits; the first run's own steps never do.
+  final bool homeReady;
   final MomentsFirstRunStore store;
 
   /// The page "Add family photos" opens; replaceable in tests.
@@ -101,7 +108,9 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
 
   @override
   Widget build(BuildContext context) {
-    if (_phase == _Phase.done) return widget.home;
+    if (_phase == _Phase.done) {
+      return widget.homeReady ? widget.home : const MomentsLoadingView();
+    }
     final duration = MediaQuery.disableAnimationsOf(context)
         ? Duration.zero
         : const Duration(milliseconds: gmMDurationTransition);
@@ -119,8 +128,8 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
     switch (_phase) {
       case _Phase.loading:
       case _Phase.done:
-        // A quiet player-coloured page for the moment the saved flag is read.
-        return _playerTheme(context, const Scaffold());
+        // The loading screen for the moment the saved flag is read.
+        return const MomentsLoadingView();
       case _Phase.whoPlays:
         return MomentsWhoPlaysView(
           onChoose: _chooseWho,

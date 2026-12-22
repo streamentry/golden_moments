@@ -508,6 +508,7 @@
   "nudgeR3": "Yhä täällä, yhä yksinkertaista. Yksi kuva, milloin sopii.",
   "nudgeL1": "Tämä on toistaiseksi viimeinen viesti. Avaa sovellus milloin tahansa, niin ne alkavat taas.",
   "nudgeL2": "Viestit loppuvat tähän, ettei niitä kerry. Kuvat jäävät.",
+  "momentsLoadingLine": "Valmistellaan päivää",
   "telemetryHeading": "Käyttötilastot",
   "telemetrySwitchTitle": "Anonyymien käyttötilastojen lähettäminen",
   "telemetrySwitchSubtitle": "Laskee sovelluksen avaamiset ja käyttöajan. Ei koskaan mitään, mitä kirjoitatte tai valitsette.",

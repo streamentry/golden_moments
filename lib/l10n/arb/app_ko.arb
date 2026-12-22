@@ -508,6 +508,7 @@
   "nudgeR3": "여전히 여기에, 여전히 간단하게. 편하실 때 그림 한 장.",
   "nudgeL1": "당분간 마지막 알림입니다. 언제든 앱을 여시면 다시 시작됩니다.",
   "nudgeL2": "쌓이지 않도록 알림은 여기서 멈춥니다. 그림은 그대로 있습니다.",
+  "momentsLoadingLine": "오늘을 준비하고 있어요",
   "telemetryHeading": "사용 통계",
   "telemetrySwitchTitle": "익명 사용 통계 보내기",
   "telemetrySwitchSubtitle": "앱을 연 횟수와 사용한 시간만 세요. 직접 쓰거나 고른 내용은 절대 포함되지 않아요.",

@@ -508,6 +508,7 @@
   "nudgeR3": "Stále tu, stále jednoducho. Jeden obrázok, kedykoľvek vám to vyhovuje.",
   "nudgeL1": "Toto je zatiaľ posledná správa. Otvorte aplikáciu kedykoľvek a začnú znova.",
   "nudgeL2": "Správy sa tu zastavia, aby sa nehromadili. Obrázky zostávajú.",
+  "momentsLoadingLine": "Pripravujeme dnešok",
   "telemetryHeading": "Štatistika používania",
   "telemetrySwitchTitle": "Zdieľať anonymnú štatistiku používania",
   "telemetrySwitchSubtitle": "Počíta, ako často sa aplikácia otvorí a ako dlho ju používate. Nikdy nič z toho, čo napíšete alebo vyberiete.",

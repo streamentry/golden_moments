@@ -228,12 +228,8 @@ void main() {
     ) async {
       await _pump(tester);
       ImageProvider? scene() => tester
-          .widgetList<DecoratedBox>(find.byType(DecoratedBox))
-          .map((w) => w.decoration)
-          .whereType<BoxDecoration>()
-          .map((d) => d.image)
-          .whereType<DecorationImage>()
-          .map((i) => i.image)
+          .widgetList<MomentsSceneImage>(find.byType(MomentsSceneImage))
+          .map((w) => w.image)
           .first;
       expect(scene(), isNot(_cover));
       await _toEnd(tester);

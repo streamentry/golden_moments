@@ -508,6 +508,7 @@
   "nudgeR3": "Masih di sini, masih sederhana. Satu gambar kapan pun Anda mau.",
   "nudgeL1": "Ini pemberitahuan terakhir untuk sekarang. Buka aplikasi kapan saja dan pemberitahuan akan dimulai lagi.",
   "nudgeL2": "Pemberitahuan berhenti di sini agar tidak menumpuk. Gambarnya tetap ada.",
+  "momentsLoadingLine": "Menyiapkan hari ini",
   "telemetryHeading": "Statistik penggunaan",
   "telemetrySwitchTitle": "Bagikan statistik penggunaan anonim",
   "telemetrySwitchSubtitle": "Menghitung berapa kali aplikasi dibuka dan berapa lama Anda memakainya. Tidak pernah apa pun yang Anda tulis atau pilih.",

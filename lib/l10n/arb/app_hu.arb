@@ -508,6 +508,7 @@
   "nudgeR3": "Még itt vagyunk, még egyszerű. Egy kép, amikor jól esik.",
   "nudgeL1": "Ez az utolsó üzenet egyelőre. Nyissák meg az alkalmazást bármikor, és újra indulnak.",
   "nudgeL2": "Az üzenetek itt megállnak, hogy ne halmozódjanak fel. A képek megmaradnak.",
+  "momentsLoadingLine": "A mai nap előkészítése",
   "telemetryHeading": "Használati statisztika",
   "telemetrySwitchTitle": "Névtelen használati statisztika megosztása",
   "telemetrySwitchSubtitle": "Az alkalmazás megnyitásait és használatának hosszát számolja. Soha nem azt, amit beír vagy kiválaszt.",

@@ -508,6 +508,7 @@
   "nudgeR3": "还在这里，还是一样简单。方便的时候，看一张图片。",
   "nudgeL1": "这是目前最后一条提醒。随时打开应用，提醒就会重新开始。",
   "nudgeL2": "提醒到这里为止，免得越积越多。图片都还在。",
+  "momentsLoadingLine": "正在准备今天",
   "telemetryHeading": "使用统计",
   "telemetrySwitchTitle": "分享匿名使用统计",
   "telemetrySwitchSubtitle": "统计应用被打开的次数和您使用的时长。绝不涉及您写下或选择的任何内容。",

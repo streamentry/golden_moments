@@ -508,6 +508,7 @@
   "nudgeR3": "Hələ buradayıq, hələ sadə. İstədiyiniz vaxt bir şəkil.",
   "nudgeL1": "Hələlik bu son qeyddir. Tətbiqi istənilən vaxt açın, onlar yenidən başlayacaq.",
   "nudgeL2": "Qeydlər yığılmasın deyə burada dayanır. Şəkillər qalır.",
+  "momentsLoadingLine": "Bu gün hazırlanır",
   "telemetryHeading": "İstifadə statistikası",
   "telemetrySwitchTitle": "Anonim istifadə statistikasını paylaşın",
   "telemetrySwitchSubtitle": "Tətbiqin nə vaxt açıldığını və nə qədər istifadə olunduğunu sayır. Yazdığınız və ya seçdiyiniz heç nə sayılmır.",

@@ -498,6 +498,7 @@
   "nudgeR3": "Ikka siin, ikka lihtne. Üks pilt, kui teile sobib.",
   "nudgeL1": "See on praegu viimane märguanne. Avage rakendus, millal tahes, ja need algavad uuesti.",
   "nudgeL2": "Märguanded peatuvad siin, et need kunagi kuhjuks. Pildid jäävad.",
+  "momentsLoadingLine": "Valmistame tänast päeva ette",
   "telemetryHeading": "Kasutusstatistika",
   "telemetrySwitchTitle": "Jaga anonüümset kasutusstatistikat",
   "telemetrySwitchSubtitle": "Loeb, mitu korda rakendust avatakse ja kui kaua seda kasutate. Mitte kunagi midagi, mida kirjutate või valite.",

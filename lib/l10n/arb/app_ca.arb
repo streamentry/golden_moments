@@ -508,6 +508,7 @@
   "nudgeR3": "Encara aquí, encara senzill. Una imatge quan li convingui.",
   "nudgeL1": "Aquesta és l’última nota per ara. Obri l’aplicació quan vulgui i tornaran a començar.",
   "nudgeL2": "Les notes s’aturen aquí perquè no s’acumulin. Les imatges es queden.",
+  "momentsLoadingLine": "Preparant avui",
   "telemetryHeading": "Estadístiques d’ús",
   "telemetrySwitchTitle": "Compartir estadístiques d’ús anònimes",
   "telemetrySwitchSubtitle": "Compta les vegades que s’obre l’aplicació i quant de temps la fa servir. Mai res del que escriu o tria.",

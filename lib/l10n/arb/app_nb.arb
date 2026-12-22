@@ -508,6 +508,7 @@
   "nudgeR3": "Fortsatt her, fortsatt enkelt. Ett bilde når det passer deg.",
   "nudgeL1": "Dette er siste melding for nå. Åpne appen når som helst, så starter de igjen.",
   "nudgeL2": "Meldingene stopper her, så de aldri hoper seg opp. Bildene blir værende.",
+  "momentsLoadingLine": "Gjør dagen klar",
   "telemetryHeading": "Bruksstatistikk",
   "telemetrySwitchTitle": "Del anonym bruksstatistikk",
   "telemetrySwitchSubtitle": "Teller når appen åpnes og hvor lenge du bruker den. Aldri noe du skriver eller velger.",

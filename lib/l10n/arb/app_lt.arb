@@ -498,6 +498,7 @@
   "nudgeR3": "Vis dar čia, vis dar paprasta. Vienas paveikslėlis, kada jums patogu.",
   "nudgeL1": "Tai paskutinis pranešimas kol kas. Atverkite programėlę bet kada, ir jie vėl prasidės.",
   "nudgeL2": "Pranešimai baigiasi čia, kad nesikauptų. Paveikslėliai lieka.",
+  "momentsLoadingLine": "Ruošiame šiandienos dieną",
   "telemetryHeading": "Naudojimo statistika",
   "telemetrySwitchTitle": "Bendrinti anoniminę naudojimo statistiką",
   "telemetrySwitchSubtitle": "Skaičiuoja programos atidarymus ir kiek laiko ja naudojatės. Niekada nieko, ką parašote ar pasirenkate.",

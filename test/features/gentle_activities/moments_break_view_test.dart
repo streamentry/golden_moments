@@ -141,10 +141,8 @@ void main() {
     }
     final scene = find.byWidgetPredicate(
       (w) =>
-          w is DecoratedBox &&
-          w.decoration is BoxDecoration &&
-          (w.decoration as BoxDecoration).image?.image ==
-              const AssetImage('assets/images/moments/scene_roses.jpg'),
+          w is MomentsSceneImage &&
+          w.image == const AssetImage('assets/images/moments/scene_roses.jpg'),
     );
     expect(scene, findsOneWidget);
     expect(

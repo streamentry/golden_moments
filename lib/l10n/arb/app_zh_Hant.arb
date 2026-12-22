@@ -508,6 +508,7 @@
   "nudgeR3": "還在這裡，還是一樣簡單。方便的時候，看一張圖片。",
   "nudgeL1": "這是目前最後一則提醒。隨時打開 App，提醒就會重新開始。",
   "nudgeL2": "提醒到這裡為止，免得越積越多。圖片都還在。",
+  "momentsLoadingLine": "正在準備今天",
   "telemetryHeading": "使用統計",
   "telemetrySwitchTitle": "分享匿名使用統計",
   "telemetrySwitchSubtitle": "會計算 App 開啟的次數和您使用的時間，絕不包含您寫下或選擇的任何內容。",

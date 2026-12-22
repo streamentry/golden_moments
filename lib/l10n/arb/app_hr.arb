@@ -508,6 +508,7 @@
   "nudgeR3": "I dalje ovdje, i dalje jednostavno. Jedna slika kad vam odgovara.",
   "nudgeL1": "Ovo je posljednja obavijest za sada. Otvorite aplikaciju bilo kada i one će opet početi.",
   "nudgeL2": "Obavijesti završavaju ovdje da se ne nagomilaju. Slike ostaju.",
+  "momentsLoadingLine": "Pripremamo današnji dan",
   "telemetryHeading": "Statistika korištenja",
   "telemetrySwitchTitle": "Dijeljenje anonimne statistike korištenja",
   "telemetrySwitchSubtitle": "Broji otvaranja aplikacije i koliko dugo je koristite. Nikada ništa što napišete ili odaberete.",

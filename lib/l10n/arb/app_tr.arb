@@ -508,6 +508,7 @@
   "nudgeR3": "Hâlâ buradayız, hâlâ sade. Uygun olduğunda bir resim.",
   "nudgeL1": "Şimdilik bu son not. Uygulamayı istediğiniz zaman açın, bildirimler yeniden başlar.",
   "nudgeL2": "Notlar burada duruyor ki hiç birikmesin. Resimler yerinde kalıyor.",
+  "momentsLoadingLine": "Bugün hazırlanıyor",
   "telemetryHeading": "Kullanım istatistikleri",
   "telemetrySwitchTitle": "Anonim kullanım istatistiklerini paylaş",
   "telemetrySwitchSubtitle": "Uygulamanın kaç kez açıldığını ve ne kadar süre kullandığınızı sayar. Yazdığınız ya da seçtiğiniz hiçbir şeyi asla içermez.",

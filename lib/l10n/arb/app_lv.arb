@@ -498,6 +498,7 @@
   "nudgeR3": "Joprojām te, joprojām vienkārši. Viens attēls, kad vien jums ērti.",
   "nudgeL1": "Šī ir pēdējā piezīme pagaidām. Atveriet lietotni jebkurā laikā, un tās sāksies no jauna.",
   "nudgeL2": "Piezīmes beidzas šeit, lai nesakrātos. Attēli paliek.",
+  "momentsLoadingLine": "Gatavojam šodienu",
   "telemetryHeading": "Lietošanas statistika",
   "telemetrySwitchTitle": "Kopīgot anonīmu lietošanas statistiku",
   "telemetrySwitchSubtitle": "Skaita, cik reižu lietotne tiek atvērta un cik ilgi to izmantojat. Nekad neko, ko rakstāt vai izvēlaties.",

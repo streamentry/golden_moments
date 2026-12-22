@@ -508,6 +508,7 @@
   "nudgeR3": "Seguimos aquí, igual de sencillo. Una imagen cuando le venga bien.",
   "nudgeL1": "Este es el último aviso por ahora. Abra la app cuando quiera y vuelven a empezar.",
   "nudgeL2": "Los avisos terminan aquí para que no se acumulen. Las imágenes se quedan.",
+  "momentsLoadingLine": "Preparando el día de hoy",
   "telemetryHeading": "Estadísticas de uso",
   "telemetrySwitchTitle": "Compartir estadísticas de uso anónimas",
   "telemetrySwitchSubtitle": "Cuenta las veces que se abre la app y cuánto tiempo la usa. Nunca nada de lo que escribe o elige.",

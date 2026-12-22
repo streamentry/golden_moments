@@ -2930,6 +2930,10 @@
   "@momentsFamilyPhotosLead": {
     "description": "Moments redesign. Line at the top of the family photos page: photos are for looking at together, not for matching."
   },
+  "momentsLoadingLine": "Getting today ready",
+  "@momentsLoadingLine": {
+    "description": "Moments redesign. The one short line on the loading screen, under the app name, while Home is getting ready. Calm, no countdown or percentage."
+  },
   "telemetryHeading": "Usage statistics",
   "@telemetryHeading": {
     "description": "Heading above the usage statistics switch and its explanation, on the Help and privacy page and in the guide sheet. Short, sentence case."

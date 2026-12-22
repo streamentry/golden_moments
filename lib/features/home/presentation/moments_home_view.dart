@@ -26,6 +26,7 @@ class MomentsHomeView extends StatelessWidget {
     this.todayRound,
     this.onContinue,
     this.onStartAgain,
+    this.riseIn = false,
   }) : assert(
          todayRound == null || (onContinue != null && onStartAgain != null),
          'An unfinished Today session needs Continue and Start again.',
@@ -44,6 +45,12 @@ class MomentsHomeView extends StatelessWidget {
 
   /// The time used for the greeting; the clock when null (tests pass one).
   final DateTime? now;
+
+  /// True when Home replaces the loading screen: the sheet then slides up
+  /// over the scene (a plain fade with Reduce Motion). The scene itself is
+  /// the same picture, fit and alignment as the loading screen, so it does
+  /// not move.
+  final bool riseIn;
 
   @override
   Widget build(BuildContext context) {
@@ -146,12 +153,9 @@ class MomentsHomeView extends StatelessWidget {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          const ExcludeSemantics(
-            child: Image(
-              image: momentsHomeScene,
-              fit: BoxFit.cover,
-              alignment: Alignment.topCenter,
-            ),
+          const MomentsSceneImage(
+            image: momentsHomeScene,
+            alignment: Alignment.topCenter,
           ),
           // A soft shade under the status bar and the chip.
           DecoratedBox(
@@ -203,7 +207,7 @@ class MomentsHomeView extends StatelessWidget {
                         child: Center(
                           child: ConstrainedBox(
                             constraints: BoxConstraints(maxWidth: sheetWidth),
-                            child: sheet,
+                            child: _Rise(enabled: riseIn, child: sheet),
                           ),
                         ),
                       ),
@@ -227,14 +231,9 @@ class MomentsHomeView extends StatelessWidget {
       body: Row(
         children: [
           const Expanded(
-            child: ExcludeSemantics(
-              child: Image(
-                image: momentsHomeScene,
-                fit: BoxFit.cover,
-                alignment: Alignment.topCenter,
-                width: double.infinity,
-                height: double.infinity,
-              ),
+            child: MomentsSceneImage(
+              image: momentsHomeScene,
+              alignment: Alignment.topCenter,
             ),
           ),
           Expanded(
@@ -263,11 +262,14 @@ class MomentsHomeView extends StatelessWidget {
                                 constraints: const BoxConstraints(
                                   maxWidth: gmMTabletSideColumn,
                                 ),
-                                child: Column(
-                                  mainAxisSize: MainAxisSize.min,
-                                  crossAxisAlignment:
-                                      CrossAxisAlignment.stretch,
-                                  children: content,
+                                child: _Rise(
+                                  enabled: riseIn,
+                                  child: Column(
+                                    mainAxisSize: MainAxisSize.min,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.stretch,
+                                    children: content,
+                                  ),
                                 ),
                               ),
                             ),
@@ -394,6 +396,60 @@ class _RoundDots extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+}
+
+/// Slides its child up from just below its place while it fades in, once,
+/// when [enabled]. With Reduce Motion it only fades, instantly: no travel.
+class _Rise extends StatefulWidget {
+  const new({required this.enabled, required this.child});
+
+  final bool enabled;
+  final Widget child;
+
+  @override
+  State<_Rise> createState() => _RiseState();
+}
+
+class _RiseState extends State<_Rise> with SingleTickerProviderStateMixin {
+  late final AnimationController _controller = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: gmMDurationTransition),
+    value: widget.enabled ? 0 : 1,
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (!widget.enabled || _controller.isCompleted || _controller.isAnimating) {
+      return;
+    }
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _controller.value = 1;
+    } else {
+      _controller.forward();
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final curve = CurvedAnimation(parent: _controller, curve: gmMCurve);
+    return FadeTransition(
+      opacity: curve,
+      child: SlideTransition(
+        position: Tween(
+          begin: const Offset(0, gmMSheetRiseOffset),
+          end: Offset.zero,
+        ).animate(curve),
+        child: widget.child,
+      ),
     );
   }
 }

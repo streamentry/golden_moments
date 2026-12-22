@@ -498,6 +498,7 @@
   "nudgeR3": "Enn hér, enn einfalt. Ein mynd, hvenær sem þér hentar.",
   "nudgeL1": "Þetta er síðasta tilkynningin í bili. Opnaðu appið hvenær sem er og þær byrja aftur.",
   "nudgeL2": "Tilkynningarnar hætta hér svo þær hlaðist ekki upp. Myndirnar haldast.",
+  "momentsLoadingLine": "Undirbý daginn",
   "telemetryHeading": "Notkunartölfræði",
   "telemetrySwitchTitle": "Deila nafnlausri notkunartölfræði",
   "telemetrySwitchSubtitle": "Telur hversu oft forritið er opnað og hve lengi þú notar það. Aldrei neitt sem þú skrifar eða velur.",

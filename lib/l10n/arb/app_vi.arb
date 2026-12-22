@@ -639,6 +639,7 @@
   "momentsIdeaThemeWork3": "Hỏi: “Ai chỉ cho bác cách sửa đồ?”",
   "momentsThemesRange": "{activity} · {first}–{last} trên {total}",
   "momentsFamilyPhotosLead": "Thêm ảnh để cùng xem.",
+  "momentsLoadingLine": "Đang chuẩn bị cho hôm nay",
   "telemetryHeading": "Thống kê sử dụng",
   "telemetrySwitchTitle": "Chia sẻ thống kê sử dụng ẩn danh",
   "telemetrySwitchSubtitle": "Đếm số lần mở ứng dụng và thời gian bạn dùng. Không bao giờ có điều bạn viết hay chọn.",
