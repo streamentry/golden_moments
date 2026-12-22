@@ -1052,6 +1052,8 @@ puts its value on its own line under the title, with the chevron at the end.
   action that removes something is the brick-outlined button below it. At large
   text the words scroll, their lower edge fading until the end is reached, and
   both buttons stay put. It never closes by itself.
+- **Direction**: arrows and chevrons point the other way in a right-to-left
+  language; no other icon is mirrored.
 - **Switch row**: the whole row is the target. Off is a white track with an
   outline and a grey knob; locked is the same switch at `gmMDimmedOpacity`.
 - **Picture card** (library, family photos): nothing lies on the picture. The

@@ -153,6 +153,8 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text(_title), findsOneWidget);
       expect(find.text('More help and privacy'), findsOneWidget);
-    });
+      // The redesigned Home has no guide sheet; there the switch is on the
+      // carer area's Privacy page (moments_carer_info_pages_test.dart).
+    }, skip: gmRedesign);
   });
 }

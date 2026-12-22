@@ -4,6 +4,8 @@ import 'package:golden_moments/features/gentle_activities/presentation/help_priv
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/legal/presentation/legal_links.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
+import 'package:golden_moments/features/telemetry/app_telemetry.dart';
+import 'package:golden_moments/features/telemetry/data/telemetry_consent_store.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
@@ -12,6 +14,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../telemetry/telemetry_test_support.dart';
 import 'moments_carer_harness.dart';
 
 const _channel = MethodChannel('golden_moments/native');
@@ -145,6 +148,64 @@ void main() {
       }
       expect(find.text(supportEmail), findsOneWidget);
       expect(find.textContaining('4-digit'), findsNothing);
+    });
+
+    testWidgets('has the usage statistics switch, on; turning it off sticks '
+        'and sends nothing', (tester) async {
+      final built = (await tester.runAsync(buildTelemetry))!;
+      await pumpCarer(
+        tester,
+        MomentsPrivacyPage(opener: (_) async => true),
+        wrap: (app) =>
+            ChangeNotifierProvider.value(value: built.telemetry, child: app),
+      );
+      expect(find.text('Usage statistics'), findsOneWidget);
+      expect(find.textContaining('This is on to start with'), findsOneWidget);
+      MomentsCarerSwitchRow row() => tester.widget<MomentsCarerSwitchRow>(
+        find.byType(MomentsCarerSwitchRow),
+      );
+      expect(row().value, isTrue);
+      final height = tester.getSize(find.byType(MomentsCarerSwitchRow));
+      await tester.tap(find.text('Share anonymous usage statistics'));
+      await tester.runAsync(settle);
+      await tester.pump();
+      expect(row().value, isFalse);
+      // Turning it off moves nothing.
+      expect(tester.getSize(find.byType(MomentsCarerSwitchRow)), height);
+      expect(built.telemetry.isEnabled, isFalse);
+      expect(built.transport.batches, isEmpty);
+      final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
+      expect(prefs.getBool(TelemetryConsentStore.key), isFalse);
+    });
+
+    testWidgets('says nothing of statistics in a build that sends none', (
+      tester,
+    ) async {
+      await pumpCarer(
+        tester,
+        MomentsPrivacyPage(opener: (_) async => true),
+        wrap: (app) => ChangeNotifierProvider(
+          create: (_) => AppTelemetry.unavailable(),
+          child: app,
+        ),
+      );
+      expect(find.text('Usage statistics'), findsNothing);
+      expect(find.byType(MomentsCarerSwitchRow), findsNothing);
+    });
+
+    testWidgets('the statistics switch holds at 200% on a small phone', (
+      tester,
+    ) async {
+      final built = (await tester.runAsync(buildTelemetry))!;
+      await pumpCarer(
+        tester,
+        MomentsPrivacyPage(opener: (_) async => true),
+        size: const Size(320, 568),
+        textScale: 2,
+        wrap: (app) =>
+            ChangeNotifierProvider.value(value: built.telemetry, child: app),
+      );
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('a link opens only after a tap', (tester) async {

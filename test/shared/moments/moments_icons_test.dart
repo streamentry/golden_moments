@@ -156,4 +156,38 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   });
+
+  testWidgets('back and forward point the other way when reading from the '
+      'right; other icons stay', (tester) async {
+    Future<bool> flipped(GmMIcon icon, TextDirection direction) async {
+      await tester.pumpWidget(
+        Directionality(
+          textDirection: direction,
+          child: MomentsIcon(icon, color: gmMCarerText),
+        ),
+      );
+      final flip = tester.widget<Transform>(
+        find.descendant(
+          of: find.byType(MomentsIcon),
+          matching: find.byType(Transform),
+        ),
+      );
+      return flip.transform.storage.first < 0;
+    }
+
+    for (final icon in GmMIcon.values) {
+      final directional = const {
+        GmMIcon.arrowLeft,
+        GmMIcon.arrowRight,
+        GmMIcon.chevronLeft,
+        GmMIcon.chevronRight,
+      }.contains(icon);
+      expect(await flipped(icon, TextDirection.ltr), isFalse, reason: '$icon');
+      expect(
+        await flipped(icon, TextDirection.rtl),
+        directional,
+        reason: '$icon',
+      );
+    }
+  });
 }

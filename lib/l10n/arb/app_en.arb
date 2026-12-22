@@ -2709,9 +2709,9 @@
   "@momentsPrivacyTitle": {
     "description": "Moments redesign. First run step 3 title."
   },
-  "momentsPrivacyLine": "No account. No uploads. No ads.",
+  "momentsPrivacyLine": "No account. They are never sent to us.",
   "@momentsPrivacyLine": {
-    "description": "Moments redesign. First run step 3: line under the title."
+    "description": "Moments redesign. First run step 3: line under the title \"Photos and names stay on this device\"; \"they\" are the photos and names."
   },
   "momentsStartPlaying": "Start playing",
   "@momentsStartPlaying": {

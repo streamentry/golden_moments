@@ -10,6 +10,7 @@ import 'package:golden_moments/features/legal/presentation/legal_links.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/features/reminders/presentation/reminder_controller.dart';
+import 'package:golden_moments/features/telemetry/app_telemetry.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/language_names.dart';
@@ -64,8 +65,12 @@ class MomentsLanguagePage extends StatelessWidget {
   }
 }
 
-/// "Privacy": what stays on the device, and the public pages that say more.
-/// Viewing makes no network request; an address opens only after a tap.
+/// "Privacy": what stays on the device, the switch for anonymous usage
+/// statistics, and the public pages that say more. Viewing makes no network
+/// request; an address opens only after a tap.
+///
+/// A build that sends no statistics (no endpoint and key) has no switch and
+/// says nothing about them, as `TelemetrySettingsSection` elsewhere.
 class MomentsPrivacyPage extends StatelessWidget {
   const new({super.key, this.opener = launchExternalLink});
 
@@ -74,6 +79,7 @@ class MomentsPrivacyPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final telemetry = context.watch<AppTelemetry?>();
     MomentsCarerRow link(String title, String description, String url) =>
         MomentsCarerRow(
           title: title,
@@ -86,6 +92,19 @@ class MomentsPrivacyPage extends StatelessWidget {
       back: true,
       backLabel: l10n.momentsSettingsGroup,
       children: [
+        if (telemetry != null && telemetry.isAvailable)
+          MomentsCarerGroup(
+            label: l10n.telemetryHeading,
+            rows: [
+              MomentsCarerSwitchRow(
+                title: l10n.telemetrySwitchTitle,
+                subtitle: l10n.telemetrySwitchSubtitle,
+                value: telemetry.isEnabled,
+                onChanged: (on) => unawaited(telemetry.setConsent(consent: on)),
+              ),
+            ],
+            notes: [MomentsCarerNote(l10n.telemetryExplain)],
+          ),
         MomentsCarerGroup(
           rows: [
             link(
