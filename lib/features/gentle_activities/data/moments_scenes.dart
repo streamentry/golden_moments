@@ -147,7 +147,8 @@ class MomentsScene {
 
 /// The scene Start plays: a random one that is [MomentsScene.ready], from the
 /// themes in [interests] when any of them has a scene, otherwise from all.
-/// It avoids [lastSceneId] whenever another scene is left to pick.
+/// It avoids [lastSceneId] whenever another scene is left to pick. The app
+/// passes `momentsUsableScenes`, so a hidden scene is never picked.
 MomentsScene pickMomentsScene({
   required List<String> interests,
   String? lastSceneId,

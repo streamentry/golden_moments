@@ -6,6 +6,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_session.da
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
@@ -31,6 +32,7 @@ class TodaySessionPage extends StatefulWidget {
     this.store = const TodayProgressStore(),
     this.sessionStore = const GentleSessionStore(),
     this.firstRunStore = const MomentsFirstRunStore(),
+    this.scenePreferencesStore = const ScenePreferencesStore(),
     this.scenes = momentsScenes,
     this.random,
     this.pairsBuilder,
@@ -50,6 +52,9 @@ class TodaySessionPage extends StatefulWidget {
 
   /// Where the person's interests (theme ids) are read.
   final MomentsFirstRunStore firstRunStore;
+
+  /// Which scenes the carer has hidden.
+  final ScenePreferencesStore scenePreferencesStore;
 
   /// The scenes to pick from; replaceable in tests.
   final List<MomentsScene> scenes;
@@ -122,7 +127,10 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
           interests: await widget.firstRunStore.loadInterests(),
           lastSceneId: _scene?.id ?? await widget.store.loadLastScene(),
           random: _random,
-          scenes: widget.scenes,
+          scenes: momentsUsableScenes(
+            (await widget.scenePreferencesStore.load()).preferences,
+            scenes: widget.scenes,
+          ),
         );
     await widget.store.saveLastScene(scene.id);
     if (!mounted) return;

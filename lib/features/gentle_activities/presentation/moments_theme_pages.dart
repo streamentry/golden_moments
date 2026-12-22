@@ -1,11 +1,11 @@
 import 'dart:async';
 
-import 'package:flutter/foundation.dart' show listEquals;
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -35,11 +35,15 @@ class MomentsThemePickerPage extends StatefulWidget {
     required this.activity,
     super.key,
     this.store = const MomentsFirstRunStore(),
+    this.scenePreferencesStore = const ScenePreferencesStore(),
     this.scenesOf = momentsScenesOf,
   });
 
   final MomentsThemeActivity activity;
   final MomentsFirstRunStore store;
+
+  /// Which scenes the carer has hidden; they are not in the list.
+  final ScenePreferencesStore scenePreferencesStore;
 
   /// The scenes of a theme; replaceable in tests.
   final List<MomentsScene> Function(MomentsTheme) scenesOf;
@@ -58,12 +62,23 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     unawaited(_load());
   }
 
+  /// Null until read, so a hidden scene never shows for a moment.
+  ScenePreferences? _choices;
+
   Future<void> _load() async {
     final saved = await widget.store.loadInterests();
-    if (mounted && !listEquals(saved, _interests)) {
-      setState(() => _interests = saved);
-    }
+    final choices = await widget.scenePreferencesStore.load();
+    if (!mounted) return;
+    setState(() {
+      _interests = saved;
+      _choices = choices.preferences;
+    });
   }
+
+  List<MomentsScene> _shown(MomentsTheme theme) => [
+    for (final scene in widget.scenesOf(theme))
+      if (!(_choices?.isHidden(scene) ?? false)) scene,
+  ];
 
   void _choose(BuildContext context, MomentsScene scene) {
     Navigator.of(context).push(
@@ -80,8 +95,17 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
       context,
       MomentsSceneListView(
         activity: widget.activity,
-        themes: momentsThemesInterestsFirst(momentsThemes, _interests),
-        scenesOf: widget.scenesOf,
+        themes: _choices == null
+            ? const []
+            : [
+                // A theme with every scene hidden has nothing to offer.
+                for (final theme in momentsThemesInterestsFirst(
+                  momentsThemes,
+                  _interests,
+                ))
+                  if (_shown(theme).isNotEmpty) theme,
+              ],
+        scenesOf: _shown,
         onBack: () => Navigator.of(context).pop(),
         onChoose: (scene) => _choose(context, scene),
       ),

@@ -9,6 +9,7 @@ import 'package:golden_moments/features/gentle_activities/data/high_contrast_set
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
@@ -187,15 +188,28 @@ class _GentleHomePageState extends State<GentleHomePage>
     // carried on: Home offers Start, which picks a fresh scene.
     final progress = await const TodayProgressStore().load();
     if (!mounted) return;
+    final usable = momentsUsableScenes(
+      (await const ScenePreferencesStore().load()).preferences,
+    );
+    bool canUse(String? id) => usable.any((scene) => scene.id == id);
+    // A session whose scene has been hidden since waits, still saved, until
+    // the scene is shown again or another one is started.
     final unfinished =
-        progress != null && progress.unfinished && progress.sceneId != null;
+        progress != null && progress.unfinished && canUse(progress.sceneId);
     // Keep the scene Home already shows until it has been played.
     var upcoming = _upcoming;
     final last = await const TodayProgressStore().loadLastScene();
     final interests = await const MomentsFirstRunStore().loadInterests();
     final pickedFor = interests.join(',');
-    if (upcoming == null || upcoming.id == last || pickedFor != _upcomingFor) {
-      upcoming = pickMomentsScene(interests: interests, lastSceneId: last);
+    if (upcoming == null ||
+        upcoming.id == last ||
+        pickedFor != _upcomingFor ||
+        !canUse(upcoming.id)) {
+      upcoming = pickMomentsScene(
+        interests: interests,
+        lastSceneId: last,
+        scenes: usable,
+      );
     }
     final shown = unfinished ? _sceneById(progress.sceneId) : upcoming;
     if (shown != null && mounted) {
@@ -230,6 +244,7 @@ class _GentleHomePageState extends State<GentleHomePage>
 
   Future<void> _startAfterFirstRun() async {
     final interests = await const MomentsFirstRunStore().loadInterests();
+    final saved = await const ScenePreferencesStore().load();
     if (!mounted) return;
     final pickedFor = interests.join(',');
     if (pickedFor != _upcomingFor) {
@@ -237,6 +252,7 @@ class _GentleHomePageState extends State<GentleHomePage>
         _upcoming = pickMomentsScene(
           interests: interests,
           lastSceneId: _upcoming?.id,
+          scenes: momentsUsableScenes(saved.preferences),
         );
         _upcomingFor = pickedFor;
       });
