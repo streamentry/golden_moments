@@ -169,7 +169,7 @@
   "helpTroubleGame": "Tsy teo amin'ny nijanonanao ny lalao: fidio ny Manomboka vaovao. Tsy misy fiantraikany ny sarinao sy ny fandrindrana.",
   "helpTroubleTextSize": "Sarotra ampiasaina ny soratra na ny bokotra: ovay ny haben'ny soratra ao amin'ny fandrindrana ny findainanao. Manaraka izany ny app.",
   "helpReachHeading": "Mifandraisa aminay",
-  "helpReachEmail": "Afaka mandefa mailaka ianao ho an'i {email}. Adikao ny adiresy, satria tsy manokatra ny mailakao ny app. Na mandefa naoty na tatitra momba ny olana etsy ambany. Hojereninao tsara izay halefa. Tsy misy alefa ho azy.",
+  "helpReachEmail": "Afaka mandefa mailaka ianao ho an'i {email}. Adikao ny adiresy, satria tsy manokatra ny mailakao ny app. Na mandefa naoty na tatitra momba ny olana etsy ambany. Hojereninao tsara izay halefa. Ny naoty na ny tatitra dia alefa ihany raha misafidy ny handefa azy ianao.",
   "helpOnlineHelp": "Fanampiana an-tserasera, rehefa mifandray ianao (adikao ao amin'ny navigateur; tsy manokatra azy ny app):",
   "helpPolicyLinks": "Politikan'ny fiainana manokana sy fepetra fampiasana (adika ihany koa; tsy manokatra azy ny app):",
   "helpWriteNote": "Manoratra naoty",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Tsy misy kaonty Golden Moments na mpizara sarin'ny fianakaviana. Rehefa mifidy sarin'ny fianakaviana ianao, mitahiry dika miasa ao amin'ity fitaovana ity ny app. Mety hampiditra ireo dika ireo ny backup-n'ny fitaovana.",
   "legalBuiltInPictures": "Azonao ampiasaina ny hetsika sary ao anaty app tsy mifidy sarinao manokana.",
   "legalPrivacyPolicyLink": "Politikan'ny fiainana manokana an'ny app finday",
-  "legalPrivacyPolicyDescription": "Izay mijanona ao amin'ny fitaovanao, ny serivisy ivelany, ny mailaka fanampiana ary ny fitahirizana angona.",
+  "legalPrivacyPolicyDescription": "Izay mijanona ao amin'ny fitaovanao, ny statistika fampiasana, ny serivisy ivelany, ny mailaka fanampiana ary ny fitahirizana angona.",
   "legalPrivacyChoicesLink": "Safidy momba ny fiainana manokana sy ny famafana",
   "legalPrivacyChoicesDescription": "Ahoana no hanesorana ny dika tsy manesorana ny sary tany am-boalohany, ary hitantanana ny backup.",
   "legalTermsLink": "Fepetra sy fahazoan-dalana amin'ny app",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Tsy voatahiry ao amin'ity fitaovana ity ireo naoty ireo. Azonao zaraina ihany izao.",
   "todayNotesHeading": "Ny naotinao",
   "todayNotesEmpty": "Mbola tsy misy. Rehefa nanandrana zavatra ianao, tsindrio ny nandehanan'izany dia hiseho eto izany, araka ny andro.",
-  "todayNotesPrivacy": "Mijanona ao amin'ity fitaovana ity ny naotinao. Tsy misy alefa aminay. Ho voafafa ireo rehefa fafana ny app.",
+  "todayNotesPrivacy": "Mijanona ao amin'ity fitaovana ity ny naotinao. Tsy alefa aminay mihitsy izy ireo. Ho voafafa ireo rehefa fafana ny app.",
   "todayRemove": "Esory",
   "todayShare": "Zarao ny naoty ho an'ny fihaonana amin'ny dokotera",
   "todayShareTitle": "Naoty entina any amin'ny fihaonana amin'ny dokotera",
@@ -498,5 +498,9 @@
   "nudgeR3": "Mbola eto ihany, mbola tsotra ihany. Sary iray rehefa mety aminao.",
   "nudgeL1": "Izao no naoty farany amin'izao fotoana izao. Sokafy ny fampiharana amin'ny fotoana rehetra ary hanomboka indray izy.",
   "nudgeL2": "Mijanona eto ny naoty mba tsy hiangona. Mijanona ny sary.",
-  "momentsLoadingLine": "Mamboatra ny anio"
+  "momentsLoadingLine": "Mamboatra ny anio",
+  "telemetryHeading": "Statistika fampiasana",
+  "telemetrySwitchTitle": "Alefaso ny statistika fampiasana tsy mitonona anarana",
+  "telemetrySwitchSubtitle": "Manisa ny fanokafana ny app sy ny faharetan'ny fampiasana. Tsy misy na inona na inona nosoratanao na nofidinao mihitsy.",
+  "telemetryExplain": "Mandefa statistika fampiasana tsy mitonona anarana ho any amin'ny mpizara anay manokana ny app: rehefa misokatra ny app sy ny faharetany. Tsy mifandray aminao izy ireo ary tsy ampiasaina hanaraha-maso anao. Tsy misy mihitsy ao anatin'izy ireo ny zavatra nosoratanao na nofidinao ao amin'ny app, toy ny sary, naoty na valiny. Mandeha izany hatrany am-piandohana. Azonao atsahatra amin'ny fotoana rehetra izany, ary tsy handefa intsony ny app rehefa avy eo."
 }

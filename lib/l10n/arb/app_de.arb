@@ -179,7 +179,7 @@
   "helpTroubleGame": "Ein Spiel war nicht mehr da, wo Sie aufgehört hatten: Wählen Sie „Neu anfangen“. Ihre Fotos und Einstellungen sind davon nicht betroffen.",
   "helpTroubleTextSize": "Schrift oder Schaltflächen sind schwer zu nutzen: Ändern Sie die Textgröße in den Einstellungen Ihres Telefons. Die App passt sich an.",
   "helpReachHeading": "Kontakt",
-  "helpReachEmail": "Sie können an {email} schreiben (kopieren Sie die Adresse; die App öffnet Ihr E-Mail-Programm nicht) oder unten eine Nachricht oder einen Problembericht senden. Sie sehen vorher genau, was gesendet wird. Nichts wird automatisch gesendet.",
+  "helpReachEmail": "Sie können an {email} schreiben (kopieren Sie die Adresse; die App öffnet Ihr E-Mail-Programm nicht) oder unten eine Nachricht oder einen Problembericht senden. Sie sehen vorher genau, was gesendet wird. Eine Nachricht oder ein Bericht wird nur gesendet, wenn Sie sich dafür entscheiden.",
   "helpOnlineHelp": "Online-Hilfe, wenn Sie verbunden sind (kopieren Sie die Adresse in Ihren Browser; die App öffnet sie nicht):",
   "helpPolicyLinks": "Datenschutzerklärung und Nutzungsbedingungen (ebenfalls nur zum Kopieren; die App öffnet sie nicht):",
   "helpWriteNote": "Nachricht schreiben",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Es gibt kein Golden-Moments-Konto und keinen Server für Familienfotos. Wenn Sie Familienfotos auswählen, speichert die App Arbeitskopien auf diesem Gerät. Backups des Geräts können diese Kopien enthalten.",
   "legalBuiltInPictures": "Sie können die enthaltenen Bilderspiele nutzen, ohne persönliche Fotos auszuwählen.",
   "legalPrivacyPolicyLink": "Datenschutzerklärung der App",
-  "legalPrivacyPolicyDescription": "Was auf Ihrem Gerät bleibt, externe Dienste, Support-E-Mail und Speicherdauer.",
+  "legalPrivacyPolicyDescription": "Was auf Ihrem Gerät bleibt, Nutzungsstatistiken, externe Dienste, Support-E-Mail und Speicherdauer.",
   "legalPrivacyChoicesLink": "Datenschutz-Optionen und Löschen",
   "legalPrivacyChoicesDescription": "Wie Sie lokale Kopien entfernen, ohne Originale zu löschen, und Backups des Geräts verwalten.",
   "legalTermsLink": "Nutzungsbedingungen und App-Lizenz",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Diese Notizen konnten auf diesem Gerät nicht gespeichert werden. Sie können sie trotzdem jetzt teilen.",
   "todayNotesHeading": "Ihre Notizen",
   "todayNotesEmpty": "Noch nichts. Wenn Sie etwas ausprobiert haben, tippen Sie, wie es gelaufen ist, und es erscheint hier, nach Tagen geordnet.",
-  "todayNotesPrivacy": "Ihre Notizen bleiben auf diesem Gerät. Es wird nichts an uns gesendet. Wenn Sie die App löschen, werden sie gelöscht.",
+  "todayNotesPrivacy": "Ihre Notizen bleiben auf diesem Gerät. Sie werden nie an uns gesendet. Wenn Sie die App löschen, werden sie gelöscht.",
   "todayRemove": "Entfernen",
   "todayShare": "Notizen für einen Arzttermin teilen",
   "todayShareTitle": "Notizen für einen Termin",
@@ -508,5 +508,9 @@
   "nudgeR3": "Immer noch da, immer noch einfach. Ein Bild, wann immer es passt.",
   "nudgeL1": "Das ist vorerst die letzte Erinnerung. Öffnen Sie die App jederzeit, dann beginnen sie wieder.",
   "nudgeL2": "Die Erinnerungen enden hier, damit sie sich nicht stapeln. Die Bilder bleiben.",
-  "momentsLoadingLine": "Heute wird vorbereitet"
+  "momentsLoadingLine": "Heute wird vorbereitet",
+  "telemetryHeading": "Nutzungsstatistik",
+  "telemetrySwitchTitle": "Anonyme Nutzungsstatistik teilen",
+  "telemetrySwitchSubtitle": "Zählt, wie oft die App geöffnet wird und wie lange Sie sie nutzen. Nie etwas, das Sie schreiben oder auswählen.",
+  "telemetryExplain": "Die App sendet anonyme Nutzungsstatistiken an unseren eigenen Server: wann die App geöffnet wird und wie lange. Sie sind nicht mit Ihnen verknüpft und werden nicht zum Tracking verwendet. Sie enthalten nie etwas, das Sie in der App schreiben oder auswählen, etwa Fotos, Notizen oder Antworten. Dies ist zu Beginn eingeschaltet. Sie können es jederzeit ausschalten, danach sendet die App nichts mehr."
 }

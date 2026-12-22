@@ -169,7 +169,7 @@
   "helpTroubleGame": "Si o chuego no ye como lo dixés: tría Prenzipiar de cero. As tuyas fotos y achustes no cambian.",
   "helpTroubleTextSize": "Si o texto u os botons son difícils d’usar: cambea a grandaria d’o texto en os achustes d’o telefono. L’aplicación la sigue.",
   "helpReachHeading": "Contacta con nusatros",
-  "helpReachEmail": "Puez mandar un correu a {email}. Copia l’adreza, perque l’aplicación no ubre o correu. U puez mandar una nota u un informe d’un problema mas abaixo. Veyes exacto lo que se mandará. No se manda cosa automaticament.",
+  "helpReachEmail": "Puez mandar un correu a {email}. Copia l’adreza, perque l’aplicación no ubre o correu. U puez mandar una nota u un informe d’un problema mas abaixo. Veyes exacto lo que se mandará. Una nota u un informe nomás se manda si tu triez mandar-lo.",
   "helpOnlineHelp": "Aduya en linia, cuan tiengas connexión (copia isto en o tuyo navegador; l’aplicación no lo ubre):",
   "helpPolicyLinks": "Politica de privacidat y condicions d’uso (tamién pa copiar; l’aplicación no las ubre):",
   "helpWriteNote": "Escribir una nota",
@@ -193,7 +193,7 @@
   "legalNoAccount": "No bi ha cuenta de Golden Moments ni servidor de fotos de familia. Cuan trías fotos de familia, l’aplicación guarda copias de treballo en iste dispositivo. As copias de seguranza d’o dispositivo pueden incluyir-las.",
   "legalBuiltInPictures": "Puez usar as actividaz d’imachens incluyitas sin triar garra foto personal.",
   "legalPrivacyPolicyLink": "Politica de privacidat d’a aplicación mobil",
-  "legalPrivacyPolicyDescription": "Lo que se queda en o tuyo dispositivo, servicios externos, correu d’aduya y conservación de datos.",
+  "legalPrivacyPolicyDescription": "Lo que se queda en o tuyo dispositivo, estadisticas d’uso, servicios externos, correu d’aduya y conservación de datos.",
   "legalPrivacyChoicesLink": "Opcions de privacidat y borrato",
   "legalPrivacyChoicesDescription": "Cómo borrar copias locals sin borrar os originals, y chestionar as copias de seguranza d’o dispositivo.",
   "legalTermsLink": "Condicions y licencia d’a aplicación",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "No s’han podito guardar istas notas en iste dispositivo. Encara las puez compartir agora.",
   "todayNotesHeading": "As tuyas notas",
   "todayNotesEmpty": "Encara no bi ha cosa. Dimpués de prebar bella cosa, toca cómo ha ido y s’amostrará aquí, por día.",
-  "todayNotesPrivacy": "As tuyas notas se quedan en iste dispositivo. No se’n manda cosa a nusatros. Si borras l’aplicación, se borran.",
+  "todayNotesPrivacy": "As tuyas notas se quedan en iste dispositivo. Nunca se’n manda cosa a nusatros. Si borras l’aplicación, se borran.",
   "todayRemove": "Borrar",
   "todayShare": "Compartir notas ta una consulta",
   "todayShareTitle": "Notas ta levar a una consulta",
@@ -498,5 +498,9 @@
   "nudgeR3": "Aún aquí, aún sencillo. Una imachen cuan te convenga.",
   "nudgeL1": "Esta ye la última nota por agora. Abre la aplicación cuan quiers y empiezan de nuevo.",
   "nudgeL2": "As notas paran aquí pa que no s'acumulen. As imachens se quedan.",
-  "momentsLoadingLine": "Preparando hue"
+  "momentsLoadingLine": "Preparando hue",
+  "telemetryHeading": "Estadisticas d’uso",
+  "telemetrySwitchTitle": "Compartir estadisticas d’uso anonimas",
+  "telemetrySwitchSubtitle": "Cuenta quántas vegadas se ubre l’aplicación y cuanto tiempo la fas servir. Nunca cosa que escribas u trigues.",
+  "telemetryExplain": "L’aplicación manda estadisticas d’uso anonimas a o nuestro propio servidor: cuando se ubre l’aplicación y cuanto tiempo. No son ligadas con tu y no se fan servir pa rastrexar. Nunca incluyen cosa que escribas u trigues en l’aplicación, como fotos, notas u respuestas. Ye activau de primeras. Lo puez desactivar en qualsequier momento, y l’aplicación deixa de mandar-las."
 }

@@ -179,7 +179,7 @@
   "helpTroubleGame": "Ciyaar ma joogin meeshii aad uga tagtay: dooro Bilow cusub. Sawirradaada iyo dejintaada waxba kama dhacayso.",
   "helpTroubleTextSize": "Qoraalka ama badhamada isticmaalkoodu waa adag yahay: ka beddel cabbirka qoraalka dejinta taleefankaaga. App-ku wuu raacaa.",
   "helpReachHeading": "Nala soo xiriir",
-  "helpReachEmail": "Waxaad iimayl u diri kartaa {email} (koobiyee; app-ku ma furo boostadaada), ama hoos ka dir qoraal ama warbixin dhibaato. Waxaad dib u eegaysaa waxa saxda ah ee la diri doono. Waxba si toos ah looma dirayo.",
+  "helpReachEmail": "Waxaad iimayl u diri kartaa {email} (koobiyee; app-ku ma furo boostadaada), ama hoos ka dir qoraal ama warbixin dhibaato. Waxaad dib u eegaysaa waxa saxda ah ee la diri doono. Qoraal ama warbixin waxaa la diraa oo keliya haddii aad doorato inaad dirto.",
   "helpOnlineHelp": "Caawimaad online ah, marka aad ku xiran tahay internet (koobiyee tan biraawsarkaaga; app-ku ma furo):",
   "helpPolicyLinks": "Siyaasadda asturnaanta iyo shuruudaha isticmaalka (kuwanna waa koobi-keliya; app-ku ma furo):",
   "helpWriteNote": "Qor qoraal",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Akoon Golden Moments ah ama serfar sawirro qoys ah ma jiro. Marka aad doorato sawirro qoys, app-ku wuxuu ku hayaa nuqulo shaqo qalabkan. Backup-yada qalabka waxaa laga yaabaa inay nuqulladaas ku jiraan.",
   "legalBuiltInPictures": "Waxaad isticmaali kartaa waxqabadyada sawirrada ee app-ka ku jira adigoon dooran sawirro gaar ah.",
   "legalPrivacyPolicyLink": "Siyaasadda asturnaanta ee app-ka mobilka",
-  "legalPrivacyPolicyDescription": "Waxa ku hadha qalabkaaga, adeegyada dibadda, iimaylka caawimaadda iyo hayngta xogta.",
+  "legalPrivacyPolicyDescription": "Waxa ku hadha qalabkaaga, tirakoobyada isticmaalka, adeegyada dibadda, iimaylka caawimaadda iyo hayngta xogta.",
   "legalPrivacyChoicesLink": "Doorashooyinka asturnaanta iyo tirtirka",
   "legalPrivacyChoicesDescription": "Sida nuqulada qalabka loo saaro adigoon saarin sawirrada asalka ah, iyo sida loo maamulo backup-yada qalabka.",
   "legalTermsLink": "Shuruudaha iyo shatiga app-ka",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Qoraalladan lama kaydin karin qalabkan. Wali waad wadaagi kartaa hadda.",
   "todayNotesHeading": "Qoraalladaada",
   "todayNotesEmpty": "Wali waxba ma jiraan. Kadib marka aad wax tijaabiso, taabo sida ay u noqotay, halkanna waxay ka soo muuqan doontaa, maalin-maalinta.",
-  "todayNotesPrivacy": "Qoraalladaadu waxay ku hadhaan qalabkan. Waxba nooma dirayo. Tirtirista app-ku waa ka tirtirtaa.",
+  "todayNotesPrivacy": "Qoraalladaadu waxay ku hadhaan qalabkan. Waligood nalama soo diro. Tirtirista app-ku waa ka tirtirtaa.",
   "todayRemove": "Ka saar",
   "todayShare": "La wadaag qoraallada ballan caafimaad",
   "todayShareTitle": "Qoraallo la geeyo ballan",
@@ -508,5 +508,9 @@
   "nudgeR3": "Weli halkan baan joognaa, weli fudud baan nahay. Hal sawir markaad diyaar tahay.",
   "nudgeL1": "Tan waa fariinta u dambaysa hadda. Furo app-ka xili kasta, dibna way bilaabanayaan.",
   "nudgeL2": "Fariimaha halkan ayay ku dhamaadaan si aanay u soo ururin. Sawirradu way joogi doonaan.",
-  "momentsLoadingLine": "Maanta waa la diyaarinayaa"
+  "momentsLoadingLine": "Maanta waa la diyaarinayaa",
+  "telemetryHeading": "Tirakoobyada isticmaalka",
+  "telemetrySwitchTitle": "Dir tirakoobyo isticmaal oo aan magac lahayn",
+  "telemetrySwitchSubtitle": "Waxay tirisaa marka app-ka la furo iyo inta aad isticmaasho. Wax aad qorto ama doorato waligood lama diro.",
+  "telemetryExplain": "App-ku wuxuu serfarkayaga gaarka ah u diraa tirakoobyo isticmaal oo aan magac lahayn: goorta app-ka la furo iyo inta ay socoto. Ma ahan kuwo adiga lagugu xiray, mana loo isticmaalo raad-raac. Waligood kuma jiraan wax aad ku qorto ama doorato app-ka gudihiisa, sida sawirro, qoraallo ama jawaabo. Tani waa shidan bilowga. Waad ka demin kartaa wakhti kasta, kadibna app-ku wuu joojiyaa dirista."
 }

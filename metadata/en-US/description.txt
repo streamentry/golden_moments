@@ -15,4 +15,7 @@ Starter illustrations are available immediately. Imported photo copies work offl
 NO ACCOUNT OR PHOTO-SYNC SERVER
 Family-photo copies stay in the app on this device. You can remove the copies without deleting originals. Device backups may include app data. This version does not sync photos between relatives.
 
+ANONYMOUS USAGE STATISTICS
+The app sends anonymous usage statistics to our own server: when it is opened and for how long. They are not linked to you, are not used for tracking, and never include anything you write or choose. You can turn this off at any time in Help and privacy.
+
 Golden Moments is for recreation and shared conversation. It does not diagnose, treat, prevent, or measure dementia or Alzheimer's disease. Activities are not suitable for everyone; follow the person's interests and comfort, and stop or change the activity when needed.

@@ -169,7 +169,7 @@
   "helpTroubleGame": "E Spill war net do, wou Dir opgehalen hutt: wielt Frësch ufänken. Är Fotoen an Astellunge sinn net betraff.",
   "helpTroubleTextSize": "Text oder Knäpp si schwéier ze benotzen: ännert d’Textgréisst an den Astellunge vun Ärem Telefon. D’App follegt där.",
   "helpReachHeading": "Schreift eis",
-  "helpReachEmail": "Dir kënnt eng E-Mail un {email} schécken. Kopéiert d’Adress, well d’App Äre Mailprogramm net opmaacht. Oder schéckt hei ënnendrënner eng Notiz oder e Problemrapport. Dir gesitt genee, wat geschéckt gëtt. Näischt gëtt automatesch geschéckt.",
+  "helpReachEmail": "Dir kënnt eng E-Mail un {email} schécken. Kopéiert d’Adress, well d’App Äre Mailprogramm net opmaacht. Oder schéckt hei ënnendrënner eng Notiz oder e Problemrapport. Dir gesitt genee, wat geschéckt gëtt. Eng Notiz oder e Rapport gëtt nëmmen geschéckt, wann Dir decidéiert, se ze schécken.",
   "helpOnlineHelp": "Online-Hëllef, wann Dir verbonne sidd (kopéiert dat an Ären Browser; d’App mécht et net op):",
   "helpPolicyLinks": "Dateschutzerklärung an Notzungsbedingungen (och just zum Kopéieren; d’App mécht se net op):",
   "helpWriteNote": "Eng Notiz schreiwen",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Et gëtt kee Golden-Moments-Kont a kee Server fir Familljefotoen. Wann Dir Familljefotoen auswielt, hält d’App Aarbechtskopien op dësem Apparat. Apparat-Backuppe kënnen dës Kopie enthalen.",
   "legalBuiltInPictures": "Dir kënnt d’abegraff Bildaktivitéiten benotzen, ouni perséinlech Fotoen auszewielen.",
   "legalPrivacyPolicyLink": "Dateschutzerklärung vun der Mobil-App",
-  "legalPrivacyPolicyDescription": "Wat op Ärem Apparat bleift, extern Servicer, Support-E-Mail an Datenopbewahrung.",
+  "legalPrivacyPolicyDescription": "Wat op Ärem Apparat bleift, Notzungsstatistiken, extern Servicer, Support-E-Mail an Datenopbewahrung.",
   "legalPrivacyChoicesLink": "Dateschutz-Choixen a Läschen",
   "legalPrivacyChoicesDescription": "Wéi Dir lokal Kopien ewechhëlt, ouni d’Originaler ewechzehuelen, a wéi Dir Apparat-Backuppen verwalt.",
   "legalTermsLink": "Konditiounen an App-Lizenz",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Dës Notizen konnten net op dësem Apparat gespäichert ginn. Dir kënnt se awer elo deelen.",
   "todayNotesHeading": "Är Notizen",
   "todayNotesEmpty": "Nach näischt. Nodeems Dir eppes probéiert hutt, tippt, wéi et gaangen ass, an et erschéngt hei, no Dag.",
-  "todayNotesPrivacy": "Är Notizen bleiwen op dësem Apparat. Näischt gëtt un eis geschéckt. Wann Dir d’App läscht, ginn si geläscht.",
+  "todayNotesPrivacy": "Är Notizen bleiwen op dësem Apparat. Si ginn ni un eis geschéckt. Wann Dir d’App läscht, ginn si geläscht.",
   "todayRemove": "Ewechhuelen",
   "todayShare": "Notizen fir en Termin deelen",
   "todayShareTitle": "Notizen fir op en Termin matzehuelen",
@@ -498,5 +498,9 @@
   "nudgeR3": "Nach ëmmer hei, nach ëmmer einfach. Ee Bild, wann et Iech passt.",
   "nudgeL1": "Dat ass déi lescht Notiz fir elo. Maacht d’App wann Dir wëllt op, a si fänken erëm un.",
   "nudgeL2": "D’Notizen halen hei op, fir datt se sech net stapelen. D’Biller bleiwen.",
-  "momentsLoadingLine": "Den Dag gëtt virbereet"
+  "momentsLoadingLine": "Den Dag gëtt virbereet",
+  "telemetryHeading": "Notzungsstatistiken",
+  "telemetrySwitchTitle": "Anonym Notzungsstatistiken deelen",
+  "telemetrySwitchSubtitle": "Zielt, wéini d’App opgemaach gëtt a wéi laang Dir se benotzt. Ni eppes, wat Dir schreift oder wielt.",
+  "telemetryExplain": "D’App schéckt anonym Notzungsstatistiken un eisen eegene Server: wéini d’App opgemaach gëtt a wéi laang. Si sinn net mat Iech verbonnen a ginn net fir Tracking benotzt. Si enthalen ni eppes, wat Dir an der App schreift oder wielt, wéi Fotoen, Notizen oder Äntwerten. Dat ass am Ufank ugeschalt. Dir kënnt et zu all Moment ausschalten, an dann hält d’App op ze schécken."
 }

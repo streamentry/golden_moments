@@ -169,7 +169,7 @@
   "helpTroubleGame": "Lîstik ne li cihê ku we hiştibû bû: “Ji nû ve dest pê bikin” hilbijêrin. Wêne û mîhengên we bandor nabin.",
   "helpTroubleTextSize": "Nivîs an bişkok bi zehmet têne bikaranîn: mezinahiya nivîsê di mîhengên têlefona xwe de biguherin. Sepan wê dişopîne.",
   "helpReachHeading": "Bi me re têkilî",
-  "helpReachEmail": "Hûn dikarin ji {email} re e-name bişînin. Navnîşanê kopî bikin, ji ber ku sepan e-nameya we venake. An jî li jêr nivîsek an raporeke pirsgirêkê bişînin. Hûn tam dibînin ka dê çi bê şandin. Tiştek bi xweber nayê şandin.",
+  "helpReachEmail": "Hûn dikarin ji {email} re e-name bişînin. Navnîşanê kopî bikin, ji ber ku sepan e-nameya we venake. An jî li jêr nivîsek an raporeke pirsgirêkê bişînin. Hûn tam dibînin ka dê çi bê şandin. Nîşe an raport tenê dema hûn bi xwe biryar bidin ku bişînin tê şandin.",
   "helpOnlineHelp": "Alîkariya serhêl, dema ku hûn girêdayî ne (vê li geroka xwe kopî bikin; sepan wê venake):",
   "helpPolicyLinks": "Siyaseta nepeniyê û şertên bikaranînê (ew jî tenê ji bo kopîkirinê ne; sepan wan venake):",
   "helpWriteNote": "Nivîsekê binivîsin",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Hesabekî Golden Moments an servereke wêneyên malbatê tune. Dema hûn wêneyên malbatê hilbijêrin, sepan kopiyên xebatê li ser vê cîhazê digire. Dibe ku yedekên cîhazê van kopiyan jî tê de bin.",
   "legalBuiltInPictures": "Hûn dikarin çalakiyên wêneyan ên di sepanê de bê hilbijartina wêneyên şexsî bi kar bînin.",
   "legalPrivacyPolicyLink": "Siyaseta nepeniyê ya sepana mobîl",
-  "legalPrivacyPolicyDescription": "Çi li ser cîhaza we dimîne, karûbarên derveyî, e-nameya piştgiriyê û nîgehdariya daneyan.",
+  "legalPrivacyPolicyDescription": "Çi li ser cîhaza we dimîne, statîstîkên bikaranînê, karûbarên derveyî, e-nameya piştgiriyê û nîgehdariya daneyan.",
   "legalPrivacyChoicesLink": "Hilbijartinên nepeniyê û jêbirin",
   "legalPrivacyChoicesDescription": "Çawa kopiyên herêmî bêyî rakirina eslan jê bibin, û yedekên cîhazê birêve bibin.",
   "legalTermsLink": "Şert û lîsansa sepanê",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Van nîşeyan li ser vê cîhazê nehat tomarkirin. Hûn hê jî dikarin wan niha parve bikin.",
   "todayNotesHeading": "Nîşeyên we",
   "todayNotesEmpty": "Hê tiştek tune. Piştî ku hûn tiştekî biceribînin, bitikînin ka çawa derbas bû û ew li vir, li gorî rojê, xuya dibe.",
-  "todayNotesPrivacy": "Nîşeyên we li ser vê cîhazê dimînin. Tiştek ji me re nayê şandin. Jêbirina sepanê wan jê dibe.",
+  "todayNotesPrivacy": "Nîşeyên we li ser vê cîhazê dimînin. Ew tu carî ji me re nayên şandin. Jêbirina sepanê wan jê dibe.",
   "todayRemove": "Jê bibin",
   "todayShare": "Nîşeyan ji bo randevûyekê parve bikin",
   "todayShareTitle": "Nîşeyên ku hûn bibin randevûyê",
@@ -498,5 +498,9 @@
   "nudgeR3": "Hîn li vir in, hîn sade ye. Wêneyek, dema ku li we baş e.",
   "nudgeL1": "Ev nota dawî ye ji bo niha. Her demê sepanê veke, ew dê dîsa dest pê bikin.",
   "nudgeL2": "Nîşe li vir disekinin da ku kom nebin. Wêne dimînin.",
-  "momentsLoadingLine": "Îro tê amadekirin"
+  "momentsLoadingLine": "Îro tê amadekirin",
+  "telemetryHeading": "Statîstîkên bikaranînê",
+  "telemetrySwitchTitle": "Statîstîkên bikaranînê yên anonîm bişîne",
+  "telemetrySwitchSubtitle": "Dihejmêre vekirina sepanê û demên bikaranînê. Tiştê ku hûn dinivîsin an hildibijêrin tu carî nayê şandin.",
+  "telemetryExplain": "Sepan statîstîkên bikaranînê yên anonîm ji serverê me yê taybet re dişîne: kengê sepan tê vekirin û bi çiqasî. Ew bi we ve ne girêdayî ne û ji bo şopandinê nayên bikaranîn. Di nav wan de tu carî tiştê ku hûn di sepanê de dinivîsin an hildibijêrin, wekî wêne, nîşe an bersiv, tune ye. Ev di destpêkê de çalak e. Hûn dikarin wê her dem neçalak bikin, û sepan paşê dev ji şandinê berdide."
 }

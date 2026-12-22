@@ -169,7 +169,7 @@
   "helpTroubleGame": "Ludo ne estis tie, kie vi lasis ĝin: elektu Komenci novan. Viaj fotoj kaj agordoj ne estas tuŝitaj.",
   "helpTroubleTextSize": "Teksto aŭ butonoj estas malfacile uzeblaj: ŝanĝu la grandecon de teksto en la agordoj de via telefono. La apo sekvas ĝin.",
   "helpReachHeading": "Kontaktu nin",
-  "helpReachEmail": "Vi povas skribi al {email}. Kopiu la adreson, ĉar la apo ne malfermas vian retpoŝton. Aŭ sendu noton aŭ problemraporton sube. Vi kontrolas precize tion, kio estos sendita. Nenio estas sendata aŭtomate.",
+  "helpReachEmail": "Vi povas skribi al {email}. Kopiu la adreson, ĉar la apo ne malfermas vian retpoŝton. Aŭ sendu noton aŭ problemraporton sube. Vi kontrolas precize tion, kio estos sendita. Noto aŭ raporto estas sendata nur se vi elektas sendi ĝin.",
   "helpOnlineHelp": "Reta helpo, kiam vi estas konektita (kopiu ĉi tion en vian retumilon; la apo ne malfermas ĝin):",
   "helpPolicyLinks": "Privatecpolitiko kaj uzkondiĉoj (ankaŭ nur kopieblaj; la apo ne malfermas ilin):",
   "helpWriteNote": "Skribi noton",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Ne ekzistas konto de Golden Moments nek servilo por familiaj fotoj. Kiam vi elektas familiajn fotojn, la apo konservas laborkopiojn en ĉi tiu aparato. Sekurkopioj de la aparato povas inkluzivi tiujn kopiojn.",
   "legalBuiltInPictures": "Vi povas uzi enkonstruitajn bildajn agadojn sen elekti personajn fotojn.",
   "legalPrivacyPolicyLink": "Privatecpolitiko de la poŝtelefona apo",
-  "legalPrivacyPolicyDescription": "Kio restas en via aparato, eksteraj servoj, subtena retpoŝto kaj konservado de datumoj.",
+  "legalPrivacyPolicyDescription": "Kio restas en via aparato, statistikoj pri uzo, eksteraj servoj, subtena retpoŝto kaj konservado de datumoj.",
   "legalPrivacyChoicesLink": "Privatecaj elektoj kaj forigo",
   "legalPrivacyChoicesDescription": "Kiel forigi lokajn kopiojn sen forigi originalojn, kaj administri sekurkopiojn de la aparato.",
   "legalTermsLink": "Kondiĉoj kaj licenco de la apo",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Ĉi tiuj notoj ne povis esti konservitaj en ĉi tiu aparato. Vi ankoraŭ povas kunhavigi ilin nun.",
   "todayNotesHeading": "Viaj notoj",
   "todayNotesEmpty": "Ankoraŭ nenio. Post kiam vi provos ion, tuŝetu kiel ĝi iris kaj ĝi aperos ĉi tie, laŭ tago.",
-  "todayNotesPrivacy": "Viaj notoj restas en ĉi tiu aparato. Nenio estas sendata al ni. Forigo de la apo forigas ilin.",
+  "todayNotesPrivacy": "Viaj notoj restas en ĉi tiu aparato. Ili neniam estas senditaj al ni. Forigo de la apo forigas ilin.",
   "todayRemove": "Forigi",
   "todayShare": "Kunhavigi notojn por rendevuo",
   "todayShareTitle": "Notoj por alporti al rendevuo",
@@ -498,5 +498,9 @@
   "nudgeR3": "Ankoraŭ ĉi tie, ankoraŭ simpla. Unu bildo kiam ajn taŭgas al vi.",
   "nudgeL1": "Ĉi tio estas la lasta noto por nun. Malfermu la apon kiam ajn, kaj ili rekomenciĝos.",
   "nudgeL2": "La notoj ĉesas ĉi tie, por ke ili neniam amasiĝu. La bildoj restas.",
-  "momentsLoadingLine": "Preparante hodiaŭon"
+  "momentsLoadingLine": "Preparante hodiaŭon",
+  "telemetryHeading": "Statistikoj pri uzo",
+  "telemetrySwitchTitle": "Kunhavigi anonimajn statistikojn pri uzo",
+  "telemetrySwitchSubtitle": "Kalkulas la malfermojn de la apo kaj kiom longe vi uzas ĝin. Neniam ion, kion vi skribas aŭ elektas.",
+  "telemetryExplain": "La apo sendas anonimajn statistikojn pri uzo al nia propra servilo: kiam la apo estas malfermita kaj dum kiom longe. Ili ne estas ligitaj al vi kaj ne estas uzataj por spurado. Ili neniam inkluzivas ion, kion vi skribas aŭ elektas en la apo, kiel fotojn, notojn aŭ respondojn. Tio estas ŝaltita komence. Vi povas malŝalti ĝin iam ajn, kaj la apo tiam ĉesas sendi."
 }
