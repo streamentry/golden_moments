@@ -4295,5 +4295,115 @@
   "momentsMakeSmaller": "Make smaller",
   "@momentsMakeSmaller": {
     "description": "Button that shows the whole family photo again after Make bigger. Short."
+  },
+  "momentsGroupHelpForYou": "Help for you",
+  "@momentsGroupHelpForYou": {
+    "description": "Carer area: heading above the pages for the carer. Short."
+  },
+  "momentsWornOutTry2": "In the U.S., call the Alzheimer’s Association 24/7 Helpline, 1-800-272-3900. It is free and confidential.",
+  "@momentsWornOutTry2": {
+    "description": "I'm worn out: second thing to try. The number works in the United States only."
+  },
+  "momentsWornOutTry3": "In the U.S., ask the Eldercare Locator, 1-800-677-1116, about respite care near you.",
+  "@momentsWornOutTry3": {
+    "description": "I'm worn out: third thing to try. The number works in the United States only."
+  },
+  "momentsNoteHelp": "Then tap how it went. It is saved in Your notes.",
+  "@momentsNoteHelp": {
+    "description": "What is hardest today, under the text field: the choices follow it. 'Your notes' is the page todayNotesHeading."
+  },
+  "momentsNoteSaved": "Saved in Your notes.",
+  "@momentsNoteSaved": {
+    "description": "Shown after how it went was saved. 'Your notes' is the page todayNotesHeading."
+  },
+  "momentsNoteRemoveTitle": "Remove this note?",
+  "@momentsNoteRemoveTitle": {
+    "description": "Your notes: question before one note is removed."
+  },
+  "momentsNoteRemoveBody": "It is removed from this device. This cannot be undone.",
+  "@momentsNoteRemoveBody": {
+    "description": "Your notes: under the question before one note is removed."
+  },
+  "momentsNoteRemove": "Remove note",
+  "@momentsNoteRemove": {
+    "description": "Your notes: button that removes one note, in the question. Short."
+  },
+  "momentsNoteRemoveLabel": "Remove, {note}",
+  "@momentsNoteRemoveLabel": {
+    "description": "Your notes: spoken name of the Remove button of one note; {note} is what the note says.",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsNoteRemoveFailed": "Could not remove this note. Nothing has changed.",
+  "@momentsNoteRemoveFailed": {
+    "description": "Your notes: shown when removing a note failed."
+  },
+  "momentsNotesUnreadable": "Your notes could not be read on this device.",
+  "@momentsNotesUnreadable": {
+    "description": "Heading of the box shown when the saved notes cannot be read."
+  },
+  "momentsNotesUnreadableBody": "Nothing has been deleted. New notes are paused until they can be read, so nothing is written over.",
+  "@momentsNotesUnreadableBody": {
+    "description": "Under the heading when the saved notes cannot be read."
+  },
+  "momentsNotesUnreadableClear": "If trying again does not help, you can clear the notes and start again.",
+  "@momentsNotesUnreadableClear": {
+    "description": "Your notes, after momentsNotesUnreadableBody when the notes cannot be read."
+  },
+  "momentsNotesClear": "Clear all notes",
+  "@momentsNotesClear": {
+    "description": "Your notes: button that removes notes that cannot be read. Short."
+  },
+  "momentsNotesClearTitle": "Clear all notes?",
+  "@momentsNotesClearTitle": {
+    "description": "Your notes: question before every note is removed."
+  },
+  "momentsNotesClearBody": "The saved notes cannot be read. Clearing removes all of them from this device, including notes you cannot see here. This cannot be undone.",
+  "@momentsNotesClearBody": {
+    "description": "Your notes: under the question before every note is removed."
+  },
+  "momentsNotesClearFailed": "The notes could not be cleared. Nothing has changed.",
+  "@momentsNotesClearFailed": {
+    "description": "Your notes: shown when clearing every note failed."
+  },
+  "momentsNotesShareNote": "The notes are shared as text, headed: “{line}”",
+  "@momentsNotesShareNote": {
+    "description": "Your notes, under the share button; {line} is todayShareDisclaimer.",
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsVisitNoPhotos": "There are no family photos yet. You can add some, then look at them together.",
+  "@momentsVisitNoPhotos": {
+    "description": "A visit is coming up: above the button Add family photos."
+  },
+  "momentsVisitPhotosHidden": "All family photos are hidden. Show at least one, then look at it together.",
+  "@momentsVisitPhotosHidden": {
+    "description": "A visit is coming up: above the button Choose photos to show."
+  },
+  "momentsVisitChoosePhotos": "Choose photos to show",
+  "@momentsVisitChoosePhotos": {
+    "description": "A visit is coming up: button to the family photos when all are hidden. Short."
+  },
+  "momentsPlanStart": "Start an activity",
+  "@momentsPlanStart": {
+    "description": "Plan my day: heading above the activities that open. Short."
+  },
+  "momentsPlanNote": "Nothing is saved or ticked off.",
+  "@momentsPlanNote": {
+    "description": "Plan my day: last line of the page."
+  },
+  "momentsHabitsLead": "No habit, game or diet has been proven to prevent dementia.",
+  "@momentsHabitsLead": {
+    "description": "Healthy habits: the bold first line of the box at the top. Keep it exact; it is a health statement."
+  },
+  "momentsHabitsIntro": "These habits are linked with a lower chance of dementia across large groups of people. They are not a promise for any one person.",
+  "@momentsHabitsIntro": {
+    "description": "Healthy habits: under momentsHabitsLead. Keep it exact; it is a health statement."
   }
 }

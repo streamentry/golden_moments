@@ -10,9 +10,12 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_c
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_habits_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_hardest_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_history_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_library_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_plan_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -25,12 +28,11 @@ import 'package:material_ui/material_ui.dart';
 typedef AppSharer = Future<bool> Function(AppLocalizations l10n);
 
 /// The carer area (`GM_REDESIGN`), opened from Home's "For carers" once the
-/// gate is passed: one list in three groups, every row showing its value.
+/// gate is passed: one list in groups, every row showing its value.
 /// "Done" always returns to the player's Home.
 ///
-/// It only gathers settings and opens the pages that already exist. The old
-/// menu (library, planner, daily moment, habits and the rest) is not part of
-/// the redesign and is not offered here.
+/// The old menu of the app is not part of the redesign and is not offered
+/// here.
 class MomentsCarerAreaPage extends StatefulWidget {
   const new({
     super.key,
@@ -69,6 +71,9 @@ enum _Pane {
   photos,
   reminders,
   history,
+  hardest,
+  plan,
+  habits,
   settings,
   help,
 }
@@ -268,6 +273,12 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       onChanged: () => unawaited(_load()),
     ),
     _Pane.history => const MomentsHistoryPage(),
+    _Pane.hardest => MomentsHardestPage(
+      photoDirectory: widget.photoDirectory,
+      onPhotosChanged: () => unawaited(_load()),
+    ),
+    _Pane.plan => MomentsPlanPage(photoDirectory: widget.photoDirectory),
+    _Pane.habits => const MomentsHabitsPage(),
     _Pane.settings => const MomentsSettingsGroupPage(),
     _Pane.help => const MomentsHelpPage(),
   };
@@ -363,6 +374,29 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
             _Pane.history,
             title: l10n.momentsHistory,
             icon: GmMIcon.clock,
+            split: split,
+          ),
+        ],
+      ),
+      MomentsCarerGroup(
+        label: l10n.momentsGroupHelpForYou,
+        rows: [
+          _row(
+            _Pane.hardest,
+            title: l10n.todayTitle,
+            icon: GmMIcon.idea,
+            split: split,
+          ),
+          _row(
+            _Pane.plan,
+            title: l10n.wellbeingHomePlanner,
+            icon: GmMIcon.calendar,
+            split: split,
+          ),
+          _row(
+            _Pane.habits,
+            title: l10n.habitsHomeButton,
+            icon: GmMIcon.leaf,
             split: split,
           ),
         ],

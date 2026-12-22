@@ -110,4 +110,80 @@ void main() {
       expect(await const TodayNotesStore().load(), isEmpty);
     });
   });
+
+  group('SavedNotes', () {
+    const key = TodayNotesStore.storageKey;
+    const store = TodayNotesStore();
+    Future<String?> raw() async =>
+        (await SharedPreferences.getInstance()).getString(key);
+
+    test('tells nothing, readable and unreadable apart', () async {
+      SharedPreferences.setMockInitialValues({});
+      expect((await store.read()).readable, isTrue);
+      expect((await store.read()).notes, isEmpty);
+      for (final broken in <Object>['{', '{"v":2}', 7]) {
+        SharedPreferences.setMockInitialValues({key: broken});
+        expect((await store.read()).readable, isFalse, reason: '$broken');
+      }
+    });
+
+    test('never writes over notes it cannot read', () async {
+      SharedPreferences.setMockInitialValues({key: '{'});
+      expect(await store.put(_note()), isFalse);
+      expect(await store.remove('a'), isFalse);
+      expect(await raw(), '{');
+      expect(await store.clear(), isTrue);
+      expect(await raw(), isNull);
+      expect(await store.put(_note()), isTrue);
+    });
+
+    test('keeps an entry it does not understand as it was', () async {
+      final strange = {'id': 'n', 'situation': 'from-a-newer-version'};
+      final known = {..._note().toJson(), 'mood': 'calm'};
+      SharedPreferences.setMockInitialValues({
+        key: jsonEncode([strange, known, 5]),
+      });
+      expect((await store.read()).notes, [_note()]);
+      await store.put(_note(id: 'b'));
+      await store.put(_note(text: 'Tea'));
+      await store.remove('b');
+      expect(jsonDecode((await raw())!), [
+        strange,
+        {...known, 'text': 'Tea'},
+        5,
+      ]);
+    });
+
+    test('the same id changes the note in its place', () async {
+      SharedPreferences.setMockInitialValues({});
+      await store.put(_note());
+      await store.put(_note(id: 'b'));
+      await store.put(_note(outcome: Outcome.notTried));
+      final notes = (await store.read()).notes;
+      expect(notes.map((n) => n.id), ['b', 'a']);
+      expect(notes.last.outcome, Outcome.notTried);
+    });
+
+    test('quick changes are all kept', () async {
+      SharedPreferences.setMockInitialValues({});
+      await Future.wait([
+        for (var i = 0; i < 5; i++) store.put(_note(id: '$i')),
+      ]);
+      expect((await store.read()).notes, hasLength(5));
+    });
+
+    test('past the most notes only the oldest note goes', () async {
+      SharedPreferences.setMockInitialValues({
+        key: jsonEncode([
+          for (var i = 0; i < TodayNotes.maxNotes; i++)
+            _note(id: '$i').toJson(),
+          'strange',
+        ]),
+      });
+      await store.put(_note(id: 'new'));
+      final saved = jsonDecode((await raw())!) as List;
+      expect(saved, hasLength(TodayNotes.maxNotes + 1));
+      expect(saved.last, 'strange');
+    });
+  });
 }

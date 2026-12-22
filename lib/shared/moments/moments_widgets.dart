@@ -1546,7 +1546,6 @@ class MomentsCarerCard extends StatelessWidget {
         decoration: BoxDecoration(
           color: scheme.surface,
           borderRadius: BorderRadius.circular(gmMRadiusBox),
-          border: Border.all(color: divider),
           boxShadow: [
             BoxShadow(color: divider, offset: const Offset(0, gmMLedge)),
           ],

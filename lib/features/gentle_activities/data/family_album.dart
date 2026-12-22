@@ -55,3 +55,20 @@ Future<List<FamilyPhoto>> shownFamilyPhotos(Directory directory) async {
     ...photos.where((photo) => !photo.note.favorite),
   ];
 }
+
+/// What there is to look at, for a page that offers the family photos.
+enum FamilyPhotoState { some, none, allHidden, unreadable }
+
+Future<FamilyPhotoState> familyPhotoState(Directory directory) async {
+  try {
+    if ((await shownFamilyPhotos(directory)).isNotEmpty) {
+      return FamilyPhotoState.some;
+    }
+    return !directory.existsSync() ||
+            (await FamilyPhotoStore(directory).load()).isEmpty
+        ? FamilyPhotoState.none
+        : FamilyPhotoState.allHidden;
+  } on Object {
+    return FamilyPhotoState.unreadable;
+  }
+}
