@@ -1,5 +1,6 @@
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
+import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,6 +15,15 @@ const double momentsSceneMinFraction = 0.35;
 /// than [momentsSceneMinFraction] of the screen; when the text is large or
 /// the screen short, the whole page scrolls instead of overflowing. On a
 /// wide screen the content is centred at most [gmMSheetMaxWidth] wide.
+///
+/// On an iPad held upright the picture fills the whole screen behind and the
+/// content is a rounded sheet [gmMTabletSheetWidth] wide, docked at the
+/// bottom centre (the picture is shown whole, on [sceneBackground], above the
+/// sheet when [sceneFit] is not cover). On an iPad on its side the
+/// screen splits 50/50: the picture on the start half, the content on the
+/// sheet colour on the other half in a column at most
+/// [gmMTabletSideColumn] wide, centred in that half. Back and the corner
+/// actions stay on the picture.
 ///
 /// A square drawing can be shown whole: pass [sceneFit] `BoxFit.contain`
 /// and a [sceneBackground] colour. With [sceneLabel] the picture is named
@@ -65,75 +75,154 @@ class MomentsSceneLayout extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final bottomInset = MediaQuery.paddingOf(context).bottom;
-    final topInset = MediaQuery.paddingOf(context).top;
+    final form = MomentsFormFactor.from(context);
     return Scaffold(
       backgroundColor: scheme.surface,
-      body: LayoutBuilder(
-        builder: (context, viewport) => SingleChildScrollView(
-          child: ConstrainedBox(
-            constraints: BoxConstraints(minHeight: viewport.maxHeight),
-            // The picture fills what the content leaves; with too little
-            // room the column grows past the screen and scrolls.
-            child: IntrinsicHeight(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Expanded(
-                    child: ConstrainedBox(
-                      constraints: BoxConstraints(
-                        minHeight: viewport.maxHeight * momentsSceneMinFraction,
-                      ),
-                      child: Stack(
-                        fit: StackFit.expand,
-                        children: [
-                          _picture(),
-                          if (onBack != null)
-                            PositionedDirectional(
-                              top: topInset + gmMBoxInset,
-                              start: gmMBoxInset,
-                              child: MomentsRoundIconButton(
-                                icon: GmMIcon.arrowLeft,
-                                label: backLabel!,
-                                onTap: onBack,
-                              ),
-                            ),
-                          if (cornerActions.isNotEmpty)
-                            PositionedDirectional(
-                              bottom: gmMBoxInset,
-                              end: gmMBoxInset,
-                              child: Column(
-                                mainAxisSize: MainAxisSize.min,
-                                spacing: gmMBoxInset,
-                                children: cornerActions,
-                              ),
-                            ),
-                        ],
-                      ),
-                    ),
-                  ),
-                  Padding(
-                    padding: EdgeInsets.fromLTRB(
-                      gmMSheetInset,
-                      gmMSheetInset,
-                      gmMSheetInset,
-                      gmMSheetInset + bottomInset,
-                    ),
-                    child: Center(
+      body: switch (form) {
+        MomentsFormFactor.tabletLandscape => _split(context),
+        MomentsFormFactor.tabletPortrait => _docked(context),
+        MomentsFormFactor.phone => _stacked(context),
+      },
+    );
+  }
+
+  /// The picture's Back button and corner actions, laid over it.
+  Widget _pictureStack(
+    BuildContext context, {
+    required bool rounded,
+    bool withPicture = true,
+  }) {
+    final topInset = MediaQuery.paddingOf(context).top;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        if (withPicture) _picture(rounded: rounded),
+        if (onBack != null)
+          PositionedDirectional(
+            top: topInset + gmMBoxInset,
+            start: gmMBoxInset,
+            child: MomentsRoundIconButton(
+              icon: GmMIcon.arrowLeft,
+              label: backLabel!,
+              onTap: onBack,
+            ),
+          ),
+        if (cornerActions.isNotEmpty)
+          PositionedDirectional(
+            bottom: gmMBoxInset,
+            end: gmMBoxInset,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              spacing: gmMBoxInset,
+              children: cornerActions,
+            ),
+          ),
+      ],
+    );
+  }
+
+  /// iPad upright: the picture behind everything, the content on a sheet
+  /// docked at the bottom centre. Back and the corner actions sit on the
+  /// picture above the sheet. Too little room scrolls the page.
+  Widget _docked(BuildContext context) {
+    final padding = MediaQuery.paddingOf(context);
+    final whole = sceneFit != BoxFit.cover;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        if (!whole)
+          _picture(rounded: false)
+        else if (sceneBackground != null)
+          ColoredBox(color: sceneBackground!),
+        LayoutBuilder(
+          builder: (context, viewport) => SingleChildScrollView(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: viewport.maxHeight),
+              child: IntrinsicHeight(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(
                       child: ConstrainedBox(
-                        constraints: const BoxConstraints(
-                          maxWidth: gmMSheetMaxWidth,
+                        constraints: BoxConstraints(
+                          minHeight:
+                              viewport.maxHeight * momentsSceneMinFraction,
                         ),
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: children,
+                        child: _pictureStack(
+                          context,
+                          rounded: false,
+                          withPicture: whole,
                         ),
                       ),
                     ),
-                  ),
-                ],
+                    Padding(
+                      padding: EdgeInsets.fromLTRB(
+                        gmMSheetMargin,
+                        gmMSection,
+                        gmMSheetMargin,
+                        gmMSheetInset + padding.bottom,
+                      ),
+                      child: Center(
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(
+                            maxWidth: gmMTabletSheetWidth,
+                          ),
+                          child: MomentsSheet(children: children),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
               ),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+
+  /// Phone: the picture on top, the content below.
+  Widget _stacked(BuildContext context) {
+    final bottomInset = MediaQuery.paddingOf(context).bottom;
+    return LayoutBuilder(
+      builder: (context, viewport) => SingleChildScrollView(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(minHeight: viewport.maxHeight),
+          // The picture fills what the content leaves; with too little
+          // room the column grows past the screen and scrolls.
+          child: IntrinsicHeight(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(
+                      minHeight: viewport.maxHeight * momentsSceneMinFraction,
+                    ),
+                    child: _pictureStack(context, rounded: true),
+                  ),
+                ),
+                Padding(
+                  padding: EdgeInsets.fromLTRB(
+                    gmMSheetInset,
+                    gmMSheetInset,
+                    gmMSheetInset,
+                    gmMSheetInset + bottomInset,
+                  ),
+                  child: Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        maxWidth: gmMSheetMaxWidth,
+                      ),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: children,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
             ),
           ),
         ),
@@ -141,13 +230,54 @@ class MomentsSceneLayout extends StatelessWidget {
     );
   }
 
-  Widget _picture() {
+  /// iPad on its side: the picture on one half, the content on the other.
+  Widget _split(BuildContext context) {
+    final padding = MediaQuery.paddingOf(context);
+    return Row(
+      children: [
+        Expanded(child: _pictureStack(context, rounded: false)),
+        Expanded(
+          child: LayoutBuilder(
+            builder: (context, viewport) => SingleChildScrollView(
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minHeight: viewport.maxHeight),
+                child: Center(
+                  child: Padding(
+                    padding: EdgeInsets.fromLTRB(
+                      gmMSheetInset,
+                      gmMSheetInset + padding.top,
+                      gmMSheetInset,
+                      gmMSheetInset + padding.bottom,
+                    ),
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(
+                        maxWidth: gmMTabletSideColumn,
+                      ),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: children,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _picture({required bool rounded}) {
     final picture = DecoratedBox(
       decoration: BoxDecoration(
         color: sceneBackground,
-        borderRadius: const BorderRadius.vertical(
-          bottom: Radius.circular(gmMRadiusSheet),
-        ),
+        borderRadius: rounded
+            ? const BorderRadius.vertical(
+                bottom: Radius.circular(gmMRadiusSheet),
+              )
+            : null,
         image: DecorationImage(
           image: scene,
           fit: sceneFit,

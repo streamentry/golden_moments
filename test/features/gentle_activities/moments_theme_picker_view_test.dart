@@ -242,6 +242,26 @@ void main() {
       expect(sheet.width, lessThanOrEqualTo(gmMSheetMaxWidth));
       expect(sheet.center.dx, closeTo(410, 1));
     });
+
+    for (final size in const [
+      Size(820, 1180),
+      Size(1180, 820),
+      Size(1024, 1366),
+      Size(1366, 1024),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('on an iPad $size at ${scale * 100}% text: four themes, '
+            'More themes at most 400 wide', (tester) async {
+          await _pump(tester, size: size, textScale: scale);
+          expect(tester.takeException(), isNull);
+          expect(find.byType(MomentsThemeCard), findsNWidgets(4));
+          await tester.ensureVisible(find.text('More themes'));
+          final button = tester.getRect(find.byType(MomentsOutlineButton));
+          expect(button.width, lessThanOrEqualTo(gmMThemeMoreMaxWidth));
+          expect(button.center.dx, closeTo(size.width / 2, 1));
+        });
+      }
+    }
   });
 
   test('the picker walks every theme in two sets of four', () {

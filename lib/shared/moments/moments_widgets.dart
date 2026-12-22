@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
+import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:material_ui/material_ui.dart';
 
 // ── Shared building blocks ──────────
@@ -267,11 +268,16 @@ class MomentsPrimaryButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    // Align loosens a parent's stretch so the 400 cap holds inside sheets.
+    // On a tablet the column is already narrow (at most 560) and every button
+    // in it is the column's full width, as on iPhone. A wide phone (landscape)
+    // keeps the 400 cap; Align loosens a parent's stretch so it holds.
+    final tablet = MomentsFormFactor.from(context).isTablet;
     return Align(
       heightFactor: 1,
       child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
+        constraints: BoxConstraints(
+          maxWidth: tablet ? double.infinity : gmMButtonMaxWidth,
+        ),
         child: SizedBox(
           width: double.infinity,
           child: _Pressable(
@@ -908,6 +914,7 @@ class MomentsCarerRow extends StatelessWidget {
     this.trailing,
     this.value,
     this.selected,
+    this.current = false,
     this.disabled = false,
     this.onTap,
   });
@@ -922,6 +929,11 @@ class MomentsCarerRow extends StatelessWidget {
 
   /// Null for a plain row; true or false for one choice among several.
   final bool? selected;
+
+  /// The row whose page is open beside the list (iPad split view): a tinted
+  /// fill, a bold title and announced as selected, so colour is not the only
+  /// signal.
+  final bool current;
 
   /// A choice that exists but cannot be used here; [onTap] is ignored.
   final bool disabled;
@@ -991,7 +1003,13 @@ class MomentsCarerRow extends StatelessWidget {
             children: [
               MomentsCappedText(
                 title,
-                style: text.bodyLarge?.copyWith(color: scheme.onSurface),
+                style: text.bodyLarge?.copyWith(
+                  color: scheme.onSurface,
+                  fontWeight: current ? FontWeight.w700 : null,
+                  fontVariations: current
+                      ? const [FontVariation.weight(700)]
+                      : null,
+                ),
                 cap: gmMCapBody,
               ),
               if (subtitle != null)
@@ -1040,13 +1058,13 @@ class MomentsCarerRow extends StatelessWidget {
       );
     }
     return _Pressable(
-      fill: scheme.surface,
+      fill: current ? scheme.primaryContainer : scheme.surface,
       pressedFill: scheme.primaryContainer,
       onTap: tap,
       radius: 0,
       padding: padding,
       ringInside: true,
-      selected: selected,
+      selected: current ? true : selected,
       semanticsLabel: _spoken,
       excludeChildSemantics: true,
       child: Align(alignment: AlignmentDirectional.centerStart, child: content),
@@ -1138,6 +1156,7 @@ class MomentsChoiceCard extends StatelessWidget {
     required this.illustration,
     required this.onTap,
     super.key,
+    this.stacked = false,
   });
 
   final String label;
@@ -1145,10 +1164,15 @@ class MomentsChoiceCard extends StatelessWidget {
   final ImageProvider illustration;
   final VoidCallback? onTap;
 
+  /// Words on top and the picture under them, the person standing on the
+  /// card's bottom edge (iPad grid), instead of the picture beside the words.
+  final bool stacked;
+
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
+    if (stacked) return _stackedCard(context, text, scheme);
     // The picture side is at most a square of the card's least height, so
     // a wide card (iPad) never enlarges the person and crops their head.
     return LayoutBuilder(
@@ -1229,6 +1253,78 @@ class MomentsChoiceCard extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+extension on MomentsChoiceCard {
+  Widget _stackedCard(
+    BuildContext context,
+    TextTheme text,
+    ColorScheme scheme,
+  ) {
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      edge: scheme.outlineVariant,
+      outline: scheme.outlineVariant,
+      onTap: onTap,
+      radius: gmMRadiusBox,
+      minHeight: gmMTileMin,
+      semanticsLabel: '$label, $line',
+      excludeChildSemantics: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(gmMBoxInset),
+            child: Column(
+              children: [
+                MomentsCappedText(
+                  label,
+                  textAlign: TextAlign.center,
+                  style: text.titleMedium?.copyWith(color: scheme.onSurface),
+                  cap: gmMCapLabel,
+                ),
+                const SizedBox(height: gmMLedge),
+                MomentsCappedText(
+                  line,
+                  textAlign: TextAlign.center,
+                  style: text.bodyLarge?.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                  cap: gmMCapBody,
+                ),
+              ],
+            ),
+          ),
+          // A fixed picture band, so the card is as tall as its words plus
+          // one tile, never as tall as the picture would like to be at the
+          // card's width. The whole person stands on the bottom edge.
+          SizedBox(
+            height: gmMTileMin,
+            child: ClipRRect(
+              borderRadius: const BorderRadius.vertical(
+                bottom: Radius.circular(gmMRadiusBox),
+              ),
+              // A square, centred: the person is never enlarged past it.
+              child: Align(
+                alignment: Alignment.bottomCenter,
+                child: SizedBox.square(
+                  dimension: gmMTileMin,
+                  child: Image(
+                    image: illustration,
+                    fit: BoxFit.cover,
+                    alignment: Alignment.bottomCenter,
+                    excludeFromSemantics: true,
+                    errorBuilder: (_, _, _) => const SizedBox.expand(),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

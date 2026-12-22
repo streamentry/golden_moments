@@ -127,10 +127,21 @@ class _MomentsThemePickerViewState extends State<MomentsThemePickerView> {
                           const SizedBox(height: gmMTileGap),
                           row(2),
                           const SizedBox(height: gmMSheetInset),
-                          MomentsOutlineButton(
-                            label: l10n.momentsMoreThemes,
-                            icon: GmMIcon.refresh,
-                            onTap: _more,
+                          // On an iPad it stops at 400 and is centred.
+                          Center(
+                            child: ConstrainedBox(
+                              constraints: const BoxConstraints(
+                                maxWidth: gmMThemeMoreMaxWidth,
+                              ),
+                              child: SizedBox(
+                                width: double.infinity,
+                                child: MomentsOutlineButton(
+                                  label: l10n.momentsMoreThemes,
+                                  icon: GmMIcon.refresh,
+                                  onTap: _more,
+                                ),
+                              ),
+                            ),
                           ),
                         ],
                       ),
