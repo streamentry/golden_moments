@@ -6,6 +6,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_preference
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_language_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:material_ui/material_ui.dart';

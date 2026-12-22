@@ -4405,5 +4405,34 @@
   "momentsHabitsIntro": "These habits are linked with a lower chance of dementia across large groups of people. They are not a promise for any one person.",
   "@momentsHabitsIntro": {
     "description": "Healthy habits: under momentsHabitsLead. Keep it exact; it is a health statement."
+  },
+  "momentsLanguageSearch": "Search languages",
+  "@momentsLanguageSearch": {
+    "description": "Language picker: the words inside the empty search field. Short."
+  },
+  "momentsLanguageClearSearch": "Clear the search",
+  "@momentsLanguageClearSearch": {
+    "description": "Language picker: spoken name of the button that empties the search field."
+  },
+  "momentsLanguageAll": "All languages",
+  "@momentsLanguageAll": {
+    "description": "Language picker: heading above the list of every language. Short."
+  },
+  "momentsLanguageFound": "{count, plural, =1{1 language} other{{count} languages}}",
+  "@momentsLanguageFound": {
+    "description": "Language picker: how many languages the search found, above them.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLanguageNone": "No language found",
+  "@momentsLanguageNone": {
+    "description": "Language picker: heading of the box when the search found nothing."
+  },
+  "momentsLanguageNoneBody": "Check the spelling, or clear the search to see every language.",
+  "@momentsLanguageNoneBody": {
+    "description": "Language picker: under momentsLanguageNone."
   }
 }

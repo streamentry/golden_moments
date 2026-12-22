@@ -1245,6 +1245,14 @@ page is silent; it never says "nothing yet" too early.
 Suggestions are dots with text; only activities have a chevron. "Me" has none.
 **Healthy habits** opens with what is not proven and never promises.
 
+### Language
+
+Search, then the device's language with the name it resolves to, and the chosen one
+when that is another. Below stands every language by its own name in the order of
+those names, with what it is called in the language of the app under it (English
+where the system has no name). Either name finds it, without accents. Nothing found
+is said in a notice, never as an empty page (product owner Tuấn, 2026-12-22).
+
 ### Loading screen
 
 The app opens offline in about a second, so loading is one calm screen: the Home

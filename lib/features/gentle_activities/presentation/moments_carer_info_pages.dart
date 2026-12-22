@@ -5,15 +5,12 @@ import 'package:golden_moments/features/gentle_activities/data/family_photo_stor
 import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
-import 'package:golden_moments/features/language/presentation/language_page.dart';
 import 'package:golden_moments/features/legal/presentation/legal_links.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/features/reminders/presentation/reminder_controller.dart';
 import 'package:golden_moments/features/telemetry/app_telemetry.dart';
-import 'package:golden_moments/l10n/app_language.dart';
 import 'package:golden_moments/l10n/l10n.dart';
-import 'package:golden_moments/l10n/language_names.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
@@ -24,45 +21,6 @@ import 'package:provider/provider.dart';
 
 void _push(BuildContext context, Widget page) {
   Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
-}
-
-/// "Language": the device's language, then every language in its own words.
-/// A tap changes the app at once and keeps the choice.
-class MomentsLanguagePage extends StatelessWidget {
-  const new({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    final language = context.watch<AppLanguage>();
-    final choices = LanguagePage.pickable(AppLocalizations.supportedLocales);
-    return MomentsCarerScaffold(
-      title: l10n.languageTitle,
-      intro: l10n.languageIntro,
-      back: true,
-      backLabel: l10n.momentsSettingsGroup,
-      children: [
-        MomentsCarerGroup(
-          rows: [
-            MomentsCarerRow(
-              key: const ValueKey('language-device'),
-              title: l10n.languageDevice,
-              selected: language.locale == null,
-              onTap: () => unawaited(language.choose(null)),
-            ),
-            for (final locale in choices)
-              MomentsCarerRow(
-                title:
-                    nativeLanguageNames[locale.toLanguageTag()] ??
-                    locale.toLanguageTag(),
-                selected: language.locale == locale,
-                onTap: () => unawaited(language.choose(locale)),
-              ),
-          ],
-        ),
-      ],
-    );
-  }
 }
 
 /// "Privacy": what stays on the device, the switch for anonymous usage
