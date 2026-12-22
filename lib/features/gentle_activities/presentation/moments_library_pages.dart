@@ -199,7 +199,7 @@ class _MomentsLibraryPageState extends State<MomentsLibraryPage> {
             ],
           ),
           MomentsCarerGroupLabel(l10n.momentsLibraryThemes),
-          _CardGrid([
+          MomentsCardGrid([
             for (final theme in momentsThemes)
               if (_paintedOf(theme) case final scenes when scenes.isNotEmpty)
                 MomentsThemeTile(
@@ -250,45 +250,6 @@ Widget? _notSaved(BuildContext context, _Choices choices) => choices.notSaved
         ),
       )
     : null;
-
-/// Two cards to a row, three on a wide page and one at large text. The cards
-/// of a row are equally tall.
-class _CardGrid extends StatelessWidget {
-  const new(this.cards);
-
-  final List<Widget> cards;
-
-  @override
-  Widget build(BuildContext context) {
-    final large =
-        MediaQuery.textScalerOf(context).scale(gmMCapSmall) / gmMCapSmall >=
-        gmMCarerStackedScale;
-    return LayoutBuilder(
-      builder: (context, box) {
-        final perRow = large
-            ? 1
-            : box.maxWidth >= gmMCarerThreeCardWidth
-            ? 3
-            : 2;
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          spacing: gmMTileGap,
-          children: [
-            for (var first = 0; first < cards.length; first += perRow)
-              if (perRow == 1)
-                cards[first]
-              else
-                MomentsEqualRow(
-                  columns: perRow,
-                  spacing: gmMTileGap,
-                  children: cards.skip(first).take(perRow).toList(),
-                ),
-          ],
-        );
-      },
-    );
-  }
-}
 
 /// The card of [scene], opening its options. [from] names the page Back
 /// returns to.
@@ -344,7 +305,7 @@ class _ThemePage extends StatelessWidget {
             )
           else
             ?_notSaved(context, choices),
-          _CardGrid([
+          MomentsCardGrid([
             for (final scene in _paintedOf(theme))
               _card(context, choices, scene, from: theme.name(l10n)),
           ]),
@@ -386,7 +347,7 @@ class _FavoritesPageState extends State<_FavoritesPage> {
         children: [
           ?_notSaved(context, widget.choices),
           if (_listed.isNotEmpty)
-            _CardGrid([
+            MomentsCardGrid([
               for (final scene in _listed)
                 _card(
                   context,

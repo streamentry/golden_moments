@@ -437,15 +437,16 @@ class MomentsCarerGroup extends StatelessWidget {
   }
 }
 
-/// Asks before something is removed for good. True only when the carer
-/// chose [action]; Cancel, a tap outside and Back all leave things as they
-/// are.
+/// Asks before something is removed for good, or, with [removes] false,
+/// before another step worth a question. True only when the carer chose
+/// [action]; Cancel, a tap outside and Back all leave things as they are.
 Future<bool> momentsAsk(
   BuildContext context, {
   required String title,
   required String body,
   required String cancel,
   required String action,
+  bool removes = true,
 }) async {
   final theme = gmBuildMomentsTheme(
     highContrast: context.read<HighContrastSetting?>()?.enabled ?? false,
@@ -475,6 +476,7 @@ Future<bool> momentsAsk(
                   body: body,
                   cancelLabel: cancel,
                   actionLabel: action,
+                  removes: removes,
                   onCancel: () => Navigator.of(context).pop(false),
                   onAction: () => Navigator.of(context).pop(true),
                 ),

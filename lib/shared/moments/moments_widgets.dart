@@ -618,7 +618,10 @@ class MomentsRoundIconButton extends StatelessWidget {
       minWidth: gmTargetHero,
       semanticsLabel: label,
       excludeChildSemantics: true,
-      child: Center(child: MomentsIcon(icon, color: scheme.onSurface)),
+      child: Center(
+        widthFactor: 1,
+        child: MomentsIcon(icon, color: scheme.onSurface),
+      ),
     );
   }
 }
@@ -1907,9 +1910,19 @@ class MomentsCarerButton extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final outlined = this.outlined || danger;
     final line = danger ? scheme.error : scheme.primary;
-    final color = outlined ? line : scheme.onPrimary;
+    // A main button that waits (its label says for what) is plain sand.
+    final waiting = onTap == null && !outlined;
+    final color = waiting
+        ? scheme.onSurfaceVariant
+        : outlined
+        ? line
+        : scheme.onPrimary;
     return _Pressable(
-      fill: outlined ? scheme.surface : scheme.primary,
+      fill: waiting
+          ? scheme.outlineVariant
+          : outlined
+          ? scheme.surface
+          : scheme.primary,
       pressedFill: danger
           ? scheme.errorContainer
           : outlined

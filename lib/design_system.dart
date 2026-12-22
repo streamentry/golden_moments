@@ -1184,6 +1184,20 @@ const double gmMThumbSize = 64;
 /// Pictures on the carer's cards are decoded for a card this wide.
 const double gmMCardDecodeWidth = 210;
 
+/// The least height a family photo keeps on a player screen; with less room
+/// the screen scrolls.
+const double gmMPhotoMinHeight = 224;
+
+/// The square photo on the Family photos tile above the scenes.
+const double gmMPhotosTilePicture = 112;
+
+/// The box a family photo is shown whole in on its options page.
+const double gmMPhotoOptionsHeight = 240;
+
+/// "Make bigger" shows a family photo at least this many times larger, or as
+/// large as fills the screen when that is more.
+const double gmMPhotoBigger = 2;
+
 /// The large picture on a carer page about one picture, by the room there is.
 const double gmMCarerPictureHeight = 300;
 const double gmMCarerPictureHeightShort = 200;

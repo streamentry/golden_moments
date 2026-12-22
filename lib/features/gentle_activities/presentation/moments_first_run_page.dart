@@ -5,8 +5,9 @@ import 'package:golden_moments/features/gentle_activities/data/high_contrast_set
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_interests.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
 import 'package:golden_moments/features/home/presentation/moments_loading_view.dart';
+import 'package:golden_moments/l10n/l10n.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -50,7 +51,9 @@ class MomentsFirstRunGate extends StatefulWidget {
   State<MomentsFirstRunGate> createState() => _MomentsFirstRunGateState();
 }
 
-Widget _familyPhotosPage() => const PhotoCollectionPage();
+Widget _familyPhotosPage() => Builder(
+  builder: (context) => MomentsPhotosPage(backLabel: context.l10n.commonBack),
+);
 
 class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
   late _Phase _phase = widget.enabled ? _Phase.loading : _Phase.done;
