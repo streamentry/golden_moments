@@ -1179,6 +1179,21 @@ const double gmMRadiusTile = 28;
 const double gmMRadiusTileImage = 20;
 const double gmMRadiusBox = 24;
 const double gmMRadiusThumb = 20;
+const double gmMThumbSize = 64;
+
+/// Pictures on the carer's cards are decoded for a card this wide.
+const double gmMCardDecodeWidth = 210;
+
+/// The large picture on a carer page about one picture, by the room there is.
+const double gmMCarerPictureHeight = 300;
+const double gmMCarerPictureHeightShort = 200;
+const double gmMCarerPictureHeightWide = 400;
+
+/// A screen lower than this (an iPhone SE) gets the short picture.
+const double gmMCarerShortScreen = 700;
+
+/// A carer page this wide shows three cards in a row, a narrower one two.
+const double gmMCarerThreeCardWidth = 560;
 const double gmMRadiusField = 16;
 // Buttons, chips and badges use StadiumBorder (pill = full radius).
 

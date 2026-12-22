@@ -11,7 +11,9 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_c
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_history_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_library_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
+import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -63,6 +65,7 @@ enum _Pane {
   supportLevel,
   conversationIdeas,
   interests,
+  library,
   reminders,
   history,
   settings,
@@ -241,6 +244,19 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       store: widget.firstRunStore,
       onChanged: () => unawaited(_load()),
     ),
+    _Pane.library => MomentsLibraryPage(
+      onShownChanged: () {
+        // The reminders name the pictures of their day.
+        if (widget.showReminder) {
+          unawaited(
+            ReminderScheduler(
+              native: widget.native,
+              store: widget.reminderStore,
+            ).refresh(context.l10n),
+          );
+        }
+      },
+    ),
     _Pane.reminders => MomentsRemindersPage(
       native: widget.native,
       store: widget.reminderStore,
@@ -306,6 +322,12 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
                 : interests.isEmpty
                 ? l10n.momentsNone
                 : l10n.momentsChosenCount(interests.length),
+            split: split,
+          ),
+          _row(
+            _Pane.library,
+            title: l10n.momentsLibrary,
+            icon: GmMIcon.library,
             split: split,
           ),
         ],

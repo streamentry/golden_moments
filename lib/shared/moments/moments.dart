@@ -11,6 +11,7 @@ export 'moments_activity_marks.dart'
         MomentsLandscapePrint,
         MomentsLookTogetherMark,
         MomentsPairsMark;
+export 'moments_equal_row.dart' show MomentsEqualRow;
 export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
@@ -40,6 +41,7 @@ export 'moments_widgets.dart'
         MomentsChip,
         MomentsChoiceCard,
         MomentsFoilSceneCard,
+        MomentsHiddenPictureRow,
         MomentsInterestTile,
         MomentsNotice,
         MomentsNoticeKind,
@@ -55,4 +57,5 @@ export 'moments_widgets.dart'
         MomentsSheet,
         MomentsTextField,
         MomentsThemeCard,
+        MomentsThemeTile,
         MomentsTileState;

@@ -1184,6 +1184,20 @@ Finish records the day in History and shows "A lovely moment together." with Bac
 to home (Done when opened from the carer area) and Look again. Finishing it leaves
 no mark on Home (product owner Tuấn, 2026-12-22).
 
+### Picture library
+
+In the carer area: Favorites and Hidden with how many each has, then the eight
+themes. Cards stand two to a row, three from 560 of room, one from 130 % text;
+the cards of a row are equally tall (`MomentsEqualRow`). On a theme the heart marks
+a favorite and a tap on the card opens the picture's two switches, Favorite and
+Show in activities. A hidden picture's favorite switch is locked but remembered.
+At least four pictures always stay in the activities. A favorite taken off on the
+Favorites page keeps its place until the page is left. Favorites stand first in
+the player's list and in their own theme too (product owner Tuấn, 2026-12-22).
+Saved choices that cannot be read are never written over: everything shows, the
+switches are off, and "Clear these choices" asks first. A choice the device does not
+take holds until the app is closed, and the page says so.
+
 ### Loading screen
 
 The app opens offline in about a second, so loading is one calm screen: the Home
