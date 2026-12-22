@@ -220,6 +220,9 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
   /// The words that were last handed to the store.
   String _written = '';
 
+  /// The page is going; what is still written is not shown any more.
+  bool _left = false;
+
   @override
   void initState() {
     super.initState();
@@ -237,6 +240,8 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
   @override
   void dispose() {
     // Words written after the outcome are kept when the page is left.
+    _focus.removeListener(_saveWords);
+    _left = true;
     unawaited(_putWords());
     WidgetsBinding.instance.removeObserver(this);
     _focus.dispose();
@@ -299,10 +304,10 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
       text: _text.text.trim(),
     );
     _written = _text.text;
-    if (mounted) setState(() {});
+    if (!_left) setState(() {});
     final saved = await widget.store.put(note);
     // A later change of the note has its own answer.
-    if (mounted && identical(note, _note)) setState(() => _saved = saved);
+    if (!_left && identical(note, _note)) setState(() => _saved = saved);
   }
 
   /// The saved notes and the one that could not be saved.

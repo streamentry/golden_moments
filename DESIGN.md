@@ -1222,6 +1222,29 @@ without the status bar, whole at first; "Make bigger" fills the screen, a touch
 enlarges around that spot, and a finger moves it, never past the photo's edges.
 Finish on the last photo records the day in History (product owner Tuấn, 2026-12-23).
 
+### Help for you
+
+A third group in the carer area (product owner Tuấn, 2026-12-22): What is hardest
+today?, Plan my day and Healthy habits. All three are something to read; nothing is
+scored, ticked off or counted.
+
+**What is hardest today?** Eight moments, then Your notes, with a number only when
+there are notes. A moment shows three numbered tries, when to get help in a notice
+without an icon, one activity by its Home name (none for "I'm worn out"), and how it
+went. Tapping an outcome saves at once. One visit to the page is one note: another
+outcome, or words written later, change that note. An activity opened here returns
+here with the words still in the field.
+
+**Your notes.** By day, newest first. "Remove" is red text beside the note, under it
+from 130 % text, and always asks. Notes that cannot be read are never written over:
+the page says so, offers Try again and, last, Clear all notes, and the moment pages
+lock their field and outcomes while the tries stay usable. While notes are read the
+page is silent; it never says "nothing yet" too early.
+
+**Plan my day** starts at the part of the day it is, for someone cared for.
+Suggestions are dots with text; only activities have a chevron. "Me" has none.
+**Healthy habits** opens with what is not proven and never promises.
+
 ### Loading screen
 
 The app opens offline in about a second, so loading is one calm screen: the Home

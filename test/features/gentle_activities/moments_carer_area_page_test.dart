@@ -202,6 +202,8 @@ void main() {
 
   testWidgets('Share the app calls out', (tester) async {
     await _pump(tester);
+    await tester.ensureVisible(find.text('Share the app'));
+    await tester.pump();
     await tester.tap(find.text('Share the app'));
     await tester.pump();
     expect(_calls, ['share']);
