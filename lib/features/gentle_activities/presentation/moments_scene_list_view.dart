@@ -14,6 +14,12 @@ enum MomentsThemeActivity { picturePairs, lookTogether }
 /// [themes] order with its name and its six scenes as cards, two to a row on
 /// a phone and three on an iPad, in one scrolling list. A scene whose
 /// pictures are not in the app yet says "Coming soon" and cannot be opened.
+///
+/// In each theme the free scenes come first, then those that would open
+/// with an ad; the two full set scenes, with their sound and movement,
+/// follow as wide foil cards (board 54, frame C7), one to a row on a phone
+/// and two on an iPad. Every scene is open: no lock, price or "full set"
+/// word is shown (Tuấn, 2026-12-13).
 /// The caller wraps it in the player theme and owns the navigation.
 class MomentsSceneListView extends StatelessWidget {
   const new({
@@ -39,7 +45,6 @@ class MomentsSceneListView extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final tablet = MomentsFormFactor.from(context).isTablet;
-    final perRow = tablet ? 3 : 2;
 
     Widget card(MomentsScene scene) {
       final name = scene.name(l10n);
@@ -53,9 +58,26 @@ class MomentsSceneListView extends StatelessWidget {
       );
     }
 
+    Widget foilCard(MomentsScene scene) => MomentsFoilSceneCard(
+      key: ValueKey('scene-${scene.id}'),
+      label: scene.name(l10n),
+      line: scene.motionLine(l10n) ?? '',
+      image: scene.full,
+      onTap: () => onChoose(scene),
+    );
+
+    bool wide(MomentsScene scene) =>
+        scene.ready &&
+        scene.tier == MomentsSceneTier.fullSet &&
+        scene.motionLine(l10n) != null;
+
     // Rows of cards; each row as tall as its tallest card, so names that
     // wrap never push one picture out of line with its neighbour.
-    List<Widget> grid(List<MomentsScene> scenes) => [
+    List<Widget> grid(
+      List<MomentsScene> scenes, {
+      int perRow = 2,
+      Widget Function(MomentsScene)? build,
+    }) => [
       for (var first = 0; first < scenes.length; first += perRow) ...[
         if (first > 0) const SizedBox(height: gmMTileGap),
         IntrinsicHeight(
@@ -66,7 +88,7 @@ class MomentsSceneListView extends StatelessWidget {
                 if (i > first) const SizedBox(width: gmMTileGap),
                 Expanded(
                   child: i < scenes.length
-                      ? card(scenes[i])
+                      ? (build ?? card)(scenes[i])
                       : const SizedBox.shrink(),
                 ),
               ],
@@ -112,7 +134,23 @@ class MomentsSceneListView extends StatelessWidget {
           ),
         ),
         const SizedBox(height: gmMBoxInset),
-        ...grid(scenesOf(group)),
+        ...() {
+          final scenes = scenesOf(group);
+          final plain = [
+            for (final scene in scenes)
+              if (!wide(scene)) scene,
+          ]..sort((a, b) => a.tier.index.compareTo(b.tier.index));
+          final foil = [
+            for (final scene in scenes)
+              if (wide(scene)) scene,
+          ];
+          return [
+            ...grid(plain, perRow: tablet ? 3 : 2),
+            if (plain.isNotEmpty && foil.isNotEmpty)
+              const SizedBox(height: gmMTileGap),
+            ...grid(foil, perRow: tablet ? 2 : 1, build: foilCard),
+          ];
+        }(),
       ],
     ];
     final back = Align(

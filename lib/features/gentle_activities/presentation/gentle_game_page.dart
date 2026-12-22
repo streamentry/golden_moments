@@ -41,6 +41,7 @@ class GentleGamePage extends StatefulWidget {
     this.ideas,
     this.breakRound,
     this.breakScene,
+    this.soundAndMovement = false,
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
         : null,
@@ -92,6 +93,11 @@ class GentleGamePage extends StatefulWidget {
   /// Moments only: the picture behind the break screen; otherwise the
   /// theme's cover, otherwise the Home bench.
   final ImageProvider? breakScene;
+
+  /// Moments only: the scene has its own sound and movement, so the board
+  /// shows the foil: on the card backs at face-down levels, on the sheet
+  /// otherwise.
+  final bool soundAndMovement;
 
   /// How long a mismatched pair stays in view before it turns back on its
   /// own. Moments: one second, so the player sees how the game works; the
@@ -619,6 +625,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     if (_showEnd && board.complete && !today && theme != null) {
       screen = MomentsPairsEndView(
         scene: theme.scene,
+        foil: widget.soundAndMovement,
         themeName: theme.shortName(l10n),
         idea: idea,
         showIdeas: _showIdeas,
@@ -649,6 +656,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
             ? null
             : () => setState(() => _showEnd = true),
         showIdeas: _showIdeas,
+        foil: !widget.soundAndMovement
+            ? MomentsPairsFoil.none
+            : _prefs.keepVisible
+            ? MomentsPairsFoil.sheet
+            : MomentsPairsFoil.cards,
       );
     }
     return Theme(
@@ -693,6 +705,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         ),
         pageBuilder: (context, _, _) => _MomentsBreakPage(
           scene: scene,
+          foil: widget.soundAndMovement,
           round: round,
           onStartRoundAgain: round == null
               ? null
@@ -1126,9 +1139,15 @@ class _SteadyHeight extends StatelessWidget {
 
 /// The break screen route in the player theme, following high contrast.
 class _MomentsBreakPage extends StatelessWidget {
-  const new({required this.scene, this.round, this.onStartRoundAgain});
+  const new({
+    required this.scene,
+    this.round,
+    this.onStartRoundAgain,
+    this.foil = false,
+  });
 
   final ImageProvider scene;
+  final bool foil;
   final int? round;
   final VoidCallback? onStartRoundAgain;
 
@@ -1142,6 +1161,7 @@ class _MomentsBreakPage extends StatelessWidget {
       ),
       child: MomentsBreakView(
         scene: scene,
+        foil: foil,
         round: round,
         onStartRoundAgain: onStartRoundAgain,
         // The board underneath was never touched: the same pictures, in the

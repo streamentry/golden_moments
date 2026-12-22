@@ -5,6 +5,7 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'coming_soon_scene.dart';
@@ -97,15 +98,57 @@ void main() {
     handle.dispose();
   });
 
-  testWidgets('two to a row on a phone, three on an iPad', (tester) async {
+  testWidgets('two to a row on a phone, three on an iPad; free scenes '
+      'first, then the ad ones', (tester) async {
     await _pump(tester);
-    expect(_left(tester, 'garden-mountain'), _left(tester, 'garden-rooftop'));
-    await _pump(tester, size: const Size(834, 1194));
     expect(_left(tester, 'garden-allotment'), _left(tester, 'garden-rooftop'));
+    await _pump(tester, size: const Size(834, 1194));
+    expect(_left(tester, 'garden-orchard'), _left(tester, 'garden-rooftop'));
     expect(
-      _left(tester, 'garden-mountain'),
+      _left(tester, 'garden-allotment'),
       greaterThan(_left(tester, 'garden-cottage')),
     );
+  });
+
+  testWidgets('scenes with sound and movement follow as wide foil cards, '
+      'with no lock, price or full set word', (tester) async {
+    await _pump(tester);
+    final pond = find.byKey(const ValueKey('scene-garden-pond'));
+    expect(
+      find.descendant(of: pond, matching: find.byType(MomentsThemeCard)),
+      findsNothing,
+    );
+    expect(tester.widget(pond), isA<MomentsFoilSceneCard>());
+    // Full width on a phone, under the four plain cards.
+    final pondRect = tester.getRect(pond);
+    final orchard = tester.getRect(
+      find.byKey(const ValueKey('scene-garden-orchard')),
+    );
+    expect(pondRect.top, greaterThan(orchard.bottom));
+    expect(pondRect.width, greaterThan(orchard.width * 2));
+    expect(find.text('Ripples and a dragonfly'), findsWidgets);
+    expect(find.textContaining('full set', findRichText: true), findsNothing);
+    expect(find.textContaining('Preview'), findsNothing);
+    expect(
+      find.bySemanticsLabel('Lawn and pond, Ripples and a dragonfly'),
+      findsOneWidget,
+    );
+    // Two to a row on an iPad.
+    await _pump(tester, size: const Size(834, 1194));
+    expect(
+      tester.getRect(find.byKey(const ValueKey('scene-garden-mountain'))).top,
+      tester.getRect(find.byKey(const ValueKey('scene-garden-pond'))).top,
+    );
+  });
+
+  testWidgets('a foil card opens its scene', (tester) async {
+    await _pump(tester);
+    final pond = find.byKey(const ValueKey('scene-garden-pond'));
+    await tester.ensureVisible(pond);
+    await tester.pumpAndSettle();
+    await tester.tap(pond);
+    await tester.pump();
+    expect(_chosen, contains('garden-pond'));
   });
 
   testWidgets('cards keep tap targets and lay out at 200% text', (

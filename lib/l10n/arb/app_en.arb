@@ -3907,6 +3907,70 @@
   "@momentsSceneEndEveningWork": {
     "description": "Title at the end of a scene painted at evening in the work theme. A whole sentence, no score or praise."
   },
+  "momentsSceneMotionGardenPond": "Ripples and a dragonfly",
+  "@momentsSceneMotionGardenPond": {
+    "description": "One short line under a Moments scene with its own sound and movement (garden-pond): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionGardenMountain": "Lavender in the wind",
+  "@momentsSceneMotionGardenMountain": {
+    "description": "One short line under a Moments scene with its own sound and movement (garden-mountain): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionKitchenFifties": "Steam and an old radio",
+  "@momentsSceneMotionKitchenFifties": {
+    "description": "One short line under a Moments scene with its own sound and movement (kitchen-fifties): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionKitchenSeaside": "Waves and gulls outside",
+  "@momentsSceneMotionKitchenSeaside": {
+    "description": "One short line under a Moments scene with its own sound and movement (kitchen-seaside): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionSeasidePier": "Waves under the pier",
+  "@momentsSceneMotionSeasidePier": {
+    "description": "One short line under a Moments scene with its own sound and movement (seaside-pier): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionSeasideBay": "Waves on the rocks",
+  "@momentsSceneMotionSeasideBay": {
+    "description": "One short line under a Moments scene with its own sound and movement (seaside-bay): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionMusicBandstand": "A brass band plays",
+  "@momentsSceneMotionMusicBandstand": {
+    "description": "One short line under a Moments scene with its own sound and movement (music-bandstand): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionMusicHall": "The orchestra plays",
+  "@momentsSceneMotionMusicHall": {
+    "description": "One short line under a Moments scene with its own sound and movement (music-hall): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionAnimalsPond": "Ducks on the water",
+  "@momentsSceneMotionAnimalsPond": {
+    "description": "One short line under a Moments scene with its own sound and movement (animals-pond): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionAnimalsSafari": "Tall grass and a hippo",
+  "@momentsSceneMotionAnimalsSafari": {
+    "description": "One short line under a Moments scene with its own sound and movement (animals-safari): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionTravelStation": "A steam train whistles",
+  "@momentsSceneMotionTravelStation": {
+    "description": "One short line under a Moments scene with its own sound and movement (travel-station): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionTravelFerry": "The river and a ferry horn",
+  "@momentsSceneMotionTravelFerry": {
+    "description": "One short line under a Moments scene with its own sound and movement (travel-ferry): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionHomeLaundry": "Washing in the breeze",
+  "@momentsSceneMotionHomeLaundry": {
+    "description": "One short line under a Moments scene with its own sound and movement (home-laundry): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionHomePorch": "A rocking chair and a banjo",
+  "@momentsSceneMotionHomePorch": {
+    "description": "One short line under a Moments scene with its own sound and movement (home-porch): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionWorkCarpenter": "A saw and a hammer",
+  "@momentsSceneMotionWorkCarpenter": {
+    "description": "One short line under a Moments scene with its own sound and movement (work-carpenter): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionWorkFarm": "Wheat in the wind",
+  "@momentsSceneMotionWorkFarm": {
+    "description": "One short line under a Moments scene with its own sound and movement (work-farm): what moves and sounds in it. No verb of command."
+  },
   "momentsSceneEndTitle": "A lovely time together.",
   "@momentsSceneEndTitle": {
     "description": "Title at the end of a scene, whatever the scene or time of day. No score or praise."

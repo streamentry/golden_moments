@@ -23,6 +23,7 @@ Future<void> _pump(
   WidgetTester tester, {
   Size size = const Size(390, 844),
   double textScale = 1,
+  bool foil = false,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -44,6 +45,7 @@ Future<void> _pump(
             final theme = Theme.of(context);
             return MomentsSceneLayout(
               scene: momentsHomeScene,
+              foil: foil,
               children: [
                 MomentsCappedText(
                   'A title that may wrap onto a second line',
@@ -296,5 +298,43 @@ void main() {
       }
       expect(tester.takeException(), isNull);
     }
+  });
+
+  group('foil of a scene with sound and movement', () {
+    List<MomentsFoilPainter> painters(WidgetTester tester) => [
+      for (final e in find.byType(CustomPaint).evaluate())
+        if ((e.widget as CustomPaint).foregroundPainter ??
+                (e.widget as CustomPaint).painter
+            case final MomentsFoilPainter p)
+          p,
+    ];
+
+    testWidgets('none by default', (tester) async {
+      await _pump(tester);
+      expect(painters(tester), isEmpty);
+    });
+
+    testWidgets('phone: on the picture, fading in towards its bottom', (
+      tester,
+    ) async {
+      await _pump(tester, foil: true);
+      expect(painters(tester).single.fade, MomentsFoilFade.toBottom);
+    });
+
+    testWidgets('iPad upright: on the sheet', (tester) async {
+      await _pump(tester, size: const Size(820, 1180), foil: true);
+      final p = painters(tester).single;
+      expect(p.fade, MomentsFoilFade.none);
+      expect(p.line, isFalse);
+    });
+
+    testWidgets('iPad on its side: a line on the seam, fading at both ends', (
+      tester,
+    ) async {
+      await _pump(tester, size: const Size(1180, 820), foil: true);
+      final p = painters(tester).single;
+      expect(p.line, isTrue);
+      expect(p.fade, MomentsFoilFade.ends);
+    });
   });
 }

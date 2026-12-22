@@ -1,6 +1,8 @@
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/shared/moments/moments_foil.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_motion.dart';
@@ -125,6 +127,7 @@ class _Pressable extends StatefulWidget {
     this.selected,
     this.semanticsLabel,
     this.excludeChildSemantics = false,
+    this.foreground,
   });
 
   final Color fill;
@@ -146,6 +149,9 @@ class _Pressable extends StatefulWidget {
   final bool? selected;
   final String? semanticsLabel;
   final bool excludeChildSemantics;
+
+  /// Painted over the face, sinking with it (the foil edge of a card back).
+  final CustomPainter? foreground;
 
   @override
   State<_Pressable> createState() => _PressableState();
@@ -225,6 +231,10 @@ class _PressableState extends State<_Pressable>
       ),
       child: widget.child,
     );
+    final foreground = widget.foreground;
+    if (foreground != null) {
+      face = CustomPaint(foregroundPainter: foreground, child: face);
+    }
 
     if (edge != null) {
       // The ledge stays put behind the face; held, the face sinks onto it
@@ -674,6 +684,7 @@ class MomentsPictureTile extends StatelessWidget {
     required this.semanticsLabel,
     super.key,
     this.onTap,
+    this.foil = false,
   });
 
   final String label;
@@ -681,6 +692,11 @@ class MomentsPictureTile extends StatelessWidget {
   final MomentsTileState state;
   final String semanticsLabel;
   final VoidCallback? onTap;
+
+  /// The scene has its own sound and movement: face down, the card back
+  /// gets the foil edge and sheen (DESIGN.md › Pictures with sound and
+  /// movement). Face up the tile is unchanged.
+  final bool foil;
 
   @override
   Widget build(BuildContext context) {
@@ -700,6 +716,7 @@ class MomentsPictureTile extends StatelessWidget {
                   panel: gmMPlayerCardBack,
                   line: scheme.surface,
                   gold: scheme.primary,
+                  sheen: foil,
                 ),
                 child: const SizedBox.expand(),
               )
@@ -741,6 +758,11 @@ class MomentsPictureTile extends StatelessWidget {
       selected: selected,
       semanticsLabel: semanticsLabel,
       excludeChildSemantics: true,
+      foreground: foil && faceDown
+          ? const MomentsFoilPainter(
+              radius: BorderRadius.all(Radius.circular(gmMRadiusTile)),
+            )
+          : null,
       child: Column(
         children: [
           Expanded(
@@ -819,11 +841,20 @@ class MomentsPictureTile extends StatelessWidget {
 /// gold inside a gold ring, so it reads as a card waiting to be turned and
 /// not as an empty slot. Gold is a shape here, never text.
 class _TileBackPainter extends CustomPainter {
-  const new({required this.panel, required this.line, required this.gold});
+  const new({
+    required this.panel,
+    required this.line,
+    required this.gold,
+    this.sheen = false,
+  });
 
   final Color panel;
   final Color line;
   final Color gold;
+
+  /// A soft diagonal foil sheen under the emblem (a scene with its own
+  /// sound and movement).
+  final bool sheen;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -846,6 +877,32 @@ class _TileBackPainter extends CustomPainter {
       canvas
         ..drawLine(Offset(d, 0), Offset(d + run, size.height), lattice)
         ..drawLine(Offset(d + run, 0), Offset(d, size.height), lattice);
+    }
+    if (sheen) {
+      // Two soft diagonal bands, teal to mint to cream, at 20 %.
+      const sheenColors = [
+        Color(0x00000000),
+        gmMFoilSheen,
+        gmMFoilMint,
+        gmMFoilCream,
+        Color(0x00000000),
+        gmMFoilSheen,
+        gmMFoilMint,
+        Color(0x00000000),
+      ];
+      canvas.drawRect(
+        Offset.zero & size,
+        Paint()
+          ..shader = ui.Gradient.linear(
+            Offset.zero,
+            Offset(size.width, size.height),
+            [
+              for (final c in sheenColors)
+                c.withValues(alpha: c.a * gmMFoilSheenOpacity),
+            ],
+            const [0.0, 0.18, 0.26, 0.34, 0.5, 0.66, 0.76, 0.9],
+          ),
+      );
     }
     // The panel's inner edge.
     canvas.drawRRect(
@@ -886,7 +943,10 @@ class _TileBackPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_TileBackPainter old) =>
-      old.panel != panel || old.line != line || old.gold != gold;
+      old.panel != panel ||
+      old.line != line ||
+      old.gold != gold ||
+      old.sheen != sheen;
 }
 
 /// The Golden Moments mark in one colour (two petals and a drop), as drawn
@@ -1010,6 +1070,242 @@ class MomentsActivityTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A scene with its own sound and movement in the scene list (board 54,
+/// frame C7): the picture fills a card with a rainbow foil rim and a soft
+/// rainbow wash, a few still sparkles, and at the bottom its name with one
+/// line on what moves and sounds. Never a lock, price or "full set" word:
+/// every scene is open. It keeps the 4 pt ledge and sinks when held.
+class MomentsFoilSceneCard extends StatefulWidget {
+  const new({
+    required this.label,
+    required this.line,
+    required this.image,
+    required this.onTap,
+    super.key,
+  });
+
+  final String label;
+
+  /// What moves and sounds ("Ripples and a dragonfly").
+  final String line;
+  final ImageProvider image;
+  final VoidCallback? onTap;
+
+  @override
+  State<MomentsFoilSceneCard> createState() => _MomentsFoilSceneCardState();
+}
+
+/// Runs the light sweep: a pass of light over the rim and the picture, as
+/// on a holographic card, then a rest; cards start at different points so
+/// they do not all shine at once. Off under Reduce Motion.
+class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _cycle = AnimationController(
+    vsync: this,
+    duration: const Duration(
+      milliseconds: gmMDurationFoilSweep + gmMDurationFoilRest,
+    ),
+    // A start point of its own, from the name.
+    value: (widget.label.hashCode % 97) / 97,
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _resolve();
+    final run =
+        momentsFoilSweepEnabled && !MediaQuery.disableAnimationsOf(context);
+    if (run && !_cycle.isAnimating) {
+      _cycle.repeat();
+    } else if (!run) {
+      _cycle
+        ..stop()
+        ..value = 1;
+    }
+  }
+
+  /// The decoded picture, for the foil print
+  /// ([MomentsFoilSweepPainter.holo]).
+  ui.Image? _holo;
+  ImageStream? _stream;
+  late final ImageStreamListener _listener = ImageStreamListener((info, _) {
+    if (!mounted) return;
+    setState(() => _holo = info.image);
+  });
+
+  void _resolve() {
+    final stream = widget.image.resolve(createLocalImageConfiguration(context));
+    if (stream.key == _stream?.key) return;
+    _stream?.removeListener(_listener);
+    _stream = stream..addListener(_listener);
+  }
+
+  @override
+  void didUpdateWidget(MomentsFoilSceneCard old) {
+    super.didUpdateWidget(old);
+    if (old.image != widget.image) _resolve();
+  }
+
+  @override
+  void dispose() {
+    _stream?.removeListener(_listener);
+    _cycle.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final label = widget.label;
+    final line = widget.line;
+    final image = widget.image;
+    final onTap = widget.onTap;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    const inner = gmMRadiusTile - gmMFoilRim;
+    final picture = Stack(
+      fit: StackFit.expand,
+      children: [
+        Image(
+          image: image,
+          fit: BoxFit.cover,
+          excludeFromSemantics: true,
+          errorBuilder: (_, _, _) =>
+              ColoredBox(color: scheme.surfaceContainerHigh),
+        ),
+        const CustomPaint(painter: _SparklePainter()),
+        CustomPaint(
+          painter: MomentsFoilSweepPainter(cycle: _cycle, holo: _holo),
+        ),
+        // The bottom fades into the sheet green under the words.
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [
+                scheme.surfaceContainerLowest.withValues(alpha: 0),
+                scheme.surfaceContainerLowest.withValues(alpha: 0),
+                scheme.surfaceContainerLowest.withValues(alpha: 0.92),
+              ],
+              stops: const [0, 0.45, 1],
+            ),
+          ),
+        ),
+      ],
+    );
+    final words = Padding(
+      padding: const EdgeInsets.all(gmMSheetInset),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          MomentsCappedText(
+            label,
+            style: theme.textTheme.displaySmall?.copyWith(
+              color: scheme.onSurface,
+              fontSize: gmMFoilCardTitle,
+            ),
+            cap: gmMCapTitle,
+          ),
+          const SizedBox(height: gmMStackTight / 2),
+          MomentsCappedText(
+            line,
+            style: theme.textTheme.bodyMedium?.copyWith(
+              color: scheme.onSurface,
+            ),
+            cap: gmMCapBody,
+          ),
+        ],
+      ),
+    );
+    return _Pressable(
+      fill: gmMFoilCream,
+      pressedFill: gmMFoilCream,
+      edge: gmMPlayerTileEdge,
+      onTap: onTap,
+      radius: gmMRadiusTile,
+      minHeight: gmMTileMin,
+      minWidth: gmMTileMin,
+      semanticsLabel: '$label, $line',
+      excludeChildSemantics: true,
+      child: CustomPaint(
+        foregroundPainter: MomentsFoilSweepPainter(
+          cycle: _cycle,
+          rim: true,
+          radius: gmMRadiusTile,
+          rimWidth: gmMFoilRim,
+        ),
+        // The foil rim: the rainbow runs diagonally round the card and
+        // flows along it while the light passes.
+        painter: MomentsFoilRimPainter(cycle: _cycle, radius: gmMRadiusTile),
+        child: Padding(
+          padding: const EdgeInsets.all(gmMFoilRim),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(inner),
+            // The picture sets the height (width / 1.1); at large text the
+            // words may need more, and the card grows instead of clipping.
+            child: Stack(
+              children: [
+                const AspectRatio(aspectRatio: gmMFoilCardAspect),
+                Visibility(
+                  visible: false,
+                  maintainSize: true,
+                  maintainAnimation: true,
+                  maintainState: true,
+                  child: Padding(
+                    padding: const EdgeInsets.only(top: gmMTileMin),
+                    child: words,
+                  ),
+                ),
+                Positioned.fill(child: picture),
+                Positioned.fill(
+                  child: Align(
+                    alignment: AlignmentDirectional.bottomStart,
+                    child: words,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Three still four-point sparkles on the upper right of a foil card.
+class _SparklePainter extends CustomPainter {
+  const new();
+
+  static const _spots = [
+    (0.84, 0.13, 9.0),
+    (0.76, 0.26, 5.0),
+    (0.9, 0.36, 6.0),
+  ];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()..color = const Color(0xFFFFFFFF);
+    for (final (x, y, r) in _spots) {
+      final c = Offset(size.width * x, size.height * y);
+      final w = r * 0.28;
+      canvas.drawPath(
+        Path()
+          ..moveTo(c.dx, c.dy - r)
+          ..quadraticBezierTo(c.dx + w * 0.4, c.dy - w * 0.4, c.dx + r, c.dy)
+          ..quadraticBezierTo(c.dx + w * 0.4, c.dy + w * 0.4, c.dx, c.dy + r)
+          ..quadraticBezierTo(c.dx - w * 0.4, c.dy + w * 0.4, c.dx - r, c.dy)
+          ..quadraticBezierTo(c.dx - w * 0.4, c.dy - w * 0.4, c.dx, c.dy - r)
+          ..close(),
+        paint,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_SparklePainter old) => false;
 }
 
 /// A theme card on the theme picker: dark tile with a ledge, the theme's
