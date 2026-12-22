@@ -6,7 +6,11 @@
 library;
 
 export 'moments_activity_marks.dart'
-    show MomentsLandscapePrint, MomentsLookTogetherMark, MomentsPairsMark;
+    show
+        MomentsDailyMomentMark,
+        MomentsLandscapePrint,
+        MomentsLookTogetherMark,
+        MomentsPairsMark;
 export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
@@ -23,22 +27,31 @@ export 'moments_scene_layout.dart'
 export 'moments_top_blur.dart' show MomentsTopBlur, momentsTopBlurSigma;
 export 'moments_widgets.dart'
     show
+        MomentsActivityRow,
         MomentsActivityTile,
         MomentsCappedText,
         MomentsCarerButton,
         MomentsCarerCard,
         MomentsCarerGroupLabel,
         MomentsCarerRow,
+        MomentsCarerSwitch,
+        MomentsCarerSwitchRow,
         MomentsChip,
         MomentsChoiceCard,
         MomentsFoilSceneCard,
         MomentsInterestTile,
+        MomentsNotice,
+        MomentsNoticeKind,
         MomentsOutlineButton,
+        MomentsPictureCard,
         MomentsPictureTile,
         MomentsPrimaryButton,
         MomentsPromptBox,
+        MomentsQuestionCard,
         MomentsRoundIconButton,
+        MomentsSearchField,
         MomentsSecondaryButton,
         MomentsSheet,
+        MomentsTextField,
         MomentsThemeCard,
         MomentsTileState;

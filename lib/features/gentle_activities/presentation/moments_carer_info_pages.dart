@@ -374,18 +374,16 @@ class _MomentsRemindersPageState extends State<MomentsRemindersPage> {
             if (s != null) ...[
               MomentsCarerGroup(
                 rows: [
-                  MomentsCarerRow(
+                  MomentsCarerSwitchRow(
                     title: l10n.commonGentleReminder,
-                    trailing: MomentsCarerSwitch(
-                      value: s.enabled,
-                      onChanged: _controller.busy
-                          ? null
-                          : (on) => unawaited(
-                              on
-                                  ? _controller.turnOn(l10n)
-                                  : _controller.turnOff(l10n),
-                            ),
-                    ),
+                    value: s.enabled,
+                    onChanged: _controller.busy
+                        ? null
+                        : (on) => unawaited(
+                            on
+                                ? _controller.turnOn(l10n)
+                                : _controller.turnOff(l10n),
+                          ),
                   ),
                   MomentsCarerRow(
                     title: l10n.reminderTime,

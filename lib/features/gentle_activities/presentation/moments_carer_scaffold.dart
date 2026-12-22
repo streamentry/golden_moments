@@ -1,8 +1,10 @@
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
 
 /// Marks a carer page shown in the right pane of the iPad split view: it has
 /// no "‹ Carer area" link (the list is beside it) and starts at the pane's
@@ -405,24 +407,53 @@ class MomentsCarerGroup extends StatelessWidget {
   }
 }
 
-/// The carer switch, as in the hi-fi: the platform's own switch on iOS with a
-/// green track when on and the resting border colour when off (the iOS light
-/// grey is under 3:1 on white), and a white knob.
-class MomentsCarerSwitch extends StatelessWidget {
-  const new({required this.value, required this.onChanged, super.key});
-
-  final bool value;
-  final ValueChanged<bool>? onChanged;
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return Switch.adaptive(
-      value: value,
-      onChanged: onChanged,
-      activeTrackColor: scheme.primary,
-      inactiveTrackColor: scheme.outline,
-      thumbColor: WidgetStatePropertyAll(scheme.surface),
-    );
-  }
+/// Asks before something is removed for good. True only when the carer
+/// chose [action]; Cancel, a tap outside and Back all leave things as they
+/// are.
+Future<bool> momentsAsk(
+  BuildContext context, {
+  required String title,
+  required String body,
+  required String cancel,
+  required String action,
+}) async {
+  final theme = gmBuildMomentsTheme(
+    highContrast: context.read<HighContrastSetting?>()?.enabled ?? false,
+    area: GmMomentsArea.carer,
+  );
+  final answer = await showDialog<bool>(
+    context: context,
+    barrierColor: theme.colorScheme.onSurface.withValues(
+      alpha: gmMCarerScrimOpacity,
+    ),
+    builder: (context) => Theme(
+      data: theme,
+      child: SafeArea(
+        minimum: const EdgeInsets.all(gmMBoxInset),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
+            child: Semantics(
+              scopesRoute: true,
+              namesRoute: true,
+              explicitChildNodes: true,
+              label: title,
+              child: Material(
+                type: MaterialType.transparency,
+                child: MomentsQuestionCard(
+                  title: title,
+                  body: body,
+                  cancelLabel: cancel,
+                  actionLabel: action,
+                  onCancel: () => Navigator.of(context).pop(false),
+                  onAction: () => Navigator.of(context).pop(true),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    ),
+  );
+  return answer ?? false;
 }

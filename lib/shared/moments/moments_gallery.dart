@@ -1,10 +1,11 @@
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/shared/moments/moments_activity_marks.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Developer gallery for the Moments redesign: every shared widget and state
-/// and all 27 icons, in the player and carer areas, with a high-contrast
+/// and all 38 icons, in the player and carer areas, with a high-contrast
 /// switch.
 ///
 /// Shown only in a build with both `GM_REDESIGN` and `GM_GALLERY` set. Its
@@ -40,14 +41,11 @@ class _MomentsGalleryState extends State<MomentsGallery> {
               children: [
                 MomentsCarerCard(
                   rows: [
-                    MomentsCarerRow(
+                    MomentsCarerSwitchRow(
                       title: 'High contrast',
-                      leadingIcon: GmMIcon.eye,
-                      trailing: Switch.adaptive(
-                        value: _highContrast,
-                        onChanged: (value) =>
-                            setState(() => _highContrast = value),
-                      ),
+                      value: _highContrast,
+                      onChanged: (value) =>
+                          setState(() => _highContrast = value),
                     ),
                   ],
                 ),
@@ -186,10 +184,16 @@ class _PlayerSamples extends StatelessWidget {
             ],
           ),
           const SizedBox(height: gmMStack),
+          MomentsActivityRow(
+            label: 'Daily moment',
+            illustration: const MomentsDailyMomentMark(),
+            onTap: tap,
+          ),
+          const SizedBox(height: gmMStack),
           const _Heading('Conversation idea'),
           MomentsPromptBox(
             title: 'Conversation idea',
-            body: 'Ask: “What colour flowers do you like best?”',
+            body: 'Ask: “What color flowers do you like best?”',
             action: MomentsOutlineButton(
               compact: true,
               label: 'Hide',
@@ -225,9 +229,22 @@ class _CarerSamples extends StatelessWidget {
               leadingIcon: GmMIcon.bell,
               onTap: tap,
             ),
-            MomentsCarerRow(
+            MomentsCarerSwitchRow(
               title: 'Fade other pictures after a while',
-              trailing: Switch.adaptive(value: true, onChanged: (_) {}),
+              subtitle: 'The two chosen pictures stay bright.',
+              value: true,
+              onChanged: (_) {},
+            ),
+            MomentsCarerSwitchRow(
+              title: 'Off',
+              value: false,
+              onChanged: (_) {},
+            ),
+            const MomentsCarerSwitchRow(
+              title: 'Locked',
+              subtitle: 'At least 4 pictures stay visible.',
+              value: false,
+              onChanged: null,
             ),
           ],
         ),
@@ -235,9 +252,95 @@ class _CarerSamples extends StatelessWidget {
         MomentsCarerButton(label: 'Add photos', icon: GmMIcon.plus, onTap: tap),
         const SizedBox(height: gmMStack),
         MomentsCarerButton(label: 'Not now', outlined: true, onTap: tap),
+        const SizedBox(height: gmMStack),
+        MomentsCarerButton(label: 'Remove photo', danger: true, onTap: tap),
+        const SizedBox(height: gmMSection),
+        const MomentsNotice('Something to read, with no icon.'),
+        const SizedBox(height: gmMStack),
+        const MomentsNotice('History cleared.', kind: MomentsNoticeKind.done),
+        const SizedBox(height: gmMStack),
+        MomentsNotice(
+          'These notes could not be saved on this device.',
+          kind: MomentsNoticeKind.problem,
+          actions: [MomentsCarerButton(label: 'Try again', onTap: tap)],
+        ),
+        const SizedBox(height: gmMSection),
+        const _FieldSamples(),
+        const SizedBox(height: gmMSection),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: MomentsPictureCard(
+                name: 'Lawn and pond',
+                image: null,
+                favorite: true,
+                favoriteLabel: 'Favorite, Lawn and pond',
+                onFavorite: tap,
+                onTap: tap,
+              ),
+            ),
+            const SizedBox(width: gmMTileGap),
+            Expanded(
+              child: MomentsPictureCard(
+                name: 'Greenhouse',
+                image: null,
+                hiddenLabel: 'Hidden',
+                onTap: tap,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: gmMSection),
+        MomentsQuestionCard(
+          title: 'Clear this history?',
+          body: 'This cannot be undone.',
+          cancelLabel: 'Cancel',
+          actionLabel: 'Clear this history',
+          onCancel: tap,
+          onAction: tap,
+        ),
       ],
     );
   }
+}
+
+class _FieldSamples extends StatefulWidget {
+  const new();
+
+  @override
+  State<_FieldSamples> createState() => _FieldSamplesState();
+}
+
+class _FieldSamplesState extends State<_FieldSamples> {
+  final _note = TextEditingController();
+  final _search = TextEditingController();
+
+  @override
+  void dispose() {
+    _note.dispose();
+    _search.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      MomentsTextField(
+        label: 'A few words for yourself (optional)',
+        help: 'It is saved in Your notes.',
+        controller: _note,
+        maxLines: 4,
+      ),
+      const SizedBox(height: gmMSection),
+      MomentsSearchField(
+        hint: 'Search languages',
+        clearLabel: 'Clear',
+        controller: _search,
+      ),
+    ],
+  );
 }
 
 class _IconSamples extends StatelessWidget {

@@ -162,12 +162,10 @@ class _MomentsConversationIdeasPageState
         if (enabled != null) ...[
           MomentsCarerGroup(
             rows: [
-              MomentsCarerRow(
+              MomentsCarerSwitchRow(
                 title: l10n.momentsShowIdeas,
-                trailing: MomentsCarerSwitch(
-                  value: enabled,
-                  onChanged: (value) => unawaited(_set(enabled: value)),
-                ),
+                value: enabled,
+                onChanged: (value) => unawaited(_set(enabled: value)),
               ),
             ],
             notes: [MomentsCarerNote(l10n.momentsIdeasIntro)],

@@ -250,6 +250,7 @@ rounded:
   moments-tile-image: 20px
   moments-box: 24px
   moments-thumb: 20px
+  moments-field: 16px
   moments-foil-frame: 40px
 spacing:
   xs: 4px
@@ -302,7 +303,7 @@ spacing:
   moments-loading-mark-tablet-landscape: 120px
   moments-loading-name-bottom-phone: 166px
   moments-loading-name-bottom-tablet-portrait: 199px
-  moments-loading-name-bottom-tablet-landscape: 151px
+  moments-loading-name-bottom-tablet-landscape: 199px
   moments-pulse-dot: 8px
 components:
   screen-high-contrast:
@@ -1039,6 +1040,25 @@ puts its value on its own line under the title, with the chevron at the end.
 - Player primary button: ≥**64 tall** (120×64 minimum size in `FilledButton`).
 - One filled button per screen. Keep "Done for now" or Back always visible.
 
+### Carer parts
+
+- **Notice** (`MomentsNotice`): `moments-fb-info` pair, radius `moments-thumb`,
+  inset 16. A finished action leads with the done icon, a problem with the alert
+  icon, 8 before the words and level with their first line; a notice that is only
+  read has no icon. The fill is the same for all three. Its actions sit inside,
+  main one first.
+- **Question** (`momentsAsk`): Cancel is the filled button and comes first; the
+  action that removes something is the brick-outlined button below it. At large
+  text the words scroll, their lower edge fading until the end is reached, and
+  both buttons stay put. It never closes by itself.
+- **Switch row**: the whole row is the target. Off is a white track with an
+  outline and a grey knob; locked is the same switch at `gmMDimmedOpacity`.
+- **Picture card** (library, family photos): nothing lies on the picture. The
+  name row holds the heart, or the word Hidden with its icon. A change of state
+  changes colour and icon only, never the card's size.
+- **Text field**: bold label above, help below, radius `moments-field`; the
+  outline goes from 1 to 2 in the action green when focused.
+
 ### Colors: rules
 
 - **Player gold** (`gmMPlayerActionPrimary` `#FFD86C`) is used only as a fill,
@@ -1136,7 +1156,7 @@ scene (same image, fit and alignment as Home, so nothing jumps), fading into
 green at the bottom, and one column docked bottom centre: the mark, "Golden
 Moments" (`moments-display`, 48 on iPad), "Getting today ready" (`moments-body`,
 20 on iPad, secondary text colour) and three dots. Mark and bottom gap per form
-factor: 104 / 88 (iPhone), 136 / 120 (iPad portrait), 120 / 72 (iPad landscape).
+factor: 104 / 88 (iPhone), 136 / 120 (iPad portrait), 120 / 120 (iPad landscape, as portrait, so the mark does not jump after the launch screen; Tuấn, 2026-12-22).
 The dots are paper coloured, 8 px, and their opacity (1 / .55 / .25) rotates on a
 1.6 s ease-in-out loop; with Reduce Motion they stay still. No spinner, no
 percentage, no countdown, no artificial delay. When Home is ready its sheet slides

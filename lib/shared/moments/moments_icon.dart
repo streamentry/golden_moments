@@ -8,10 +8,12 @@ part 'moments_icons.g.dart';
 // ── Path segment data ──────────
 
 /// A single drawing command for a Moments icon path.
-/// Commands: 0=moveTo, 1=lineTo, 2=arcToPoint, 3=close.
+/// Commands: 0=moveTo, 1=lineTo, 2=arcToPoint, 3=close, 4=cubicTo.
 class _GmSeg {
   const new moveTo(this.x, this.y)
     : cmd = 0,
+      x2 = 0,
+      y2 = 0,
       rx = 0,
       ry = 0,
       rot = 0,
@@ -19,6 +21,8 @@ class _GmSeg {
       cw = false;
   const new lineTo(this.x, this.y)
     : cmd = 1,
+      x2 = 0,
+      y2 = 0,
       rx = 0,
       ry = 0,
       rot = 0,
@@ -34,9 +38,20 @@ class _GmSeg {
     required this.cw,
     required this.x,
     required this.y,
-  }) : cmd = 2;
+  }) : cmd = 2,
+       x2 = 0,
+       y2 = 0;
+
+  /// Cubic curve: two control points (kept in rx/ry and x2/y2), then the end.
+  const new cubicTo(this.rx, this.ry, this.x2, this.y2, this.x, this.y)
+    : cmd = 4,
+      rot = 0,
+      la = false,
+      cw = false;
   const new close()
     : cmd = 3,
+      x2 = 0,
+      y2 = 0,
       x = 0,
       y = 0,
       rx = 0,
@@ -50,6 +65,8 @@ class _GmSeg {
   final double y;
   final double rx;
   final double ry;
+  final double x2;
+  final double y2;
   final double rot;
   final bool la; // largeArc
   final bool cw; // clockwise (= sweep-flag)
@@ -65,7 +82,7 @@ class _GmPath {
 
 // ── Icon enum ──────────
 
-/// The 26 Moments line icons (24×24 viewBox, paths only).
+/// The 38 Moments line icons (24×24 viewBox, paths only).
 /// Drawn for this project; source SVGs in assets/icons/moments/.
 enum GmMIcon {
   // Play group
@@ -98,6 +115,17 @@ enum GmMIcon {
   share,
   trash,
   pencil,
+  library,
+  calendar,
+  idea,
+  leaf,
+  heart,
+  heartFilled,
+  eyeOff,
+  search,
+  alert,
+  done,
+  expand,
 }
 
 // ── Painter ──────────
@@ -157,6 +185,15 @@ class _MomentsIconPainter extends CustomPainter {
           );
         case 3: // close
           path.close();
+        case 4: // cubicTo
+          path.cubicTo(
+            seg.rx * scale,
+            seg.ry * scale,
+            seg.x2 * scale,
+            seg.y2 * scale,
+            seg.x * scale,
+            seg.y * scale,
+          );
       }
     }
     return path;

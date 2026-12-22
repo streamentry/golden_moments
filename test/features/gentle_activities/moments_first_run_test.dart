@@ -139,7 +139,7 @@ void main() {
         'Husband or wife',
         'Your partner',
         'Someone else',
-        'A friend, neighbour or relative',
+        'A friend, neighbor or relative',
       ]) {
         expect(find.text(text), findsOneWidget, reason: text);
       }

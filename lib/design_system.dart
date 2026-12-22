@@ -1114,6 +1114,25 @@ const double gmMSceneBlurReach = 1.2;
 // screen, picture included, by this much.
 const double gmMScrimOpacity = 0.6;
 
+/// The scrim behind a carer question, over the carer text colour.
+const double gmMCarerScrimOpacity = 0.5;
+
+/// How much paper covers a hidden picture in the library.
+const double gmMHiddenVeilOpacity = 0.6;
+
+/// The soft edge under a question whose words scroll.
+const double gmMDialogFade = 56;
+
+/// A question keeps its buttons in view from this height up; lower, the
+/// whole card scrolls.
+const double gmMDialogPinnedMinHeight = 420;
+
+/// A carer row with a switch.
+const double gmMCarerSwitchRowHeight = 64;
+
+/// The Daily moment mark on Home.
+const double gmMActivityRowMark = 42;
+
 // ── Loading screen ─────────────────────────────────────────────────────────
 // The mark above the name, and where the bottom of the name sits above the
 // screen's bottom edge, per form factor (phone / iPad portrait / iPad
@@ -1124,7 +1143,7 @@ const double gmMLoadingMarkTabletPortrait = 136;
 const double gmMLoadingMarkTabletLandscape = 120;
 const double gmMLoadingNameBottomPhone = 166;
 const double gmMLoadingNameBottomTabletPortrait = 199;
-const double gmMLoadingNameBottomTabletLandscape = 151;
+const double gmMLoadingNameBottomTabletLandscape = 199;
 // The scene's fade, top to bottom, into the page green: stop positions and
 // the green's opacity at each (hi-fi 53, launch/SPEC.md).
 const gmMLoadingFadeStops = <double>[0, 0.08, 0.16, 0.42, 0.6, 0.76];
@@ -1151,6 +1170,7 @@ const double gmMRadiusTile = 28;
 const double gmMRadiusTileImage = 20;
 const double gmMRadiusBox = 24;
 const double gmMRadiusThumb = 20;
+const double gmMRadiusField = 16;
 // Buttons, chips and badges use StadiumBorder (pill = full radius).
 
 // ── Strokes ────────────────────────────────────────────────────────────────
