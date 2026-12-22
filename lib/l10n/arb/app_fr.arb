@@ -179,7 +179,7 @@
   "helpTroubleGame": "Une partie n’est plus là où vous l’aviez laissée : choisissez « Nouvelle partie ». Vos photos et vos réglages ne sont pas touchés.",
   "helpTroubleTextSize": "Le texte ou les boutons sont difficiles à utiliser : changez la taille du texte dans les réglages de votre téléphone. L’application s’y adapte.",
   "helpReachHeading": "Nous contacter",
-  "helpReachEmail": "Vous pouvez écrire à {email} (copiez l’adresse ; l’application n’ouvre pas votre messagerie), ou envoyer un message ou un signalement de problème ci-dessous. Vous voyez exactement ce qui sera envoyé. Rien n’est envoyé automatiquement.",
+  "helpReachEmail": "Vous pouvez écrire à {email} (copiez l’adresse ; l’application n’ouvre pas votre messagerie), ou envoyer un message ou un signalement de problème ci-dessous. Vous voyez exactement ce qui sera envoyé. Un message ou un signalement n’est envoyé que si vous choisissez de l’envoyer.",
   "helpOnlineHelp": "Aide en ligne, si vous avez une connexion (copiez l’adresse dans votre navigateur ; l’application ne l’ouvre pas) :",
   "helpPolicyLinks": "Politique de confidentialité et conditions d’utilisation (à copier également ; l’application ne les ouvre pas) :",
   "helpWriteNote": "Écrire un message",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Il n’y a ni compte Golden Moments, ni serveur de photos de famille. Quand vous choisissez des photos de famille, l’application en garde des copies de travail sur cet appareil. Les sauvegardes de l’appareil peuvent inclure ces copies.",
   "legalBuiltInPictures": "Vous pouvez utiliser les activités avec les images intégrées sans choisir de photos personnelles.",
   "legalPrivacyPolicyLink": "Politique de confidentialité de l’application",
-  "legalPrivacyPolicyDescription": "Ce qui reste sur votre appareil, les services externes, l’adresse e-mail d’assistance et la conservation des données.",
+  "legalPrivacyPolicyDescription": "Ce qui reste sur votre appareil, statistiques d’utilisation, services externes, e-mail d’assistance et conservation des données.",
   "legalPrivacyChoicesLink": "Choix de confidentialité et suppression",
   "legalPrivacyChoicesDescription": "Comment supprimer les copies locales sans supprimer les originaux, et gérer les sauvegardes de l’appareil.",
   "legalTermsLink": "Conditions et licence de l’application",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Ces notes n’ont pas pu être enregistrées sur cet appareil. Vous pouvez quand même les partager maintenant.",
   "todayNotesHeading": "Vos notes",
   "todayNotesEmpty": "Rien pour l’instant. Après avoir essayé quelque chose, touchez pour dire comment cela s’est passé : cela apparaît ici, jour par jour.",
-  "todayNotesPrivacy": "Vos notes restent sur cet appareil. Rien ne nous est envoyé. Si vous supprimez l’appli, elles sont supprimées.",
+  "todayNotesPrivacy": "Vos notes restent sur cet appareil. Elles ne nous sont jamais envoyées. Si vous supprimez l’appli, elles sont supprimées.",
   "todayRemove": "Supprimer",
   "todayShare": "Partager les notes pour un rendez-vous",
   "todayShareTitle": "Notes à apporter à un rendez-vous",
@@ -508,5 +508,9 @@
   "nudgeR3": "Toujours là, toujours simple. Une image, quand cela vous convient.",
   "nudgeL1": "C'est le dernier rappel pour l'instant. Ouvrez l'application quand vous voulez, et ils reprendront.",
   "nudgeL2": "Les rappels s'arrêtent ici pour ne pas s'accumuler. Les images restent.",
-  "momentsLoadingLine": "Préparation de la journée"
+  "momentsLoadingLine": "Préparation de la journée",
+  "telemetryHeading": "Statistiques d’utilisation",
+  "telemetrySwitchTitle": "Partager des statistiques d’utilisation anonymes",
+  "telemetrySwitchSubtitle": "Compte les ouvertures de l’appli et la durée d’utilisation. Jamais rien de ce que vous écrivez ou choisissez.",
+  "telemetryExplain": "L’appli envoie des statistiques d’utilisation anonymes à notre propre serveur : quand l’appli est ouverte et pendant combien de temps. Elles ne sont pas liées à vous et ne servent pas au suivi. Elles n’incluent jamais rien de ce que vous écrivez ou choisissez dans l’appli, comme des photos, des notes ou des réponses. Cette option est activée au départ. Vous pouvez la désactiver à tout moment, et l’appli cesse alors d’envoyer."
 }

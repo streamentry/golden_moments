@@ -13,6 +13,7 @@ GUIDES = (
     Path("docs/engineering/flutter.md"),
     Path("docs/engineering/agentic.md"),
     Path("docs/engineering/sources.md"),
+    Path("docs/engineering/telemetry.md"),
 )
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 FENCES = re.compile(r"```.*?```", re.DOTALL)

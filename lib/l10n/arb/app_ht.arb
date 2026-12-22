@@ -169,7 +169,7 @@
   "helpTroubleGame": "Yon jwèt pa t kote ou te kite l la: chwazi Kòmanse nouvo. Foto ou yo ak reglaj ou yo pa afekte.",
   "helpTroubleTextSize": "Tèks oswa bouton yo difisil pou itilize: chanje gwosè tèks nan paramèt telefòn ou. Aplikasyon an swiv li.",
   "helpReachHeading": "Kontakte nou",
-  "helpReachEmail": "Ou ka voye yon imèl bay {email}. Kopye adrès la, paske aplikasyon an pa louvri imèl ou. Oswa voye yon nòt oswa yon rapò pwoblèm anba a. Ou wè egzakteman sa k ap voye. Anyen pa voye otomatikman.",
+  "helpReachEmail": "Ou ka voye yon imèl bay {email}. Kopye adrès la, paske aplikasyon an pa louvri imèl ou. Oswa voye yon nòt oswa yon rapò pwoblèm anba a. Ou wè egzakteman sa k ap voye. Yon nòt oswa yon rapò voye sèlman si ou chwazi voye l.",
   "helpOnlineHelp": "Èd sou entènèt, lè ou konekte (kopye sa a nan navigatè ou; aplikasyon an pa louvri l):",
   "helpPolicyLinks": "Règleman vi prive ak kondisyon itilizasyon (se pou kopye tou; aplikasyon an pa louvri yo):",
   "helpWriteNote": "Ekri yon nòt",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Pa gen kont Golden Moments ni sèvè pou foto fanmi. Lè ou chwazi foto fanmi, aplikasyon an kenbe kopi k ap travay sou aparèy sa a. Sovgad aparèy yo ka gen kopi sa yo ladan yo.",
   "legalBuiltInPictures": "Ou ka itilize aktivite foto ki enkli yo san chwazi okenn foto pèsonèl.",
   "legalPrivacyPolicyLink": "Règleman vi prive aplikasyon mobil la",
-  "legalPrivacyPolicyDescription": "Sa ki rete sou aparèy ou, sèvis ekstèn, imèl sipò ak konsèvasyon done.",
+  "legalPrivacyPolicyDescription": "Sa ki rete sou aparèy ou, estatistik itilizasyon, sèvis ekstèn, imèl sipò ak konsèvasyon done.",
   "legalPrivacyChoicesLink": "Chwa vi prive ak efasman",
   "legalPrivacyChoicesDescription": "Kijan pou retire kopi lokal san retire orijinal yo, ak jere sovgad aparèy yo.",
   "legalTermsLink": "Kondisyon ak lisans aplikasyon an",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Nou pa t ka sove nòt sa yo sou aparèy sa a. Ou ka toujou pataje yo kounye a.",
   "todayNotesHeading": "Nòt ou yo",
   "todayNotesEmpty": "Anyen pou kounye a. Apre ou fin eseye yon bagay, tape pou di kijan sa te pase epi l ap parèt isit la, pa jou.",
-  "todayNotesPrivacy": "Nòt ou yo rete sou aparèy sa a. Anyen pa voye ba nou. Si ou efase aplikasyon an, nòt yo efase tou.",
+  "todayNotesPrivacy": "Nòt ou yo rete sou aparèy sa a. Yo pa janm voye ba nou. Si ou efase aplikasyon an, nòt yo efase tou.",
   "todayRemove": "Retire",
   "todayShare": "Pataje nòt pou yon randevou",
   "todayShareTitle": "Nòt pou pote nan yon randevou",
@@ -498,5 +498,9 @@
   "nudgeR3": "Toujou la, toujou senp. Yon foto lè sa konvni ou.",
   "nudgeL1": "Sa a se dènye nòt pou kounye a. Louvri aplikasyon an nenpòt ki lè epi yo rekòmanse.",
   "nudgeL2": "Nòt yo kanpe la pou yo pa akimile. Foto yo rete.",
-  "momentsLoadingLine": "N ap prepare jodi a"
+  "momentsLoadingLine": "N ap prepare jodi a",
+  "telemetryHeading": "Estatistik itilizasyon",
+  "telemetrySwitchTitle": "Pataje estatistik itilizasyon anonim",
+  "telemetrySwitchSubtitle": "Konte konbyen fwa aplikasyon an louvri ak konbyen tan ou itilize l. Jamè anyen ou ekri oswa ou chwazi.",
+  "telemetryExplain": "Aplikasyon an voye estatistik itilizasyon anonim bay sèvè pa nou an: ki lè aplikasyon an louvri ak pou konbyen tan. Yo pa lye avè w e yo pa itilize pou swiv ou. Yo pa janm gen anyen ou ekri oswa ou chwazi nan aplikasyon an, tankou foto, nòt oswa repons. Sa aktive nan kòmansman. Ou ka dezaktive l nenpòt ki lè, epi aplikasyon an sispann voye."
 }

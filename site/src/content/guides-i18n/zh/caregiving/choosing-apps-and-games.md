@@ -162,7 +162,7 @@ health: false
 
 Golden Moments 提供简单的共同活动，而不是记忆测试、治疗或医疗建议。我们的游戏，例如[图片配对](/games/picture-pairs/)、[谈话卡](/games/conversation-cards/)、[照片配对](/games/photo-pairs/)、[图片宾果](/games/picture-bingo/)和[平静呼吸](/games/calm-breathing/)，都是为了享受乐趣和交谈而设计的。它们不诊断、不治疗、不预防或测量痴呆，我们也不对记忆或思维能力作出任何声明。
 
-我们还提供一款免费应用，[适用于 iPhone、iPad 和 Android 的 Golden Moments](/app/)。它提供温和的图片配对，带有大图块，可以使用您选择的家庭照片进行游戏，图片包可以离线使用，没有账户、广告、计时或计分。同样的检查清单也适用于它：其 App Store 隐私标签写明“Data Not Collected”（未收集数据），而[应用隐私政策](/app-privacy/)说明了照片副本保存在何处。
+我们还提供一款免费应用，[适用于 iPhone、iPad 和 Android 的 Golden Moments](/app/)。它提供温和的图片配对，带有大图块，可以使用您选择的家庭照片进行游戏，图片包可以离线使用，没有账户、广告、计时或计分。同样的检查清单也适用于它：其 App Store 隐私标签仅列出匿名使用统计数据和一个随机标识符，它们不会与您关联，您也可以在应用中将其关闭。[应用隐私政策](/app-privacy/)说明了会发送哪些内容，以及照片副本保存在何处。
 
 我们更希望您通过自己的判断来评价我们，而不是直接信任我们。请使用本页的检查清单，阅读我们的[隐私页面](/privacy/)和[医疗免责声明](/medical-disclaimer/)，并停止使用任何不适合您所照顾的人的产品，包括我们的产品。
 

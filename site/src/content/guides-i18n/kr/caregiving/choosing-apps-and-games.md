@@ -169,7 +169,7 @@ Bayanna bǝn shakka mbejima, kǝma dǝwawa kam dǝn koro.
 
 Golden Moments awo bǝrniy-a kǝltǝ bǝn sadin, jarabtǝ taktǝ, dǝwawa au bayanna dǝwawa gǝnyi. Bǝrninandǝ, misallo [Picture Pairs](/games/picture-pairs/), [Conversation Cards](/games/conversation-cards/), [Photo Pairs](/games/photo-pairs/), [Picture Bingo](/games/picture-bingo/) kuru [Calm Breathing](/games/calm-breathing/), kǝji-a manano ro sadǝna. Sandi dementia-a bayanzǝ, dǝwanzǝ, dajizǝ au nzǝktǝzǝ gǝnyi, kuru bayanna kǝla taktǝ au hangal bǝn nyiro sadinba.
 
-Andi app kǝmbu bawo, [Golden Moments for iPhone, iPad and Android](/app/) lan sadin. Bǝrni suro jili bǝn suro kura-a mbeji, bǝrni foto yal nduma kartǝma-a kuru foto pack internet bawo faidatǝ bǝn, account, ilan, lokaci au alama bawo. Checklist tilodǝ faidatǝ: alama sirri App Store bǝn "Data Not Collected" kuru, kuru [app privacy policy](/app-privacy/) dǝ ndaran foto kopi-a zaktǝ bǝn bayanjin.
+Andi app kǝmbu bawo, [Golden Moments for iPhone, iPad and Android](/app/) lan sadin. Bǝrni suro jili bǝn suro kura-a mbeji, bǝrni foto yal nduma kartǝma-a kuru foto pack internet bawo faidatǝ bǝn, account, ilan, lokaci au alama bawo. Checklist tilodǝ faidatǝ: alama sirri App Store bǝn anonymous usage statistics dǝ random identifier kǝrwo ro kǝla, ngǝ-a nǝm lan bawo, kuru nǝm app dǝ ngǝ-a tilokə. [app privacy policy](/app-privacy/) dǝ ndaran ngǝ-a tǝntǝ kuru foto kopi-a zaktǝ bǝn bayanjin.
 
 Nyi amanna bǝn, nyi kǝlanma nzǝkko bǝn ngaworo. Checklist shafi adǝn faidatǝ, [shafi sirri bǝnde](/privacy/) kuru [bayanna dǝwawa bǝnde](/medical-disclaimer/) kuru, kuru awo nduson, andi bǝn mbeji, kam nduma nzǝkko bǝnro jili gǝnyi dǝ daz.
 

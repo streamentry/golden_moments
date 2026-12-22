@@ -179,7 +179,7 @@
   "helpTroubleGame": "Peli ei ole siinä, mihin sen jätitte: valitkaa Aloita alusta. Kuviinne ja asetuksiinne tämä ei vaikuta.",
   "helpTroubleTextSize": "Teksti tai painikkeet ovat vaikeita käyttää: muuttakaa tekstin kokoa puhelimenne asetuksista. Sovellus noudattaa sitä.",
   "helpReachHeading": "Ottakaa yhteyttä",
-  "helpReachEmail": "Voitte lähettää sähköpostia osoitteeseen {email} (kopioikaa osoite; sovellus ei avaa sähköpostiohjelmaa) tai lähettää viestin tai ongelmailmoituksen alla. Näette tarkasti, mitä lähetetään. Mitään ei lähetetä automaattisesti.",
+  "helpReachEmail": "Voitte lähettää sähköpostia osoitteeseen {email} (kopioikaa osoite; sovellus ei avaa sähköpostiohjelmaa) tai lähettää viestin tai ongelmailmoituksen alla. Näette tarkasti, mitä lähetetään. Viesti tai ilmoitus lähetetään vain, jos päätätte lähettää sen.",
   "helpOnlineHelp": "Verkkoapu, kun olette yhteydessä (kopioikaa tämä selaimeenne; sovellus ei avaa sitä):",
   "helpPolicyLinks": "Tietosuojaseloste ja käyttöehdot (nekin vain kopioitavina; sovellus ei avaa niitä):",
   "helpWriteNote": "Kirjoita viesti",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Golden Momentsilla ei ole käyttäjätiliä eikä perhekuvien palvelinta. Kun valitsette perhekuvia, sovellus pitää työkopiot tällä laitteella. Laitteen varmuuskopiot voivat sisältää nämä kopiot.",
   "legalBuiltInPictures": "Voitte käyttää sovelluksen omia kuvatoimintoja valitsematta yhtään henkilökohtaista valokuvaa.",
   "legalPrivacyPolicyLink": "Mobiilisovelluksen tietosuojaseloste",
-  "legalPrivacyPolicyDescription": "Mitä jää laitteellenne, ulkoiset palvelut, tukisähköposti ja tietojen säilytys.",
+  "legalPrivacyPolicyDescription": "Mitä jää laitteellenne, käyttötilastot, ulkoiset palvelut, tukisähköposti ja tietojen säilytys.",
   "legalPrivacyChoicesLink": "Tietosuojavalinnat ja poistaminen",
   "legalPrivacyChoicesDescription": "Miten paikalliset kopiot poistetaan alkuperäisiä poistamatta ja miten laitteen varmuuskopioita hallitaan.",
   "legalTermsLink": "Ehdot ja sovelluslisenssi",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Näitä muistiinpanoja ei voitu tallentaa tälle laitteelle. Voitte silti jakaa ne nyt.",
   "todayNotesHeading": "Muistiinpanonne",
   "todayNotesEmpty": "Ei vielä mitään. Kun olette kokeilleet jotakin, napauttakaa, miten meni, niin se ilmestyy tähän päivän mukaan.",
-  "todayNotesPrivacy": "Muistiinpanonne pysyvät tällä laitteella. Meille ei lähetetä mitään. Sovelluksen poistaminen poistaa ne.",
+  "todayNotesPrivacy": "Muistiinpanonne pysyvät tällä laitteella. Niitä ei koskaan lähetetä meille. Sovelluksen poistaminen poistaa ne.",
   "todayRemove": "Poista",
   "todayShare": "Jaa muistiinpanot vastaanottoa varten",
   "todayShareTitle": "Muistiinpanot vastaanotolle vietäväksi",
@@ -508,5 +508,9 @@
   "nudgeR3": "Yhä täällä, yhä yksinkertaista. Yksi kuva, milloin sopii.",
   "nudgeL1": "Tämä on toistaiseksi viimeinen viesti. Avaa sovellus milloin tahansa, niin ne alkavat taas.",
   "nudgeL2": "Viestit loppuvat tähän, ettei niitä kerry. Kuvat jäävät.",
-  "momentsLoadingLine": "Valmistellaan päivää"
+  "momentsLoadingLine": "Valmistellaan päivää",
+  "telemetryHeading": "Käyttötilastot",
+  "telemetrySwitchTitle": "Anonyymien käyttötilastojen lähettäminen",
+  "telemetrySwitchSubtitle": "Laskee sovelluksen avaamiset ja käyttöajan. Ei koskaan mitään, mitä kirjoitatte tai valitsette.",
+  "telemetryExplain": "Sovellus lähettää anonyymejä käyttötilastoja omalle palvelimellemme: milloin sovellus avataan ja kuinka pitkään. Tilastoja ei yhdistetä teihin, eikä niitä käytetä seurantaan. Niissä ei koskaan ole mitään, mitä kirjoitatte tai valitsette sovelluksessa, kuten kuvia, muistiinpanoja tai vastauksia. Tämä on aluksi päällä. Voitte kytkeä sen pois milloin tahansa, ja sovellus lakkaa silloin lähettämästä."
 }

@@ -169,7 +169,7 @@
   "helpTroubleGame": "Mäng ei olnud seal, kus selle pooleli jätsite: valige Alusta otsast. Teie fotosid ja seadeid see ei mõjuta.",
   "helpTroubleTextSize": "Tekst või nupud on raskesti kasutatavad: muutke teksti suurust oma telefoni seadetes. Rakendus järgib seda.",
   "helpReachHeading": "Võtke meiega ühendust",
-  "helpReachEmail": "Võite saata e-kirja aadressile {email}. Kopeerige aadress, sest rakendus ei ava teie e-posti. Või saatke allpool märkus või probleemiteade. Te näete täpselt, mis saadetakse. Midagi ei saadeta automaatselt.",
+  "helpReachEmail": "Võite saata e-kirja aadressile {email}. Kopeerige aadress, sest rakendus ei ava teie e-posti. Või saatke allpool märkus või probleemiteade. Te näete täpselt, mis saadetakse. Märkus või teade saadetakse ainult siis, kui otsustate selle saata.",
   "helpOnlineHelp": "Veebiabi, kui olete ühenduses (kopeerige see brauserisse; rakendus ei ava seda):",
   "helpPolicyLinks": "Privaatsuspoliitika ja kasutustingimused (samuti ainult kopeerimiseks; rakendus ei ava neid):",
   "helpWriteNote": "Kirjuta märkus",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Golden Momentsi kontot ega pere fotode serverit ei ole. Kui valite pere fotod, hoiab rakendus tööks vajalikke koopiaid selles seadmes. Seadme varukoopiad võivad need koopiad sisaldada.",
   "legalBuiltInPictures": "Võite kasutada sisseehitatud pilditegevusi ilma ühtegi isiklikku fotot valimata.",
   "legalPrivacyPolicyLink": "Mobiilirakenduse privaatsuspoliitika",
-  "legalPrivacyPolicyDescription": "Mis jääb teie seadmesse, välised teenused, tugi e-post ja andmete säilitamine.",
+  "legalPrivacyPolicyDescription": "Mis jääb teie seadmesse, kasutusstatistika, välised teenused, tugi e-post ja andmete säilitamine.",
   "legalPrivacyChoicesLink": "Privaatsusvalikud ja kustutamine",
   "legalPrivacyChoicesDescription": "Kuidas eemaldada kohalikke koopiaid algseid fotosid eemaldamata ja hallata seadme varukoopiaid.",
   "legalTermsLink": "Tingimused ja rakenduse litsents",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Neid märkmeid ei saanud selles seadmes salvestada. Saate need siiski praegu jagada.",
   "todayNotesHeading": "Teie märkmed",
   "todayNotesEmpty": "Siin pole veel midagi. Pärast millegi proovimist puudutage, kuidas läks, ja see ilmub siia päevade kaupa.",
-  "todayNotesPrivacy": "Teie märkmed jäävad sellesse seadmesse. Meile ei saadeta midagi. Rakenduse kustutamine kustutab need.",
+  "todayNotesPrivacy": "Teie märkmed jäävad sellesse seadmesse. Neid ei saadeta meile kunagi. Rakenduse kustutamine kustutab need.",
   "todayRemove": "Eemalda",
   "todayShare": "Jaga märkmeid vastuvõtu jaoks",
   "todayShareTitle": "Märkmed vastuvõtule kaasa võtmiseks",
@@ -498,5 +498,9 @@
   "nudgeR3": "Ikka siin, ikka lihtne. Üks pilt, kui teile sobib.",
   "nudgeL1": "See on praegu viimane märguanne. Avage rakendus, millal tahes, ja need algavad uuesti.",
   "nudgeL2": "Märguanded peatuvad siin, et need kunagi kuhjuks. Pildid jäävad.",
-  "momentsLoadingLine": "Valmistame tänast päeva ette"
+  "momentsLoadingLine": "Valmistame tänast päeva ette",
+  "telemetryHeading": "Kasutusstatistika",
+  "telemetrySwitchTitle": "Jaga anonüümset kasutusstatistikat",
+  "telemetrySwitchSubtitle": "Loeb, mitu korda rakendust avatakse ja kui kaua seda kasutate. Mitte kunagi midagi, mida kirjutate või valite.",
+  "telemetryExplain": "Rakendus saadab anonüümset kasutusstatistikat meie enda serverisse: millal rakendus avatakse ja kui kauaks. See ei ole teiega seotud ning seda ei kasutata jälgimiseks. See ei sisalda kunagi midagi, mida rakenduses kirjutate või valite, näiteks fotosid, märkmeid või vastuseid. See on alguses sisse lülitatud. Võite selle igal ajal välja lülitada, siis rakendus enam ei saada."
 }
