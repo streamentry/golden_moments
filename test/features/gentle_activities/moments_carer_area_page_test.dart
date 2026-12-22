@@ -41,7 +41,6 @@ class _Home extends StatelessWidget {
 Widget _area({bool showReminder = false, Future<int> Function()? count}) =>
     MomentsCarerAreaPage(
       showReminder: showReminder,
-      onOtherActivities: () => _calls.add('other'),
       countPhotos: count ?? () async => 0,
       photoDirectory: () async => _photoDir,
       sharer: (_) async {
@@ -116,10 +115,11 @@ void main() {
       'Language · Display · Privacy',
       'Help and contact',
       'Share the app',
-      'Other activities',
     ]) {
       expect(find.text(row), findsOneWidget, reason: row);
     }
+    // The old menu is not part of the redesign.
+    expect(find.text('Other activities'), findsNothing);
     // Values: the default level, ideas on, three photos saved.
     expect(find.text('1 · 4 face up'), findsOneWidget);
     expect(find.text('On'), findsOneWidget);
@@ -185,7 +185,6 @@ void main() {
       tester,
       area: MomentsCarerAreaPage(
         showReminder: true,
-        onOtherActivities: () {},
         countPhotos: () async => 0,
         photoDirectory: () async => _photoDir,
       ),
@@ -204,13 +203,11 @@ void main() {
     }
   });
 
-  testWidgets('Share the app and Other activities call out', (tester) async {
+  testWidgets('Share the app calls out', (tester) async {
     await _pump(tester);
     await tester.tap(find.text('Share the app'));
     await tester.pump();
-    await tester.tap(find.text('Other activities'));
-    await tester.pump();
-    expect(_calls, ['share', 'other']);
+    expect(_calls, ['share']);
   });
 
   testWidgets('Language, Display and Privacy open their pages', (tester) async {
@@ -285,7 +282,6 @@ void main() {
     // No photos and no interests.
     expect(find.text('Chưa có'), findsNWidgets(2));
     expect(find.text('Sở thích của họ'), findsOneWidget);
-    expect(find.text('Hoạt động khác'), findsOneWidget);
     expect(find.text('Xong'), findsOneWidget);
   });
 
