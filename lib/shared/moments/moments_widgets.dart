@@ -1174,6 +1174,10 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     const inner = gmMRadiusTile - gmMFoilRim;
+    final shade = scheme.surfaceContainerLowest;
+    // Large words climb out of the hi-fi's fade into the bright picture, so
+    // the shade then stands behind all of them.
+    final large = MediaQuery.textScalerOf(context).scale(1) > 1.3;
     final picture = Stack(
       fit: StackFit.expand,
       children: [
@@ -1189,20 +1193,21 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
           painter: MomentsFoilSweepPainter(cycle: _cycle, holo: _holo),
         ),
         // The bottom fades into the sheet green under the words.
-        DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [
-                scheme.surfaceContainerLowest.withValues(alpha: 0),
-                scheme.surfaceContainerLowest.withValues(alpha: 0),
-                scheme.surfaceContainerLowest.withValues(alpha: 0.92),
-              ],
-              stops: const [0, 0.45, 1],
+        if (!large)
+          DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [
+                  shade.withValues(alpha: 0),
+                  shade.withValues(alpha: 0),
+                  shade.withValues(alpha: 0.92),
+                ],
+                stops: const [0, 0.45, 1],
+              ),
             ),
           ),
-        ),
       ],
     );
     final words = Padding(
@@ -1271,9 +1276,34 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
                 ),
                 Positioned.fill(child: picture),
                 Positioned.fill(
-                  child: Align(
-                    alignment: AlignmentDirectional.bottomStart,
-                    child: words,
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.end,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (large) ...[
+                        SizedBox(
+                          height: gmMSheetInset,
+                          child: DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: LinearGradient(
+                                begin: Alignment.topCenter,
+                                end: Alignment.bottomCenter,
+                                colors: [
+                                  shade.withValues(alpha: 0),
+                                  shade.withValues(alpha: 0.85),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ),
+                        ColoredBox(
+                          key: const ValueKey('foil-words-shade'),
+                          color: shade.withValues(alpha: 0.85),
+                          child: words,
+                        ),
+                      ] else
+                        words,
+                    ],
                   ),
                 ),
               ],

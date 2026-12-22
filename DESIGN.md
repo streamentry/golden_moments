@@ -1111,7 +1111,8 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   cards; the two full set scenes follow as wide foil cards (frame C7), one to
   a row on a phone, two on an iPad: the picture, with no wash of its own,
   under a 6 pt pastel rainbow rim and three still sparkles, with the name
-  (Charis 28) and one line on what moves and sounds at the bottom. A light
+  (Charis 28) and one line on what moves and sounds at the bottom. Above 130 %
+  text the green shade stands behind all the words, however high they climb. A light
   passes over each foil card as on a holographic trading card, crossing from
   the top start corner to the bottom end one in 2.4 s (ease in-out), then
   6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`). As on a
@@ -1241,7 +1242,8 @@ the page says so, offers Try again and, last, Clear all notes, and the moment pa
 lock their field and outcomes while the tries stay usable. While notes are read the
 page is silent; it never says "nothing yet" too early.
 
-**Plan my day** starts at the part of the day it is, for someone cared for.
+**Plan my day** starts at the part of the day the greeting on Home names, for someone
+cared for.
 Suggestions are dots with text; only activities have a chevron. "Me" has none.
 **Healthy habits** opens with what is not proven and never promises.
 

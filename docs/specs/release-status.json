@@ -22,6 +22,15 @@
       "status": "implemented_unverified",
       "evidence": []
     },
+    "moments_redesign": {
+      "status": "implemented_unverified",
+      "scope": "Behind the compile flag GM_REDESIGN, off by default; a normal build does not contain these screens. Player area, 48 scenes, daily moment, history, picture library, family photos, help for carers and language search are written and covered by widget tests, and were tried on iPhone 17 and iPad Pro 11 simulators. Not done: a real device, Android, VoiceOver, native-speaker and professional review of the texts.",
+      "evidence": [
+        "test/features/gentle_activities/moments_scene_list_view_test.dart",
+        "test/features/gentle_activities/moments_hardest_pages_test.dart",
+        "test/features/gentle_activities/moments_language_page_test.dart"
+      ]
+    },
     "legacy_library": {
       "status": "implemented_unverified",
       "evidence": []

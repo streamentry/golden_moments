@@ -151,6 +151,23 @@ void main() {
     expect(_chosen, contains('garden-pond'));
   });
 
+  testWidgets('at large text the shade stands behind every word of a foil '
+      'card', (tester) async {
+    final shade = find.byKey(const ValueKey('foil-words-shade'));
+    await _pump(tester);
+    expect(shade, findsNothing);
+    await _pump(tester, textScale: 2);
+    final behind = find.descendant(
+      of: find.byKey(const ValueKey('scene-garden-pond')),
+      matching: shade,
+    );
+    final title = find.descendant(
+      of: behind,
+      matching: find.text('Lawn and pond'),
+    );
+    expect(tester.getRect(behind).top, lessThan(tester.getRect(title).top));
+  });
+
   testWidgets('cards keep tap targets and lay out at 200% text', (
     tester,
   ) async {
