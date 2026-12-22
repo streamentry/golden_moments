@@ -2,7 +2,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
-import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -23,7 +22,7 @@ final _calls = <String>[];
 
 Future<void> _pump(
   WidgetTester tester, {
-  bool saved = true,
+  int? round,
   Size size = const Size(390, 844),
   double textScale = 1,
   Locale locale = const Locale('en'),
@@ -47,7 +46,9 @@ Future<void> _pump(
           area: GmMomentsArea.player,
         ),
         home: MomentsBreakView(
-          saved: saved,
+          scene: const AssetImage('assets/images/moments/scene_roses.jpg'),
+          round: round,
+          onStartRoundAgain: round == null ? null : () => _calls.add('again'),
           onCarryOn: () => _calls.add('carry on'),
           onGoHome: () => _calls.add('home'),
         ),
@@ -61,14 +62,16 @@ void main() {
   setUpAll(_loadMomentsFonts);
   setUp(_calls.clear);
 
-  testWidgets('shows the title, the saved line and both actions', (
+  testWidgets('shows the title and the actions, with no round outside Today', (
     tester,
   ) async {
     await _pump(tester);
-    expect(find.text('Let’s rest a while.'), findsOneWidget);
-    expect(find.text('Your place is saved.'), findsOneWidget);
+    expect(find.text('Having a rest.'), findsOneWidget);
+    // Outside Today: no round line and no restart.
+    expect(find.textContaining('is waiting'), findsNothing);
+    expect(find.text('Start this round again'), findsNothing);
     expect(find.text('Carry on'), findsOneWidget);
-    expect(find.text('Go to home'), findsOneWidget);
+    expect(find.text('Go home'), findsOneWidget);
     // One filled action, and it is Carry on.
     expect(find.byType(MomentsPrimaryButton), findsOneWidget);
     expect(
@@ -78,19 +81,22 @@ void main() {
       ),
       findsOneWidget,
     );
-    // Carry on comes first, above Go to home.
+    // Carry on comes first, above Go home.
     expect(
       tester.getTopLeft(find.text('Carry on')).dy,
-      lessThan(tester.getTopLeft(find.text('Go to home')).dy),
+      lessThan(tester.getTopLeft(find.text('Go home')).dy),
     );
   });
 
-  testWidgets('never claims a save that did not happen', (tester) async {
-    await _pump(tester, saved: false);
-    expect(find.text('Let’s rest a while.'), findsOneWidget);
-    expect(find.text('Your place is saved.'), findsNothing);
-    expect(find.text('Carry on'), findsOneWidget);
-    expect(find.text('Go to home'), findsOneWidget);
+  testWidgets('in Today it names the waiting round and can restart it', (
+    tester,
+  ) async {
+    await _pump(tester, round: 2);
+    expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
+    await tester.tap(find.text('Start this round again'));
+    expect(_calls, ['again']);
+    // Still one filled action.
+    expect(find.byType(MomentsPrimaryButton), findsOneWidget);
   });
 
   testWidgets('has no timer, warning or quit wording', (tester) async {
@@ -103,14 +109,13 @@ void main() {
   testWidgets('each button calls its own action', (tester) async {
     await _pump(tester);
     await tester.tap(find.text('Carry on'));
-    await tester.tap(find.text('Go to home'));
+    await tester.tap(find.text('Go home'));
     expect(_calls, ['carry on', 'home']);
   });
 
   testWidgets('Vietnamese copy is used in Vietnamese', (tester) async {
     await _pump(tester, locale: const Locale('vi'));
-    expect(find.text('Mình nghỉ một chút nhé.'), findsOneWidget);
-    expect(find.text('Chỗ đang chơi đã được lưu.'), findsOneWidget);
+    expect(find.text('Đang nghỉ một chút.'), findsOneWidget);
     expect(find.text('Chơi tiếp'), findsOneWidget);
     expect(find.text('Về trang chính'), findsOneWidget);
   });
@@ -120,10 +125,10 @@ void main() {
     final handle = tester.ensureSemantics();
     await _pump(tester);
     expect(
-      tester.getSemantics(find.text('Let’s rest a while.')),
-      matchesSemantics(isHeader: true, label: 'Let’s rest a while.'),
+      tester.getSemantics(find.text('Having a rest.')),
+      matchesSemantics(isHeader: true, label: 'Having a rest.'),
     );
-    for (final label in ['Carry on', 'Go to home']) {
+    for (final label in ['Carry on', 'Go home']) {
       expect(find.bySemanticsLabel(label), findsOneWidget, reason: label);
       expect(
         tester
@@ -138,7 +143,8 @@ void main() {
       (w) =>
           w is DecoratedBox &&
           w.decoration is BoxDecoration &&
-          (w.decoration as BoxDecoration).image?.image == momentsHomeScene,
+          (w.decoration as BoxDecoration).image?.image ==
+              const AssetImage('assets/images/moments/scene_roses.jpg'),
     );
     expect(scene, findsOneWidget);
     expect(
@@ -161,11 +167,11 @@ void main() {
           await _pump(tester, size: size, textScale: scale);
           expect(tester.takeException(), isNull);
           await tester.scrollUntilVisible(
-            find.text('Go to home'),
+            find.text('Go home'),
             100,
             scrollable: find.byType(Scrollable).first,
           );
-          expect(find.text('Go to home').hitTestable(), findsOneWidget);
+          expect(find.text('Go home').hitTestable(), findsOneWidget);
         });
       }
     }
@@ -183,7 +189,7 @@ void main() {
     testWidgets('on a phone at 100% nothing needs scrolling', (tester) async {
       await _pump(tester);
       expect(find.text('Carry on').hitTestable(), findsOneWidget);
-      expect(find.text('Go to home').hitTestable(), findsOneWidget);
+      expect(find.text('Go home').hitTestable(), findsOneWidget);
     });
   });
 
@@ -205,7 +211,7 @@ void main() {
       final carryOn = tester.getRect(find.byType(MomentsPrimaryButton));
       expect(carryOn.left, greaterThanOrEqualTo(590));
       expect(carryOn.width, lessThanOrEqualTo(gmMTabletSideColumn));
-      final title = tester.getRect(find.text('Let’s rest a while.'));
+      final title = tester.getRect(find.text('Having a rest.'));
       expect(title.bottom, lessThan(carryOn.top));
     });
 

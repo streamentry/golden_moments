@@ -19,6 +19,12 @@ bool _isPlayer(BuildContext context) =>
 
 /// Text that follows the system text size up to its role's Dynamic Type cap
 /// (`gmMCap…`). It never truncates: long text wraps and the parent grows.
+///
+/// With [carer] the text follows the carer-area policy instead: every role
+/// scales as far as body text does ([gmMCarerTextScaleMax]), so a title is
+/// never smaller than the rows under it, but never so far that one of its
+/// words would not fit the line, so a word is never split in the middle. It
+/// measures its width, so it cannot sit in an intrinsic-size parent.
 class MomentsCappedText extends StatelessWidget {
   const new(
     this.data, {
@@ -26,24 +32,74 @@ class MomentsCappedText extends StatelessWidget {
     required this.style,
     required this.cap,
     this.textAlign,
+    this.carer = false,
   });
 
   final String data;
   final TextStyle? style;
   final double cap;
   final TextAlign? textAlign;
+  final bool carer;
 
   @override
   Widget build(BuildContext context) {
     final size = style?.fontSize ?? gmMCapSmall;
-    return Text(
-      data,
-      style: style,
-      textAlign: textAlign,
-      textScaler: MediaQuery.textScalerOf(context)
-          .clamp(maxScaleFactor: cap / size),
+    final base = cap / size;
+    if (!carer) {
+      return Text(
+        data,
+        style: style,
+        textAlign: textAlign,
+        textScaler: MediaQuery.textScalerOf(context)
+            .clamp(maxScaleFactor: base),
+      );
+    }
+    final policy = math.max(base, gmMCarerTextScaleMax);
+    return LayoutBuilder(
+      builder: (context, box) {
+        var factor = policy;
+        if (box.hasBoundedWidth) {
+          final fit = _wholeWordFactor(
+            data,
+            style,
+            box.maxWidth,
+            Directionality.of(context),
+          );
+          factor = math.min(factor, math.max(1, fit));
+        }
+        return Text(
+          data,
+          style: style,
+          textAlign: textAlign,
+          textScaler: MediaQuery.textScalerOf(context)
+              .clamp(maxScaleFactor: factor),
+        );
+      },
     );
   }
+}
+
+/// How many times larger than its natural size the longest word of [text]
+/// can be drawn and still fit [width].
+double _wholeWordFactor(
+  String text,
+  TextStyle? style,
+  double width,
+  TextDirection direction,
+) {
+  var widest = 1.0;
+  for (final word in text.split(RegExp(r'\s+'))) {
+    if (word.isEmpty) continue;
+    final painter = TextPainter(
+      text: TextSpan(text: word, style: style),
+      textDirection: direction,
+      textScaler: TextScaler.noScaling,
+    )..layout();
+    widest = math.max(widest, painter.width);
+    painter.dispose();
+  }
+  // A little room, so a word that only just fits is never split by rounding.
+  return width / widest * 0.96;
 }
 
 /// One pressable block: fill, optional 4 pt solid ledge, optional outline,
@@ -346,12 +402,22 @@ class MomentsSecondaryButton extends StatelessWidget {
 
 /// A quiet secondary action ("Hide"): a 2 pt outline in the area's text
 /// colour, no fill, at least 56 high. Works in both areas.
+///
+/// The label is as large as a filled button's; [compact] keeps the small
+/// label for a control that sits beside text ("Hide", "Show").
 class MomentsOutlineButton extends StatelessWidget {
-  const new({required this.label, super.key, this.onTap, this.icon});
+  const new({
+    required this.label,
+    super.key,
+    this.onTap,
+    this.icon,
+    this.compact = false,
+  });
 
   final String label;
   final VoidCallback? onTap;
   final GmMIcon? icon;
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -372,8 +438,11 @@ class MomentsOutlineButton extends StatelessWidget {
         child: _IconLabel(
           label: label,
           icon: icon,
-          style: Theme.of(context).textTheme.labelSmall,
-          cap: gmMCapSmall,
+          // The same label size and weight as the filled button.
+          style: compact
+              ? Theme.of(context).textTheme.labelSmall
+              : Theme.of(context).textTheme.labelLarge,
+          cap: compact ? gmMCapSmall : gmMCapButton,
           color: color,
         ),
       ),
@@ -385,11 +454,21 @@ class MomentsOutlineButton extends StatelessWidget {
 /// 56 high); without it, a status label ("Round 1 of 3": no ledge, at least
 /// 48 high, not announced as a button).
 class MomentsChip extends StatelessWidget {
-  const new({required this.label, super.key, this.icon, this.onTap});
+  const new({
+    required this.label,
+    super.key,
+    this.icon,
+    this.onTap,
+    this.minHeight = gmTargetMin,
+  });
 
   final String label;
   final GmMIcon? icon;
   final VoidCallback? onTap;
+
+  /// The least height of a status chip (a button is at least 56 anyway), so
+  /// it can match the button it sits beside.
+  final double minHeight;
 
   @override
   Widget build(BuildContext context) {
@@ -410,7 +489,7 @@ class MomentsChip extends StatelessWidget {
     );
     if (onTap == null) {
       return Container(
-        constraints: const BoxConstraints(minHeight: gmTargetMin),
+        constraints: BoxConstraints(minHeight: minHeight),
         padding: padding,
         decoration: ShapeDecoration(
           color: scheme.surface,
@@ -502,10 +581,12 @@ enum MomentsTileState {
   /// Resting: dark tile, picture and white label.
   idle,
 
-  /// The first pick of a pair: white tile, dark label and a tick badge.
+  /// Picked but not yet matched (one tile, or both after a mismatch): white
+  /// tile and dark label. No badge: a tick means matched only.
   selected,
 
-  /// Part of a found pair: resting colours plus a gold tick badge.
+  /// Part of a found pair: the picture dimmed and a gold tick badge, so a
+  /// match is never shown by colour alone.
   matched,
 
   /// Faded by the optional idle hint; still visible and tappable.
@@ -544,11 +625,21 @@ class MomentsPictureTile extends StatelessWidget {
     final selected = state == MomentsTileState.selected;
     final labelColor = selected ? scheme.onInverseSurface : scheme.onSurface;
 
-    final picture = ClipRRect(
+    final matched = state == MomentsTileState.matched;
+    Widget picture = ClipRRect(
       borderRadius: BorderRadius.circular(gmMRadiusTileImage),
       child: ColoredBox(
         color: faceDown ? scheme.surfaceContainerHigh : gmMPlayerTextSecondary,
-        child: faceDown || image == null
+        child: faceDown
+            ? CustomPaint(
+                painter: _TileBackPainter(
+                  base: scheme.surfaceContainerHigh,
+                  lattice: scheme.outlineVariant,
+                  ring: scheme.primary,
+                ),
+                child: const SizedBox.expand(),
+              )
+            : image == null
             ? const SizedBox.expand()
             : Image(
                 image: image!,
@@ -559,6 +650,7 @@ class MomentsPictureTile extends StatelessWidget {
               ),
       ),
     );
+    if (matched) picture = Opacity(opacity: gmMDimmedOpacity, child: picture);
 
     Widget tile = _Pressable(
       fill: selected ? scheme.inverseSurface : scheme.surfaceContainerHighest,
@@ -593,7 +685,7 @@ class MomentsPictureTile extends StatelessWidget {
       ),
     );
 
-    if (selected || state == MomentsTileState.matched) {
+    if (matched) {
       tile = Stack(
         children: [
           tile,
@@ -601,12 +693,7 @@ class MomentsPictureTile extends StatelessWidget {
             top: gmMTileInset,
             end: gmMTileInset,
             child: ExcludeSemantics(
-              child: _Badge(
-                fill: selected
-                    ? scheme.surfaceContainerHighest
-                    : scheme.tertiary,
-                tick: selected ? scheme.onSurface : scheme.onTertiary,
-              ),
+              child: _Badge(fill: scheme.tertiary, tick: scheme.onTertiary),
             ),
           ),
         ],
@@ -630,6 +717,62 @@ class MomentsPictureTile extends StatelessWidget {
       },
     );
   }
+}
+
+/// The back of a face-down tile: a quiet diamond lattice with a gold-ringed
+/// emblem in the middle, so it reads as a card waiting to be turned and not
+/// as an empty slot. Gold is a shape here, never text.
+class _TileBackPainter extends CustomPainter {
+  const new({required this.base, required this.lattice, required this.ring});
+
+  final Color base;
+  final Color lattice;
+  final Color ring;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final line = Paint()
+      ..color = lattice
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = gmMStrokeHairline * 2;
+    final step = size.shortestSide / 6;
+    for (var d = -size.height; d < size.width; d += step) {
+      canvas
+        ..drawLine(Offset(d, 0), Offset(d + size.height, size.height), line)
+        ..drawLine(Offset(d, size.height), Offset(d + size.height, 0), line);
+    }
+    final centre = size.center(Offset.zero);
+    final radius = size.shortestSide * 0.2;
+    // The emblem sits on a plain disc so the lattice does not cross it.
+    canvas
+      ..drawCircle(centre, radius, Paint()..color = base)
+      ..drawCircle(
+        centre,
+        radius,
+        Paint()
+          ..color = ring
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = gmMStrokeSelected * 0.75,
+      );
+    // Two soft petals inside the ring.
+    final petal = Paint()..color = ring;
+    final r = radius * 0.4;
+    canvas
+      ..drawCircle(centre + Offset(-r * 0.6, -r * 0.15), r, petal)
+      ..drawCircle(centre + Offset(r * 0.6, -r * 0.15), r, petal)
+      ..drawPath(
+        Path()
+          ..moveTo(centre.dx - r * 1.5, centre.dy + r * 0.2)
+          ..lineTo(centre.dx, centre.dy + r * 1.45)
+          ..lineTo(centre.dx + r * 1.5, centre.dy + r * 0.2)
+          ..close(),
+        petal,
+      );
+  }
+
+  @override
+  bool shouldRepaint(_TileBackPainter old) =>
+      old.base != base || old.lattice != lattice || old.ring != ring;
 }
 
 class _Badge extends StatelessWidget {
@@ -700,23 +843,69 @@ class MomentsActivityTile extends StatelessWidget {
 /// A theme card on the theme picker: dark tile with a ledge, the theme's
 /// scene picture cover-cropped in a rounded frame and its name below, which
 /// wraps rather than truncating. Announced as a button named by [label].
+///
+/// By default the picture is square and room for two lines of name is kept.
+/// With [expand] (the phone picker, as in the hi-fi) the picture fills
+/// whatever height the card is given and the name keeps [labelLines] lines,
+/// the most any card in its row needs, so the pictures of a row line up.
 class MomentsThemeCard extends StatelessWidget {
   const new({
     required this.label,
     required this.image,
     required this.onTap,
     super.key,
+    this.expand = false,
+    this.labelLines = 2,
   });
 
   final String label;
   final ImageProvider image;
   final VoidCallback? onTap;
+  final bool expand;
+  final int labelLines;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final labelStyle = Theme.of(context).textTheme.titleMedium
         ?.copyWith(color: scheme.onSurface);
+    final picture = ClipRRect(
+      borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+      child: ColoredBox(
+        color: scheme.surfaceContainerHigh,
+        child: Image(
+          image: image,
+          fit: BoxFit.cover,
+          excludeFromSemantics: true,
+          // A missing picture leaves a plain frame, never a broken image.
+          errorBuilder: (_, _, _) => const SizedBox.expand(),
+        ),
+      ),
+    );
+    // Room for [labelLines] lines is always kept, so a short name and a
+    // wrapping one give cards of the same height and a picker that swaps
+    // its themes never shifts. A shorter name sits in the middle of it.
+    final name = Stack(
+      alignment: Alignment.center,
+      children: [
+        Opacity(
+          opacity: 0,
+          child: ExcludeSemantics(
+            child: MomentsCappedText(
+              List.filled(labelLines - 1, '\n').join(),
+              style: labelStyle,
+              cap: gmMCapLabel,
+            ),
+          ),
+        ),
+        MomentsCappedText(
+          label,
+          style: labelStyle,
+          cap: gmMCapLabel,
+          textAlign: TextAlign.center,
+        ),
+      ],
+    );
     return _Pressable(
       fill: scheme.surfaceContainerHighest,
       pressedFill: scheme.surfaceContainerHigh,
@@ -729,52 +918,15 @@ class MomentsThemeCard extends StatelessWidget {
       semanticsLabel: label,
       excludeChildSemantics: true,
       child: Column(
-        mainAxisSize: MainAxisSize.min,
+        mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          AspectRatio(
-            aspectRatio: 1,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
-              child: ColoredBox(
-                color: scheme.surfaceContainerHigh,
-                child: Image(
-                  image: image,
-                  fit: BoxFit.cover,
-                  excludeFromSemantics: true,
-                  // A missing picture leaves a plain frame, never a broken
-                  // image.
-                  errorBuilder: (_, _, _) => const SizedBox.expand(),
-                ),
-              ),
-            ),
-          ),
+          if (expand)
+            Expanded(child: picture)
+          else
+            AspectRatio(aspectRatio: 1, child: picture),
           const SizedBox(height: gmMStackTight),
-          // Room for two lines is always kept, so a short name and a
-          // wrapping one give cards of the same height and a picker that
-          // swaps its themes never shifts. A one-line name sits in the
-          // middle of that room.
-          Stack(
-            alignment: Alignment.center,
-            children: [
-              Opacity(
-                opacity: 0,
-                child: ExcludeSemantics(
-                  child: MomentsCappedText(
-                    '\n',
-                    style: labelStyle,
-                    cap: gmMCapLabel,
-                  ),
-                ),
-              ),
-              MomentsCappedText(
-                label,
-                style: labelStyle,
-                cap: gmMCapLabel,
-                textAlign: TextAlign.center,
-              ),
-            ],
-          ),
+          name,
         ],
       ),
     );
@@ -953,6 +1105,13 @@ class MomentsCarerRow extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     final tap = disabled ? null : onTap;
+    // At large text the value goes under the title, so neither is squeezed
+    // into half a line and a word is never split.
+    final stacked =
+        value != null &&
+        trailing == null &&
+        selected == null &&
+        MediaQuery.textScalerOf(context).scale(19) / 19 >= gmMCarerStackedScale;
     final Widget? trailingWidget;
     if (trailing != null) {
       trailingWidget = trailing;
@@ -964,6 +1123,10 @@ class MomentsCarerRow extends StatelessWidget {
             ? MomentsIcon(GmMIcon.check, color: scheme.primary)
             : null,
       );
+    } else if (stacked) {
+      trailingWidget = tap == null
+          ? null
+          : MomentsIcon(GmMIcon.chevronRight, color: scheme.onSurfaceVariant);
     } else if (value != null || tap != null) {
       trailingWidget = Row(
         mainAxisSize: MainAxisSize.min,
@@ -972,6 +1135,7 @@ class MomentsCarerRow extends StatelessWidget {
             Flexible(
               child: MomentsCappedText(
                 value!,
+                carer: true,
                 style: text.bodyLarge?.copyWith(
                   color: scheme.onSurfaceVariant,
                   fontWeight: FontWeight.w400,
@@ -990,51 +1154,96 @@ class MomentsCarerRow extends StatelessWidget {
     } else {
       trailingWidget = null;
     }
-    final content = Row(
-      children: [
-        if (leadingIcon != null) ...[
-          MomentsIcon(leadingIcon!, color: scheme.primary),
-          const SizedBox(width: gmMStack),
-        ],
-        Expanded(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              MomentsCappedText(
-                title,
-                style: text.bodyLarge?.copyWith(
-                  color: scheme.onSurface,
-                  fontWeight: current ? FontWeight.w700 : null,
-                  fontVariations: current
-                      ? const [FontVariation.weight(700)]
-                      : null,
-                ),
-                cap: gmMCapBody,
-              ),
-              if (subtitle != null)
-                MomentsCappedText(
-                  subtitle!,
-                  style: text.bodySmall?.copyWith(
-                    color: scheme.onSurfaceVariant,
-                    fontWeight: FontWeight.w400,
-                    fontVariations: const [FontVariation.weight(400)],
-                  ),
-                  cap: gmMCapSmall,
-                ),
-            ],
-          ),
-        ),
-        if (trailingWidget != null) ...[
-          const SizedBox(width: gmMStack),
-          // At most half the line, so a long value wraps beside its title.
-          ConstrainedBox(
-            constraints: BoxConstraints(maxWidth: maxTrailing),
-            child: trailingWidget,
-          ),
-        ],
-      ],
+    final titleText = MomentsCappedText(
+      title,
+      carer: true,
+      style: text.bodyLarge?.copyWith(
+        color: scheme.onSurface,
+        fontWeight: current ? FontWeight.w700 : null,
+        fontVariations: current ? const [FontVariation.weight(700)] : null,
+      ),
+      cap: gmMCapBody,
     );
+    final subtitleText = subtitle == null
+        ? null
+        : MomentsCappedText(
+            subtitle!,
+            carer: true,
+            style: text.bodySmall?.copyWith(
+              color: scheme.onSurfaceVariant,
+              fontWeight: FontWeight.w400,
+              fontVariations: const [FontVariation.weight(400)],
+            ),
+            cap: gmMCapSmall,
+          );
+    final valueText = !stacked
+        ? null
+        : MomentsCappedText(
+            value!,
+            carer: true,
+            style: text.bodyLarge?.copyWith(
+              color: scheme.onSurfaceVariant,
+              fontWeight: FontWeight.w400,
+              fontVariations: const [FontVariation.weight(400)],
+            ),
+            cap: gmMCapBody,
+          );
+    final Widget content;
+    if (stacked) {
+      content = Row(
+        children: [
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // The icon and the title share the first line.
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (leadingIcon != null) ...[
+                      MomentsIcon(leadingIcon!, color: scheme.primary),
+                      const SizedBox(width: gmMStack),
+                    ],
+                    Expanded(child: titleText),
+                  ],
+                ),
+                ?subtitleText,
+                ?valueText,
+              ],
+            ),
+          ),
+          if (trailingWidget != null) ...[
+            const SizedBox(width: gmMStack),
+            trailingWidget,
+          ],
+        ],
+      );
+    } else {
+      content = Row(
+        children: [
+          if (leadingIcon != null) ...[
+            MomentsIcon(leadingIcon!, color: scheme.primary),
+            const SizedBox(width: gmMStack),
+          ],
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [titleText, ?subtitleText],
+            ),
+          ),
+          if (trailingWidget != null) ...[
+            const SizedBox(width: gmMStack),
+            // At most half the line, so a long value wraps beside its title.
+            ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: maxTrailing),
+              child: trailingWidget,
+            ),
+          ],
+        ],
+      );
+    }
     const padding = EdgeInsets.symmetric(
       horizontal: gmMBoxInset,
       vertical: gmMStackTight,
@@ -1091,6 +1300,7 @@ class MomentsCarerGroupLabel extends StatelessWidget {
         header: true,
         child: MomentsCappedText(
           label,
+          carer: true,
           style: Theme.of(context).textTheme.labelSmall
               ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),
           cap: gmMCapSmall,
@@ -1145,10 +1355,12 @@ class MomentsCarerButton extends StatelessWidget {
 
 // ── First run ──────────
 
-/// A choice card of the first run (`GM_REDESIGN`, carer look): a person's
-/// illustration on the start side (about 40% of the card), then a bold label
-/// and one line under it. One button, announced as the label and the line.
-/// The illustration is decorative.
+/// A choice card of the first run (`GM_REDESIGN`, carer look), as in the
+/// hi-fi: cream-gold all over with a gold-brown line and ledge. A person's
+/// illustration, a square taller than the card, stands on the start side
+/// with its feet below the bottom edge; a bold label and one line sit beside
+/// it. One button, announced as the label and the line. The illustration is
+/// decorative.
 class MomentsChoiceCard extends StatelessWidget {
   const new({
     required this.label,
@@ -1164,162 +1376,125 @@ class MomentsChoiceCard extends StatelessWidget {
   final ImageProvider illustration;
   final VoidCallback? onTap;
 
-  /// Words on top and the picture under them, the person standing on the
-  /// card's bottom edge (iPad grid), instead of the picture beside the words.
+  /// Words on top and the person under them, standing on the card's bottom
+  /// edge (iPad grid), instead of the person beside the words.
   final bool stacked;
+
+  /// The card's least height inside its line (the line takes its own room).
+  static const double _inner = gmMChoiceMinHeight - 2 * gmMStrokeChoice;
+
+  Widget _figure() => Image(
+    image: illustration,
+    width: gmMChoiceFigure,
+    height: gmMChoiceFigure,
+    fit: BoxFit.contain,
+    alignment: Alignment.bottomCenter,
+    excludeFromSemantics: true,
+    // A missing picture leaves a gap, never a broken image.
+    errorBuilder: (_, _, _) =>
+        const SizedBox.square(dimension: gmMChoiceFigure),
+  );
+
+  Widget _words(TextTheme text, ColorScheme scheme, {required bool centred}) {
+    final align = centred ? TextAlign.center : TextAlign.start;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: centred
+          ? CrossAxisAlignment.center
+          : CrossAxisAlignment.start,
+      children: [
+        MomentsCappedText(
+          label,
+          textAlign: align,
+          style: text.titleMedium?.copyWith(color: scheme.onSurface),
+          cap: gmMCapLabel,
+        ),
+        const SizedBox(height: gmMLedge),
+        MomentsCappedText(
+          line,
+          textAlign: align,
+          // The hi-fi's 17 pt line: the small role, in the regular weight.
+          style: text.bodySmall?.copyWith(
+            color: scheme.onSurfaceVariant,
+            fontWeight: FontWeight.w400,
+            // One variable font: the weight axis has to follow.
+            fontVariations: [FontVariation.weight(FontWeight.w400.value * 1.0)],
+          ),
+          cap: gmMCapSmall,
+        ),
+      ],
+    );
+  }
+
+  Widget _card(ColorScheme scheme, Widget child) => _Pressable(
+    fill: scheme.secondaryFixed,
+    pressedFill: scheme.secondaryFixedDim,
+    edge: scheme.onSecondaryFixedVariant,
+    outline: scheme.onSecondaryFixedVariant,
+    outlineWidth: gmMStrokeChoice,
+    onTap: onTap,
+    radius: gmMRadiusTile,
+    minHeight: gmMChoiceMinHeight,
+    semanticsLabel: '$label, $line',
+    excludeChildSemantics: true,
+    child: ClipRRect(
+      borderRadius: BorderRadius.circular(gmMRadiusTile),
+      child: child,
+    ),
+  );
 
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
-    if (stacked) return _stackedCard(context, text, scheme);
-    // The picture side is at most a square of the card's least height, so
-    // a wide card (iPad) never enlarges the person and crops their head.
-    return LayoutBuilder(
-      builder: (context, constraints) => _Pressable(
-        fill: scheme.surface,
-        pressedFill: scheme.primaryContainer,
-        edge: scheme.outlineVariant,
-        outline: scheme.outlineVariant,
-        onTap: onTap,
-        radius: gmMRadiusBox,
-        minHeight: gmMTileMin,
-        // The person stands on the card's bottom edge, as in the hi-fi: no
-        // inset on the picture side, so the illustration bleeds to the edge.
-        padding: const EdgeInsetsDirectional.only(end: gmMStack),
-        semanticsLabel: '$label, $line',
-        excludeChildSemantics: true,
-        // The card is as tall as its words need (at least a tile); the
-        // picture fills its side without adding height of its own.
-        child: IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+    if (stacked) {
+      // iPad grid: the words, then the person standing on the bottom edge.
+      return _card(
+        scheme,
+        Padding(
+          padding: const EdgeInsets.only(
+            top: gmMSheetInset,
+            left: gmMBoxInset,
+            right: gmMBoxInset,
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
             children: [
-              SizedBox(
-                width: math.min(constraints.maxWidth * 2 / 5, gmMTileMin),
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(minHeight: gmMTileMin),
-                  child: Stack(
-                    children: [
-                      Positioned.fill(
-                        child: ClipRRect(
-                          borderRadius:
-                              const BorderRadiusDirectional.horizontal(
-                                start: Radius.circular(gmMRadiusBox),
-                              ).resolve(Directionality.of(context)),
-                          child: Image(
-                            image: illustration,
-                            fit: BoxFit.cover,
-                            alignment: Alignment.bottomCenter,
-                            excludeFromSemantics: true,
-                            // A missing picture leaves a gap, never a broken
-                            // image.
-                            errorBuilder: (_, _, _) => const SizedBox.expand(),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-              const SizedBox(width: gmMBoxInset),
-              Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(vertical: gmMStack),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      MomentsCappedText(
-                        label,
-                        style: text.titleMedium?.copyWith(
-                          color: scheme.onSurface,
-                        ),
-                        cap: gmMCapLabel,
-                      ),
-                      const SizedBox(height: gmMLedge),
-                      MomentsCappedText(
-                        line,
-                        style: text.bodyLarge?.copyWith(
-                          color: scheme.onSurfaceVariant,
-                        ),
-                        cap: gmMCapBody,
-                      ),
-                    ],
-                  ),
-                ),
-              ),
+              _words(text, scheme, centred: true),
+              const SizedBox(height: gmMStack),
+              _figure(),
             ],
           ),
         ),
-      ),
-    );
-  }
-}
-
-extension on MomentsChoiceCard {
-  Widget _stackedCard(
-    BuildContext context,
-    TextTheme text,
-    ColorScheme scheme,
-  ) {
-    return _Pressable(
-      fill: scheme.surface,
-      pressedFill: scheme.primaryContainer,
-      edge: scheme.outlineVariant,
-      outline: scheme.outlineVariant,
-      onTap: onTap,
-      radius: gmMRadiusBox,
-      minHeight: gmMTileMin,
-      semanticsLabel: '$label, $line',
-      excludeChildSemantics: true,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
+      );
+    }
+    // Phone: the person on the start side, as tall as the figure square and
+    // centred on a card of at least 128, so their feet go past the bottom
+    // edge and are cut there; the card grows with its words, never with the
+    // picture.
+    return _card(
+      scheme,
+      Stack(
         children: [
-          Padding(
-            padding: const EdgeInsets.all(gmMBoxInset),
-            child: Column(
-              children: [
-                MomentsCappedText(
-                  label,
-                  textAlign: TextAlign.center,
-                  style: text.titleMedium?.copyWith(color: scheme.onSurface),
-                  cap: gmMCapLabel,
-                ),
-                const SizedBox(height: gmMLedge),
-                MomentsCappedText(
-                  line,
-                  textAlign: TextAlign.center,
-                  style: text.bodyLarge?.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
-                  cap: gmMCapBody,
-                ),
-              ],
-            ),
+          PositionedDirectional(
+            start: 0,
+            bottom: (_inner - gmMChoiceFigure) / 2,
+            child: _figure(),
           ),
-          // A fixed picture band, so the card is as tall as its words plus
-          // one tile, never as tall as the picture would like to be at the
-          // card's width. The whole person stands on the bottom edge.
-          SizedBox(
-            height: gmMTileMin,
-            child: ClipRRect(
-              borderRadius: const BorderRadius.vertical(
-                bottom: Radius.circular(gmMRadiusBox),
-              ),
-              // A square, centred: the person is never enlarged past it.
-              child: Align(
-                alignment: Alignment.bottomCenter,
-                child: SizedBox.square(
-                  dimension: gmMTileMin,
-                  child: Image(
-                    image: illustration,
-                    fit: BoxFit.cover,
-                    alignment: Alignment.bottomCenter,
-                    excludeFromSemantics: true,
-                    errorBuilder: (_, _, _) => const SizedBox.expand(),
-                  ),
+          Padding(
+            padding: const EdgeInsetsDirectional.only(
+              start: gmMChoiceFigure + gmMBoxInset,
+              end: gmMBoxInset,
+            ),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: _inner),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: gmMStack),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  widthFactor: 1,
+                  heightFactor: 1,
+                  child: _words(text, scheme, centred: false),
                 ),
               ),
             ),
@@ -1331,9 +1506,9 @@ extension on MomentsChoiceCard {
 }
 
 /// A picture tile that can be switched on or off (carer look): the painted
-/// object on cream with its label under it. Chosen: light-green fill, a 4 pt
-/// green inner line and a tick. The tile never changes size; the line is
-/// always 4 pt, only its colour differs. Announced as a button that is
+/// object whole on a cream band with its label under it. Unchosen: white
+/// with a fine divider line. Chosen: light-green fill, a 4 pt green line and
+/// a tick. The tile never changes size. Announced as a button that is
 /// selected or not.
 class MomentsInterestTile extends StatelessWidget {
   const new({
@@ -1356,14 +1531,18 @@ class MomentsInterestTile extends StatelessWidget {
       fill: selected ? scheme.primaryContainer : scheme.surface,
       pressedFill: scheme.primaryContainer,
       edge: scheme.outlineVariant,
-      // Unchosen: the line is there but in the fill colour, so it is unseen.
-      outline: selected ? scheme.primary : scheme.surface,
-      outlineWidth: gmMStrokeSelected,
+      // Unchosen: a fine divider line; chosen: the 4 pt green line. The
+      // inset gives back what the thinner line does not take, so the tile
+      // never changes size.
+      outline: selected ? scheme.primary : scheme.outlineVariant,
+      outlineWidth: selected ? gmMStrokeSelected : gmMStrokeChoice,
       onTap: onTap,
-      radius: gmMRadiusBox,
+      radius: gmMRadiusTile,
       minHeight: gmMTileMin,
       minWidth: gmMTileMin,
-      padding: const EdgeInsets.all(gmMTileInset),
+      padding: EdgeInsets.all(
+        gmMTileInset + (selected ? 0 : gmMStrokeSelected - gmMStrokeChoice),
+      ),
       selected: selected,
       semanticsLabel: label,
       excludeChildSemantics: true,
@@ -1371,15 +1550,20 @@ class MomentsInterestTile extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          AspectRatio(
-            aspectRatio: 1,
+          // A band of fixed height, as in the hi-fi, so all six tiles fit a
+          // phone screen; the picture is shown whole on cream, never cut.
+          SizedBox(
+            height: gmMInterestPhoto,
             child: ClipRRect(
               borderRadius: BorderRadius.circular(gmMRadiusTileImage),
-              child: Image(
-                image: image,
-                fit: BoxFit.cover,
-                excludeFromSemantics: true,
-                errorBuilder: (_, _, _) => const SizedBox.expand(),
+              child: ColoredBox(
+                color: scheme.surfaceContainerLowest,
+                child: Image(
+                  image: image,
+                  fit: BoxFit.contain,
+                  excludeFromSemantics: true,
+                  errorBuilder: (_, _, _) => const SizedBox.expand(),
+                ),
               ),
             ),
           ),

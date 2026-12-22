@@ -76,7 +76,7 @@ void main() {
       await tester.tap(find.text('Next'));
       await tester.pump();
     }
-    expect(find.text('That’s all for this theme.'), findsOneWidget);
+    expect(find.text('That’s all the music pictures.'), findsOneWidget);
     await tester.tap(find.text('Choose another theme'));
     await tester.pumpAndSettle();
     expect(find.text('Choose a theme'), findsOneWidget);
@@ -87,7 +87,7 @@ void main() {
       await tester.tap(find.text('Next'));
       await tester.pump();
     }
-    await tester.tap(find.text('Go to home'));
+    await tester.tap(find.text('Go home'));
     await tester.pumpAndSettle();
     expect(find.text('Home'), findsOneWidget);
     expect(find.text('Choose a theme'), findsNothing);

@@ -190,11 +190,14 @@ void main() {
         testWidgets('$size at ${scale * 100}% text, both sets', (tester) async {
           await _pump(tester, size: size, textScale: scale);
           expect(tester.takeException(), isNull);
-          await tester.scrollUntilVisible(
-            find.text('More themes'),
-            100,
-            scrollable: find.byType(Scrollable).first,
-          );
+          // A phone whose cards fit has nothing to scroll.
+          if (find.byType(Scrollable).evaluate().isNotEmpty) {
+            await tester.scrollUntilVisible(
+              find.text('More themes'),
+              100,
+              scrollable: find.byType(Scrollable).first,
+            );
+          }
           expect(find.text('More themes').hitTestable(), findsOneWidget);
           await tester.tap(find.text('More themes'));
           await tester.pump();
@@ -228,11 +231,42 @@ void main() {
 
     testWidgets('on a phone at 100% nothing needs scrolling', (tester) async {
       await _pump(tester);
-      final scrollable = tester.state<ScrollableState>(
-        find.byType(Scrollable).first,
-      );
-      expect(scrollable.position.maxScrollExtent, 0);
+      expect(find.byType(Scrollable), findsNothing);
       expect(find.text('More themes').hitTestable(), findsOneWidget);
+    });
+
+    testWidgets('on a phone the sheet reaches both edges and the bottom, '
+        'and the pictures stand upright', (tester) async {
+      await _pump(tester);
+      // No inset card: the sheet is the full width of the screen.
+      expect(find.byType(MomentsSheet), findsNothing);
+      final picture = tester.getSize(
+        find
+            .descendant(
+              of: find.byKey(const ValueKey('theme-card-0')),
+              matching: find.byType(Image),
+            )
+            .first,
+      );
+      expect(picture.height, greaterThan(picture.width));
+      // The More themes button sits near the bottom, under the cards.
+      expect(
+        tester.getRect(find.text('More themes')).top,
+        greaterThan(
+          tester.getRect(find.byKey(const ValueKey('theme-card-3'))).bottom,
+        ),
+      );
+    });
+
+    testWidgets('a later set names which themes are shown', (tester) async {
+      await _pump(tester);
+      expect(find.text('Picture pairs'), findsOneWidget);
+      await tester.tap(find.text('More themes'));
+      await tester.pump();
+      expect(find.text('Picture pairs · 5–8 of 8'), findsOneWidget);
+      await tester.tap(find.text('More themes'));
+      await tester.pump();
+      expect(find.text('Picture pairs'), findsOneWidget);
     });
 
     testWidgets('on an iPad the content is centred and at most the sheet '

@@ -98,7 +98,7 @@ class MomentsWhoPlaysView extends StatelessWidget {
         else
           for (final c in cards) ...[
             card(c),
-            const SizedBox(height: gmMBoxInset),
+            const SizedBox(height: gmMSection),
           ],
       ],
     );

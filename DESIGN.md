@@ -87,6 +87,9 @@ colors:
   moments-carer-focus: "#9B4900"
   moments-carer-selected-bg: "#EFFCE2"
   moments-carer-error: "#8F2D24"
+  moments-carer-choice: "#F6E7B0"
+  moments-carer-choice-pressed: "#EEDB97"
+  moments-carer-choice-edge: "#E6D18A"
   # Carer area – high-contrast overrides (only values that differ)
   moments-carer-bg-hc: "#FFFFFF"
   moments-carer-text-hc: "#001A08"
@@ -97,6 +100,7 @@ colors:
   moments-carer-focus-hc: "#0F2B18"
   moments-carer-selected-bg-hc: "#E0F6CB"
   moments-carer-error-hc: "#7A231B"
+  moments-carer-choice-edge-hc: "#4D4F3F"
   # Feedback colours (shared across both areas)
   moments-fb-error-text: "#8F2D24"
   moments-fb-error-bg: "#FBEAE6"
@@ -266,6 +270,10 @@ spacing:
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px
   moments-theme-more-max-width: 400px
+  # ── Moments first-run choice card ──────────────────────────────────────
+  moments-choice-min-height: 128px
+  moments-choice-figure: 148px
+  moments-interest-photo: 104px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
@@ -513,6 +521,17 @@ components:
     backgroundColor: "{colors.moments-carer-selected-bg}"
   moments-carer-error:
     backgroundColor: "{colors.moments-carer-error}"
+  # First-run "Who will play?" card: cream-gold, a gold-brown line and ledge
+  moments-carer-choice:
+    backgroundColor: "{colors.moments-carer-choice}"
+    textColor: "{colors.moments-carer-text}"
+    rounded: "{rounded.moments-tile}"
+    height: 128px
+  moments-carer-choice-pressed:
+    backgroundColor: "{colors.moments-carer-choice-pressed}"
+    textColor: "{colors.moments-carer-text}"
+  moments-carer-choice-edge:
+    backgroundColor: "{colors.moments-carer-choice-edge}"
   # Carer area – high-contrast overrides
   moments-carer-bg-hc:
     backgroundColor: "{colors.moments-carer-bg-hc}"
@@ -533,6 +552,8 @@ components:
     backgroundColor: "{colors.moments-carer-focus-hc}"
   moments-carer-error-hc:
     backgroundColor: "{colors.moments-carer-error-hc}"
+  moments-carer-choice-edge-hc:
+    backgroundColor: "{colors.moments-carer-choice-edge-hc}"
   # Feedback colours (shared across both areas)
   moments-fb-error:
     backgroundColor: "{colors.moments-fb-error-bg}"
@@ -934,6 +955,13 @@ Roboto and Fraunces remain bundled for the legacy default build.
 cap (59 pt) to aid legibility; titles and buttons are capped so controls stay
 on-screen at 200%. Caps are `gmMCap*` constants; apply by clamping
 `MediaQuery.textScaler` per role at the widget level.
+
+**Carer area.** Every role (titles, group labels, the back link, row text)
+scales as far as body text does (`gmMCarerTextScaleMax` = 59 / 19, about 3.1×),
+so a page title is never smaller than the rows under it. Where one word would
+not fit the line, the text stops at the size where it does, so a word is never
+split in the middle. From a text scale of 1.3 (`gmMCarerStackedScale`) a row
+puts its value on its own line under the title, with the chevron at the end.
 
 ### Controls
 

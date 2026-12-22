@@ -31,6 +31,7 @@ Widget _fakePairs(
   required List<ActivityPicture> pictures,
   required String? roundLabel,
   required VoidCallback onRoundFinished,
+  required VoidCallback onBoardComplete,
 }) {
   _rounds.add((
     key: sessionKey,
@@ -41,6 +42,7 @@ Widget _fakePairs(
     body: Column(
       children: [
         Text('pairs $sessionKey ${roundLabel ?? "no label"}'),
+        TextButton(onPressed: onBoardComplete, child: const Text('complete')),
         TextButton(onPressed: onRoundFinished, child: const Text('finish')),
       ],
     ),
@@ -143,7 +145,10 @@ void main() {
 
     await tester.tap(find.text('finish'));
     await tester.pumpAndSettle();
-    expect(find.text('Everything is back in the shed.'), findsOneWidget);
+    expect(find.text('All back in the shed.'), findsOneWidget);
+    // Its own idea, not the one the round's board asked.
+    expect(find.text('Ask: “What did you like to grow?”'), findsOneWidget);
+    expect(find.textContaining('Who kept the tools'), findsNothing);
     expect(await _saved(), TodayStep.moment2);
 
     await tester.tap(find.text('Next round'));
@@ -173,7 +178,7 @@ void main() {
 
   testWidgets('resuming from a saved step opens that step', (tester) async {
     await _open(tester, initial: TodayStep.moment2);
-    expect(find.text('Everything is back in the shed.'), findsOneWidget);
+    expect(find.text('All back in the shed.'), findsOneWidget);
     expect(find.text('Round 2 of 3'), findsOneWidget);
     expect(_rounds, isEmpty);
   });
@@ -219,8 +224,8 @@ void main() {
       await _open(tester, initial: TodayStep.moment1);
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await tester.pumpAndSettle();
-      expect(find.text('Let’s rest a while.'), findsOneWidget);
-      expect(find.text('Your place is saved.'), findsOneWidget);
+      expect(find.text('Having a rest.'), findsOneWidget);
+      expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
       await tester.tap(find.text('Carry on'));
       await tester.pumpAndSettle();
       expect(find.text('The roses are together again.'), findsOneWidget);
@@ -231,7 +236,7 @@ void main() {
       await _open(tester, initial: TodayStep.look3);
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Go to home'));
+      await tester.tap(find.text('Go home'));
       await tester.pumpAndSettle();
       expect(find.text('home screen'), findsOneWidget);
       expect(await _saved(), TodayStep.look3);
@@ -272,5 +277,46 @@ void main() {
         });
       }
     }
+  });
+
+  group('progress is kept for Continue', () {
+    testWidgets('opening round 1 saves it, so an early break can continue', (
+      tester,
+    ) async {
+      await _open(tester);
+      expect(await _saved(), TodayStep.round1);
+    });
+
+    testWidgets('opening round 2 saves it', (tester) async {
+      await _open(tester, initial: TodayStep.round2);
+      expect(await _saved(), TodayStep.round2);
+    });
+
+    testWidgets('a finished board moves the saved step on before Carry on', (
+      tester,
+    ) async {
+      await _open(tester);
+      await tester.tap(find.text('complete'));
+      await tester.pumpAndSettle();
+      // Still on the board, but a break here must not replay the round.
+      expect(find.text('pairs today-round-1 Round 1 of 3'), findsOneWidget);
+      expect(await _saved(), TodayStep.moment1);
+    });
+
+    testWidgets('a finished round 2 board saves the second moment', (
+      tester,
+    ) async {
+      await _open(tester, initial: TodayStep.round2);
+      await tester.tap(find.text('complete'));
+      await tester.pumpAndSettle();
+      expect(await _saved(), TodayStep.moment2);
+    });
+
+    testWidgets('the step is not saved again at the end', (tester) async {
+      await _open(tester, initial: TodayStep.look3);
+      await tester.tap(find.text('That’s all for today'));
+      await tester.pumpAndSettle();
+      expect(await _saved(), isNull);
+    });
   });
 }

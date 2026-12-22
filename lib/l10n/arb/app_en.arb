@@ -2305,21 +2305,17 @@
   "@momentsHide": {
     "description": "Moments redesign. Folds the conversation idea box."
   },
-  "momentsBreakTitle": "Let’s rest a while.",
+  "momentsBreakTitle": "Having a rest.",
   "@momentsBreakTitle": {
     "description": "Moments redesign. Title of the break screen, shown when the person chooses to take a break from an activity."
-  },
-  "momentsBreakSaved": "Your place is saved.",
-  "@momentsBreakSaved": {
-    "description": "Moments redesign. Line on the break screen, shown only when the unfinished board was actually saved."
   },
   "momentsCarryOn": "Carry on",
   "@momentsCarryOn": {
     "description": "Moments redesign. Main button on the break screen: goes back to the same board."
   },
-  "momentsGoHome": "Go to home",
+  "momentsGoHome": "Go home",
   "@momentsGoHome": {
-    "description": "Moments redesign. Button on the break screen: goes back to the Home screen."
+    "description": "Moments redesign. Button on the break and end screens: goes back to the Home screen."
   },
   "momentsChooseTheme": "Choose a theme",
   "@momentsChooseTheme": {
@@ -2376,10 +2372,6 @@
       }
     }
   },
-  "momentsThemeEnd": "That’s all for this theme.",
-  "@momentsThemeEnd": {
-    "description": "Moments redesign. Title of the end state of Look together."
-  },
   "momentsLookAgain": "Look again",
   "@momentsLookAgain": {
     "description": "Moments redesign. Button at the end of a theme: starts it again from the first picture."
@@ -2404,7 +2396,7 @@
   "@momentsRosesTogether": {
     "description": "Moments redesign. Title of the first picture moment."
   },
-  "momentsShedTogether": "Everything is back in the shed.",
+  "momentsShedTogether": "All back in the shed.",
   "@momentsShedTogether": {
     "description": "Moments redesign. Title of the second picture moment."
   },
@@ -2737,6 +2729,206 @@
         "type": "int"
       }
     }
+  },
+  "momentsBreakRoundWaiting": "Round {current} of {total} is waiting.",
+  "@momentsBreakRoundWaiting": {
+    "description": "Moments redesign. Line on the break screen of a Today session.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsStartRoundAgain": "Start this round again",
+  "@momentsStartRoundAgain": {
+    "description": "Moments redesign. Button on the break screen of a Today session: restarts the current round board."
+  },
+  "momentsLookEnd": "That’s all the {theme} pictures.",
+  "@momentsLookEnd": {
+    "description": "Moments redesign. Title of the end of Look together. Placeholder: the short theme name, such as garden.",
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsPairsEnd": "The {theme} pictures are together again.",
+  "@momentsPairsEnd": {
+    "description": "Moments redesign. Title of the end of Picture pairs. Placeholder: the short theme name, such as garden.",
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsThemeShortGarden": "garden",
+  "@momentsThemeShortGarden": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortKitchen": "kitchen",
+  "@momentsThemeShortKitchen": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortSeaside": "seaside",
+  "@momentsThemeShortSeaside": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortMusic": "music",
+  "@momentsThemeShortMusic": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortAnimals": "animal",
+  "@momentsThemeShortAnimals": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortTravel": "travel",
+  "@momentsThemeShortTravel": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortHome": "home",
+  "@momentsThemeShortHome": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortWork": "work",
+  "@momentsThemeShortWork": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsIdeaCatchesEye": "Ask: “What catches your eye?”",
+  "@momentsIdeaCatchesEye": {
+    "description": "Moments redesign. Generic conversation idea of Picture pairs."
+  },
+  "momentsIdeaLike": "Ask: “What do you like about this picture?”",
+  "@momentsIdeaLike": {
+    "description": "Moments redesign. Generic conversation idea of Picture pairs."
+  },
+  "momentsIdeaTalkOrMove": "Ask: “Would you like to talk about this, or look at another picture?”",
+  "@momentsIdeaTalkOrMove": {
+    "description": "Moments redesign. Generic conversation idea of Look together."
+  },
+  "momentsIdeaLikeToGrow": "Ask: “What did you like to grow?”",
+  "@momentsIdeaLikeToGrow": {
+    "description": "Moments redesign. Conversation idea of the second picture moment."
+  },
+  "momentsIdeaThemeGarden1": "Ask: “Which flowers did you like to grow?”",
+  "@momentsIdeaThemeGarden1": {
+    "description": "Moments redesign. Conversation idea 1 for the garden theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeGarden2": "Ask: “What did the garden smell like in summer?”",
+  "@momentsIdeaThemeGarden2": {
+    "description": "Moments redesign. Conversation idea 2 for the garden theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeGarden3": "Ask: “Who looked after the garden at home?”",
+  "@momentsIdeaThemeGarden3": {
+    "description": "Moments redesign. Conversation idea 3 for the garden theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeKitchen1": "Ask: “What was your favourite thing to cook?”",
+  "@momentsIdeaThemeKitchen1": {
+    "description": "Moments redesign. Conversation idea 1 for the kitchen theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeKitchen2": "Ask: “What did the kitchen smell like on a Sunday?”",
+  "@momentsIdeaThemeKitchen2": {
+    "description": "Moments redesign. Conversation idea 2 for the kitchen theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeKitchen3": "Ask: “Who made the tea in your house?”",
+  "@momentsIdeaThemeKitchen3": {
+    "description": "Moments redesign. Conversation idea 3 for the kitchen theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeSeaside1": "Ask: “Did you go to the seaside as a child?”",
+  "@momentsIdeaThemeSeaside1": {
+    "description": "Moments redesign. Conversation idea 1 for the seaside theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeSeaside2": "Ask: “What do you like about the sea?”",
+  "@momentsIdeaThemeSeaside2": {
+    "description": "Moments redesign. Conversation idea 2 for the seaside theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeSeaside3": "Ask: “What would you take to the beach?”",
+  "@momentsIdeaThemeSeaside3": {
+    "description": "Moments redesign. Conversation idea 3 for the seaside theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeMusic1": "Ask: “What kind of music did you like?”",
+  "@momentsIdeaThemeMusic1": {
+    "description": "Moments redesign. Conversation idea 1 for the music theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeMusic2": "Ask: “Was there a song you liked to sing?”",
+  "@momentsIdeaThemeMusic2": {
+    "description": "Moments redesign. Conversation idea 2 for the music theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeMusic3": "Ask: “Who played music at home?”",
+  "@momentsIdeaThemeMusic3": {
+    "description": "Moments redesign. Conversation idea 3 for the music theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeAnimals1": "Ask: “Did you have a pet or a favourite animal?”",
+  "@momentsIdeaThemeAnimals1": {
+    "description": "Moments redesign. Conversation idea 1 for the animals theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeAnimals2": "Ask: “Which animal makes you smile?”",
+  "@momentsIdeaThemeAnimals2": {
+    "description": "Moments redesign. Conversation idea 2 for the animals theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeAnimals3": "Ask: “What do you like about animals?”",
+  "@momentsIdeaThemeAnimals3": {
+    "description": "Moments redesign. Conversation idea 3 for the animals theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeTravel1": "Ask: “Where did you like to go?”",
+  "@momentsIdeaThemeTravel1": {
+    "description": "Moments redesign. Conversation idea 1 for the travel theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeTravel2": "Ask: “How did you travel when you were young?”",
+  "@momentsIdeaThemeTravel2": {
+    "description": "Moments redesign. Conversation idea 2 for the travel theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeTravel3": "Ask: “Where would you go for a day out?”",
+  "@momentsIdeaThemeTravel3": {
+    "description": "Moments redesign. Conversation idea 3 for the travel theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeHome1": "Ask: “Where was your favourite place to sit at home?”",
+  "@momentsIdeaThemeHome1": {
+    "description": "Moments redesign. Conversation idea 1 for the home theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeHome2": "Ask: “What did you like about your home?”",
+  "@momentsIdeaThemeHome2": {
+    "description": "Moments redesign. Conversation idea 2 for the home theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeHome3": "Ask: “What did you like to do in the evening?”",
+  "@momentsIdeaThemeHome3": {
+    "description": "Moments redesign. Conversation idea 3 for the home theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeWork1": "Ask: “What kind of work did you enjoy?”",
+  "@momentsIdeaThemeWork1": {
+    "description": "Moments redesign. Conversation idea 1 for the work theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeWork2": "Ask: “What did you like to make with your hands?”",
+  "@momentsIdeaThemeWork2": {
+    "description": "Moments redesign. Conversation idea 2 for the work theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeWork3": "Ask: “Who showed you how to mend things?”",
+  "@momentsIdeaThemeWork3": {
+    "description": "Moments redesign. Conversation idea 3 for the work theme (Picture pairs and Look together)."
+  },
+  "momentsThemesRange": "{activity} · {first}–{last} of {total}",
+  "@momentsThemesRange": {
+    "description": "Moments redesign. Subtitle under More themes: the activity and which themes are shown now.",
+    "placeholders": {
+      "activity": {
+        "type": "String"
+      },
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsFamilyPhotosLead": "Add photos to look at together.",
+  "@momentsFamilyPhotosLead": {
+    "description": "Moments redesign. Line at the top of the family photos page: photos are for looking at together, not for matching."
   },
   "telemetryHeading": "Usage statistics",
   "@telemetryHeading": {

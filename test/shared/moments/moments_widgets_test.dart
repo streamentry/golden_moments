@@ -293,7 +293,7 @@ void main() {
       handle.dispose();
     });
 
-    testWidgets('selected tile is marked selected and shows a tick', (
+    testWidgets('selected tile is marked selected and has no tick', (
       tester,
     ) async {
       final handle = tester.ensureSemantics();
@@ -302,6 +302,7 @@ void main() {
           .getSemantics(find.bySemanticsLabel('Rose'))
           .getSemanticsData();
       expect(data.flagsCollection.isSelected, Tristate.isTrue);
+      // A tick means matched only.
       expect(
         find.descendant(
           of: find.byType(MomentsPictureTile),
@@ -309,9 +310,43 @@ void main() {
             (w) => w is MomentsIcon && w.icon == GmMIcon.check,
           ),
         ),
-        findsOneWidget,
+        findsNothing,
       );
       handle.dispose();
+    });
+
+    testWidgets('matched tile dims its picture as well as the tick', (
+      tester,
+    ) async {
+      await _pump(tester, _tile(MomentsTileState.matched));
+      expect(
+        find.descendant(
+          of: find.byType(MomentsPictureTile),
+          matching: find.byWidgetPredicate(
+            (w) => w is Opacity && w.opacity == gmMDimmedOpacity,
+          ),
+        ),
+        findsOneWidget,
+      );
+      await _pump(tester, _tile(MomentsTileState.idle));
+      expect(find.byType(Opacity), findsNothing);
+    });
+
+    testWidgets('face-down tile draws a lattice back, not a blank square', (
+      tester,
+    ) async {
+      await _pump(tester, _tile(MomentsTileState.faceDown));
+      expect(
+        find.descendant(
+          of: find.byType(MomentsPictureTile),
+          matching: find.byWidgetPredicate(
+            (w) =>
+                w is CustomPaint &&
+                w.painter.runtimeType.toString() == '_TileBackPainter',
+          ),
+        ),
+        findsOneWidget,
+      );
     });
 
     testWidgets('matched tile shows a tick badge, not colour alone', (

@@ -89,18 +89,24 @@ class MomentsCarerScaffold extends StatelessWidget {
                           ),
                         ],
                       )
+                    // Space between, not a Spacer: a Spacer took a fixed
+                    // share, so the room the start text did not use was
+                    // left at the end and pushed "Skip" or "Done" inwards,
+                    // by a different amount on each screen.
                     : Row(
+                        // Alone, the end action still goes to the end.
+                        mainAxisAlignment: showBack || topStart != null
+                            ? MainAxisAlignment.spaceBetween
+                            : MainAxisAlignment.end,
                         children: [
                           if (showBack)
                             const Flexible(child: _BackToCarerArea()),
                           if (topStart != null) Flexible(child: topStart!),
-                          const Spacer(),
-                          // Pinned to the end: a loose Flexible alone
-                          // would leave "Done" floating mid-row.
                           if (topEnd != null)
                             Flexible(
                               child: Align(
                                 alignment: AlignmentDirectional.centerEnd,
+                                widthFactor: 1,
                                 child: topEnd,
                               ),
                             ),
@@ -112,6 +118,7 @@ class MomentsCarerScaffold extends StatelessWidget {
               header: true,
               child: MomentsCappedText(
                 title,
+                carer: true,
                 style: theme.textTheme.titleLarge?.copyWith(
                   color: scheme.onSurface,
                 ),
@@ -122,6 +129,7 @@ class MomentsCarerScaffold extends StatelessWidget {
               const SizedBox(height: gmMStackTight),
               MomentsCappedText(
                 intro!,
+                carer: true,
                 style: theme.textTheme.bodyLarge?.copyWith(
                   color: scheme.onSurfaceVariant,
                 ),
@@ -269,6 +277,7 @@ class MomentsCarerTextButton extends StatelessWidget {
           Flexible(
             child: MomentsCappedText(
               label,
+              carer: true,
               style: theme.textTheme.labelLarge?.copyWith(color: color),
               cap: gmMCapButton,
             ),

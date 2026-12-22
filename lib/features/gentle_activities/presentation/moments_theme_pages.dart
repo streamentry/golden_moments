@@ -68,6 +68,7 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
       MomentsThemeActivity.picturePairs => GentleGamePage(
         pictures: theme.pictures,
         sessionKey: 'moments-${theme.id}',
+        theme: theme,
       ),
       MomentsThemeActivity.lookTogether => MomentsLookPage(theme: theme),
     };
@@ -126,6 +127,9 @@ class _MomentsLookPageState extends State<MomentsLookPage> {
       MomentsLookView(
         showIdeas: _showIdeas,
         themeName: theme.name(context.l10n),
+        themeShortName: theme.shortName(context.l10n),
+        themeScene: theme.scene,
+        ideas: [for (final idea in theme.ideas) idea(context.l10n)],
         pictures: theme.pictures,
         onBack: () => Navigator.of(context).pop(),
         // The picker is the screen underneath.

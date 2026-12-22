@@ -7,12 +7,15 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_end_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
+import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
 import 'package:golden_moments/shared/sharing/share_invitation.dart';
@@ -31,7 +34,12 @@ class GentleGamePage extends StatefulWidget {
     this.sessionKey = 'starter',
     this.roundLabel,
     this.onRoundFinished,
+    this.onBoardComplete,
     this.keepPictureOrder = false,
+    this.theme,
+    this.ideas,
+    this.breakRound,
+    this.breakScene,
     super.key,
   });
   final List<ActivityPicture> pictures;
@@ -52,9 +60,31 @@ class GentleGamePage extends StatefulWidget {
   /// of Play again and Done for now. Never called by itself.
   final VoidCallback? onRoundFinished;
 
+  /// Today session (Moments only): called once when the last pair is found,
+  /// before "Carry on" is tapped, so a break taken on the finished board
+  /// does not bring the round back.
+  final VoidCallback? onBoardComplete;
+
   /// Takes the first pictures in the order given instead of choosing among
   /// them at random.
   final bool keepPictureOrder;
+
+  /// Picture pairs of a theme (Moments only): its ideas, its cover for the
+  /// break and for the end, and its name in "The garden pictures are
+  /// together again."
+  final MomentsTheme? theme;
+
+  /// Moments only: the conversation ideas to show; otherwise the theme's,
+  /// otherwise two generic ones.
+  final List<String Function(AppLocalizations)>? ideas;
+
+  /// Today session (Moments only): the 1-based round, said on the break
+  /// screen, which then also offers "Start this round again".
+  final int? breakRound;
+
+  /// Moments only: the picture behind the break screen; otherwise the
+  /// theme's cover, otherwise the Home bench.
+  final ImageProvider? breakScene;
 
   @override
   State<GentleGamePage> createState() => _GentleGamePageState();
@@ -82,7 +112,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
   bool _showIdeas = ConversationIdeasStore.lastKnown;
   int _idea = 0;
 
-  /// Play again, brought into view when the last pair is found.
+  /// Picture pairs of a theme: the finished board has been carried on to the
+  /// scene that ends it.
+  bool _showEnd = false;
+
+  /// Placed on the Moments end buttons.
   final GlobalKey _playAgainKey = GlobalKey();
 
   /// False until a saved board has been offered (or ruled out). Until then
@@ -227,7 +261,10 @@ class _GentleGamePageState extends State<GentleGamePage> {
   /// A deliberate new board forgets the saved one.
   void _restart() {
     unawaited(widget.sessionStore.clear(widget.sessionKey));
-    setState(_start);
+    setState(() {
+      _showEnd = false;
+      _start();
+    });
   }
 
   void _tap(int index) {
@@ -238,11 +275,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
     _persist();
     if (!wasComplete && board.complete) {
       unawaited(_recordCompletion());
-      if (gmRedesign) {
-        _revealPlayAgain();
-      } else {
-        _revealFinish();
-      }
+      widget.onBoardComplete?.call();
+      // Moments pins its end buttons, so there is nothing to scroll to.
+      if (!gmRedesign) _revealFinish();
     }
   }
 
@@ -289,24 +324,6 @@ class _GentleGamePageState extends State<GentleGamePage> {
     });
   }
 
-  /// Moments redesign: the end buttons appear under the idea; scroll them
-  /// into view when the page is taller than the screen.
-  void _revealPlayAgain() {
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      final target = _playAgainKey.currentContext;
-      if (!mounted || target == null) return;
-
-      Scrollable.ensureVisible(
-        target,
-        alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
-        duration: MediaQuery.disableAnimationsOf(context)
-            ? Duration.zero
-            : const Duration(milliseconds: 300),
-        curve: Curves.easeOut,
-      );
-    });
-  }
-
   Future<void> _recordCompletion() async {
     bool invite;
     try {
@@ -350,7 +367,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
       return;
     }
     final random = Random();
-    _idea = random.nextInt(2);
+    _idea = random.nextInt(3);
     final choices = List<ActivityPicture>.of(widget.pictures);
     if (!widget.keepPictureOrder) choices.shuffle(random);
     _board = GentleBoard(choices.take(pairs).map((p) => p.id).toList());
@@ -503,21 +520,36 @@ class _GentleGamePageState extends State<GentleGamePage> {
   Widget _buildMoments(BuildContext context, GentleBoard board) {
     final l10n = context.l10n;
     final highContrast = context.watch<HighContrastSetting?>()?.enabled;
+    final today = widget.onRoundFinished != null;
+    final theme = widget.theme;
     // Open questions about what is on screen; never a recall question.
-    final ideas = widget.onRoundFinished != null
-        ? [l10n.momentsIdeaFlowers]
-        : [l10n.togetherPromptCatchesEye, l10n.togetherPromptLike];
+    final sources =
+        widget.ideas ??
+        theme?.ideas ??
+        <String Function(AppLocalizations)>[
+          (l10n) => l10n.momentsIdeaCatchesEye,
+          (l10n) => l10n.momentsIdeaLike,
+        ];
+    final ideas = [for (final source in sources) source(l10n)];
+    final idea = ideas[_idea % ideas.length];
     final ideaOpen = _ideaOpen ?? board.cards.length <= 4;
-    return Theme(
-      data: gmBuildMomentsTheme(
-        highContrast: highContrast ?? false,
-        area: GmMomentsArea.player,
-      ),
-      child: MomentsPairsView(
+    final Widget screen;
+    if (_showEnd && board.complete && !today && theme != null) {
+      screen = MomentsPairsEndView(
+        scene: theme.scene,
+        themeName: theme.shortName(l10n),
+        idea: idea,
+        showIdeas: _showIdeas,
+        onPlayAgain: _restart,
+        onChooseAnotherTheme: () => Navigator.of(context).maybePop(),
+        onBack: () => Navigator.of(context).maybePop(),
+      );
+    } else {
+      screen = MomentsPairsView(
         board: board,
         pictures: {for (final p in widget.pictures) p.id: p},
         keepVisible: _prefs.keepVisible,
-        idea: ideas[_idea % ideas.length],
+        idea: idea,
         ideaOpen: ideaOpen,
         finishKey: _playAgainKey,
         onTile: _tap,
@@ -526,9 +558,22 @@ class _GentleGamePageState extends State<GentleGamePage> {
         onPlayAgain: _restart,
         onDone: () => Navigator.of(context).maybePop(),
         roundLabel: widget.roundLabel,
-        onCarryOn: widget.onRoundFinished == null ? null : _finishRound,
+        // A finished board in a Today round carries on to its moment; in a
+        // theme it carries on to the scene that ends it.
+        onCarryOn: today
+            ? _finishRound
+            : theme == null
+            ? null
+            : () => setState(() => _showEnd = true),
         showIdeas: _showIdeas,
+      );
+    }
+    return Theme(
+      data: gmBuildMomentsTheme(
+        highContrast: highContrast ?? false,
+        area: GmMomentsArea.player,
       ),
+      child: screen,
     );
   }
 
@@ -540,35 +585,43 @@ class _GentleGamePageState extends State<GentleGamePage> {
   }
 
   /// Moments redesign: saves the board, then shows the break screen over
-  /// it. Carry on returns to this very board; Go to home leaves the game.
+  /// it. Carry on returns to this very board; Go home leaves the game; in a
+  /// Today round "Start this round again" returns to a fresh board.
   Future<void> _takeBreak() async {
     final board = _board;
-    // The screen says the place is saved only once the write has succeeded;
-    // a board with nothing to keep is simply left as it is.
-    var saved = false;
+    // A board with nothing to keep is simply left as it is.
     if (_resumeSettled &&
         board != null &&
         board.hasProgress &&
         !board.complete) {
-      saved = await widget.sessionStore.save(
+      await widget.sessionStore.save(
         widget.sessionKey,
         GentleSession.fromBoard(board),
       );
       if (!mounted) return;
     }
-    await Navigator.of(context).push<void>(
-      PageRouteBuilder<void>(
+    final round = widget.breakRound;
+    final scene = widget.breakScene ?? widget.theme?.scene ?? momentsHomeScene;
+    final again = await Navigator.of(context).push<bool>(
+      PageRouteBuilder<bool>(
         transitionDuration: const Duration(milliseconds: gmMDurationTransition),
         reverseTransitionDuration: const Duration(
           milliseconds: gmMDurationTransition,
         ),
-        pageBuilder: (context, _, _) => _MomentsBreakPage(saved: saved),
+        pageBuilder: (context, _, _) => _MomentsBreakPage(
+          scene: scene,
+          round: round,
+          onStartRoundAgain: round == null
+              ? null
+              : () => Navigator.of(context).pop(true),
+        ),
         transitionsBuilder: (context, animation, _, child) =>
             MediaQuery.disableAnimationsOf(context)
             ? child
             : FadeTransition(opacity: animation, child: child),
       ),
     );
+    if ((again ?? false) && mounted) _restart();
   }
 
   @override
@@ -987,9 +1040,11 @@ class _SteadyHeight extends StatelessWidget {
 
 /// The break screen route in the player theme, following high contrast.
 class _MomentsBreakPage extends StatelessWidget {
-  const new({required this.saved});
+  const new({required this.scene, this.round, this.onStartRoundAgain});
 
-  final bool saved;
+  final ImageProvider scene;
+  final int? round;
+  final VoidCallback? onStartRoundAgain;
 
   @override
   Widget build(BuildContext context) {
@@ -1000,7 +1055,9 @@ class _MomentsBreakPage extends StatelessWidget {
         area: GmMomentsArea.player,
       ),
       child: MomentsBreakView(
-        saved: saved,
+        scene: scene,
+        round: round,
+        onStartRoundAgain: onStartRoundAgain,
         // The board underneath was never touched: the same pictures, in the
         // same places, with the same pairs found.
         onCarryOn: () => Navigator.of(context).pop(),

@@ -587,6 +587,9 @@ void main() {
         'moments-carer-focus': gmMCarerFocus,
         'moments-carer-selected-bg': gmMCarerSelectedBg,
         'moments-carer-error': gmMCarerError,
+        'moments-carer-choice': gmMCarerChoice,
+        'moments-carer-choice-pressed': gmMCarerChoicePressed,
+        'moments-carer-choice-edge': gmMCarerChoiceEdge,
         // Carer HC overrides
         'moments-carer-bg-hc': gmMCarerBgHc,
         'moments-carer-text-hc': gmMCarerTextHc,
@@ -597,6 +600,7 @@ void main() {
         'moments-carer-focus-hc': gmMCarerFocusHc,
         'moments-carer-selected-bg-hc': gmMCarerSelectedBgHc,
         'moments-carer-error-hc': gmMCarerErrorHc,
+        'moments-carer-choice-edge-hc': gmMCarerChoiceEdgeHc,
         // Feedback
         'moments-fb-error-text': gmMFbErrorText,
         'moments-fb-error-bg': gmMFbErrorBg,
@@ -1003,10 +1007,28 @@ void main() {
         'moments-tablet-tile-max-landscape': gmMTabletTileMaxLandscape,
         'moments-carer-list-width': gmMCarerListWidth,
         'moments-theme-more-max-width': gmMThemeMoreMaxWidth,
+        'moments-choice-min-height': gmMChoiceMinHeight,
+        'moments-choice-figure': gmMChoiceFigure,
+        'moments-interest-photo': gmMInterestPhoto,
       };
       for (final MapEntry(:key, :value) in expected.entries) {
         expect(sp(key), value, reason: '$key drifted from its Dart constant');
       }
     });
+  });
+
+  test('choice card words read on its cream-gold fill (WCAG AA)', () {
+    for (final fill in [gmMCarerChoice, gmMCarerChoicePressed]) {
+      for (final fg in [
+        gmMCarerText,
+        gmMCarerTextSecondary,
+        gmMCarerTextHc,
+        gmMCarerTextSecondaryHc,
+      ]) {
+        expect(_contrast(fg, fill), greaterThanOrEqualTo(4.5));
+      }
+    }
+    // High contrast draws the card's line at 3:1 against the page.
+    expect(_contrast(gmMCarerChoiceEdgeHc, gmMCarerBgHc), greaterThan(3));
   });
 }

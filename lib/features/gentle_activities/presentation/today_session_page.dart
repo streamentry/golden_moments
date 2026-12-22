@@ -52,6 +52,7 @@ typedef TodayPairsBuilder = Widget Function(
   required List<ActivityPicture> pictures,
   required String? roundLabel,
   required VoidCallback onRoundFinished,
+  required VoidCallback onBoardComplete,
 });
 
 /// The Today session (`GM_REDESIGN`): three rounds that walk round one
@@ -107,12 +108,24 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
   void initState() {
     super.initState();
     unawaited(_loadIdeas());
+    // A round that has opened is part of the session: a break taken before
+    // a single tile is touched still brings Home back as Continue.
+    if (_step == TodayStep.round1 || _step == TodayStep.round2) {
+      unawaited(widget.store.save(TodayProgress(_step)));
+    }
   }
 
   Future<void> _loadIdeas() async {
     final show = await widget.ideasStore.load();
     if (mounted && show != _showIdeas) setState(() => _showIdeas = show);
   }
+
+  /// The scene of the round being played, shown behind the break screen.
+  ImageProvider get _roundScene => switch (_step.round) {
+    1 => momentsRosesScene,
+    2 => momentsShedScene,
+    _ => momentsVegScene,
+  };
 
   String get _roundLabel =>
       context.l10n.momentsRoundOf(_step.round, todayRoundCount);
@@ -135,7 +148,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
   /// Saves the step, then shows the break screen over this one. Carry on
   /// returns to the same place; Go to home leaves with the step kept.
   Future<void> _takeBreak() async {
-    final saved = await widget.store.save(TodayProgress(_step));
+    await widget.store.save(TodayProgress(_step));
     if (!mounted) return;
     await Navigator.of(context).push<void>(
       PageRouteBuilder<void>(
@@ -146,7 +159,8 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         pageBuilder: (context, _, _) => _inPlayerTheme(
           context,
           MomentsBreakView(
-            saved: saved,
+            scene: _roundScene,
+            round: _extraRound ? null : _step.round,
             onCarryOn: () => Navigator.of(context).pop(),
             onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
           ),
@@ -164,7 +178,14 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
     required List<String> ids,
     required String? roundLabel,
     required VoidCallback onFinished,
+    List<String Function(AppLocalizations)>? ideas,
   }) {
+    // The last pair found moves the saved step on, so a break (or leaving)
+    // on the finished board never brings the round back.
+    void onComplete() {
+      if (!_extraRound) unawaited(widget.store.save(TodayProgress(_step.next)));
+    }
+
     final builder = widget.pairsBuilder;
     if (builder != null) {
       return builder(
@@ -173,6 +194,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         pictures: _pictures(ids),
         roundLabel: roundLabel,
         onRoundFinished: onFinished,
+        onBoardComplete: onComplete,
       );
     }
     return GentleGamePage(
@@ -183,6 +205,10 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
       roundLabel: roundLabel,
       keepPictureOrder: true,
       onRoundFinished: onFinished,
+      onBoardComplete: onComplete,
+      ideas: ideas,
+      breakRound: _extraRound ? null : _step.round,
+      breakScene: _roundScene,
     );
   }
 
@@ -203,6 +229,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
           ids: todayRound1Ids,
           roundLabel: _roundLabel,
           onFinished: () => unawaited(_advance()),
+          ideas: [(l10n) => l10n.momentsIdeaFlowers],
         );
       case TodayStep.round2:
         return _pairs(
@@ -210,6 +237,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
           ids: todayRound2Ids,
           roundLabel: _roundLabel,
           onFinished: () => unawaited(_advance()),
+          ideas: [(l10n) => l10n.momentsIdeaTools],
         );
       case TodayStep.moment1:
         return _moment(
@@ -222,7 +250,7 @@ class _TodaySessionPageState extends State<TodaySessionPage> {
         return _moment(
           scene: momentsShedScene,
           title: l10n.momentsShedTogether,
-          idea: l10n.momentsIdeaTools,
+          idea: l10n.momentsIdeaLikeToGrow,
           primary: l10n.momentsNextRound,
         );
       case TodayStep.look3:

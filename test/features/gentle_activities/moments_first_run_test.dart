@@ -160,6 +160,31 @@ void main() {
       });
     }
 
+    testWidgets('on a phone a card is 128 tall with the 148 person on the '
+        'start side, their feet past the bottom edge', (tester) async {
+      await _pump(tester);
+      final card = tester.getRect(find.byType(MomentsChoiceCard).first);
+      // The card itself, without the 4 pt ledge under it.
+      expect(card.height - gmMLedge, closeTo(gmMChoiceMinHeight, 0.5));
+      final person = tester.getRect(
+        find
+            .descendant(
+              of: find.byType(MomentsChoiceCard).first,
+              matching: find.byType(Image),
+            )
+            .first,
+      );
+      expect(person.size, const Size.square(gmMChoiceFigure));
+      // Inside the card's 1.5 line, against its start edge.
+      expect(person.left, closeTo(card.left + gmMStrokeChoice, 0.5));
+      expect(person.bottom, greaterThan(card.bottom));
+      // The words start after the person.
+      expect(
+        tester.getRect(find.text('Mum or Dad')).left,
+        greaterThan(person.right),
+      );
+    });
+
     testWidgets('each card is one button named by its label and line', (
       tester,
     ) async {
@@ -199,6 +224,38 @@ void main() {
       expect(await _store.loadWhoPlays(), isNull);
       expect(await _store.isDone(), isFalse);
     });
+  });
+
+  testWidgets('Skip sits at the page edge and stays put from step 1 to '
+      'step 2', (tester) async {
+    await _pump(tester);
+    final step1 = tester.getRect(find.text('Skip'));
+    // Its button ends at the page inset, not part way along the row.
+    final button = tester.getRect(
+      find.ancestor(of: find.text('Skip'), matching: find.byType(TextButton)),
+    );
+    expect(button.right, closeTo(390 - gmMSheetInset, 0.5));
+    await _tap(tester, 'Mum or Dad');
+    expect(find.text('What do they enjoy?'), findsOneWidget);
+    expect(tester.getRect(find.text('Skip')), step1);
+  });
+
+  testWidgets('moving to step 2 never shows the two steps through each '
+      'other', (tester) async {
+    await _pump(tester);
+    await tester.tap(find.text('Mum or Dad'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: gmMDurationTransition ~/ 2));
+    // Mid-change step 1 is already gone; only step 2 is fading in.
+    final leaving = find.ancestor(
+      of: find.text('Who will play with you?'),
+      matching: find.byType(FadeTransition),
+    );
+    if (leaving.evaluate().isNotEmpty) {
+      expect(tester.widget<FadeTransition>(leaving.first).opacity.value, 0);
+    }
+    await tester.pumpAndSettle();
+    expect(find.text('Who will play with you?'), findsNothing);
   });
 
   group('step 2: what they enjoy', () {
@@ -426,8 +483,16 @@ void main() {
         expect(all.center.dx, closeTo(size.width / 2, 40));
         final card = tester.getRect(find.byType(MomentsChoiceCard).first);
         expect(card.width, lessThan(gmMFormMaxWidth / 2));
-        // About 290 × 190 as in the hi-fi: words on top, a tile-high picture.
-        expect(card.height, lessThan(240));
+        // About 290 × 235 as in the hi-fi: words on top, the 148 person
+        // standing on the bottom edge.
+        expect(card.height, lessThan(270));
+        final person = tester.getRect(find.byType(Image).first);
+        expect(person.height, closeTo(gmMChoiceFigure, 0.5));
+        // On the bottom edge: inside the 1.5 line, above the 4 pt ledge.
+        expect(
+          person.bottom,
+          closeTo(card.bottom - gmMLedge - gmMStrokeChoice, 0.5),
+        );
         expect(card.height, greaterThan(gmMTileMin));
         final column = tester
             .getRect(find.byType(MomentsChoiceCard).first)
@@ -559,8 +624,8 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.bySemanticsLabel('Take a break'));
     await tester.pumpAndSettle();
-    expect(find.text('Your place is saved.'), findsOneWidget);
-    await _tap(tester, 'Go to home');
+    expect(find.text('Having a rest.'), findsOneWidget);
+    await _tap(tester, 'Go home');
     expect(find.byType(TodaySessionPage), findsNothing);
     // Home is back with the unfinished session, not the fresh Start state.
     expect(find.text('Continue'), findsOneWidget);
