@@ -179,7 +179,7 @@
   "helpTroubleGame": "Oyun bıraktığınız yerde değil: “Sıfırdan başla”yı seçin. Fotoğraflarınız ve ayarlarınız etkilenmez.",
   "helpTroubleTextSize": "Yazılar ya da düğmeler zor kullanılıyor: telefonunuzun ayarlarından yazı boyutunu değiştirin. Uygulama bu ayara uyar.",
   "helpReachHeading": "Bize ulaşın",
-  "helpReachEmail": "E-posta adresimiz: {email}. Adresi kopyalayın; uygulama e-posta programınızı açmaz. Ya da aşağıdan bir not veya sorun bildirimi gönderin. Gönderilecek metnin tamamını önceden görürsünüz. Hiçbir şey kendiliğinden gönderilmez.",
+  "helpReachEmail": "E-posta adresimiz: {email}. Adresi kopyalayın; uygulama e-posta programınızı açmaz. Ya da aşağıdan bir not veya sorun bildirimi gönderin. Gönderilecek metnin tamamını önceden görürsünüz. Not veya bildirim yalnızca göndermeyi seçerseniz gönderilir.",
   "helpOnlineHelp": "İnternete bağlıyken çevrimiçi yardım (bunu tarayıcınıza kopyalayın; uygulama açmaz):",
   "helpPolicyLinks": "Gizlilik politikası ve kullanım koşulları (bunlar da yalnızca kopyalanır; uygulama açmaz):",
   "helpWriteNote": "Not yaz",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Golden Moments hesabı ya da aile fotoğrafı sunucusu yoktur. Aile fotoğrafları seçtiğinizde uygulama bunların kullanım kopyalarını bu cihazda tutar. Cihaz yedekleri bu kopyaları içerebilir.",
   "legalBuiltInPictures": "Hiç kişisel fotoğraf seçmeden uygulamadaki resimli etkinlikleri kullanabilirsiniz.",
   "legalPrivacyPolicyLink": "Mobil uygulama gizlilik politikası",
-  "legalPrivacyPolicyDescription": "Cihazınızda neyin kaldığı, dış hizmetler, destek e-postası ve verilerin saklanma süresi.",
+  "legalPrivacyPolicyDescription": "Cihazınızda neyin kaldığı, kullanım istatistikleri, dış hizmetler, destek e-postası ve verilerin saklanma süresi.",
   "legalPrivacyChoicesLink": "Gizlilik tercihleri ve silme",
   "legalPrivacyChoicesDescription": "Asıl fotoğrafları silmeden yerel kopyaları kaldırmak ve cihaz yedeklerini yönetmek.",
   "legalTermsLink": "Koşullar ve uygulama lisansı",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Bu notlar bu cihaza kaydedilemedi. Yine de şimdi paylaşabilirsiniz.",
   "todayNotesHeading": "Notlarınız",
   "todayNotesEmpty": "Henüz bir şey yok. Bir şey denedikten sonra nasıl geçtiğine dokunun, burada güne göre görünür.",
-  "todayNotesPrivacy": "Notlarınız bu cihazda kalır. Bize hiçbir şey gönderilmez. Uygulamayı silerseniz notlar da silinir.",
+  "todayNotesPrivacy": "Notlarınız bu cihazda kalır. Bize asla gönderilmez. Uygulamayı silerseniz notlar da silinir.",
   "todayRemove": "Kaldır",
   "todayShare": "Randevu için notları paylaş",
   "todayShareTitle": "Randevuya götürülecek notlar",
@@ -507,5 +507,9 @@
   "nudgeR2": "Burada yeni bir haber yok, zaten amaç da bu. Aynı sakin resimler.",
   "nudgeR3": "Hâlâ buradayız, hâlâ sade. Uygun olduğunda bir resim.",
   "nudgeL1": "Şimdilik bu son not. Uygulamayı istediğiniz zaman açın, bildirimler yeniden başlar.",
-  "nudgeL2": "Notlar burada duruyor ki hiç birikmesin. Resimler yerinde kalıyor."
+  "nudgeL2": "Notlar burada duruyor ki hiç birikmesin. Resimler yerinde kalıyor.",
+  "telemetryHeading": "Kullanım istatistikleri",
+  "telemetrySwitchTitle": "Anonim kullanım istatistiklerini paylaş",
+  "telemetrySwitchSubtitle": "Uygulamanın kaç kez açıldığını ve ne kadar süre kullandığınızı sayar. Yazdığınız ya da seçtiğiniz hiçbir şeyi asla içermez.",
+  "telemetryExplain": "Uygulama, anonim kullanım istatistiklerini kendi sunucumuza gönderir: uygulamanın ne zaman açıldığını ve ne kadar süre açık kaldığını. Bunlar sizinle ilişkilendirilmez ve izleme amacıyla kullanılmaz. Uygulamada yazdığınız ya da seçtiğiniz hiçbir şeyi, örneğin fotoğrafları, notları veya yanıtları asla içermezler. Bu başlangıçta açıktır. İstediğiniz zaman kapatabilirsiniz; uygulama bunun ardından göndermeyi bırakır."
 }
