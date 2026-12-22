@@ -114,3 +114,33 @@ dependencies {
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.20"
 }
 
+
+// A release build must carry the usage statistics config (TELEMETRY_ENDPOINT,
+// TELEMETRY_KEY and TELEMETRY_KID as --dart-define), or the app would
+// silently send nothing while the store listing says it does. Fail loudly.
+// scripts/release_build.sh passes them. An intentional release without
+// statistics (for example a privacy audit build) sets
+// GM_ALLOW_RELEASE_WITHOUT_TELEMETRY=1. The values are never printed.
+gradle.taskGraph.whenReady { graph ->
+    def releaseBuild = graph.allTasks.any {
+        it.project == project && it.name ==~ /(?i)(assemble|bundle|package).*release.*/
+    }
+    if (!releaseBuild || System.getenv('GM_ALLOW_RELEASE_WITHOUT_TELEMETRY')) {
+        return
+    }
+    def defines = []
+    if (project.hasProperty('dart-defines')) {
+        defines = project.property('dart-defines').toString().split(',').findAll { it }.collect {
+            new String(it.decodeBase64(), 'UTF-8')
+        }
+    }
+    def missing = ['TELEMETRY_ENDPOINT', 'TELEMETRY_KEY', 'TELEMETRY_KID'].findAll { name ->
+        !defines.any { it.startsWith(name + '=') && it.length() > name.length() + 1 }
+    }
+    if (!missing.isEmpty()) {
+        throw new GradleException(
+            'Release build without usage statistics config: missing ' + missing.join(', ') +
+            '. Build with scripts/release_build.sh android, or set GM_ALLOW_RELEASE_WITHOUT_TELEMETRY=1 ' +
+            'for a release that intentionally sends nothing. See docs/specs/telemetry.md.')
+    }
+}

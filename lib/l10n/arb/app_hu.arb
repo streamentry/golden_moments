@@ -179,7 +179,7 @@
   "helpTroubleGame": "A játék nem ott tart, ahol hagyta: válassza az Újat kezdek lehetőséget. A fotók és a beállítások nem érintettek.",
   "helpTroubleTextSize": "A szöveg vagy a gombok nehezen használhatók: módosítsa a szövegméretet a telefon beállításaiban. Az alkalmazás követi azt.",
   "helpReachHeading": "Írjon nekünk",
-  "helpReachEmail": "Írhat a(z) {email} címre (másolja ki; az alkalmazás nem nyitja meg a levelezőt), vagy küldhet alább üzenetet vagy hibajelentést. Pontosan látni fogja, mi kerül elküldésre. Magától semmi sem megy el.",
+  "helpReachEmail": "Írhat a(z) {email} címre (másolja ki; az alkalmazás nem nyitja meg a levelezőt), vagy küldhet alább üzenetet vagy hibajelentést. Pontosan látni fogja, mi kerül elküldésre. Az üzenet vagy a jelentés csak akkor megy el, ha Ön úgy dönt, hogy elküldi.",
   "helpOnlineHelp": "Online súgó, ha van internetkapcsolata (másolja a böngészőbe; az alkalmazás nem nyitja meg):",
   "helpPolicyLinks": "Adatvédelmi irányelvek és felhasználási feltételek (ezeket is másolni kell; az alkalmazás nem nyitja meg):",
   "helpWriteNote": "Üzenet írása",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Nincs Golden Moments-fiók vagy családifotó-szerver. Ha családi fotókat választ, az alkalmazás az eszközön tart munkamásolatokat. Az eszközmentések tartalmazhatják ezeket a másolatokat.",
   "legalBuiltInPictures": "A beépített képes tevékenységeket személyes fényképek kiválasztása nélkül is használhatja.",
   "legalPrivacyPolicyLink": "A mobilalkalmazás adatvédelmi irányelvei",
-  "legalPrivacyPolicyDescription": "Mi marad az eszközön, külső szolgáltatások, az ügyfélszolgálat e-mail-címe és az adatmegőrzés.",
+  "legalPrivacyPolicyDescription": "Mi marad az eszközön, használati statisztika, külső szolgáltatások, az ügyfélszolgálat e-mail-címe és az adatmegőrzés.",
   "legalPrivacyChoicesLink": "Adatvédelmi lehetőségek és törlés",
   "legalPrivacyChoicesDescription": "Hogyan törölhet helyi másolatokat az eredetik érintése nélkül, és hogyan kezelheti az eszközmentéseket.",
   "legalTermsLink": "Feltételek és alkalmazáslicenc",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "A jegyzeteket nem sikerült az eszközön menteni. Most még megoszthatja őket.",
   "todayNotesHeading": "Jegyzetei",
   "todayNotesEmpty": "Még nincs semmi. Ha kipróbált valamit, érintse meg, hogyan sikerült, és itt jelenik meg, napok szerint.",
-  "todayNotesPrivacy": "A jegyzetek az eszközön maradnak. Nekünk semmi sem megy el. Az alkalmazás törlésével a jegyzetek is törlődnek.",
+  "todayNotesPrivacy": "A jegyzetek az eszközön maradnak. Soha nem kerülnek el hozzánk. Az alkalmazás törlésével a jegyzetek is törlődnek.",
   "todayRemove": "Törlés",
   "todayShare": "Jegyzetek megosztása orvosi időponthoz",
   "todayShareTitle": "Jegyzetek az orvosi időpontra",
@@ -507,5 +507,9 @@
   "nudgeR2": "Itt nincs hír, és ez a lényeg. Ugyanazok a nyugodt képek.",
   "nudgeR3": "Még itt vagyunk, még egyszerű. Egy kép, amikor jól esik.",
   "nudgeL1": "Ez az utolsó üzenet egyelőre. Nyissák meg az alkalmazást bármikor, és újra indulnak.",
-  "nudgeL2": "Az üzenetek itt megállnak, hogy ne halmozódjanak fel. A képek megmaradnak."
+  "nudgeL2": "Az üzenetek itt megállnak, hogy ne halmozódjanak fel. A képek megmaradnak.",
+  "telemetryHeading": "Használati statisztika",
+  "telemetrySwitchTitle": "Névtelen használati statisztika megosztása",
+  "telemetrySwitchSubtitle": "Az alkalmazás megnyitásait és használatának hosszát számolja. Soha nem azt, amit beír vagy kiválaszt.",
+  "telemetryExplain": "Az alkalmazás névtelen használati statisztikát küld a saját szerverünkre: mikor nyitották meg az alkalmazást, és mennyi ideig. Ezek nincsenek Önhöz kötve, és nem használjuk őket nyomon követésre. Soha nem tartalmaznak semmit abból, amit az alkalmazásban beír vagy kiválaszt, például fotókat, jegyzeteket vagy válaszokat. Ez kezdetben be van kapcsolva. Bármikor kikapcsolhatja, és az alkalmazás ezután nem küld semmit."
 }

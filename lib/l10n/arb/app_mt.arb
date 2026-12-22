@@ -169,7 +169,7 @@
   "helpTroubleGame": "Logħba ma kinitx fejn halltha: agħżel Ibda ġdid. Ir-ritratti u l-issettjar tiegħek ma jiġux affettwati.",
   "helpTroubleTextSize": "It-test jew il-buttuni huma diffiċli biex jintużaw: biddel id-daqs tat-test fl-issettjar tat-telefon tiegħek. L-app issegwih.",
   "helpReachHeading": "Ikkuntattjana",
-  "helpReachEmail": "Tista' tibgħat email lil {email}. Ikkopja l-indirizz, għax l-app ma tiftaħx il-posta tiegħek. Jew ibgħat nota jew rapport ta' problema hawn taħt. Tirrevedi eżattament dak li se jintbagħat. Xejn ma jintbagħat awtomatikament.",
+  "helpReachEmail": "Tista' tibgħat email lil {email}. Ikkopja l-indirizz, għax l-app ma tiftaħx il-posta tiegħek. Jew ibgħat nota jew rapport ta' problema hawn taħt. Tirrevedi eżattament dak li se jintbagħat. Nota jew rapport jintbagħat biss jekk tagħżel li tibgħatu.",
   "helpOnlineHelp": "Għajnuna online, meta tkun konness (ikkopja dan fil-browser tiegħek; l-app ma tiftaħhiex):",
   "helpPolicyLinks": "Politika tal-privatezza u termini ta' użu (ukoll għall-kopjar biss; l-app ma tiftaħhomx):",
   "helpWriteNote": "Ikteb nota",
@@ -193,7 +193,7 @@
   "legalNoAccount": "M'hemm l-ebda kont ta' Golden Moments jew server tar-ritratti tal-familja. Meta tagħżel ritratti tal-familja, l-app iżżomm kopji tax-xogħol fuq dan l-apparat. Il-backups tal-apparat jistgħu jinkludu dawn il-kopji.",
   "legalBuiltInPictures": "Tista' tuża l-attivitajiet tar-ritratti inkorporati mingħajr ma tagħżel ebda ritratti personali.",
   "legalPrivacyPolicyLink": "Politika tal-privatezza tal-app mobbli",
-  "legalPrivacyPolicyDescription": "Dak li jibqa' fuq l-apparat tiegħek, servizzi esterni, email tal-appoġġ u żamma tad-data.",
+  "legalPrivacyPolicyDescription": "Dak li jibqa' fuq l-apparat tiegħek, statistika tal-użu, servizzi esterni, email tal-appoġġ u żamma tad-data.",
   "legalPrivacyChoicesLink": "Għażliet tal-privatezza u tħassir",
   "legalPrivacyChoicesDescription": "Kif tneħħi kopji lokali mingħajr ma tneħħi l-oriġinali, u tamministra l-backups tal-apparat.",
   "legalTermsLink": "Termini u liċenzja tal-app",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Dawn in-noti ma setgħux jinħażnu fuq dan l-apparat. Xorta tista' taqsamhom issa.",
   "todayNotesHeading": "In-noti tiegħek",
   "todayNotesEmpty": "Għadu xejn. Wara li tipprova xi ħaġa, agħfas kif mar u tidher hawn, skont il-jum.",
-  "todayNotesPrivacy": "In-noti tiegħek jibqgħu fuq dan l-apparat. Xejn ma jintbagħat lilna. It-tħassir tal-app iħassarhom.",
+  "todayNotesPrivacy": "In-noti tiegħek jibqgħu fuq dan l-apparat. Qatt ma jintbagħtu lilna. It-tħassir tal-app iħassarhom.",
   "todayRemove": "Neħħi",
   "todayShare": "Aqsam noti għal appuntament",
   "todayShareTitle": "Noti biex iġġibhom mal-appuntament",
@@ -497,5 +497,9 @@
   "nudgeR2": "Ebda aħbar hawn, u dik hi l-ħaġa. L-istess ritratti kalmi.",
   "nudgeR3": "Għadni hawn, għadu sempliċi. Ritratt wieħed meta jaqbel miegħek.",
   "nudgeL1": "Din hi l-aħħar nota għal issa. Iftaħ l-app meta trid u jerġgħu jibdew.",
-  "nudgeL2": "Hawn jieqfu n-noti biex qatt ma jitfgħu. Ir-ritratti jibqgħu."
+  "nudgeL2": "Hawn jieqfu n-noti biex qatt ma jitfgħu. Ir-ritratti jibqgħu.",
+  "telemetryHeading": "Statistika tal-użu",
+  "telemetrySwitchTitle": "Aqsam statistika anonima tal-użu",
+  "telemetrySwitchSubtitle": "Tgħodd kemm-il darba tinfetaħ l-app u kemm iddum tużaha. Qatt xejn minn dak li tikteb jew tagħżel.",
+  "telemetryExplain": "L-app tibgħat statistika anonima tal-użu lis-server tagħna stess: meta tinfetaħ l-app u għal kemm iddum. Mhijiex marbuta miegħek u ma tintużax għat-traċċar. Qatt ma tinkludi xejn minn dak li tikteb jew tagħżel fl-app, bħal ritratti, noti jew tweġibiet. Din hija mixgħula fil-bidu. Tista' titfiha fi kwalunkwe ħin, u l-app imbagħad tieqaf tibgħat."
 }
