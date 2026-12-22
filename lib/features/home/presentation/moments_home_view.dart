@@ -24,6 +24,7 @@ class MomentsHomeView extends StatelessWidget {
     super.key,
     this.now,
     this.todayRound,
+    this.todayTitle,
     this.onContinue,
     this.onStartAgain,
     this.riseIn = false,
@@ -40,6 +41,10 @@ class MomentsHomeView extends StatelessWidget {
   /// The 1-based round of an unfinished Today session; null when none is
   /// saved. Then Continue replaces Start and Start today again is offered.
   final int? todayRound;
+
+  /// The name of the theme of the unfinished session's scene ("Music");
+  /// "In the garden" when not given.
+  final String Function(AppLocalizations)? todayTitle;
   final VoidCallback? onContinue;
   final VoidCallback? onStartAgain;
 
@@ -91,7 +96,9 @@ class MomentsHomeView extends StatelessWidget {
             ),
             const SizedBox(height: gmMStackTight),
             MomentsCappedText(
-              round == null ? l10n.homeHeading : l10n.momentsThemeGarden,
+              round == null
+                  ? l10n.homeHeading
+                  : (todayTitle ?? _gardenTitle)(l10n),
               style: theme.textTheme.displaySmall?.copyWith(
                 color: scheme.onSurface,
               ),
@@ -404,3 +411,5 @@ class _RiseState extends State<_Rise> with SingleTickerProviderStateMixin {
     );
   }
 }
+
+String _gardenTitle(AppLocalizations l10n) => l10n.momentsThemeGarden;

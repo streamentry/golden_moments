@@ -1,97 +1,71 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:golden_moments/design_system.dart';
-import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
-import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
-import 'package:golden_moments/l10n/l10n.dart';
-import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-/// Garden things of round 1 (library ids, in the order the board takes them).
-const todayRound1Ids = [
-  'rose',
-  'watering-can',
-  'tulip',
-  'sunflower',
-  'daisies',
-  'butterfly',
-];
-
-/// Shed things of round 2.
-const todayRound2Ids = [
-  'potted-plant',
-  // Not the bucket: a terracotta bucket looks too like the flower pot.
-  'wheelbarrow',
-  'bucket',
-  'broom',
-  'birdhouse',
-  'ladybird',
-];
-
-/// Where each Today pairs round keeps its saved board.
-const todayRound1Key = 'today-round-1';
-const todayRound2Key = 'today-round-2';
-const todayExtraKey = 'today-extra';
-
-List<ActivityPicture> _pictures(List<String> ids) => [
-  for (final id in ids)
-    for (final picture in ActivityPicture.samples)
-      if (picture.id == id) picture,
-];
-
-/// Builds a Today pairs round; replaceable in tests.
-typedef TodayPairsBuilder = Widget Function(
-  BuildContext context, {
-  required String sessionKey,
-  required List<ActivityPicture> pictures,
-  required String? roundLabel,
-  required VoidCallback onRoundFinished,
-  required VoidCallback onBoardComplete,
-});
-
-/// The Today session (`GM_REDESIGN`): three rounds that walk round one
-/// garden, a picture moment after each pairs round, and an end. It owns the
-/// flow and saves the step at every tap forward, so Home can offer
-/// "Continue". Every step forward is a tap; nothing advances by itself.
+/// The Today session (`GM_REDESIGN`): Start and Continue on Home, and "Start
+/// playing" at the end of the first run.
+///
+/// Start picks a random painted scene (from the themes the person enjoys,
+/// when there are any; see [pickMomentsScene]) and plays it exactly as a
+/// scene chosen from the scene list is played: three rounds of Picture pairs
+/// with a picture moment after each, then the end. [MomentsScenePlayPage]
+/// does the playing and saves the scene, the step and the seed at every tap
+/// forward, so Home can offer "Continue" at the same place.
 ///
 /// Back and "Go to home" leave the session saved; "Back to home" at the end
 /// has nothing left to save.
 class TodaySessionPage extends StatefulWidget {
   const new({
-    this.initial = TodayStep.round1,
+    this.resume,
     this.store = const TodayProgressStore(),
     this.sessionStore = const GentleSessionStore(),
-    this.ideasStore = const ConversationIdeasStore(),
-    @visibleForTesting this.pairsBuilder,
+    this.firstRunStore = const MomentsFirstRunStore(),
+    this.scenes = momentsScenes,
+    this.random,
+    this.pairsBuilder,
     super.key,
   });
 
-  /// The step to open at (the saved one when carrying on).
-  final TodayStep initial;
+  /// The saved session to carry on with. Null, or a record without a scene
+  /// (saved before scenes were picked), starts a fresh random scene.
+  final TodayProgress? resume;
   final TodayProgressStore store;
   final GentleSessionStore sessionStore;
 
-  /// Whether the conversation idea box is shown in the picture moments.
-  final ConversationIdeasStore ideasStore;
-  final TodayPairsBuilder? pairsBuilder;
+  /// Where the person's interests (theme ids) are read.
+  final MomentsFirstRunStore firstRunStore;
+
+  /// The scenes to pick from; replaceable in tests.
+  final List<MomentsScene> scenes;
+
+  /// Replaceable in tests, so the pick is predictable.
+  final Random? random;
+  final MomentsScenePairsBuilder? pairsBuilder;
 
   /// Forgets the unfinished session and the boards of its rounds, so the
-  /// next one starts at round 1.
+  /// next one starts at round 1 of a new scene.
   static Future<void> reset({
     TodayProgressStore store = const TodayProgressStore(),
     GentleSessionStore sessionStore = const GentleSessionStore(),
   }) async {
-    await store.clear();
-    for (final key in const [todayRound1Key, todayRound2Key, todayExtraKey]) {
-      await sessionStore.clear(key);
+    final saved = await store.load();
+    final id = saved?.sceneId;
+    if (id != null) {
+      for (final round in const [1, 2]) {
+        await sessionStore.clear('scene-$id-$round');
+      }
     }
+    await store.clear();
   }
 
   @override
@@ -99,203 +73,77 @@ class TodaySessionPage extends StatefulWidget {
 }
 
 class _TodaySessionPageState extends State<TodaySessionPage> {
-  late TodayStep _step = widget.initial;
-  bool _extraRound = false;
+  MomentsScene? _scene;
+  int _seed = 0;
+  MomentsSceneStep _step = MomentsSceneStep.round1;
 
-  /// Read once when the session opens (carer area › Conversation ideas).
-  bool _showIdeas = ConversationIdeasStore.lastKnown;
+  /// Another scene at the end of one is a new page, not the same one reused.
+  int _played = 0;
+
+  late final Random _random = widget.random ?? Random();
 
   @override
   void initState() {
     super.initState();
-    unawaited(_loadIdeas());
-    // A round that has opened is part of the session: a break taken before
-    // a single tile is touched still brings Home back as Continue.
-    if (_step == TodayStep.round1 || _step == TodayStep.round2) {
-      unawaited(widget.store.save(TodayProgress(_step)));
-    }
+    unawaited(_resolve());
   }
 
-  Future<void> _loadIdeas() async {
-    final show = await widget.ideasStore.load();
-    if (mounted && show != _showIdeas) setState(() => _showIdeas = show);
+  /// Carries on with the saved scene, or picks a new one.
+  Future<void> _resolve() async {
+    final resume = widget.resume;
+    final saved = resume?.sceneId;
+    if (resume != null && saved != null) {
+      for (final scene in widget.scenes) {
+        if (scene.id == saved && scene.ready) {
+          setState(() {
+            _scene = scene;
+            _seed = resume.seed;
+            _step = MomentsSceneStep.values.byName(resume.step.name);
+          });
+          return;
+        }
+      }
+    }
+    await _pick();
   }
 
-  /// The scene of the round being played, shown behind the break screen.
-  ImageProvider get _roundScene => switch (_step.round) {
-    1 => momentsRosesScene,
-    2 => momentsShedScene,
-    _ => momentsVegScene,
-  };
-
-  String get _roundLabel =>
-      context.l10n.momentsRoundOf(_step.round, todayRoundCount);
-
-  Future<void> _advance() async {
-    final next = _step.next;
-    if (next == TodayStep.end) {
-      // Finished: nothing is left to carry on with.
-      await TodaySessionPage.reset(
-        store: widget.store,
-        sessionStore: widget.sessionStore,
-      );
-    } else {
-      await widget.store.save(TodayProgress(next));
-    }
+  Future<void> _pick() async {
+    final interests = await widget.firstRunStore.loadInterests();
+    final last = await widget.store.loadLastScene();
+    final scene = pickMomentsScene(
+      interests: interests,
+      lastSceneId: _scene?.id ?? last,
+      random: _random,
+      scenes: widget.scenes,
+    );
+    await widget.store.saveLastScene(scene.id);
     if (!mounted) return;
-    setState(() => _step = next);
-  }
-
-  /// Saves the step, then shows the break screen over this one. Carry on
-  /// returns to the same place; Go to home leaves with the step kept.
-  Future<void> _takeBreak() async {
-    await widget.store.save(TodayProgress(_step));
-    if (!mounted) return;
-    await Navigator.of(context).push<void>(
-      PageRouteBuilder<void>(
-        transitionDuration: const Duration(milliseconds: gmMDurationTransition),
-        reverseTransitionDuration: const Duration(
-          milliseconds: gmMDurationTransition,
-        ),
-        pageBuilder: (context, _, _) => _inPlayerTheme(
-          context,
-          MomentsBreakView(
-            scene: _roundScene,
-            round: _extraRound ? null : _step.round,
-            onCarryOn: () => Navigator.of(context).pop(),
-            onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
-          ),
-        ),
-        transitionsBuilder: (context, animation, _, child) =>
-            MediaQuery.disableAnimationsOf(context)
-            ? child
-            : FadeTransition(opacity: animation, child: child),
-      ),
-    );
-  }
-
-  Widget _pairs({
-    required String sessionKey,
-    required List<String> ids,
-    required String? roundLabel,
-    required VoidCallback onFinished,
-    List<String Function(AppLocalizations)>? ideas,
-  }) {
-    // The last pair found moves the saved step on, so a break (or leaving)
-    // on the finished board never brings the round back.
-    void onComplete() {
-      if (!_extraRound) unawaited(widget.store.save(TodayProgress(_step.next)));
-    }
-
-    final builder = widget.pairsBuilder;
-    if (builder != null) {
-      return builder(
-        context,
-        sessionKey: sessionKey,
-        pictures: _pictures(ids),
-        roundLabel: roundLabel,
-        onRoundFinished: onFinished,
-        onBoardComplete: onComplete,
-      );
-    }
-    return GentleGamePage(
-      // A new round is a new page, not the same board reused.
-      key: ValueKey(sessionKey),
-      pictures: _pictures(ids),
-      sessionKey: sessionKey,
-      roundLabel: roundLabel,
-      keepPictureOrder: true,
-      onRoundFinished: onFinished,
-      onBoardComplete: onComplete,
-      ideas: ideas,
-      breakRound: _extraRound ? null : _step.round,
-      breakScene: _roundScene,
-    );
-  }
-
-  Widget _screen() {
-    final l10n = context.l10n;
-    if (_extraRound) {
-      return _pairs(
-        sessionKey: todayExtraKey,
-        ids: todayRound1Ids,
-        roundLabel: null,
-        onFinished: () => setState(() => _extraRound = false),
-      );
-    }
-    switch (_step) {
-      case TodayStep.round1:
-        return _pairs(
-          sessionKey: todayRound1Key,
-          ids: todayRound1Ids,
-          roundLabel: _roundLabel,
-          onFinished: () => unawaited(_advance()),
-          ideas: [(l10n) => l10n.momentsIdeaFlowers],
-        );
-      case TodayStep.round2:
-        return _pairs(
-          sessionKey: todayRound2Key,
-          ids: todayRound2Ids,
-          roundLabel: _roundLabel,
-          onFinished: () => unawaited(_advance()),
-          ideas: [(l10n) => l10n.momentsIdeaTools],
-        );
-      case TodayStep.moment1:
-        return _moment(
-          scene: momentsRosesScene,
-          title: l10n.momentsRosesTogether,
-          idea: l10n.momentsIdeaRoses,
-          primary: l10n.momentsNextRound,
-        );
-      case TodayStep.moment2:
-        return _moment(
-          scene: momentsShedScene,
-          title: l10n.momentsShedTogether,
-          idea: l10n.momentsIdeaLikeToGrow,
-          primary: l10n.momentsNextRound,
-        );
-      case TodayStep.look3:
-        return _moment(
-          scene: momentsVegScene,
-          title: null,
-          idea: l10n.momentsIdeaGrow,
-          primary: l10n.momentsAllForToday,
-        );
-      case TodayStep.end:
-        return MomentsSessionEndView(
-          onBackToHome: () => Navigator.popUntil(context, (r) => r.isFirst),
-          onOneMoreRound: () => setState(() => _extraRound = true),
-        );
-    }
-  }
-
-  Widget _moment({
-    required ImageProvider scene,
-    required String? title,
-    required String idea,
-    required String primary,
-  }) {
-    return MomentsPictureMomentView(
-      key: ValueKey(_step),
-      scene: scene,
-      roundLabel: _roundLabel,
-      title: title,
-      showIdeas: _showIdeas,
-      idea: idea,
-      primaryLabel: primary,
-      onPrimary: () => unawaited(_advance()),
-      onTakeBreak: () => unawaited(_takeBreak()),
-    );
+    setState(() {
+      _scene = scene;
+      _seed = _random.nextInt(1 << 30);
+      _step = MomentsSceneStep.round1;
+      _played++;
+    });
   }
 
   @override
-  Widget build(BuildContext context) => _inPlayerTheme(
-    context,
-    // Each step fades in over the last one (DESIGN.md › Motion).
-    MomentsFadeThrough(
-      child: KeyedSubtree(key: ValueKey(_step), child: _screen()),
-    ),
-  );
+  Widget build(BuildContext context) {
+    final scene = _scene;
+    if (scene == null) {
+      return _inPlayerTheme(context, const Scaffold(body: SizedBox.shrink()));
+    }
+    return MomentsScenePlayPage(
+      key: ValueKey('${scene.id}-$_played'),
+      scene: scene,
+      activity: MomentsThemeActivity.picturePairs,
+      initial: _step,
+      seed: _seed,
+      progressStore: widget.store,
+      sessionStore: widget.sessionStore,
+      onPlayAnother: () => unawaited(_pick()),
+      pairsBuilder: widget.pairsBuilder,
+    );
+  }
 }
 
 /// The player theme for a pushed Moments screen, following high contrast.

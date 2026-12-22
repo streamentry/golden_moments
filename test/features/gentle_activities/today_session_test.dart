@@ -25,6 +25,42 @@ void main() {
     expect(const TodayProgress(TodayStep.end).unfinished, isFalse);
   });
 
+  test('the scene and the seed survive a JSON round trip', () {
+    const progress = TodayProgress(
+      TodayStep.moment2,
+      sceneId: 'garden-cottage',
+      seed: 12345,
+    );
+    expect(TodayProgress.fromJson(progress.toJson()), progress);
+    expect(progress.atStep(TodayStep.look3).sceneId, 'garden-cottage');
+    expect(progress.atStep(TodayStep.look3).seed, 12345);
+  });
+
+  test('a record from before scenes reads with no scene', () {
+    final old = TodayProgress.fromJson(<String, Object>{
+      'v': 1,
+      'step': 'moment2',
+    });
+    expect(old, isNotNull);
+    expect(old!.step, TodayStep.moment2);
+    expect(old.sceneId, isNull);
+    // Odd extras are ignored, not trusted.
+    final odd = TodayProgress.fromJson(<String, Object>{
+      'v': 1,
+      'step': 'round1',
+      'scene': 7,
+      'seed': 'x',
+    });
+    expect(odd, const TodayProgress(TodayStep.round1));
+  });
+
+  test('the last scene is kept for the next Start', () async {
+    const store = TodayProgressStore();
+    expect(await store.loadLastScene(), isNull);
+    await store.saveLastScene('garden-cottage');
+    expect(await store.loadLastScene(), 'garden-cottage');
+  });
+
   test('malformed records read as nothing', () {
     expect(TodayProgress.fromJson(null), isNull);
     expect(TodayProgress.fromJson('round1'), isNull);

@@ -1,10 +1,13 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
@@ -48,7 +51,12 @@ class MomentsScenePlayPage extends StatefulWidget {
     required this.activity,
     this.ideasStore = const ConversationIdeasStore(),
     this.preferencesStore = const GentlePreferencesStore(),
-    @visibleForTesting this.pairsBuilder,
+    this.initial,
+    this.seed,
+    this.progressStore,
+    this.sessionStore = const GentleSessionStore(),
+    this.onPlayAnother,
+    this.pairsBuilder,
     super.key,
   });
 
@@ -59,6 +67,22 @@ class MomentsScenePlayPage extends StatefulWidget {
   /// The carer's number of pairs, so a sentence names only the things that
   /// were on the board.
   final GentlePreferencesStore preferencesStore;
+
+  /// The step to open at (the saved one when carrying on); the first step
+  /// of the activity otherwise.
+  final MomentsSceneStep? initial;
+
+  /// Picks which two of a round's three things are on a board of two. The
+  /// same seed gives the same two; null picks a new one for this play.
+  final int? seed;
+
+  /// When set, this play is the Today session: its scene, step and seed are
+  /// saved at each step so Home can offer Continue, and cleared at the end.
+  final TodayProgressStore? progressStore;
+  final GentleSessionStore sessionStore;
+
+  /// Today only: "One more round" at the end plays another scene.
+  final VoidCallback? onPlayAnother;
   final MomentsScenePairsBuilder? pairsBuilder;
 
   @override
@@ -66,9 +90,11 @@ class MomentsScenePlayPage extends StatefulWidget {
 }
 
 class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
-  late MomentsSceneStep _step = _pairs
-      ? MomentsSceneStep.round1
-      : MomentsSceneStep.moment1;
+  late MomentsSceneStep _step =
+      widget.initial ??
+      (_pairs ? MomentsSceneStep.round1 : MomentsSceneStep.moment1);
+
+  late final int _seed = widget.seed ?? Random().nextInt(1 << 30);
 
   /// Read once when the scene opens (carer area › Conversation ideas).
   bool _showIdeas = ConversationIdeasStore.lastKnown;
@@ -77,6 +103,10 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   /// all three.
   int _onBoard = 3;
 
+  /// False until the carer's number of pairs is read, so a board never
+  /// opens with three things and then changes to two.
+  late bool _pairsKnown = !_pairs;
+
   bool get _pairs => widget.activity == MomentsThemeActivity.picturePairs;
 
   @override
@@ -84,20 +114,55 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     super.initState();
     unawaited(_loadIdeas());
     if (_pairs) unawaited(_loadPairs());
+    // A round that has opened is part of the session: a break taken before
+    // a single tile is touched still brings Home back as Continue.
+    if (_step == MomentsSceneStep.round1 || _step == MomentsSceneStep.round2) {
+      unawaited(_save(_step));
+    }
   }
 
-  /// The board takes the round's things in order: as many as the carer's
-  /// number of pairs, never more than the three a round has.
+  /// Today only: keeps the scene, the step and the seed for Continue.
+  Future<void> _save(MomentsSceneStep step) async {
+    final store = widget.progressStore;
+    if (store == null) return;
+    await store.save(
+      TodayProgress(
+        TodayStep.values.byName(step.name),
+        sceneId: widget.scene.id,
+        seed: _seed,
+      ),
+    );
+  }
+
+  /// The finished session leaves nothing to carry on with.
+  Future<void> _finish() async {
+    final store = widget.progressStore;
+    if (store == null) return;
+    await store.clear();
+    for (final round in const [1, 2]) {
+      await widget.sessionStore.clear(
+        momentsSceneRoundKey(widget.scene, round),
+      );
+    }
+  }
+
+  /// The board takes as many of the round's things as the carer's number of
+  /// pairs, never more than the three a round has; of three, a board of two
+  /// takes two at random (see [momentsRoundThings]).
   Future<void> _loadPairs() async {
     final chosen = (await widget.preferencesStore.load()).pairs;
     final fits = GentlePreferences.pairChoices.where((p) => p <= 3);
     final pairs = fits.contains(chosen) ? chosen : fits.last;
-    if (mounted && pairs != _onBoard) setState(() => _onBoard = pairs);
+    if (!mounted) return;
+    setState(() {
+      _onBoard = pairs;
+      _pairsKnown = true;
+    });
   }
 
   /// The things of [round] that were (or are) on the board.
   List<ActivityPicture> _things(int round) =>
-      widget.scene.pictures(round).take(_onBoard).toList();
+      momentsRoundThings(widget.scene, round, _onBoard, _seed);
 
   Future<void> _loadIdeas() async {
     final show = await widget.ideasStore.load();
@@ -125,6 +190,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       next = MomentsSceneStep.moment2;
     }
     setState(() => _step = next);
+    unawaited(next == MomentsSceneStep.end ? _finish() : _save(next));
   }
 
   String _idea(int index) {
@@ -133,6 +199,8 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   }
 
   Future<void> _takeBreak() async {
+    await _save(_step);
+    if (!mounted) return;
     await Navigator.of(context).push<void>(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: gmMDurationTransition),
@@ -159,7 +227,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   Widget _pairsRound(int round) {
     final scene = widget.scene;
     final key = momentsSceneRoundKey(scene, round);
-    final pictures = scene.pictures(round);
+    final pictures = _things(round);
     final builder = widget.pairsBuilder;
     if (builder != null) {
       return builder(
@@ -178,6 +246,10 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       roundLabel: _roundLabel,
       keepPictureOrder: true,
       onRoundFinished: _next,
+      // The last pair found moves the saved step on, so a break (or leaving)
+      // on the finished board never brings the round back.
+      onBoardComplete: () =>
+          unawaited(_save(MomentsSceneStep.values[_step.index + 1])),
       ideas: [(_) => _idea(round - 1)],
       breakRound: round,
       breakScene: _roundScene,
@@ -215,6 +287,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   Widget _screen() {
     final l10n = context.l10n;
     final scene = widget.scene;
+    if (!_pairsKnown) return const Scaffold(body: SizedBox.shrink());
     switch (_step) {
       case MomentsSceneStep.round1:
         return _pairsRound(1);
@@ -242,13 +315,25 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           primary: l10n.momentsAllForToday,
         );
       case MomentsSceneStep.end:
+        final cards = [
+          (label: momentsThingsList(l10n, _things(1)), image: scene.corner1),
+          (label: momentsThingsList(l10n, _things(2)), image: scene.corner2),
+        ];
+        final another = widget.onPlayAnother;
+        if (another != null) {
+          // Started from Home: Back to home, or one more scene.
+          return MomentsSessionEndView(
+            scene: scene.full,
+            title: scene.endTitle(l10n),
+            cards: cards,
+            onBackToHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+            onOneMoreRound: another,
+          );
+        }
         return MomentsSessionEndView(
           scene: scene.full,
-          title: l10n.momentsSceneEndTitle,
-          cards: [
-            (label: momentsThingsList(l10n, _things(1)), image: scene.corner1),
-            (label: momentsThingsList(l10n, _things(2)), image: scene.corner2),
-          ],
+          title: scene.endTitle(l10n),
+          cards: cards,
           primaryLabel: l10n.momentsChooseAnotherScene,
           // The scene list is the screen underneath.
           onBackToHome: () => Navigator.of(context).pop(),

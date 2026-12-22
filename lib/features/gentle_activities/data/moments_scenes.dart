@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -7,6 +9,9 @@ part 'moments_scenes.g.dart';
 
 /// Where the scene pictures are bundled (one flat folder).
 const _sceneAssets = 'assets/images/scenes';
+
+/// The light a scene is painted in; it words the title at the end of the scene.
+enum MomentsSceneTime { morning, noon, afternoon, evening }
 
 /// One painted scene of the Moments scene list (`GM_REDESIGN`): a whole
 /// picture, two close-ups of its corners and the six things in it. Three
@@ -20,6 +25,8 @@ class MomentsScene {
     required this.id,
     required this.themeId,
     required this.name,
+    required this.time,
+    required this.endTitle,
     required this.round1,
     required this.round2,
     required this.ready,
@@ -31,6 +38,11 @@ class MomentsScene {
   /// The [MomentsTheme.id] it belongs to.
   final String themeId;
   final String Function(AppLocalizations) name;
+  final MomentsSceneTime time;
+
+  /// One whole sentence for this scene's time of day and theme ("A lovely
+  /// morning in the garden."), never built from parts.
+  final String Function(AppLocalizations) endTitle;
 
   /// Library-style ids of the three things of each round.
   final List<String> round1;
@@ -54,6 +66,50 @@ class MomentsScene {
   ];
 
   MomentsTheme get theme => momentsThemes.firstWhere((t) => t.id == themeId);
+}
+
+/// The scene Start plays: a random one that is [MomentsScene.ready], from the
+/// themes in [interests] when any of them has a scene, otherwise from all.
+/// It avoids [lastSceneId] whenever another scene is left to pick.
+MomentsScene pickMomentsScene({
+  required List<String> interests,
+  String? lastSceneId,
+  Random? random,
+  List<MomentsScene> scenes = momentsScenes,
+}) {
+  final ready = [
+    for (final scene in scenes)
+      if (scene.ready) scene,
+  ];
+  if (ready.isEmpty) return scenes.first;
+  final liked = [
+    for (final scene in ready)
+      if (interests.contains(scene.themeId)) scene,
+  ];
+  var pool = liked.isEmpty ? ready : liked;
+  final others = [
+    for (final scene in pool)
+      if (scene.id != lastSceneId) scene,
+  ];
+  if (others.isNotEmpty) pool = others;
+  return pool[(random ?? Random()).nextInt(pool.length)];
+}
+
+/// Which [count] of a round's three things are on the board: all three, or a
+/// random 2 (kept in the scene's own order). The same [seed] always gives the
+/// same things, so a round keeps them when it is rebuilt or carried on.
+List<ActivityPicture> momentsRoundThings(
+  MomentsScene scene,
+  int round,
+  int count,
+  int seed,
+) {
+  final all = scene.pictures(round);
+  if (count >= all.length) return all;
+  final order = [for (var i = 0; i < all.length; i++) i]
+    ..shuffle(Random(seed * 7 + round));
+  final keep = order.take(count).toList()..sort();
+  return [for (final i in keep) all[i]];
 }
 
 /// "garden-bench" → "Garden bench".

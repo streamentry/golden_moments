@@ -30,6 +30,7 @@ Future<void> _pump(
   DateTime? now,
   HighContrastSetting? contrast,
   int? todayRound,
+  String Function(AppLocalizations)? todayTitle,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -52,6 +53,7 @@ Future<void> _pump(
             area: GmMomentsArea.carer,
           ),
           home: MomentsHomeView(
+            todayTitle: todayTitle,
             now: now ?? DateTime(2026, 12, 12, 15),
             onStart: () => _calls.add('start'),
             onPicturePairs: () => _calls.add('pairs'),
@@ -272,6 +274,16 @@ void main() {
       await tester.tap(find.text('Continue'));
       await tester.tap(find.text('Start today again'));
       expect(_calls, ['continue', 'again']);
+    });
+
+    testWidgets("names the theme of the session's scene", (tester) async {
+      await _pump(
+        tester,
+        todayRound: 1,
+        todayTitle: (l10n) => l10n.momentsThemeMusic,
+      );
+      expect(find.text('Music'), findsOneWidget);
+      expect(find.text('In the garden'), findsNothing);
     });
 
     for (final round in [1, 2, 3]) {
