@@ -57,6 +57,7 @@ class MomentsScenePlayPage extends StatefulWidget {
     this.progressStore,
     this.sessionStore = const GentleSessionStore(),
     this.onPlayAnother,
+    this.onDone,
     this.pairsBuilder,
     super.key,
   });
@@ -84,6 +85,10 @@ class MomentsScenePlayPage extends StatefulWidget {
 
   /// Today only: "One more round" at the end plays another scene.
   final VoidCallback? onPlayAnother;
+
+  /// Opened from the carer area: the end's main button is "Done", which
+  /// returns to the carer page it was opened from.
+  final VoidCallback? onDone;
   final MomentsScenePairsBuilder? pairsBuilder;
 
   @override
@@ -355,6 +360,19 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
             cards: cards,
             onBackToHome: () => Navigator.popUntil(context, (r) => r.isFirst),
             onOneMoreRound: another,
+          );
+        }
+        final done = widget.onDone;
+        if (done != null) {
+          return MomentsSessionEndView(
+            scene: scene.full,
+            foil: scene.soundAndMovement,
+            title: scene.endTitle(l10n),
+            cards: cards,
+            primaryLabel: l10n.commonDone,
+            onBackToHome: done,
+            secondaryLabel: l10n.momentsChooseAnotherScene,
+            onOneMoreRound: () => Navigator.of(context).pop(),
           );
         }
         return MomentsSessionEndView(

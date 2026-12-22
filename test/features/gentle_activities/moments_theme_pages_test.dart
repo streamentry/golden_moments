@@ -5,6 +5,7 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
@@ -86,6 +87,52 @@ void main() {
   setUp(() {
     SharedPreferences.setMockInitialValues({});
     MomentsFirstRunStore.lastKnownInterests = const [];
+  });
+
+  testWidgets('opened from the carer area, it ends with Done, which returns '
+      'to the page that opened it', (tester) async {
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(390, 844);
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: Builder(
+          builder: (context) => TextButton(
+            onPressed: () => openActivityFromCarer(
+              context,
+              (_, done) => MomentsThemePickerPage(
+                activity: MomentsThemeActivity.lookTogether,
+                onDone: done,
+              ),
+            ),
+            child: const Text('Plan my day'),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('Plan my day'));
+    await tester.pumpAndSettle();
+    for (final next in ['Choose another scene', 'Done']) {
+      await _tapScene(tester, 'Cottage garden');
+      await _tapText(tester, 'Next round');
+      await _settle(tester);
+      await _tapText(tester, 'Next round');
+      await _settle(tester);
+      await _tapText(tester, 'Done');
+      await _settle(tester);
+      expect(find.text('Back to home'), findsNothing);
+      expect(
+        tester.getTopLeft(find.text('Done')).dy,
+        lessThan(tester.getTopLeft(find.text('Choose another scene')).dy),
+      );
+      await _tapText(tester, next);
+      await tester.pumpAndSettle();
+    }
+    expect(find.text('Plan my day'), findsOneWidget);
+    expect(find.byType(MomentsThemePickerPage), findsNothing);
   });
 
   testWidgets('Look together walks a scene in three rounds, in the player '

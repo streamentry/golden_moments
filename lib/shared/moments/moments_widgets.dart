@@ -1605,8 +1605,8 @@ class MomentsCarerRow extends StatelessWidget {
   final bool? selected;
 
   /// The row whose page is open beside the list (iPad split view): a tinted
-  /// fill, a bold title and announced as selected, so colour is not the only
-  /// signal.
+  /// fill, a bar at the start edge and announced as selected, so colour is
+  /// not the only signal. The words keep their weight and size.
   final bool current;
 
   /// A choice that exists but cannot be used here; [onTap] is ignored.
@@ -1662,11 +1662,7 @@ class MomentsCarerRow extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     final tap = disabled ? null : onTap;
-    final titleStyle = text.bodyLarge?.copyWith(
-      color: scheme.onSurface,
-      fontWeight: current ? FontWeight.w700 : null,
-      fontVariations: current ? const [FontVariation.weight(700)] : null,
-    );
+    final titleStyle = text.bodyLarge?.copyWith(color: scheme.onSurface);
     final valueStyle = text.bodyLarge?.copyWith(
       color: scheme.onSurfaceVariant,
       fontWeight: FontWeight.w400,
@@ -1831,7 +1827,7 @@ class MomentsCarerRow extends StatelessWidget {
         child: Opacity(opacity: gmMDimmedOpacity, child: plain),
       );
     }
-    return _Pressable(
+    final row = _Pressable(
       fill: current ? scheme.primaryContainer : scheme.surface,
       pressedFill: scheme.primaryContainer,
       onTap: tap,
@@ -1842,6 +1838,20 @@ class MomentsCarerRow extends StatelessWidget {
       semanticsLabel: _spoken,
       excludeChildSemantics: true,
       child: Align(alignment: AlignmentDirectional.centerStart, child: content),
+    );
+    if (!current) return row;
+    return Stack(
+      fit: StackFit.passthrough,
+      children: [
+        row,
+        PositionedDirectional(
+          start: 0,
+          top: 0,
+          bottom: 0,
+          width: gmMCarerCurrentBar,
+          child: IgnorePointer(child: ColoredBox(color: scheme.primary)),
+        ),
+      ],
     );
   }
 
