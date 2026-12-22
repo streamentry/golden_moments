@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_foil.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
@@ -52,6 +54,7 @@ class MomentsSceneLayout extends StatelessWidget {
     this.backLabel,
     this.cornerActions = const [],
     this.foil = false,
+    this.holdButtons = false,
   }) : assert(
          onBack == null || backLabel != null,
          'A Back button needs its spoken label.',
@@ -87,6 +90,12 @@ class MomentsSceneLayout extends StatelessWidget {
   /// side a foil line on the green side of the seam, fading at both ends.
   final bool foil;
 
+  /// On an iPad on its side the content's bottom edge stays at one height
+  /// ([gmMTabletSideHold] below the middle) and longer text grows upwards,
+  /// so Next does not move from one picture to the next. Off, the content is
+  /// centred.
+  final bool holdButtons;
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
@@ -113,7 +122,7 @@ class MomentsSceneLayout extends StatelessWidget {
       fit: StackFit.expand,
       children: [
         if (withPicture) _picture(rounded: rounded),
-        if (withPicture) ...const [MomentsTopBlur(), _TopShade()],
+        if (withPicture) ...const [MomentsTopBlur(), MomentsTopShade()],
         if (onBack != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
@@ -149,7 +158,7 @@ class MomentsSceneLayout extends StatelessWidget {
         if (!whole) ...[
           _picture(rounded: false),
           const MomentsTopBlur(),
-          const _TopShade(),
+          const MomentsTopShade(),
         ] else if (sceneBackground != null)
           ColoredBox(color: sceneBackground!),
         LayoutBuilder(
@@ -285,13 +294,21 @@ class MomentsSceneLayout extends StatelessWidget {
             builder: (context, viewport) => SingleChildScrollView(
               child: ConstrainedBox(
                 constraints: BoxConstraints(minHeight: viewport.maxHeight),
-                child: Center(
+                child: Align(
+                  alignment: holdButtons
+                      ? Alignment.bottomCenter
+                      : Alignment.center,
                   child: Padding(
                     padding: EdgeInsets.fromLTRB(
                       gmMSheetInset,
                       gmMSheetInset + padding.top,
                       gmMSheetInset,
-                      gmMSheetInset,
+                      holdButtons
+                          ? math.max(
+                              gmMSheetInset,
+                              viewport.maxHeight / 2 - gmMTabletSideHold,
+                            )
+                          : gmMSheetInset,
                     ),
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(
@@ -347,23 +364,30 @@ class MomentsSceneLayout extends StatelessWidget {
 
 /// A shade under the status bar at the top of a scene picture (hi-fi 3b), so
 /// the time and the Back button stay legible on a bright picture.
-class _TopShade extends StatelessWidget {
-  const new();
+class MomentsTopShade extends StatelessWidget {
+  const new({super.key});
 
   @override
   Widget build(BuildContext context) {
     final shade = Theme.of(context).colorScheme.surfaceContainerLowest;
+    final strong = shade.withValues(alpha: gmMSceneShadeOpacity);
+    final bar = MediaQuery.paddingOf(context).top;
     return IgnorePointer(
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.bottomCenter,
-            colors: [
-              shade.withValues(alpha: gmMPictureShadeOpacity),
-              shade.withValues(alpha: 0),
-            ],
-            stops: const [0, gmMPictureShadeEnd],
+      child: Align(
+        alignment: Alignment.topCenter,
+        heightFactor: 1,
+        child: SizedBox(
+          height: bar + gmMPictureShadeFade,
+          width: double.infinity,
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [strong, strong, shade.withValues(alpha: 0)],
+                stops: [0, bar / (bar + gmMPictureShadeFade), 1],
+              ),
+            ),
           ),
         ),
       ),

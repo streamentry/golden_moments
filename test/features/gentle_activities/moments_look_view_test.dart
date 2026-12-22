@@ -263,14 +263,16 @@ void main() {
     expect(find.text('Chọn chủ đề khác'), findsOneWidget);
   });
 
-  testWidgets('at 100% Previous and Next sit side by side; at 200% they '
-      'stack with Next on top', (tester) async {
-    await _pump(tester);
-    expect(
-      tester.getCenter(find.text('Previous')).dy,
-      closeTo(tester.getCenter(find.text('Next')).dy, 12),
-    );
-    await _pump(tester, textScale: 2);
+  testWidgets('Previous and Next sit side by side while the words fit, and '
+      'stack with Next on top on a narrow screen at 200%', (tester) async {
+    for (final scale in [1.0, 2.0]) {
+      await _pump(tester, textScale: scale);
+      expect(
+        tester.getCenter(find.text('Previous')).dy,
+        closeTo(tester.getCenter(find.text('Next')).dy, 12),
+      );
+    }
+    await _pump(tester, textScale: 2, size: const Size(320, 568));
     await tester.scrollUntilVisible(
       find.text('Previous'),
       100,

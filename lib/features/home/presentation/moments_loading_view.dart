@@ -1,6 +1,7 @@
 import 'package:flutter/services.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/home/presentation/moments_home_picture.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -51,12 +52,6 @@ class MomentsLoadingView extends StatelessWidget {
         gmMLoadingNameBottomTabletLandscape,
       ),
     };
-    final stops = form.isLandscape
-        ? gmMLoadingFadeStopsLandscape
-        : gmMLoadingFadeStops;
-    final alphas = form.isLandscape
-        ? gmMLoadingFadeAlphasLandscape
-        : gmMLoadingFadeAlphas;
     final displayStyle = theme.textTheme.displaySmall?.copyWith(
       color: scheme.onSurface,
       fontSize: form.isTablet ? gmMTabletDisplaySize : null,
@@ -75,25 +70,21 @@ class MomentsLoadingView extends StatelessWidget {
         body: Stack(
           fit: StackFit.expand,
           children: [
-            const MomentsSceneImage(
-              image: momentsHomeScene,
-              alignment: Alignment.topCenter,
-              // The column below has the dots.
-              placeholderDots: false,
-            ),
-            // The picture fades into the same green as the Home sheet.
-            DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [
-                    for (final alpha in alphas)
-                      scheme.surfaceContainerLowest.withValues(alpha: alpha),
-                  ],
-                  stops: stops,
-                ),
+            // Exactly Home's picture, fading into the same green.
+            MomentsHomePicture(
+              picture: const MomentsSceneImage(
+                image: momentsHomeScene,
+                alignment: Alignment.topCenter,
+                // The column below has the dots.
+                placeholderDots: false,
               ),
+              fadeAlphas: gmMLoadingFadeAlphas,
+              coverStops: form.isLandscape
+                  ? gmMLoadingFadeStopsLandscape
+                  : gmMLoadingFadeStops,
+              coverAlphas: form.isLandscape
+                  ? gmMLoadingFadeAlphasLandscape
+                  : gmMLoadingFadeAlphas,
             ),
             // The bottom of the name is pinned where the native launch screen
             // puts it; the line and the dots hang below it, so the mark and the

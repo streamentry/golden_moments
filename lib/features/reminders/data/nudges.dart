@@ -308,15 +308,25 @@ class NudgePicker {
   }
 }
 
+/// The names of the pictures the Daily moment shows on a day, in order. The
+/// redesign passes its painted scenes; without it the library pictures are
+/// named.
+typedef DayPictureNames = List<String> Function(DateTime day);
+
 /// The words of [line] for [at], with the day's picture names filled in.
 String nudgeText(
   Nudge line,
   DateTime at,
   AppLocalizations l10n, {
   List<ActivityPicture> pictures = ActivityPicture.samples,
+  DayPictureNames? pictureNames,
 }) {
-  final shown = dailyMomentPictures(at, pictures);
-  final names = [for (final p in shown) p.localizedLabel(l10n)];
+  final names =
+      pictureNames?.call(at) ??
+      [
+        for (final p in dailyMomentPictures(at, pictures))
+          p.localizedLabel(l10n),
+      ];
   return line.text(l10n, (
     pictures: names.join(l10n.reminderDayListSeparator),
     picture: names.isEmpty ? '' : names.first,

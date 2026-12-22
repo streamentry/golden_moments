@@ -1,6 +1,9 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
+import 'package:golden_moments/features/home/presentation/moments_home_picture.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -12,7 +15,7 @@ const momentsHomeScene = AssetImage('assets/images/moments/scene_home.jpg');
 /// The player Home screen of the Moments redesign (`GM_REDESIGN`).
 ///
 /// A full-bleed scene, a "For carers" chip at the top and a green sheet at
-/// the bottom with the greeting, the title, one Start button and the two
+/// the bottom with the greeting, the title, one Start button and the three
 /// activities. It only lays out the screen; `GentleHomePage` keeps the
 /// behaviour and passes the actions in.
 class MomentsHomeView extends StatelessWidget {
@@ -20,6 +23,7 @@ class MomentsHomeView extends StatelessWidget {
     required this.onStart,
     required this.onPicturePairs,
     required this.onLookTogether,
+    required this.onDailyMoment,
     required this.onForCarers,
     super.key,
     this.now,
@@ -37,6 +41,7 @@ class MomentsHomeView extends StatelessWidget {
   final VoidCallback onStart;
   final VoidCallback onPicturePairs;
   final VoidCallback onLookTogether;
+  final VoidCallback onDailyMoment;
   final VoidCallback onForCarers;
 
   /// The 1-based round of an unfinished Today session; null when none is
@@ -128,26 +133,7 @@ class MomentsHomeView extends StatelessWidget {
         ),
       ],
       const SizedBox(height: gmMSheetInset),
-      Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Expanded(
-            child: MomentsActivityTile(
-              label: l10n.momentsPicturePairs,
-              illustration: const MomentsPairsMark(),
-              onTap: onPicturePairs,
-            ),
-          ),
-          const SizedBox(width: gmMTileGap),
-          Expanded(
-            child: MomentsActivityTile(
-              label: l10n.commonLookTogether,
-              illustration: const MomentsLookTogetherMark(),
-              onTap: onLookTogether,
-            ),
-          ),
-        ],
-      ),
+      _activities(context),
     ];
 
     final form = MomentsFormFactor.from(context);
@@ -167,36 +153,14 @@ class MomentsHomeView extends StatelessWidget {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          _HomeScene(scene: scene, fadeIn: riseIn),
-          const MomentsTopBlur(),
           // A soft shade under the status bar and the chip, then the
           // picture melts into the scene background behind the sheet.
-          DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                colors: [
-                  for (final alpha in const [
-                    gmMSceneShadeOpacity,
-                    gmMHomeShadeMid,
-                    0.0,
-                    0.0,
-                    gmMHomeFadeMid,
-                    1.0,
-                  ])
-                    scheme.surfaceContainerLowest.withValues(alpha: alpha),
-                ],
-                stops: const [
-                  0,
-                  gmMHomeShadeMidStop,
-                  gmMHomeShadeEnd,
-                  gmMHomeFadeStart,
-                  gmMHomeFadeMidStop,
-                  gmMHomeFadeEnd,
-                ],
-              ),
-            ),
+          MomentsHomePicture(
+            picture: _HomeScene(scene: scene, fadeIn: riseIn),
+            over: const MomentsTopBlur(),
+            fadeAlphas: gmMHomeFadeAlphas,
+            coverStops: gmMHomeFadeStops,
+            coverAlphas: gmMHomeFadeAlphas,
           ),
           SafeArea(
             bottom: false,
@@ -249,6 +213,98 @@ class MomentsHomeView extends StatelessWidget {
     return MomentsStatusBar(overPicture: true, child: page);
   }
 
+  /// Picture pairs, Look together and Daily moment. An iPad has three equal
+  /// tiles in a row; a phone two tiles and Daily moment as a row under them.
+  /// Where a name would not fit, or the text is large, they stand one above
+  /// the other.
+  Widget _activities(BuildContext context) {
+    final l10n = context.l10n;
+    final pairs = MomentsActivityTile(
+      label: l10n.momentsPicturePairs,
+      illustration: const MomentsPairsMark(),
+      onTap: onPicturePairs,
+    );
+    final look = MomentsActivityTile(
+      label: l10n.commonLookTogether,
+      illustration: const MomentsLookTogetherMark(),
+      onTap: onLookTogether,
+    );
+    final daily = l10n.wellbeingHomeDailyMoment;
+    final size = MediaQuery.sizeOf(context);
+    final form = MomentsFormFactor.of(size);
+    // The phone sheet has a margin of its own beside the inset.
+    final room = form.isTablet
+        ? MomentsFormFactor.sceneContentWidth(size)
+        : math.min(size.width - 2 * gmMSheetMargin, gmMSheetMaxWidth) -
+              2 * gmMSheetInset;
+    final names = [l10n.momentsPicturePairs, l10n.commonLookTogether];
+
+    if (form.isTablet && _fits(context, [...names, daily], room, 3)) {
+      return _tileRow([
+        pairs,
+        look,
+        MomentsActivityTile(
+          label: daily,
+          illustration: const MomentsDailyMomentMark(
+            height: gmMActivityTileMark,
+          ),
+          onTap: onDailyMoment,
+        ),
+      ]);
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: gmMTileGap,
+      children: [
+        if (_fits(context, names, room, 2))
+          _tileRow([pairs, look])
+        else ...[
+          pairs,
+          look,
+        ],
+        MomentsActivityRow(
+          label: daily,
+          illustration: const MomentsDailyMomentMark(),
+          onTap: onDailyMoment,
+        ),
+      ],
+    );
+  }
+
+  /// Tiles of one height, their content at the top.
+  static Widget _tileRow(List<Widget> tiles) => IntrinsicHeight(
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: gmMTileGap,
+      children: [for (final tile in tiles) Expanded(child: tile)],
+    ),
+  );
+
+  /// Whether [names] can stand [count] in a row: never at large text, and
+  /// never when a word would break.
+  static bool _fits(
+    BuildContext context,
+    List<String> names,
+    double room,
+    int count,
+  ) {
+    final scaler = MediaQuery.textScalerOf(context);
+    final style = Theme.of(context).textTheme.titleMedium;
+    final fontSize = style?.fontSize ?? gmMCapLabel;
+    if (scaler.scale(fontSize) / fontSize >= gmMStackTextScale) return false;
+    final tile = (room - (count - 1) * gmMTileGap) / count - 2 * gmMStack;
+    return names.expand((name) => name.split(' ')).every((word) {
+      final painter = TextPainter(
+        text: TextSpan(text: word, style: style),
+        textScaler: scaler.clamp(maxScaleFactor: gmMCapLabel / fontSize),
+        textDirection: Directionality.of(context),
+      )..layout();
+      final width = painter.width;
+      painter.dispose();
+      return width <= tile;
+    });
+  }
+
   /// iPad on its side: the scene on one half, the sheet's content on the
   /// other half in a centred column, For carers at the top end.
   Widget _landscape(BuildContext context, List<Widget> content, Widget carers) {
@@ -258,7 +314,14 @@ class MomentsHomeView extends StatelessWidget {
       body: Row(
         children: [
           Expanded(
-            child: _HomeScene(scene: scene, fadeIn: riseIn),
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                _HomeScene(scene: scene, fadeIn: riseIn),
+                const MomentsTopBlur(),
+                const MomentsTopShade(),
+              ],
+            ),
           ),
           Expanded(
             child: SafeArea(

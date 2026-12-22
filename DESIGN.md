@@ -1146,17 +1146,43 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   from the person's interests; with an unfinished session, the first corner of
   that session's scene. Start then opens on exactly that scene (product owner
   Tuấn, 2026-12-14). Before any scene is chosen, the garden scene shows.
-- Home (hi-fi 2a): a scene-fade shade under the status bar and the chip (60 % at
-  the top, 20 % at 8 %, clear by 16 % of the screen), then the picture melts into
-  the scene fade colour: clear at 50 %, 55 % at 68 %, solid by 84 %.
-- A scene picture above content (break, picture moment; hi-fi 3b): a scene-fade
-  shade under the status bar, 55 % at the top edge, clear by 14 % of the picture.
+- On an iPhone the Home picture is as wide as the screen and shown whole at the
+  top (402 × 603), never cropped at the sides; the loading and iOS launch screens
+  show it the same way, so nothing moves between them (`MomentsHomePicture`,
+  product owner Tuấn, 2026-12-22). A screen no taller than the picture (iPad) is
+  covered from the top.
+- Home: a scene-fade shade under the status bar and the chip, then the picture
+  melts into the scene fade colour. iPhone, measured on the picture: 60 % at the
+  top, 20 % at 11.6 %, clear from 23.2 % to 60 %, 55 % at 80 %, solid exactly at
+  its bottom edge. iPad, measured on the screen: 60 %, 20 % at 8 %, clear from
+  16 % to 50 %, 55 % at 68 %, solid by 84 %.
+- Home's activities: on an iPhone Picture pairs and Look together are two equal
+  tiles with Daily moment as a 78 high row under them; on an iPad three equal
+  tiles, content at the top. From 150 % text, or when a word would break, they
+  stand one above the other.
+- A scene picture above content (break, picture moment, Daily moment): a
+  scene-fade shade, 60 % under the whole status bar, gone 44 pt below it
+  (`gmMPictureShadeFade`, product owner Tuấn, 2026-12-22).
   Under the status bar the picture is blurred, strongest at the top edge
   (`gmMSceneBlurSigma` 12) and easing to sharp just below the status bar (1.2 ×
   its height, `gmMSceneBlurReach`), in eight steps (`MomentsTopBlur`). Home blurs
   the same band. This is the one
   blur over a picture (product owner Tuấn, 2026-12-14): it only softens the
   picture under the status bar, and nothing that carries text is blurred.
+
+### Daily moment
+
+Three painted pictures, one at a time: the first corner of three scenes chosen by
+the date, never a hidden scene, and not the scene of an unfinished Today session.
+The same day shows the same three. Each has "Daily moment · 1 of 3", the scene's
+name, one conversation idea, and Previous and Next (`MomentsStepButtons`): both are
+always there, Previous dimmed on the first picture, Finish on the last. When the
+words do not fit side by side the arrows go first; then the buttons stand one above
+the other, the main one on top. On an iPad on its side the buttons stay at one
+height and longer text grows upwards. Back leaves at any picture and saves nothing;
+Finish records the day in History and shows "A lovely moment together." with Back
+to home (Done when opened from the carer area) and Look again. Finishing it leaves
+no mark on Home (product owner Tuấn, 2026-12-22).
 
 ### Loading screen
 

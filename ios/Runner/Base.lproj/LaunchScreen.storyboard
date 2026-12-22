@@ -16,7 +16,7 @@
                     <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <!-- The Home scene with the green fade baked in (hi-fi 53, launch/SPEC.md). -->
+                            <!-- The Home scene with the green fade baked in (hi-fi 53, launch/SPEC.md). iPhone: as wide as the screen and 1.5 times as high, at the top, like MomentsHomePicture. iPad: fills the screen. -->
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" image="LaunchBackground" translatesAutoresizingMaskIntoConstraints="NO" id="gmL-bg-01">
                                 <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
                             </imageView>
@@ -25,10 +25,11 @@
                                 <rect key="frame" x="33.5" y="515" width="323" height="163"/>
                             </imageView>
                         </subviews>
-                        <color key="backgroundColor" red="0.1176470588" green="0.3529411765" blue="0.2235294118" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <color key="backgroundColor" red="0.0745098039" green="0.2588235294" blue="0.1725490196" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
                             <constraint firstItem="gmL-bg-01" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="gmL-bg-t"/>
                             <constraint firstItem="gmL-bg-01" firstAttribute="bottom" secondItem="Ze5-6b-2t3" secondAttribute="bottom" id="gmL-bg-b"/>
+                            <constraint firstItem="gmL-bg-01" firstAttribute="height" secondItem="gmL-bg-01" secondAttribute="width" multiplier="1.5" id="gmL-bg-h"/>
                             <constraint firstItem="gmL-bg-01" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="gmL-bg-l"/>
                             <constraint firstItem="gmL-bg-01" firstAttribute="trailing" secondItem="Ze5-6b-2t3" secondAttribute="trailing" id="gmL-bg-r"/>
                             <constraint firstItem="gmL-brand-01" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="gmL-brand-cx"/>
@@ -36,6 +37,17 @@
                                 <variation key="heightClass=regular-widthClass=regular" constant="199"/>
                             </constraint>
                         </constraints>
+                        <variation key="default">
+                            <mask key="constraints">
+                                <exclude reference="gmL-bg-b"/>
+                            </mask>
+                        </variation>
+                        <variation key="heightClass=regular-widthClass=regular">
+                            <mask key="constraints">
+                                <include reference="gmL-bg-b"/>
+                                <exclude reference="gmL-bg-h"/>
+                            </mask>
+                        </variation>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
@@ -44,7 +56,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="LaunchBackground" width="430" height="932"/>
+        <image name="LaunchBackground" width="430" height="645"/>
         <image name="LaunchBranding" width="323" height="163"/>
     </resources>
 </document>

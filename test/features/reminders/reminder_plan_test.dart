@@ -140,5 +140,22 @@ void main() {
       ).first.localizedLabel(german);
       expect(r.body, contains(first));
     });
+
+    test('names the pictures it is given for that day (the redesign)', () {
+      final t4 = nudgeCatalog.firstWhere((n) => n.id == 'T4');
+      final asked = <DateTime>[];
+      final day = dayOf(TodaysActivity.dailyMoment, 10);
+      final r = reminderFor(
+        day,
+        l10n,
+        line: t4,
+        pictureNames: (at) {
+          asked.add(at);
+          return ['Rocky bay', 'Kitchen', 'River ferry'];
+        },
+      );
+      expect(asked, [day]);
+      expect('${r.title} ${r.body}', contains('Rocky bay'));
+    });
   });
 }

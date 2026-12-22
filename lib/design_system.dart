@@ -1094,17 +1094,17 @@ const double gmMSceneShadeOpacity = 0.6;
 // (0.6 at the top, 0.2 at 8 %, gone at 16 % of the screen), then the
 // picture melts into the scene background: clear at half the screen, 0.55
 // at 68 %, solid at 84 %.
-const double gmMHomeShadeMid = 0.2;
-const double gmMHomeShadeMidStop = 0.08;
-const double gmMHomeShadeEnd = 0.16;
-const double gmMHomeFadeStart = 0.5;
-const double gmMHomeFadeMid = 0.55;
-const double gmMHomeFadeMidStop = 0.68;
-const double gmMHomeFadeEnd = 0.84;
+const gmMHomeFadeStops = <double>[0, 0.08, 0.16, 0.5, 0.68, 0.84];
+const gmMHomeFadeAlphas = <double>[0.6, 0.2, 0, 0, 0.55, 1];
+// The height of a scene picture for its width. On a screen taller than that
+// (an iPhone) Home shows the whole picture at the top, and the fade follows
+// the picture: solid exactly at its bottom edge.
+const double gmMScenePictureAspect = 1.5;
+const gmMHomePictureFadeStops = <double>[0, 0.116, 0.232, 0.6, 0.8, 1];
 // A scene picture above content (break, picture moment; hi-fi 3b): a shade
-// under the status bar, 0.55 at the top edge, gone at 14 % of the picture.
-const double gmMPictureShadeOpacity = 0.55;
-const double gmMPictureShadeEnd = 0.14;
+// as strong as [gmMSceneShadeOpacity] under the whole status bar, gone this
+// far below it.
+const double gmMPictureShadeFade = 44;
 // Under the status bar the picture is also blurred, strongest at the top
 // edge and easing to sharp just below the status bar (its height times
 // gmMSceneBlurReach): this many bands, each a little less blurred than the
@@ -1134,6 +1134,13 @@ const double gmMCarerSwitchRowHeight = 64;
 
 /// The Daily moment mark on Home.
 const double gmMActivityRowMark = 42;
+const double gmMActivityTileMark = 62.84;
+
+/// From this text size on, tiles stand one above the other.
+const double gmMStackTextScale = 1.5;
+
+/// iPad on its side: how far below the middle a held row of buttons ends.
+const double gmMTabletSideHold = 160;
 
 // ── Loading screen ─────────────────────────────────────────────────────────
 // The mark above the name, and where the bottom of the name sits above the

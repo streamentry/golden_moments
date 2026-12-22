@@ -4022,5 +4022,21 @@
   "momentsTodaysSession": "Today’s session",
   "@momentsTodaysSession": {
     "description": "Moments redesign. History: the name of the three rounds started with the Start button on Home, in a list such as Today’s session · Daily moment."
+  },
+  "momentsDailyEnd": "A lovely moment together.",
+  "@momentsDailyEnd": {
+    "description": "Moments redesign. Daily moment: title of the end screen, after three pictures. Warm and plain, no praise of performance."
+  },
+  "momentsDailySaved": "Saved on this device. Carers can see the day in History.",
+  "@momentsDailySaved": {
+    "description": "Moments redesign. Daily moment end screen: the day was recorded. History is the page in the carer area."
+  },
+  "momentsDailyNotSaved": "This day could not be saved. Nothing was changed.",
+  "@momentsDailyNotSaved": {
+    "description": "Moments redesign. Daily moment end screen: the day could not be recorded."
+  },
+  "momentsFinish": "Finish",
+  "@momentsFinish": {
+    "description": "Moments redesign. Button on the last picture of a Daily moment; it opens the end screen."
   }
 }

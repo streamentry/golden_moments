@@ -1,4 +1,8 @@
+import 'package:golden_moments/design_system.dart' show gmRedesign;
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
+import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
 import 'package:golden_moments/features/reminders/data/reminder_plan.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
@@ -43,7 +47,30 @@ class ReminderScheduler {
     }
     final inputs = await nudges.load();
     return await native.scheduleDatedReminders(
-      planReminders(current, clock(), l10n, inputs: inputs),
+      planReminders(
+        current,
+        clock(),
+        l10n,
+        inputs: inputs,
+        pictureNames: gmRedesign ? await _paintedPictures(l10n) : null,
+      ),
     );
+  }
+
+  /// The day's three painted scenes as `MomentsDailyMomentPage` will show
+  /// them, leaving out what the carer has hidden.
+  static Future<DayPictureNames> _paintedPictures(AppLocalizations l10n) async {
+    final usable = momentsUsableScenes(
+      (await const ScenePreferencesStore().load()).preferences,
+    );
+    final session = await const TodayProgressStore().load();
+    final avoid = session != null && session.unfinished
+        ? session.sceneId
+        : null;
+    List<String> names(DateTime day) => [
+      for (final scene in momentsDailyScenes(day, usable, avoid: avoid))
+        scene.name(l10n),
+    ];
+    return names;
   }
 }
