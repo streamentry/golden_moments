@@ -30,7 +30,7 @@ Bundle IDs, pack/image IDs, field names, preferences and existing download locat
 
 ## Privacy and no-sync boundary
 
-Firebase was removed (analytics, crash reporting and core, with their native configuration). Audit linked SDKs, native initializers and traffic in a native build before asserting no tracking/no collection; the stale iOS `Podfile.lock` and SwiftPM `Package.resolved` still pin Firebase until regenerated on a Mac. PR #47 also removed browser Firebase/CDN startup. Browser and native privacy evidence must still be recorded separately.
+Firebase was removed (analytics, crash reporting and core, with their native configuration); first-party anonymous usage statistics were added on 2026-12-19 (`docs/specs/telemetry.md`). Audit linked SDKs, native initializers and traffic in a native build before asserting no tracking/no collection; the stale iOS `Podfile.lock` and SwiftPM `Package.resolved` still pin Firebase until regenerated on a Mac. PR #47 also removed browser Firebase/CDN startup. Browser and native privacy evidence must still be recorded separately.
 
 Photos are snapshots, not watched originals. Device backup may contain copies. No CloudKit sharing, family sync, live-link service or automatic revocation. Deck-file exchange remains deferred.
 

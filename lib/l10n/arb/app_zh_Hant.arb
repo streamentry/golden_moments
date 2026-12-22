@@ -179,7 +179,7 @@
   "helpTroubleGame": "遊戲沒有停在您離開時的地方：請選擇「重新開一局」。您的照片和設定不受影響。",
   "helpTroubleTextSize": "文字或按鈕不好用：請在手機的設定中調整文字大小，應用程式會跟著改變。",
   "helpReachHeading": "聯絡我們",
-  "helpReachEmail": "您可以寄電子郵件到 {email}（請複製這個地址，應用程式不會開啟您的郵件），或在下方傳送留言或問題回報。您會先看到要傳送的完整內容。不會自動傳送任何東西。",
+  "helpReachEmail": "您可以寄電子郵件到 {email}（請複製這個地址，應用程式不會開啟您的郵件），或在下方傳送留言或問題回報。您會先看到要傳送的完整內容。留言或回報只有在您選擇傳送時才會送出。",
   "helpOnlineHelp": "線上說明，連上網路時可以查看（請把網址複製到瀏覽器中，應用程式不會開啟它）：",
   "helpPolicyLinks": "隱私權政策和使用條款（同樣只能複製，應用程式不會開啟）：",
   "helpWriteNote": "寫留言",
@@ -203,7 +203,7 @@
   "legalNoAccount": "沒有 Golden Moments 帳號，也沒有家庭照片伺服器。當您選擇家庭照片時，應用程式會在這台裝置上保存供活動使用的副本。裝置備份可能會包含這些副本。",
   "legalBuiltInPictures": "不需要選擇任何個人照片，也能使用內建的圖片活動。",
   "legalPrivacyPolicyLink": "行動應用程式隱私權政策",
-  "legalPrivacyPolicyDescription": "哪些資料會留在您的裝置上、外部服務、支援信箱，以及資料保存期限。",
+  "legalPrivacyPolicyDescription": "哪些資料會留在您的裝置上、使用統計、外部服務、支援信箱，以及資料保存期限。",
   "legalPrivacyChoicesLink": "隱私權選擇與刪除",
   "legalPrivacyChoicesDescription": "如何移除本機副本而不刪除原始照片，以及如何管理裝置備份。",
   "legalTermsLink": "條款與應用程式授權",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "無法將這些記錄儲存在這台裝置上。您現在仍可以分享。",
   "todayNotesHeading": "您的記錄",
   "todayNotesEmpty": "還沒有記錄。試過一些做法後，點一下結果如何，就會依日期出現在這裡。",
-  "todayNotesPrivacy": "記錄只儲存在這台裝置上，不會傳送給我們。刪除 App 時記錄也會一併刪除。",
+  "todayNotesPrivacy": "記錄只儲存在這台裝置上，絕不會傳送給我們。刪除 App 時記錄也會一併刪除。",
   "todayRemove": "刪除",
   "todayShare": "分享記錄，帶去看診",
   "todayShareTitle": "帶去看診的記錄",
@@ -508,5 +508,9 @@
   "nudgeR3": "還在這裡，還是一樣簡單。方便的時候，看一張圖片。",
   "nudgeL1": "這是目前最後一則提醒。隨時打開 App，提醒就會重新開始。",
   "nudgeL2": "提醒到這裡為止，免得越積越多。圖片都還在。",
-  "momentsLoadingLine": "正在準備今天"
+  "momentsLoadingLine": "正在準備今天",
+  "telemetryHeading": "使用統計",
+  "telemetrySwitchTitle": "分享匿名使用統計",
+  "telemetrySwitchSubtitle": "會計算 App 開啟的次數和您使用的時間，絕不包含您寫下或選擇的任何內容。",
+  "telemetryExplain": "App 會把匿名使用統計傳送到我們自己的伺服器：App 何時開啟，以及使用多久。這些資料不會與您連結，也不會用於追蹤。其中絕不包含您在 App 裡寫下或選擇的任何內容，例如照片、記錄或答案。這項功能一開始就是開啟的。您隨時可以關閉，關閉後 App 就不會再傳送。"
 }

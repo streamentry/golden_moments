@@ -20,7 +20,7 @@ Test: migration fixtures, process interruption at each mutation boundary, concur
 **An auditable no-backend/no-photo-upload boundary.**
 
 Acceptance:
-- Installed starter/catalog/local-copy use makes no app-controlled network request. No account, AI processing, photo upload, hidden diagnostics endpoint or new advertising/analytics SDK.
+- Installed starter/catalog/local-copy use needs no network and sends no content. The only app-controlled network request is the anonymous usage statistics (on by default, switch in Help and privacy; `docs/specs/telemetry.md`). No account, AI processing, photo upload, hidden diagnostics endpoint or third-party advertising/analytics SDK.
 - Audit linked packages, native initializers, manifests, persisted collection settings and runtime traffic. Firebase was removed; source and manifests do not alone prove what a binary transmits.
 - Distinguish app traffic from OS photo retrieval, device backups, store delivery and explicitly initiated support/purchase transport. Do not claim that iCloud-only originals are available offline before import.
 - Local descriptions and preferences are not diagnoses. Do not collect or derive disease stage, cognition, medication or health outcomes from taps.

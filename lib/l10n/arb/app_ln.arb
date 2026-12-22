@@ -169,7 +169,7 @@
   "helpTroubleGame": "Lisano ezalaki na esika otikaki yango te: pona Banda ya sika. Bafoto mpe bobongisi na yo ebongwani te.",
   "helpTroubleTextSize": "Makomi to babutɔ̃ ezali mpasi kosalela: bongola monene ya makomi na bobongisi ya telefone na yo. App elandaka yango.",
   "helpReachHeading": "Kutana na biso",
-  "helpReachEmail": "Okoki kotinda imeli na {email}. Kopya adrɛsi yango, mpo app efungolaka imeli na yo te. To tinda mokanda moke to rapɔ ya likambo awa na nse. Omonaka mpenza oyo ekotindama. Eloko etindamaka noki te.",
+  "helpReachEmail": "Okoki kotinda imeli na {email}. Kopya adrɛsi yango, mpo app efungolaka imeli na yo te. To tinda mokanda moke to rapɔ ya likambo awa na nse. Omonaka mpenza oyo ekotindama. Mokanda moke to rapɔ etindamaka kaka soki oponi kotinda yango.",
   "helpOnlineHelp": "Lisungi na internet, ntango ozali na connection (kopya oyo na navigateur na yo; app efungolaka yango te):",
   "helpPolicyLinks": "Mibeko ya bobombi mpe mibeko ya kosalela (kopya kaka; app efungolaka yango te):",
   "helpWriteNote": "Koma mokanda moke",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Compte ya Golden Moments ezali te, mpe serveur ya bafoto ya libota ezali te. Soki oponi bafoto ya libota, app ebombaka kopie ya mosala na telefone oyo. Ba sauvegarde ya telefone ekoki kozala na kopie wana.",
   "legalBuiltInPictures": "Okoki kosalela misala ya bililingi oyo ezali na app soki opesi ata foto ya moto te.",
   "legalPrivacyPolicyLink": "Mibeko ya bobombi ya app",
-  "legalPrivacyPolicyDescription": "Oyo etikalaka na telefone na yo, misala ya libanda, imeli ya lisungi mpe ntango ya kobomba makambo.",
+  "legalPrivacyPolicyDescription": "Oyo etikalaka na telefone na yo, mitango ya kosalela, misala ya libanda, imeli ya lisungi mpe ntango ya kobomba makambo.",
   "legalPrivacyChoicesLink": "Maponi ya bobombi mpe kolongola",
   "legalPrivacyChoicesDescription": "Ndenge ya kolongola kopie na telefone kozanga kolongola bafoto ya ebandeli, mpe kobongisa ba sauvegarde ya telefone.",
   "legalTermsLink": "Mibeko mpe licence ya app",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Mikanda oyo ekokaki kobombama na telefone oyo te. Okoki naino kokabola yango sikoyo.",
   "todayNotesHeading": "Mikanda na yo",
   "todayNotesEmpty": "Eloko ezali naino te. Nsima ya komeka likambo, fina ndenge ekendeki mpe ekomonana awa, na mokolo.",
-  "todayNotesPrivacy": "Mikanda na yo etikalaka na telefone oyo. Eloko etindami epai na biso te. Kolongola app elongoli yango.",
+  "todayNotesPrivacy": "Mikanda na yo etikalaka na telefone oyo. Etindamaka epai na biso ata mokolo moko te. Kolongola app elongoli yango.",
   "todayRemove": "Longola",
   "todayShare": "Kabola mikanda mpo na rendez-vous",
   "todayShareTitle": "Mikanda ya komema na rendez-vous",
@@ -498,5 +498,9 @@
   "nudgeR3": "Ezali awa, ezali pete. Bililingi moko ntango ekoki yo.",
   "nudgeL1": "Ye ezali nkanda ya suka mpo na sikoyo. Fungola application ntango nyonso, mpe ekobanda lisusu.",
   "nudgeL2": "Minkanda esuka awa mpo ete ekoma na mabanga te. Bililingi ekotikala.",
-  "momentsLoadingLine": "Tozali kobongisa lelo"
+  "momentsLoadingLine": "Tozali kobongisa lelo",
+  "telemetryHeading": "Mitango ya kosalela app",
+  "telemetrySwitchTitle": "Kokabola mitango ya kosalela na nkombo te",
+  "telemetrySwitchSubtitle": "Etangaka mbala boni app efungolami mpe ntango boni osaleli yango. Eloko nyonso oyo okomi to oponi etangamaka te, ata mokolo moko te.",
+  "telemetryExplain": "App etindaka mitango ya kosalela, na nkombo ya yo te, na serveur na biso moko: ntango app efungolami mpe ntango boni. Mitango yango ekangami na yo te mpe esalelami te mpo na kolanda yo. Ezalaka na eloko ata moko te oyo okomi to oponi na app, lokola bafoto, mikanda to biyano. Efungolami uta na ebandeli. Okoki kozimisa yango ntango nyonso, mpe app etindaka lisusu te."
 }

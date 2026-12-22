@@ -169,7 +169,7 @@
   "helpTroubleGame": "Pukllay maypichus saqisqaykipi mana kaptin: Musuqmanta qallariy akllay. Rikch'akunayki churaykunapas mana tikrasqachu.",
   "helpTroubleTextSize": "Qillqa icha ñit'inakuna sasa kaptin: celularniykipa churaykunapi qillqa hatunchayta tikray. App chayta qatin.",
   "helpReachHeading": "Rimariwayku",
-  "helpReachEmail": "{email}man qillqayta atinki. Direccionta copiay, app correota mana kichanchu. Icha huk willayta icha sasachakuy willayta uraypi apachiy. Imatachus apachinaykita ch'uyata rikunki. Mana ima kikinmanta apachisqachu.",
+  "helpReachEmail": "{email}man qillqayta atinki. Direccionta copiay, app correota mana kichanchu. Icha huk willayta icha sasachakuy willayta uraypi apachiy. Imatachus apachinaykita ch'uyata rikunki. Willayta icha sasachakuy willayta apachiyta akllaspaykiqa, chaylla apachisqa kanqa.",
   "helpOnlineHelp": "Internet kaptin online yanapay (kayta browserniykiman copiay; app mana kichanchu):",
   "helpPolicyLinks": "Pakasqa kay kamachikuy hinaspa servicio kamachikuykuna (copiallapaqmi; app mana kichanchu):",
   "helpWriteNote": "Willayta qillqay",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Golden Moments cuenta nitaq ayllu rikch'a servidor kanchu. Ayllu rikch'akunata akllaqtiyki, app kay aparatupi llank'ana copiakunata waqaychan. Aparato backupkuna chay copiakunata hap'iyta atinku.",
   "legalBuiltInPictures": "Appwan hamuq rikch'a ruwaykunata kikin rikch'akunaykita mana akllaspapas llank'achiyta atinki.",
   "legalPrivacyPolicyLink": "Celular app pakasqa kay kamachikuy",
-  "legalPrivacyPolicyDescription": "Imakuna aparatuykipi qhipan, hawa serviciokuna, yanapay correo, willakuy waqaychay.",
+  "legalPrivacyPolicyDescription": "Imakuna aparatuykipi qhipan, llamk'ay yupaykuna, hawa serviciokuna, yanapay correo, willakuy waqaychay.",
   "legalPrivacyChoicesLink": "Pakasqa kay akllaykuna, qichuy",
   "legalPrivacyChoicesDescription": "Imaynatam copiakunata qichunki chiqap rikch'akuna mana qichusqa, hinaspa aparato backupkunata kamachinki.",
   "legalTermsLink": "Kamachikuykuna, app licencia",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Kay qillqakunata kay aparatupi mana waqaychayta atirqanchu. Kunan rakinayta atinki.",
   "todayNotesHeading": "Qillqasqaykikuna",
   "todayNotesEmpty": "Manaraq imapas. Imatapas pruebaspa, imaynas kasqanta ñit'iy, chaymi kaypi p'unchaykunawan rikukunqa.",
-  "todayNotesPrivacy": "Qillqasqaykikunaqa kay aparatupi qhipan. Manam imapas ñuqaykuman apachisqachu. Appta qichuspaqa chaykuna qichusqam kanqa.",
+  "todayNotesPrivacy": "Qillqasqaykikunaqa kay aparatupi qhipan. Manan hayk'aqpas ñuqaykuman apachisqachu. Appta qichuspaqa chaykuna qichusqam kanqa.",
   "todayRemove": "Qichuy",
   "todayShare": "Hampi watukuypaq qillqakunata rakiy",
   "todayShareTitle": "Hampi watukuyman apanapaq qillqakuna",
@@ -498,5 +498,9 @@
   "nudgeR3": "Kaypi kashani, sasa mana kaspapas. Huk rikch'a munaspaykiman hina.",
   "nudgeL1": "Kunan hina kaymi qhipa willay. Mayna horapas kichaspa qhawariy, qallarinqa.",
   "nudgeL2": "Willaykuna kaypi tukunku ama huñunakunanpaq. Rikch'akunaqa qhepan.",
-  "momentsLoadingLine": "Kunan p’unchaytam allichanchis"
+  "momentsLoadingLine": "Kunan p’unchaytam allichanchis",
+  "telemetryHeading": "Llamk'ayninmanta yupaykuna",
+  "telemetrySwitchTitle": "Mana riqsisqa llamk'ay yupayta apachiy",
+  "telemetrySwitchSubtitle": "App kicharisqa kaqta, hinallataq hayk'a pachatachus llamk'achkanki chayta yupan. Manam imatapas qillqasqaykita akllasqaykitapas hap'inchu.",
+  "telemetryExplain": "App apachin mana riqsisqa llamk'ay yupaykunata kikinchik servidorman: app kichasqa kaptin, hayk'a pachatapas. Manam qanwan watasqachu, manam qatiy yachanapaqchu. Manan app ukhupi imatapas qillqasqaykita akllasqaykitapas hap'inchu, ahinataq rikch'aykunata, qillqasqakunata, kutichikunatapas. Qallariypiqa kay kichasqam. Maykamapas tukuchiyta atinki, chaymantataq app mana apachinñachu."
 }

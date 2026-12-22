@@ -1,0 +1,12 @@
+{
+  "partial_coverage_keys": {
+    "helpReachEmail": "2026-12-19 telemetry disclosure. The app ships 116 locale files, not all 185 registry codes. Needed in every shipped locale only.",
+    "legalPrivacyPolicyDescription": "2026-12-19 telemetry disclosure. Needed in every shipped locale only.",
+    "telemetryExplain": "2026-12-19 telemetry switch text. Needed in every shipped locale only.",
+    "telemetryHeading": "2026-12-19 telemetry switch text. Needed in every shipped locale only.",
+    "telemetrySwitchSubtitle": "2026-12-19 telemetry switch text. Needed in every shipped locale only.",
+    "telemetrySwitchTitle": "2026-12-19 telemetry switch text. Needed in every shipped locale only.",
+    "todayNotesPrivacy": "2026-12-19 privacy wording that mentioned no analytics. Needed in every shipped locale only."
+  },
+  "fallback_only_locales": ["pt", "zh"]
+}

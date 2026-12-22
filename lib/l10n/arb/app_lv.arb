@@ -169,7 +169,7 @@
   "helpTroubleGame": "Spēle nav tur, kur to atstājāt: izvēlieties Sākt no jauna. Jūsu foto un iestatījumi nav ietekmēti.",
   "helpTroubleTextSize": "Tekstu vai pogas ir grūti lietot: nomainiet teksta izmēru sava tālruņa iestatījumos. Lietotne tam seko.",
   "helpReachHeading": "Sazināties ar mums",
-  "helpReachEmail": "Varat rakstīt uz {email}. Nokopējiet adresi, jo lietotne neatver jūsu e-pastu. Vai arī nosūtiet piezīmi vai problēmas ziņojumu zemāk. Jūs redzat tieši to, kas tiks nosūtīts. Nekas netiek sūtīts automātiski.",
+  "helpReachEmail": "Varat rakstīt uz {email}. Nokopējiet adresi, jo lietotne neatver jūsu e-pastu. Vai arī nosūtiet piezīmi vai problēmas ziņojumu zemāk. Jūs redzat tieši to, kas tiks nosūtīts. Piezīme vai ziņojums tiek nosūtīts tikai tad, ja izvēlaties to nosūtīt.",
   "helpOnlineHelp": "Palīdzība tiešsaistē, kad ir savienojums (nokopējiet to pārlūkprogrammā; lietotne to neatver):",
   "helpPolicyLinks": "Privātuma politika un lietošanas noteikumi (arī tikai kopējami; lietotne tos neatver):",
   "helpWriteNote": "Uzrakstīt piezīmi",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Nav Golden Moments konta vai ģimenes foto servera. Kad izvēlaties ģimenes foto, lietotne glabā darba kopijas šajā ierīcē. Ierīces rezerves kopijās šīs kopijas var būt iekļautas.",
   "legalBuiltInPictures": "Varat izmantot iebūvētās attēlu aktivitātes, neizvēloties nevienu personīgo foto.",
   "legalPrivacyPolicyLink": "Mobilās lietotnes privātuma politika",
-  "legalPrivacyPolicyDescription": "Kas paliek jūsu ierīcē, ārējie pakalpojumi, atbalsta e-pasts un datu glabāšana.",
+  "legalPrivacyPolicyDescription": "Kas paliek jūsu ierīcē, lietošanas statistika, ārējie pakalpojumi, atbalsta e-pasts un datu glabāšana.",
   "legalPrivacyChoicesLink": "Privātuma izvēles un dzēšana",
   "legalPrivacyChoicesDescription": "Kā noņemt vietējās kopijas, nenoņemot oriģinālus, un pārvaldīt ierīces rezerves kopijas.",
   "legalTermsLink": "Noteikumi un lietotnes licence",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Šīs piezīmes nevarēja saglabāt šajā ierīcē. Varat tās tomēr kopīgot tagad.",
   "todayNotesHeading": "Jūsu piezīmes",
   "todayNotesEmpty": "Pagaidām nekā nav. Kad kaut ko izmēģināsiet, pieskarieties, kā gāja, un tas parādīsies šeit, sakārtots pa dienām.",
-  "todayNotesPrivacy": "Jūsu piezīmes paliek šajā ierīcē. Mums nekas netiek sūtīts. Izdzēšot lietotni, tās tiek izdzēstas.",
+  "todayNotesPrivacy": "Jūsu piezīmes paliek šajā ierīcē. Mums tās nekad netiek sūtītas. Izdzēšot lietotni, tās tiek izdzēstas.",
   "todayRemove": "Noņemt",
   "todayShare": "Kopīgot piezīmes vizītei pie ārsta",
   "todayShareTitle": "Piezīmes, ko ņemt līdzi uz vizīti",
@@ -498,5 +498,9 @@
   "nudgeR3": "Joprojām te, joprojām vienkārši. Viens attēls, kad vien jums ērti.",
   "nudgeL1": "Šī ir pēdējā piezīme pagaidām. Atveriet lietotni jebkurā laikā, un tās sāksies no jauna.",
   "nudgeL2": "Piezīmes beidzas šeit, lai nesakrātos. Attēli paliek.",
-  "momentsLoadingLine": "Gatavojam šodienu"
+  "momentsLoadingLine": "Gatavojam šodienu",
+  "telemetryHeading": "Lietošanas statistika",
+  "telemetrySwitchTitle": "Kopīgot anonīmu lietošanas statistiku",
+  "telemetrySwitchSubtitle": "Skaita, cik reižu lietotne tiek atvērta un cik ilgi to izmantojat. Nekad neko, ko rakstāt vai izvēlaties.",
+  "telemetryExplain": "Lietotne sūta anonīmu lietošanas statistiku uz mūsu pašu serveri: kad lietotne tiek atvērta un cik ilgi. Tā nav saistīta ar jums un netiek izmantota izsekošanai. Tā nekad neietver neko, ko jūs lietotnē rakstāt vai izvēlaties, piemēram, fotoattēlus, piezīmes vai atbildes. Tas sākumā ir ieslēgts. Varat to izslēgt jebkurā laikā, un tad lietotne pārstāj sūtīt."
 }

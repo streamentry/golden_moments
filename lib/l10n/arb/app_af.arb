@@ -169,7 +169,7 @@
   "helpTroubleGame": "’n Speletjie was nie waar jy dit gelaat het nie: kies Begin van voor af. Jou foto’s en instellings word nie geraak nie.",
   "helpTroubleTextSize": "Teks of knoppies is moeilik om te gebruik: verander die teksgrootte in jou foon se instellings. Die toepassing volg dit.",
   "helpReachHeading": "Kontak ons",
-  "helpReachEmail": "Jy kan {email} e-pos. Kopieer die adres, want die toepassing maak nie jou e-pos oop nie. Of stuur hieronder ’n nota of ’n probleemverslag. Jy hersien presies wat gestuur sal word. Niks word outomaties gestuur nie.",
+  "helpReachEmail": "Jy kan {email} e-pos. Kopieer die adres, want die toepassing maak nie jou e-pos oop nie. Of stuur hieronder ’n nota of ’n probleemverslag. Jy hersien presies wat gestuur sal word. ’n Nota of verslag word net gestuur as jy kies om dit te stuur.",
   "helpOnlineHelp": "Aanlynhulp, wanneer jy gekoppel is (kopieer dit in jou blaaier; die toepassing maak dit nie oop nie):",
   "helpPolicyLinks": "Privaatheidsbeleid en gebruiksbepalings (ook slegs om te kopieer; die toepassing maak dit nie oop nie):",
   "helpWriteNote": "Skryf ’n nota",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Daar is geen Golden Moments-rekening of familiefotobediener nie. Wanneer jy familiefoto’s kies, hou die toepassing werkkopieë op hierdie toestel. Toestelrugsteune kan daardie kopieë insluit.",
   "legalBuiltInPictures": "Jy kan die ingeboude prentaktiwiteite gebruik sonder om enige persoonlike foto’s te kies.",
   "legalPrivacyPolicyLink": "Privaatheidsbeleid van die mobiele toepassing",
-  "legalPrivacyPolicyDescription": "Wat op jou toestel bly, eksterne dienste, steun-e-pos en databewaring.",
+  "legalPrivacyPolicyDescription": "Wat op jou toestel bly, gebruiksstatistiek, eksterne dienste, steun-e-pos en databewaring.",
   "legalPrivacyChoicesLink": "Privaatheidskeuses en uitvee",
   "legalPrivacyChoicesDescription": "Hoe om plaaslike kopieë te verwyder sonder om oorspronklikes te verwyder, en hoe om toestelrugsteune te bestuur.",
   "legalTermsLink": "Bepalings en toepassinglisensie",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Hierdie notas kon nie op hierdie toestel gestoor word nie. Jy kan dit steeds nou deel.",
   "todayNotesHeading": "Jou notas",
   "todayNotesEmpty": "Nog niks. Nadat jy iets probeer het, tik hoe dit gegaan het, en dit verskyn hier, volgens dag.",
-  "todayNotesPrivacy": "Jou notas bly op hierdie toestel. Niks word aan ons gestuur nie. As jy die toepassing uitvee, word hulle ook uitgevee.",
+  "todayNotesPrivacy": "Jou notas bly op hierdie toestel. Dit word nooit aan ons gestuur nie. As jy die toepassing uitvee, word hulle ook uitgevee.",
   "todayRemove": "Verwyder",
   "todayShare": "Deel notas vir ’n afspraak",
   "todayShareTitle": "Notas om na ’n afspraak te neem",
@@ -498,5 +498,9 @@
   "nudgeR3": "Nog steeds hier, nog steeds eenvoudig. Een prent wanneer dit jou pas.",
   "nudgeL1": "Dit is die laaste boodskap vir nou. Maak die program enige tyd oop, dan begin hulle weer.",
   "nudgeL2": "Die boodskappe hou hier op, sodat hulle nooit opstapel nie. Die prente bly.",
-  "momentsLoadingLine": "Maak vandag gereed"
+  "momentsLoadingLine": "Maak vandag gereed",
+  "telemetryHeading": "Gebruiksstatistiek",
+  "telemetrySwitchTitle": "Deel anonieme gebruiksstatistiek",
+  "telemetrySwitchSubtitle": "Tel hoeveel keer die toepassing oopgemaak word en hoe lank jy dit gebruik. Nooit iets wat jy skryf of kies nie.",
+  "telemetryExplain": "Die toepassing stuur anonieme gebruiksstatistiek na ons eie bediener: wanneer die toepassing oopgemaak word en vir hoe lank. Dit is nie aan jou gekoppel nie en word nie vir volging gebruik nie. Dit bevat nooit iets wat jy in die toepassing skryf of kies nie, soos foto’s, notas of antwoorde. Dit is aan om mee te begin. Jy kan dit enige tyd afskakel, en dan hou die toepassing op om dit te stuur."
 }
