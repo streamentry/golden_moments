@@ -87,44 +87,28 @@ class MomentsCarerScaffold extends StatelessWidget {
           final showBack =
               back && !(inPane && (ModalRoute.of(context)?.isFirst ?? true));
           final topRow = showBack || topStart != null || topEnd != null
-              ? tabletForm
-                    // On an iPad the start text keeps its own width and the
-                    // end action fills the rest of the line, so it sits in
-                    // the screen's corner.
-                    ? Row(
-                        children: [
-                          ?topStart,
-                          Expanded(
-                            child: Align(
-                              alignment: AlignmentDirectional.centerEnd,
-                              child: topEnd,
-                            ),
-                          ),
-                        ],
-                      )
-                    // Space between, not a Spacer: a Spacer took a fixed
-                    // share, so the room the start text did not use was
-                    // left at the end and pushed "Skip" or "Done" inwards,
-                    // by a different amount on each screen.
-                    : Row(
-                        // Alone, the end action still goes to the end.
-                        mainAxisAlignment: showBack || topStart != null
-                            ? MainAxisAlignment.spaceBetween
-                            : MainAxisAlignment.end,
-                        children: [
-                          if (showBack)
-                            Flexible(child: _Back(label: backLabel)),
-                          if (topStart != null) Flexible(child: topStart!),
-                          if (topEnd != null)
-                            Flexible(
-                              child: Align(
-                                alignment: AlignmentDirectional.centerEnd,
-                                widthFactor: 1,
-                                child: topEnd,
-                              ),
-                            ),
-                        ],
-                      )
+              // Space between, not a Spacer: a Spacer took a fixed
+              // share, so the room the start text did not use was
+              // left at the end and pushed "Skip" or "Done" inwards,
+              // by a different amount on each screen.
+              ? Row(
+                  // Alone, the end action still goes to the end.
+                  mainAxisAlignment: showBack || topStart != null
+                      ? MainAxisAlignment.spaceBetween
+                      : MainAxisAlignment.end,
+                  children: [
+                    if (showBack) Flexible(child: _Back(label: backLabel)),
+                    if (topStart != null) Flexible(child: topStart!),
+                    if (topEnd != null)
+                      Flexible(
+                        child: Align(
+                          alignment: AlignmentDirectional.centerEnd,
+                          widthFactor: 1,
+                          child: topEnd,
+                        ),
+                      ),
+                  ],
+                )
               : null;
           final content = <Widget>[
             if (leading != null) ...[

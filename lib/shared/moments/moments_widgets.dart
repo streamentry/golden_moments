@@ -30,6 +30,10 @@ bool _isPlayer(BuildContext context) =>
 /// never smaller than the rows under it, but never so far that one of its
 /// words would not fit the line, so a word is never split in the middle. It
 /// measures its width, so it cannot sit in an intrinsic-size parent.
+///
+/// Where the caller knows the width the text gets, [wordRoom] gives the
+/// player area the same rule: the text is drawn smaller, down to the text
+/// floor, until its longest word fits.
 class MomentsCappedText extends StatelessWidget {
   const new(
     this.data, {
@@ -38,6 +42,7 @@ class MomentsCappedText extends StatelessWidget {
     required this.cap,
     this.textAlign,
     this.carer = false,
+    this.wordRoom,
   });
 
   final String data;
@@ -45,12 +50,31 @@ class MomentsCappedText extends StatelessWidget {
   final double cap;
   final TextAlign? textAlign;
   final bool carer;
+  final double? wordRoom;
 
   @override
   Widget build(BuildContext context) {
     final size = style?.fontSize ?? gmMCapSmall;
     final base = cap / size;
     if (!carer) {
+      if (wordRoom case final room?) {
+        final wanted = MediaQuery.textScalerOf(context).scale(size) / size;
+        final fit = _wholeWordFactor(
+          data,
+          style,
+          room,
+          Directionality.of(context),
+        );
+        final factor = math.max(gmMTextFloor / size, fit);
+        return Text(
+          data,
+          style: style,
+          textAlign: textAlign,
+          textScaler: TextScaler.linear(
+            math.min(math.min(wanted, base), factor),
+          ),
+        );
+      }
       return Text(
         data,
         style: style,
@@ -84,6 +108,14 @@ class MomentsCappedText extends StatelessWidget {
   }
 }
 
+/// Scripts written without spaces between words, whose lines break inside a
+/// run of letters: what stands between two spaces is not one word there.
+final RegExp _breaksAnywhere = RegExp(
+  r'[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}'
+  r'\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]',
+  unicode: true,
+);
+
 /// How many times larger than its natural size the longest word of [text]
 /// can be drawn and still fit [width].
 double _wholeWordFactor(
@@ -94,7 +126,7 @@ double _wholeWordFactor(
 ) {
   var widest = 1.0;
   for (final word in text.split(RegExp(r'\s+'))) {
-    if (word.isEmpty) continue;
+    if (word.isEmpty || _breaksAnywhere.hasMatch(word)) continue;
     final painter = TextPainter(
       text: TextSpan(text: word, style: style),
       textDirection: direction,
@@ -105,6 +137,21 @@ double _wholeWordFactor(
   }
   // A little room, so a word that only just fits is never split by rounding.
   return width / widest * 0.96;
+}
+
+/// Whether every word of [names] fits [width] in [style] without being drawn
+/// smaller than the text floor.
+bool momentsWordsFit(
+  BuildContext context,
+  Iterable<String> names,
+  TextStyle? style,
+  double width,
+) {
+  final least = gmMTextFloor / (style?.fontSize ?? gmMCapSmall);
+  final direction = Directionality.of(context);
+  return names.every(
+    (name) => _wholeWordFactor(name, style, width, direction) >= least,
+  );
 }
 
 /// One pressable block: fill, optional 4 pt solid ledge, optional outline,
@@ -1094,9 +1141,14 @@ class MomentsFoilSceneCard extends StatefulWidget {
     required this.image,
     required this.onTap,
     super.key,
+    this.width,
   });
 
   final String label;
+
+  /// The card's width where the caller knows it: a long word of the name is
+  /// then drawn smaller rather than broken in the middle.
+  final double? width;
 
   /// What moves and sounds ("Ripples and a dragonfly").
   final String line;
@@ -1223,6 +1275,10 @@ class _MomentsFoilSceneCardState extends State<MomentsFoilSceneCard>
               fontSize: gmMFoilCardTitle,
             ),
             cap: gmMCapTitle,
+            wordRoom: switch (widget.width) {
+              final width? => width - 2 * (gmMFoilRim + gmMSheetInset),
+              null => null,
+            },
           ),
           const SizedBox(height: gmMStackTight / 2),
           MomentsCappedText(
@@ -1370,9 +1426,14 @@ class MomentsThemeCard extends StatelessWidget {
     this.labelLines = 2,
     this.note,
     this.semanticsLabel,
+    this.width,
   });
 
   final String label;
+
+  /// The card's width where the caller knows it: a long word of the name is
+  /// then drawn smaller rather than broken in the middle.
+  final double? width;
 
   /// Null while the picture is not in the app yet (with a [note]).
   final ImageProvider? image;
@@ -1436,6 +1497,10 @@ class MomentsThemeCard extends StatelessWidget {
           style: labelStyle,
           cap: gmMCapLabel,
           textAlign: TextAlign.center,
+          wordRoom: switch (width) {
+            final width? => width - 2 * gmMTileInset,
+            null => null,
+          },
         ),
       ],
     );
@@ -2141,12 +2206,17 @@ class MomentsInterestTile extends StatelessWidget {
     required this.selected,
     required this.onTap,
     super.key,
+    this.width,
   });
 
   final String label;
   final ImageProvider image;
   final bool selected;
   final VoidCallback? onTap;
+
+  /// The tile's width where the caller knows it: a long word of the name is
+  /// then drawn smaller rather than broken in the middle.
+  final double? width;
 
   @override
   Widget build(BuildContext context) {
@@ -2198,6 +2268,10 @@ class MomentsInterestTile extends StatelessWidget {
                 ?.copyWith(color: scheme.onSurface),
             cap: gmMCapLabel,
             textAlign: TextAlign.center,
+            wordRoom: switch (width) {
+              final width? => width - 2 * (gmMTileInset + gmMStrokeSelected),
+              null => null,
+            },
           ),
         ],
       ),

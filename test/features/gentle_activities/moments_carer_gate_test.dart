@@ -2,6 +2,7 @@ import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -235,6 +236,38 @@ void main() {
         await _openGate(tester, size: size, textScale: scale);
         expect(tester.takeException(), isNull);
         expect(find.byType(MomentsOutlineButton), findsOneWidget);
+      });
+    }
+  }
+
+  for (final language in ['en', 'ar', 'es', 'fil', 'fi', 'ml', 'ta']) {
+    for (final scale in [1.0, 2.0]) {
+      testWidgets('the words stay inside the Hold circle: $language ×$scale', (
+        tester,
+      ) async {
+        final locale = Locale(language);
+        await pumpCarer(
+          tester,
+          const _Opener(),
+          size: const Size(320, 568),
+          textScale: scale,
+          locale: locale,
+        );
+        await tester.tap(find.text('open gate'));
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull);
+        final label = find.text(lookupAppLocalizations(locale).momentsHold);
+        final words = tester.getRect(label);
+        final circle = tester.getRect(
+          find.ancestor(of: label, matching: find.byType(DecoratedBox)).first,
+        );
+        for (final corner in [words.bottomLeft, words.bottomRight]) {
+          expect(
+            (corner - circle.center).distance,
+            lessThanOrEqualTo(circle.width / 2 + 1),
+          );
+        }
+        expect(words.center.dx, moreOrLessEquals(circle.center.dx, epsilon: 1));
       });
     }
   }

@@ -181,6 +181,9 @@ class _MomentsCarerGateSheetState extends State<MomentsCarerGateSheet>
 /// Side of the round Hold button, ring included (at least 96).
 const _holdSize = 112.0;
 
+/// How wide a line of its label may be before it wraps.
+const _holdText = 72.0;
+
 class _HoldButton extends StatelessWidget {
   const new({
     required this.progress,
@@ -198,10 +201,33 @@ class _HoldButton extends StatelessWidget {
   final VoidCallback onRelease;
   final VoidCallback onAssistiveTap;
 
+  /// The label's size over as many lines as it needs, no word broken.
+  Size _measure(BuildContext context, TextStyle? style) {
+    final painter = TextPainter(
+      text: TextSpan(text: label, style: style),
+      textAlign: TextAlign.center,
+      textDirection: Directionality.of(context),
+      textScaler: MediaQuery.textScalerOf(
+        context,
+      ).clamp(maxScaleFactor: gmMCapSmall / (style?.fontSize ?? gmMCapSmall)),
+    )..layout();
+    painter.layout(maxWidth: math.max(_holdText, painter.minIntrinsicWidth));
+    final size = Size(painter.width.ceilToDouble(), painter.height);
+    painter.dispose();
+    return size;
+  }
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final theme = Theme.of(context);
+    final style = Theme.of(context).textTheme.labelMedium
+        ?.copyWith(color: scheme.onPrimary);
+    // "Hold" is two or three words in many languages. The circle is then as
+    // large as the words and the lock need, so none of it runs over the edge.
+    final text = _measure(context, style);
+    final around = math.sqrt(
+      math.pow(text.width, 2) + math.pow(text.height + gmMIconSize, 2),
+    );
     return Semantics(
       container: true,
       button: true,
@@ -228,19 +254,26 @@ class _HoldButton extends StatelessWidget {
                 shape: BoxShape.circle,
               ),
               child: SizedBox.square(
-                dimension: _holdSize - 2 * (gmMStackTight + gmMStrokeSelected),
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    MomentsIcon(GmMIcon.lock, color: scheme.onPrimary),
-                    MomentsCappedText(
-                      label,
-                      style: theme.textTheme.labelMedium?.copyWith(
-                        color: scheme.onPrimary,
-                      ),
-                      cap: gmMCapSmall,
+                dimension: math.max(
+                  _holdSize - 2 * (gmMStackTight + gmMStrokeSelected),
+                  around,
+                ),
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(maxWidth: text.width),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        MomentsIcon(GmMIcon.lock, color: scheme.onPrimary),
+                        MomentsCappedText(
+                          label,
+                          style: style,
+                          cap: gmMCapSmall,
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
                     ),
-                  ],
+                  ),
                 ),
               ),
             ),

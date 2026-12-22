@@ -1,14 +1,17 @@
 import 'dart:ui' show Tristate;
 
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'coming_soon_scene.dart';
+import 'moments_carer_harness.dart';
 
 final _chosen = <String>[];
 
@@ -16,6 +19,7 @@ Future<void> _pump(
   WidgetTester tester, {
   Size size = const Size(390, 844),
   double textScale = 1,
+  Locale? locale,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -23,6 +27,7 @@ Future<void> _pump(
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     MaterialApp(
+      locale: locale,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       theme: gmBuildMomentsTheme(
@@ -49,6 +54,7 @@ double _left(WidgetTester tester, String id) =>
     tester.getTopLeft(find.byKey(ValueKey('scene-$id'))).dx;
 
 void main() {
+  setUpAll(loadMomentsFonts);
   setUp(_chosen.clear);
 
   testWidgets('every scene of every theme is in the list', (tester) async {
@@ -196,5 +202,61 @@ void main() {
     // The column keeps its width.
     final card = tester.getRect(find.byType(MomentsThemeCard).first);
     expect(card.left, greaterThanOrEqualTo((1180 - gmMSheetMaxWidth) / 2));
+  });
+
+  for (final (language, size, scale) in [
+    ('af', const Size(375, 667), 1.0),
+    ('de', const Size(402, 874), 2.0),
+    ('fi', const Size(834, 1210), 1.0),
+    ('zu', const Size(375, 667), 1.0),
+  ]) {
+    testWidgets('no picture name breaks inside a word: $language at $size, '
+        '${scale}x', (tester) async {
+      await _pump(
+        tester,
+        size: size,
+        textScale: scale,
+        locale: Locale(language),
+      );
+      final l10n = lookupAppLocalizations(Locale(language));
+      for (final scene in momentsThemes.expand(
+        scenesWithComingSoon('kitchen-cabin'),
+      )) {
+        final names = find.text(scene.name(l10n), skipOffstage: false);
+        expect(names, findsWidgets, reason: scene.id);
+        for (final element in names.evaluate()) {
+          final text = find.descendant(
+            of: find.byElementPredicate((e) => e == element),
+            matching: find.byType(RichText, skipOffstage: false),
+            skipOffstage: false,
+          );
+          final paragraph = tester.renderObject<RenderParagraph>(text);
+          expect(
+            paragraph.getMinIntrinsicWidth(double.infinity),
+            lessThanOrEqualTo(paragraph.size.width + 0.5),
+            reason: scene.name(l10n),
+          );
+          expect(
+            paragraph.textScaler.scale(paragraph.text.style!.fontSize!),
+            greaterThanOrEqualTo(gmMTextFloor - 0.01),
+          );
+        }
+      }
+    });
+  }
+
+  testWidgets('Japanese names keep two cards in a row and their size', (
+    tester,
+  ) async {
+    await _pump(tester, locale: const Locale('ja'));
+    final l10n = lookupAppLocalizations(const Locale('ja'));
+    expect(
+      tester.getSize(find.byKey(const ValueKey('scene-garden-cottage'))).width,
+      lessThan(390 / 2),
+    );
+    final name = tester.widget<Text>(
+      find.text(l10n.momentsSceneGardenCottage, skipOffstage: false).first,
+    );
+    expect(name.textScaler!.scale(1), 1);
   });
 }

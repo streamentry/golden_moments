@@ -208,6 +208,8 @@ void main() {
     for (final file in files) {
       final arb = _read(file);
       for (final key in _messageKeys(arb)) {
+        // Welsh for "scarecrow": "brain" is the Welsh word for crows.
+        if (arb[key] == 'Bwgan brain') continue;
         expect(
           banned.hasMatch(arb[key] as String),
           isFalse,

@@ -66,4 +66,5 @@ export 'moments_widgets.dart'
         MomentsTextField,
         MomentsThemeCard,
         MomentsThemeTile,
-        MomentsTileState;
+        MomentsTileState,
+        momentsWordsFit;
