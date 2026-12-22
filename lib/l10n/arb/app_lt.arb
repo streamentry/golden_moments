@@ -169,7 +169,7 @@
   "helpTroubleGame": "Žaidimas nebuvo ten, kur jį palikote: pasirinkite Pradėti iš naujo. Jūsų nuotraukos ir nustatymai nepaveikiami.",
   "helpTroubleTextSize": "Tekstą ar mygtukus sunku naudoti: pakeiskite teksto dydį telefono nustatymuose. Programa jį seka.",
   "helpReachHeading": "Susisiekite su mumis",
-  "helpReachEmail": "Galite rašyti el. paštu {email}. Nukopijuokite adresą, nes programa neatidaro jūsų pašto. Arba toliau išsiųskite pastabą ar pranešimą apie problemą. Jūs pamatote tiksliai, kas bus išsiųsta. Niekas nesiunčiama automatiškai.",
+  "helpReachEmail": "Galite rašyti el. paštu {email}. Nukopijuokite adresą, nes programa neatidaro jūsų pašto. Arba toliau išsiųskite pastabą ar pranešimą apie problemą. Jūs pamatote tiksliai, kas bus išsiųsta. Pastaba ar pranešimas išsiunčiami tik tada, jei pasirenkate juos išsiųsti.",
   "helpOnlineHelp": "Pagalba internete, kai esate prisijungę (nukopijuokite tai į naršyklę, programa jos neatidaro):",
   "helpPolicyLinks": "Privatumo politika ir naudojimo sąlygos (taip pat tik nukopijuoti, programa jų neatidaro):",
   "helpWriteNote": "Parašyti pastabą",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Nėra Golden Moments paskyros ar šeimos nuotraukų serverio. Kai pasirenkate šeimos nuotraukas, programa laiko darbines kopijas šiame įrenginyje. Įrenginio atsarginės kopijos gali apimti tas kopijas.",
   "legalBuiltInPictures": "Galite naudoti programoje esančias paveikslėlių veiklas nepasirinkdami jokių asmeninių nuotraukų.",
   "legalPrivacyPolicyLink": "Mobiliosios programos privatumo politika",
-  "legalPrivacyPolicyDescription": "Kas lieka jūsų įrenginyje, išorinės paslaugos, pagalbos el. paštas ir duomenų saugojimas.",
+  "legalPrivacyPolicyDescription": "Kas lieka jūsų įrenginyje, naudojimo statistika, išorinės paslaugos, pagalbos el. paštas ir duomenų saugojimas.",
   "legalPrivacyChoicesLink": "Privatumo pasirinkimai ir ištrynimas",
   "legalPrivacyChoicesDescription": "Kaip pašalinti vietines kopijas nepašalinant originalų ir kaip valdyti įrenginio atsargines kopijas.",
   "legalTermsLink": "Sąlygos ir programos licencija",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Nepavyko išsaugoti šių pastabų šiame įrenginyje. Vis tiek galite jomis pasidalyti dabar.",
   "todayNotesHeading": "Jūsų pastabos",
   "todayNotesEmpty": "Kol kas nieko nėra. Išbandę ką nors, bakstelėkite, kaip sekėsi, ir tai čia atsiras pagal dieną.",
-  "todayNotesPrivacy": "Jūsų pastabos lieka šiame įrenginyje. Mums niekas nesiunčiama. Ištrynus programą, jos ištrinamos.",
+  "todayNotesPrivacy": "Jūsų pastabos lieka šiame įrenginyje. Mums jos niekada nesiunčiamos. Ištrynus programą, jos ištrinamos.",
   "todayRemove": "Pašalinti",
   "todayShare": "Dalytis pastabomis vizitui pas gydytoją",
   "todayShareTitle": "Pastabos, kurias verta pasiimti į vizitą",
@@ -497,5 +497,9 @@
   "nudgeR2": "Naujienų nėra, ir tai yra esmė. Tie patys ramūs paveikslėliai.",
   "nudgeR3": "Vis dar čia, vis dar paprasta. Vienas paveikslėlis, kada jums patogu.",
   "nudgeL1": "Tai paskutinis pranešimas kol kas. Atverkite programėlę bet kada, ir jie vėl prasidės.",
-  "nudgeL2": "Pranešimai baigiasi čia, kad nesikauptų. Paveikslėliai lieka."
+  "nudgeL2": "Pranešimai baigiasi čia, kad nesikauptų. Paveikslėliai lieka.",
+  "telemetryHeading": "Naudojimo statistika",
+  "telemetrySwitchTitle": "Bendrinti anoniminę naudojimo statistiką",
+  "telemetrySwitchSubtitle": "Skaičiuoja programos atidarymus ir kiek laiko ja naudojatės. Niekada nieko, ką parašote ar pasirenkate.",
+  "telemetryExplain": "Programa siunčia anoniminę naudojimo statistiką į mūsų pačių serverį: kada programa atidaroma ir kiek laiko. Ji nesiejama su jumis ir nenaudojama sekimui. Į ją niekada neįtraukiama nieko, ką parašote ar pasirenkate programoje, pavyzdžiui, nuotraukų, pastabų ar atsakymų. Iš pradžių ši funkcija įjungta. Galite ją išjungti bet kada, ir programa nustos siųsti."
 }

@@ -19,6 +19,7 @@ import 'package:golden_moments/features/language/presentation/language_page.dart
 import 'package:golden_moments/features/legal/presentation/legal_info_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/presentation/reminder_page.dart';
+import 'package:golden_moments/features/telemetry/presentation/telemetry_settings_section.dart';
 import 'package:golden_moments/features/today/presentation/today_page.dart';
 import 'package:golden_moments/features/todays_activity/data/todays_activity.dart';
 import 'package:golden_moments/features/todays_activity/presentation/todays_activity_card.dart';
@@ -210,6 +211,7 @@ class _GentleHomePageState extends State<GentleHomePage>
               Text(context.l10n.homeGuideNotMedical),
               const SizedBox(height: gmSpaceMd),
               Text(context.l10n.homeGuidePhotoCopies),
+              const TelemetrySettingsSection(),
               const SizedBox(height: gmSpaceLg),
               OutlinedButton.icon(
                 onPressed: () {

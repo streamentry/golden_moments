@@ -326,7 +326,7 @@ This script:
    - Crash reports
    - User reviews and ratings
 
-2. **In-app analytics** are not integrated (Firebase was removed); engagement is measured by consented diaries and interviews
+2. **In-app analytics** are first-party only (anonymous usage statistics, on by default with a switch; Firebase was removed; `docs/specs/telemetry.md`); engagement is also measured by consented diaries and interviews
 
 ## Troubleshooting Common Issues
 

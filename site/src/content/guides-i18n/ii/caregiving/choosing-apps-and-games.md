@@ -149,7 +149,7 @@ National Institute on Aging ꌠ [ꋍꄿꌠꃅꐙꄉꄉꄧꀋꉬꂷ](https://www.
 
 ### ꀋꄸꌠꎭꎁꌠꋍꊨꌠꇬꄷꌠꋍꊨ？
 
-2016 ꈎ 1 ꆪ，FTC [ꇬꇁꏢ](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program) 《ꋍꄿꌠꃅꐙ》Lumosity ꌠꁨꄻꃅꄷꌠꂷꌋꆀꌠꌤꇿꇬꇁ。FTC ꌠꇬꇁ，ꁨꄻꃅꄷꌠꋍꄿꌠꃅꐙꇬꀋꊿꎭ，ꃅꇴꌤꇿꄉꄧꌠꀋꉬꌠꃅꐙꇬꏢꁮꇁꌠꎭꎁꌠꇬꀋꈁ。ꁨꄻꃅꄷꌠꂷ 2 ꃅꃅꃅꃅꃅꃅꃅ ꇩꏦꌠ，ꉐꌠꋍꊨꌠꎭꎁꌠꋍꊨꉜꄷꌠꎭꎁꌠꇬꈁꌠꇬꇁ。ꎭꎁꌠꌤꇿꉜꄷꌠꎭꎁꌠꀋꄸꌠꇬꇱꌠꋍꊨ。
+2016 ꈎ January，FTC [ꇬꇁꏢ](https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program) 《ꋍꄿꌠꃅꐙ》Lumosity ꌠꁨꄻꃅꄷꌠꂷꌋꆀꌠꌤꇿꇬꇁ。FTC ꌠꇬꇁ，ꁨꄻꃅꄷꌠꋍꄿꌠꃅꐙꇬꀋꊿꎭ，ꃅꇴꌤꇿꄉꄧꌠꀋꉬꌠꃅꐙꇬꏢꁮꇁꌠꎭꎁꌠꇬꀋꈁ。ꁨꄻꃅꄷꌠꂷ 2 ꃅꃅꃅꃅꃅꃅꃅ ꇩꏦꌠ，ꉐꌠꋍꊨꌠꎭꎁꌠꋍꊨꉜꄷꌠꎭꎁꌠꇬꈁꌠꇬꇁ。ꎭꎁꌠꌤꇿꉜꄷꌠꎭꎁꌠꀋꄸꌠꇬꇱꌠꋍꊨ。
 
 ### ꁱꌤꌠꌤꇿꌠꇬꀋꉆ？
 
@@ -167,7 +167,7 @@ National Institute on Aging ꌠ [ꋍꄿꌠꃅꐙꄉꄉꄧꀋꉬꂷ](https://www.
 
 Golden Moments ꌠꀋꉬꌠꋌꂷꌠꃅꐙꌠꃅꄷ，ꋍꄿꌠꉜꄷ，ꋍꊨꌠꃅꄷ，ꑞꏣꌠꇬꇁꀋꄸ。ꌦꌋꌠꊿꌠ [Picture Pairs](/games/picture-pairs/)，[Conversation Cards](/games/conversation-cards/)，[Photo Pairs](/games/photo-pairs/)，[Picture Bingo](/games/picture-bingo/) ꄉ [Calm Breathing](/games/calm-breathing/) ꑞꊏꌠꄉꌋꆀꌠꃅꐙ。ꃅꇴꌤꇿꄉꄧꇬꇱꄷ，ꋍꊨ，ꏢꁮꇁ，ꊿꌠꇬꀋꈁ，ꋍꄿꌠꃅꐙꌠꇬꎭꎁꌠꇬꀋꈁ。
 
-ꌦꌋꌠꀋꏦꌠꁨꄻꃅꄷ [Golden Moments for iPhone, iPad and Android](/app/) ꃅꐙꌠꈁ。ꉈꇁꆹꁯꌠꇁꇈꇱꌠꊿꌠ，ꉢꌦꌠꉈꇁꇬꈁꌠꊿꌠ，ꊨꏦꀋꌋꆀꌠꉈꇁꌠꃅꄷ，ꏦꌠꀋꈁ，ꋌꐥꌠꀋꈁ，ꄮꐛꌠꁮꇁꏢꀋꈁ，ꋧꌠꀋꈁ。ꉪꑋꌠꇬꇱꌠꋍꊨꃅꐙꌠꈁ：App Store ꌠꈁꐛꊪꉆꏦꌠꌤꇿ《Data Not Collected》ꇬꇁ，[ꁨꄻꃅꄷꌠꈁꐛꊪꉆꏦꌠꌤꇿ](/app-privacy/) ꉈꇁꇬꁱꌤꌠꌺꇬꇁ。
+ꌦꌋꌠꀋꏦꌠꁨꄻꃅꄷ [Golden Moments for iPhone, iPad and Android](/app/) ꃅꐙꌠꈁ。ꉈꇁꆹꁯꌠꇁꇈꇱꌠꊿꌠ，ꉢꌦꌠꉈꇁꇬꈁꌠꊿꌠ，ꊨꏦꀋꌋꆀꌠꉈꇁꌠꃅꄷ，ꏦꌠꀋꈁ，ꋌꐥꌠꀋꈁ，ꄮꐛꌠꁮꇁꏢꀋꈁ，ꋧꌠꀋꈁ。ꉪꑋꌠꇬꇱꌠꋍꊨꃅꐙꌠꈁ：App Store ꌠꈁꐛꊪꉆꏦꌠꌤꇿ《anonymous usage statistics and a random identifier only; not linked to you; you can turn them off in the app》ꇬꇁ，[ꁨꄻꃅꄷꌠꈁꐛꊪꉆꏦꌠꌤꇿ](/app-privacy/) ꉈꇁꇬꁱꌤꌠꌺꇬꇁ（what is sent, and where photo copies are kept）。
 
 ꌦꌋꇬꉆꌠꇬꀋꈁ，ꉢꌦꇬꇱꌠꇬꇁ。ꉪꑋꌠꇬꇱꌠꋍꊨꇬꈁ，ꌦꌋꌠ [ꈁꐛꊪꉆꏦꌠꉈꇁ](/privacy/) ꄉ [ꑞꏣꌠꇬꇁꀋꄸꌠꌤꇿ](/medical-disclaimer/) ꇬꇱ，ꄉꄧꀋꉬꂷꏣꃅꐙꌠꀋꊿꌠꋍꊨ，ꌦꌋꌠꃅꄷꃅꐙꌠꈁꄉ，ꇬꀋꊿ。
 
