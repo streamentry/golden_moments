@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:io';
 import 'dart:math' as math;
 
+import 'package:flutter/services.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_album.dart';
@@ -226,6 +227,12 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
                 gmMCarerStackedScale);
     final message = _message(context);
     final image = FileImage(photo.file);
+    void closer() => Navigator.of(context).push(
+      MomentsPlayerRoute<void>(
+        builder: (_) =>
+            MomentsPhotoCloser(photo: image, spoken: photo.spoken(l10n)),
+      ),
+    );
     return MomentsSceneLayout(
       scene: image,
       sceneBackground: theme.colorScheme.surfaceContainerLowest,
@@ -235,18 +242,12 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
         spoken: photo.spoken(l10n),
         backLabel: l10n.commonBack,
         onBack: () => Navigator.of(context).pop(),
+        onPhotoTap: closer,
         actions: [
           MomentsRoundIconButton(
             icon: GmMIcon.expand,
             label: l10n.momentsLookCloser,
-            onTap: () => Navigator.of(context).push(
-              MomentsPlayerRoute<void>(
-                builder: (_) => MomentsPhotoCloser(
-                  photo: image,
-                  spoken: photo.spoken(l10n),
-                ),
-              ),
-            ),
+            onTap: closer,
           ),
           MomentsOutlineButton(
             compact: true,
@@ -421,9 +422,10 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
   }
 }
 
-/// One family photo on the whole screen. It opens whole; Make bigger (or two
-/// fingers) enlarges it and a finger then moves it. Close returns to the
-/// photo as it was.
+/// One family photo on the whole screen, without the status bar. It opens
+/// whole; Make bigger, a touch (around that spot) or two fingers enlarge it
+/// and a finger then moves it, never past the photo's edges. Close returns to
+/// the photo as it was.
 class MomentsPhotoCloser extends StatefulWidget {
   const new({required this.photo, required this.spoken, super.key});
 
@@ -436,7 +438,8 @@ class MomentsPhotoCloser extends StatefulWidget {
 
 class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
     with SingleTickerProviderStateMixin {
-  final TransformationController _view = TransformationController();
+  late final TransformationController _view = TransformationController()
+    ..addListener(_keepInside);
   late final AnimationController _motion = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: gmMDurationTransition),
@@ -451,6 +454,28 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
 
   /// The photo's own size, once it is known.
   Size? _size;
+  Size _screen = Size.zero;
+
+  /// The room above as the screen opened: hiding the status bar must not
+  /// move Close from where Back was.
+  double? _top;
+
+  /// Where the last touch was.
+  Offset _touch = Offset.zero;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(
+      SystemChrome.setEnabledSystemUIMode(
+        SystemUiMode.manual,
+        overlays: [SystemUiOverlay.bottom],
+      ),
+    );
+  }
+
+  void _showStatusBar() =>
+      unawaited(SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge));
 
   @override
   void didChangeDependencies() {
@@ -462,6 +487,7 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
 
   @override
   void dispose() {
+    _showStatusBar();
     _stream?.removeListener(_listener);
     _motion.dispose();
     _view.dispose();
@@ -477,19 +503,52 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
 
   bool _isBig(Matrix4 view) => view.getMaxScaleOnAxis() > 1.01;
 
-  void _toggle(Size screen) {
-    final target = Matrix4.identity();
+  /// [view] moved so that the photo covers the screen where it is larger and
+  /// stands in the middle where it is not.
+  Matrix4 _inside(Matrix4 view) {
+    final size = _size;
+    if (size == null || size.isEmpty || _screen.isEmpty) return view;
+    final scale = view.getMaxScaleOnAxis();
+    final whole = applyBoxFit(BoxFit.contain, size, _screen).destination;
+    double place(double moved, double room, double photo) {
+      final start = (room - photo) / 2 * scale;
+      final long = photo * scale;
+      final edge = long <= room
+          ? (room - long) / 2
+          : (moved + start).clamp(room - long, 0.0);
+      return edge - start;
+    }
+
+    final at = view.getTranslation();
+    return view.clone()..setTranslationRaw(
+      place(at.x, _screen.width, whole.width),
+      place(at.y, _screen.height, whole.height),
+      0,
+    );
+  }
+
+  void _keepInside() {
+    final view = _view.value;
+    final inside = _inside(view);
+    final off = view.getTranslation() - inside.getTranslation();
+    if (off.length > gmMStrokeHairline / 2) _view.value = inside;
+  }
+
+  /// Larger around [spot], the middle of the screen when null, or whole again.
+  void _toggle([Offset? spot]) {
+    var target = Matrix4.identity();
     if (!_isBig(_view.value)) {
-      final scale = _biggerScale(screen);
-      // Around the middle of the screen.
+      final scale = _biggerScale(_screen);
+      final around = spot ?? _screen.center(Offset.zero);
       target
         ..translateByDouble(
-          screen.width / 2 * (1 - scale),
-          screen.height / 2 * (1 - scale),
+          around.dx * (1 - scale),
+          around.dy * (1 - scale),
           0,
           1,
         )
         ..scaleByDouble(scale, scale, scale, 1);
+      target = _inside(target);
     }
     if (MediaQuery.disableAnimationsOf(context)) {
       _view.value = target;
@@ -515,8 +574,9 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final highContrast = context.watch<HighContrastSetting?>()?.enabled;
-    final screen = MediaQuery.sizeOf(context);
+    final screen = _screen = MediaQuery.sizeOf(context);
     final safe = MediaQuery.paddingOf(context);
+    final top = _top ??= safe.top;
     return Theme(
       data: gmBuildMomentsTheme(
         highContrast: highContrast ?? false,
@@ -540,11 +600,17 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
                   child: Semantics(
                     image: true,
                     label: widget.spoken,
-                    child: MomentsWholePhoto(widget.photo),
+                    child: GestureDetector(
+                      behavior: HitTestBehavior.opaque,
+                      excludeFromSemantics: true,
+                      onTapUp: (touch) => _touch = touch.globalPosition,
+                      onTap: () => _toggle(_touch),
+                      child: MomentsWholePhoto(widget.photo),
+                    ),
                   ),
                 ),
                 PositionedDirectional(
-                  top: safe.top + gmMBoxInset,
+                  top: math.max(top, safe.top) + gmMBoxInset,
                   start: gmMBoxInset,
                   child: MomentsRoundIconButton(
                     icon: GmMIcon.close,
@@ -564,7 +630,7 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
                         label: _isBig(view)
                             ? l10n.momentsMakeSmaller
                             : l10n.momentsMakeBigger,
-                        onTap: () => _toggle(screen),
+                        onTap: _toggle,
                       ),
                     ),
                   ),

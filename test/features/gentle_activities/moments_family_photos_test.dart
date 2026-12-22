@@ -491,6 +491,13 @@ void main() {
       await _tap(tester, 'Next');
       await tester.tap(find.bySemanticsLabel('Look closer'));
       await _until(tester, () => _shows('Make bigger'));
+      // The photo itself is read from the disk.
+      for (var i = 0; i < 10; i++) {
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 10)),
+        );
+        await tester.pump();
+      }
       final viewer = tester
           .widget<InteractiveViewer>(find.byType(InteractiveViewer))
           .transformationController!;
@@ -499,6 +506,25 @@ void main() {
       expect(viewer.value.getMaxScaleOnAxis(), greaterThanOrEqualTo(2));
       await _tap(tester, 'Make smaller');
       expect(viewer.value.getMaxScaleOnAxis(), 1);
+
+      // A touch enlarges around itself, never past the photo's edges.
+      await tester.tapAt(const Offset(80, 400));
+      await tester.pump(const Duration(milliseconds: 400));
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(viewer.value.getMaxScaleOnAxis(), greaterThanOrEqualTo(2));
+      await tester.dragFrom(const Offset(200, 400), const Offset(900, 900));
+      await tester.pumpAndSettle();
+      final scale = viewer.value.getMaxScaleOnAxis();
+      final at = viewer.value.getTranslation();
+      // 30 x 20 is 390 x 260 here, with 292 of green above it.
+      expect(at.x, moreOrLessEquals(0, epsilon: 1));
+      expect(
+        at.y + 292 * scale,
+        moreOrLessEquals(
+          260 * scale <= 844 ? (844 - 260 * scale) / 2 : 0,
+          epsilon: 1,
+        ),
+      );
       await tester.tap(find.bySemanticsLabel('Close'));
       await _until(tester, () => _shows('Family photos · 2 of 2'));
       semantics.dispose();
