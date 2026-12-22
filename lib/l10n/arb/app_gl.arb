@@ -169,7 +169,7 @@
   "helpTroubleGame": "Un xogo non estaba onde o deixaches: escolle Comezar de cero. As túas fotos e os teus axustes non se ven afectados.",
   "helpTroubleTextSize": "O texto ou os botóns son difíciles de usar: cambia o tamaño do texto nos axustes do teu teléfono. A aplicación segue ese tamaño.",
   "helpReachHeading": "Contacta connosco",
-  "helpReachEmail": "Podes escribir a {email}. Copia o enderezo, porque a aplicación non abre o teu correo. Ou envía unha nota ou un informe do problema máis abaixo. Revisas exactamente o que se vai enviar. Non se envía nada automaticamente.",
+  "helpReachEmail": "Podes escribir a {email}. Copia o enderezo, porque a aplicación non abre o teu correo. Ou envía unha nota ou un informe do problema máis abaixo. Revisas exactamente o que se vai enviar. Unha nota ou un informe só se envía se ti decides envialo.",
   "helpOnlineHelp": "Axuda en liña, cando teñas conexión (copia isto no navegador; a aplicación non o abre):",
   "helpPolicyLinks": "Política de privacidade e condicións de uso (tamén só para copiar; a aplicación non as abre):",
   "helpWriteNote": "Escribir unha nota",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Non hai conta de Golden Moments nin servidor de fotos familiares. Cando escolles fotos familiares, a aplicación garda copias de traballo neste dispositivo. As copias de seguridade do dispositivo poden incluír esas copias.",
   "legalBuiltInPictures": "Podes usar as actividades de imaxes incluídas sen escoller ningunha foto persoal.",
   "legalPrivacyPolicyLink": "Política de privacidade da aplicación móbil",
-  "legalPrivacyPolicyDescription": "Que queda no teu dispositivo, servizos externos, correo de axuda e conservación dos datos.",
+  "legalPrivacyPolicyDescription": "Que queda no teu dispositivo, estatísticas de uso, servizos externos, correo de axuda e conservación dos datos.",
   "legalPrivacyChoicesLink": "Opcións de privacidade e eliminación",
   "legalPrivacyChoicesDescription": "Como eliminar as copias locais sen eliminar os orixinais e como xestionar as copias de seguridade do dispositivo.",
   "legalTermsLink": "Condicións e licenza da aplicación",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Non se puideron gardar estas notas neste dispositivo. Aínda podes compartilas agora.",
   "todayNotesHeading": "As túas notas",
   "todayNotesEmpty": "Aínda nada. Despois de probar algo, toca como foi e aparecerá aquí, por día.",
-  "todayNotesPrivacy": "As túas notas quedan neste dispositivo. Non se nos envía nada. Se eliminas a aplicación, elimínanse.",
+  "todayNotesPrivacy": "As túas notas quedan neste dispositivo. Nunca se nos envían. Se eliminas a aplicación, elimínanse.",
   "todayRemove": "Eliminar",
   "todayShare": "Compartir notas para unha cita",
   "todayShareTitle": "Notas para levar a unha cita",
@@ -498,5 +498,9 @@
   "nudgeR3": "Aínda aquí, aínda sinxelo. Unha imaxe cando che veña ben.",
   "nudgeL1": "Esta é a última nota por agora. Abre a app en calquera momento e comezarán de novo.",
   "nudgeL2": "As notas paran aquí para que non se acumulen. As imaxes quedan.",
-  "momentsLoadingLine": "Preparando o día de hoxe"
+  "momentsLoadingLine": "Preparando o día de hoxe",
+  "telemetryHeading": "Estatísticas de uso",
+  "telemetrySwitchTitle": "Compartir estatísticas de uso anónimas",
+  "telemetrySwitchSubtitle": "Conta cantas veces se abre a aplicación e canto tempo a usas. Nunca nada do que escribes ou escolles.",
+  "telemetryExplain": "A aplicación envía estatísticas de uso anónimas ao noso propio servidor: cando se abre a aplicación e durante canto tempo. Non están ligadas a ti nin se usan para facer seguimento. Nunca inclúen nada do que escribes ou escolles na aplicación, como fotos, notas ou respostas. Isto está activado ao principio. Podes desactivalo en calquera momento e a aplicación deixa de enviar."
 }

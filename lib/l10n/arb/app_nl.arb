@@ -179,7 +179,7 @@
   "helpTroubleGame": "Een spel was niet meer waar je het had gelaten: kies Nieuw beginnen. Je foto’s en instellingen blijven zoals ze zijn.",
   "helpTroubleTextSize": "Tekst of knoppen zijn lastig te gebruiken: verander de tekstgrootte in de instellingen van je telefoon. De app past zich daaraan aan.",
   "helpReachHeading": "Contact",
-  "helpReachEmail": "Je kunt mailen naar {email} (kopieer het adres; de app opent je mail niet), of hieronder een berichtje of een probleemmelding sturen. Je ziet precies wat er wordt verstuurd. Er wordt niets vanzelf verstuurd.",
+  "helpReachEmail": "Je kunt mailen naar {email} (kopieer het adres; de app opent je mail niet), of hieronder een berichtje of een probleemmelding sturen. Je ziet precies wat er wordt verstuurd. Een berichtje of melding wordt alleen verstuurd als je ervoor kiest het te versturen.",
   "helpOnlineHelp": "Online hulp, als je verbinding hebt (kopieer dit naar je browser; de app opent het niet):",
   "helpPolicyLinks": "Privacybeleid en gebruiksvoorwaarden (ook alleen om te kopiëren; de app opent ze niet):",
   "helpWriteNote": "Een berichtje schrijven",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Er is geen Golden Moments-account en geen server voor familiefoto’s. Als je familiefoto’s kiest, bewaart de app werkkopieën op dit apparaat. Back-ups van het apparaat kunnen die kopieën bevatten.",
   "legalBuiltInPictures": "Je kunt de ingebouwde plaatjesactiviteiten gebruiken zonder persoonlijke foto’s te kiezen.",
   "legalPrivacyPolicyLink": "Privacybeleid van de app",
-  "legalPrivacyPolicyDescription": "Wat op je apparaat blijft, externe diensten, het e-mailadres voor hulp en hoe lang gegevens worden bewaard.",
+  "legalPrivacyPolicyDescription": "Wat op je apparaat blijft, gebruiksstatistieken, externe diensten, het e-mailadres voor hulp en hoe lang gegevens worden bewaard.",
   "legalPrivacyChoicesLink": "Privacykeuzes en verwijderen",
   "legalPrivacyChoicesDescription": "Hoe je kopieën op het apparaat verwijdert zonder de originelen te verwijderen, en hoe je back-ups van het apparaat beheert.",
   "legalTermsLink": "Voorwaarden en app-licentie",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Deze notities konden niet op dit apparaat worden bewaard. Je kunt ze nu nog wel delen.",
   "todayNotesHeading": "Je notities",
   "todayNotesEmpty": "Nog niets. Tik na een poging aan hoe het ging, dan verschijnt het hier, per dag.",
-  "todayNotesPrivacy": "Je notities blijven op dit apparaat. Er wordt niets naar ons verstuurd. Als je de app verwijdert, verdwijnen ze.",
+  "todayNotesPrivacy": "Je notities blijven op dit apparaat. Ze worden nooit naar ons verstuurd. Als je de app verwijdert, verdwijnen ze.",
   "todayRemove": "Verwijderen",
   "todayShare": "Deel notities voor een afspraak",
   "todayShareTitle": "Notities voor een afspraak",
@@ -508,5 +508,9 @@
   "nudgeR3": "Nog steeds hier, nog steeds eenvoudig. Eén plaatje wanneer het jou uitkomt.",
   "nudgeL1": "Dit is voorlopig de laatste melding. Open de app wanneer je wilt, dan beginnen ze weer.",
   "nudgeL2": "De meldingen stoppen hier, zodat ze zich nooit opstapelen. De plaatjes blijven.",
-  "momentsLoadingLine": "Vandaag wordt klaargemaakt"
+  "momentsLoadingLine": "Vandaag wordt klaargemaakt",
+  "telemetryHeading": "Gebruiksstatistieken",
+  "telemetrySwitchTitle": "Anonieme gebruiksstatistieken delen",
+  "telemetrySwitchSubtitle": "Telt hoe vaak de app wordt geopend en hoe lang je hem gebruikt. Nooit iets wat je schrijft of kiest.",
+  "telemetryExplain": "De app stuurt anonieme gebruiksstatistieken naar onze eigen server: wanneer de app wordt geopend en hoe lang. Ze zijn niet aan jou gekoppeld en worden niet gebruikt om je te volgen. Ze bevatten nooit iets wat je in de app schrijft of kiest, zoals foto's, notities of antwoorden. Dit staat in het begin aan. Je kunt het altijd uitzetten, en dan stuurt de app niets meer."
 }

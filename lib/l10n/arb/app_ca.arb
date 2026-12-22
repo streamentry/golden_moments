@@ -179,7 +179,7 @@
   "helpTroubleGame": "Un joc no era on l’havia deixat: triï «Començar de nou». Les seves fotos i ajustos no es veuen afectats.",
   "helpTroubleTextSize": "El text o els botons costen d’utilitzar: canviï la mida del text als ajustos del telèfon. L’aplicació la segueix.",
   "helpReachHeading": "Posar-se en contacte amb nosaltres",
-  "helpReachEmail": "Pot escriure a {email} (copiï l’adreça; l’aplicació no obre el correu) o enviar una nota o un informe de problema aquí sota. Vostè revisa exactament què s’enviarà. No s’envia res automàticament.",
+  "helpReachEmail": "Pot escriure a {email} (copiï l’adreça; l’aplicació no obre el correu) o enviar una nota o un informe de problema aquí sota. Vostè revisa exactament què s’enviarà. Una nota o un informe només s’envia si vostè decideix enviar-lo.",
   "helpOnlineHelp": "Ajuda en línia, quan tingui connexió (copiï això al navegador; l’aplicació no ho obre):",
   "helpPolicyLinks": "Política de privadesa i condicions d’ús (també només per copiar; l’aplicació no les obre):",
   "helpWriteNote": "Escriure una nota",
@@ -203,7 +203,7 @@
   "legalNoAccount": "No hi ha cap compte de Golden Moments ni servidor de fotos de família. Quan tria fotos de família, l’aplicació en conserva còpies de treball en aquest dispositiu. Les còpies de seguretat del dispositiu poden incloure aquestes còpies.",
   "legalBuiltInPictures": "Pot fer servir les activitats d’imatges incloses sense triar cap fotografia personal.",
   "legalPrivacyPolicyLink": "Política de privadesa de l’aplicació mòbil",
-  "legalPrivacyPolicyDescription": "Què es queda al seu dispositiu, serveis externs, correu d’ajuda i conservació de dades.",
+  "legalPrivacyPolicyDescription": "Què es queda al seu dispositiu, estadístiques d’ús, serveis externs, correu d’ajuda i conservació de dades.",
   "legalPrivacyChoicesLink": "Opcions de privadesa i eliminació",
   "legalPrivacyChoicesDescription": "Com eliminar còpies locals sense eliminar els originals, i com gestionar les còpies de seguretat del dispositiu.",
   "legalTermsLink": "Condicions i llicència de l’aplicació",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "No s’han pogut desar aquestes notes en aquest dispositiu. Encara les pot compartir ara.",
   "todayNotesHeading": "Les seves notes",
   "todayNotesEmpty": "Encara no hi ha res. Quan provi alguna cosa, toqui com ha anat i apareixerà aquí, per dies.",
-  "todayNotesPrivacy": "Les seves notes es queden en aquest dispositiu. No ens n’arriba res. Si suprimeix l’aplicació, se suprimeixen.",
+  "todayNotesPrivacy": "Les seves notes es queden en aquest dispositiu. Mai ens n’arriba res. Si suprimeix l’aplicació, se suprimeixen.",
   "todayRemove": "Eliminar",
   "todayShare": "Compartir les notes per a una visita",
   "todayShareTitle": "Notes per portar a una visita",
@@ -508,5 +508,9 @@
   "nudgeR3": "Encara aquí, encara senzill. Una imatge quan li convingui.",
   "nudgeL1": "Aquesta és l’última nota per ara. Obri l’aplicació quan vulgui i tornaran a començar.",
   "nudgeL2": "Les notes s’aturen aquí perquè no s’acumulin. Les imatges es queden.",
-  "momentsLoadingLine": "Preparant avui"
+  "momentsLoadingLine": "Preparant avui",
+  "telemetryHeading": "Estadístiques d’ús",
+  "telemetrySwitchTitle": "Compartir estadístiques d’ús anònimes",
+  "telemetrySwitchSubtitle": "Compta les vegades que s’obre l’aplicació i quant de temps la fa servir. Mai res del que escriu o tria.",
+  "telemetryExplain": "L’aplicació envia estadístiques d’ús anònimes al nostre propi servidor: quan s’obre l’aplicació i durant quant de temps. No estan vinculades a vostè i no s’utilitzen per al seguiment. Mai inclouen res del que vostè escriu o tria a l’aplicació, com ara fotos, notes o respostes. Això està activat al principi. Pot desactivar-ho en qualsevol moment i l’aplicació deixa d’enviar-ne."
 }
