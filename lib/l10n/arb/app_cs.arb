@@ -179,7 +179,7 @@
   "helpTroubleGame": "Hra nebyla tam, kde jste ji nechali: zvolte Začít od začátku. Vaše fotky a nastavení to neovlivní.",
   "helpTroubleTextSize": "Text nebo tlačítka se špatně ovládají: změňte velikost textu v nastavení telefonu. Aplikace se jím řídí.",
   "helpReachHeading": "Napište nám",
-  "helpReachEmail": "Můžete napsat na {email} (adresu si zkopírujte, aplikace váš e-mail neotevře), nebo níže odeslat vzkaz či hlášení o problému. Přesně uvidíte, co se odešle. Nic se neodesílá automaticky.",
+  "helpReachEmail": "Můžete napsat na {email} (adresu si zkopírujte, aplikace váš e-mail neotevře), nebo níže odeslat vzkaz či hlášení o problému. Přesně uvidíte, co se odešle. Vzkaz nebo hlášení se odešle, jen pokud se rozhodnete je odeslat.",
   "helpOnlineHelp": "Nápověda online, když jste připojeni (zkopírujte si ji do prohlížeče, aplikace ji neotevře):",
   "helpPolicyLinks": "Zásady ochrany soukromí a podmínky použití (také jen ke zkopírování, aplikace je neotevře):",
   "helpWriteNote": "Napsat vzkaz",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Žádný účet Golden Moments ani server na rodinné fotky neexistuje. Když vyberete rodinné fotky, aplikace uchovává pracovní kopie v tomto zařízení. Zálohy zařízení mohou tyto kopie obsahovat.",
   "legalBuiltInPictures": "Vestavěné obrázkové aktivity můžete používat, aniž byste vybírali jakékoli osobní fotografie.",
   "legalPrivacyPolicyLink": "Zásady ochrany soukromí mobilní aplikace",
-  "legalPrivacyPolicyDescription": "Co zůstává ve vašem zařízení, externí služby, e-mail podpory a uchovávání údajů.",
+  "legalPrivacyPolicyDescription": "Co zůstává ve vašem zařízení, statistiky používání, externí služby, e-mail podpory a uchovávání údajů.",
   "legalPrivacyChoicesLink": "Volby soukromí a mazání",
   "legalPrivacyChoicesDescription": "Jak odstranit místní kopie, aniž by se odstranily originály, a jak spravovat zálohy zařízení.",
   "legalTermsLink": "Podmínky a licence aplikace",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Tyto poznámky se nepodařilo uložit v tomto zařízení. Stále je můžete hned sdílet.",
   "todayNotesHeading": "Vaše poznámky",
   "todayNotesEmpty": "Zatím nic. Až něco vyzkoušíte, klepněte, jak to dopadlo, a objeví se to tady, podle dne.",
-  "todayNotesPrivacy": "Vaše poznámky zůstávají v tomto zařízení. Nic se nám neodesílá. Smazáním aplikace se smažou.",
+  "todayNotesPrivacy": "Vaše poznámky zůstávají v tomto zařízení. Nikdy se nám neodesílají. Smazáním aplikace se smažou.",
   "todayRemove": "Odstranit",
   "todayShare": "Sdílet poznámky pro návštěvu u lékaře",
   "todayShareTitle": "Poznámky na návštěvu u lékaře",
@@ -507,5 +507,9 @@
   "nudgeR2": "Žádné novinky, a to je přesně ono. Stejné klidné obrázky.",
   "nudgeR3": "Pořád tu, pořád jednoduché. Jeden obrázek, kdykoli se vám to hodí.",
   "nudgeL1": "Toto je zatím poslední zpráva. Aplikaci otevřete kdykoli a začnou znovu.",
-  "nudgeL2": "Zprávy se tu zastaví, aby se nehromadily. Obrázky zůstávají."
+  "nudgeL2": "Zprávy se tu zastaví, aby se nehromadily. Obrázky zůstávají.",
+  "telemetryHeading": "Statistiky používání",
+  "telemetrySwitchTitle": "Sdílet anonymní statistiky používání",
+  "telemetrySwitchSubtitle": "Počítá otevření aplikace a dobu používání. Nikdy nic, co napíšete nebo vyberete.",
+  "telemetryExplain": "Aplikace posílá anonymní statistiky používání na náš vlastní server: kdy se aplikace otevře a na jak dlouho. Nejsou s vámi spojeny a nepoužívají se ke sledování. Nikdy neobsahují nic, co v aplikaci napíšete nebo vyberete, například fotky, poznámky nebo odpovědi. Na začátku je to zapnuto. Kdykoli to můžete vypnout a aplikace pak přestane odesílat."
 }

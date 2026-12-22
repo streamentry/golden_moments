@@ -770,7 +770,7 @@
   "@helpReachHeading": {
     "description": "Help and privacy page: section heading for contacting support."
   },
-  "helpReachEmail": "You can email {email}. Copy the address, because the app does not open your mail. Or send a note or a problem report below. You review exactly what will be sent. Nothing is sent automatically.",
+  "helpReachEmail": "You can email {email}. Copy the address, because the app does not open your mail. Or send a note or a problem report below. You review exactly what will be sent. A note or report is sent only if you choose to send it.",
   "@helpReachEmail": {
     "description": "Help and privacy page: paragraph about contacting support. {email} is the support address and must stay unchanged.",
     "placeholders": {
@@ -878,7 +878,7 @@
   "@legalPrivacyPolicyLink": {
     "description": "Privacy, terms and support page: full-width button that opens the privacy policy web page."
   },
-  "legalPrivacyPolicyDescription": "What stays on your device, external services, support email and data retention.",
+  "legalPrivacyPolicyDescription": "What stays on your device, usage statistics, external services, support email and data retention.",
   "@legalPrivacyPolicyDescription": {
     "description": "Privacy, terms and support page: muted description under the privacy policy button."
   },
@@ -1572,7 +1572,7 @@
   "@todayNotesEmpty": {
     "description": "'What is hardest today?' page, for the family caregiver, not the person living with dementia. Shown when there are no notes."
   },
-  "todayNotesPrivacy": "Your notes stay on this device. Nothing is sent to us. Deleting the app deletes them.",
+  "todayNotesPrivacy": "Your notes stay on this device. They are never sent to us. Deleting the app deletes them.",
   "@todayNotesPrivacy": {
     "description": "'What is hardest today?' page, for the family caregiver, not the person living with dementia. Privacy line under the notes."
   },
@@ -2387,5 +2387,21 @@
   "momentsChooseAnotherTheme": "Choose another theme",
   "@momentsChooseAnotherTheme": {
     "description": "Moments redesign. Button at the end of a theme: back to the theme picker."
+  },
+  "telemetryHeading": "Usage statistics",
+  "@telemetryHeading": {
+    "description": "Heading above the usage statistics switch and its explanation, on the Help and privacy page and in the guide sheet. Short, sentence case."
+  },
+  "telemetrySwitchTitle": "Share anonymous usage statistics",
+  "@telemetrySwitchTitle": {
+    "description": "Label of the switch that turns anonymous usage statistics on or off. It is on to start with. Keep it short and plain; it is read aloud with the switch state."
+  },
+  "telemetrySwitchSubtitle": "Counts app opens and how long you use the app. Never anything you write or choose.",
+  "@telemetrySwitchSubtitle": {
+    "description": "One short line under the switch label. Says what is counted and what is never included. Must stay accurate: only app opens and how long the app is used, never anything the person writes or chooses."
+  },
+  "telemetryExplain": "The app sends anonymous usage statistics to our own server: when the app is opened and for how long. They are not linked to you and are not used for tracking. They never include anything you write or choose in the app, such as photos, notes or answers. This is on to start with. You can turn it off at any time, and the app then stops sending.",
+  "@telemetryExplain": {
+    "description": "Paragraph under the usage statistics heading. Must stay accurate and calm: anonymous, to our own server, not linked to the person, not used for tracking, never anything written or chosen, on to start with, can be turned off at any time."
   }
 }

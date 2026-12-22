@@ -31,8 +31,8 @@ The legal pages were merged in [PR #4](https://github.com/streamentry/golden-mom
 As observed on the US listing on October 18, 2026:
 - Published title: **Golden Moments - Memento Maze**; subtitle: **The game that train your brain**.
 - The description makes **brain-health / keep-your-mind-sharp** claims and contains apparently testimonial-style “Betty, 72” and “Michael, 45” quotes without evidence.
-- Apple App Privacy label: **Data Not Collected**.
-- Google Play's Data safety section currently declares **No data collected** and **No data shared**; audit the signed Android build before confirming those claims.
+- Apple App Privacy label: **Data Not Collected** (as published on that date). The next version needs **Data Not Linked to You: Usage Data (Product Interaction), Identifiers (Device ID)**, because the app sends anonymous usage statistics from 2026-12-19 (see [telemetry](../specs/telemetry.md)). Enter it in App Store Connect before submitting.
+- Google Play's Data safety section currently declares **No data collected** and **No data shared**. The next version needs: **App activity: App interactions** and **Device or other IDs**, collected, **not shared**, encrypted in transit, not required (the person can turn it off in the app), no deletion request mechanism beyond turning it off and emailing support. Audit the signed Android build before confirming.
 - Both published stores still make brain-health claims and include unverified testimonial-style quotes; correct both listings before release.
 - Google Play's support email differs from the website's configured contact. Confirm ownership and monitor both mailboxes before store updates.
 - Age rating **16+**, with **Advertising** and **Unrestricted Web Access** declared.
@@ -46,8 +46,8 @@ As observed on the US listing on October 18, 2026:
 
 - [ ] Confirm which iOS/iPadOS binary, version/build, and countries are being submitted. Keep archived build ID and checksum.
 - [ ] Inventory network endpoints, SDKs, iOS privacy manifests, required-reasons APIs, Android permissions and dependencies from the **built app**, not solely `pubspec.yaml`.
-- [ ] Firebase Analytics, Firebase Core and Crashlytics remain in source dependencies; flags deactivating Analytics and disabling automatic Crashlytics are present. **No claim that these flags prove zero transmission**. Observe cold start, gameplay, picker, background/foreground, explicit external links and legacy upgrade under traffic capture.
-- [ ] Map each actual transmission to provider, category, purpose, retention and disclosure. If data is collected by us or third parties under Apple's definition, correct the App Privacy label **before submission**. “Data Not Collected” is only acceptable if supported by evidence.
+- [ ] Firebase was removed from source (2026-10-18). The only network code is the first-party usage statistics client (2026-12-19). **No claim that source review proves what a binary transmits**. Observe cold start, gameplay, picker, background/foreground, explicit external links and legacy upgrade under traffic capture.
+- [ ] Map each actual transmission to provider, category, purpose, retention and disclosure. If data is collected by us or third parties under Apple's definition, correct the App Privacy label **before submission**. The label must list the usage statistics (Product Interaction, Device ID, not linked, not tracking) and must match the in-app switch text and the app privacy policy.
 - [ ] Validate `PrivacyInfo.xcprivacy` presence/values for app and SDKs in the archive. Generate/review Xcode's aggregated privacy report and required-reasons APIs; avoid inventing reason codes.
 - [ ] Confirm photo picker scope, imported copy location and deletion; test HEIC, iCloud-only photo, cancellation, upgrade, iPad/VoiceOver, denied access, no network, error recovery, backup expectations.
 - [ ] Check all web/email links work on a physical iPhone and iPad, online; offline failures provide the URL/address instead of a blank screen.
@@ -85,7 +85,7 @@ As observed on the US listing on October 18, 2026:
 1. **Contact:** An owner must verify that `apple@locuno.com` receives messages and responses; select the monitored address in App Store Connect.
 2. **No account:** Describe the fact that there is no registration or test login; reviewer should be able to start the app immediately. Apple account-deletion rule for apps with account creation is not triggered by the documented no-account design; re-evaluate if accounts are added.
 3. **Permissions:** Explain the optional user-selected photo picker in one concise sentence; don't request full library or health records unnecessarily.
-4. **Privacy:** State precise results of native audit and third-party SDK inventory; do not simply repeat “Data Not Collected.”
+4. **Privacy:** State precise results of native audit and third-party SDK inventory. Say that the app sends anonymous usage statistics (on by default, with a switch in Help and privacy) and that no account is needed.
 5. **Medical:** Explain that the app provides recreational picture activities, not monitoring, testing, treatment or diagnosis; reviewer may access safety notice from in-app About/Privacy.
 6. **Content rights:** Keep evidence ready and available in case Apple requests third-party-photo licensing proof.
 7. **Distribution:** Set links only after HTTPS page checks, choose live support email and correct store listing.
