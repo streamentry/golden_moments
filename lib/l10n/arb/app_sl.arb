@@ -179,7 +179,7 @@
   "helpTroubleGame": "Igre ni bilo tam, kjer ste jo pustili: izberite Začni znova. Vaše fotografije in nastavitve ostanejo nespremenjene.",
   "helpTroubleTextSize": "Besedilo ali gumbi so težko uporabni: spremenite velikost besedila v nastavitvah telefona. Aplikacija ji sledi.",
   "helpReachHeading": "Pišite nam",
-  "helpReachEmail": "Pišete nam lahko na {email} (naslov skopirajte; aplikacija ne odpre vaše pošte) ali pa spodaj pošljete sporočilo ali prijavo težave. Pred pošiljanjem natančno vidite, kaj bo poslano. Nič se ne pošlje samodejno.",
+  "helpReachEmail": "Pišete nam lahko na {email} (naslov skopirajte; aplikacija ne odpre vaše pošte) ali pa spodaj pošljete sporočilo ali prijavo težave. Pred pošiljanjem natančno vidite, kaj bo poslano. Sporočilo ali prijava težave se pošlje le, če se odločite za pošiljanje.",
   "helpOnlineHelp": "Spletna pomoč, ko ste povezani (skopirajte v brskalnik; aplikacija je ne odpre):",
   "helpPolicyLinks": "Politika zasebnosti in pogoji uporabe (prav tako samo za kopiranje; aplikacija jih ne odpre):",
   "helpWriteNote": "Napiši sporočilo",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Računa Golden Moments ali strežnika za družinske fotografije ni. Ko izberete družinske fotografije, aplikacija v tej napravi hrani delovne kopije. Varnostne kopije naprave lahko vključujejo te kopije.",
   "legalBuiltInPictures": "Vgrajene slikovne dejavnosti lahko uporabljate, ne da bi izbrali kakršne koli osebne fotografije.",
   "legalPrivacyPolicyLink": "Politika zasebnosti mobilne aplikacije",
-  "legalPrivacyPolicyDescription": "Kaj ostane v vaši napravi, zunanje storitve, e-naslov podpore in hramba podatkov.",
+  "legalPrivacyPolicyDescription": "Kaj ostane v vaši napravi, statistika uporabe, zunanje storitve, e-naslov podpore in hramba podatkov.",
   "legalPrivacyChoicesLink": "Izbire glede zasebnosti in brisanje",
   "legalPrivacyChoicesDescription": "Kako odstraniti lokalne kopije, ne da bi odstranili izvirnike, in upravljati varnostne kopije naprave.",
   "legalTermsLink": "Pogoji in licenca aplikacije",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Teh zapiskov ni bilo mogoče shraniti v tej napravi. Še vedno jih lahko delite zdaj.",
   "todayNotesHeading": "Vaši zapiski",
   "todayNotesEmpty": "Zaenkrat nič. Ko kaj poskusite, tapnite, kako je šlo, in se bo prikazalo tukaj, po dnevih.",
-  "todayNotesPrivacy": "Vaši zapiski ostanejo v tej napravi. Nam se ne pošlje nič. Če aplikacijo izbrišete, se izbrišejo tudi zapiski.",
+  "todayNotesPrivacy": "Vaši zapiski ostanejo v tej napravi. Nikoli se ne pošljejo nam. Če aplikacijo izbrišete, se izbrišejo tudi zapiski.",
   "todayRemove": "Odstrani",
   "todayShare": "Deli zapiske za pregled pri zdravniku",
   "todayShareTitle": "Zapiski za pregled pri zdravniku",
@@ -508,5 +508,9 @@
   "nudgeR3": "Še vedno tukaj, še vedno preprosto. Ena slika, kadarkoli vam ustreza.",
   "nudgeL1": "To je zaenkrat zadnje obvestilo. Odprite aplikacijo kadarkoli, in začnejo znova.",
   "nudgeL2": "Obvestila se tu ustavijo, da se ne nabirajo. Slike ostajajo.",
-  "momentsLoadingLine": "Pripravljamo današnji dan"
+  "momentsLoadingLine": "Pripravljamo današnji dan",
+  "telemetryHeading": "Statistika uporabe",
+  "telemetrySwitchTitle": "Deli anonimno statistiko uporabe",
+  "telemetrySwitchSubtitle": "Šteje odpiranja aplikacije in kako dolgo jo uporabljate. Nikoli ničesar, kar napišete ali izberete.",
+  "telemetryExplain": "Aplikacija pošilja anonimno statistiko uporabe na naš lastni strežnik: kdaj se aplikacija odpre in kako dolgo. Ni povezana z vami in se ne uporablja za sledenje. Nikoli ne vključuje ničesar, kar napišete ali izberete v aplikaciji, na primer fotografij, zapiskov ali odgovorov. To je sprva vklopljeno. Izklopite jo lahko kadar koli, aplikacija pa potem preneha pošiljati."
 }

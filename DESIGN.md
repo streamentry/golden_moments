@@ -695,7 +695,7 @@ Use these consistently; they are what makes a screen recognizably Golden Moments
 4. **Big, plain, steady.** Large type, large targets, high contrast, opaque surfaces and little motion. Text scaling never breaks the layout.
 5. **Calm feedback.** Every tap gets an immediate, visible response. Celebration is a warm sentence, not fireworks.
 6. **Adult dignity.** Use concrete, respectful language. Prompts invite conversation and never quiz names.
-7. **Private by default.** Only photos the setter explicitly selects are used. They are copied, stay on the device and are never uploaded.
+7. **Private by default.** Only photos the setter explicitly selects are used. They are copied, stay on the device and are never uploaded. The app sends only anonymous usage statistics (never anything written or chosen), with a switch in Help and privacy.
 8. **An easy way out.** "Done for now" and Back are always visible. Every destructive action asks first.
 9. **Beautiful because it is calm.** Beauty here comes from proportion, warmth, type and restraint, never from effects. If a flourish would cost legibility, contrast or stillness, it is cut.
 
@@ -935,7 +935,7 @@ Make sharing easy to find and rare to be asked about. Share from a warm moment, 
 - **When (`SharePolicy`):** first after the 3rd finished game, then at most once every 30 days. It stops for good after one share or after being passed by twice. Carrying on (Play again, Done for now, another pack) is a complete answer; there is no "Not now" decision to make.
 - **Never:** during play, at launch, by notification, with a countdown, as a condition for continuing ("share to continue"), or in exchange for rewards or unlocks. Don't say "challenge" or "invite friends to compete".
 - **The message** is plain and personal and carries the right store link for the device: Google Play on Android, the App Store listing (`appStoreUrl`) on Apple devices. No tracking parameters.
-- **Privacy:** the counters live only on this device (`shared_preferences`). Nothing is sent anywhere until the person chooses a share target.
+- **Privacy:** the counters live only on this device (`shared_preferences`). Nothing from the counters is sent anywhere until the person chooses a share target; the anonymous usage statistics never include them.
 
 ### Ratings
 

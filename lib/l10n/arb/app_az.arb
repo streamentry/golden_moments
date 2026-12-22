@@ -179,7 +179,7 @@
   "helpTroubleGame": "Oyun qoyduğunuz yerdə deyildi: “Təzədən başlayın” seçin. Fotolarınıza və ayarlarınıza toxunulmur.",
   "helpTroubleTextSize": "Mətn və ya düymələrdən istifadə çətindir: telefonunuzun ayarlarında mətn ölçüsünü dəyişin. Tətbiq ona uyğunlaşır.",
   "helpReachHeading": "Bizimlə əlaqə",
-  "helpReachEmail": "{email} ünvanına yaza bilərsiniz (ünvanı kopyalayın; tətbiq poçtunuzu açmır) və ya aşağıdan qeyd və ya problem hesabatı göndərə bilərsiniz. Nəyin göndəriləcəyini dəqiq özünüz yoxlayırsınız. Heç nə avtomatik göndərilmir.",
+  "helpReachEmail": "{email} ünvanına yaza bilərsiniz (ünvanı kopyalayın; tətbiq poçtunuzu açmır) və ya aşağıdan qeyd və ya problem hesabatı göndərə bilərsiniz. Nəyin göndəriləcəyini dəqiq özünüz yoxlayırsınız. Qeyd və ya hesabat yalnız göndərmək istəsəniz göndərilir.",
   "helpOnlineHelp": "İnternetə qoşulduqda onlayn kömək (bunu brauzerinizə kopyalayın; tətbiq onu açmır):",
   "helpPolicyLinks": "Məxfilik siyasəti və istifadə şərtləri (bunlar da yalnız kopyalanır; tətbiq onları açmır):",
   "helpWriteNote": "Qeyd yazın",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Golden Moments hesabı və ya ailə foto serveri yoxdur. Ailə fotoları seçdikdə tətbiq bu cihazda iş surətləri saxlayır. Cihaz ehtiyat nüsxələrinə bu surətlər daxil ola bilər.",
   "legalBuiltInPictures": "Şəxsi fotoşəkillər seçmədən də daxili şəkil fəaliyyətlərindən istifadə edə bilərsiniz.",
   "legalPrivacyPolicyLink": "Mobil tətbiqin məxfilik siyasəti",
-  "legalPrivacyPolicyDescription": "Cihazınızda nələrin qaldığı, xarici xidmətlər, dəstək e-poçtu və məlumatların saxlanma müddəti.",
+  "legalPrivacyPolicyDescription": "Cihazınızda nələrin qaldığı, istifadə statistikası, xarici xidmətlər, dəstək e-poçtu və məlumatların saxlanma müddəti.",
   "legalPrivacyChoicesLink": "Məxfilik seçimləri və silmə",
   "legalPrivacyChoicesDescription": "Orijinalları silmədən yerli surətləri necə silmək və cihaz ehtiyat nüsxələrini necə idarə etmək olar.",
   "legalTermsLink": "Şərtlər və tətbiq lisenziyası",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Bu qeydləri bu cihazda saxlamaq mümkün olmadı. Yenə də onları indi paylaşa bilərsiniz.",
   "todayNotesHeading": "Qeydləriniz",
   "todayNotesEmpty": "Hələ heç nə yoxdur. Nəsə sınadıqdan sonra necə keçdiyinə toxunun, o, burada günlər üzrə görünəcək.",
-  "todayNotesPrivacy": "Qeydləriniz bu cihazda qalır. Bizə heç nə göndərilmir. Tətbiqi silmək onları silir.",
+  "todayNotesPrivacy": "Qeydləriniz bu cihazda qalır. Onlar heç vaxt bizə göndərilmir. Tətbiqi silmək onları silir.",
   "todayRemove": "Silin",
   "todayShare": "Həkim qəbulu üçün qeydləri paylaşın",
   "todayShareTitle": "Həkim qəbuluna aparmaq üçün qeydlər",
@@ -508,5 +508,9 @@
   "nudgeR3": "Hələ buradayıq, hələ sadə. İstədiyiniz vaxt bir şəkil.",
   "nudgeL1": "Hələlik bu son qeyddir. Tətbiqi istənilən vaxt açın, onlar yenidən başlayacaq.",
   "nudgeL2": "Qeydlər yığılmasın deyə burada dayanır. Şəkillər qalır.",
-  "momentsLoadingLine": "Bu gün hazırlanır"
+  "momentsLoadingLine": "Bu gün hazırlanır",
+  "telemetryHeading": "İstifadə statistikası",
+  "telemetrySwitchTitle": "Anonim istifadə statistikasını paylaşın",
+  "telemetrySwitchSubtitle": "Tətbiqin nə vaxt açıldığını və nə qədər istifadə olunduğunu sayır. Yazdığınız və ya seçdiyiniz heç nə sayılmır.",
+  "telemetryExplain": "Tətbiq öz serverimizə anonim istifadə statistikası göndərir: tətbiqin nə vaxt açıldığını və nə qədər müddətə. Bunlar sizinlə əlaqələndirilmir və izləmə üçün istifadə olunmur. Tətbiqdə yazdığınız və ya seçdiyiniz heç nə, məsələn fotolar, qeydlər və ya cavablar, ora daxil olmur. Bu, əvvəlcə açıqdır. İstənilən vaxt söndürə bilərsiniz, bundan sonra tətbiq göndərməyi dayandırır."
 }

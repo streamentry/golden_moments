@@ -6,10 +6,10 @@ import { SITE } from '../lib/site';
 <PageLayout
   title="Mobile App Privacy Policy"
   seoTitle="Golden Moments App Privacy Policy"
-  description="How the Golden Moments app on iPhone, iPad and Android handles selected family photos, local data, device backups, support email and deletion."
+  description="How the Golden Moments app on iPhone, iPad and Android handles selected family photos, local data, anonymous usage statistics, device backups, support email and deletion."
   path="/app-privacy/"
   crumb="App privacy policy"
-  updated="2026-10-25"
+  updated="2026-12-19"
   lede="Your photos are personal. Here is what the Golden Moments app does with them, what it does not do, and how to make your own choices."
 >
   <aside class="notice" aria-labelledby="app-privacy-summary">
@@ -19,6 +19,7 @@ import { SITE } from '../lib/site';
       <ul>
         <li>You can play the included picture activities without an account.</li>
         <li><strong>You choose which family photos to add.</strong> The app keeps working copies on your device. Golden Moments has no photo upload or sync service.</li>
+        <li>The app sends <strong>anonymous usage statistics</strong> to our own server: when it is opened and for how long. They are not linked to you, are not used for tracking and never include anything you write or choose. This is on to start with, and you can turn it off in Help and privacy.</li>
         <li>Your device’s photo library and backups are separate. A backup may include the app’s copies, even after you remove them in the app.</li>
         <li>We receive only what you choose to send us by email.</li>
       </ul>
@@ -53,6 +54,30 @@ import { SITE } from '../lib/site';
     The app does not scan your photo library, change your originals or identify people in pictures. Photos may show
     relatives or children, so consider their wishes before choosing or showing them.
   </p>
+  <h3 id="usage-statistics">Anonymous usage statistics</h3>
+  <p>
+    The app sends a few anonymous usage statistics to a server we run, so we can see whether the app is used and how
+    it is used in general. This is <strong>on to start with</strong>. You can turn it off at any time: open
+    <strong>Help and privacy</strong> and switch off <strong>Share anonymous usage statistics</strong>. The app then
+    stops sending, deletes anything it had not yet sent and its random identifier, and stays off until you turn it on
+    again.
+  </p>
+  <p>What is sent:</p>
+  <ul>
+    <li>That the app was opened for the first time, that a session started or ended, how many seconds it lasted, and
+      that the app was used on a given day.</li>
+    <li>The app version and build, your device’s language setting, whether the device runs iOS or Android, and the
+      country, which our server works out from the connection.</li>
+    <li>A random identifier that the app creates for itself. It is not your name, email, advertising identifier or any
+      identifier from your device, and the app deletes its copy when you turn the switch off or delete the app.</li>
+  </ul>
+  <p>
+    What is never sent: your family photos, captions, notes, answers, the activities you choose or play, your contacts
+    or location. The statistics are not linked to you, are not used for tracking or advertising and are not shared with
+    other companies. The server does not store your IP address. They travel over an encrypted connection. When you open
+    the app for the very first time, the first open and the start of the session are sent straight away, before you
+    can find the switch; turning it off afterwards deletes anything not yet sent and stops all later sending.
+  </p>
   <h3>Health information</h3>
   <p>
     The app does not ask for a diagnosis, medication list, treatment record or test result, and we do not try to work
@@ -77,13 +102,13 @@ import { SITE } from '../lib/site';
   </p>
   <h3>Network connections and third-party software</h3>
   <p>
-    Current versions include the picture packs, so they play offline. Some earlier versions downloaded pictures over the
+    Current versions include the picture packs, so they play offline, and the games need no internet connection. Some earlier versions downloaded pictures over the
     internet; the server that sent them could see ordinary connection details, such as an IP address.
   </p>
   <p>
-    Earlier versions also included Firebase analytics and crash-reporting libraries from Google. Version 1.4.0 is built
-    without Firebase or any other analytics or crash-reporting library. We do not claim that earlier versions made no
-    connections.
+    Earlier versions also included Firebase analytics and crash-reporting libraries from Google. Current versions are built
+    without Firebase or any other third-party analytics or crash-reporting library. The only connection the app makes
+    is the one for the anonymous usage statistics above. We do not claim that earlier versions made no connections.
   </p>
   <p>
     If you choose to share device diagnostics with developers through Apple or Google settings, those companies may make
@@ -93,7 +118,7 @@ import { SITE } from '../lib/site';
   <p>
     Opening the App Store, Google Play, a website or your email app takes you to a separate service with its own privacy
     practices. This website is served by Cloudflare; it is not a photo server for the app.
-    The website uses <a href="/privacy/#google-analytics">Google Analytics</a>; the app does not.
+    The website uses <a href="/privacy/#google-analytics">Google Analytics</a>; the app does not, and its usage statistics do not go to Google.
   </p>
 
   <h2 id="sharing">4. Sharing, advertising and safeguards</h2>
@@ -103,7 +128,7 @@ import { SITE } from '../lib/site';
   </p>
   <p>
     Our email provider processes support messages to deliver them. No digital service is perfectly secure, so we limit
-    what the app is designed to collect. Set a device passcode and review your backup settings when keeping family
+    what the app is designed to collect. We do not sell or share the usage statistics. Set a device passcode and review your backup settings when keeping family
     photos on a device.
   </p>
 
@@ -114,7 +139,7 @@ import { SITE } from '../lib/site';
     its documents and data.
   </p>
   <p>
-    We keep support emails and privacy requests only as long as reasonably needed to answer them, investigate a problem,
+    Usage statistics are kept on our server in a form that does not name you: individual events for about 90 days and daily activity records for about 120 days, after which they are deleted. Turning the switch off stops new statistics and deletes the identifier on your device, but does not reach back to what was already sent. Because the statistics are anonymous, we may not be able to tell which ones are yours. We keep support emails and privacy requests only as long as reasonably needed to answer them, investigate a problem,
     meet legal obligations or resolve a dispute.
   </p>
   <p>
@@ -124,7 +149,7 @@ import { SITE } from '../lib/site';
 
   <h2 id="rights">6. Your choices and rights</h2>
   <p>
-    You can use the included activities without adding any photos. To remove the app’s copies, open
+    You can use the included activities without adding any photos, and you can turn the usage statistics off in Help and privacy without losing anything. To remove the app’s copies, open
     <strong>Your family photos</strong> and choose <strong>Remove all photo copies</strong>, or open a photo’s
     <strong>Options</strong> and choose <strong>Remove this copy</strong>. Your original photo library is not changed.
     Manage photo permissions and backups in your device settings.

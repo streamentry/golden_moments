@@ -169,7 +169,7 @@
   "helpTroubleGame": "Mutambo wanga usiri paunoda: sarudza Tanga itsva. Mifananidzo yako nezvigadziriso hazvikanganiswi.",
   "helpTroubleTextSize": "Mashoko kana mabatani akaoma kushandisa: chinja saizi yemashoko muzvigadziriso zvefoni yako. App inozviteedzera.",
   "helpReachHeading": "Titaurire",
-  "helpReachEmail": "Unogona kutumira email ku{email}. Kopa kero iyi, nekuti app haivhuri email yako. Kana kuti tumira mashoko kana mushumo wedambudziko pazasi. Unoona zvese zvichatumirwa. Hapana chinotumirwa pachacho.",
+  "helpReachEmail": "Unogona kutumira email ku{email}. Kopa kero iyi, nekuti app haivhuri email yako. Kana kuti tumira mashoko kana mushumo wedambudziko pazasi. Unoona zvese zvichatumirwa. Mashoko kana mushumo anotumirwa chete kana wasarudza kutumira.",
   "helpOnlineHelp": "Rubatsiro paInternet, kana wakabatana (kopa izvi uise mubrowser yako; app haiivhuri):",
   "helpPolicyLinks": "Mutemo wekuvanzika nemitemo yekushandisa (zvekukopa chete; app haizvivhuri):",
   "helpWriteNote": "Nyora mashoko",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Hapana account yeGolden Moments kana sevha yemifananidzo yemhuri. Kana wasarudza mifananidzo yemhuri, app inochengeta makopi ekushanda pachishandiso ichi. Kuchengetedza kwechishandiso kunogona kuisa makopi iwayo.",
   "legalBuiltInPictures": "Unogona kushandisa zviitwa zvemifananidzo iri mu app pasina kusarudza mifananidzo yako.",
   "legalPrivacyPolicyLink": "Mutemo wekuvanzika weapp",
-  "legalPrivacyPolicyDescription": "Zvinogara pachishandiso chako, masevhisi ekunze, email yerutsigiro nekuchengetwa kwedata.",
+  "legalPrivacyPolicyDescription": "Zvinogara pachishandiso chako, huwandu hwekushandisa, masevhisi ekunze, email yerutsigiro nekuchengetwa kwedata.",
   "legalPrivacyChoicesLink": "Sarudzo dzekuvanzika nekubvisa",
   "legalPrivacyChoicesDescription": "Maitiro ekubvisa makopi pasina kubvisa mifananidzo yepakutanga, nekubata kuchengetedza kwechishandiso.",
   "legalTermsLink": "Mitemo nerezinesi yeapp",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Mashoko aya haana kukwanisa kuchengetwa pachishandiso ichi. Unogona kuaugovera zvino.",
   "todayNotesHeading": "Mashoko ako",
   "todayNotesEmpty": "Hapana parizvino. Mushure mekuedza chimwe chinhu, dzvanya kuti zvakafamba sei uye zvichaonekwa pano, nezuva.",
-  "todayNotesPrivacy": "Mashoko ako anogara pachishandiso ichi. Hapana chinotumirwa kwatiri. Kubvisa app kunoabvisa.",
+  "todayNotesPrivacy": "Mashoko ako anogara pachishandiso ichi. Haambotumirwi kwatiri. Kubvisa app kunoabvisa.",
   "todayRemove": "Bvisa",
   "todayShare": "Govera mashoko enguva yekusangana",
   "todayShareTitle": "Mashoko ekuenda nawo kunguva yekusangana",
@@ -498,5 +498,9 @@
   "nudgeR3": "Ndiri pano zvakare, zvichiri nyore. Mufananidzo mumwe paunenge uchida.",
   "nudgeL1": "Iri ndiro chiziviso chekupedzisira pari zvino. Vhura apu nguva ipi neipi uye vanotanga zvakare.",
   "nudgeL2": "Zviziviso zvinomisa pano kuti zvisaunganidzwa. Mifananidzo inogara.",
-  "momentsLoadingLine": "Tiri kugadzirira nhasi"
+  "momentsLoadingLine": "Tiri kugadzirira nhasi",
+  "telemetryHeading": "Huwandu hwekushandisa",
+  "telemetrySwitchTitle": "Tumira huwandu husina zita hwekushandisa",
+  "telemetrySwitchSubtitle": "Unoverenga kuti app yakavhurwa kangani uye kuti unoishandisa kwenguva yakareba sei. Hakuna zvaunonyora kana zvaunosarudza zvinomboverengwa.",
+  "telemetryExplain": "App inotumira huwandu husina zita hwekushandisa kusevha yedu pachedu: kuti app yakavhurwa rini uye kwenguva yakareba sei. Hahusungirirwi kwauri uye hahushandiswi kutevera munhu. Hahumbosanganisiri zvaunonyora kana zvaunosarudza mu-app, senge mifananidzo, mashoko kana mhinduro. Izvi zvinotanga zvakavhurwa. Unogona kuzvimisa chero nguva, uye app inobva yamira kutumira."
 }

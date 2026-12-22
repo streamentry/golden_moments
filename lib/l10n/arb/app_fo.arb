@@ -169,7 +169,7 @@
   "helpTroubleGame": "Eitt spæl var ikki har, sum tú legði tað: vel Byrja av nýggjum. Myndirnar og stillingarnar hjá tær verða ikki rakt.",
   "helpTroubleTextSize": "Tekstur ella knappar eru truplir at brúka: broyt tekststøddina í stillingunum á telefonini. Appin fylgir henni.",
   "helpReachHeading": "Set teg í samband við okkum",
-  "helpReachEmail": "Tú kanst skriva til {email}. Avrita adressuna, tí appin letur ikki postforritið upp. Ella send eitt boð ella eina trupulleikafrásøgn niðanfyri. Tú sært júst, hvat verður sent. Einki verður sent sjálvvirkandi.",
+  "helpReachEmail": "Tú kanst skriva til {email}. Avrita adressuna, tí appin letur ikki postforritið upp. Ella send eitt boð ella eina trupulleikafrásøgn niðanfyri. Tú sært júst, hvat verður sent. Eitt boð ella ein frásøgn verður bert send, um tú velur at senda.",
   "helpOnlineHelp": "Hjálp á netinum, tá tú ert sambondin (avrita hetta inn í brovsaran; appin letur tað ikki upp):",
   "helpPolicyLinks": "Privatlívspolitikkur og brúkaratreytir (eisini bert at avrita; appin letur tey ikki upp):",
   "helpWriteNote": "Skriva eitt boð",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Eingin Golden Moments-konta ella familjumyndaambætari er. Tá tú velur familjumyndir, goymir appin arbeiðsavrit á hesi eindini. Trygdaravrit av eindini kunnu taka hesi avrit við.",
   "legalBuiltInPictures": "Tú kanst brúka innbygd myndavirksemi, uttan at velja nakrar persónligar myndir.",
   "legalPrivacyPolicyLink": "Privatlívspolitikkur fyri appina",
-  "legalPrivacyPolicyDescription": "Hvat verður á eindini hjá tær, uttanhýsis tænastur, teldupostur til hjálp og hvussu leingi dátur verða goymdar.",
+  "legalPrivacyPolicyDescription": "Hvat verður á eindini hjá tær, hagtøl um brúk, uttanhýsis tænastur, teldupostur til hjálp og hvussu leingi dátur verða goymdar.",
   "legalPrivacyChoicesLink": "Privatlívsval og striking",
   "legalPrivacyChoicesDescription": "Hvussu tú tekur lokal avrit burtur uttan at taka upprunamyndir burtur, og hvussu tú stýrir trygdaravritum av eindini.",
   "legalTermsLink": "Treytir og appnýtsluloyvi",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Hesar viðmerkingar kundu ikki goymast á hesi eindini. Tú kanst enn deila tær nú.",
   "todayNotesHeading": "Tínar viðmerkingar",
   "todayNotesEmpty": "Einki enn. Eftir at tú hevur roynt okkurt, trýst á, hvussu tað gjørdist, og tað sæst her, dag fyri dag.",
-  "todayNotesPrivacy": "Tínar viðmerkingar eru bara á hesi eindini. Einki verður sent til okkara. Um tú strikar appina, verða tær strikaðar.",
+  "todayNotesPrivacy": "Tínar viðmerkingar eru bara á hesi eindini. Tær verða aldrin sendar til okkara. Um tú strikar appina, verða tær strikaðar.",
   "todayRemove": "Tak burtur",
   "todayShare": "Deil viðmerkingar til eina tíð hjá lækna",
   "todayShareTitle": "Viðmerkingar at hava við á eina tíð",
@@ -498,5 +498,9 @@
   "nudgeR3": "Enn her, enn einfalt. Ein mynd, nær tað hóskar tær.",
   "nudgeL1": "Hetta er seinasta boðið í bili. Opna appina hvørja tíð, so byrja tey aftur.",
   "nudgeL2": "Boðini stopa her, so tey ikki hopa seg upp. Myndirnar eru áfram.",
-  "momentsLoadingLine": "Ger dagin klárar"
+  "momentsLoadingLine": "Ger dagin klárar",
+  "telemetryHeading": "Hagtøl um brúk",
+  "telemetrySwitchTitle": "Deil dulnevnd hagtøl um brúk",
+  "telemetrySwitchSubtitle": "Telur, hvussu ofta appin verður opnað, og hvussu leingi tú brúkar hana. Aldrin nakað, sum tú skrivar ella vel.",
+  "telemetryExplain": "Appin sendir dulnevnd hagtøl um brúk til okkara egna ambætara: nær appin verður opnað, og hvussu leingi. Tey eru ikki knýtt at tær og verða ikki brúkt til at fylgja tær. Tey fevna aldrin um nakað, sum tú skrivar ella vel í appini, so sum myndir, viðmerkingar ella svar. Hetta er tendrað frá byrjan. Tú kanst sløkkja tað hvørja løtu, og tá steðgar appin at senda."
 }

@@ -221,7 +221,7 @@ pretendime për kujtesën apo të menduarit.
 Ne bëjmë edhe një aplikacion falas, [Golden Moments për iPhone, iPad dhe Android](/app/). Ai ka përputhje të butë
 figurash me pllaka të mëdha, lojëra me foto familjare që zgjidhni ju dhe paketa figurash që punojnë pa internet,
 pa llogari, pa reklama, pa kohëmatës dhe pa pikë. I njëjti listë kontrolli zbatohet: etiketa e privatësisë në App Store
-thotë \"Nuk mblidhen të dhëna\", dhe [politika e privatësisë së aplikacionit](/app-privacy/) shpjegon ku mbahen kopjet e fotove.
+rendit vetëm statistika anonime të përdorimit dhe një identifikues të rastësishëm, që nuk lidhen me ju, dhe mund t’i çaktivizoni në aplikacion. [Politika e privatësisë së aplikacionit](/app-privacy/) shpjegon çfarë dërgohet dhe ku mbahen kopjet e fotove.
 
 Preferojmë të na gjykoni, në vend që të na besoni. Përdorni listën e kontrollit në këtë faqe, lexoni [faqen tonë të privatësisë](/privacy/)
 dhe [shënimin mjekësor](/medical-disclaimer/), dhe ndaloni çdo gjë, përfshirë tonën, që nuk i përshtatet personit që kujdeseni.
