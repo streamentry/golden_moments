@@ -24,6 +24,7 @@ Keep these stable story IDs for compatibility with earlier specifications:
 | P3 | Control copies | Confirm removal; original library files untouched; GM-020 and GM-027 |
 | V1 | Simply look | One picture at a time with optional prompt, no completion requirement; GM-008 |
 | L1 | Retain included content | All eight packs bundled; preserve identities and old storage; GM-023 |
+| L2 | Living pictures work offline | The 16 full-set scenes with sound and movement (about 45 MB under `assets/live/`) ship inside the app; no download or network step (product owner Tuấn, 2026-12-14) |
 
 A story appearing here is not proof of full device verification. Import errors retain valid content. Corrupt manifests are not silently reset. Matching needs two different images; viewing can start with one. Starter illustrations must not be marketed as personal family photographs.
 

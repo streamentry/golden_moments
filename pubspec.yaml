@@ -90,6 +90,26 @@ flutter:
     - assets/images/moments/
     - assets/images/scenes/
     - assets/sounds/
+    # Living picture of Rocky bay (Moments, scenes with sound and movement).
+    - assets/live/animals-pond/
+    - assets/live/animals-safari/
+    - assets/live/garden-mountain/
+    - assets/live/garden-pond/
+    - assets/live/home-laundry/
+    - assets/live/home-porch/
+    - assets/live/kitchen-fifties/
+    - assets/live/kitchen-seaside/
+    - assets/live/music-bandstand/
+    - assets/live/music-hall/
+    - assets/live/travel-station/
+    - assets/live/work-carpenter/
+    - assets/live/work-farm/
+    - assets/live/seaside-bay/
+    - assets/live/seaside-pier/
+    - assets/live/travel-ferry/
+  shaders:
+    - shaders/live_sea.frag
+    - shaders/live_shore.frag
 
 flutter_launcher_icons:
   android: "launcher_icon"

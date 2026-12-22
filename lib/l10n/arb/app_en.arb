@@ -3915,7 +3915,7 @@
   "@momentsSceneMotionGardenMountain": {
     "description": "One short line under a Moments scene with its own sound and movement (garden-mountain): what moves and sounds in it. No verb of command."
   },
-  "momentsSceneMotionKitchenFifties": "Steam and an old radio",
+  "momentsSceneMotionKitchenFifties": "Tea poured, birds at the window",
   "@momentsSceneMotionKitchenFifties": {
     "description": "One short line under a Moments scene with its own sound and movement (kitchen-fifties): what moves and sounds in it. No verb of command."
   },
@@ -3951,7 +3951,7 @@
   "@momentsSceneMotionTravelStation": {
     "description": "One short line under a Moments scene with its own sound and movement (travel-station): what moves and sounds in it. No verb of command."
   },
-  "momentsSceneMotionTravelFerry": "The river and a ferry horn",
+  "momentsSceneMotionTravelFerry": "Water lapping and gulls",
   "@momentsSceneMotionTravelFerry": {
     "description": "One short line under a Moments scene with its own sound and movement (travel-ferry): what moves and sounds in it. No verb of command."
   },
@@ -3959,11 +3959,11 @@
   "@momentsSceneMotionHomeLaundry": {
     "description": "One short line under a Moments scene with its own sound and movement (home-laundry): what moves and sounds in it. No verb of command."
   },
-  "momentsSceneMotionHomePorch": "A rocking chair and a banjo",
+  "momentsSceneMotionHomePorch": "A rocking chair and wind chimes",
   "@momentsSceneMotionHomePorch": {
     "description": "One short line under a Moments scene with its own sound and movement (home-porch): what moves and sounds in it. No verb of command."
   },
-  "momentsSceneMotionWorkCarpenter": "A saw and a hammer",
+  "momentsSceneMotionWorkCarpenter": "A wood plane and birds outside",
   "@momentsSceneMotionWorkCarpenter": {
     "description": "One short line under a Moments scene with its own sound and movement (work-carpenter): what moves and sounds in it. No verb of command."
   },

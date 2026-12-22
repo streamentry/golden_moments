@@ -1,0 +1,152 @@
+{
+ "version": 1,
+ "id": "kitchen-fifties",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "window",
+   "depth": 0.1,
+   "motion": "rigid"
+  },
+  {
+   "name": "room",
+   "depth": 0.5,
+   "motion": "rigid"
+  },
+  {
+   "name": "curtain_left",
+   "depth": 0.52,
+   "motion": "neck",
+   "neck": {
+    "px": 6,
+    "period_s": 6,
+    "phase": 0,
+    "shape": "sway",
+    "dir": [
+     1,
+     0.05
+    ],
+    "root": 0.1,
+    "base": "top"
+   }
+  },
+  {
+   "name": "lamp",
+   "depth": 0.6,
+   "motion": "neck",
+   "neck": {
+    "px": 8,
+    "period_s": 8,
+    "phase": 0.7,
+    "shape": "sway",
+    "dir": [
+     1,
+     0.05
+    ],
+    "root": 0.1,
+    "base": "top"
+   }
+  },
+  {
+   "name": "ivy",
+   "depth": 0.7,
+   "motion": "neck",
+   "neck": {
+    "px": 10,
+    "period_s": 8,
+    "phase": 2.2,
+    "shape": "sway",
+    "dir": [
+     1,
+     0.05
+    ],
+    "root": 0.1,
+    "base": "top"
+   }
+  },
+  {
+   "name": "front_left",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "front_right",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "tea_pour.m4a",
+    "weight": 2
+   },
+   {
+    "file": "cup_down.m4a",
+    "weight": 2
+   },
+   {
+    "file": "spoon_stir.m4a",
+    "weight": 2
+   },
+   {
+    "file": "bird_sparrow_a.m4a",
+    "weight": 1
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ },
+ "effects": [
+  {
+   "type": "dust",
+   "after": "room",
+   "area": [
+    [
+     620,
+     560
+    ],
+    [
+     1000,
+     560
+    ],
+    [
+     1060,
+     1150
+    ],
+    [
+     560,
+     1150
+    ]
+   ],
+   "count": 30,
+   "size": [
+    5,
+    10
+   ],
+   "drift": [
+    6,
+    -20
+   ],
+   "life_s": 11,
+   "wander": 6,
+   "opacity": 0.8,
+   "color": "#fff4d6"
+  }
+ ]
+}
