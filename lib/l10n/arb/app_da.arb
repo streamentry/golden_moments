@@ -179,7 +179,7 @@
   "helpTroubleGame": "Et spil var ikke der, hvor I slap: Vælg Start forfra. Dine billeder og indstillinger bliver ikke påvirket.",
   "helpTroubleTextSize": "Tekst eller knapper er svære at bruge: Ændr tekststørrelsen i telefonens indstillinger. Appen følger den.",
   "helpReachHeading": "Kontakt os",
-  "helpReachEmail": "Du kan skrive til {email} (kopier adressen, for appen åbner ikke din mail), eller du kan sende en besked eller en problemrapport herunder. Du ser præcis, hvad der bliver sendt. Der sendes intet automatisk.",
+  "helpReachEmail": "Du kan skrive til {email} (kopier adressen, for appen åbner ikke din mail), eller du kan sende en besked eller en problemrapport herunder. Du ser præcis, hvad der bliver sendt. En besked eller rapport sendes kun, hvis du vælger at sende den.",
   "helpOnlineHelp": "Hjælp online, når du har forbindelse (kopier dette ind i din browser, for appen åbner det ikke):",
   "helpPolicyLinks": "Privatlivspolitik og brugsvilkår (kan også kun kopieres, for appen åbner dem ikke):",
   "helpWriteNote": "Skriv en besked",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Der er ingen konto til Golden Moments og ingen server til familiebilleder. Når du vælger familiebilleder, gemmer appen arbejdskopier på denne enhed. Sikkerhedskopier af enheden kan indeholde disse kopier.",
   "legalBuiltInPictures": "Du kan bruge de indbyggede billedaktiviteter uden at vælge personlige billeder.",
   "legalPrivacyPolicyLink": "Privatlivspolitik for mobilappen",
-  "legalPrivacyPolicyDescription": "Hvad der bliver på din enhed, eksterne tjenester, supportmail og opbevaring af data.",
+  "legalPrivacyPolicyDescription": "Hvad der bliver på din enhed, brugsstatistik, eksterne tjenester, supportmail og opbevaring af data.",
   "legalPrivacyChoicesLink": "Privatlivsvalg og sletning",
   "legalPrivacyChoicesDescription": "Sådan fjerner du lokale kopier uden at fjerne originalerne, og styrer sikkerhedskopier af enheden.",
   "legalTermsLink": "Vilkår og applicens",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Disse noter kunne ikke gemmes på denne enhed. Du kan stadig dele dem nu.",
   "todayNotesHeading": "Dine noter",
   "todayNotesEmpty": "Ingenting endnu. Når du har prøvet noget, så tryk på, hvordan det gik, og det vises her, dag for dag.",
-  "todayNotesPrivacy": "Dine noter bliver på denne enhed. Der sendes intet til os. Hvis du sletter appen, slettes de også.",
+  "todayNotesPrivacy": "Dine noter bliver på denne enhed. De sendes aldrig til os. Hvis du sletter appen, slettes de også.",
   "todayRemove": "Fjern",
   "todayShare": "Del noter til en aftale",
   "todayShareTitle": "Noter at tage med til en aftale",
@@ -507,5 +507,9 @@
   "nudgeR2": "Ingen nyheder her, og det er netop pointen. De samme rolige billeder.",
   "nudgeR3": "Stadig her, stadig enkelt. Ét billede, når det passer dig.",
   "nudgeL1": "Dette er den sidste besked for nu. Åbn appen når som helst, så starter de igen.",
-  "nudgeL2": "Beskederne stopper her, så de aldrig hober sig op. Billederne bliver."
+  "nudgeL2": "Beskederne stopper her, så de aldrig hober sig op. Billederne bliver.",
+  "telemetryHeading": "Brugsstatistik",
+  "telemetrySwitchTitle": "Del anonym brugsstatistik",
+  "telemetrySwitchSubtitle": "Tæller, når appen åbnes, og hvor længe du bruger den. Aldrig noget, du skriver eller vælger.",
+  "telemetryExplain": "Appen sender anonym brugsstatistik til vores egen server: hvornår appen åbnes, og hvor længe. Den er ikke knyttet til dig og bruges ikke til sporing. Den indeholder aldrig noget, du skriver eller vælger i appen, som billeder, noter eller svar. Den er slået til fra start. Du kan slå den fra når som helst, og så holder appen op med at sende."
 }

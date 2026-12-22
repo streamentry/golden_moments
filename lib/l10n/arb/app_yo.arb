@@ -179,7 +179,7 @@
   "helpTroubleGame": "Eré kan kò sí ní ibi tí ẹ fi sílẹ̀: ẹ yan Bẹ̀rẹ̀ tuntun. Àwọn fọ́tò àti àwọn ètò yín kò kàn.",
   "helpTroubleTextSize": "Àwọn ọ̀rọ̀ tàbí àwọn bọ́tìnì ṣòro láti lò: ẹ yí ìtóbi ọ̀rọ̀ padà nínú àwọn ètò fóònù yín. Àpù náà ń tẹ̀lé e.",
   "helpReachHeading": "Ẹ kàn sí wa",
-  "helpReachEmail": "Ẹ lè fi ímeèlì ránṣẹ́ sí {email} (ẹ daakọ rẹ̀; àpù náà kì í ṣí ímeèlì yín), tàbí kí ẹ fi àkọsílẹ̀ tàbí ìròyìn ìṣòro ránṣẹ́ ní ìsàlẹ̀. Ẹ óò yẹ ohun tí a ó fi ránṣẹ́ gan-an wò. A kì í fi nǹkan ránṣẹ́ fúnra rẹ̀.",
+  "helpReachEmail": "Ẹ lè fi ímeèlì ránṣẹ́ sí {email} (ẹ daakọ rẹ̀; àpù náà kì í ṣí ímeèlì yín), tàbí kí ẹ fi àkọsílẹ̀ tàbí ìròyìn ìṣòro ránṣẹ́ ní ìsàlẹ̀. Ẹ óò yẹ ohun tí a ó fi ránṣẹ́ gan-an wò. A kì í fi àkọsílẹ̀ tàbí ìròyìn ránṣẹ́ àfi bí ẹ bá yàn láti fi ránṣẹ́.",
   "helpOnlineHelp": "Ìrànlọ́wọ́ lórí íńtánẹ́ẹ̀tì, nígbà tí ẹ bá ní ìsopọ̀ (ẹ daakọ èyí sínú ẹ̀rọ aṣàwákiri yín; àpù náà kì í ṣí i):",
   "helpPolicyLinks": "Ìlànà àṣírí àti àwọn òfin lílò (ẹ daakọ wọn náà; àpù náà kì í ṣí wọn):",
   "helpWriteNote": "Kọ àkọsílẹ̀",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Kò sí àkọọ́lẹ̀ Golden Moments tàbí olupin fọ́tò ẹbí. Nígbà tí ẹ bá yan àwọn fọ́tò ẹbí, àpù náà ń pa àwọn ẹ̀dà iṣẹ́ mọ́ sórí ẹ̀rọ yìí. Àwọn ẹ̀dà àfipamọ́ ẹ̀rọ lè ní àwọn ẹ̀dà wọ̀nyí.",
   "legalBuiltInPictures": "Ẹ lè lo àwọn iṣẹ́ àwòrán tí ó wà nínú àpù láì yan fọ́tò ti ara ẹni kankan.",
   "legalPrivacyPolicyLink": "Ìlànà àṣírí àpù lórí fóònù",
-  "legalPrivacyPolicyDescription": "Ohun tí ó ń wà lórí ẹ̀rọ yín, àwọn iṣẹ́ ìta, ímeèlì ìrànlọ́wọ́ àti ìpamọ́ àwọn dátà.",
+  "legalPrivacyPolicyDescription": "Ohun tí ó ń wà lórí ẹ̀rọ yín, ìṣirò lílò, àwọn iṣẹ́ ìta, ímeèlì ìrànlọ́wọ́ àti ìpamọ́ àwọn dátà.",
   "legalPrivacyChoicesLink": "Àwọn àṣàyàn àṣírí àti píparẹ́",
   "legalPrivacyChoicesDescription": "Bí a ṣe lè yọ àwọn ẹ̀dà orí ẹ̀rọ kúrò láì yọ àwọn fọ́tò àtilẹ̀wá, àti bí a ṣe ń ṣàkóso àwọn ẹ̀dà àfipamọ́ ẹ̀rọ.",
   "legalTermsLink": "Àwọn òfin àti ìwé àṣẹ àpù",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "A kò lè fi àwọn àkọsílẹ̀ wọ̀nyí pamọ́ sórí ẹ̀rọ yìí. Ẹ ṣì lè pín wọn báyìí.",
   "todayNotesHeading": "Àwọn àkọsílẹ̀ yín",
   "todayNotesEmpty": "Kò tíì sí nǹkan. Lẹ́yìn tí ẹ bá gbìyànjú nǹkan kan, ẹ tẹ bí ó ṣe lọ, yóò sì hàn níbí, ní ìbámu pẹ̀lú ọjọ́.",
-  "todayNotesPrivacy": "Àwọn àkọsílẹ̀ yín wà lórí ẹ̀rọ yìí. A kò fi nǹkan kankan ránṣẹ́ sí wa. Bí ẹ bá pa àpù náà rẹ́, wọ́n á parẹ́.",
+  "todayNotesPrivacy": "Àwọn àkọsílẹ̀ yín wà lórí ẹ̀rọ yìí. Wọn kì í ránṣẹ́ sí wa láéláé. Bí ẹ bá pa àpù náà rẹ́, wọ́n á parẹ́.",
   "todayRemove": "Yọ kúrò",
   "todayShare": "Pín àwọn àkọsílẹ̀ fún ìpàdé dókítà",
   "todayShareTitle": "Àwọn àkọsílẹ̀ láti mú lọ sí ìpàdé dókítà",
@@ -507,5 +507,9 @@
   "nudgeR2": "Kò sí ìròyìn tuntun níbí, ìyẹn gan an ni. Àwọn àwòrán tí ó balẹ̀ kan náà.",
   "nudgeR3": "Ṣì wà níbí, ṣì rọrùn. Àwòrán kan nígbàkigbà tí ó bá rọrùn fún yín.",
   "nudgeL1": "Èyí ni ìfiránṣẹ́ tó kẹ́yìn fún báyìí. Ṣí ohun èlò náà nígbàkigbà, wọn yóò bẹ̀rẹ̀ lẹ́ẹ̀kan sí i.",
-  "nudgeL2": "Àwọn ìfiránṣẹ́ dúró níbí kí wọn má baà kóra jọ. Àwọn àwòrán wà."
+  "nudgeL2": "Àwọn ìfiránṣẹ́ dúró níbí kí wọn má baà kóra jọ. Àwọn àwòrán wà.",
+  "telemetryHeading": "Ìṣirò lílò",
+  "telemetrySwitchTitle": "Pín ìṣirò lílò láìsí orúkọ",
+  "telemetrySwitchSubtitle": "Ó ń ka ìgbà tí a ṣí àpù àti bí ẹ ti lò ó pẹ́ tó. Kò mú ohunkóhun tí ẹ kọ tàbí tí ẹ yàn rárá.",
+  "telemetryExplain": "Àpù náà ń fi ìṣirò lílò láìsí orúkọ ránṣẹ́ sí olupin tiwa fúnra wa: ìgbà tí a ṣí àpù àti bí ó ti pẹ́ tó. A kò so wọ́n mọ́ yín, a kò sì lò wọ́n fún ìtọpa. Wọn kì í ní ohunkóhun tí ẹ kọ tàbí tí ẹ yàn nínú àpù náà, bí fọ́tò, àkọsílẹ̀ tàbí èsì. Èyí wà ní títàn ní ìbẹ̀rẹ̀. Ẹ lè pa á nígbàkúgbà, àpù náà yóò sì dáwọ́ fífi ránṣẹ́ dúró."
 }

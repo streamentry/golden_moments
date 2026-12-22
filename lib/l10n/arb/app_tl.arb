@@ -169,7 +169,7 @@
   "helpTroubleGame": "Wala ang laro kung saan ninyo ito iniwan: piliin ang Magsimula ng bago. Hindi apektado ang inyong mga litrato at setting.",
   "helpTroubleTextSize": "Mahirap gamitin ang teksto o mga pindutan: baguhin ang laki ng teksto sa mga setting ng inyong telepono. Sinusunod ito ng app.",
   "helpReachHeading": "Makipag-ugnayan sa amin",
-  "helpReachEmail": "Maaari kayong mag-email sa {email}. Kopyahin ang address, dahil hindi binubuksan ng app ang inyong mail. O magpadala ng tala o ulat ng problema sa ibaba. Makikita ninyo nang eksakto kung ano ang ipapadala. Walang awtomatikong ipinapadala.",
+  "helpReachEmail": "Maaari kayong mag-email sa {email}. Kopyahin ang address, dahil hindi binubuksan ng app ang inyong mail. O magpadala ng tala o ulat ng problema sa ibaba. Makikita ninyo nang eksakto kung ano ang ipapadala. Ipinapadala lang ang tala o ulat kung pipiliin ninyong ipadala ito.",
   "helpOnlineHelp": "Tulong online, kapag nakakonekta kayo (kopyahin ito sa inyong browser; hindi ito binubuksan ng app):",
   "helpPolicyLinks": "Patakaran sa pagkapribado at mga tuntunin sa paggamit (kopyahin din ang mga ito; hindi rin ito binubuksan ng app):",
   "helpWriteNote": "Sumulat ng tala",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Walang account sa Golden Moments o server ng litrato ng pamilya. Kapag pumili kayo ng mga litrato ng pamilya, nag-iingat ang app ng mga gumaganang kopya sa aparatong ito. Maaaring kasama ang mga kopyang iyon sa mga backup ng aparato.",
   "legalBuiltInPictures": "Maaari ninyong gamitin ang mga gawaing may kasamang larawan nang hindi pumipili ng anumang personal na litrato.",
   "legalPrivacyPolicyLink": "Patakaran sa pagkapribado ng mobile app",
-  "legalPrivacyPolicyDescription": "Ano ang nananatili sa inyong aparato, mga panlabas na serbisyo, email ng suporta at pagtatago ng datos.",
+  "legalPrivacyPolicyDescription": "Ano ang nananatili sa inyong aparato, estadistika ng paggamit, mga panlabas na serbisyo, email ng suporta at pagtatago ng datos.",
   "legalPrivacyChoicesLink": "Mga pagpili sa pagkapribado at pagbura",
   "legalPrivacyChoicesDescription": "Paano alisin ang mga lokal na kopya nang hindi inaalis ang mga orihinal, at pamahalaan ang mga backup ng aparato.",
   "legalTermsLink": "Mga tuntunin at lisensya ng app",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Hindi na-save ang mga talang ito sa aparatong ito. Maaari pa rin ninyong ibahagi ang mga ito ngayon.",
   "todayNotesHeading": "Inyong mga tala",
   "todayNotesEmpty": "Wala pa. Pagkatapos ninyong sumubok ng isang bagay, pindutin kung kumusta ito at lilitaw ito rito, ayon sa araw.",
-  "todayNotesPrivacy": "Nananatili sa aparatong ito ang inyong mga tala. Walang ipinapadala sa amin. Mabubura ang mga ito kapag binura ang app.",
+  "todayNotesPrivacy": "Nananatili sa aparatong ito ang inyong mga tala. Hindi kailanman ipinapadala sa amin ang mga ito. Mabubura sila kapag binura ang app.",
   "todayRemove": "Alisin",
   "todayShare": "Ibahagi ang mga tala para sa pagpapatingin",
   "todayShareTitle": "Mga talang dadalhin sa pagpapatingin",
@@ -497,5 +497,9 @@
   "nudgeR2": "Walang bagong balita rito, at iyon ang punto. Ang parehong payapang larawan.",
   "nudgeR3": "Nandito pa rin, simple pa rin. Isang larawan kahit kailan ka handa.",
   "nudgeL1": "Ito na ang huling paalala sa ngayon. Buksan ang app anumang oras at magsisimula muli ang mga ito.",
-  "nudgeL2": "Hihinto dito ang mga paalala para hindi maipon. Mananatili ang mga larawan."
+  "nudgeL2": "Hihinto dito ang mga paalala para hindi maipon. Mananatili ang mga larawan.",
+  "telemetryHeading": "Estadistika ng paggamit",
+  "telemetrySwitchTitle": "Magbahagi ng anonymous na estadistika ng paggamit",
+  "telemetrySwitchSubtitle": "Binibilang ang pagbubukas ng app at haba ng paggamit. Hindi kailanman ang isinusulat o pinipili ninyo.",
+  "telemetryExplain": "Nagpapadala ang app ng anonymous na estadistika ng paggamit sa sarili naming server: kung kailan binubuksan ang app at gaano katagal. Hindi ito nakakabit sa inyo at hindi ginagamit sa pagsubaybay. Hindi kailanman kasama rito ang anumang isinusulat o pinipili ninyo sa app, gaya ng mga litrato, tala o sagot. Naka-on ito sa simula. Maaari ninyo itong i-off anumang oras, at titigil na ang app sa pagpapadala."
 }

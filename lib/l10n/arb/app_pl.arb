@@ -179,7 +179,7 @@
   "helpTroubleGame": "Gry nie było tam, gdzie została przerwana: wybierz „Nowa plansza”. Twoje zdjęcia i ustawienia się nie zmienią.",
   "helpTroubleTextSize": "Tekst lub przyciski są trudne w użyciu: zmień rozmiar tekstu w ustawieniach telefonu. Aplikacja się do niego dostosuje.",
   "helpReachHeading": "Kontakt z nami",
-  "helpReachEmail": "Możesz napisać na adres {email} (skopiuj go; aplikacja nie otwiera poczty) albo wysłać poniżej wiadomość lub zgłoszenie problemu. Zobaczysz dokładnie, co zostanie wysłane. Nic nie jest wysyłane automatycznie.",
+  "helpReachEmail": "Możesz napisać na adres {email} (skopiuj go; aplikacja nie otwiera poczty) albo wysłać poniżej wiadomość lub zgłoszenie problemu. Zobaczysz dokładnie, co zostanie wysłane. Wiadomość lub zgłoszenie zostaje wysłane tylko wtedy, gdy zdecydujesz się je wysłać.",
   "helpOnlineHelp": "Pomoc online, gdy masz połączenie z internetem (skopiuj adres do przeglądarki; aplikacja go nie otwiera):",
   "helpPolicyLinks": "Polityka prywatności i warunki korzystania (również tylko do skopiowania; aplikacja ich nie otwiera):",
   "helpWriteNote": "Napisz wiadomość",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Nie ma konta Golden Moments ani serwera ze zdjęciami rodzinnymi. Gdy wybierasz zdjęcia rodzinne, aplikacja przechowuje ich robocze kopie na tym urządzeniu. Kopie zapasowe urządzenia mogą zawierać te kopie.",
   "legalBuiltInPictures": "Możesz korzystać z wbudowanych zajęć obrazkowych bez wybierania żadnych osobistych zdjęć.",
   "legalPrivacyPolicyLink": "Polityka prywatności aplikacji",
-  "legalPrivacyPolicyDescription": "Co zostaje na urządzeniu, usługi zewnętrzne, e-mail pomocy i przechowywanie danych.",
+  "legalPrivacyPolicyDescription": "Co zostaje na urządzeniu, statystyki użycia, usługi zewnętrzne, e-mail pomocy i przechowywanie danych.",
   "legalPrivacyChoicesLink": "Ustawienia prywatności i usuwanie",
   "legalPrivacyChoicesDescription": "Jak usunąć lokalne kopie bez usuwania oryginałów i jak zarządzać kopiami zapasowymi urządzenia.",
   "legalTermsLink": "Regulamin i licencja aplikacji",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Nie udało się zapisać tych notatek na tym urządzeniu. Nadal możesz je teraz udostępnić.",
   "todayNotesHeading": "Twoje notatki",
   "todayNotesEmpty": "Na razie nic. Gdy coś wypróbujesz, stuknij, jak poszło, a pojawi się to tutaj, według dni.",
-  "todayNotesPrivacy": "Twoje notatki zostają na tym urządzeniu. Nic do nas nie jest wysyłane. Usunięcie aplikacji usuwa notatki.",
+  "todayNotesPrivacy": "Twoje notatki zostają na tym urządzeniu. Nigdy nie są do nas wysyłane. Usunięcie aplikacji usuwa notatki.",
   "todayRemove": "Usuń",
   "todayShare": "Udostępnij notatki na wizytę",
   "todayShareTitle": "Notatki na wizytę",
@@ -507,5 +507,9 @@
   "nudgeR2": "Nic nowego, i o to chodzi. Te same spokojne obrazki.",
   "nudgeR3": "Nadal tu jesteśmy, nadal prosto. Jeden obrazek, kiedy zechcesz.",
   "nudgeL1": "To ostatnia wiadomość na razie. Otwórz aplikację w każdej chwili, a wiadomości znów się zaczną.",
-  "nudgeL2": "Wiadomości kończą się tutaj, żeby się nie piętrzyły. Obrazki zostają."
+  "nudgeL2": "Wiadomości kończą się tutaj, żeby się nie piętrzyły. Obrazki zostają.",
+  "telemetryHeading": "Statystyki użycia",
+  "telemetrySwitchTitle": "Wysyłaj anonimowe statystyki użycia",
+  "telemetrySwitchSubtitle": "Liczy otwarcia aplikacji i czas jej używania. Nigdy niczego, co piszesz lub wybierasz.",
+  "telemetryExplain": "Aplikacja wysyła anonimowe statystyki użycia na nasz własny serwer: kiedy aplikacja jest otwierana i jak długo. Nie są powiązane z Tobą i nie służą do śledzenia. Nigdy nie zawierają niczego, co piszesz lub wybierasz w aplikacji, na przykład zdjęć, notatek czy odpowiedzi. Na początku ta opcja jest włączona. Możesz ją wyłączyć w dowolnej chwili, a wtedy aplikacja przestaje wysyłać dane."
 }
