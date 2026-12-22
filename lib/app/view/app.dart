@@ -29,7 +29,12 @@ class _AppState extends State<App> {
       onGenerateTitle: (context) => context.l10n.appTitle,
       // Light only: older eyes read dark ink on warm paper best, and MIUI's
       // forced dark mode turned the app black (#18).
-      theme: gmBuildTheme(highContrast: contrast?.enabled ?? false),
+      theme: gmRedesign
+          ? gmBuildMomentsTheme(
+              highContrast: contrast?.enabled ?? false,
+              area: GmMomentsArea.carer,
+            )
+          : gmBuildTheme(highContrast: contrast?.enabled ?? false),
       themeMode: ThemeMode.light,
       // Picture-pack names and captions follow the app language too.
       localizationsDelegates: const [

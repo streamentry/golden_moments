@@ -41,6 +41,69 @@ colors:
   on-warning: "#FFFFFF"
   error: "#B03127"
   on-error: "#FFFFFF"
+  # ── Moments redesign tokens (moments-* prefix) ──────────────────────────
+  # Legacy tokens above remain active until GM_REDESIGN becomes the default.
+  # Player area – standard palette
+  moments-player-scene-fade: "#13422C"
+  moments-player-sheet: "#1E5A39"
+  moments-player-sheet-texture: "#155332"
+  moments-player-raised: "#13422C"
+  moments-player-tile: "#0F2B18"
+  moments-player-tile-edge: "#001A08"
+  moments-player-selected: "#FFFFFF"
+  moments-player-text-primary: "#FFFFFF"
+  moments-player-text-secondary: "#FBF7E7"
+  moments-player-text-on-light: "#0F2B18"
+  moments-player-action-primary: "#FFD86C"
+  moments-player-action-texture: "#F5CE62"
+  moments-player-action-edge: "#F39430"
+  moments-player-action-pressed: "#FFECAC"
+  moments-player-action-label: "#0F2B18"
+  moments-player-secondary-line: "#FBF7E7"
+  moments-player-chip: "#1E5A39"
+  moments-player-chip-edge: "#13422C"
+  moments-player-matched-badge: "#FFD86C"
+  moments-player-focus: "#FFD86C"
+  # Player area – high-contrast overrides (only values that differ)
+  moments-player-sheet-hc: "#13422C"
+  moments-player-sheet-texture-hc: "#13422C"
+  moments-player-raised-hc: "#0F2B18"
+  moments-player-text-secondary-hc: "#FFFFFF"
+  moments-player-action-primary-hc: "#FFECAC"
+  moments-player-action-texture-hc: "#FFECAC"
+  moments-player-action-pressed-hc: "#FFF7CE"
+  moments-player-secondary-line-hc: "#FFFFFF"
+  moments-player-chip-hc: "#13422C"
+  moments-player-chip-edge-hc: "#0F2B18"
+  # Carer area – standard palette (light, parchment-toned)
+  moments-carer-bg: "#FBF7E7"
+  moments-carer-surface: "#FFFFFF"
+  moments-carer-text: "#0F2B18"
+  moments-carer-text-secondary: "#4D4F3F"
+  moments-carer-border: "#7C7C68"
+  moments-carer-divider: "#E5DDBD"
+  moments-carer-action: "#1E5A39"
+  moments-carer-action-label: "#FFFFFF"
+  moments-carer-focus: "#9B4900"
+  moments-carer-selected-bg: "#EFFCE2"
+  moments-carer-error: "#8F2D24"
+  # Carer area – high-contrast overrides (only values that differ)
+  moments-carer-bg-hc: "#FFFFFF"
+  moments-carer-text-hc: "#001A08"
+  moments-carer-text-secondary-hc: "#373A2C"
+  moments-carer-border-hc: "#4D4F3F"
+  moments-carer-divider-hc: "#7C7C68"
+  moments-carer-action-hc: "#13422C"
+  moments-carer-focus-hc: "#0F2B18"
+  moments-carer-selected-bg-hc: "#E0F6CB"
+  moments-carer-error-hc: "#7A231B"
+  # Feedback colours (shared across both areas)
+  moments-fb-error-text: "#8F2D24"
+  moments-fb-error-bg: "#FBEAE6"
+  moments-fb-warning-text: "#5D2400"
+  moments-fb-warning-bg: "#FFF7CE"
+  moments-fb-info-text: "#274B76"
+  moments-fb-info-bg: "#E6EEF8"
 typography:
   headline-hero:
     fontFamily: Fraunces
@@ -113,12 +176,56 @@ typography:
     fontSize: 16px
     fontWeight: 700
     lineHeight: 1.2
+  # ── Moments redesign type roles ─────────────────────────────────────────
+  # iPhone size / iPad size / weight / family. Dynamic Type caps documented
+  # in lib/design_system.dart (gmMCap*). Text floor: 17px (moments-small).
+  moments-display:
+    fontFamily: Charis SIL
+    fontSize: 40px
+    fontWeight: 700
+    lineHeight: 1.08
+  moments-title:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 28px
+    fontWeight: 700
+    lineHeight: 1.15
+  moments-lead:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 24px
+    fontWeight: 400
+    lineHeight: 1.3
+  moments-button:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 22px
+    fontWeight: 700
+    lineHeight: 1.0
+  moments-label:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 19px
+    fontWeight: 700
+    lineHeight: 1.2
+  moments-body:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 19px
+    fontWeight: 400
+    lineHeight: 1.35
+  moments-small:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 17px
+    fontWeight: 700
+    lineHeight: 1.2
 rounded:
   sm: 4px
   md: 8px
   lg: 16px
   xl: 28px
   full: 9999px
+  # ── Moments redesign radii ───────────────────────────────────────────────
+  moments-sheet: 48px
+  moments-tile: 28px
+  moments-tile-image: 20px
+  moments-box: 24px
+  moments-thumb: 20px
 spacing:
   xs: 4px
   sm: 8px
@@ -134,6 +241,16 @@ spacing:
   tile-min: 64px
   content-max: 720px
   wide-max: 1160px
+  # ── Moments redesign spacing (4pt grid) ─────────────────────────────────
+  moments-sheet-margin: 8px
+  moments-sheet-inset: 24px
+  moments-box-inset: 16px
+  moments-stack-tight: 8px
+  moments-stack: 12px
+  moments-section: 20px
+  moments-tile-gap: 12px
+  moments-tile-inset: 8px
+  moments-chip-inset-x: 16px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
@@ -289,6 +406,131 @@ components:
     textColor: "{colors.on-error}"
     typography: "{typography.label-sm}"
     rounded: "{rounded.md}"
+  # ── Moments redesign components (GM_REDESIGN=true) ───────────────────────
+  # Player area – standard palette (bg/text pairs verified ≥4.5:1)
+  moments-player-sheet:
+    backgroundColor: "{colors.moments-player-sheet}"
+    textColor: "{colors.moments-player-text-primary}"
+    rounded: "{rounded.moments-sheet}"
+    padding: 24px
+  moments-player-texture:
+    backgroundColor: "{colors.moments-player-sheet-texture}"
+    textColor: "{colors.moments-player-text-secondary}"
+    rounded: "{rounded.moments-sheet}"
+  moments-player-scene:
+    backgroundColor: "{colors.moments-player-scene-fade}"
+    textColor: "{colors.moments-player-secondary-line}"
+  moments-player-action:
+    backgroundColor: "{colors.moments-player-action-primary}"
+    textColor: "{colors.moments-player-action-label}"
+    rounded: "{rounded.moments-box}"
+    height: 64px
+  moments-player-action-pressed:
+    backgroundColor: "{colors.moments-player-action-pressed}"
+    textColor: "{colors.moments-player-chip}"
+    rounded: "{rounded.moments-box}"
+  moments-player-chip-slot:
+    backgroundColor: "{colors.moments-player-chip-edge}"
+    textColor: "{colors.moments-player-matched-badge}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  # Player area – structural surface tokens (single backgroundColor, no contrast check)
+  moments-player-raised:
+    backgroundColor: "{colors.moments-player-raised}"
+  moments-player-on-light:
+    backgroundColor: "{colors.moments-player-text-on-light}"
+  moments-player-tile:
+    backgroundColor: "{colors.moments-player-tile}"
+    rounded: "{rounded.moments-tile}"
+    size: 120px
+  moments-player-tile-edge:
+    backgroundColor: "{colors.moments-player-tile-edge}"
+  moments-player-selected:
+    backgroundColor: "{colors.moments-player-selected}"
+  moments-player-focus-ring:
+    backgroundColor: "{colors.moments-player-focus}"
+  moments-player-action-texture:
+    backgroundColor: "{colors.moments-player-action-texture}"
+  moments-player-action-edge:
+    backgroundColor: "{colors.moments-player-action-edge}"
+  # Player area – high-contrast overrides
+  moments-player-sheet-hc:
+    backgroundColor: "{colors.moments-player-sheet-hc}"
+    textColor: "{colors.moments-player-text-secondary-hc}"
+    rounded: "{rounded.moments-sheet}"
+  moments-player-raised-hc:
+    backgroundColor: "{colors.moments-player-raised-hc}"
+    textColor: "{colors.moments-player-action-primary-hc}"
+  moments-player-sheet-texture-hc:
+    backgroundColor: "{colors.moments-player-sheet-texture-hc}"
+  moments-player-action-texture-hc:
+    backgroundColor: "{colors.moments-player-action-texture-hc}"
+  moments-player-action-pressed-hc:
+    backgroundColor: "{colors.moments-player-action-pressed-hc}"
+  moments-player-secondary-line-hc:
+    backgroundColor: "{colors.moments-player-secondary-line-hc}"
+  moments-player-chip-hc:
+    backgroundColor: "{colors.moments-player-chip-hc}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  moments-player-chip-edge-hc:
+    backgroundColor: "{colors.moments-player-chip-edge-hc}"
+  # Carer area – standard palette
+  moments-carer-bg:
+    backgroundColor: "{colors.moments-carer-bg}"
+    textColor: "{colors.moments-carer-text}"
+    rounded: "{rounded.moments-sheet}"
+  moments-carer-surface:
+    backgroundColor: "{colors.moments-carer-surface}"
+    textColor: "{colors.moments-carer-text-secondary}"
+  moments-carer-action:
+    backgroundColor: "{colors.moments-carer-action}"
+    textColor: "{colors.moments-carer-action-label}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  moments-carer-border:
+    backgroundColor: "{colors.moments-carer-border}"
+  moments-carer-divider:
+    backgroundColor: "{colors.moments-carer-divider}"
+  moments-carer-focus:
+    backgroundColor: "{colors.moments-carer-focus}"
+  moments-carer-selected-bg:
+    backgroundColor: "{colors.moments-carer-selected-bg}"
+  moments-carer-error:
+    backgroundColor: "{colors.moments-carer-error}"
+  # Carer area – high-contrast overrides
+  moments-carer-bg-hc:
+    backgroundColor: "{colors.moments-carer-bg-hc}"
+    textColor: "{colors.moments-carer-text-hc}"
+    rounded: "{rounded.moments-sheet}"
+  moments-carer-focus-hc:
+    backgroundColor: "{colors.moments-carer-selected-bg-hc}"
+    textColor: "{colors.moments-carer-text-secondary-hc}"
+  moments-carer-border-hc:
+    backgroundColor: "{colors.moments-carer-border-hc}"
+  moments-carer-divider-hc:
+    backgroundColor: "{colors.moments-carer-divider-hc}"
+  moments-carer-action-hc:
+    backgroundColor: "{colors.moments-carer-action-hc}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  moments-carer-focus-color-hc:
+    backgroundColor: "{colors.moments-carer-focus-hc}"
+  moments-carer-error-hc:
+    backgroundColor: "{colors.moments-carer-error-hc}"
+  # Feedback colours (shared across both areas)
+  moments-fb-error:
+    backgroundColor: "{colors.moments-fb-error-bg}"
+    textColor: "{colors.moments-fb-error-text}"
+    rounded: "{rounded.moments-box}"
+  moments-fb-warning:
+    backgroundColor: "{colors.moments-fb-warning-bg}"
+    textColor: "{colors.moments-fb-warning-text}"
+    rounded: "{rounded.moments-box}"
+  moments-fb-info:
+    backgroundColor: "{colors.moments-fb-info-bg}"
+    textColor: "{colors.moments-fb-info-text}"
+    rounded: "{rounded.moments-box}"
 ---
 
 # Golden Moments design system
@@ -641,6 +883,86 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - **Don't** use translucent backgrounds behind text, or pure white pages.
 - **Don't** imply diagnosis, treatment, cognitive measurement or clinical validation in UI, copy or store art.
 
+## Moments redesign (GM\_REDESIGN)
+
+> Status: foundation tokens and theme builder only. No screens are changed.
+> Enable with `--dart-define=GM_REDESIGN=true`. Default build is unchanged.
+> Legacy tokens above remain active until this flag becomes the default.
+
+The Moments redesign replaces the Golden Hour palette with a two-area system:
+**player** (dark forest-green surfaces, gold actions) and **carer** (warm parchment
+surfaces, forest-green actions). Both areas share the same accessibility principles as
+the legacy design. Carer DARK mode is deferred.
+
+### Fonts
+
+| Family | Role | File | Licence |
+| --- | --- | --- | --- |
+| **Atkinson Hyperlegible Next** v2.001 (variable) | All UI text: body, labels, buttons, chips, titles | `assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf` | OFL 1.1 |
+| **Charis SIL** Bold | Scene titles and `displayLarge` only | `assets/fonts/Charis-Bold.ttf` | OFL 1.1 |
+
+Roboto and Fraunces remain bundled for the legacy default build.
+
+### Type roles
+
+| Role | iPhone size | iPad size | Weight | Family | Dynamic Type cap |
+| --- | --- | --- | --- | --- | --- |
+| `moments-display` | 40 / 1.08 | 48 / 1.08 | 700 | Charis SIL | 47 |
+| `moments-title` | 28 / 1.15 | 34 / 1.15 | 700 | Atkinson | 34 |
+| `moments-lead` | 24 / 1.3 | 28 / 1.3 | 400 | Atkinson | 43 |
+| `moments-button` | 22 / 1.0 | 24 / 1.0 | 700 | Atkinson | 29 |
+| `moments-label` | 19 / 1.2 | 21 / 1.2 | 700 | Atkinson | 26 |
+| `moments-body` | 19 / 1.35 | 20 / 1.35 | 400 | Atkinson | 59 |
+| `moments-small` | 17 / 1.2 | 17 / 1.2 | 700 | Atkinson | 23 |
+
+**Text floor is 17 px** (`moments-small`). `moments-body` may scale freely to its
+cap (59 pt) to aid legibility; titles and buttons are capped so controls stay
+on-screen at 200%. Caps are `gmMCap*` constants; apply by clamping
+`MediaQuery.textScaler` per role at the widget level.
+
+### Controls
+
+- All interactive controls: ≥48×48 (same as legacy).
+- All buttons: ≥**56 tall**. This overrules any hifi measurement showing 48 for carer.
+- Player primary button: ≥**64 tall** (120×64 minimum size in `FilledButton`).
+- One filled button per screen. Keep "Done for now" or Back always visible.
+
+### Colors: rules
+
+- **Player gold** (`gmMPlayerActionPrimary` `#FFD86C`) is used only as a fill,
+  badge disc and focus ring. Never as text color. Never as the only outline.
+- **Color is never the only signal**: pair every state change with a border, icon or word.
+- Bright gold `#FFD86C` measures below 3:1 on dark green; it is decorative as text.
+- Body text ≥7:1, all text ≥4.5:1, outlines ≥3:1 — same WCAG AA/AAA targets.
+- High-contrast overrides: pass `highContrast: true` to `gmBuildMomentsTheme`.
+  HC values are the `-hc` YAML tokens and `gmM*Hc` Dart constants.
+
+### Motion
+
+- Feedback: 150 ms, `Cubic(0.2, 0, 0, 1)` (`gmMDurationFeedback`, `gmMCurve`).
+- Transition: 200 ms, same curve (`gmMDurationTransition`).
+- Reduced motion: 0 ms, fades only. No translate/scale/flip/rotate.
+- Nothing animates on a timer or loop. No confetti, streaks, countdowns, stars.
+
+### Idle hints
+
+Idle hints (the "tap a picture to continue" prompt) are support prompts for the
+**player**, not time limits. They must not set a timer, auto-advance the game state,
+or dismiss any dialog automatically. The hint appears on a deliberate tap, stays until
+the next tap, and can be dismissed without a consequence.
+
+### Do's and Don'ts (Moments-specific)
+
+- **Do** use `gmMFontFamily` (Atkinson) and `gmMDisplayFontFamily` (Charis SIL). Never
+  set a Moments screen in Fraunces or Roboto.
+- **Do** use `gmBuildMomentsTheme(area: ..., highContrast: ...)` for every screen and
+  dialog in the Moments redesign path. Never mix legacy and Moments tokens on one screen.
+- **Do** use `gmM*` constants and `moments-*` tokens. Never hardcode hex or size literals.
+- **Don't** implement carer DARK mode. The player area's dark green is a fixed design
+  choice, not a system dark mode; `MaterialApp.themeMode` stays `ThemeMode.light`.
+- **Don't** show any score, timer, move count, streak, confetti, countdown or
+  auto-closing dialog anywhere in the redesign path.
+
 ## References
 
 - [DESIGN.md specification (Google Labs)](https://github.com/google-labs-code/design.md/blob/main/docs/spec.md), [designmd.app](https://designmd.app/) and [designmd.ai](https://designmd.ai/): format and agent usage.
@@ -648,4 +970,5 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - [Apple HIG: Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) and [Material 3 accessibility](https://m3.material.io/foundations/designing/overview).
 - [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/): no essential timing, and not relying on color alone.
 - [Fraunces](https://github.com/undercasetype/Fraunces) (SIL Open Font License 1.1) and [Roboto](https://github.com/googlefonts/roboto-classic): the two bundled families, with license texts beside the font files.
+- [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next-fonts) (SIL Open Font License 1.1) and [Charis SIL](https://software.sil.org/charis/) (SIL Open Font License 1.1): the Moments redesign families, with license texts beside the font files.
 - Systematic review of age-friendly mobile app design ([PMC12350549](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12350549/)), touchscreen guidelines for older adults with dementia ([University of Twente](https://essay.utwente.nl/essays/95898)), and [making software accessible for users with dementia](https://discovery.dundee.ac.uk/en/publications/making-software-accessible-for-users-with-dementia/).
