@@ -510,6 +510,8 @@ class MomentsPictureTile extends StatelessWidget {
                 image: image!,
                 fit: BoxFit.contain,
                 excludeFromSemantics: true,
+                // A missing photo leaves plain paper, never a broken image.
+                errorBuilder: (_, _, _) => const SizedBox.expand(),
               ),
       ),
     );
@@ -657,10 +659,12 @@ class MomentsActivityTile extends StatelessWidget {
 /// optional [action] (usually a [MomentsOutlineButton] "Hide"), then the
 /// idea itself. All text comes from the caller.
 class MomentsPromptBox extends StatelessWidget {
-  const new({required this.title, required this.body, super.key, this.action});
+  const new({required this.title, super.key, this.body, this.action});
 
   final String title;
-  final String body;
+
+  /// The idea itself; null while the box is folded.
+  final String? body;
   final Widget? action;
 
   @override
@@ -668,11 +672,11 @@ class MomentsPromptBox extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
     return Container(
-      padding: const EdgeInsets.fromLTRB(
+      padding: EdgeInsets.fromLTRB(
         gmMBoxInset,
         gmMBoxInset,
         gmMBoxInset,
-        gmMSection,
+        body == null ? gmMBoxInset : gmMSection,
       ),
       decoration: BoxDecoration(
         color: scheme.surfaceContainerHigh,
@@ -704,12 +708,14 @@ class MomentsPromptBox extends StatelessWidget {
               ],
             ],
           ),
-          const SizedBox(height: gmMStack),
-          MomentsCappedText(
-            body,
-            style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
-            cap: gmMCapBody,
-          ),
+          if (body case final body?) ...[
+            const SizedBox(height: gmMStack),
+            MomentsCappedText(
+              body,
+              style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
+              cap: gmMCapBody,
+            ),
+          ],
         ],
       ),
     );
