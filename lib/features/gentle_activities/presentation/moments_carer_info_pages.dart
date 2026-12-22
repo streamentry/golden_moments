@@ -309,8 +309,11 @@ class MomentsRemindersPage extends StatefulWidget {
     this.store = const ReminderSettingsStore(),
     this.clock = DateTime.now,
     this.nudges = const NudgeInputsStore(countOwnPhotos: countFamilyPhotos),
+    this.onChanged,
   });
 
+  /// Told after a change, so the list beside this page shows it.
+  final VoidCallback? onChanged;
   final GmNative native;
   final ReminderSettingsStore store;
 
@@ -333,8 +336,19 @@ class _MomentsRemindersPageState extends State<MomentsRemindersPage> {
       store: widget.store,
       clock: widget.clock,
       nudges: widget.nudges,
-    );
+    )..addListener(_tell);
     unawaited(_controller.load());
+  }
+
+  bool? _told;
+
+  /// Tells the list only when the reminder was turned on or off.
+  void _tell() {
+    final on = _controller.settings?.enabled;
+    if (_controller.busy || on == null || on == _told) return;
+    final first = _told == null;
+    _told = on;
+    if (!first) widget.onChanged?.call();
   }
 
   @override

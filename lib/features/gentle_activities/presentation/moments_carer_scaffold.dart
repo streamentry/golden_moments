@@ -6,9 +6,10 @@ import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-/// Marks a carer page shown in the right pane of the iPad split view: it has
-/// no "‹ Carer area" link (the list is beside it) and starts at the pane's
-/// start edge.
+/// Marks the carer pages shown in the right pane of the iPad split view. The
+/// page a row opens has no "‹ Carer area" link (the list is beside it); a
+/// page opened from it has its back link as on a phone. All start at the
+/// pane's start edge.
 class MomentsCarerPaneScope extends InheritedWidget {
   const new({required super.child, super.key});
 
@@ -79,7 +80,8 @@ class MomentsCarerScaffold extends StatelessWidget {
           final scheme = theme.colorScheme;
           final tabletForm = form && MomentsFormFactor.from(context).isTablet;
           final inPane = MomentsCarerPaneScope.of(context);
-          final showBack = back && !inPane;
+          final showBack =
+              back && !(inPane && (ModalRoute.of(context)?.isFirst ?? true));
           final topRow = showBack || topStart != null || topEnd != null
               ? tabletForm
                     // On an iPad the start text keeps its own width and the
@@ -295,6 +297,26 @@ class MomentsCarerScaffold extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Opens a player activity from a carer page. It always covers the whole
+/// screen, also from the iPad's right pane, and [builder] gets the callback
+/// for "Done", which returns to the very page it was opened from with
+/// whatever was typed there.
+Future<void> openActivityFromCarer(
+  BuildContext context,
+  Widget Function(BuildContext context, VoidCallback done) builder,
+) {
+  final navigator = Navigator.of(context, rootNavigator: true);
+  late final Route<void> route;
+  route = MomentsPlayerRoute<void>(
+    builder: (context) => builder(context, () {
+      navigator
+        ..popUntil((other) => identical(other, route))
+        ..pop();
+    }),
+  );
+  return navigator.push(route);
 }
 
 /// A text-style button for the top of a carer page: green label, optional

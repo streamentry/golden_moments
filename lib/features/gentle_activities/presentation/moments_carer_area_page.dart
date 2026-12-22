@@ -58,10 +58,24 @@ class MomentsCarerAreaPage extends StatefulWidget {
 }
 
 /// The Moments pages that open in the right pane of the iPad split view.
-enum _Pane { supportLevel, conversationIdeas, interests }
+enum _Pane {
+  supportLevel,
+  conversationIdeas,
+  interests,
+  reminders,
+  settings,
+  help,
+}
 
 class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
   _Pane _pane = _Pane.supportLevel;
+
+  /// The pages open in the right pane, kept while the iPad turns.
+  final GlobalKey<NavigatorState> _paneNavigator = GlobalKey();
+
+  /// The row of the open page, to keep it in sight in the list.
+  final GlobalKey _currentRow = GlobalKey();
+  bool _wasSplit = false;
   GentlePreferences? _prefs;
   bool? _ideas;
   List<String>? _interests;
@@ -112,6 +126,30 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
     if (mounted) unawaited(_load());
   }
 
+  /// Brings the open page's row into sight when the list is taller than the
+  /// screen (an iPad on its side, large text).
+  void _showCurrentRow() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final row = _currentRow.currentContext;
+      if (row == null || !row.mounted) return;
+      for (final policy in const [
+        ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+        ScrollPositionAlignmentPolicy.keepVisibleAtStart,
+      ]) {
+        Scrollable.ensureVisible(row, alignmentPolicy: policy);
+      }
+    });
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // The size or the text size may have changed under the list.
+    MediaQuery.sizeOf(context);
+    MediaQuery.textScalerOf(context);
+    _showCurrentRow();
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
@@ -124,10 +162,13 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       title: l10n.momentsCarerArea,
       topEnd: MomentsCarerTextButton(
         label: l10n.commonDone,
-        onTap: () => Navigator.of(context).maybePop(),
+        // Straight Home, whatever is open in the right pane.
+        onTap: () => Navigator.of(context).pop(),
       ),
       children: _groups(l10n, split: split),
     );
+    if (split && !_wasSplit) _showCurrentRow();
+    _wasSplit = split;
     if (!split) return list;
     return momentsCarerTheme(
       context,
@@ -142,7 +183,22 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
             ),
             Expanded(
               child: MomentsCarerPaneScope(
-                child: KeyedSubtree(key: ValueKey(_pane), child: _page()),
+                // A stack of its own, so a page opened from a page stays
+                // beside the list; Back leaves that page first.
+                child: NavigatorPopHandler(
+                  onPopWithResult: (_) =>
+                      _paneNavigator.currentState?.maybePop(),
+                  // A page hides what is under it from a screen reader; the
+                  // container keeps that inside the pane, so the list beside
+                  // it can still be read.
+                  child: Semantics(
+                    container: true,
+                    child: Navigator(
+                      key: _paneNavigator,
+                      onGenerateRoute: (_) => _route(_pane),
+                    ),
+                  ),
+                ),
               ),
             ),
           ],
@@ -151,7 +207,28 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
     );
   }
 
-  Widget _page() => switch (_pane) {
+  Route<void> _route(_Pane pane) => PageRouteBuilder<void>(
+    transitionDuration: Duration.zero,
+    reverseTransitionDuration: Duration.zero,
+    pageBuilder: (_, _, _) => _page(pane),
+  );
+
+  /// Shows [pane] beside the list, closing any page opened from the last one.
+  void _select(_Pane pane) {
+    final navigator = _paneNavigator.currentState;
+    if (pane == _pane) {
+      navigator?.popUntil((route) => route.isFirst);
+      return;
+    }
+    setState(() => _pane = pane);
+    navigator?.pushAndRemoveUntil(_route(pane), (_) => false);
+    _showCurrentRow();
+    // The page just left may have changed what its row shows.
+    unawaited(_load());
+  }
+
+  /// The page of a row; the same one on a phone and in the pane.
+  Widget _page(_Pane pane) => switch (pane) {
     _Pane.supportLevel => MomentsSupportLevelPage(
       onChanged: () => unawaited(_load()),
     ),
@@ -162,17 +239,36 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       store: widget.firstRunStore,
       onChanged: () => unawaited(_load()),
     ),
+    _Pane.reminders => MomentsRemindersPage(
+      native: widget.native,
+      store: widget.reminderStore,
+      onChanged: () => unawaited(_load()),
+    ),
+    _Pane.settings => const MomentsSettingsGroupPage(),
+    _Pane.help => const MomentsHelpPage(),
   };
 
-  /// Opens a Moments page: in the right pane of the split view, or pushed.
-  VoidCallback _show(
-    _Pane pane,
-    Widget Function() page, {
+  /// A row that opens [pane]: beside the list in the split view, or pushed.
+  Widget _row(
+    _Pane pane, {
+    required String title,
+    required GmMIcon icon,
     required bool split,
+    String? value,
   }) {
-    return split
-        ? () => setState(() => _pane = pane)
-        : () => unawaited(_open(page()));
+    final current = split && _pane == pane;
+    return KeyedSubtree(
+      key: current ? _currentRow : null,
+      child: MomentsCarerRow(
+        title: title,
+        leadingIcon: icon,
+        value: value,
+        current: current,
+        onTap: split
+            ? () => _select(pane)
+            : () => unawaited(_open(_page(pane))),
+      ),
+    );
   }
 
   List<Widget> _groups(AppLocalizations l10n, {required bool split}) {
@@ -184,42 +280,30 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       MomentsCarerGroup(
         label: l10n.momentsGroupPlay,
         rows: [
-          MomentsCarerRow(
+          _row(
+            _Pane.supportLevel,
             title: l10n.momentsSupportLevel,
-            leadingIcon: GmMIcon.sliders,
+            icon: GmMIcon.sliders,
             value: prefs == null ? null : momentsLevelValue(l10n, prefs),
-            current: split && _pane == _Pane.supportLevel,
-            onTap: _show(
-              _Pane.supportLevel,
-              () => const MomentsSupportLevelPage(),
-              split: split,
-            ),
+            split: split,
           ),
-          MomentsCarerRow(
+          _row(
+            _Pane.conversationIdeas,
             title: l10n.momentsConversationIdeas,
-            leadingIcon: GmMIcon.chat,
+            icon: GmMIcon.chat,
             value: _ideas == null ? null : onOff(_ideas!),
-            current: split && _pane == _Pane.conversationIdeas,
-            onTap: _show(
-              _Pane.conversationIdeas,
-              () => const MomentsConversationIdeasPage(),
-              split: split,
-            ),
+            split: split,
           ),
-          MomentsCarerRow(
+          _row(
+            _Pane.interests,
             title: l10n.momentsTheirInterests,
-            leadingIcon: GmMIcon.eye,
+            icon: GmMIcon.eye,
             value: interests == null
                 ? null
                 : interests.isEmpty
                 ? l10n.momentsNone
                 : l10n.momentsChosenCount(interests.length),
-            current: split && _pane == _Pane.interests,
-            onTap: _show(
-              _Pane.interests,
-              () => MomentsInterestsPage(store: widget.firstRunStore),
-              split: split,
-            ),
+            split: split,
           ),
         ],
       ),
@@ -241,32 +325,28 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
             ),
           ),
           if (widget.showReminder)
-            MomentsCarerRow(
+            _row(
+              _Pane.reminders,
               title: l10n.momentsReminders,
-              leadingIcon: GmMIcon.bell,
+              icon: GmMIcon.bell,
               value: _reminders == null ? null : onOff(_reminders!),
-              onTap: () => unawaited(
-                _open(
-                  MomentsRemindersPage(
-                    native: widget.native,
-                    store: widget.reminderStore,
-                  ),
-                ),
-              ),
+              split: split,
             ),
         ],
       ),
       MomentsCarerGroup(
         rows: [
-          MomentsCarerRow(
+          _row(
+            _Pane.settings,
             title: l10n.momentsSettingsGroup,
-            leadingIcon: GmMIcon.globe,
-            onTap: () => unawaited(_open(const MomentsSettingsGroupPage())),
+            icon: GmMIcon.globe,
+            split: split,
           ),
-          MomentsCarerRow(
+          _row(
+            _Pane.help,
             title: l10n.momentsHelpAndContact,
-            leadingIcon: GmMIcon.help,
-            onTap: () => unawaited(_open(const MomentsHelpPage())),
+            icon: GmMIcon.help,
+            split: split,
           ),
           MomentsCarerRow(
             title: l10n.momentsShareApp,

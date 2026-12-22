@@ -37,10 +37,14 @@ class MomentsThemePickerPage extends StatefulWidget {
     this.store = const MomentsFirstRunStore(),
     this.scenePreferencesStore = const ScenePreferencesStore(),
     this.scenesOf = momentsScenesOf,
+    this.onDone,
   });
 
   final MomentsThemeActivity activity;
   final MomentsFirstRunStore store;
+
+  /// Opened from the carer area: what "Done" at the end does.
+  final VoidCallback? onDone;
 
   /// Which scenes the carer has hidden; they are not in the list.
   final ScenePreferencesStore scenePreferencesStore;
@@ -83,8 +87,11 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   void _choose(BuildContext context, MomentsScene scene) {
     Navigator.of(context).push(
       MomentsPlayerRoute<void>(
-        builder: (_) =>
-            MomentsScenePlayPage(scene: scene, activity: widget.activity),
+        builder: (_) => MomentsScenePlayPage(
+          scene: scene,
+          activity: widget.activity,
+          onDone: widget.onDone,
+        ),
       ),
     );
   }

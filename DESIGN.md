@@ -291,6 +291,7 @@ spacing:
   moments-tablet-tile-max-portrait: 320px
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px
+  moments-carer-current-bar: 4px
   moments-theme-more-max-width: 400px
   moments-carer-nav-height: 60px
   # ── Moments first-run choice card ──────────────────────────────────────
@@ -1056,6 +1057,12 @@ puts its value on its own line under the title, with the chevron at the end.
 - **Picture card** (library, family photos): nothing lies on the picture. The
   name row holds the heart, or the word Hidden with its icon. A change of state
   changes colour and icon only, never the card's size.
+- **List and page** (iPad, from `moments-split-min`): every carer page opens
+  beside the list. Its row has the selected fill and a `moments-carer-current-bar`
+  bar in the action green at the start edge; its words are not bolder. The list
+  scrolls by itself only to keep that row in sight. A page opened from the open
+  page has its back link; the first one has none. An activity covers the whole
+  screen, ends with Done and returns to the page it was opened from.
 - **Text field**: bold label above, help below, radius `moments-field`; the
   outline goes from 1 to 2 in the action green when focused.
 

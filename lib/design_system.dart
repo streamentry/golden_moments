@@ -1074,6 +1074,8 @@ const double gmMTabletTileMaxPortrait = 320;
 const double gmMTabletTileMaxLandscape = 280;
 // Carer area: the list pane of the split view.
 const double gmMCarerListWidth = 380;
+// The bar at the start edge of the row whose page is open beside the list.
+const double gmMCarerCurrentBar = 4;
 // "More themes" never stretches past this.
 const double gmMThemeMoreMaxWidth = 400;
 // Carer pages: the bar under the status bar that holds Back or Done, the

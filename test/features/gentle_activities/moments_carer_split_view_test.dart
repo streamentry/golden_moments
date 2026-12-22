@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 import 'dart:ui' show Tristate;
 
@@ -5,8 +6,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/l10n/app_language.dart';
+import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
@@ -155,23 +158,104 @@ void main() {
         expect(find.text('2 · 6 face up'), findsOneWidget);
       });
 
-      testWidgets('rows for pushed pages keep pushing or calling out', (
-        tester,
-      ) async {
+      testWidgets('every page opens beside the list, and deeper pages go '
+          'back one at a time', (tester) async {
         await _pump(tester, size: size);
-        await tester.tap(find.text('Help and contact'));
-        await _settle(tester);
-        expect(find.byType(MomentsHelpPage), findsOneWidget);
-        tester.state<NavigatorState>(find.byType(Navigator).first).pop();
-        await _settle(tester);
-        await tester.tap(find.text('Language · Display · Privacy'));
+        for (final (row, page) in [
+          ('Reminders', MomentsRemindersPage),
+          ('Help and contact', MomentsHelpPage),
+          ('Language · Display · Privacy', MomentsSettingsGroupPage),
+        ]) {
+          await tester.ensureVisible(find.text(row).first);
+          await tester.tap(find.text(row).first);
+          await _settle(tester);
+          expect(find.byType(page), findsOneWidget, reason: row);
+          expect(tester.widget<MomentsCarerRow>(_currentRow).title, row);
+          expect(
+            tester.getRect(find.byType(page)).left,
+            greaterThanOrEqualTo(gmMCarerListWidth),
+          );
+          // The list keeps its place; the first page has no back link.
+          expect(find.text('Carer area'), findsOneWidget);
+        }
+        await tester.tap(find.text('Privacy'));
+        await tester.pumpAndSettle();
+        expect(find.byType(MomentsPrivacyPage), findsOneWidget);
+        // The link names the page it goes back to (also the row's name).
+        await tester.tap(find.text('Language · Display · Privacy').last);
+        await tester.pumpAndSettle();
+        expect(find.byType(MomentsPrivacyPage), findsNothing);
+        expect(find.byType(MomentsSettingsGroupPage), findsOneWidget);
+
+        // Android's Back closes the deeper page, then the carer area.
+        await tester.tap(find.text('Privacy'));
+        await tester.pumpAndSettle();
+        await tester.binding.handlePopRoute();
         await tester.pumpAndSettle();
         expect(find.byType(MomentsSettingsGroupPage), findsOneWidget);
-        tester.state<NavigatorState>(find.byType(Navigator).first).pop();
-        await _settle(tester);
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        expect(find.text('home'), findsOneWidget);
+      });
+
+      testWidgets('Done goes Home from a deeper page', (tester) async {
+        await _pump(tester, size: size);
+        await tester.ensureVisible(find.text('Help and contact').first);
+        await tester.tap(find.text('Help and contact').first);
+        await tester.pumpAndSettle();
+        await tester.tap(find.text('Enjoying it together'));
+        await tester.pumpAndSettle();
+        expect(find.byType(MomentsHelpTopicPage), findsOneWidget);
+        await tester.ensureVisible(find.text('Done'));
+        await tester.tap(find.text('Done'));
+        await tester.pumpAndSettle();
+        expect(find.text('home'), findsOneWidget);
+      });
+
+      testWidgets('an activity covers the screen and Done returns to the '
+          'page it was opened from', (tester) async {
+        await _pump(tester, size: size);
+        await tester.tap(find.text('Conversation ideas').first);
+        await tester.pumpAndSettle();
+        unawaited(
+          openActivityFromCarer(
+            tester.element(find.byType(MomentsConversationIdeasPage)),
+            (context, done) => Scaffold(
+              body: Column(
+                children: [
+                  TextButton(
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => TextButton(
+                          onPressed: done,
+                          child: const Text('deep done'),
+                        ),
+                      ),
+                    ),
+                    child: const Text('deeper'),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(find.text('Carer area'), findsNothing);
+        await tester.tap(find.text('deeper'));
+        await tester.pumpAndSettle();
+        await tester.tap(find.text('deep done'));
+        await tester.pumpAndSettle();
+        expect(find.byType(MomentsConversationIdeasPage), findsOneWidget);
+        expect(find.text('Carer area'), findsOneWidget);
+      });
+
+      testWidgets('Share calls out and leaves the page open', (tester) async {
+        await _pump(tester, size: size);
+        await tester.ensureVisible(find.text('Share the app'));
         await tester.tap(find.text('Share the app'));
         await tester.pump();
         expect(_calls, ['share']);
+        expect(find.byType(MomentsSupportLevelPage), findsOneWidget);
       });
     });
   }
@@ -214,6 +298,33 @@ void main() {
   testWidgets('a phone in landscape keeps the pushed flow', (tester) async {
     await _pump(tester, size: const Size(844, 390));
     expect(find.byType(MomentsSupportLevelPage), findsNothing);
+  });
+
+  testWidgets('the list scrolls to the open row when the iPad turns', (
+    tester,
+  ) async {
+    // The harness fixes the size it reports; here it follows the window.
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = _portrait;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      const MaterialApp(
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: _Home(),
+      ),
+    );
+    await tester.tap(find.text('home'));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Help and contact').first);
+    await tester.tap(find.text('Help and contact').first);
+    await tester.pumpAndSettle();
+    tester.view.physicalSize = const Size(1180, 600);
+    await tester.pumpAndSettle();
+    final row = tester.getRect(_currentRow);
+    expect(row.top, greaterThanOrEqualTo(0));
+    expect(row.bottom, lessThanOrEqualTo(600));
   });
 
   testWidgets('rotating keeps the chosen page', (tester) async {
