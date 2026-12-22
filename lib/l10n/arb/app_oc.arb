@@ -169,7 +169,7 @@
   "helpTroubleGame": "Un jòc èra pas ont l'aviatz daissat : causissètz Tornar de zèro. Vòstras fòtos e vòstres reglatges son pas tocats.",
   "helpTroubleTextSize": "Lo tèxte o los botons son malaisats d'utilizar : cambiatz la talha del tèxte dins los reglatges de vòstre telefòn. L'aplicacion la sèc.",
   "helpReachHeading": "Nos contactar",
-  "helpReachEmail": "Nos podètz escriure a {email}. Copiatz l'adreça, perque l'aplicacion dobrís pas vòstra messatjariá. O mandatz una nòta o un senhalament de problèma çaijós. Verificatz exactament çò que serà mandat. Res es pas mandat automaticament.",
+  "helpReachEmail": "Nos podètz escriure a {email}. Copiatz l'adreça, perque l'aplicacion dobrís pas vòstra messatjariá. O mandatz una nòta o un senhalament de problèma çaijós. Verificatz exactament çò que serà mandat. Una nòta o un senhalament es mandat sonque se causissètz de lo mandar.",
   "helpOnlineHelp": "Ajuda en linha, quand sètz connectat (copiatz aquò dins vòstre navegador ; l'aplicacion lo dobrís pas) :",
   "helpPolicyLinks": "Politica de confidencialitat e condicions d'utilizacion (tanben de copiar sonque ; l'aplicacion las dobrís pas) :",
   "helpWriteNote": "Escriure una nòta",
@@ -193,7 +193,7 @@
   "legalNoAccount": "I a pas de compte Golden Moments ni de servidor de fòtos de familha. Quand causissètz de fòtos de familha, l'aplicacion garda de còpias de trabalh sus aqueste aparelh. Las salvagardas de l'aparelh pòdon incluire aquelas còpias.",
   "legalBuiltInPictures": "Podètz utilizar las activitats d'imatges integradas sens causir cap de fòto personala.",
   "legalPrivacyPolicyLink": "Politica de confidencialitat de l'aplicacion mobila",
-  "legalPrivacyPolicyDescription": "Çò que demòra sus vòstre aparelh, los servicis extèrns, l'adreça d'assisténcia e la conservacion de las donadas.",
+  "legalPrivacyPolicyDescription": "Çò que demòra sus vòstre aparelh, las estatisticas d'utilizacion, los servicis extèrns, l'adreça d'assisténcia e la conservacion de las donadas.",
   "legalPrivacyChoicesLink": "Causidas de confidencialitat e supression",
   "legalPrivacyChoicesDescription": "Cossí suprimir las còpias localas sens tocar als originals, e gerir las salvagardas de l'aparelh.",
   "legalTermsLink": "Condicions e licéncia de l'aplicacion",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Aquestas nòtas an pas pogut èstre enregistradas sus aqueste aparelh. Las podètz totjorn partejar ara.",
   "todayNotesHeading": "Vòstras nòtas",
   "todayNotesEmpty": "Pas res encara. Aprèp aver ensajat quicòm, tocatz cossí s'es passat e apareis aicí, per jorn.",
-  "todayNotesPrivacy": "Vòstras nòtas demòran sus aqueste aparelh. Res nos es pas mandat. Suprimir l'aplicacion las suprimís.",
+  "todayNotesPrivacy": "Vòstras nòtas demòran sus aqueste aparelh. Nos son jamai mandadas. Suprimir l'aplicacion las suprimís.",
   "todayRemove": "Suprimir",
   "todayShare": "Partejar las nòtas per un rendètz-vos",
   "todayShareTitle": "Nòtas de portar a un rendètz-vos",
@@ -498,5 +498,9 @@
   "nudgeR3": "Tostemps aquí, tostemps simple. Un imatge quand vos convèn.",
   "nudgeL1": "Es la darrièra nòta per ara. Dobrissètz l'aplicacion quand volgatz e tornaràn començar.",
   "nudgeL2": "Las notas s'arrèstan aquí per jamai s'empilar. Las imatges demoran.",
-  "momentsLoadingLine": "Preparacion del jorn"
+  "momentsLoadingLine": "Preparacion del jorn",
+  "telemetryHeading": "Estatisticas d'utilizacion",
+  "telemetrySwitchTitle": "Partejar d'estatisticas d'utilizacion anonimas",
+  "telemetrySwitchSubtitle": "Compta las doberturas de l'aplicacion e lo temps que l'utilizatz. Jamai res de çò qu'escrivètz o causissètz.",
+  "telemetryExplain": "L'aplicacion manda d'estatisticas d'utilizacion anonimas a nòstre pròpri servidor : quora l'aplicacion es dobèrta e per quant de temps. Son pas ligadas a vos e son pas utilizadas per lo seguiment. Inclusisson jamai res de çò qu'escrivètz o causissètz dins l'aplicacion, coma de fòtos, de nòtas o de responsas. Aquò es activat al començament. Lo podètz desactivar a tot moment, e l'aplicacion s'arrèsta alara de mandar."
 }

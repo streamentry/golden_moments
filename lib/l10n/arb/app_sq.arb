@@ -169,7 +169,7 @@
   "helpTroubleGame": "Një lojë nuk ishte aty ku e lini: zgjidhni Filloni nga e para. Fotot dhe cilësimet tuaja nuk preken.",
   "helpTroubleTextSize": "Teksti ose butonat janë të vështirë për t’u përdorur: ndryshoni madhësinë e tekstit te cilësimet e telefonit tuaj. Aplikacioni e ndjek atë.",
   "helpReachHeading": "Na kontaktoni",
-  "helpReachEmail": "Mund të dërgoni email te {email}. Kopjojeni adresën, sepse aplikacioni nuk e hap postën tuaj. Ose dërgoni një shënim ose një raport problemi më poshtë. Ju e shihni saktësisht çfarë do të dërgohet. Asgjë nuk dërgohet automatikisht.",
+  "helpReachEmail": "Mund të dërgoni email te {email}. Kopjojeni adresën, sepse aplikacioni nuk e hap postën tuaj. Ose dërgoni një shënim ose një raport problemi më poshtë. Ju e shihni saktësisht çfarë do të dërgohet. Një shënim ose raport dërgohet vetëm nëse zgjidhni ta dërgoni.",
   "helpOnlineHelp": "Ndihma në internet, kur jeni i lidhur (kopjojeni këtë në shfletuesin tuaj; aplikacioni nuk e hap):",
   "helpPolicyLinks": "Politika e privatësisë dhe kushtet e përdorimit (gjithashtu vetëm për kopjim; aplikacioni nuk i hap):",
   "helpWriteNote": "Shkruani një shënim",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Nuk ka llogari të Golden Moments dhe as server për fotot familjare. Kur zgjidhni foto familjare, aplikacioni mban kopje pune në këtë pajisje. Kopjet rezervë të pajisjes mund t’i përfshijnë ato kopje.",
   "legalBuiltInPictures": "Mund të përdorni aktivitetet me figura të integruara pa zgjedhur asnjë foto personale.",
   "legalPrivacyPolicyLink": "Politika e privatësisë e aplikacionit mobil",
-  "legalPrivacyPolicyDescription": "Çfarë mbetet në pajisjen tuaj, shërbimet e jashtme, emaili i mbështetjes dhe ruajtja e të dhënave.",
+  "legalPrivacyPolicyDescription": "Çfarë mbetet në pajisjen tuaj, statistikat e përdorimit, shërbimet e jashtme, emaili i mbështetjes dhe ruajtja e të dhënave.",
   "legalPrivacyChoicesLink": "Zgjedhjet e privatësisë dhe fshirja",
   "legalPrivacyChoicesDescription": "Si t’i hiqni kopjet lokale pa hequr fotot origjinale dhe si të menaxhoni kopjet rezervë të pajisjes.",
   "legalTermsLink": "Kushtet dhe licenca e aplikacionit",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Këto shënime nuk u ruajtën dot në këtë pajisje. Mund t’i ndani ende tani.",
   "todayNotesHeading": "Shënimet tuaja",
   "todayNotesEmpty": "Ende asgjë. Pasi të provoni diçka, prekni si shkoi dhe do të shfaqet këtu, sipas ditës.",
-  "todayNotesPrivacy": "Shënimet tuaja mbeten në këtë pajisje. Asgjë nuk dërgohet te ne. Fshirja e aplikacionit i fshin ato.",
+  "todayNotesPrivacy": "Shënimet tuaja mbeten në këtë pajisje. Ato nuk dërgohen kurrë te ne. Fshirja e aplikacionit i fshin ato.",
   "todayRemove": "Hiqeni",
   "todayShare": "Ndani shënimet për një takim",
   "todayShareTitle": "Shënime për t’i marrë në një takim",
@@ -498,5 +498,9 @@
   "nudgeR3": "Ende këtu, ende e thjeshtë. Një figurë kur t’ju përshtatet.",
   "nudgeL1": "Ky është shënimi i fundit për tani. Hapeni aplikacionin kurdo dhe ato fillojnë përsëri.",
   "nudgeL2": "Shënimet ndalen këtu që të mos grumbullohen kurrë. Figurat qëndrojnë.",
-  "momentsLoadingLine": "Po përgatisim ditën e sotme"
+  "momentsLoadingLine": "Po përgatisim ditën e sotme",
+  "telemetryHeading": "Statistika përdorimi",
+  "telemetrySwitchTitle": "Ndani statistika anonime përdorimi",
+  "telemetrySwitchSubtitle": "Numëron kur hapet aplikacioni dhe sa kohë e përdorni. Asnjëherë diçka që shkruani ose zgjidhni.",
+  "telemetryExplain": "Aplikacioni dërgon statistika anonime përdorimi te serveri ynë i vetë: kur hapet aplikacioni dhe për sa kohë. Ato nuk lidhen me ju dhe nuk përdoren për ndjekje. Ato nuk përfshijnë kurrë asgjë që shkruani ose zgjidhni në aplikacion, si fotot, shënimet ose përgjigjet. Në fillim kjo është e aktivizuar. Mund ta çaktivizoni kurdo dhe aplikacioni pastaj ndalon së dërguari."
 }

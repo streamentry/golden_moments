@@ -168,7 +168,7 @@ Sɛ wowɔ ahohia wɔ nsɛm bi ho a, bisa onipa no dɔkota.
 
 Golden Moments de nneɛma a ɛyɛ bom a yɛde di dwuma nkɔ ma nnipa, ɛnyɛ adwene nsɔhwɛ, ayaresa anaa ayaresa nkyerɛkyerɛ. Yɛn agodi, te sɛ [Picture Pairs](/games/picture-pairs/), [Conversation Cards](/games/conversation-cards/), [Photo Pairs](/games/photo-pairs/), [Picture Bingo](/games/picture-bingo/) ne [Calm Breathing](/games/calm-breathing/), yɛyɛ de di anigye ne nkitahodie ma. Ɛnhwɛ, ɛnsiesie ayaresa, ɛnnkɔ nkɔsoɔ ban anaa ɛnhwɛ dementia, na yɛnka nsɛm biara ho wɔ adwene anaa nkyerɛaseɛ ho.
 
-Yɛyɛ app a ɛnnni bɔ, [Golden Moments for iPhone, iPad and Android](/app/). Ɛwɔ ahoɔden a ɛyɛ mmerɛ wɔ mfonini a ɛyɛ kɛse mu, agodi a wɔde mfonini a wopɛ ka ho, ne mfonini a ɛyɛ offline, na ɛnhia account, ads, bere anaa nkontaabu. Nhyehyɛe a ɛwɔ saa kratafa yi so ara na ɛfa yɛn so: App Store privacy label no kyerɛ sɛ "Data Not Collected", na [app privacy policy](/app-privacy/) kyerɛkyerɛ baabi a yɛkora mfonini no ho nkɔ.
+Yɛyɛ app a ɛnnni bɔ, [Golden Moments for iPhone, iPad and Android](/app/). Ɛwɔ ahoɔden a ɛyɛ mmerɛ wɔ mfonini a ɛyɛ kɛse mu, agodi a wɔde mfonini a wopɛ ka ho, ne mfonini a ɛyɛ offline, na ɛnhia account, ads, bere anaa nkontaabu. Nhyehyɛe a ɛwɔ saa kratafa yi so ara na ɛfa yɛn so: App Store privacy label no kyerɛ nsɛm kakraa bi pɛ a ɛfa sɛnea wɔde app no di dwuma ho a obi nnim ne din, ne nɔma a ɛnni nhyehyɛe; ɛnka wo ho, na wobɛtumi akum no wɔ app no mu. [app privacy policy](/app-privacy/) kyerɛkyerɛ nea wɔde kɔ ne baabi a yɛkora mfonini no ho nkɔ.
 
 Yɛpɛ sɛ mohwɛ yɛn sen sɛ mogye yɛn di. Fa nhyehyɛe a ɛwɔ saa kratafa yi di dwuma, kenkan yɛn [privacy page](/privacy/) ne [medical disclaimer](/medical-disclaimer/), na gyae nneɛma biara, ɛnyɛ yɛn nko, a ɛnfata onipa a wodi ho ban.
 
