@@ -179,7 +179,7 @@
   "helpTroubleGame": "游戏不在上次离开的地方：请选择“开始新的一局”。您的照片和设置不受影响。",
   "helpTroubleTextSize": "文字或按钮不好用：请在手机的设置中调整文字大小，应用会跟着调整。",
   "helpReachHeading": "联系我们",
-  "helpReachEmail": "您可以发邮件到 {email}（请复制这个地址，应用不会打开您的邮件），也可以在下方发送留言或问题报告。发送前您可以看到要发送的全部内容。不会自动发送任何内容。",
+  "helpReachEmail": "您可以发邮件到 {email}（请复制这个地址，应用不会打开您的邮件），也可以在下方发送留言或问题报告。发送前您可以看到要发送的全部内容。只有在您选择发送时，才会发送留言或报告。",
   "helpOnlineHelp": "联网时可查看在线帮助（请把这个地址复制到浏览器中，应用不会打开它）：",
   "helpPolicyLinks": "隐私政策和使用条款（同样只能复制，应用不会打开它们）：",
   "helpWriteNote": "写留言",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Golden Moments 没有账户，也没有家庭照片服务器。您选择家庭照片后，应用会在本设备上保存使用副本。设备备份可能会包含这些副本。",
   "legalBuiltInPictures": "不选择任何个人照片，也可以使用内置的图片活动。",
   "legalPrivacyPolicyLink": "移动应用隐私政策",
-  "legalPrivacyPolicyDescription": "哪些内容只留在您的设备上、外部服务、支持邮箱和数据保留。",
+  "legalPrivacyPolicyDescription": "哪些内容只留在您的设备上、使用统计、外部服务、支持邮箱和数据保留。",
   "legalPrivacyChoicesLink": "隐私选择与删除",
   "legalPrivacyChoicesDescription": "如何移除本地副本而不删除原始照片，以及如何管理设备备份。",
   "legalTermsLink": "条款与应用许可",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "无法将这些记录保存在此设备上。您现在仍可以分享。",
   "todayNotesHeading": "您的记录",
   "todayNotesEmpty": "还没有记录。试过一些做法后，点一下结果如何，就会按日期出现在这里。",
-  "todayNotesPrivacy": "记录只保存在此设备上，不会发送给我们。删除应用会一并删除记录。",
+  "todayNotesPrivacy": "记录只保存在此设备上，绝不会发送给我们。删除应用会一并删除记录。",
   "todayRemove": "删除",
   "todayShare": "分享记录，带去就诊",
   "todayShareTitle": "带去就诊的记录",
@@ -508,5 +508,9 @@
   "nudgeR3": "还在这里，还是一样简单。方便的时候，看一张图片。",
   "nudgeL1": "这是目前最后一条提醒。随时打开应用，提醒就会重新开始。",
   "nudgeL2": "提醒到这里为止，免得越积越多。图片都还在。",
-  "momentsLoadingLine": "正在准备今天"
+  "momentsLoadingLine": "正在准备今天",
+  "telemetryHeading": "使用统计",
+  "telemetrySwitchTitle": "分享匿名使用统计",
+  "telemetrySwitchSubtitle": "统计应用被打开的次数和您使用的时长。绝不涉及您写下或选择的任何内容。",
+  "telemetryExplain": "应用会向我们自己的服务器发送匿名使用统计：应用何时被打开，以及使用了多久。这些数据不会与您关联，也不会用于跟踪。其中绝不包含您在应用中写下或选择的任何内容，例如照片、记录或回答。此项默认开启。您可以随时关闭，关闭后应用就不再发送。"
 }

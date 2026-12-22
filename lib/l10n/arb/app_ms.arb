@@ -179,7 +179,7 @@
   "helpTroubleGame": "Permainan tiada di tempat anda berhenti: pilih Mula baharu. Foto dan tetapan anda tidak terjejas.",
   "helpTroubleTextSize": "Teks atau butang sukar digunakan: tukar saiz teks dalam tetapan telefon anda. Aplikasi mengikutinya.",
   "helpReachHeading": "Hubungi kami",
-  "helpReachEmail": "Anda boleh menghantar e-mel kepada {email} (salin alamat itu; aplikasi tidak membuka e-mel anda), atau hantar nota atau laporan masalah di bawah. Anda menyemak dengan tepat apa yang akan dihantar. Tiada apa-apa dihantar secara automatik.",
+  "helpReachEmail": "Anda boleh menghantar e-mel kepada {email} (salin alamat itu; aplikasi tidak membuka e-mel anda), atau hantar nota atau laporan masalah di bawah. Anda menyemak dengan tepat apa yang akan dihantar. Nota atau laporan hanya dihantar jika anda memilih untuk menghantarnya.",
   "helpOnlineHelp": "Bantuan dalam talian, apabila anda bersambung (salin ini ke pelayar anda; aplikasi tidak membukanya):",
   "helpPolicyLinks": "Dasar privasi dan terma penggunaan (juga salin sahaja; aplikasi tidak membukanya):",
   "helpWriteNote": "Tulis nota",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Tiada akaun Golden Moments atau pelayan foto keluarga. Apabila anda memilih foto keluarga, aplikasi menyimpan salinan kerja pada peranti ini. Sandaran peranti mungkin merangkumi salinan tersebut.",
   "legalBuiltInPictures": "Anda boleh menggunakan aktiviti gambar terbina dalam tanpa memilih sebarang foto peribadi.",
   "legalPrivacyPolicyLink": "Dasar privasi aplikasi mudah alih",
-  "legalPrivacyPolicyDescription": "Apa yang kekal pada peranti anda, perkhidmatan luaran, e-mel sokongan dan pengekalan data.",
+  "legalPrivacyPolicyDescription": "Apa yang kekal pada peranti anda, statistik penggunaan, perkhidmatan luaran, e-mel sokongan dan pengekalan data.",
   "legalPrivacyChoicesLink": "Pilihan privasi dan pemadaman",
   "legalPrivacyChoicesDescription": "Cara membuang salinan setempat tanpa membuang foto asal, dan mengurus sandaran peranti.",
   "legalTermsLink": "Terma dan lesen aplikasi",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Nota ini tidak dapat disimpan pada peranti ini. Anda masih boleh berkongsinya sekarang.",
   "todayNotesHeading": "Nota anda",
   "todayNotesEmpty": "Belum ada apa-apa. Selepas anda mencuba sesuatu, ketik bagaimana keadaannya dan ia akan muncul di sini, mengikut hari.",
-  "todayNotesPrivacy": "Nota anda kekal pada peranti ini. Tiada apa-apa dihantar kepada kami. Memadam aplikasi akan memadam nota itu.",
+  "todayNotesPrivacy": "Nota anda kekal pada peranti ini. Ia tidak pernah dihantar kepada kami. Memadam aplikasi akan memadam nota itu.",
   "todayRemove": "Buang",
   "todayShare": "Kongsi nota untuk temu janji",
   "todayShareTitle": "Nota untuk dibawa ke temu janji",
@@ -508,5 +508,9 @@
   "nudgeR3": "Masih di sini, masih ringkas. Satu gambar bila-bila masa yang sesuai untuk anda.",
   "nudgeL1": "Ini nota terakhir buat masa ini. Buka aplikasi bila-bila masa dan ia akan bermula semula.",
   "nudgeL2": "Nota berhenti di sini supaya tidak menimbun. Gambar-gambar kekal.",
-  "momentsLoadingLine": "Menyediakan hari ini"
+  "momentsLoadingLine": "Menyediakan hari ini",
+  "telemetryHeading": "Statistik penggunaan",
+  "telemetrySwitchTitle": "Kongsi statistik penggunaan tanpa nama",
+  "telemetrySwitchSubtitle": "Mengira bilangan aplikasi dibuka dan tempoh anda menggunakannya. Tidak pernah apa-apa yang anda tulis atau pilih.",
+  "telemetryExplain": "Aplikasi menghantar statistik penggunaan tanpa nama ke pelayan kami sendiri: bila aplikasi dibuka dan untuk tempoh berapa lama. Statistik ini tidak dikaitkan dengan anda dan tidak digunakan untuk penjejakan. Ia tidak pernah merangkumi apa-apa yang anda tulis atau pilih dalam aplikasi, seperti foto, nota atau jawapan. Ini dihidupkan pada mulanya. Anda boleh mematikannya pada bila-bila masa, dan aplikasi kemudian berhenti menghantar."
 }

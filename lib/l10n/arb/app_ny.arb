@@ -169,7 +169,7 @@
   "helpTroubleGame": "Masewera sanali pamene munawasiyira: sankhani Yambani chatsopano. Zithunzi ndi zoikamo zanu sizikukhudzidwa.",
   "helpTroubleTextSize": "Mawu kapena mabatani ndi ovuta kugwiritsa ntchito: sinthani kukula kwa mawu mu zoikamo za foni yanu. Pulogalamuyi imatsatira.",
   "helpReachHeading": "Tilankhule nafe",
-  "helpReachEmail": "Mungatilembere imelo ku {email}. Koperani adilesiyo, chifukwa pulogalamuyi siitsegula imelo yanu. Kapena tumizani uthenga kapena lipoti la vuto pansipa. Mumaona bwinobwino zomwe zidzatumizidwa. Palibe chomwe chimatumizidwa chokha.",
+  "helpReachEmail": "Mungatilembere imelo ku {email}. Koperani adilesiyo, chifukwa pulogalamuyi siitsegula imelo yanu. Kapena tumizani uthenga kapena lipoti la vuto pansipa. Mumaona bwinobwino zomwe zidzatumizidwa. Uthenga kapena lipoti la vuto limatumizidwa pokhapokha mutasankha kutumiza.",
   "helpOnlineHelp": "Thandizo pa intaneti, mukakhala olumikizidwa (koperani izi ndi kuziika mu msakatuli; pulogalamuyi siitsegula):",
   "helpPolicyLinks": "Mfundo za chinsinsi ndi malamulo ogwiritsira ntchito (zokopera zokha; pulogalamuyi siizitsegula):",
   "helpWriteNote": "Lembani uthenga",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Palibe akaunti ya Golden Moments kapena seva ya zithunzi za banja. Mukasankha zithunzi za banja, pulogalamuyi imasunga makope ogwirira ntchito pa chipangizochi. Zosunga za chipangizo zingakhale ndi makope awa.",
   "legalBuiltInPictures": "Mungagwiritse ntchito zochita za zithunzi zomwe zili mkati popanda kusankha zithunzi zanu.",
   "legalPrivacyPolicyLink": "Mfundo za chinsinsi za pulogalamu ya pa foni",
-  "legalPrivacyPolicyDescription": "Zomwe zimakhala pa chipangizo chanu, ntchito zakunja, imelo ya thandizo ndi nthawi yosunga zambiri.",
+  "legalPrivacyPolicyDescription": "Zomwe zimakhala pa chipangizo chanu, ziwerengero zogwiritsa ntchito, ntchito zakunja, imelo ya thandizo ndi nthawi yosunga zambiri.",
   "legalPrivacyChoicesLink": "Zosankha za chinsinsi ndi kuchotsa",
   "legalPrivacyChoicesDescription": "Momwe mungachotsere makope a pa chipangizo popanda kuchotsa zithunzi zoyambirira, ndi kuyendetsa zosunga za chipangizo.",
   "legalTermsLink": "Malamulo ndi chilolezo cha pulogalamu",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Zolemba izi sizinathe kusungidwa pa chipangizochi. Mungathebe kuzigawana tsopano.",
   "todayNotesHeading": "Zolemba zanu",
   "todayNotesEmpty": "Palibe panobe. Mukayesa chinthu, gwirani momwe zinayendera ndipo chidzaoneka pano, patsiku.",
-  "todayNotesPrivacy": "Zolemba zanu zimakhala pa chipangizochi. Palibe chomwe chimatumizidwa kwa ife. Kuchotsa pulogalamuyi kumazichotsa.",
+  "todayNotesPrivacy": "Zolemba zanu zimakhala pa chipangizochi. Sizimatumizidwa konse kwa ife. Kuchotsa pulogalamuyi kumazichotsa.",
   "todayRemove": "Chotsani",
   "todayShare": "Gawani zolemba zokaonana ndi dokotala",
   "todayShareTitle": "Zolemba zotengera kokaonana ndi dokotala",
@@ -498,5 +498,9 @@
   "nudgeR3": "Tilipobe, tikadali osavuta. Chithunzi chimodzi nthawi iliyonse yomwe ikukuyenererani.",
   "nudgeL1": "Uwu ndi uthenga womaliza pano. Tsegulani app nthawi iliyonse, ndipo ziyambanso.",
   "nudgeL2": "Mauthenga amaima pano kuti asaunjikane. Zithunzi zikhalabe.",
-  "momentsLoadingLine": "Tikukonza lero"
+  "momentsLoadingLine": "Tikukonza lero",
+  "telemetryHeading": "Ziwerengero zogwiritsa ntchito",
+  "telemetrySwitchTitle": "Gawanani ziwerengero zogwiritsa ntchito zopanda dzina",
+  "telemetrySwitchSubtitle": "Imawerenga kangati pulogalamu yatsegulidwa ndi nthawi yogwiritsa ntchito. Zomwe mumalemba kapena kusankha sizimaphatikizidwa konse.",
+  "telemetryExplain": "Pulogalamuyi imatumiza ziwerengero zogwiritsa ntchito zopanda dzina ku seva yathu: nthawi yomwe pulogalamuyi yatsegulidwa ndi kutalika kwake. Sizimalumikizidwa ndi inu ndipo sizigwiritsidwa ntchito potsatira anthu. Sizimaphatikiza konse zomwe mumalemba kapena kusankha mu pulogalamuyi, monga zithunzi, zolemba kapena mayankho. Izi zimayamba zili zoyatsidwa. Mungathe kuzimitsa nthawi iliyonse, ndipo pulogalamuyi imasiya kutumiza."
 }

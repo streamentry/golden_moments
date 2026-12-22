@@ -179,7 +179,7 @@
   "helpTroubleGame": "Egwuregwu anọghị ebe ị hapụrụ ya: họrọ Malite ọhụrụ. Foto gị na ntọala gị emetụtaghị.",
   "helpTroubleTextSize": "Ederede ma ọ bụ bọtịnụ siri ike iji: gbanwee nha ederede na ntọala ekwentị gị. App ahụ na-eso ya.",
   "helpReachHeading": "Soro anyị kpọtụrụ",
-  "helpReachEmail": "Ị nwere ike iziga email na {email} (kọpị ya; app ahụ anaghị emepe email gị), ma ọ bụ zipụ ozi ma ọ bụ akụkọ nsogbu n'okpuru. Ị na-elele nke ọma ihe a ga-ezipụ. A naghị ezipụ ihe ọ bụla na-akpaghị aka.",
+  "helpReachEmail": "Ị nwere ike iziga email na {email} (kọpị ya; app ahụ anaghị emepe email gị), ma ọ bụ zipụ ozi ma ọ bụ akụkọ nsogbu n'okpuru. Ị na-elele nke ọma ihe a ga-ezipụ. A ga-ezipụ ozi ma ọ bụ akụkọ naanị ma ọ bụrụ na ị họrọ izipu ya.",
   "helpOnlineHelp": "Enyemaka n'ịntanetị, mgbe ị jikọtara (kọpị nke a n'ime browser gị; app ahụ anaghị emepe ya):",
   "helpPolicyLinks": "Iwu nzuzo na ụkpụrụ ojiji (kọpị naanị ya; app ahụ anaghị emepe ha):",
   "helpWriteNote": "Dee ozi",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Enweghị akaụntụ Golden Moments ma ọ bụ sava foto ezinụlọ. Mgbe ị họọrọ foto ezinụlọ, app ahụ na-edebe kọpị ọrụ na ngwaọrụ a. Backup ngwaọrụ nwere ike ịgụnye kọpị ndị ahụ.",
   "legalBuiltInPictures": "Ị nwere ike iji ọrụ onyonyo dị n'ime app ahụ na-ahọghị foto nke gị.",
   "legalPrivacyPolicyLink": "Iwu nzuzo nke app ekwentị",
-  "legalPrivacyPolicyDescription": "Ihe na-anọ na ngwaọrụ gị, ọrụ si na mpụga, email nkwado na ogologo oge a na-edebe data.",
+  "legalPrivacyPolicyDescription": "Ihe na-anọ na ngwaọrụ gị, ọnụọgụgụ ojiji, ọrụ si na mpụga, email nkwado na ogologo oge a na-edebe data.",
   "legalPrivacyChoicesLink": "Nhọrọ nzuzo na iwepụ",
   "legalPrivacyChoicesDescription": "Otu esi ewepụ kọpị ndị dị n'ime ngwaọrụ na-ewepụghị foto izizi, na otu esi ejikwa backup ngwaọrụ.",
   "legalTermsLink": "Ụkpụrụ na ikike app",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Enweghị ike ichekwa ndetu ndị a na ngwaọrụ a. Ị ka nwere ike ikesa ha ugbu a.",
   "todayNotesHeading": "Ndetu gị",
   "todayNotesEmpty": "Ọ dịbeghị ihe. Mgbe ị nwalechara ihe, pịa otu o si gaa, ọ ga-apụta ebe a, dịka ụbọchị si dị.",
-  "todayNotesPrivacy": "Ndetu gị na-anọ na ngwaọrụ a. A naghị eziga anyị ihe ọ bụla. Ihichapụ app ahụ na-ehichapụ ha.",
+  "todayNotesPrivacy": "Ndetu gị na-anọ na ngwaọrụ a. A naghị eziga anyị ha ma ọlị. Ihichapụ app ahụ na-ehichapụ ha.",
   "todayRemove": "Wepụ",
   "todayShare": "Kesaa ndetu maka ịhụ dọkịta",
   "todayShareTitle": "Ndetu a ga-ebute n'oge ịhụ dọkịta",
@@ -508,5 +508,9 @@
   "nudgeR3": "Ka dị ebe a, ka dị nnọọ mfe. Otu onyonyo mgbe ọ masịrị gị.",
   "nudgeL1": "Nke a bụ ihe ederede ikpeazụ maka ugbu a. Mepee ngwa ahụ oge ọ bụla, ha ga-amalite ọzọ.",
   "nudgeL2": "Ederede ndị a kwụsịrị ebe a ka ha ghara ịchịkọta. Onyonyo ga-anọ.",
-  "momentsLoadingLine": "Na-akwado taa"
+  "momentsLoadingLine": "Na-akwado taa",
+  "telemetryHeading": "Ọnụọgụgụ ojiji",
+  "telemetrySwitchTitle": "Kesaa ọnụọgụgụ ojiji na-enweghị aha",
+  "telemetrySwitchSubtitle": "Ọ na-agụ ugboro ole e meghere app ahụ na ogologo oge i jiri ya. Ọ dịghị mgbe ọ na-agụnye ihe ọ bụla i dere ma ọ bụ họrọ.",
+  "telemetryExplain": "App ahụ na-eziga ọnụọgụgụ ojiji na-enweghị aha na sava nke anyị: mgbe e meghere app ahụ na ogologo oge ọ dị. A naghị ejikọta ha na gị, a naghịkwa eji ha eso gị. Ha anaghị agụnye ihe ọ bụla i dere ma ọ bụ họrọ n'ime app ahụ, dị ka foto, ndetu ma ọ bụ azịza. Nke a na-arụ ọrụ site na mmalite. I nwere ike igbanyụọ ya oge ọ bụla, app ahụ ga-akwụsịkwa izipu."
 }
