@@ -14,6 +14,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_b
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
+import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -56,6 +57,8 @@ class MomentsScenePlayPage extends StatefulWidget {
     this.seed,
     this.progressStore,
     this.sessionStore = const GentleSessionStore(),
+    this.historyStore = const MomentHistoryStore(),
+    this.clock = DateTime.now,
     this.onPlayAnother,
     this.onDone,
     this.pairsBuilder,
@@ -82,6 +85,12 @@ class MomentsScenePlayPage extends StatefulWidget {
   /// saved at each step so Home can offer Continue, and cleared at the end.
   final TodayProgressStore? progressStore;
   final GentleSessionStore sessionStore;
+
+  /// Where the day is recorded once the scene is finished; a carer sees it in
+  /// History. A day that cannot be saved is not mentioned here: nothing the
+  /// two of them did depends on it.
+  final MomentHistoryStore historyStore;
+  final DateTime Function() clock;
 
   /// Today only: "One more round" at the end plays another scene.
   final VoidCallback? onPlayAnother;
@@ -142,6 +151,16 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
 
   /// The finished session leaves nothing to carry on with.
   Future<void> _finish() async {
+    unawaited(
+      widget.historyStore.markDone(
+        widget.clock(),
+        activity: widget.progressStore != null
+            ? MomentActivity.todaysSession
+            : _pairs
+            ? MomentActivity.picturePairs
+            : MomentActivity.lookTogether,
+      ),
+    );
     final store = widget.progressStore;
     if (store == null) return;
     await store.clear();

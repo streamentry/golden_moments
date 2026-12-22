@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/shared/utils/prefs_order.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// At least this many scenes always stay in the activities, so Start, the
@@ -156,8 +157,6 @@ enum ScenePreferencesChange {
 class ScenePreferencesStore {
   const new();
 
-  static Future<void> _last = Future<void>.value();
-
   Future<ScenePreferencesLoad> load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -188,39 +187,30 @@ class ScenePreferencesStore {
 
   /// Forgets every choice, also a record that cannot be read. Returns false
   /// when it could not be removed; it is then unchanged.
-  Future<bool> clear() => _queued(() async {
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      return await prefs.remove(ScenePreferences.storageKey);
-    } on Object {
-      return false;
-    }
-  });
+  Future<bool> clear() =>
+      changePrefsInOrder((prefs) => prefs.remove(ScenePreferences.storageKey));
 
   /// [change] returns the new choices, or null when they would leave too few.
   Future<ScenePreferencesChange> _change(
     ScenePreferences? Function(ScenePreferences now) change,
-  ) => _queued(() async {
-    final saved = await load();
-    if (!saved.readable) return ScenePreferencesChange.failed;
-    final next = change(saved.preferences);
-    if (next == null) return ScenePreferencesChange.tooFewLeft;
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      final done = await prefs.setString(
+  ) async {
+    var tooFew = false;
+    final saved = await changePrefsInOrder((prefs) async {
+      final now = await load();
+      if (!now.readable) return false;
+      final next = change(now.preferences);
+      if (next == null) {
+        tooFew = true;
+        return false;
+      }
+      return await prefs.setString(
         ScenePreferences.storageKey,
         jsonEncode(next.toJson()),
       );
-      if (done) return ScenePreferencesChange.saved;
-    } on Object {
-      // Reported as failed below.
-    }
-    return ScenePreferencesChange.failed;
-  });
-
-  static Future<T> _queued<T>(Future<T> Function() work) {
-    final result = _last.then((_) => work());
-    _last = result.then((_) {}, onError: (Object _) {});
-    return result;
+    });
+    if (saved) return ScenePreferencesChange.saved;
+    return tooFew
+        ? ScenePreferencesChange.tooFewLeft
+        : ScenePreferencesChange.failed;
   }
 }

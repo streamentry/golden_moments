@@ -10,6 +10,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_c
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_history_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -63,6 +64,7 @@ enum _Pane {
   conversationIdeas,
   interests,
   reminders,
+  history,
   settings,
   help,
 }
@@ -244,6 +246,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       store: widget.reminderStore,
       onChanged: () => unawaited(_load()),
     ),
+    _Pane.history => const MomentsHistoryPage(),
     _Pane.settings => const MomentsSettingsGroupPage(),
     _Pane.help => const MomentsHelpPage(),
   };
@@ -332,6 +335,12 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
               value: _reminders == null ? null : onOff(_reminders!),
               split: split,
             ),
+          _row(
+            _Pane.history,
+            title: l10n.momentsHistory,
+            icon: GmMIcon.clock,
+            split: split,
+          ),
         ],
       ),
       MomentsCarerGroup(

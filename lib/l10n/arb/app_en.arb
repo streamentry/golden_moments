@@ -3990,5 +3990,37 @@
   "telemetryExplain": "The app sends anonymous usage statistics to our own server: when the app is opened and for how long. They are not linked to you and are not used for tracking. They never include anything you write or choose in the app, such as photos, notes or answers. This is on to start with. You can turn it off at any time, and the app then stops sending.",
   "@telemetryExplain": {
     "description": "Paragraph under the usage statistics heading. Must stay accurate and calm: anonymous, to our own server, not linked to the person, not used for tracking, never anything written or chosen, on to start with, can be turned off at any time."
+  },
+  "momentsHistory": "History",
+  "@momentsHistory": {
+    "description": "Moments redesign. Carer area: row and page title. The days an activity was finished together."
+  },
+  "momentsHistoryIntro": "The days you finished an activity together, kept on this device. Nothing here is graded, and missed days are not shown.",
+  "@momentsHistoryIntro": {
+    "description": "Moments redesign. History page: line under the title."
+  },
+  "momentsHistoryEmpty": "No days yet. A day appears here when you finish an activity together.",
+  "@momentsHistoryEmpty": {
+    "description": "Moments redesign. History page with nothing saved."
+  },
+  "momentsHistoryUnreadable": "The saved history cannot be read, so nothing is shown. Nothing was changed. New days cannot be saved until you clear it and start again.",
+  "@momentsHistoryUnreadable": {
+    "description": "Moments redesign. History page when the saved record is damaged. The Clear this history button is right below."
+  },
+  "momentsHistoryClearBody": "The days listed here are removed from this device. This cannot be undone. Your pictures and other activities are not changed.",
+  "@momentsHistoryClearBody": {
+    "description": "Moments redesign. Question before the history is cleared."
+  },
+  "momentsHistoryClearUnreadableBody": "The saved history cannot be read. Clearing removes all of it from this device, including days you cannot see here. This cannot be undone.",
+  "@momentsHistoryClearUnreadableBody": {
+    "description": "Moments redesign. Question before a damaged history is cleared."
+  },
+  "momentsHistoryClearFailed": "The history could not be cleared. Nothing was changed. Please try again.",
+  "@momentsHistoryClearFailed": {
+    "description": "Moments redesign. History page after clearing failed; the days are still listed."
+  },
+  "momentsTodaysSession": "Today’s session",
+  "@momentsTodaysSession": {
+    "description": "Moments redesign. History: the name of the three rounds started with the Start button on Home, in a list such as Today’s session · Daily moment."
   }
 }
