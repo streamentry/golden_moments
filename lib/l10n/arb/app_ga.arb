@@ -169,7 +169,7 @@
   "helpTroubleGame": "Ní raibh cluiche san áit ar fhág tú é: roghnaigh Tosaigh as an nua. Ní chuirtear isteach ar do ghrianghraif ná ar do shocruithe.",
   "helpTroubleTextSize": "Tá téacs nó cnaipí deacair le húsáid: athraigh méid an téacs i socruithe do ghutháin. Leanann an aip é.",
   "helpReachHeading": "Teagmháil linn",
-  "helpReachEmail": "Is féidir leat ríomhphost a chur chuig {email}. Cóipeáil an seoladh, mar ní osclaíonn an aip do phost. Nó seol nóta nó tuairisc ar fhadhb thíos. Féachann tú go beacht ar an méid a sheolfar. Ní sheoltar aon rud go huathoibríoch.",
+  "helpReachEmail": "Is féidir leat ríomhphost a chur chuig {email}. Cóipeáil an seoladh, mar ní osclaíonn an aip do phost. Nó seol nóta nó tuairisc ar fhadhb thíos. Féachann tú go beacht ar an méid a sheolfar. Ní sheoltar nóta ná tuairisc ach amháin má roghnaíonn tú é a sheoladh.",
   "helpOnlineHelp": "Cabhair ar líne, nuair atá tú ceangailte (cóipeáil seo isteach i do bhrabhsálaí; ní osclaíonn an aip é):",
   "helpPolicyLinks": "Polasaí príobháideachta agus coinníollacha úsáide (cóipeáil amháin freisin; ní osclaíonn an aip iad):",
   "helpWriteNote": "Scríobh nóta",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Níl aon chuntas Golden Moments ná freastalaí grianghraf teaghlaigh ann. Nuair a roghnaíonn tú grianghraif teaghlaigh, coinníonn an aip cóipeanna oibre ar an ngléas seo. D’fhéadfadh cúltacaí gléis na cóipeanna sin a áireamh.",
   "legalBuiltInPictures": "Is féidir leat gníomhaíochtaí pictiúr atá san aip a úsáid gan aon ghrianghraif phearsanta a roghnú.",
   "legalPrivacyPolicyLink": "Polasaí príobháideachta na haipe móibílí",
-  "legalPrivacyPolicyDescription": "Cad a fhanann ar do ghléas, seirbhísí seachtracha, ríomhphost tacaíochta agus coinneáil sonraí.",
+  "legalPrivacyPolicyDescription": "Cad a fhanann ar do ghléas, staitisticí úsáide, seirbhísí seachtracha, ríomhphost tacaíochta agus coinneáil sonraí.",
   "legalPrivacyChoicesLink": "Roghanna príobháideachta agus scriosadh",
   "legalPrivacyChoicesDescription": "Conas cóipeanna logánta a bhaint gan na bunaidh a bhaint, agus cúltacaí gléis a bhainistiú.",
   "legalTermsLink": "Coinníollacha agus ceadúnas aipe",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Níorbh fhéidir na nótaí seo a shábháil ar an ngléas seo. Is féidir leat iad a roinnt anois fós.",
   "todayNotesHeading": "Do nótaí",
   "todayNotesEmpty": "Níl aon rud ann go fóill. Tar éis duit triail a bhaint as rud éigin, tapáil conas a chuaigh sé agus feicfear anseo é, de réir lae.",
-  "todayNotesPrivacy": "Fanann do nótaí ar an ngléas seo. Ní sheoltar aon rud chugainn. Scriostar iad nuair a scriosann tú an aip.",
+  "todayNotesPrivacy": "Fanann do nótaí ar an ngléas seo. Ní sheoltar chugainn riamh iad. Scriostar iad nuair a scriosann tú an aip.",
   "todayRemove": "Bain",
   "todayShare": "Roinn nótaí le haghaidh coinne",
   "todayShareTitle": "Nótaí le tabhairt chuig coinne",
@@ -497,5 +497,9 @@
   "nudgeR2": "Gan nuacht ar bith anseo, agus sin an pointe. Na pictiúir chiúine chéanna.",
   "nudgeR3": "Fós anseo, fós simplí. Pictiúr amháin nuair a oireann sé duit.",
   "nudgeL1": "Is é seo an nóta deireanach go fóill. Oscail an aip am ar bith agus tosaíonn siad arís.",
-  "nudgeL2": "Stopann na nótaí anseo ionas nach gcruinníonn siad. Fanann na pictiúir."
+  "nudgeL2": "Stopann na nótaí anseo ionas nach gcruinníonn siad. Fanann na pictiúir.",
+  "telemetryHeading": "Staitisticí úsáide",
+  "telemetrySwitchTitle": "Roinn staitisticí úsáide gan ainm",
+  "telemetrySwitchSubtitle": "Comhaireann sé oscailtí agus fad úsáide na haipe. Ní sheoltar riamh aon rud a scríobhann nó a roghnaíonn tú.",
+  "telemetryExplain": "Seolann an aip staitisticí úsáide gan ainm chuig ár bhfreastalaí féin: nuair a osclaítear an aip agus ar feadh cé chomh fada. Níl siad nasctha leatsa agus ní úsáidtear iad le haghaidh rianaithe. Ní chuimsíonn siad riamh aon rud a scríobhann nó a roghnaíonn tú san aip, mar ghrianghraif, nótaí nó freagraí. Tá sé seo ar siúl ón tús. Is féidir leat é a mhúchadh am ar bith, agus stopann an aip de sheoladh ansin."
 }

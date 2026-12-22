@@ -20,6 +20,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 ARB_DIR = Path("lib/l10n/arb")
 EXPECTED_LANGUAGE_COUNT = 185
+EXEMPTIONS_PATH = Path("docs/app-translation-coverage-exemptions.json")
 
 
 def language_codes(path: Path) -> list[str]:
@@ -49,6 +50,43 @@ def language_codes(path: Path) -> list[str]:
     if "en" not in codes:
         raise ValueError(f"{path}: English code 'en' is missing")
     return codes
+
+
+def load_exemptions(root: Path) -> tuple[dict[str, str], set[str]]:
+    """Read the partial-coverage exemptions, or none when the file is absent.
+
+    An exempt key is required in every shipped app ARB file instead of in all
+    185 registry codes. Each key carries a reason. `fallback_only_locales`
+    are shipped files that hold only a few strings and fall back to English.
+    """
+    path = root / EXEMPTIONS_PATH
+    if not path.is_file():
+        return {}, set()
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise ValueError(f"{EXEMPTIONS_PATH}: invalid JSON: {error}") from error
+    keys = data.get("partial_coverage_keys", {}) if isinstance(data, dict) else None
+    fallback = data.get("fallback_only_locales", []) if isinstance(data, dict) else None
+    if not isinstance(keys, dict) or not isinstance(fallback, list):
+        raise ValueError(
+            f"{EXEMPTIONS_PATH}: expected partial_coverage_keys (object) and fallback_only_locales (list)"
+        )
+    for key, reason in keys.items():
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f"{EXEMPTIONS_PATH}: exempt key {key!r} needs a reason")
+    return dict(keys), {str(code) for code in fallback}
+
+
+def shipped_locale_codes(root: Path, fallback_only: set[str]) -> list[str]:
+    arb_dir = root / ARB_DIR
+    if not arb_dir.is_dir():
+        return []
+    stems = (
+        path.stem.removeprefix("app_")
+        for path in arb_dir.glob("app_*.arb")
+    )
+    return sorted(stem for stem in stems if stem not in fallback_only)
 
 
 def arb_path(code: str) -> Path:
@@ -166,20 +204,27 @@ def check_changed_copy(root: Path, base: str, head: str) -> tuple[set[str], list
     if not paths:
         return set(), []
 
+    exempt_keys, fallback_only = load_exemptions(root)
     code_by_path = {arb_path(code): code for code in codes}
     errors: list[str] = []
     changed_by_code: dict[str, set[str]] = {}
+    unregistered_changes: set[str] = set()
     for path in paths:
         code = code_by_path.get(path)
-        if code is None:
-            errors.append(f"{path.as_posix()}: app locale is not in docs/languages.csv")
-            continue
         before = load_arb_at(root, base, path) or {}
         after = load_arb_at(root, head, path)
         if after is None:
             errors.append(f"{path.as_posix()}: deleting an app ARB file is not supported")
             continue
-        changed_by_code[code] = changed_message_keys(before, after)
+        keys = changed_message_keys(before, after)
+        if code is None:
+            # A shipped locale outside the registry may change only exempt keys.
+            if keys - exempt_keys.keys():
+                errors.append(f"{path.as_posix()}: app locale is not in docs/languages.csv")
+            else:
+                unregistered_changes |= keys
+            continue
+        changed_by_code[code] = keys
 
     english_path = arb_path("en")
     english = load_arb_at(root, head, english_path)
@@ -200,13 +245,19 @@ def check_changed_copy(root: Path, base: str, head: str) -> tuple[set[str], list
             )
 
     changed = set().union(*changed_by_code.values()) if changed_by_code else set()
+    changed |= unregistered_changes
     # Removing an English key removes the user-facing string. Any translated
     # remnants are no longer shipped, so only keys still present in English
     # need coverage checks.
     changed.intersection_update(english_keys)
     if not changed:
         return changed, errors
-    errors.extend(missing_copies(root, codes, changed))
+    partial = changed & exempt_keys.keys()
+    full = changed - partial
+    if full:
+        errors.extend(missing_copies(root, codes, full))
+    if partial:
+        errors.extend(missing_copies(root, shipped_locale_codes(root, fallback_only), partial))
     return changed, errors
 
 
@@ -229,7 +280,15 @@ def main(argv: list[str] | None = None) -> int:
             print(f"- and {len(errors) - 40} more errors")
         return 1
     if keys:
-        print(f"{len(keys)} changed app strings are present in all 185 registered languages.")
+        exempt, _ = load_exemptions(ROOT)
+        partial = len(keys & exempt.keys())
+        if len(keys) > partial:
+            print(f"{len(keys) - partial} changed app strings are present in all 185 registered languages.")
+        if partial:
+            print(
+                f"{partial} exempt strings are present in every shipped app locale "
+                f"(see {EXEMPTIONS_PATH.as_posix()})."
+            )
     else:
         print("No changed app ARB strings; app copy coverage check skipped.")
     return 0

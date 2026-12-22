@@ -167,7 +167,7 @@ Om du är osäker på ett påstående, fråga personens läkare.
 
 Golden Moments erbjuder enkla gemensamma aktiviteter, inte ett minnestest, terapi eller medicinska råd. Våra spel, som [Bildpar](/games/picture-pairs/), [Samtalskort](/games/conversation-cards/), [Fotopar](/games/photo-pairs/), [Bildbingo](/games/picture-bingo/) och [Lugn andning](/games/calm-breathing/), är gjorda för nöje och samtal. De diagnosticerar, behandlar, förebygger eller mäter inte demens, och vi gör inga påståenden om minne eller tänkande.
 
-Vi gör också en gratis app, [Golden Moments för iPhone, iPad och Android](/app/). Den har mild bildmatchning med stora brickor, spel med familjefoton som du väljer och bildpaket som fungerar offline, utan konto, annonser, timer eller poäng. Samma checklista gäller: dess integritetsetikett i App Store lyder ”Data Not Collected”, och [integritetspolicyn för appen](/app-privacy/) förklarar var kopior av foton sparas.
+Vi gör också en gratis app, [Golden Moments för iPhone, iPad och Android](/app/). Den har mild bildmatchning med stora brickor, spel med familjefoton som du väljer och bildpaket som fungerar offline, utan konto, annonser, timer eller poäng. Samma checklista gäller: dess integritetsetikett i App Store anger bara anonym användningsstatistik och en slumpmässig identifierare, som inte är kopplade till dig. Du kan stänga av dem i appen, och [integritetspolicyn för appen](/app-privacy/) förklarar vad som skickas och var kopior av foton sparas.
 
 Vi vill hellre att du bedömer oss än litar på oss. Använd checklistan på den här sidan, läs vår [integritetssida](/privacy/) och [medicinska ansvarsfriskrivning](/medical-disclaimer/), och sluta använda det som inte passar personen du vårdar, även våra produkter.
 
