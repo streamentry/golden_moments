@@ -108,6 +108,12 @@ colors:
   moments-fb-warning-bg: "#FFF7CE"
   moments-fb-info-text: "#274B76"
   moments-fb-info-bg: "#E6EEF8"
+  # Home activity marks – the small landscape print on each tile
+  moments-mark-mat: "#F4F8F1"
+  moments-mark-sky: "#A9D19E"
+  moments-mark-sun: "#D9602A"
+  moments-mark-hill-back: "#4E8A50"
+  moments-mark-hill-front: "#3B7444"
 typography:
   headline-hero:
     fontFamily: Fraunces
@@ -576,6 +582,16 @@ components:
     backgroundColor: "{colors.moments-fb-info-bg}"
     textColor: "{colors.moments-fb-info-text}"
     rounded: "{rounded.moments-box}"
+  moments-mark-print:
+    backgroundColor: "{colors.moments-mark-mat}"
+  moments-mark-sky:
+    backgroundColor: "{colors.moments-mark-sky}"
+  moments-mark-sun:
+    backgroundColor: "{colors.moments-mark-sun}"
+  moments-mark-hill-back:
+    backgroundColor: "{colors.moments-mark-hill-back}"
+  moments-mark-hill-front:
+    backgroundColor: "{colors.moments-mark-hill-front}"
 ---
 
 # Golden Moments design system

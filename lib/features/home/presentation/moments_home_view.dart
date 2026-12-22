@@ -120,7 +120,7 @@ class MomentsHomeView extends StatelessWidget {
           Expanded(
             child: MomentsActivityTile(
               label: l10n.momentsPicturePairs,
-              illustration: const _PairsMark(),
+              illustration: const MomentsPairsMark(),
               onTap: onPicturePairs,
             ),
           ),
@@ -128,7 +128,7 @@ class MomentsHomeView extends StatelessWidget {
           Expanded(
             child: MomentsActivityTile(
               label: l10n.commonLookTogether,
-              illustration: const _LookTogetherMark(),
+              illustration: const MomentsLookTogetherMark(),
               onTap: onLookTogether,
             ),
           ),
@@ -292,55 +292,6 @@ class MomentsHomeView extends StatelessWidget {
           ),
         ],
       ),
-    );
-  }
-}
-
-/// Two face-up picture cards: the pairs activity at a glance.
-class _PairsMark extends StatelessWidget {
-  const new();
-
-  @override
-  Widget build(BuildContext context) {
-    return const Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        _MiniCard(icon: GmMIcon.photo),
-        SizedBox(width: gmMStackTight),
-        _MiniCard(icon: GmMIcon.photo),
-      ],
-    );
-  }
-}
-
-/// One wide picture card with an eye: looking at a picture together.
-class _LookTogetherMark extends StatelessWidget {
-  const new();
-
-  @override
-  Widget build(BuildContext context) {
-    return const _MiniCard(icon: GmMIcon.eye, wide: true);
-  }
-}
-
-class _MiniCard extends StatelessWidget {
-  const new({required this.icon, this.wide = false});
-
-  final GmMIcon icon;
-  final bool wide;
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return Container(
-      width: wide ? gmMBadgeSize * 3 : gmMBadgeSize * 1.4,
-      height: gmMBadgeSize * 1.75,
-      decoration: BoxDecoration(
-        color: gmMPlayerTextSecondary,
-        borderRadius: BorderRadius.circular(gmMStackTight),
-      ),
-      alignment: Alignment.center,
-      child: MomentsIcon(icon, color: scheme.surfaceContainerHighest),
     );
   }
 }

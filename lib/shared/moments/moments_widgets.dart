@@ -818,7 +818,14 @@ class MomentsActivityTile extends StatelessWidget {
       radius: gmMRadiusTile,
       minHeight: gmMTileMin,
       minWidth: gmMTileMin,
-      padding: const EdgeInsets.all(gmMStack),
+      // As in the hi-fi: room above the picture, the same room between it
+      // and the label, a little less below.
+      padding: const EdgeInsets.fromLTRB(
+        gmMStack,
+        gmMSheetInset,
+        gmMStack,
+        gmMSection,
+      ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -826,7 +833,7 @@ class MomentsActivityTile extends StatelessWidget {
           ExcludeSemantics(
             child: FittedBox(fit: BoxFit.scaleDown, child: illustration),
           ),
-          const SizedBox(height: gmMStackTight),
+          const SizedBox(height: gmMSheetInset),
           MomentsCappedText(
             label,
             style: Theme.of(context).textTheme.titleMedium
@@ -848,6 +855,10 @@ class MomentsActivityTile extends StatelessWidget {
 /// With [expand] (the phone picker, as in the hi-fi) the picture fills
 /// whatever height the card is given and the name keeps [labelLines] lines,
 /// the most any card in its row needs, so the pictures of a row line up.
+///
+/// A card with a [note] ("Coming soon") has no picture yet: a plain frame
+/// with a picture outline, the name and the note below, in the muted text
+/// colour. It is not a button and is announced as [semanticsLabel].
 class MomentsThemeCard extends StatelessWidget {
   const new({
     required this.label,
@@ -856,30 +867,51 @@ class MomentsThemeCard extends StatelessWidget {
     super.key,
     this.expand = false,
     this.labelLines = 2,
+    this.note,
+    this.semanticsLabel,
   });
 
   final String label;
-  final ImageProvider image;
+
+  /// Null while the picture is not in the app yet (with a [note]).
+  final ImageProvider? image;
   final VoidCallback? onTap;
   final bool expand;
   final int labelLines;
 
+  /// A line under the name, e.g. "Coming soon".
+  final String? note;
+
+  /// What a screen reader says; [label] when null.
+  final String? semanticsLabel;
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final labelStyle = Theme.of(context).textTheme.titleMedium
-        ?.copyWith(color: scheme.onSurface);
+    final image = this.image;
+    final note = this.note;
+    final labelStyle = Theme.of(context).textTheme.titleMedium?.copyWith(
+      color: note == null ? scheme.onSurface : scheme.onSurfaceVariant,
+    );
     final picture = ClipRRect(
       borderRadius: BorderRadius.circular(gmMRadiusTileImage),
       child: ColoredBox(
         color: scheme.surfaceContainerHigh,
-        child: Image(
-          image: image,
-          fit: BoxFit.cover,
-          excludeFromSemantics: true,
-          // A missing picture leaves a plain frame, never a broken image.
-          errorBuilder: (_, _, _) => const SizedBox.expand(),
-        ),
+        child: image == null
+            ? Center(
+                child: MomentsIcon(
+                  GmMIcon.photo,
+                  color: scheme.onSurfaceVariant,
+                ),
+              )
+            : Image(
+                image: image,
+                fit: BoxFit.cover,
+                excludeFromSemantics: true,
+                // A missing picture leaves a plain frame, never a broken
+                // image.
+                errorBuilder: (_, _, _) => const SizedBox.expand(),
+              ),
       ),
     );
     // Room for [labelLines] lines is always kept, so a short name and a
@@ -915,7 +947,7 @@ class MomentsThemeCard extends StatelessWidget {
       minHeight: gmMTileMin,
       minWidth: gmMTileMin,
       padding: const EdgeInsets.all(gmMTileInset),
-      semanticsLabel: label,
+      semanticsLabel: semanticsLabel ?? label,
       excludeChildSemantics: true,
       child: Column(
         mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
@@ -927,6 +959,14 @@ class MomentsThemeCard extends StatelessWidget {
             AspectRatio(aspectRatio: 1, child: picture),
           const SizedBox(height: gmMStackTight),
           name,
+          if (note != null)
+            MomentsCappedText(
+              note,
+              style: Theme.of(context).textTheme.labelSmall
+                  ?.copyWith(color: scheme.onSurfaceVariant),
+              cap: gmMCapSmall,
+              textAlign: TextAlign.center,
+            ),
         ],
       ),
     );

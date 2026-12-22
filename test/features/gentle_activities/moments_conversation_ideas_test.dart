@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
@@ -8,7 +9,8 @@ import 'package:golden_moments/features/gentle_activities/models/gentle_board.da
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_look_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -42,6 +44,32 @@ Future<void> _pumpPlayer(WidgetTester tester, Widget home) async {
     ),
   );
   await tester.pumpAndSettle();
+}
+
+/// As [_pumpPlayer], for a screen with a painted scene: the picture decodes
+/// in real time before its fade can finish.
+Future<void> _pumpScene(WidgetTester tester, Widget home) async {
+  tester.view
+    ..devicePixelRatio = 1
+    ..physicalSize = const Size(390, 844);
+  addTearDown(tester.view.reset);
+  await tester.pumpWidget(
+    MaterialApp(
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
+      theme: gmBuildMomentsTheme(
+        highContrast: false,
+        area: GmMomentsArea.player,
+      ),
+      home: home,
+    ),
+  );
+  for (var i = 0; i < 3; i++) {
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pump(const Duration(milliseconds: gmMDurationTransition));
+  }
 }
 
 Widget _pairs({required bool showIdeas}) => MomentsPairsView(
@@ -216,15 +244,24 @@ void main() {
       expect(find.text('Next round'), findsOneWidget);
     });
 
-    testWidgets('the Look page reads the saved choice when it opens', (
-      tester,
-    ) async {
-      await _pumpPlayer(tester, MomentsLookPage(theme: momentsThemes.first));
+    testWidgets('a scene reads the saved choice when it opens', (tester) async {
+      final scene = momentsScenes.firstWhere((s) => s.ready);
+      await _pumpScene(
+        tester,
+        MomentsScenePlayPage(
+          scene: scene,
+          activity: MomentsThemeActivity.lookTogether,
+        ),
+      );
       expect(_box, findsOneWidget);
       await _store.save(enabled: false);
-      await _pumpPlayer(
+      await _pumpScene(
         tester,
-        MomentsLookPage(key: UniqueKey(), theme: momentsThemes.first),
+        MomentsScenePlayPage(
+          key: UniqueKey(),
+          scene: scene,
+          activity: MomentsThemeActivity.lookTogether,
+        ),
       );
       expect(_box, findsNothing);
     });

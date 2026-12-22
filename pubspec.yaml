@@ -88,6 +88,7 @@ flutter:
     - assets/images/illustrations/
     # Moments redesign scenes (docs/specs/asset-provenance.json).
     - assets/images/moments/
+    - assets/images/scenes/
     - assets/sounds/
 
 flutter_launcher_icons:
