@@ -123,12 +123,18 @@ class MomentsInterestGrid extends StatelessWidget {
   final int columns;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) =>
+        _grid(context, (box.maxWidth - (columns - 1) * gmMTileGap) / columns),
+  );
+
+  Widget _grid(BuildContext context, double tileWidth) {
     final l10n = context.l10n;
     Widget tile(MomentsInterest interest) => Expanded(
       child: MomentsInterestTile(
         key: ValueKey('interest-${interest.themeId}'),
         label: interest.label(l10n),
+        width: tileWidth,
         image: interest.image,
         selected: selected.contains(interest.themeId),
         onTap: () => onToggle(interest.themeId),

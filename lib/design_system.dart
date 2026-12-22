@@ -900,6 +900,7 @@ const gmMDisplayFontFamily = 'Charis SIL';
 // ── Dynamic Type caps ──────────────────────────────────────────────────────
 // Max rendered size (pt/dp/px) so play screens need not scroll at large text.
 // Apply at the widget level by clamping MediaQuery.textScaler per role.
+const double gmMTextFloor = 17; // no text is drawn smaller (moments-small)
 const double gmMCapDisplay = 47;
 const double gmMCapTitle = 34;
 const double gmMCapLead = 43;

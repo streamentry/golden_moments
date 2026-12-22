@@ -115,6 +115,7 @@ class MomentsHomeView extends StatelessWidget {
                 color: scheme.onSurface,
               ),
               cap: gmMCapDisplay,
+              wordRoom: _room(MediaQuery.sizeOf(context)),
             ),
           ],
         ),
@@ -232,11 +233,7 @@ class MomentsHomeView extends StatelessWidget {
     final daily = l10n.wellbeingHomeDailyMoment;
     final size = MediaQuery.sizeOf(context);
     final form = MomentsFormFactor.of(size);
-    // The phone sheet has a margin of its own beside the inset.
-    final room = form.isTablet
-        ? MomentsFormFactor.sceneContentWidth(size)
-        : math.min(size.width - 2 * gmMSheetMargin, gmMSheetMaxWidth) -
-              2 * gmMSheetInset;
+    final room = _room(size);
     final names = [l10n.momentsPicturePairs, l10n.commonLookTogether];
 
     if (form.isTablet && _fits(context, [...names, daily], room, 3)) {
@@ -279,6 +276,13 @@ class MomentsHomeView extends StatelessWidget {
       children: [for (final tile in tiles) Expanded(child: tile)],
     ),
   );
+
+  /// The width the sheet's content gets on a screen of [size].
+  static double _room(Size size) => MomentsFormFactor.of(size).isTablet
+      ? MomentsFormFactor.sceneContentWidth(size)
+      // The phone sheet has a margin of its own beside the inset.
+      : math.min(size.width - 2 * gmMSheetMargin, gmMSheetMaxWidth) -
+            2 * gmMSheetInset;
 
   /// Whether [names] can stand [count] in a row: never at large text, and
   /// never when a word would break.

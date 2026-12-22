@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
@@ -56,11 +58,33 @@ class MomentsSceneListView extends StatelessWidget {
     final scheme = theme.colorScheme;
     final tablet = MomentsFormFactor.from(context).isTablet;
 
-    Widget card(MomentsScene scene, String group) {
+    final sheetWidth = tablet ? gmMSheetMaxWidth : double.infinity;
+    final room =
+        math.min(sheetWidth, MediaQuery.sizeOf(context).width) -
+        2 * gmMSheetInset;
+    double cardWidth(int perRow) =>
+        ((room - (perRow - 1) * gmMTileGap) / perRow).floorToDouble();
+
+    // Three cards a row on an iPad and two on a phone, one fewer where a
+    // word of a name would break in the middle.
+    int perRowOf(List<MomentsScene> scenes) {
+      final most = tablet ? 3 : 2;
+      return momentsWordsFit(
+            context,
+            [for (final scene in scenes) scene.name(l10n)],
+            theme.textTheme.titleMedium,
+            cardWidth(most) - 2 * gmMTileInset,
+          )
+          ? most
+          : most - 1;
+    }
+
+    Widget card(MomentsScene scene, String group, double width) {
       final name = scene.name(l10n);
       return MomentsThemeCard(
         key: ValueKey('$group-${scene.id}'),
         label: name,
+        width: width,
         image: scene.ready ? scene.full : null,
         note: scene.ready ? null : l10n.momentsComingSoon,
         semanticsLabel: scene.ready ? null : l10n.momentsSceneComingSoon(name),
@@ -72,6 +96,7 @@ class MomentsSceneListView extends StatelessWidget {
       key: ValueKey('$group-${scene.id}'),
       label: scene.name(l10n),
       line: scene.motionLine(l10n) ?? '',
+      width: cardWidth(tablet ? 2 : 1),
       image: scene.full,
       onTap: () => onChoose(scene),
     );
@@ -162,11 +187,12 @@ class MomentsSceneListView extends StatelessWidget {
             for (final scene in scenes)
               if (wide(scene)) scene,
           ];
+          final perRow = perRowOf(plain);
           return [
             ...grid(
               plain,
-              perRow: tablet ? 3 : 2,
-              build: (scene) => card(scene, key),
+              perRow: perRow,
+              build: (scene) => card(scene, key, cardWidth(perRow)),
             ),
             if (plain.isNotEmpty && foil.isNotEmpty)
               const SizedBox(height: gmMTileGap),
@@ -188,7 +214,6 @@ class MomentsSceneListView extends StatelessWidget {
       ),
     );
 
-    final sheetWidth = tablet ? gmMSheetMaxWidth : double.infinity;
     final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,
       body: Column(

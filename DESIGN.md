@@ -1027,6 +1027,11 @@ cap (59 pt) to aid legibility; titles and buttons are capped so controls stay
 on-screen at 200%. Caps are `gmMCap*` constants; apply by clamping
 `MediaQuery.textScaler` per role at the widget level.
 
+**Picture names.** A name on a card in the list of pictures is never broken inside a
+word: it is drawn smaller, down to the text floor (`gmMTextFloor`), until its longest
+word fits. A theme with a name that does not fit even then shows one card fewer in a
+row (one on a phone, two on an iPad).
+
 **Carer area.** Every role (titles, group labels, the back link, row text)
 scales as far as body text does (`gmMCarerTextScaleMax` = 59 / 19, about 3.1×),
 so a page title is never smaller than the rows under it. Where one word would
