@@ -179,7 +179,7 @@
   "helpTroubleGame": "Un juego no estaba donde lo dejó: elija «Empezar de cero». Sus fotos y ajustes no se ven afectados.",
   "helpTroubleTextSize": "El texto o los botones son difíciles de usar: cambie el tamaño del texto en la configuración de su teléfono. La app lo sigue.",
   "helpReachHeading": "Contáctenos",
-  "helpReachEmail": "Puede escribir a {email} (cópielo; la app no abre su correo) o enviar una nota o un reporte de problema abajo. Usted revisa exactamente lo que se enviará. No se envía nada automáticamente.",
+  "helpReachEmail": "Puede escribir a {email} (cópielo; la app no abre su correo) o enviar una nota o un reporte de problema abajo. Usted revisa exactamente lo que se enviará. Una nota o un reporte solo se envía si usted decide enviarlo.",
   "helpOnlineHelp": "Ayuda en línea, cuando tenga conexión (copie esto en su navegador; la app no lo abre):",
   "helpPolicyLinks": "Política de privacidad y términos de uso (también solo para copiar; la app no los abre):",
   "helpWriteNote": "Escribir una nota",
@@ -203,7 +203,7 @@
   "legalNoAccount": "No hay cuenta de Golden Moments ni servidor de fotos familiares. Cuando usted elige fotos familiares, la app guarda copias de trabajo en este dispositivo. Las copias de seguridad del dispositivo pueden incluir esas copias.",
   "legalBuiltInPictures": "Puede usar las actividades con imágenes incluidas sin elegir ninguna fotografía personal.",
   "legalPrivacyPolicyLink": "Política de privacidad de la app",
-  "legalPrivacyPolicyDescription": "Qué se queda en su dispositivo, servicios externos, correo de soporte y conservación de datos.",
+  "legalPrivacyPolicyDescription": "Qué se queda en su dispositivo, estadísticas de uso, servicios externos, correo de soporte y conservación de datos.",
   "legalPrivacyChoicesLink": "Opciones de privacidad y eliminación",
   "legalPrivacyChoicesDescription": "Cómo eliminar las copias locales sin eliminar los originales, y cómo administrar las copias de seguridad del dispositivo.",
   "legalTermsLink": "Términos y licencia de la app",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "No se pudieron guardar estas notas en este dispositivo. Aun así puede compartirlas ahora.",
   "todayNotesHeading": "Sus notas",
   "todayNotesEmpty": "Todavía no hay nada. Cuando pruebe algo, toque cómo fue y aparecerá aquí, por día.",
-  "todayNotesPrivacy": "Sus notas se quedan en este dispositivo. No se nos envía nada. Si borra la app, se borran.",
+  "todayNotesPrivacy": "Sus notas se quedan en este dispositivo. Nunca se nos envían. Si borra la app, se borran.",
   "todayRemove": "Quitar",
   "todayShare": "Compartir las notas para una cita",
   "todayShareTitle": "Notas para llevar a una cita",
@@ -507,5 +507,9 @@
   "nudgeR2": "Aquí no hay novedades, y de eso se trata. Las mismas imágenes tranquilas.",
   "nudgeR3": "Seguimos aquí, igual de sencillo. Una imagen cuando le venga bien.",
   "nudgeL1": "Este es el último aviso por ahora. Abra la app cuando quiera y vuelven a empezar.",
-  "nudgeL2": "Los avisos terminan aquí para que no se acumulen. Las imágenes se quedan."
+  "nudgeL2": "Los avisos terminan aquí para que no se acumulen. Las imágenes se quedan.",
+  "telemetryHeading": "Estadísticas de uso",
+  "telemetrySwitchTitle": "Compartir estadísticas de uso anónimas",
+  "telemetrySwitchSubtitle": "Cuenta las veces que se abre la app y cuánto tiempo la usa. Nunca nada de lo que escribe o elige.",
+  "telemetryExplain": "La app envía estadísticas de uso anónimas a nuestro propio servidor: cuándo se abre la app y durante cuánto tiempo. No están vinculadas a usted y no se usan para rastrear. Nunca incluyen nada de lo que usted escribe o elige en la app, como fotos, notas o respuestas. Esto está activado al principio. Puede desactivarlo en cualquier momento y la app deja de enviarlas."
 }

@@ -179,7 +179,7 @@
   "helpTroubleGame": "Un joc nu mai era unde l-ați lăsat: alegeți Începeți de la zero. Fotografiile și setările dumneavoastră nu sunt afectate.",
   "helpTroubleTextSize": "Textul sau butoanele sunt greu de folosit: schimbați dimensiunea textului din setările telefonului. Aplicația o urmează.",
   "helpReachHeading": "Scrieți-ne",
-  "helpReachEmail": "Ne puteți scrie la {email} (copiați adresa; aplicația nu deschide poșta electronică) sau puteți trimite mai jos o notă ori un raport de problemă. Verificați exact ce se va trimite. Nu se trimite nimic automat.",
+  "helpReachEmail": "Ne puteți scrie la {email} (copiați adresa; aplicația nu deschide poșta electronică) sau puteți trimite mai jos o notă ori un raport de problemă. Verificați exact ce se va trimite. O notă sau un raport se trimite numai dacă alegeți să le trimiteți.",
   "helpOnlineHelp": "Ajutor online, când sunteți conectat (copiați adresa în browser; aplicația nu o deschide):",
   "helpPolicyLinks": "Politica de confidențialitate și termenii de utilizare (tot doar de copiat; aplicația nu le deschide):",
   "helpWriteNote": "Scrieți o notă",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Nu există cont Golden Moments și nici server pentru fotografiile de familie. Când alegeți fotografii de familie, aplicația păstrează copii de lucru pe acest dispozitiv. Copiile de rezervă ale dispozitivului pot include aceste copii.",
   "legalBuiltInPictures": "Puteți folosi activitățile cu imagini incluse, fără a alege fotografii personale.",
   "legalPrivacyPolicyLink": "Politica de confidențialitate a aplicației mobile",
-  "legalPrivacyPolicyDescription": "Ce rămâne pe dispozitivul dumneavoastră, serviciile externe, adresa de asistență și păstrarea datelor.",
+  "legalPrivacyPolicyDescription": "Ce rămâne pe dispozitivul dumneavoastră, statisticile de utilizare, serviciile externe, adresa de asistență și păstrarea datelor.",
   "legalPrivacyChoicesLink": "Opțiuni de confidențialitate și ștergere",
   "legalPrivacyChoicesDescription": "Cum ștergeți copiile locale fără a șterge originalele și cum gestionați copiile de rezervă ale dispozitivului.",
   "legalTermsLink": "Termeni și licența aplicației",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Notele nu au putut fi salvate pe acest dispozitiv. Le puteți totuși trimite acum.",
   "todayNotesHeading": "Notele dumneavoastră",
   "todayNotesEmpty": "Încă nimic. După ce încercați ceva, atingeți cum a mers și apare aici, pe zile.",
-  "todayNotesPrivacy": "Notele rămân pe acest dispozitiv. Nu ni se trimite nimic. Dacă ștergeți aplicația, ele se șterg.",
+  "todayNotesPrivacy": "Notele rămân pe acest dispozitiv. Nu ne sunt trimise niciodată. Dacă ștergeți aplicația, ele se șterg.",
   "todayRemove": "Ștergeți",
   "todayShare": "Trimiteți notele pentru o consultație",
   "todayShareTitle": "Note de adus la o consultație",
@@ -507,5 +507,9 @@
   "nudgeR2": "Nicio noutate aici, și asta e rostul. Aceleași imagini liniștite.",
   "nudgeR3": "Tot aici suntem, tot simplu. O imagine oricând vă convine.",
   "nudgeL1": "Aceasta este ultima notificare deocamdată. Deschideți aplicația oricând, și ele pornesc din nou.",
-  "nudgeL2": "Notificările se opresc aici, ca să nu se adune. Imaginile rămân."
+  "nudgeL2": "Notificările se opresc aici, ca să nu se adune. Imaginile rămân.",
+  "telemetryHeading": "Statistici de utilizare",
+  "telemetrySwitchTitle": "Trimite statistici anonime de utilizare",
+  "telemetrySwitchSubtitle": "Numără deschiderile aplicației și cât timp o folosiți. Niciodată ceva ce scrieți sau alegeți.",
+  "telemetryExplain": "Aplicația trimite statistici anonime de utilizare către serverul nostru: când este deschisă aplicația și pentru cât timp. Nu sunt asociate cu dumneavoastră și nu sunt folosite pentru urmărire. Nu includ niciodată nimic din ce scrieți sau alegeți în aplicație, precum fotografii, note sau răspunsuri. Opțiunea este activată la început. O puteți dezactiva oricând, iar aplicația nu va mai trimite nimic."
 }

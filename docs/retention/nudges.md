@@ -173,7 +173,7 @@ would have been untrue, so P3 and P4 now point to where the photos are.
 
 ## How to know if it worked
 
-Be honest about what can be seen. The app has no analytics, and that stays.
+Be honest about what can be seen. The app sends only anonymous usage statistics (opens and session length, `docs/specs/telemetry.md`); it never sees what a person writes or chooses, and that stays.
 
 - App Store Connect shows Day 1, Day 7 and Day 28 for devices that share
   data with Apple, per period, not per line. See
