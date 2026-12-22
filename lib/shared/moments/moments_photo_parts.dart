@@ -16,6 +16,7 @@ class MomentsPhotoArea extends StatelessWidget {
     required this.spoken,
     required this.backLabel,
     required this.onBack,
+    required this.onPhotoTap,
     required this.actions,
     super.key,
   });
@@ -26,6 +27,10 @@ class MomentsPhotoArea extends StatelessWidget {
   final String spoken;
   final String backLabel;
   final VoidCallback onBack;
+
+  /// A touch on the photo; one of [actions] does the same, so a screen reader
+  /// is not told about it twice.
+  final VoidCallback onPhotoTap;
   final List<Widget> actions;
 
   @override
@@ -81,7 +86,12 @@ class MomentsPhotoArea extends StatelessWidget {
                         key: ValueKey(photo),
                         image: true,
                         label: spoken,
-                        child: MomentsWholePhoto(photo),
+                        child: GestureDetector(
+                          behavior: HitTestBehavior.opaque,
+                          excludeFromSemantics: true,
+                          onTap: onPhotoTap,
+                          child: MomentsWholePhoto(photo),
+                        ),
                       ),
                     ),
                   ),

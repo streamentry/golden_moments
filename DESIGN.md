@@ -1217,8 +1217,9 @@ it: Back, Look closer and Hide this picture stand above it, and it keeps at leas
 224 of height. The caption is the title; without one there is none. On a short
 screen and from 130 % text the conversation idea starts folded. Hide this picture
 moves on to the next photo and says where to bring it back, with Undo; it asks
-nothing. Look closer opens the photo alone on the whole screen, whole at first;
-"Make bigger" fills the screen and a finger moves it.
+nothing. Look closer, or a touch on the photo, opens it alone on the whole screen
+without the status bar, whole at first; "Make bigger" fills the screen, a touch
+enlarges around that spot, and a finger moves it, never past the photo's edges.
 Finish on the last photo records the day in History (product owner Tuấn, 2026-12-23).
 
 ### Loading screen
