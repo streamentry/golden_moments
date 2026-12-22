@@ -346,7 +346,10 @@ void main() {
       await _toStep3(tester);
       expect(find.text('Step 3 of 3'), findsOneWidget);
       expect(find.text('Photos and names stay on this device'), findsOneWidget);
-      expect(find.text('No account. No uploads. No ads.'), findsOneWidget);
+      expect(
+        find.text('No account. They are never sent to us.'),
+        findsOneWidget,
+      );
       expect(find.text('Start playing'), findsOneWidget);
       expect(find.text('Add family photos'), findsOneWidget);
       // Device, not a make of phone: true on an iPad too.
@@ -409,7 +412,9 @@ void main() {
     await _tap(tester, 'Tiếp tục · đã chọn 1');
     expect(find.text('Ảnh và tên chỉ nằm trên máy này'), findsOneWidget);
     expect(
-      find.text('Không tài khoản. Không tải lên. Không quảng cáo.'),
+      find.text(
+        'Không cần tài khoản. Ảnh và tên không bao giờ được gửi cho chúng tôi.',
+      ),
       findsOneWidget,
     );
     expect(find.text('Bắt đầu chơi'), findsOneWidget);

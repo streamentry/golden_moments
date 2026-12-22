@@ -230,6 +230,13 @@ class MomentsIcon extends StatelessWidget {
   final Color? accentColor;
   final String? semanticLabel;
 
+  static const Set<GmMIcon> _directional = {
+    GmMIcon.arrowLeft,
+    GmMIcon.arrowRight,
+    GmMIcon.chevronLeft,
+    GmMIcon.chevronRight,
+  };
+
   @override
   Widget build(BuildContext context) {
     final effectiveColor =
@@ -245,7 +252,15 @@ class MomentsIcon extends StatelessWidget {
       size: size,
     );
 
-    final widget = CustomPaint(size: Size(size, size), painter: painter);
+    // Back and forward follow the reading direction; every other icon is the
+    // same picture in every language.
+    final mirrored =
+        _directional.contains(icon) &&
+        Directionality.of(context) == TextDirection.rtl;
+    final widget = Transform.flip(
+      flipX: mirrored,
+      child: CustomPaint(size: Size(size, size), painter: painter),
+    );
 
     if (semanticLabel != null) {
       return Semantics(label: semanticLabel, child: widget);
