@@ -37,6 +37,7 @@ import 'package:golden_moments/features/wellbeing/presentation/activity_planner_
 import 'package:golden_moments/features/wellbeing/presentation/daily_moment_page.dart';
 import 'package:golden_moments/features/wellbeing/presentation/progress_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
 import 'package:golden_moments/shared/sharing/share_invitation.dart';
@@ -146,15 +147,20 @@ class _GentleHomePageState extends State<GentleHomePage>
 
   void _open(Widget page) {
     unawaited(
-      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page))
-      // Back on Home after a finished game is the one voluntary pause
-      // where the system rating prompt may appear (DESIGN.md › Ratings).
-      .then((_) {
-        if (!mounted) return null;
-        // Continue appears or goes away with what the person did there.
-        if (gmRedesign) unawaited(_loadToday());
-        return askForReviewOnReturnHome();
-      }),
+      Navigator.of(context)
+          .push(
+            gmRedesign
+                ? MomentsPlayerRoute<void>(builder: (_) => page)
+                : MaterialPageRoute<void>(builder: (_) => page),
+          )
+          // Back on Home after a finished game is the one voluntary pause
+          // where the system rating prompt may appear (DESIGN.md › Ratings).
+          .then((_) {
+            if (!mounted) return null;
+            // Continue appears or goes away with what the person did there.
+            if (gmRedesign) unawaited(_loadToday());
+            return askForReviewOnReturnHome();
+          }),
     );
   }
 

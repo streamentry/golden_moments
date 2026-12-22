@@ -17,6 +17,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_p
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:golden_moments/shared/rating/review_request.dart';
 import 'package:golden_moments/shared/sharing/share_invitation.dart';
 import 'package:golden_moments/shared/widgets/gm_bottom_bar.dart';
@@ -271,8 +272,19 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final board = _board;
     if (board == null) return;
     final wasComplete = board.complete;
-    setState(() => board.tap(index));
+    final matchedBefore = board.matchedIndices.length;
+    var changed = false;
+    setState(() => changed = board.tap(index));
     _persist();
+    // Moments haptics (hi-fi): a tick on a pick, a soft knock on a match,
+    // nothing on a wrong pair.
+    if (gmRedesign && changed) {
+      unawaited(
+        board.matchedIndices.length > matchedBefore
+            ? MomentsHaptics.match()
+            : MomentsHaptics.choose(),
+      );
+    }
     if (!wasComplete && board.complete) {
       unawaited(_recordCompletion());
       widget.onBoardComplete?.call();
