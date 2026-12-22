@@ -179,7 +179,7 @@
   "helpTroubleGame": "Mchezo haukuwa mahali ulipouacha: chagua Anza upya. Picha zako na mipangilio havibadiliki.",
   "helpTroubleTextSize": "Maandishi au vitufe ni vigumu kutumia: badilisha ukubwa wa maandishi kwenye mipangilio ya simu yako. Programu inafuata ukubwa huo.",
   "helpReachHeading": "Wasiliana nasi",
-  "helpReachEmail": "Unaweza kutuandikia barua pepe kwa {email} (inakili anwani; programu haifungui barua pepe yako), au utume ujumbe au ripoti ya tatizo hapa chini. Utaona hasa kile kitakachotumwa. Hakuna kinachotumwa kiotomatiki.",
+  "helpReachEmail": "Unaweza kutuandikia barua pepe kwa {email} (inakili anwani; programu haifungui barua pepe yako), au utume ujumbe au ripoti ya tatizo hapa chini. Utaona hasa kile kitakachotumwa. Ujumbe au ripoti ya tatizo hutumwa tu ukichagua kutuma.",
   "helpOnlineHelp": "Msaada mtandaoni, ukiwa umeunganishwa (nakili hii kwenye kivinjari chako; programu haiifungui):",
   "helpPolicyLinks": "Sera ya faragha na masharti ya matumizi (pia ni ya kunakili tu; programu haizifungui):",
   "helpWriteNote": "Andika ujumbe",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Hakuna akaunti ya Golden Moments wala seva ya picha za familia. Unapochagua picha za familia, programu inahifadhi nakala za kufanyia kazi kwenye kifaa hiki. Nakala rudufu za kifaa zinaweza kujumuisha nakala hizo.",
   "legalBuiltInPictures": "Unaweza kutumia shughuli za picha zilizomo ndani ya programu bila kuchagua picha zozote za kibinafsi.",
   "legalPrivacyPolicyLink": "Sera ya faragha ya programu ya simu",
-  "legalPrivacyPolicyDescription": "Kinachobaki kwenye kifaa chako, huduma za nje, barua pepe ya msaada na muda wa kuhifadhi data.",
+  "legalPrivacyPolicyDescription": "Kinachobaki kwenye kifaa chako, takwimu za matumizi, huduma za nje, barua pepe ya msaada na muda wa kuhifadhi data.",
   "legalPrivacyChoicesLink": "Chaguo za faragha na kufuta",
   "legalPrivacyChoicesDescription": "Jinsi ya kuondoa nakala za kwenye kifaa bila kuondoa picha halisi, na kudhibiti nakala rudufu za kifaa.",
   "legalTermsLink": "Masharti na leseni ya programu",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Maelezo haya hayakuweza kuhifadhiwa kwenye kifaa hiki. Bado unaweza kuyashiriki sasa.",
   "todayNotesHeading": "Maelezo yako",
   "todayNotesEmpty": "Bado hakuna kitu. Baada ya kujaribu jambo, gusa jinsi lilivyokwenda na litaonekana hapa, kwa siku.",
-  "todayNotesPrivacy": "Maelezo yako yanabaki kwenye kifaa hiki. Hakuna kinachotumwa kwetu. Ukifuta programu, yanafutika.",
+  "todayNotesPrivacy": "Maelezo yako yanabaki kwenye kifaa hiki. Kamwe hayatumwi kwetu. Ukifuta programu, yanafutika.",
   "todayRemove": "Ondoa",
   "todayShare": "Shiriki maelezo kwa ajili ya miadi",
   "todayShareTitle": "Maelezo ya kuleta kwenye miadi",
@@ -508,5 +508,9 @@
   "nudgeR3": "Bado niko hapa, bado ni rahisi. Picha moja wakati wowote unapopenda.",
   "nudgeL1": "Hii ndiyo ujumbe wa mwisho kwa sasa. Fungua programu wakati wowote na zitaanza tena.",
   "nudgeL2": "Ujumbe unasimama hapa ili usirundikane kamwe. Picha zinabaki.",
-  "momentsLoadingLine": "Tunaandaa leo"
+  "momentsLoadingLine": "Tunaandaa leo",
+  "telemetryHeading": "Takwimu za matumizi",
+  "telemetrySwitchTitle": "Shiriki takwimu za matumizi zisizo na jina",
+  "telemetrySwitchSubtitle": "Huhesabu mara programu inapofunguliwa na muda unaoitumia. Kamwe si chochote unachoandika au kuchagua.",
+  "telemetryExplain": "Programu hutuma takwimu za matumizi zisizo na jina kwenye seva yetu wenyewe: programu inapofunguliwa na kwa muda gani. Hazihusishwi nawe na hazitumiki kukufuatilia. Kamwe hazijumuishi chochote unachoandika au kuchagua kwenye programu, kama picha, maelezo au majibu. Hii imewashwa mwanzoni. Unaweza kuizima wakati wowote, na programu huacha kutuma."
 }

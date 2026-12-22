@@ -1,0 +1,7 @@
+# Vendored package: analyzed with its own strict options so the host app's
+# lint set does not rewrite files that must stay identical to the source.
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true

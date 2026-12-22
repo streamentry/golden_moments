@@ -168,7 +168,7 @@ Mä arunaka uñjañ jan yatiñ sapa jaqi doctor ukar jisk'achañ.
 
 Golden Moments ukax juk'a mayacht'añ amtañanakawa, janiw memoria examen, terapia jan ukax yatiñ yanapaña. Juegonakasa, [Picture Pairs](/games/picture-pairs/), [Conversation Cards](/games/conversation-cards/), [Photo Pairs](/games/photo-pairs/), [Picture Bingo](/games/picture-bingo/) ukat [Calm Breathing](/games/calm-breathing/), kusisiña ukat parlañ ukatakiwa. Janiw dementia uñt'añ, qhanañ, yanapañ jan ukax uñjañ, janiw memoria jan ukax amuyu arunaka qhanañ.
 
-Ukhamarak jupanakax jan qullqi aplicacion [Golden Moments iPhone, iPad ukat Android](/app/) sasa. Ukax suma juk'a dibujonak matching, jaqi ajllir familia fotonakampi juegonak ukat paquetes offline ukanakampi. Janiw cuenta, anunsio, timer jan puntaj utjaraki. Kuna uñjañ ukax akawa: App Store privacy ukan "Data Not Collected" sañ utjaraki, ukat [app privacy policy](/app-privacy/) qillqat foto copia kawkir imasa uñt'ayaraki.
+Ukhamarak jupanakax jan qullqi aplicacion [Golden Moments iPhone, iPad ukat Android](/app/) sasa. Ukax suma juk'a dibujonak matching, jaqi ajllir familia fotonakampi juegonak ukat paquetes offline ukanakampi. Janiw cuenta, anunsio, timer jan puntaj utjaraki. Kuna uñjañ ukax akawa: App Store privacy ukax jan khitirus uñt'ayata apnaqäwi estadísticas ukat mä random identificador ukanakakiw uñt'ayi, jumampi jan chikt'ata, ukat aplicacionan desactivasmawa. [app privacy policy](/app-privacy/) ukax kunas apayatäki ukat foto copia kawkir imasa uñt'ayaraki.
 
 Jiwasax juma confiar mayni juk'a uñjañ jan. Aka qillqat uñjam, [privacidad qillqat](/privacy/) ukat [medical disclaimer](/medical-disclaimer/) lla, ukat sapa aplicacion jan ukax Golden Moments jan wali uñjatap jist'añ, jan mayni ukat jaqi uñjasipkäta ukar.
 

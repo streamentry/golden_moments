@@ -169,7 +169,7 @@
   "helpTroubleGame": "Joko bat ez zegoen utzi zenuen tokian: aukeratu Hasi berriz. Zure argazkiak eta ezarpenak ez dira ukitzen.",
   "helpTroubleTextSize": "Testua edo botoiak erabiltzeko zailak dira: aldatu testu-tamaina telefonoaren ezarpenetan. Aplikazioak jarraitu egiten dio.",
   "helpReachHeading": "Jarri gurekin harremanetan",
-  "helpReachEmail": "{email} helbidera idatzi dezakezu. Kopiatu helbidea, aplikazioak ez baitu zure posta irekitzen. Edo bidali ohar bat edo arazo baten txostena behean. Zuk berrikusten duzu zer bidaliko den zehazki. Ez da ezer automatikoki bidaltzen.",
+  "helpReachEmail": "{email} helbidera idatzi dezakezu. Kopiatu helbidea, aplikazioak ez baitu zure posta irekitzen. Edo bidali ohar bat edo arazo baten txostena behean. Zuk berrikusten duzu zer bidaliko den zehazki. Oharra edo txostena bidaltzea aukeratzen baduzu bakarrik bidaltzen da.",
   "helpOnlineHelp": "Lineako laguntza, konektatuta zaudenean (kopiatu hau zure nabigatzailean; aplikazioak ez du irekitzen):",
   "helpPolicyLinks": "Pribatutasun-politika eta erabilera-baldintzak (hauek ere kopiatzeko soilik; aplikazioak ez ditu irekitzen):",
   "helpWriteNote": "Idatzi ohar bat",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Ez dago Golden Moments konturik ez familia-argazkien zerbitzaririk. Familia-argazkiak aukeratzen dituzunean, aplikazioak lan-kopiak gordetzen ditu gailu honetan. Gailuaren babeskopiek kopia horiek izan ditzakete.",
   "legalBuiltInPictures": "Barneko irudi-jarduerak erabil ditzakezu argazki pertsonalik aukeratu gabe.",
   "legalPrivacyPolicyLink": "Aplikazio mugikorraren pribatutasun-politika",
-  "legalPrivacyPolicyDescription": "Zer geratzen den zure gailuan, kanpoko zerbitzuak, laguntza-posta elektronikoa eta datuen atxikipena.",
+  "legalPrivacyPolicyDescription": "Zer geratzen den zure gailuan, erabilera-estatistikak, kanpoko zerbitzuak, laguntza-posta elektronikoa eta datuen atxikipena.",
   "legalPrivacyChoicesLink": "Pribatutasun-aukerak eta ezabatzea",
   "legalPrivacyChoicesDescription": "Nola kendu tokiko kopiak jatorrizkoak kendu gabe, eta nola kudeatu gailuaren babeskopiak.",
   "legalTermsLink": "Baldintzak eta aplikazioaren lizentzia",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Ohar hauek ezin izan dira gorde gailu honetan. Orain partekatu ahal dituzu oraindik.",
   "todayNotesHeading": "Zure oharrak",
   "todayNotesEmpty": "Oraindik ezer ez. Zerbait probatu ondoren, ukitu nola joan den eta hemen agertuko da, egunka.",
-  "todayNotesPrivacy": "Zure oharrak gailu honetan geratzen dira. Ez zaigu ezer bidaltzen. Aplikazioa ezabatzean, oharrak ere ezabatzen dira.",
+  "todayNotesPrivacy": "Zure oharrak gailu honetan geratzen dira. Ez zaizkigu inoiz bidaltzen. Aplikazioa ezabatzean, oharrak ere ezabatzen dira.",
   "todayRemove": "Kendu",
   "todayShare": "Partekatu oharrak hitzordu baterako",
   "todayShareTitle": "Hitzordura eramateko oharrak",
@@ -498,5 +498,9 @@
   "nudgeR3": "Oraindik hemen, oraindik sinplea. Irudi bat nahi duzunean.",
   "nudgeL1": "Hau da oraingoz azken oharra. Ireki aplikazioa noiznahi, eta berriro hasiko dira.",
   "nudgeL2": "Oharrak hemen gelditzen dira, inoiz metatu ez daitezen. Irudiak geratzen dira.",
-  "momentsLoadingLine": "Gaurkoa prestatzen"
+  "momentsLoadingLine": "Gaurkoa prestatzen",
+  "telemetryHeading": "Erabilera-estatistikak",
+  "telemetrySwitchTitle": "Partekatu erabilera-estatistika anonimoak",
+  "telemetrySwitchSubtitle": "Aplikazioa noiz irekitzen den eta zenbat denbora erabiltzen den kontatzen du. Inoiz ez idazten edo aukeratzen duzun ezer.",
+  "telemetryExplain": "Aplikazioak erabilera-estatistika anonimoak bidaltzen dizkio gure zerbitzari propioari: aplikazioa noiz irekitzen den eta zenbat denboraz. Ez daude zurekin lotuta eta ez dira jarraipenerako erabiltzen. Inoiz ez dute barne hartzen aplikazioan idazten edo aukeratzen duzun ezer, hala nola argazkiak, oharrak edo erantzunak. Hasieran aktibatuta dago. Edonoiz desaktiba dezakezu, eta orduan aplikazioak bidaltzeari uzten dio."
 }

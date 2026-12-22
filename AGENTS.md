@@ -38,6 +38,7 @@ and dignity matter more than completion, engagement, or a score.
 | Screenshots | [Capture specification](docs/specs/screenshots.md) |
 | Verification or release | [Status](docs/specs/release-status.json), [release checklist](docs/release/1.3.0.md), [publishing with keys and APIs](docs/release/publishing-with-api.md) |
 | Why these practices | [Dated primary sources](docs/engineering/sources.md) |
+| Telemetry, usage statistics | [Telemetry guide](docs/engineering/telemetry.md) |
 
 Current code establishes behavior; specifications establish intended behavior;
 release evidence establishes what was actually checked. Report discrepancies
@@ -63,7 +64,7 @@ instead of silently treating any one of these as proof of the others.
   before it turns over on its own (no countdown shown). Keep visible-picture play and an easy way to stop. No
   screen anywhere shows a stopwatch, move count, streak, confetti, countdown or
   auto-closing dialog.
-- No new telemetry, SDK collection, permissions, cloud sync, or recurring cost without explicit approval and a documented privacy/product decision. Existing Firebase was removed; re-adding analytics or crash SDKs needs that decision.
+- Telemetry is first-party, on by default on iOS and Android with a Settings switch, by the owner's decision of 2026-12-19. No third-party analytics or crash SDKs (Firebase stays removed); never commit or read key values. Read the [telemetry guide](docs/engineering/telemetry.md) before changing it.
 - Do not put family photos, EXIF, diagnoses, secrets, or raw personal paths in logs, fixtures, commits, CI artifacts, or external AI/tool requests.
 - For the 500-improvement goal, changed user-facing text must appear in all 185 unique codes in docs/languages.csv; track source and translation counts separately.
   Machine translations must pass validation and remain marked unreviewed.

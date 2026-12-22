@@ -169,7 +169,7 @@
   "helpTroubleGame": "Igra nije bila tamo gdje ste je ostavili: odaberite Počni iznova. Vaše fotografije i postavke nisu zahvaćene.",
   "helpTroubleTextSize": "Tekst ili dugmad se teško koriste: promijenite veličinu teksta u postavkama telefona. Aplikacija je prati.",
   "helpReachHeading": "Javite nam se",
-  "helpReachEmail": "Možete poslati e-poruku na {email}. Kopirajte adresu, jer aplikacija ne otvara vašu poštu. Ili pošaljite napomenu ili prijavu problema ispod. Tačno ćete vidjeti šta će biti poslano. Ništa se ne šalje automatski.",
+  "helpReachEmail": "Možete poslati e-poruku na {email}. Kopirajte adresu, jer aplikacija ne otvara vašu poštu. Ili pošaljite napomenu ili prijavu problema ispod. Tačno ćete vidjeti šta će biti poslano. Napomena ili prijava šalje se samo ako odlučite da je pošaljete.",
   "helpOnlineHelp": "Pomoć na mreži, kada ste povezani (kopirajte ovo u svoj preglednik; aplikacija je ne otvara):",
   "helpPolicyLinks": "Politika privatnosti i uslovi korištenja (također samo za kopiranje; aplikacija ih ne otvara):",
   "helpWriteNote": "Napiši napomenu",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Ne postoji Golden Moments nalog niti server za porodične fotografije. Kada odaberete porodične fotografije, aplikacija čuva radne kopije na ovom uređaju. Sigurnosne kopije uređaja mogu uključivati te kopije.",
   "legalBuiltInPictures": "Možete koristiti ugrađene aktivnosti sa slikama bez odabira ijedne lične fotografije.",
   "legalPrivacyPolicyLink": "Politika privatnosti mobilne aplikacije",
-  "legalPrivacyPolicyDescription": "Šta ostaje na vašem uređaju, vanjske usluge, e-adresa podrške i čuvanje podataka.",
+  "legalPrivacyPolicyDescription": "Šta ostaje na vašem uređaju, statistika korištenja, vanjske usluge, e-adresa podrške i čuvanje podataka.",
   "legalPrivacyChoicesLink": "Izbori privatnosti i brisanje",
   "legalPrivacyChoicesDescription": "Kako ukloniti lokalne kopije bez uklanjanja originala i kako upravljati sigurnosnim kopijama uređaja.",
   "legalTermsLink": "Uslovi i licenca aplikacije",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Ove bilješke nisu mogle biti sačuvane na ovom uređaju. I dalje ih možete podijeliti sada.",
   "todayNotesHeading": "Vaše bilješke",
   "todayNotesEmpty": "Još ništa. Nakon što nešto probate, dodirnite kako je prošlo i to će se pojaviti ovdje, po danima.",
-  "todayNotesPrivacy": "Vaše bilješke ostaju na ovom uređaju. Nama se ništa ne šalje. Brisanjem aplikacije brišu se i one.",
+  "todayNotesPrivacy": "Vaše bilješke ostaju na ovom uređaju. Nama se nikada ne šalju. Brisanjem aplikacije brišu se i one.",
   "todayRemove": "Ukloni",
   "todayShare": "Podijeli bilješke za termin kod ljekara",
   "todayShareTitle": "Bilješke za ponijeti na termin",
@@ -498,5 +498,9 @@
   "nudgeR3": "Još uvijek ovdje, još uvijek jednostavno. Jedna slika kad vam odgovara.",
   "nudgeL1": "Ovo je posljednja poruka za sada. Otvorite aplikaciju kad god želite i počeće ponovo.",
   "nudgeL2": "Poruke se ovdje zaustavljaju da se nikad ne gomilaju. Slike ostaju.",
-  "momentsLoadingLine": "Pripremamo današnji dan"
+  "momentsLoadingLine": "Pripremamo današnji dan",
+  "telemetryHeading": "Statistika korištenja",
+  "telemetrySwitchTitle": "Dijeli anonimnu statistiku korištenja",
+  "telemetrySwitchSubtitle": "Broji otvaranja aplikacije i koliko dugo je koristite. Nikad ništa što napišete ili odaberete.",
+  "telemetryExplain": "Aplikacija šalje anonimnu statistiku korištenja na naš vlastiti server: kada se aplikacija otvori i koliko dugo. Ona nije povezana s vama i ne koristi se za praćenje. Nikada ne uključuje ništa što napišete ili odaberete u aplikaciji, kao što su fotografije, bilješke ili odgovori. Ovo je isprva uključeno. Možete je isključiti u bilo kojem trenutku, a aplikacija tada prestaje slati."
 }
