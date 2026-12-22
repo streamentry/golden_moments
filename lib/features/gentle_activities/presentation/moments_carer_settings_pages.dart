@@ -9,6 +9,7 @@ import 'package:golden_moments/features/gentle_activities/data/support_level.dar
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_language_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/language_names.dart';
 import 'package:golden_moments/shared/moments/moments.dart';

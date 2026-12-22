@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_language_page.dart';
 import 'package:golden_moments/features/legal/presentation/legal_links.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/features/telemetry/app_telemetry.dart';
@@ -93,7 +94,8 @@ void main() {
       expect(find.text('Language · Display · Privacy'), findsOneWidget);
       expect(find.text('Settings'), findsNothing);
       expect(find.text("Use this device's language"), findsOneWidget);
-      expect(find.text('English'), findsOneWidget);
+      // Under the device's language, and in the list.
+      expect(find.text('English'), findsNWidgets(2));
       expect(find.text('More languages later'), findsNothing);
       final device = tester.widget<MomentsCarerRow>(
         find.byType(MomentsCarerRow).first,
@@ -119,7 +121,14 @@ void main() {
           .widgetList<MomentsCarerRow>(find.byType(MomentsCarerRow))
           .toList();
       expect(rows.first.selected, isFalse);
-      expect(rows.where((r) => r.selected ?? false).single.title, 'Монгол хэл');
+      // At the top and in its place in the list.
+      expect(
+        [
+          for (final row in rows)
+            if (row.selected ?? false) row.title,
+        ],
+        ['Монгол хэл', 'Монгол хэл'],
+      );
 
       await tester.ensureVisible(find.text("Use this device's language"));
       await tester.tap(find.text("Use this device's language"));

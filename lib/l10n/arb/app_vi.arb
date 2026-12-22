@@ -987,5 +987,11 @@
   "momentsPlanStart": "Bắt đầu một hoạt động",
   "momentsPlanNote": "Không có gì được lưu hay đánh dấu xong.",
   "momentsHabitsLead": "Chưa có thói quen, trò chơi hay chế độ ăn nào được chứng minh là ngăn được sa sút trí tuệ.",
-  "momentsHabitsIntro": "Những thói quen này có liên hệ với khả năng mắc sa sút trí tuệ thấp hơn ở những nhóm đông người. Đó không phải lời hứa cho riêng một ai."
+  "momentsHabitsIntro": "Những thói quen này có liên hệ với khả năng mắc sa sút trí tuệ thấp hơn ở những nhóm đông người. Đó không phải lời hứa cho riêng một ai.",
+  "momentsLanguageSearch": "Tìm ngôn ngữ",
+  "momentsLanguageClearSearch": "Xóa nội dung tìm",
+  "momentsLanguageAll": "Tất cả ngôn ngữ",
+  "momentsLanguageFound": "{count, plural, other{{count} ngôn ngữ}}",
+  "momentsLanguageNone": "Không tìm thấy ngôn ngữ",
+  "momentsLanguageNoneBody": "Kiểm tra lại chính tả, hoặc xóa nội dung tìm để xem mọi ngôn ngữ."
 }
