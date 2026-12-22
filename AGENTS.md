@@ -58,7 +58,9 @@ instead of silently treating any one of these as proof of the others.
   promises, invented testimonials, or claimed treatment/prevention benefits.
   A disclaimer is not legal clearance; the actual experience and all marketing must agree.
 - Gentle mode has no clock, score, forced recall, penalty, forced completion, or
-  automatic mismatch timer. Keep visible-picture play and an easy way to stop. No
+  automatic mismatch timer. Exception (product owner Tuấn, 2026-12-13):
+  the Moments redesign turns a mismatched pair back after one second,
+  with motion. Keep visible-picture play and an easy way to stop. No
   screen anywhere shows a stopwatch, move count, streak, confetti, countdown or
   auto-closing dialog.
 - Telemetry is first-party, on by default on iOS and Android with a Settings switch, by the owner's decision of 2026-12-19. No third-party analytics or crash SDKs (Firebase stays removed); never commit or read key values. Read the [telemetry guide](docs/engineering/telemetry.md) before changing it.

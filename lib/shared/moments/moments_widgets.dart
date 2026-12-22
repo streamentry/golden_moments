@@ -743,12 +743,19 @@ class MomentsPictureTile extends StatelessWidget {
           ),
           if (!faceDown) ...[
             const SizedBox(height: gmMStackTight),
-            MomentsCappedText(
-              label,
-              style: Theme.of(context).textTheme.titleMedium
-                  ?.copyWith(color: labelColor),
-              cap: gmMCapLabel,
-              textAlign: TextAlign.center,
+            // The label's colour follows the tile's fill, so picking a tile
+            // or turning a pair back changes it gently, never in a jump.
+            TweenAnimationBuilder<Color?>(
+              tween: ColorTween(end: labelColor),
+              duration: _feedback(context),
+              curve: gmMCurve,
+              builder: (context, color, _) => MomentsCappedText(
+                label,
+                style: Theme.of(context).textTheme.titleMedium
+                    ?.copyWith(color: color),
+                cap: gmMCapLabel,
+                textAlign: TextAlign.center,
+              ),
             ),
           ],
         ],

@@ -83,10 +83,19 @@ class MomentsPairsView extends StatelessWidget {
     final heading = Semantics(
       header: true,
       liveRegion: true,
-      child: MomentsCappedText(
-        title,
-        style: theme.textTheme.titleLarge?.copyWith(color: scheme.onSurface),
-        cap: gmMCapTitle,
+      // "Have another look." comes and goes with a soft cross-fade.
+      child: MomentsCrossFade(
+        child: SizedBox(
+          key: ValueKey(title),
+          width: double.infinity,
+          child: MomentsCappedText(
+            title,
+            style: theme.textTheme.titleLarge?.copyWith(
+              color: scheme.onSurface,
+            ),
+            cap: gmMCapTitle,
+          ),
+        ),
       ),
     );
     final ideaBox = showIdeas

@@ -865,7 +865,7 @@ The 2026 mobile-game playbook, filtered for older adults and shared play:
 - **Haptics:** at most a light selection tick on a match, and none on a mismatch.
 - **Ethical retention:** no streaks, daily-reward calendars, energy, lives, loot, countdowns, leaderboards, ads, push-notification nagging or purchase pressure. Return visits must come from a good experience. The cues are a reminder a helper chooses to set and the hint under Today's activity on Home, both worded by the rules in `docs/retention/nudges.md` (see *Reminders* under Voice & Content).
 - **Sharing:** word of mouth from one caregiver to another is the best way families find the app, so make sharing easy and ask rarely. See *Sharing* under Voice & Content.
-- **Next deliberate tap, everywhere:** both the gentle board and the picture-pack game leave a mismatch face up, and a hint's pair visible, until the player taps again. That tap turns them over and starts the next turn. No game state changes on a timer.
+- **Next deliberate tap, everywhere:** both the gentle board and the picture-pack game leave a mismatch face up, and a hint's pair visible, until the player taps again. That tap turns them over and starts the next turn. No game state changes on a timer. Exception: the Moments redesign below turns a mismatched pair back after one second (see Moments › Motion).
 - **One paced exception:** the website's calm breathing pause (`site/src/games/CalmBreathing.tsx`) changes its circle on a timer, because pacing is the activity. It starts only on a tap, stops on a tap or by itself after six breaths, announces only starting and stopping, and honors Reduce Motion. Its circle is the one place the full gold ramp appears at once (`accent-pale` → `primary-container` → `accent-deep`, with a 3px `primary` edge). No game uses this pattern.
 - **Optional prompts** in Look Together are open-ended ("What do you notice in this picture?"). They are never "Who is this?" or "Do you remember…?".
 
@@ -940,7 +940,7 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - **Don't** use bright gold (`accent`, `accent-pale`, `accent-deep`) for text or as the only outline, or color difficulty as green, orange or red.
 - **Don't** set text below 16px, Fraunces below 24px, ALL CAPS, tightened tracking in body text, or a text scale clamped anywhere but the app-wide 100–200% range.
 - **Don't** add a third typeface, a grey shadow, a second glow, a gradient behind body text or a dark mode.
-- **Don't** auto-advance turns, auto-hide mismatches, or raise difficulty automatically.
+- **Don't** auto-advance turns, auto-hide mismatches (except the Moments one-second turn back), or raise difficulty automatically.
 - **Don't** use translucent backgrounds behind text, or pure white pages.
 - **Don't** imply diagnosis, treatment, cognitive measurement or clinical validation in UI, copy or store art.
 
@@ -1015,6 +1015,7 @@ puts its value on its own line under the title, with the chevron at the end.
 - Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
 - A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
 - A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
+- A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting colour over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. Nothing else changes on a timer; no sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
 
