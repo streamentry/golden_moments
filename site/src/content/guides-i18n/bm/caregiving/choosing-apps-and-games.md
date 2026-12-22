@@ -163,7 +163,7 @@ Ni aw ma dɔn, a ka a ka dɔkitɔrɔ ka ɲɛ.
 
 Golden Moments ye kɛlɛ dɔ ye min bɛ kɛ jama kɔnɔ, a tɛ hakili sɛbɛn, a tɛ kɛlɛ, walima dɔkitɔrɔ ka kuma. An ka kalan, i ko [Picture Pairs](/games/picture-pairs/), [Conversation Cards](/games/conversation-cards/), [Photo Pairs](/games/photo-pairs/), [Picture Bingo](/games/picture-bingo/) ani [Calm Breathing](/games/calm-breathing/), u bɛ kɛ dusu ni kuma ye. U tɛ dementia ka kɔrɔfɔ, a ka tɔɔrɔ, a ka dɔgɔ wala a ka suɲɛ ye, ani an tɛ hakili kalan ka fɛn fɔ.
 
-An bɛ app dɔ bila fana, [Golden Moments for iPhone, iPad and Android](/app/). A bɛ sɛbɛn ni tile caman ka mɔgɔ ka ɲɛfɛ, foto ka kalan ni aw ka foto min sugandi, ani foto pack min bɛ kɛ offline, konti tɛ, sɛbɛn tɛ, waatigɛlɛ tɛ, sukɔrɔ tɛ. Kunnafoni ka kɛ ye, o ka kuma ka kɛ: App Store ka privacy label bɛ kɛ "Data Not Collected" (English la), ani [app privacy policy](/app-privacy/) bɛ fɔ foto ka kɔrɔ min bɛ maro.
+An bɛ app dɔ bila fana, [Golden Moments for iPhone, iPad and Android](/app/). A bɛ sɛbɛn ni tile caman ka mɔgɔ ka ɲɛfɛ, foto ka kalan ni aw ka foto min sugandi, ani foto pack min bɛ kɛ offline, konti tɛ, sɛbɛn tɛ, waatigɛlɛ tɛ, sukɔrɔ tɛ. Kunnafoni ka kɛ ye, o ka kuma ka kɛ: App Store ka privacy label bɛ nin dɔrɔn lisɔ: baarakɛli jatew minnu tɔgɔ tɛ u la (anonymous usage statistics) ani taamasɛbɛn kɛlɛ (random identifier); olu tɛ taa ni i ye, ani i bɛ se k'u banbali app kɔnɔ. [app privacy policy](/app-privacy/) bɛ fɔ u bɛ ci min ye, ani foto kɔrɔw bɛ marali min na.
 
 An bɛ fɛ ko aw ka an ɲɛ, aw kɛ ka an ɲɛ ka kɛ ka an dɔn. Aw ka nin kunnafoni ka ɲɛfɛ, aw ka an [privacy page](/privacy/) ani [medical disclaimer](/medical-disclaimer/) ɲɛ, ani aw ka fɛn bɛɛ bɔ, an ka ko min bɛ ka mɔgɔ ka kalan ni a ka fɛn ma ka tɔ, o ko bɔ.
 

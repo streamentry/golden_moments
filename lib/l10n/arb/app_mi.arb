@@ -169,7 +169,7 @@
   "helpTroubleGame": "Kāore te kēmu i te wāhi i mutu ai koe: kōwhiria Tīmata hōu. Kāore e pā ki ō whakaahua me ō tautuhinga.",
   "helpTroubleTextSize": "He uaua te tuhinga, ngā pātene rānei: whakarerekētia te rahi tuhinga i ngā tautuhinga o tō waea. Ka whai te taupānga i tērā.",
   "helpReachHeading": "Whakapā mai",
-  "helpReachEmail": "Ka taea e koe te īmēra ki {email}. Kapea te wāhitau, nā te mea kāore te taupānga e whakatuwhera i tō īmēra. Me tuku rānei he pānui, he pūrongo raru rānei i raro nei. Ka tirohia e koe ngā mea ka tukuna. Kāore he mea e tukuna aunoa.",
+  "helpReachEmail": "Ka taea e koe te īmēra ki {email}. Kapea te wāhitau, nā te mea kāore te taupānga e whakatuwhera i tō īmēra. Me tuku rānei he pānui, he pūrongo raru rānei i raro nei. Ka tirohia e koe ngā mea ka tukuna. Ka tukuna he pānui, he pūrongo rānei mēnā anake ka kōwhiri koe kia tukuna.",
   "helpOnlineHelp": "He āwhina ā-ipurangi, ina hono koe (kapea ki tō pūtirotiro; kāore te taupānga e whakatuwhera):",
   "helpPolicyLinks": "Te kaupapa here tūmataiti me ngā here whakamahi (he kape-anake hoki; kāore te taupānga e whakatuwhera):",
   "helpWriteNote": "Tuhia he pānui",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Kāore he kaute Golden Moments, he tūmau whakaahua whānau rānei. Ina kōwhiria e koe ngā whakaahua whānau, ka mau ngā kape mahi ki tēnei pūrere. Tērā pea ka uru ēnei kape ki ngā kape tautoko o te pūrere.",
   "legalBuiltInPictures": "Ka taea e koe te whakamahi i ngā mahi pikitia kei roto i te taupānga me te kore kōwhiri whakaahua whaiaro.",
   "legalPrivacyPolicyLink": "Kaupapa here tūmataiti o te taupānga pūkoro",
-  "legalPrivacyPolicyDescription": "Ngā mea ka noho ki tō pūrere, ngā ratonga o waho, te īmēra tautoko me te pupuri raraunga.",
+  "legalPrivacyPolicyDescription": "Ngā mea ka noho ki tō pūrere, ngā tatauranga whakamahi, ngā ratonga o waho, te īmēra tautoko me te pupuri raraunga.",
   "legalPrivacyChoicesLink": "Ngā kōwhiringa tūmataiti me te mukunga",
   "legalPrivacyChoicesDescription": "Me pēhea te tango i ngā kape o te rohe me te kore e tango i ngā mea taketake, me te whakahaere i ngā kape tautoko o te pūrere.",
   "legalTermsLink": "Ngā here me te raihana taupānga",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Kāore i taea te tiaki i ēnei tuhinga ki tēnei pūrere. Ka taea tonu e koe te tuari ināianei.",
   "todayNotesHeading": "Ō tuhinga",
   "todayNotesEmpty": "Kāore anō. Whai muri i tētahi whakamātau, pāwhiria te āhua o te haere, ā, ka puta mai ki konei, mā te rā.",
-  "todayNotesPrivacy": "Ka noho ō tuhinga ki tēnei pūrere. Kāore he mea e tukuna ki a mātou. Ka mukua i te mukunga o te taupānga.",
+  "todayNotesPrivacy": "Ka noho ō tuhinga ki tēnei pūrere. Kāore rawa e tukuna ki a mātou. Ka mukua i te mukunga o te taupānga.",
   "todayRemove": "Tango",
   "todayShare": "Tuari tuhinga mō tētahi hui rata",
   "todayShareTitle": "Ngā tuhinga hei kawe ki tētahi hui rata",
@@ -498,5 +498,9 @@
   "nudgeR3": "Kei konei tonu, he māmā tonu. Kotahi pikitia ina pai ki a koe.",
   "nudgeL1": "Koia te pānui whakamutunga mō tēnei wā. Whakatuwheria te taupānga i ngā wā katoa, ā, ka tīmata anō.",
   "nudgeL2": "Ka mutu ngā pānui i konei kia kaua e rāhiri. Ka noho ngā pikitia.",
-  "momentsLoadingLine": "E whakareri ana i tēnei rā"
+  "momentsLoadingLine": "E whakareri ana i tēnei rā",
+  "telemetryHeading": "Tatauranga whakamahi",
+  "telemetrySwitchTitle": "Tuari i ngā tatauranga whakamahi ingoakore",
+  "telemetrySwitchSubtitle": "Ka tatau i te whakatuwheratanga o te taupānga me te roa o tō whakamahi. Kāore rawa ngā mea e tuhi ai, e kōwhiri ai rānei koe.",
+  "telemetryExplain": "Ka tuku te taupānga i ngā tatauranga whakamahi ingoakore ki tā mātou ake tūmau: ā wēhea whakatuwheratia ai te taupānga, me te roa. Kāore ēnei e hono ki a koe, kāore hoki e whakamahia mō te aru. Kāore rawa e uru mai tētahi mea e tuhi ai, e kōwhiri ai rānei koe i te taupānga, pērā i ngā whakaahua, ngā tuhinga, ngā whakautu rānei. Kua whakaarahia tēnei i te tīmatanga. Ka taea e koe te whakaweto i ngā wā katoa, ā, ka mutu te tuku a te taupānga."
 }

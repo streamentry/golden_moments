@@ -169,7 +169,7 @@
   "helpTroubleGame": "Doedd y gêm ddim lle gwnaethoch ei gadael: dewiswch Dechrau o’r newydd. Nid yw eich lluniau a’ch gosodiadau yn cael eu heffeithio.",
   "helpTroubleTextSize": "Mae’r testun neu’r botymau’n anodd eu defnyddio: newidiwch faint y testun yng ngosodiadau eich ffôn. Mae’r ap yn ei ddilyn.",
   "helpReachHeading": "Cysylltu â ni",
-  "helpReachEmail": "Gallwch anfon e-bost i {email}. Copïwch y cyfeiriad, gan nad yw’r ap yn agor eich post. Neu anfonwch nodyn neu adroddiad problem isod. Rydych yn adolygu’n union beth fydd yn cael ei anfon. Does dim byd yn cael ei anfon yn awtomatig.",
+  "helpReachEmail": "Gallwch anfon e-bost i {email}. Copïwch y cyfeiriad, gan nad yw’r ap yn agor eich post. Neu anfonwch nodyn neu adroddiad problem isod. Rydych yn adolygu’n union beth fydd yn cael ei anfon. Dim ond os byddwch yn dewis ei anfon y caiff nodyn neu adroddiad ei anfon.",
   "helpOnlineHelp": "Cymorth ar-lein, pan fyddwch wedi’ch cysylltu (copïwch hwn i’ch porwr; nid yw’r ap yn ei agor):",
   "helpPolicyLinks": "Polisi preifatrwydd a thelerau defnyddio (copïo’n unig hefyd; nid yw’r ap yn eu hagor):",
   "helpWriteNote": "Ysgrifennu nodyn",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Does dim cyfrif Golden Moments na gweinydd lluniau teulu. Pan fyddwch yn dewis lluniau teulu, mae’r ap yn cadw copïau gweithio ar y ddyfais hon. Gall copïau wrth gefn y ddyfais gynnwys y copïau hynny.",
   "legalBuiltInPictures": "Gallwch ddefnyddio gweithgareddau lluniau sydd wedi’u cynnwys heb ddewis unrhyw ffotograffau personol.",
   "legalPrivacyPolicyLink": "Polisi preifatrwydd yr ap symudol",
-  "legalPrivacyPolicyDescription": "Beth sy’n aros ar eich dyfais, gwasanaethau allanol, e-bost cymorth a chadw data.",
+  "legalPrivacyPolicyDescription": "Beth sy’n aros ar eich dyfais, ystadegau defnydd, gwasanaethau allanol, e-bost cymorth a chadw data.",
   "legalPrivacyChoicesLink": "Dewisiadau preifatrwydd a dileu",
   "legalPrivacyChoicesDescription": "Sut i dynnu copïau lleol heb dynnu’r gwreiddiol, a rheoli copïau wrth gefn y ddyfais.",
   "legalTermsLink": "Telerau a thrwydded yr ap",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Doedd dim modd cadw’r nodiadau hyn ar y ddyfais hon. Gallwch eu rhannu o hyd nawr.",
   "todayNotesHeading": "Eich nodiadau",
   "todayNotesEmpty": "Dim eto. Ar ôl i chi roi cynnig ar rywbeth, tapiwch sut aeth pethau a bydd yn ymddangos yma, fesul diwrnod.",
-  "todayNotesPrivacy": "Mae eich nodiadau’n aros ar y ddyfais hon. Does dim byd yn cael ei anfon atom. Mae dileu’r ap yn eu dileu.",
+  "todayNotesPrivacy": "Mae eich nodiadau’n aros ar y ddyfais hon. Ni chânt byth eu hanfon atom. Mae dileu’r ap yn eu dileu.",
   "todayRemove": "Tynnu",
   "todayShare": "Rhannu nodiadau ar gyfer apwyntiad",
   "todayShareTitle": "Nodiadau i ddod i apwyntiad",
@@ -498,5 +498,9 @@
   "nudgeR3": "Dal yma, dal yn syml. Un llun pryd bynnag sy’n addas i chi.",
   "nudgeL1": "Dyma’r nodyn olaf am y tro. Agorwch yr ap unrhyw bryd a byddan nhw’n dechrau eto.",
   "nudgeL2": "Mae’r nodiadau’n stopio yma fel nad ydynt byth yn cronni. Mae’r lluniau’n aros.",
-  "momentsLoadingLine": "Paratoi heddiw"
+  "momentsLoadingLine": "Paratoi heddiw",
+  "telemetryHeading": "Ystadegau defnydd",
+  "telemetrySwitchTitle": "Rhannu ystadegau defnydd dienw",
+  "telemetrySwitchSubtitle": "Yn cyfrif pa mor aml mae’r ap yn cael ei agor a pha mor hir rydych yn ei ddefnyddio. Byth unrhyw beth rydych yn ei ysgrifennu neu’n ei ddewis.",
+  "telemetryExplain": "Mae’r ap yn anfon ystadegau defnydd dienw i’n gweinydd ein hunain: pryd mae’r ap yn cael ei agor a pha mor hir. Nid ydynt wedi’u cysylltu â chi ac ni chânt eu defnyddio i’ch tracio. Nid ydynt byth yn cynnwys unrhyw beth rydych yn ei ysgrifennu neu’n ei ddewis yn yr ap, fel lluniau, nodiadau neu atebion. Mae hyn wedi’i droi ymlaen i ddechrau. Gallwch ei ddiffodd unrhyw bryd, a bydd yr ap wedyn yn rhoi’r gorau i anfon."
 }

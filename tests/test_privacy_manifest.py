@@ -10,16 +10,35 @@ PROJECT = ROOT / 'ios/Runner.xcodeproj/project.pbxproj'
 
 class PrivacyManifestTests(unittest.TestCase):
     """The app's own privacy manifest matches what the app does: no tracking,
-    no collected data (the App Store label is "Data Not Collected"), and a
-    stated reason for each required-reason API its own code relies on."""
+    the two data types the anonymous usage statistics collect (not linked,
+    analytics only; docs/specs/telemetry.md), and a stated reason for each
+    required-reason API its own code relies on."""
 
     def setUp(self):
         self.manifest = plistlib.loads(MANIFEST.read_bytes())
 
-    def test_no_tracking_and_no_collected_data(self):
+    def test_no_tracking(self):
         self.assertIs(self.manifest['NSPrivacyTracking'], False)
         self.assertEqual(self.manifest['NSPrivacyTrackingDomains'], [])
-        self.assertEqual(self.manifest['NSPrivacyCollectedDataTypes'], [])
+
+    def test_collected_data_is_only_the_anonymous_usage_statistics(self):
+        collected = {
+            entry['NSPrivacyCollectedDataType']: entry
+            for entry in self.manifest['NSPrivacyCollectedDataTypes']
+        }
+        # App opens and session length are Product Interaction; the random
+        # install identifier the app makes for itself is declared as Device ID.
+        self.assertEqual(set(collected), {
+            'NSPrivacyCollectedDataTypeProductInteraction',
+            'NSPrivacyCollectedDataTypeDeviceID',
+        })
+        for name, entry in collected.items():
+            with self.subTest(data_type=name):
+                self.assertIs(entry['NSPrivacyCollectedDataTypeLinked'], False)
+                self.assertIs(entry['NSPrivacyCollectedDataTypeTracking'], False)
+                self.assertEqual(
+                    entry['NSPrivacyCollectedDataTypePurposes'],
+                    ['NSPrivacyCollectedDataTypePurposeAnalytics'])
 
     def test_only_app_container_reasons_are_declared(self):
         reasons = {

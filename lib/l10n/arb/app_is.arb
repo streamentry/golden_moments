@@ -169,7 +169,7 @@
   "helpTroubleGame": "Leikur var ekki þar sem þú skildir við hann: veldu Byrja upp á nýtt. Myndirnar þínar og stillingar verða ekki fyrir áhrifum.",
   "helpTroubleTextSize": "Texti eða hnappar eru erfiðir í notkun: breyttu textastærðinni í stillingum símans. Forritið fylgir henni.",
   "helpReachHeading": "Hafðu samband",
-  "helpReachEmail": "Þú getur sent tölvupóst á {email}. Afritaðu netfangið, því forritið opnar ekki póstforritið þitt. Eða sendu athugasemd eða tilkynningu um vandamál hér fyrir neðan. Þú sérð nákvæmlega hvað verður sent. Ekkert er sent sjálfkrafa.",
+  "helpReachEmail": "Þú getur sent tölvupóst á {email}. Afritaðu netfangið, því forritið opnar ekki póstforritið þitt. Eða sendu athugasemd eða tilkynningu um vandamál hér fyrir neðan. Þú sérð nákvæmlega hvað verður sent. Athugasemd eða tilkynning er aðeins send ef þú velur að senda hana.",
   "helpOnlineHelp": "Hjálp á netinu, þegar þú ert nettengd(ur) (afritaðu þetta í vafrann þinn, forritið opnar það ekki):",
   "helpPolicyLinks": "Persónuverndarstefna og notkunarskilmálar (einnig aðeins til afritunar, forritið opnar þau ekki):",
   "helpWriteNote": "Skrifa athugasemd",
@@ -193,7 +193,7 @@
   "legalNoAccount": "Enginn Golden Moments-aðgangur eða netþjónn fyrir fjölskyldumyndir er til staðar. Þegar þú velur fjölskyldumyndir geymir forritið vinnuafrit á þessu tæki. Afritun tækisins gæti tekið þessi afrit með.",
   "legalBuiltInPictures": "Þú getur notað innbyggð myndaverkefni án þess að velja nokkrar persónulegar ljósmyndir.",
   "legalPrivacyPolicyLink": "Persónuverndarstefna farsímaforrits",
-  "legalPrivacyPolicyDescription": "Hvað helst á tækinu þínu, ytri þjónusta, netfang aðstoðar og varðveisla gagna.",
+  "legalPrivacyPolicyDescription": "Hvað helst á tækinu þínu, notkunartölfræði, ytri þjónusta, netfang aðstoðar og varðveisla gagna.",
   "legalPrivacyChoicesLink": "Persónuverndarval og eyðing",
   "legalPrivacyChoicesDescription": "Hvernig á að fjarlægja afrit í tækinu án þess að fjarlægja upprunalegar myndir, og stjórna afritun tækisins.",
   "legalTermsLink": "Skilmálar og leyfi forritsins",
@@ -341,7 +341,7 @@
   "todayCouldNotSave": "Ekki tókst að vista þessar glósur á þessu tæki. Þú getur samt deilt þeim núna.",
   "todayNotesHeading": "Glósurnar þínar",
   "todayNotesEmpty": "Ekkert enn. Þegar þú hefur prófað eitthvað skaltu ýta á hvernig gekk og það birtist hér, eftir dögum.",
-  "todayNotesPrivacy": "Glósurnar þínar haldast á þessu tæki. Ekkert er sent til okkar. Ef forritinu er eytt eyðast þær líka.",
+  "todayNotesPrivacy": "Glósurnar þínar haldast á þessu tæki. Þær eru aldrei sendar til okkar. Ef forritinu er eytt eyðast þær líka.",
   "todayRemove": "Fjarlægja",
   "todayShare": "Deila glósum fyrir tíma hjá lækni",
   "todayShareTitle": "Glósur til að taka með í tíma",
@@ -498,5 +498,9 @@
   "nudgeR3": "Enn hér, enn einfalt. Ein mynd, hvenær sem þér hentar.",
   "nudgeL1": "Þetta er síðasta tilkynningin í bili. Opnaðu appið hvenær sem er og þær byrja aftur.",
   "nudgeL2": "Tilkynningarnar hætta hér svo þær hlaðist ekki upp. Myndirnar haldast.",
-  "momentsLoadingLine": "Undirbý daginn"
+  "momentsLoadingLine": "Undirbý daginn",
+  "telemetryHeading": "Notkunartölfræði",
+  "telemetrySwitchTitle": "Deila nafnlausri notkunartölfræði",
+  "telemetrySwitchSubtitle": "Telur hversu oft forritið er opnað og hve lengi þú notar það. Aldrei neitt sem þú skrifar eða velur.",
+  "telemetryExplain": "Forritið sendir nafnlausa notkunartölfræði á okkar eigin netþjón: hvenær forritið er opnað og í hve langan tíma. Hún er ekki tengd þér og er ekki notuð til að fylgjast með þér. Hún inniheldur aldrei neitt sem þú skrifar eða velur í forritinu, eins og myndir, glósur eða svör. Þetta er kveikt í upphafi. Þú getur slökkt á því hvenær sem er og þá hættir forritið að senda."
 }

@@ -179,7 +179,7 @@
   "helpTroubleGame": "Um jogo não estava onde você deixou: escolha “Começar do zero”. Suas fotos e ajustes não são afetados.",
   "helpTroubleTextSize": "Textos ou botões difíceis de usar: mude o tamanho do texto nas configurações do seu celular. O aplicativo acompanha essa escolha.",
   "helpReachHeading": "Fale conosco",
-  "helpReachEmail": "Você pode escrever para {email} (copie o endereço; o aplicativo não abre seu e-mail) ou enviar um recado ou um relato de problema abaixo. Você vê exatamente o que será enviado. Nada é enviado automaticamente.",
+  "helpReachEmail": "Você pode escrever para {email} (copie o endereço; o aplicativo não abre seu e-mail) ou enviar um recado ou um relato de problema abaixo. Você vê exatamente o que será enviado. Um recado ou um relato só é enviado se você escolher enviar.",
   "helpOnlineHelp": "Ajuda on-line, quando houver conexão (copie isto no seu navegador; o aplicativo não abre o endereço):",
   "helpPolicyLinks": "Política de privacidade e termos de uso (também só para copiar; o aplicativo não abre esses endereços):",
   "helpWriteNote": "Escrever um recado",
@@ -203,7 +203,7 @@
   "legalNoAccount": "Não existe conta do Golden Moments nem servidor de fotos de família. Quando você escolhe fotos de família, o aplicativo guarda cópias de trabalho neste aparelho. Os backups do aparelho podem incluir essas cópias.",
   "legalBuiltInPictures": "Você pode usar as atividades com as figuras incluídas sem escolher nenhuma foto pessoal.",
   "legalPrivacyPolicyLink": "Política de privacidade do aplicativo",
-  "legalPrivacyPolicyDescription": "O que fica no seu aparelho, serviços externos, e-mail de suporte e por quanto tempo os dados são guardados.",
+  "legalPrivacyPolicyDescription": "O que fica no seu aparelho, estatísticas de uso, serviços externos, e-mail de suporte e por quanto tempo os dados são guardados.",
   "legalPrivacyChoicesLink": "Escolhas de privacidade e exclusão",
   "legalPrivacyChoicesDescription": "Como remover as cópias locais sem remover os originais e como cuidar dos backups do aparelho.",
   "legalTermsLink": "Termos e licença do aplicativo",
@@ -351,7 +351,7 @@
   "todayCouldNotSave": "Não foi possível salvar estas anotações neste aparelho. Você ainda pode compartilhá-las agora.",
   "todayNotesHeading": "Suas anotações",
   "todayNotesEmpty": "Nada ainda. Depois de tentar algo, toque para contar como foi e aparece aqui, por dia.",
-  "todayNotesPrivacy": "Suas anotações ficam neste aparelho. Nada é enviado para nós. Se você apagar o app, elas são apagadas.",
+  "todayNotesPrivacy": "Suas anotações ficam neste aparelho. Elas nunca são enviadas para nós. Se você apagar o app, elas são apagadas.",
   "todayRemove": "Remover",
   "todayShare": "Compartilhar anotações para uma consulta",
   "todayShareTitle": "Anotações para levar a uma consulta",
@@ -508,5 +508,9 @@
   "nudgeR3": "Ainda aqui, ainda simples. Uma imagem, quando for bom para você.",
   "nudgeL1": "Este é o último lembrete por enquanto. Abra o app quando quiser e eles recomeçam.",
   "nudgeL2": "Os lembretes param aqui para não se acumularem. As imagens ficam.",
-  "momentsLoadingLine": "Preparando o dia de hoje"
+  "momentsLoadingLine": "Preparando o dia de hoje",
+  "telemetryHeading": "Estatísticas de uso",
+  "telemetrySwitchTitle": "Compartilhar estatísticas de uso anônimas",
+  "telemetrySwitchSubtitle": "Conta quantas vezes o app é aberto e por quanto tempo você o usa. Nunca nada do que você escreve ou escolhe.",
+  "telemetryExplain": "O app envia estatísticas de uso anônimas para o nosso próprio servidor: quando o app é aberto e por quanto tempo. Elas não são ligadas a você e não são usadas para rastreamento. Elas nunca incluem nada do que você escreve ou escolhe no app, como fotos, anotações ou respostas. Isso vem ativado desde o início. Você pode desativar a qualquer momento, e então o app para de enviar."
 }
