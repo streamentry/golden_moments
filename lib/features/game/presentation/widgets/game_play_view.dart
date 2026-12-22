@@ -1,6 +1,5 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:golden_moments/design_system.dart';
@@ -8,6 +7,7 @@ import 'package:golden_moments/features/game/cubit/game_cubit.dart';
 import 'package:golden_moments/features/game/cubit/game_state.dart';
 import 'package:golden_moments/features/game/presentation/widgets/game_board.dart';
 import 'package:golden_moments/features/game/presentation/widgets/game_header.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The board first: guidance moves below it at very large text, and the
 /// page scrolls only when the board cannot fit at [gmTileMin] beside the

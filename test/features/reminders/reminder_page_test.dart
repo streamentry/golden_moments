@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
@@ -9,6 +8,7 @@ import 'package:golden_moments/features/reminders/presentation/reminder_page.dar
 import 'package:golden_moments/features/wellbeing/presentation/daily_moment_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/l10n_helpers.dart';

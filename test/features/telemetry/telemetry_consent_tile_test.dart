@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/features/telemetry/app_telemetry.dart';
 import 'package:golden_moments/features/telemetry/data/telemetry_consent_store.dart';
 import 'package:golden_moments/features/telemetry/presentation/telemetry_consent_tile.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

@@ -1,12 +1,12 @@
 import 'dart:math';
 
-import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/puzzle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/widgets/gm_bottom_bar.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Experimental tap-to-place picture puzzle (GM-009), reachable only in
 /// builds made with `GM_EXPERIMENTS=true`. No drag, clock, score or hint

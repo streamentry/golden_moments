@@ -1,9 +1,7 @@
 import 'dart:async';
-
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/photo_annotations.dart';
@@ -16,6 +14,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/picture_v
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/utils/experiments.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// What went wrong, kept as a reason rather than as text so the message
 /// follows the reader's language.

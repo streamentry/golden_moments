@@ -22,6 +22,8 @@ void main() {
     final allowed = <Pattern>[
       RegExp(r'^dart:(async|math)$'),
       RegExp(r'^package:flutter/(foundation|services|widgets|material)\.dart$'),
+      // Flutter's Material widgets, moved to their own package in Flutter 3.50.
+      RegExp(r'^package:material_ui/material_ui\.dart$'),
       RegExp('^package:(provider|shared_preferences|runlumi_telemetry)/'),
       RegExp('^package:golden_moments/features/telemetry/'),
       RegExp(r'^package:golden_moments/shared/utils/support_info\.dart$'),

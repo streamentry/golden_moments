@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:golden_moments/data/models/pack.dart';
 import 'package:golden_moments/data/services/sound_service.dart';
@@ -16,6 +15,7 @@ import 'package:golden_moments/features/home/presentation/widgets/pack_choice_no
 import 'package:golden_moments/features/home/presentation/widgets/setting_modal.dart';
 import 'package:golden_moments/features/pack/presentation/screens/pack_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Home page of the Memory Lane app
 class HomePage extends StatelessWidget {
