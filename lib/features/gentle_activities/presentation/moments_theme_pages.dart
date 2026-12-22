@@ -113,6 +113,11 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
                   if (_shown(theme).isNotEmpty) theme,
               ],
         scenesOf: _shown,
+        favorites: [
+          for (final theme in momentsThemes)
+            for (final scene in _shown(theme))
+              if (scene.ready && (_choices?.isFavorite(scene) ?? false)) scene,
+        ],
         onBack: () => Navigator.of(context).pop(),
         onChoose: (scene) => _choose(context, scene),
       ),

@@ -460,12 +460,7 @@ class MomentsPictureCard extends StatelessWidget {
             fit: StackFit.expand,
             children: [
               ColoredBox(color: scheme.surfaceContainerLowest),
-              if (image != null)
-                Image(
-                  image: image,
-                  fit: BoxFit.cover,
-                  errorBuilder: (_, _, _) => const SizedBox.expand(),
-                ),
+              if (image != null) _CardImage(image),
               if (hidden != null)
                 ColoredBox(
                   color: scheme.surface.withValues(alpha: gmMHiddenVeilOpacity),
@@ -476,39 +471,36 @@ class MomentsPictureCard extends StatelessWidget {
       ),
     );
     final words = ExcludeSemantics(
-      child: Padding(
-        padding: const EdgeInsetsDirectional.only(start: gmMStackTight),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            MomentsCappedText(
-              name,
-              carer: true,
-              style: nameStyle,
-              cap: gmMCapSmall,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          MomentsCappedText(
+            name,
+            carer: true,
+            style: nameStyle,
+            cap: gmMCapSmall,
+          ),
+          if (hidden != null)
+            Row(
+              children: [
+                MomentsIcon(
+                  GmMIcon.eyeOff,
+                  size: gmMSection,
+                  color: scheme.onSurfaceVariant,
+                ),
+                const SizedBox(width: gmMLedge),
+                Expanded(
+                  child: MomentsCappedText(
+                    hidden,
+                    carer: true,
+                    style: nameStyle,
+                    cap: gmMCapSmall,
+                  ),
+                ),
+              ],
             ),
-            if (hidden != null)
-              Row(
-                children: [
-                  MomentsIcon(
-                    GmMIcon.eyeOff,
-                    size: gmMSection,
-                    color: scheme.onSurfaceVariant,
-                  ),
-                  const SizedBox(width: gmMLedge),
-                  Expanded(
-                    child: MomentsCappedText(
-                      hidden,
-                      carer: true,
-                      style: nameStyle,
-                      cap: gmMCapSmall,
-                    ),
-                  ),
-                ],
-              ),
-          ],
-        ),
+        ],
       ),
     );
     return _Pressable(
@@ -548,6 +540,203 @@ class MomentsPictureCard extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// [image] cropped to fill its box and decoded at a card's size, not its own:
+/// a page of the library has many paintings at once.
+class _CardImage extends StatelessWidget {
+  const new(this.image);
+
+  final ImageProvider image;
+
+  @override
+  Widget build(BuildContext context) => Image(
+    image: ResizeImage.resizeIfNeeded(
+      (gmMCardDecodeWidth * MediaQuery.devicePixelRatioOf(context)).ceil(),
+      null,
+      image,
+    ),
+    fit: BoxFit.cover,
+    errorBuilder: (_, _, _) => const SizedBox.expand(),
+  );
+}
+
+/// A theme in the carer's library: one of its pictures, its name and how
+/// many pictures it has, centred.
+class MomentsThemeTile extends StatelessWidget {
+  const new({
+    required this.name,
+    required this.detail,
+    required this.image,
+    required this.onTap,
+    super.key,
+  });
+
+  final String name;
+  final String detail;
+  final ImageProvider image;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      edge: scheme.outlineVariant,
+      outline: scheme.outlineVariant,
+      outlineWidth: gmMStrokeHairline,
+      radius: gmMRadiusTile,
+      onTap: onTap,
+      padding: const EdgeInsets.fromLTRB(
+        gmMTileInset,
+        gmMTileInset,
+        gmMTileInset,
+        gmMStack,
+      ),
+      semanticsLabel: '$name, $detail',
+      excludeChildSemantics: true,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          AspectRatio(
+            aspectRatio: 1,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: ColoredBox(
+                color: scheme.surfaceContainerLowest,
+                child: _CardImage(image),
+              ),
+            ),
+          ),
+          const SizedBox(height: gmMStackTight),
+          MomentsCappedText(
+            name,
+            carer: true,
+            textAlign: TextAlign.center,
+            style: Theme.of(context).textTheme.labelSmall
+                ?.copyWith(color: scheme.onSurface),
+            cap: gmMCapSmall,
+          ),
+          MomentsCappedText(
+            detail,
+            carer: true,
+            textAlign: TextAlign.center,
+            style: _smallRegular(context, scheme.onSurfaceVariant),
+            cap: gmMCapSmall,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A picture kept out of the activities: a small picture, its name and
+/// theme, and one button that brings it back. At large text they stand one
+/// above the other.
+class MomentsHiddenPictureRow extends StatelessWidget {
+  const new({
+    required this.name,
+    required this.detail,
+    required this.image,
+    required this.actionLabel,
+    required this.actionSemantics,
+    required this.onAction,
+    super.key,
+  });
+
+  final String name;
+  final String detail;
+  final ImageProvider image;
+  final String actionLabel;
+
+  /// The spoken name of the button, which also names the picture.
+  final String actionSemantics;
+  final VoidCallback onAction;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final large =
+        MediaQuery.textScalerOf(context).scale(gmMCapSmall) / gmMCapSmall >=
+        gmMCarerStackedScale;
+    final thumb = ExcludeSemantics(
+      child: SizedBox.square(
+        dimension: gmMThumbSize,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(gmMRadiusThumb),
+          child: ColoredBox(
+            color: scheme.surfaceContainerLowest,
+            child: _CardImage(image),
+          ),
+        ),
+      ),
+    );
+    final words = MergeSemantics(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          MomentsCappedText(
+            name,
+            carer: true,
+            style: theme.textTheme.bodyLarge?.copyWith(color: scheme.onSurface),
+            cap: gmMCapBody,
+          ),
+          const SizedBox(height: gmMLedge),
+          MomentsCappedText(
+            detail,
+            carer: true,
+            style: _smallRegular(context, scheme.onSurfaceVariant),
+            cap: gmMCapSmall,
+          ),
+        ],
+      ),
+    );
+    final button = _Pressable(
+      fill: scheme.surface,
+      pressedFill: scheme.primaryContainer,
+      onTap: onAction,
+      radius: gmMRadiusField,
+      padding: EdgeInsets.symmetric(horizontal: large ? 0 : gmMLedge),
+      semanticsLabel: actionSemantics,
+      excludeChildSemantics: true,
+      child: Align(
+        alignment: AlignmentDirectional.centerStart,
+        widthFactor: 1,
+        heightFactor: 1,
+        child: MomentsCappedText(
+          actionLabel,
+          carer: true,
+          style: theme.textTheme.labelSmall?.copyWith(color: scheme.primary),
+          cap: gmMCapSmall,
+        ),
+      ),
+    );
+    return Padding(
+      padding: const EdgeInsets.all(gmMStack),
+      child: large
+          ? Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                thumb,
+                const SizedBox(height: gmMStack),
+                words,
+                button,
+              ],
+            )
+          : Row(
+              spacing: gmMStack,
+              children: [
+                thumb,
+                Expanded(child: words),
+                button,
+              ],
+            ),
     );
   }
 }

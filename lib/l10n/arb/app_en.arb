@@ -4038,5 +4038,171 @@
   "momentsFinish": "Finish",
   "@momentsFinish": {
     "description": "Moments redesign. Button on the last picture of a Daily moment; it opens the end screen."
+  },
+  "momentsLibrary": "Picture library",
+  "@momentsLibrary": {
+    "description": "Carer area: row and page title of the library of painted pictures. Short."
+  },
+  "momentsLibraryIntro": "{count, plural, =1{1 picture} other{{count} pictures}}, sorted by theme. Favorites come first when they choose a picture. Hidden pictures stay out of every activity.",
+  "@momentsLibraryIntro": {
+    "description": "Picture library: line under the title. 'They' is the person being cared for.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLibraryIntroShort": "{count, plural, =1{1 picture} other{{count} pictures}}, sorted by theme.",
+  "@momentsLibraryIntroShort": {
+    "description": "Picture library: line under the title while favorites and hiding are off.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPictureCount": "{count, plural, =1{1 picture} other{{count} pictures}}",
+  "@momentsPictureCount": {
+    "description": "How many pictures a theme, Favorites or Hidden has. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPictureCountHidden": "{count, plural, =1{1 picture} other{{count} pictures}}, {hidden} hidden",
+  "@momentsPictureCountHidden": {
+    "description": "Under a theme in the library: how many pictures it has and how many of those are hidden. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hidden": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsFavorites": "Favorites",
+  "@momentsFavorites": {
+    "description": "The group of pictures marked as a favorite. Row, page title and heading. Short."
+  },
+  "momentsHidden": "Hidden",
+  "@momentsHidden": {
+    "description": "Pictures kept out of the activities: row, page title, and the word under a hidden picture. Short."
+  },
+  "momentsLibraryThemes": "Themes",
+  "@momentsLibraryThemes": {
+    "description": "Picture library: heading above the eight themes. Short."
+  },
+  "momentsLibraryThemeIntro": "Tap the heart to make a picture a favorite. Tap a picture for more choices.",
+  "@momentsLibraryThemeIntro": {
+    "description": "Picture library, one theme: line under the title."
+  },
+  "momentsLibraryFavoritesIntro": "These come first when they choose a picture. Tap the heart to take one off.",
+  "@momentsLibraryFavoritesIntro": {
+    "description": "Favorites page: line under the title."
+  },
+  "momentsLibraryFavoritesEmpty": "No favorites yet. Open a theme and tap the heart on a picture. It will appear here.",
+  "@momentsLibraryFavoritesEmpty": {
+    "description": "Favorites page when there are none."
+  },
+  "momentsLibraryHiddenIntro": "These stay out of every activity. They are not deleted.",
+  "@momentsLibraryHiddenIntro": {
+    "description": "Hidden page: line under the title."
+  },
+  "momentsLibraryHiddenEmpty": "Nothing is hidden. To hide a picture, open it and turn off “Show in activities”.",
+  "@momentsLibraryHiddenEmpty": {
+    "description": "Hidden page when nothing is hidden. The quoted words are the switch momentsShowInActivities."
+  },
+  "momentsShowAgain": "Show again",
+  "@momentsShowAgain": {
+    "description": "Hidden page: button that puts a picture back into the activities. Short."
+  },
+  "momentsShowAgainLabel": "Show again, {picture}",
+  "@momentsShowAgainLabel": {
+    "description": "Screen-reader label of Show again, naming the picture.",
+    "placeholders": {
+      "picture": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsFavorite": "Favorite",
+  "@momentsFavorite": {
+    "description": "Options of one picture: the favorite switch. Short."
+  },
+  "momentsFavoriteLabel": "Favorite, {picture}",
+  "@momentsFavoriteLabel": {
+    "description": "Screen-reader label of the heart on a picture card, which is on or off.",
+    "placeholders": {
+      "picture": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsFavoriteHelp": "Comes first when they choose a picture.",
+  "@momentsFavoriteHelp": {
+    "description": "Line under the favorite switch."
+  },
+  "momentsFavoriteLocked": "Turn on “Show in activities”.",
+  "@momentsFavoriteLocked": {
+    "description": "Line under the favorite switch while the picture is hidden, so the switch cannot be used. The quoted words are the switch momentsShowInActivities."
+  },
+  "momentsShowInActivities": "Show in activities",
+  "@momentsShowInActivities": {
+    "description": "Options of one picture: switch that is off when the picture is hidden. Short."
+  },
+  "momentsShowInActivitiesHelp": "Turn off to hide it from Start, Picture pairs, Look together and Daily moment. You can turn it back on here.",
+  "@momentsShowInActivitiesHelp": {
+    "description": "Line under Show in activities while it is on. Use the app's names of the activities."
+  },
+  "momentsShowInActivitiesOff": "It is hidden from every activity. Turn on to show it again.",
+  "@momentsShowInActivitiesOff": {
+    "description": "Line under Show in activities while it is off."
+  },
+  "momentsShowInActivitiesMinimum": "At least {count} pictures stay on, so every activity works. Show another picture first, then you can hide this one.",
+  "@momentsShowInActivitiesMinimum": {
+    "description": "Line under Show in activities when no more pictures can be hidden.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLibraryUnreadable": "Your saved favorites and hidden pictures could not be read. Nothing was changed. All pictures show for now, and you cannot change favorites or hide pictures.",
+  "@momentsLibraryUnreadable": {
+    "description": "Picture library notice when the saved choices cannot be read from the device."
+  },
+  "momentsLibraryUnreadableTheme": "Favorites and hiding are off for now, because your saved choices could not be read.",
+  "@momentsLibraryUnreadableTheme": {
+    "description": "Notice on one theme when the saved choices cannot be read."
+  },
+  "momentsLibraryUnreadableOptions": "You cannot change these for now, because your saved choices could not be read. To start again, go back to Picture library and tap “Clear these choices”.",
+  "@momentsLibraryUnreadableOptions": {
+    "description": "Notice on one picture's options when the saved choices cannot be read. The quoted words are momentsLibraryClear."
+  },
+  "momentsLibraryClear": "Clear these choices",
+  "@momentsLibraryClear": {
+    "description": "Button that removes unreadable favorites and hidden choices, after asking."
+  },
+  "momentsLibraryClearTitle": "Clear favorites and hidden pictures?",
+  "@momentsLibraryClearTitle": {
+    "description": "Title of the question before clearing."
+  },
+  "momentsLibraryClearBody": "All favorites are taken off and every hidden picture shows again. No pictures are deleted. This cannot be undone.",
+  "@momentsLibraryClearBody": {
+    "description": "What clearing does."
+  },
+  "momentsLibraryCleared": "Favorites and hidden pictures cleared.",
+  "@momentsLibraryCleared": {
+    "description": "Notice after clearing."
+  },
+  "momentsLibraryClearFailed": "These choices could not be cleared. Nothing was changed. Please try again.",
+  "@momentsLibraryClearFailed": {
+    "description": "Notice when clearing did not work."
+  },
+  "momentsLibraryNotSaved": "Your choice could not be saved. It will apply until you close the app.",
+  "@momentsLibraryNotSaved": {
+    "description": "Notice when a favorite or hide choice could not be saved on the device."
   }
 }

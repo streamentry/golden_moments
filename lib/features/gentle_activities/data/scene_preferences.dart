@@ -143,8 +143,10 @@ class ScenePreferencesLoad {
 enum ScenePreferencesChange {
   saved,
 
-  /// Storage did not take it, or the saved record cannot be read. Nothing
-  /// changed.
+  /// Storage did not take it. It counts until the app is closed.
+  unsaved,
+
+  /// The saved record cannot be read. Nothing changed.
   failed,
 
   /// Hiding it would leave fewer than [momentsMinShownScenes].
@@ -157,9 +159,15 @@ enum ScenePreferencesChange {
 class ScenePreferencesStore {
   const new();
 
+  /// Choices the device did not take, by the storage they belong to. They
+  /// hold until the app closes, or until a later change is saved with them.
+  static final Expando<ScenePreferences> _unsaved = Expando();
+
   Future<ScenePreferencesLoad> load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
+      final unsaved = _unsaved[prefs];
+      if (unsaved != null) return ScenePreferencesLoad(unsaved);
       final raw = prefs.get(ScenePreferences.storageKey);
       if (raw == null) return const ScenePreferencesLoad(ScenePreferences());
       final parsed = raw is String
@@ -187,30 +195,36 @@ class ScenePreferencesStore {
 
   /// Forgets every choice, also a record that cannot be read. Returns false
   /// when it could not be removed; it is then unchanged.
-  Future<bool> clear() =>
-      changePrefsInOrder((prefs) => prefs.remove(ScenePreferences.storageKey));
+  Future<bool> clear() => changePrefsInOrder((prefs) async {
+    if (!await prefs.remove(ScenePreferences.storageKey)) return false;
+    _unsaved[prefs] = null;
+    return true;
+  });
 
   /// [change] returns the new choices, or null when they would leave too few.
   Future<ScenePreferencesChange> _change(
     ScenePreferences? Function(ScenePreferences now) change,
   ) async {
-    var tooFew = false;
+    // Until the record has been read.
+    var outcome = ScenePreferencesChange.failed;
     final saved = await changePrefsInOrder((prefs) async {
       final now = await load();
       if (!now.readable) return false;
       final next = change(now.preferences);
       if (next == null) {
-        tooFew = true;
+        outcome = ScenePreferencesChange.tooFewLeft;
         return false;
       }
-      return await prefs.setString(
+      // Taken back below once the device has it.
+      _unsaved[prefs] = next;
+      outcome = ScenePreferencesChange.unsaved;
+      final written = await prefs.setString(
         ScenePreferences.storageKey,
         jsonEncode(next.toJson()),
       );
+      if (written) _unsaved[prefs] = null;
+      return written;
     });
-    if (saved) return ScenePreferencesChange.saved;
-    return tooFew
-        ? ScenePreferencesChange.tooFewLeft
-        : ScenePreferencesChange.failed;
+    return saved ? ScenePreferencesChange.saved : outcome;
   }
 }

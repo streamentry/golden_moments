@@ -37,6 +37,7 @@ class MomentsCarerScaffold extends StatelessWidget {
     this.topEnd,
     this.topStart,
     this.intro,
+    this.leading,
     this.bottom,
     this.form = false,
   });
@@ -63,6 +64,9 @@ class MomentsCarerScaffold extends StatelessWidget {
 
   /// One line under the title.
   final String? intro;
+
+  /// Above the title: the picture a page is about.
+  final Widget? leading;
 
   /// A first-run form. On an iPad its column is at most [gmMFormMaxWidth]
   /// wide and centred both ways (it scrolls when it does not fit), the top
@@ -123,6 +127,10 @@ class MomentsCarerScaffold extends StatelessWidget {
                       )
               : null;
           final content = <Widget>[
+            if (leading != null) ...[
+              leading!,
+              const SizedBox(height: gmMSheetInset),
+            ],
             Semantics(
               header: true,
               child: MomentsCappedText(

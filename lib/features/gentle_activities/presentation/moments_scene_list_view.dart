@@ -28,6 +28,7 @@ class MomentsSceneListView extends StatelessWidget {
     required this.onChoose,
     this.themes = momentsThemes,
     this.scenesOf = momentsScenesOf,
+    this.favorites = const [],
     super.key,
   });
 
@@ -39,6 +40,10 @@ class MomentsSceneListView extends StatelessWidget {
   /// The scenes of a theme; replaceable in tests.
   final List<MomentsScene> Function(MomentsTheme) scenesOf;
 
+  /// The carer's favorites, in a group of their own above the themes. Each is
+  /// also in its theme, where it always was.
+  final List<MomentsScene> favorites;
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
@@ -46,10 +51,10 @@ class MomentsSceneListView extends StatelessWidget {
     final scheme = theme.colorScheme;
     final tablet = MomentsFormFactor.from(context).isTablet;
 
-    Widget card(MomentsScene scene) {
+    Widget card(MomentsScene scene, String group) {
       final name = scene.name(l10n);
       return MomentsThemeCard(
-        key: ValueKey('scene-${scene.id}'),
+        key: ValueKey('$group-${scene.id}'),
         label: name,
         image: scene.ready ? scene.full : null,
         note: scene.ready ? null : l10n.momentsComingSoon,
@@ -58,8 +63,8 @@ class MomentsSceneListView extends StatelessWidget {
       );
     }
 
-    Widget foilCard(MomentsScene scene) => MomentsFoilSceneCard(
-      key: ValueKey('scene-${scene.id}'),
+    Widget foilCard(MomentsScene scene, String group) => MomentsFoilSceneCard(
+      key: ValueKey('$group-${scene.id}'),
       label: scene.name(l10n),
       line: scene.motionLine(l10n) ?? '',
       image: scene.full,
@@ -75,8 +80,8 @@ class MomentsSceneListView extends StatelessWidget {
     // wrap never push one picture out of line with its neighbour.
     List<Widget> grid(
       List<MomentsScene> scenes, {
-      int perRow = 2,
-      Widget Function(MomentsScene)? build,
+      required int perRow,
+      required Widget Function(MomentsScene) build,
     }) => [
       for (var first = 0; first < scenes.length; first += perRow) ...[
         if (first > 0) const SizedBox(height: gmMTileGap),
@@ -88,7 +93,7 @@ class MomentsSceneListView extends StatelessWidget {
                 if (i > first) const SizedBox(width: gmMTileGap),
                 Expanded(
                   child: i < scenes.length
-                      ? (build ?? card)(scenes[i])
+                      ? build(scenes[i])
                       : const SizedBox.shrink(),
                 ),
               ],
@@ -121,12 +126,17 @@ class MomentsSceneListView extends StatelessWidget {
           cap: gmMCapDisplay,
         ),
       ),
-      for (final group in themes) ...[
+      for (final (name, scenes, key) in [
+        if (favorites.isNotEmpty)
+          (l10n.momentsFavorites, favorites, 'favorite'),
+        for (final group in themes)
+          (group.name(l10n), scenesOf(group), 'scene'),
+      ]) ...[
         const SizedBox(height: gmMSection),
         Semantics(
           header: true,
           child: MomentsCappedText(
-            group.name(l10n),
+            name,
             style: theme.textTheme.titleLarge?.copyWith(
               color: scheme.onSurface,
             ),
@@ -135,7 +145,6 @@ class MomentsSceneListView extends StatelessWidget {
         ),
         const SizedBox(height: gmMBoxInset),
         ...() {
-          final scenes = scenesOf(group);
           final plain = [
             for (final scene in scenes)
               if (!wide(scene)) scene,
@@ -145,10 +154,18 @@ class MomentsSceneListView extends StatelessWidget {
               if (wide(scene)) scene,
           ];
           return [
-            ...grid(plain, perRow: tablet ? 3 : 2),
+            ...grid(
+              plain,
+              perRow: tablet ? 3 : 2,
+              build: (scene) => card(scene, key),
+            ),
             if (plain.isNotEmpty && foil.isNotEmpty)
               const SizedBox(height: gmMTileGap),
-            ...grid(foil, perRow: tablet ? 2 : 1, build: foilCard),
+            ...grid(
+              foil,
+              perRow: tablet ? 2 : 1,
+              build: (scene) => foilCard(scene, key),
+            ),
           ];
         }(),
       ],
