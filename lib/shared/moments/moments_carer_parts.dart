@@ -290,8 +290,10 @@ class MomentsTextField extends StatelessWidget {
     this.maxLength,
     this.onChanged,
     this.textInputAction,
+    this.enabled = true,
   });
 
+  final bool enabled;
   final String label;
   final TextEditingController controller;
   final String? help;
@@ -328,6 +330,7 @@ class MomentsTextField extends StatelessWidget {
           label: label,
           child: TextField(
             controller: controller,
+            enabled: enabled,
             focusNode: focusNode,
             minLines: 1,
             maxLines: maxLines,
@@ -346,6 +349,11 @@ class MomentsTextField extends StatelessWidget {
                 vertical: gmMBoxInset,
               ),
               enabledBorder: _fieldBorder(
+                scheme.outline,
+                gmMStrokeHairline,
+                gmMRadiusField,
+              ),
+              disabledBorder: _fieldBorder(
                 scheme.outline,
                 gmMStrokeHairline,
                 gmMRadiusField,
@@ -1100,6 +1108,224 @@ class MomentsPhotosTile extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// One of a few things to try, in a [MomentsCarerCard]: its number and the
+/// words. Nothing to tap.
+class MomentsNumberedRow extends StatelessWidget {
+  const new({required this.number, required this.text, super.key});
+
+  final int number;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return MergeSemantics(
+      child: Padding(
+        padding: const EdgeInsets.all(gmMBoxInset),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: gmMStack,
+          children: [
+            ConstrainedBox(
+              constraints: const BoxConstraints(minWidth: gmMBoxInset),
+              child: MomentsCappedText(
+                '$number',
+                carer: true,
+                style: theme.textTheme.titleMedium?.copyWith(
+                  color: theme.colorScheme.primary,
+                  height: theme.textTheme.bodyLarge?.height,
+                ),
+                cap: gmMCapBody,
+              ),
+            ),
+            Expanded(
+              child: MomentsCappedText(
+                text,
+                carer: true,
+                style: theme.textTheme.bodyLarge?.copyWith(
+                  color: theme.colorScheme.onSurface,
+                ),
+                cap: gmMCapBody,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A bold line and a paragraph in a [MomentsCarerCard]. Nothing to tap, no
+/// mark that could read as a checklist.
+class MomentsReadingRow extends StatelessWidget {
+  const new({required this.title, required this.text, super.key});
+
+  final String title;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final color = theme.colorScheme.onSurface;
+    return Padding(
+      padding: const EdgeInsets.all(gmMBoxInset),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: gmMLedge,
+        children: [
+          Semantics(
+            header: true,
+            child: MomentsCappedText(
+              title,
+              carer: true,
+              style: theme.textTheme.titleMedium?.copyWith(color: color),
+              cap: gmMCapLabel,
+            ),
+          ),
+          MomentsCappedText(
+            text,
+            carer: true,
+            style: theme.textTheme.bodyLarge?.copyWith(color: color),
+            cap: gmMCapBody,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A suggestion with a dot before it: something to read, not to tap.
+class MomentsBulletText extends StatelessWidget {
+  const new(this.text, {super.key});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final style = theme.textTheme.bodyLarge?.copyWith(
+      color: theme.colorScheme.onSurface,
+    );
+    // The dot stands in the middle of the first line at every text size.
+    final line =
+        MediaQuery.textScalerOf(context).scale(style?.fontSize ?? gmMCapBody) *
+        (style?.height ?? 1);
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      spacing: gmMStack,
+      children: [
+        SizedBox(
+          height: line,
+          child: Center(
+            child: SizedBox.square(
+              dimension: gmMStackTight,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.primary,
+                  shape: BoxShape.circle,
+                ),
+              ),
+            ),
+          ),
+        ),
+        Expanded(
+          child: MomentsCappedText(
+            text,
+            carer: true,
+            style: style,
+            cap: gmMCapBody,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// A saved note in a [MomentsCarerCard]: what it is about, what was written
+/// and a red "Remove" beside it, under it at large text.
+class MomentsNoteRow extends StatelessWidget {
+  const new({
+    required this.title,
+    required this.detail,
+    required this.removeLabel,
+    required this.removeSpoken,
+    required this.onRemove,
+    super.key,
+  });
+
+  final String title;
+  final String detail;
+  final String removeLabel;
+
+  /// Says which note the button removes.
+  final String removeSpoken;
+  final VoidCallback? onRemove;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final large =
+        MediaQuery.textScalerOf(context).scale(gmMCapSmall) / gmMCapSmall >=
+        gmMCarerStackedScale;
+    final words = MergeSemantics(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: gmMLedge,
+        children: [
+          MomentsCappedText(
+            title,
+            carer: true,
+            style: theme.textTheme.bodyLarge?.copyWith(color: scheme.onSurface),
+            cap: gmMCapBody,
+          ),
+          MomentsCappedText(
+            detail,
+            carer: true,
+            style: _smallRegular(context, scheme.onSurfaceVariant),
+            cap: gmMCapSmall,
+          ),
+        ],
+      ),
+    );
+    final remove = Semantics(
+      button: true,
+      label: removeSpoken,
+      excludeSemantics: true,
+      onTap: onRemove,
+      child: TextButton(
+        style: TextButton.styleFrom(
+          foregroundColor: scheme.error,
+          minimumSize: const Size.square(gmTargetMin),
+          padding: EdgeInsets.symmetric(horizontal: large ? 0 : gmMStackTight),
+        ),
+        onPressed: onRemove,
+        child: MomentsCappedText(
+          removeLabel,
+          carer: true,
+          style: theme.textTheme.labelMedium?.copyWith(color: scheme.error),
+          cap: gmMCapLabel,
+        ),
+      ),
+    );
+    return Padding(
+      padding: const EdgeInsets.all(gmMBoxInset),
+      child: large
+          ? Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [words, remove],
+            )
+          : Row(
+              spacing: gmMStack,
+              children: [
+                Expanded(child: words),
+                remove,
+              ],
+            ),
     );
   }
 }
