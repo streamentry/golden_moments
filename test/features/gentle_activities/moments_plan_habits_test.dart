@@ -37,7 +37,9 @@ void main() {
     tester,
   ) async {
     for (final (hour, part) in [
-      (0, 'Morning'),
+      (0, 'Evening'),
+      (4, 'Evening'),
+      (5, 'Morning'),
       (11, 'Morning'),
       (12, 'Afternoon'),
       (17, 'Afternoon'),

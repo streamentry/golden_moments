@@ -113,9 +113,8 @@ class _MomentsPlanPageState extends State<MomentsPlanPage> {
               padding: const EdgeInsets.only(bottom: gmMStack),
               child: MomentsBulletText(_label(item, l10n)),
             ),
-        if (activities.isEmpty)
-          const SizedBox(height: gmMStack)
-        else
+        const SizedBox(height: gmMStack),
+        if (activities.isNotEmpty)
           MomentsCarerGroup(
             label: l10n.momentsPlanStart,
             rows: [

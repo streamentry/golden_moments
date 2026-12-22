@@ -93,8 +93,10 @@ List<RoutineItem> carerRoutineFor(PlanTime time, PlanFor who) =>
       ],
     };
 
-/// The part of the day it is at [now]: morning until noon, evening from six.
+/// The part of the day it is at [now], as the greeting on Home says it:
+/// morning from five until noon, evening from six and through the night.
 PlanTime planTimeAt(DateTime now) => switch (now.hour) {
+  < 5 => PlanTime.evening,
   < 12 => PlanTime.morning,
   < 18 => PlanTime.afternoon,
   _ => PlanTime.evening,
