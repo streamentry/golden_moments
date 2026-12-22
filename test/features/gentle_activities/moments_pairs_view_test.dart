@@ -53,6 +53,8 @@ Future<void> _pump(
   Locale locale = const Locale('en'),
   bool keepVisible = true,
   bool ideaOpen = true,
+  String? roundLabel,
+  bool carryOn = false,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -83,6 +85,8 @@ Future<void> _pump(
           onToggleIdea: () => _calls.add('idea'),
           onPlayAgain: () => _calls.add('again'),
           onDone: () => _calls.add('done'),
+          roundLabel: roundLabel,
+          onCarryOn: carryOn ? () => _calls.add('carry') : null,
         ),
       ),
     ),
@@ -281,5 +285,77 @@ void main() {
       final tops = _tileRects(tester).map((r) => r.top).toSet();
       expect(tops.length, lessThanOrEqualTo(3));
     });
+  });
+
+  group('a Today round', () {
+    GentleBoard finished() {
+      final board = _board();
+      for (var i = 0; i < 2; i++) {
+        final first = board.cards.indexWhere((id) => id == _pictures[i].id);
+        board
+          ..tap(first)
+          ..tap(_partner(board, first));
+      }
+      return board;
+    }
+
+    testWidgets('shows the round chip at the top end, Take a break at start', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), roundLabel: 'Round 1 of 3');
+      expect(find.text('Round 1 of 3'), findsOneWidget);
+      final chip = tester.getRect(find.byType(MomentsChip));
+      final button = tester.getRect(find.text('Take a break'));
+      expect(chip.left, greaterThan(button.right));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('no chip without a round label', (tester) async {
+      await _pump(tester, _board());
+      expect(find.byType(MomentsChip), findsNothing);
+    });
+
+    testWidgets('Carry on shows only when the board is complete', (
+      tester,
+    ) async {
+      await _pump(tester, _board(), roundLabel: 'Round 1 of 3', carryOn: true);
+      expect(find.text('Carry on'), findsNothing);
+      await _pump(
+        tester,
+        finished(),
+        roundLabel: 'Round 1 of 3',
+        carryOn: true,
+      );
+      expect(find.text('Carry on'), findsOneWidget);
+      expect(find.text('Play again'), findsNothing);
+      expect(find.text('Done for now'), findsNothing);
+      expect(find.byType(MomentsPrimaryButton), findsOneWidget);
+      await tester.ensureVisible(find.text('Carry on'));
+      await tester.tap(find.text('Carry on'));
+      expect(_calls, ['carry']);
+    });
+
+    for (final size in const [
+      Size(320, 568),
+      Size(375, 667),
+      Size(390, 844),
+      Size(820, 1180),
+      Size(1180, 820),
+    ]) {
+      for (final scale in [1.0, 2.0]) {
+        testWidgets('fits $size at ${scale * 100}% text', (tester) async {
+          await _pump(
+            tester,
+            finished(),
+            size: size,
+            textScale: scale,
+            roundLabel: 'Round 3 of 3',
+            carryOn: true,
+            locale: const Locale('vi'),
+          );
+          expect(tester.takeException(), isNull);
+        });
+      }
+    }
   });
 }

@@ -19,7 +19,8 @@ const double momentsSceneMinFraction = 0.35;
 /// and a [sceneBackground] colour. With [sceneLabel] the picture is named
 /// for screen readers; without it the picture is decorative. With [onBack]
 /// a round Back button sits at the picture's top-start corner, spoken as
-/// [backLabel].
+/// [backLabel]. [cornerActions] are stacked at the picture's bottom-end
+/// corner (a round "Take a break" button, for example).
 ///
 /// It sets no theme: callers wrap it in the player theme. The [children]
 /// are measured with intrinsic sizes, so they must not contain a
@@ -35,6 +36,7 @@ class MomentsSceneLayout extends StatelessWidget {
     this.sceneLabel,
     this.onBack,
     this.backLabel,
+    this.cornerActions = const [],
   }) : assert(
          onBack == null || backLabel != null,
          'A Back button needs its spoken label.',
@@ -55,6 +57,10 @@ class MomentsSceneLayout extends StatelessWidget {
   final String? sceneLabel;
   final VoidCallback? onBack;
   final String? backLabel;
+
+  /// Widgets stacked, in order from the top, at the picture's bottom-end
+  /// corner.
+  final List<Widget> cornerActions;
 
   @override
   Widget build(BuildContext context) {
@@ -90,6 +96,16 @@ class MomentsSceneLayout extends StatelessWidget {
                                 icon: GmMIcon.arrowLeft,
                                 label: backLabel!,
                                 onTap: onBack,
+                              ),
+                            ),
+                          if (cornerActions.isNotEmpty)
+                            PositionedDirectional(
+                              bottom: gmMBoxInset,
+                              end: gmMBoxInset,
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                spacing: gmMBoxInset,
+                                children: cornerActions,
                               ),
                             ),
                         ],
