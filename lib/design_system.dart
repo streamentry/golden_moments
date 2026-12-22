@@ -1025,6 +1025,9 @@ const double gmMTabletTileMaxLandscape = 280;
 const double gmMCarerListWidth = 380;
 // "More themes" never stretches past this.
 const double gmMThemeMoreMaxWidth = 400;
+// Carer pages: the bar under the status bar that holds Back or Done, the
+// link centred in it.
+const double gmMCarerNavHeight = 60;
 // First-run choice card: its least height and the person's square, which
 // is taller than the card and stands on its bottom edge.
 const double gmMChoiceMinHeight = 128;
@@ -1335,6 +1338,16 @@ ThemeData _gmMCarerTheme({required bool highContrast}) {
     textTheme: text,
     scaffoldBackgroundColor: bg,
     dividerColor: divider,
+    // As the hi-fi: a green track when on, the resting border colour when
+    // off (>=3:1 on white), a white knob, no extra outline. Shown as the
+    // platform's own switch (Switch.adaptive) on iOS.
+    switchTheme: SwitchThemeData(
+      thumbColor: const WidgetStatePropertyAll(gmMCarerSurface),
+      trackColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected) ? action : border,
+      ),
+      trackOutlineColor: const WidgetStatePropertyAll(Colors.transparent),
+    ),
     iconTheme: IconThemeData(color: carerText, size: gmMIconSize),
     appBarTheme: AppBarTheme(
       backgroundColor: WidgetStateColor.resolveWith(

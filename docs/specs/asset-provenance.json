@@ -220,7 +220,7 @@
         "assets/images/moments/people_partner.png",
         "assets/images/moments/scene_privacy.jpg"
       ],
-      "source": "Vector illustration drawn by the designer in the app's hi-fi design file (first-run boards), exported at 4x without changes. Owned by the app owner.",
+      "source": "Vector illustration drawn by the designer in the app's hi-fi design file (first-run boards), exported at 4x. The step 3 scene has its empty cream bottom edge trimmed, so the picture reaches the screen edge. Owned by the app owner.",
       "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (step 1 who-plays cards and the step 3 scene, GM_REDESIGN only).",
       "rights_status": "unreviewed",
       "missing": [
@@ -232,7 +232,7 @@
       "paths": [
         "assets/icons/moments/"
       ],
-      "source": "Drawn for this app by its designer for the Moments redesign. 26 SVG line icons, 24x24 viewBox, paths only (M L A Z commands), currentColor + --icon-accent. Owned by the app owner.",
+      "source": "Drawn for this app by its designer for the Moments redesign. 27 SVG line icons, 24x24 viewBox, paths only (M L A Z commands), currentColor + --icon-accent. Owned by the app owner.",
       "used_by": "lib/shared/moments/moments_icon.dart (MomentsIcon widget, painted via CustomPainter from embedded path data; SVG source kept as provenance). Not registered as Flutter assets.",
       "rights_status": "unreviewed",
       "missing": [

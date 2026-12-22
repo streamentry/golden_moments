@@ -327,6 +327,26 @@ void main() {
       expect(idea.top, greaterThan(board.bottom));
     });
 
+    testWidgets('upright: as the hi-fi, the idea keeps to the bottom of the '
+        'sheet and the board is centred above it', (tester) async {
+      await _pump(tester, _board(), size: portrait);
+      final tiles = columnsOf(tester);
+      final board = tiles.fold<Rect>(
+        tiles.first,
+        (a, b) => a.expandToInclude(b),
+      );
+      final heading = tester.getRect(find.text('Find the two that match'));
+      final idea = tester.getRect(find.byType(MomentsPromptBox));
+      expect(portrait.height - idea.bottom, gmMSheetInset);
+      final sheetTop = tester
+          .getTopLeft(find.byType(SingleChildScrollView).first)
+          .dy;
+      final above = heading.top - (sheetTop + gmMSheetInset);
+      final below = idea.top - gmMSheetInset - board.bottom;
+      expect(above, closeTo(below, 1));
+      expect(above, greaterThan(gmMSheetInset));
+    });
+
     testWidgets('upright: 12 tiles are 4 × 3, 8 tiles 4 × 2', (tester) async {
       for (final (pairs, rows) in [(6, 3), (4, 2)]) {
         await _pump(tester, _board(pairs), size: portrait);
@@ -491,6 +511,35 @@ void main() {
     testWidgets('no chip without a round label', (tester) async {
       await _pump(tester, _board());
       expect(find.byType(MomentsChip), findsNothing);
+    });
+
+    testWidgets('a finished board drops the idea, so Carry on never cuts '
+        'it in half', (tester) async {
+      await _pump(
+        tester,
+        finished(),
+        roundLabel: 'Round 2 of 3',
+        carryOn: true,
+      );
+      expect(find.text('Conversation idea'), findsNothing);
+      // Nothing is left behind the pinned button: the page does not scroll.
+      final scroll = tester.state<ScrollableState>(
+        find.byType(Scrollable).first,
+      );
+      expect(scroll.position.maxScrollExtent, 0);
+    });
+
+    testWidgets('Carry on ends 24 above the screen edge, over the home '
+        'indicator area, as in the hi-fi', (tester) async {
+      await _pump(
+        tester,
+        finished(),
+        roundLabel: 'Round 1 of 3',
+        carryOn: true,
+        padding: const EdgeInsets.only(top: 47, bottom: 34),
+      );
+      final button = tester.getRect(find.byType(MomentsPrimaryButton));
+      expect(844 - button.bottom, gmMSheetInset);
     });
 
     testWidgets('Carry on shows only when the board is complete', (

@@ -179,7 +179,13 @@ class MomentsHomeView extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       Padding(
-                        padding: const EdgeInsets.all(gmMBoxInset),
+                        // Just under the status bar, as in the hi-fi.
+                        padding: const EdgeInsets.fromLTRB(
+                          gmMBoxInset,
+                          gmMStackTight,
+                          gmMBoxInset,
+                          gmMBoxInset,
+                        ),
                         child: Align(
                           alignment: AlignmentDirectional.centerEnd,
                           child: carers,
@@ -187,9 +193,8 @@ class MomentsHomeView extends StatelessWidget {
                       ),
                       // The scene shows through until the sheet; on a tall
                       // screen the sheet stays at the bottom.
-                      SafeArea(
-                        top: false,
-                        minimum: const EdgeInsets.fromLTRB(
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(
                           gmMSheetMargin,
                           gmMSection,
                           gmMSheetMargin,

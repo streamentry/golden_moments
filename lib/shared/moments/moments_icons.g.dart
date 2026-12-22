@@ -225,6 +225,13 @@ const Map<GmMIcon, List<_GmPath>> _kIconPaths = {
       ],
     ),
   ],
+  GmMIcon.chevronLeft: [
+    _GmPath(
+      stroke: true,
+      accent: false,
+      segs: [_GmSeg.moveTo(15, 5), _GmSeg.lineTo(8, 12), _GmSeg.lineTo(15, 19)],
+    ),
+  ],
   GmMIcon.chevronRight: [
     _GmPath(
       stroke: true,

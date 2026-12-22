@@ -270,6 +270,7 @@ spacing:
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px
   moments-theme-more-max-width: 400px
+  moments-carer-nav-height: 60px
   # ── Moments first-run choice card ──────────────────────────────────────
   moments-choice-min-height: 128px
   moments-choice-figure: 148px

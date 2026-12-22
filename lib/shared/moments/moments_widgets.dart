@@ -1292,10 +1292,8 @@ class MomentsCarerGroupLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsetsDirectional.only(
-        start: gmMBoxInset,
-        bottom: gmMStackTight,
-      ),
+      // Flush with the card's edge, as in the hi-fi.
+      padding: const EdgeInsetsDirectional.only(bottom: gmMStackTight),
       child: Semantics(
         header: true,
         child: MomentsCappedText(

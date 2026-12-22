@@ -162,10 +162,19 @@ class _MomentsThemePickerViewState extends State<MomentsThemePickerView> {
                     top: Radius.circular(gmMRadiusSheet),
                   ),
                 ),
-                child: SafeArea(
-                  top: false,
-                  child: Padding(
-                    padding: const EdgeInsets.all(gmMSheetInset),
+                child: Builder(
+                  builder: (context) => Padding(
+                    // As the hi-fi: More themes 34 above the screen's edge,
+                    // never closer than the sheet's own inset.
+                    padding: EdgeInsets.fromLTRB(
+                      gmMSheetInset,
+                      gmMSheetInset,
+                      gmMSheetInset,
+                      math.max(
+                        gmMSheetInset,
+                        MediaQuery.paddingOf(context).bottom,
+                      ),
+                    ),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [

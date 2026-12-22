@@ -125,7 +125,6 @@ class MomentsSceneLayout extends StatelessWidget {
   /// docked at the bottom centre. Back and the corner actions sit on the
   /// picture above the sheet. Too little room scrolls the page.
   Widget _docked(BuildContext context) {
-    final padding = MediaQuery.paddingOf(context);
     final whole = sceneFit != BoxFit.cover;
     return Stack(
       fit: StackFit.expand,
@@ -156,11 +155,11 @@ class MomentsSceneLayout extends StatelessWidget {
                       ),
                     ),
                     Padding(
-                      padding: EdgeInsets.fromLTRB(
+                      padding: const EdgeInsets.fromLTRB(
                         gmMSheetMargin,
                         gmMSection,
                         gmMSheetMargin,
-                        gmMSheetInset + padding.bottom,
+                        gmMSheetInset,
                       ),
                       child: Center(
                         child: ConstrainedBox(
@@ -183,7 +182,6 @@ class MomentsSceneLayout extends StatelessWidget {
 
   /// Phone: the picture on top, the content below.
   Widget _stacked(BuildContext context) {
-    final bottomInset = MediaQuery.paddingOf(context).bottom;
     return LayoutBuilder(
       builder: (context, viewport) => SingleChildScrollView(
         child: ConstrainedBox(
@@ -203,11 +201,11 @@ class MomentsSceneLayout extends StatelessWidget {
                   ),
                 ),
                 Padding(
-                  padding: EdgeInsets.fromLTRB(
+                  padding: const EdgeInsets.fromLTRB(
                     gmMSheetInset,
                     gmMSheetInset,
                     gmMSheetInset,
-                    gmMSheetInset + bottomInset,
+                    gmMSheetInset,
                   ),
                   child: Center(
                     child: ConstrainedBox(
@@ -247,7 +245,7 @@ class MomentsSceneLayout extends StatelessWidget {
                       gmMSheetInset,
                       gmMSheetInset + padding.top,
                       gmMSheetInset,
-                      gmMSheetInset + padding.bottom,
+                      gmMSheetInset,
                     ),
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(

@@ -3,13 +3,10 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/help_privacy_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
-import 'package:golden_moments/features/language/presentation/language_page.dart';
-import 'package:golden_moments/features/legal/presentation/legal_info_page.dart';
-import 'package:golden_moments/features/reminders/presentation/reminder_page.dart';
 import 'package:golden_moments/l10n/app_language.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
@@ -177,9 +174,9 @@ void main() {
       'Conversation ideas': MomentsConversationIdeasPage,
       'Their interests': MomentsInterestsPage,
       'Family photos': PhotoCollectionPage,
-      'Reminders': ReminderPage,
+      'Reminders': MomentsRemindersPage,
       'Language · Display · Privacy': MomentsSettingsGroupPage,
-      'Help and contact': HelpPrivacyPage,
+      'Help and contact': MomentsHelpPage,
     };
     await _pump(
       tester,
@@ -217,9 +214,9 @@ void main() {
     expect(find.text('English'), findsOneWidget);
     expect(find.text('Standard'), findsOneWidget);
     for (final (row, type) in [
-      ('Language', LanguagePage),
+      ('Language', MomentsLanguagePage),
       ('Display', MomentsDisplayPage),
-      ('Privacy', LegalInfoPage),
+      ('Privacy', MomentsPrivacyPage),
     ]) {
       await tester.tap(find.text(row));
       // Some destinations show a spinner while they load, which never
