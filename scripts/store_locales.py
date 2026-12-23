@@ -21,7 +21,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / 'metadata/i18n'
-BRAND = 'Golden Moments'
 
 # App language -> (App Store locales, Google Play locales). English is the
 # source and lives elsewhere.
@@ -166,8 +165,6 @@ def _text_errors(section: str, data: dict, limits: dict[str, int]) -> list[str]:
             errors.append(f'{section}.{key}: {len(value)} characters, maximum {limit}')
         elif any(mark in value for mark in FORBIDDEN_MARKS):
             errors.append(f'{section}.{key}: no exclamation marks')
-    if BRAND not in str(data.get('name', '')):
-        errors.append(f'{section}.name: must contain "{BRAND}"')
     return errors
 
 

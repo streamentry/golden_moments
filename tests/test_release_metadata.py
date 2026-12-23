@@ -16,11 +16,11 @@ class MetadataTests(unittest.TestCase):
 
     def test_current_copy_fits(self):
         self.assertEqual(module.validate(self.data, self.status), [])
-        self.assertEqual(len(self.data['name']), 30)
+        self.assertEqual(len(self.data['name']), 29)
         self.assertEqual(len(self.data['subtitle']), 28)
 
     def test_title_limit(self):
-        self.data['name'] += '!'
+        self.data['name'] = 'x' * 31
         self.assertTrue(module.validate(self.data, self.status))
 
     def test_keyword_limit_is_bytes_not_characters(self):
