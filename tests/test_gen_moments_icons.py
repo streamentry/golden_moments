@@ -21,8 +21,8 @@ from gen_moments_icons import (  # noqa: E402
 
 
 class TestIconOrder(unittest.TestCase):
-    def test_has_38_entries(self):
-        self.assertEqual(len(ICON_ORDER), 38)
+    def test_has_40_entries(self):
+        self.assertEqual(len(ICON_ORDER), 40)
 
     def test_no_duplicate_svg_names(self):
         svg_names = [svg for svg, _ in ICON_ORDER]
