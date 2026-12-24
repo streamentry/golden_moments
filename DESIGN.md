@@ -279,6 +279,8 @@ spacing:
   moments-chip-inset-x: 16px
   moments-ledge: 4px
   moments-button-gap: 10px
+  moments-home-bar-room: 33px
+  moments-heart: 44px
   moments-button-max-width: 400px
   moments-sheet-max-width: 640px
   # ── Moments iPad layouts ───────────────────────────────────────────────
@@ -1044,7 +1046,38 @@ puts its value on its own line under the title, with the chevron at the end.
 - All interactive controls: ≥48×48 (same as legacy).
 - All buttons: ≥**56 tall**. This overrules any hifi measurement showing 48 for carer.
 - Player primary button: ≥**64 tall** (120×64 minimum size in `FilledButton`).
-- One filled button per screen. Keep "Done for now" or Back always visible.
+- One filled button per screen. Keep the way out always visible.
+- Anything that takes a touch takes it on at least 56 × 56, also where it is drawn
+  smaller: the heart on a picture card is drawn 44 (`moments-heart`).
+- The last button of a player screen ends at least 20 above the Home bar
+  (`moments-home-bar-room` from the bottom of the screen; `momentsBottomInset`).
+
+### Button rows
+
+Approved with the button review (product owner Tuấn, 2026-12-24).
+
+- One gold button per screen, and at most two outlined ones, in one row
+  (`MomentsButtonRow`). A row never turns into a stack, in any language or text size.
+- A button that does something has an icon and a short label. Cancel and Not now
+  have no icon. In the carer area whatever removes something is brick-outlined with
+  the bin (`MomentsCarerButton.danger`).
+- The icon sits beside the label (after it for a forward arrow). When a label of the
+  row does not fit, every button of the row puts its icon above its label; the longest
+  word is then drawn smaller, down to the text floor, before it would break. Button
+  labels grow to at most 140 % (`gmMCapButton`).
+- Two outlined buttons are equally wide while both fit. Continue and Restart on Home
+  share a row, each as wide as its words need.
+- Previous is round with only its arrow; Next takes the rest of the row
+  (`MomentsStepButtons`). Look closer and Close are round too. An icon-only button
+  always has a spoken name.
+- The way out says where it goes (`MomentsExitButton`): Home, All pictures, Themes,
+  Carer area. It stands at the top start and has no arrow, so a screen never shows two
+  arrows pointing the same way.
+- On a board Take a break and the round share one row (`MomentsPlayBar`): dots and
+  "1 of 3", without a frame. Where it is narrow the dots go above the words, then the
+  pause icon above its label.
+- A touch changes colour, icon or words, never size or place: a button with two labels
+  (Hide and Show) keeps the room of the longer one.
 
 ### Carer parts
 
@@ -1054,7 +1087,7 @@ puts its value on its own line under the title, with the chevron at the end.
   read has no icon. The fill is the same for all three. Its actions sit inside,
   main one first.
 - **Question** (`momentsAsk`): Cancel is the filled button and comes first; the
-  action that removes something is the brick-outlined button below it. At large
+  action that removes something is the brick-outlined button with the bin below it. At large
   text the words scroll, their lower edge fading until the end is reached, and
   both buttons stay put. It never closes by itself.
 - **Direction**: arrows and chevrons point the other way in a right-to-left
@@ -1182,12 +1215,11 @@ Three painted pictures, one at a time: the first corner of three scenes chosen b
 the date, never a hidden scene, and not the scene of an unfinished Today session.
 The same day shows the same three. Each has "Daily moment · 1 of 3", the scene's
 name, one conversation idea, and Previous and Next (`MomentsStepButtons`): both are
-always there, Previous dimmed on the first picture, Finish on the last. When the
-words do not fit side by side the arrows go first; then the buttons stand one above
-the other, the main one on top. On an iPad on its side the buttons stay at one
-height and longer text grows upwards. Back leaves at any picture and saves nothing;
-Finish records the day in History and shows "A lovely moment together." with Back
-to home (Done when opened from the carer area) and Look again. Finishing it leaves
+always there, Previous dimmed on the first picture, Finish on the last; the row is
+equally tall on every picture. On an iPad on its side the buttons stay at one
+height and longer text grows upwards. Home leaves at any picture and saves nothing;
+Finish records the day in History and shows "A lovely moment together." with Home
+(Done when opened from the carer area) and Look again. Finishing it leaves
 no mark on Home (product owner Tuấn, 2026-12-22).
 
 ### Picture library
@@ -1219,10 +1251,10 @@ never shown as an empty collection.
 **Looking together.** "Family photos" stands first under Look together, only when a
 photo can be shown; favorites come first and hidden ones are left out. A photo is
 always shown whole (`BoxFit.contain`) on the darkest green, with nothing drawn over
-it: Back, Look closer and Hide this picture stand above it, and it keeps at least
+it: All pictures and the round Look closer stand above it, and it keeps at least
 224 of height. The caption is the title; without one there is none. On a short
-screen and from 130 % text the conversation idea starts folded. Hide this picture
-moves on to the next photo and says where to bring it back, with Undo; it asks
+screen and from 130 % text the conversation idea starts folded. Hide this picture,
+inside Look closer, returns to the photos, moves on to the next photo and says where to bring it back, with Undo; it asks
 nothing. Look closer, or a touch on the photo, opens it alone on the whole screen
 without the status bar, whole at first; "Make bigger" fills the screen, a touch
 enlarges around that spot, and a finger moves it, never past the photo's edges.
