@@ -52,7 +52,8 @@ class MomentsCarerScaffold extends StatelessWidget {
   /// Privacy" above Language). Defaults to the carer area.
   final String? backLabel;
 
-  /// Plain text at the top start instead of the back link ("Step 1 of 3").
+  /// At the top start instead of the back link: plain text ("Step 1 of 3")
+  /// or the way Home.
   final Widget? topStart;
 
   /// A fixed bar under the scrolling page (the first run's "Continue"); the
@@ -326,7 +327,7 @@ class MomentsCarerTextButton extends StatelessWidget {
     final color = theme.colorScheme.primary;
     return TextButton(
       style: TextButton.styleFrom(
-        minimumSize: const Size(gmTargetMin, gmTargetPrimary),
+        minimumSize: const Size.square(gmTargetPrimary),
         padding: const EdgeInsets.symmetric(horizontal: gmMStackTight),
         foregroundColor: color,
       ),

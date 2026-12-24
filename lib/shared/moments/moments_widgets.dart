@@ -8,6 +8,7 @@ import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_motion.dart';
 import 'package:material_ui/material_ui.dart';
 
+part 'moments_button_row.dart';
 part 'moments_carer_parts.dart';
 
 // ── Shared building blocks ──────────
@@ -170,7 +171,7 @@ class _Pressable extends StatefulWidget {
     this.outlineWidth = gmMStrokeControl,
     this.radius,
     this.minHeight = gmTargetPrimary,
-    this.minWidth = gmTargetMin,
+    this.minWidth = gmTargetPrimary,
     this.padding = EdgeInsets.zero,
     this.ringInside = false,
     this.selected,
@@ -178,6 +179,7 @@ class _Pressable extends StatefulWidget {
     this.semanticsLabel,
     this.excludeChildSemantics = false,
     this.foreground,
+    this.faceInset = 0,
   });
 
   final Color fill;
@@ -205,6 +207,9 @@ class _Pressable extends StatefulWidget {
 
   /// Painted over the face, sinking with it (the foil edge of a card back).
   final CustomPainter? foreground;
+
+  /// How far the face is drawn inside the area that takes touches.
+  final double faceInset;
 
   @override
   State<_Pressable> createState() => _PressableState();
@@ -332,6 +337,10 @@ class _PressableState extends State<_Pressable>
       );
     }
 
+    if (widget.faceInset > 0) {
+      face = Padding(padding: EdgeInsets.all(widget.faceInset), child: face);
+    }
+
     face = Semantics(
       container: true,
       button: widget.toggled == null,
@@ -443,11 +452,21 @@ class _IconLabel extends StatelessWidget {
 ///
 /// At least 64 high, full width up to 400 so it never stretches on iPad.
 class MomentsPrimaryButton extends StatelessWidget {
-  const new({required this.label, super.key, this.onTap, this.icon});
+  const new({
+    required this.label,
+    super.key,
+    this.onTap,
+    this.icon,
+    this.minHeight = gmTargetHero,
+  });
 
   final String label;
   final VoidCallback? onTap;
   final GmMIcon? icon;
+
+  /// The least height of the face: more than 64 only where the button must
+  /// stay as tall as with a longer label it has at other times.
+  final double minHeight;
 
   @override
   Widget build(BuildContext context) {
@@ -469,7 +488,7 @@ class MomentsPrimaryButton extends StatelessWidget {
             pressedFill: scheme.primaryContainer,
             edge: gmMPlayerActionEdge,
             onTap: onTap,
-            minHeight: gmTargetHero,
+            minHeight: minHeight,
             padding: const EdgeInsets.symmetric(
               horizontal: gmMSheetInset,
               vertical: gmMStackTight,
@@ -478,6 +497,7 @@ class MomentsPrimaryButton extends StatelessWidget {
               child: _IconLabel(
                 label: label,
                 icon: icon,
+                gap: gmMButtonGap,
                 style: Theme.of(context).textTheme.labelLarge,
                 cap: gmMCapButton,
                 color: scheme.onPrimary,
@@ -540,6 +560,7 @@ class MomentsOutlineButton extends StatelessWidget {
     this.onTap,
     this.icon,
     this.compact = false,
+    this.alternative,
   });
 
   final String label;
@@ -547,12 +568,33 @@ class MomentsOutlineButton extends StatelessWidget {
   final GmMIcon? icon;
   final bool compact;
 
+  /// The other label of a button that changes its words ("Show" for "Hide"):
+  /// it keeps the room of the wider one, so a touch never changes its size.
+  final String? alternative;
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final player = _isPlayer(context);
     final color = player ? scheme.onSurfaceVariant : scheme.primary;
+    // The same label size and weight as the filled button.
+    final style = compact
+        ? Theme.of(context).textTheme.labelSmall
+        : Theme.of(context).textTheme.labelLarge;
+    final cap = compact ? gmMCapSmall : gmMCapButton;
+    final other = alternative;
     return _Pressable(
+      minWidth: other == null
+          ? gmTargetPrimary
+          : math.max(
+              gmTargetPrimary,
+              2 * (gmMChipInsetX + gmMStrokeControl) +
+                  (icon == null ? 0 : gmMIconSize + gmMStackTight) +
+                  math.max(
+                    momentsLineWidth(context, label, style, cap),
+                    momentsLineWidth(context, other, style, cap),
+                  ),
+            ),
       fill: player ? scheme.surfaceContainerHigh : scheme.surface,
       pressedFill: player ? scheme.surface : scheme.primaryContainer,
       outline: color,
@@ -566,11 +608,8 @@ class MomentsOutlineButton extends StatelessWidget {
         child: _IconLabel(
           label: label,
           icon: icon,
-          // The same label size and weight as the filled button.
-          style: compact
-              ? Theme.of(context).textTheme.labelSmall
-              : Theme.of(context).textTheme.labelLarge,
-          cap: compact ? gmMCapSmall : gmMCapButton,
+          style: style,
+          cap: cap,
           color: color,
         ),
       ),
@@ -637,14 +676,18 @@ class MomentsChip extends StatelessWidget {
   }
 }
 
-/// A round icon-only player button (Back over a picture): sheet green with
-/// a raised-green ledge, 64 across, announced as a button named by [label].
+/// A round icon-only player button (Close, Look closer): sheet green with a
+/// raised-green ledge, 64 across, announced as a button named by [label].
+///
+/// [outlined] draws it as the outlined button beside a main one (Previous):
+/// raised green in a 2 pt outline, without the ledge.
 class MomentsRoundIconButton extends StatelessWidget {
   const new({
     required this.icon,
     required this.label,
     required this.onTap,
     super.key,
+    this.outlined = false,
   });
 
   final GmMIcon icon;
@@ -652,23 +695,23 @@ class MomentsRoundIconButton extends StatelessWidget {
   /// The spoken name; the icon is silent.
   final String label;
   final VoidCallback? onTap;
+  final bool outlined;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final color = outlined ? scheme.onSurfaceVariant : scheme.onSurface;
     return _Pressable(
-      fill: scheme.surface,
-      pressedFill: scheme.surfaceContainerHigh,
-      edge: scheme.surfaceContainerHigh,
+      fill: outlined ? scheme.surfaceContainerHigh : scheme.surface,
+      pressedFill: outlined ? scheme.surface : scheme.surfaceContainerHigh,
+      edge: outlined ? null : scheme.surfaceContainerHigh,
+      outline: outlined ? color : null,
       onTap: onTap,
       minHeight: gmTargetHero,
       minWidth: gmTargetHero,
       semanticsLabel: label,
       excludeChildSemantics: true,
-      child: Center(
-        widthFactor: 1,
-        child: MomentsIcon(icon, color: scheme.onSurface),
-      ),
+      child: Center(widthFactor: 1, child: MomentsIcon(icon, color: color)),
     );
   }
 }
@@ -2006,6 +2049,8 @@ class MomentsCarerButton extends StatelessWidget {
     final line = danger ? scheme.error : scheme.primary;
     // A main button that waits (its label says for what) is plain sand.
     final waiting = onTap == null && !outlined;
+    // Whatever removes something has the bin beside its words.
+    final icon = this.icon ?? (danger ? GmMIcon.trash : null);
     final color = waiting
         ? scheme.onSurfaceVariant
         : outlined

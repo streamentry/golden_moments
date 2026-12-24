@@ -174,7 +174,7 @@ class _MomentsLibraryPageState extends State<MomentsLibraryPage> {
             _spaced(
               MomentsCarerButton(
                 label: l10n.momentsLibraryClear,
-                outlined: true,
+                danger: true,
                 onTap: () => unawaited(_clear()),
               ),
             ),

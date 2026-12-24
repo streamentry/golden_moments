@@ -413,6 +413,7 @@ class _MomentsPhotosPageState extends State<MomentsPhotosPage> {
                 actions: [
                   MomentsCarerButton(
                     label: l10n.photosRecoveredConfirm,
+                    icon: GmMIcon.plus,
                     onTap: () => unawaited(_album.addRecovered()),
                   ),
                   MomentsCarerButton(
@@ -457,6 +458,7 @@ class _MomentsPhotosPageState extends State<MomentsPhotosPage> {
       if (!full && !asks) ...[
         MomentsCarerButton(
           label: adding ? l10n.momentsPhotosAdding : l10n.photosChoosePhotos,
+          icon: GmMIcon.photo,
           onTap: adding ? null : () => unawaited(_album.choose()),
         ),
         SizedBox(height: photos.isEmpty ? gmMSheetInset : gmMStackTight),
@@ -514,11 +516,13 @@ class _MomentsPhotosPageState extends State<MomentsPhotosPage> {
           if (again)
             MomentsCarerButton(
               label: l10n.commonTryAgain,
+              icon: GmMIcon.refresh,
               onTap: () => unawaited(_album.load()),
             ),
           if (_album.canRecover)
             MomentsCarerButton(
               label: l10n.photosShowMyPhotos,
+              icon: GmMIcon.photo,
               outlined: true,
               onTap: _recover,
             ),
@@ -560,6 +564,7 @@ Widget _unsavedNotice(AppLocalizations l10n, _Album album) => MomentsNotice(
   actions: [
     MomentsCarerButton(
       label: l10n.commonTryAgain,
+      icon: GmMIcon.refresh,
       onTap: () => unawaited(album.saveEdits()),
     ),
   ],

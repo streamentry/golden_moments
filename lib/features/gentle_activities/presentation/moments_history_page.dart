@@ -151,7 +151,7 @@ class _MomentsHistoryPageState extends State<MomentsHistoryPage> {
           if (!empty)
             MomentsCarerButton(
               label: l10n.wellbeingProgressClear,
-              outlined: true,
+              danger: true,
               onTap: () => unawaited(_clear(history)),
             ),
         ],

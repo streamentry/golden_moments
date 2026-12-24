@@ -11,16 +11,17 @@ const momentsVegScene = AssetImage('assets/images/moments/scene_veg.jpg');
 
 /// A picture moment of the Today session (`GM_REDESIGN`): the scene, a
 /// round label, an optional title, one conversation idea and one button on
-/// to the next step. A round "Take a break" button sits at the picture's
-/// bottom-end corner. Nothing here is marked, timed or counted; every step
-/// forward is a tap. The caller wraps it in the player theme and owns the
-/// navigation.
+/// to the next step. Take a break sits at the picture's top-start corner, in
+/// the same place as on the board. Nothing here is marked, timed or counted;
+/// every step forward is a tap. The caller wraps it in the player theme and
+/// owns the navigation.
 class MomentsPictureMomentView extends StatefulWidget {
   const new({
     required this.scene,
     required this.roundLabel,
     required this.idea,
     required this.primaryLabel,
+    required this.primaryIcon,
     required this.onPrimary,
     required this.onTakeBreak,
     super.key,
@@ -44,6 +45,7 @@ class MomentsPictureMomentView extends StatefulWidget {
   /// The full idea sentence ("Ask: “…”").
   final String idea;
   final String primaryLabel;
+  final GmMIcon primaryIcon;
   final VoidCallback onPrimary;
   final VoidCallback onTakeBreak;
 
@@ -71,13 +73,11 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
       scene: widget.scene,
       foil: widget.foil,
       livePicture: widget.livePicture,
-      cornerActions: [
-        MomentsRoundIconButton(
-          icon: GmMIcon.pause,
-          label: l10n.momentsTakeABreak,
-          onTap: widget.onTakeBreak,
-        ),
-      ],
+      topAction: MomentsSecondaryButton(
+        icon: GmMIcon.pause,
+        label: l10n.momentsTakeABreak,
+        onTap: widget.onTakeBreak,
+      ),
       children: [
         MomentsCappedText(
           widget.roundLabel,
@@ -107,6 +107,7 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
             action: MomentsOutlineButton(
               compact: true,
               label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              alternative: _ideaOpen ? l10n.momentsShow : l10n.momentsHide,
               onTap: () => setState(() => _ideaOpen = !_ideaOpen),
             ),
           ),
@@ -114,6 +115,7 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(
           label: widget.primaryLabel,
+          icon: widget.primaryIcon,
           onTap: widget.onPrimary,
         ),
       ],
@@ -122,8 +124,8 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
 }
 
 /// The end of the Today session (`GM_REDESIGN`): the garden scene, one
-/// sentence, three small pictures of where the session went, Back to home
-/// and One more round. No score, no count, no streak, and the sentence is
+/// sentence, three small pictures of where the session went, Home and One
+/// more round. No score, no count, no streak, and the sentence is
 /// the same at every time of day. The caller wraps it in the player theme
 /// and owns the navigation.
 ///
@@ -138,11 +140,13 @@ class MomentsSessionEndView extends StatelessWidget {
     this.title,
     this.cards,
     this.primaryLabel,
+    this.primaryIcon = GmMIcon.home,
     this.secondaryLabel,
+    this.secondaryIcon = GmMIcon.plus,
     this.foil = false,
   });
 
-  /// The primary button ("Back to home" unless [primaryLabel] says else).
+  /// The primary button ("Home" unless [primaryLabel] says else).
   final VoidCallback onBackToHome;
 
   /// The outline button ("One more round" unless [secondaryLabel] says else).
@@ -153,7 +157,9 @@ class MomentsSessionEndView extends StatelessWidget {
   final String? title;
   final List<({String label, ImageProvider image})>? cards;
   final String? primaryLabel;
+  final GmMIcon primaryIcon;
   final String? secondaryLabel;
+  final GmMIcon secondaryIcon;
 
   /// A scene with sound and movement: the picture gets the foil.
   final bool foil;
@@ -229,14 +235,18 @@ class MomentsSessionEndView extends StatelessWidget {
           ),
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(
-          label: primaryLabel ?? l10n.momentsBackToHome,
+          label: primaryLabel ?? l10n.momentsHome,
+          icon: primaryIcon,
           onTap: onBackToHome,
         ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: secondaryLabel ?? l10n.momentsOneMoreRound,
-          onTap: onOneMoreRound,
-        ),
+        MomentsButtonRow([
+          MomentsRowButton(
+            label: secondaryLabel ?? l10n.momentsOneMoreRound,
+            icon: secondaryIcon,
+            onTap: onOneMoreRound,
+          ),
+        ]),
       ],
     );
   }

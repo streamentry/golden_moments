@@ -40,6 +40,13 @@ class MomentsStatusBar extends StatelessWidget {
   );
 }
 
+/// The room under the last button of a player screen: clear of the Home bar
+/// where the device has one, the usual inset where it has none.
+double momentsBottomInset(BuildContext context) {
+  final safe = MediaQuery.paddingOf(context).bottom;
+  return safe > 0 ? math.max(safe, gmMHomeBarRoom) : gmMSheetInset;
+}
+
 /// How much room a Moments screen has: a phone, or a tablet held upright or
 /// on its side. Decided from the size the app really has (so Split View on
 /// an iPad counts as a phone when the window is narrow).

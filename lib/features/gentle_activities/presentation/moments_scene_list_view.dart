@@ -12,7 +12,7 @@ enum MomentsThemeActivity { picturePairs, lookTogether }
 
 /// The Moments "Choose a scene" screen (`GM_REDESIGN`).
 ///
-/// A Back button, the activity's name, the title, then every theme in
+/// The way out (Home), the activity's name, the title, then every theme in
 /// [themes] order with its name and its six scenes as cards, two to a row on
 /// a phone and three on an iPad, in one scrolling list. A scene whose
 /// pictures are not in the app yet says "Coming soon" and cannot be opened.
@@ -32,11 +32,15 @@ class MomentsSceneListView extends StatelessWidget {
     this.scenesOf = momentsScenesOf,
     this.favorites = const [],
     this.familyPhotos,
+    this.fromCarer = false,
     super.key,
   });
 
   final MomentsThemeActivity activity;
   final VoidCallback onBack;
+
+  /// Opened from a carer page: the way out says so instead of Home.
+  final bool fromCarer;
   final ValueChanged<MomentsScene> onChoose;
   final List<MomentsTheme> themes;
 
@@ -207,9 +211,9 @@ class MomentsSceneListView extends StatelessWidget {
     ];
     final back = Align(
       alignment: AlignmentDirectional.centerStart,
-      child: MomentsSecondaryButton(
-        label: l10n.commonBack,
-        icon: GmMIcon.arrowLeft,
+      child: MomentsExitButton(
+        label: fromCarer ? l10n.momentsCarerArea : l10n.momentsHome,
+        icon: fromCarer ? GmMIcon.carer : GmMIcon.home,
         onTap: onBack,
       ),
     );

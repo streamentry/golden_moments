@@ -1052,6 +1052,13 @@ const double gmMLedge = 4; // hard bottom edge on every Moments pressable block
 const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
 // Idle-hint fade for the other tiles: still clearly visible and tappable.
 const double gmMDimmedOpacity = 0.45;
+
+/// The least room under the last button of a screen with a Home bar: 20 above
+/// the bar, whose top edge is 13 from the bottom of the screen.
+const double gmMHomeBarRoom = 33;
+
+/// The heart on a picture card is drawn this large; it takes touches on 56.
+const double gmMHeartSize = 44;
 // The player's main button never stretches past this on a wide phone; on an
 // iPad every button is the full width of its (already narrow) column.
 const double gmMButtonMaxWidth = 400;

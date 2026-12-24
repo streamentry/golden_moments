@@ -2,6 +2,7 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -46,7 +47,7 @@ class MomentsPairsView extends StatelessWidget {
     required this.onDone,
     super.key,
     this.finishKey,
-    this.roundLabel,
+    this.round,
     this.onCarryOn,
     this.showIdeas = true,
     this.previewing = false,
@@ -73,10 +74,11 @@ class MomentsPairsView extends StatelessWidget {
   /// Placed on the end buttons, so the page can bring them into view.
   final Key? finishKey;
 
-  /// Today session: the chip "Round 1 of 3" at the top end.
-  final String? roundLabel;
+  /// In a session: which of its [todayRoundCount] rounds this is, shown at the
+  /// top end as dots and "1 of 3".
+  final int? round;
 
-  /// Today session: when set, a finished board offers only "Carry on".
+  /// Today session: when set, a finished board offers only "Continue".
   final VoidCallback? onCarryOn;
 
   /// False when a carer turned conversation ideas off.
@@ -158,6 +160,7 @@ class MomentsPairsView extends StatelessWidget {
             action: MomentsOutlineButton(
               compact: true,
               label: ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              alternative: ideaOpen ? l10n.momentsShow : l10n.momentsHide,
               onTap: onToggleIdea,
             ),
           )
@@ -260,6 +263,7 @@ class MomentsPairsView extends StatelessWidget {
                             action: MomentsOutlineButton(
                               compact: true,
                               label: l10n.momentsHide,
+                              alternative: l10n.momentsShow,
                               onTap: onToggleIdea,
                             ),
                           ),
@@ -317,12 +321,12 @@ class MomentsPairsView extends StatelessWidget {
                       // a little further below.
                       // On iPad the hi-fi keeps 24 from the sides.
                       padding: EdgeInsets.fromLTRB(
-                        tablet ? gmMSheetInset : gmMBoxInset,
+                        _topInset(tablet),
                         gmMStackTight,
-                        tablet ? gmMSheetInset : gmMBoxInset,
+                        _topInset(tablet),
                         gmMSheetInset,
                       ),
-                      child: _topRow(l10n),
+                      child: _topRow(l10n, width - 2 * _topInset(tablet)),
                     ),
                   ),
                 ),
@@ -358,8 +362,13 @@ class MomentsPairsView extends StatelessWidget {
                                 child: LayoutBuilder(
                                   builder: (context, area) =>
                                       SingleChildScrollView(
-                                        padding: const EdgeInsets.all(
+                                        padding: EdgeInsets.fromLTRB(
                                           gmMSheetInset,
+                                          gmMSheetInset,
+                                          gmMSheetInset,
+                                          dockedIdea == null
+                                              ? gmMSheetInset
+                                              : momentsBottomInset(context),
                                         ),
                                         child: dockedIdea == null
                                             ? Column(
@@ -372,7 +381,10 @@ class MomentsPairsView extends StatelessWidget {
                                                   minHeight: max(
                                                     0,
                                                     area.maxHeight -
-                                                        gmMSheetInset * 2,
+                                                        gmMSheetInset -
+                                                        momentsBottomInset(
+                                                          context,
+                                                        ),
                                                   ),
                                                 ),
                                                 // The board sits centred above
@@ -403,11 +415,11 @@ class MomentsPairsView extends StatelessWidget {
                               ),
                               if (finish != null && !finishDocked)
                                 Padding(
-                                  padding: const EdgeInsets.fromLTRB(
+                                  padding: EdgeInsets.fromLTRB(
                                     gmMSheetInset,
                                     0,
                                     gmMSheetInset,
-                                    gmMSheetInset,
+                                    momentsBottomInset(context),
                                   ),
                                   child: Center(
                                     child: SizedBox(
@@ -440,47 +452,49 @@ class MomentsPairsView extends StatelessWidget {
       key: placeholder ? null : finishKey,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: onCarryOn != null
-          ? [MomentsPrimaryButton(label: l10n.momentsCarryOn, onTap: onCarryOn)]
+          ? [
+              MomentsPrimaryButton(
+                label: l10n.momentsContinue,
+                icon: GmMIcon.play,
+                onTap: onCarryOn,
+              ),
+            ]
           : [
               MomentsPrimaryButton(
                 label: l10n.commonPlayAgain,
+                icon: GmMIcon.restart,
                 onTap: onPlayAgain,
               ),
               const SizedBox(height: gmMBoxInset),
-              MomentsOutlineButton(label: l10n.commonDoneForNow, onTap: onDone),
+              MomentsOutlineButton(
+                label: l10n.commonDoneForNow,
+                icon: GmMIcon.check,
+                onTap: onDone,
+              ),
             ],
     );
   }
 
-  /// "Take a break" at the start; in a Today round the chip "Round 1 of 3"
-  /// at the end, wrapping under it when the line is too narrow. The chip is
-  /// as tall as the button and shares its centre line.
-  Widget _topRow(AppLocalizations l10n) {
-    final breakButton = MomentsSecondaryButton(
-      label: l10n.momentsTakeABreak,
-      icon: GmMIcon.pause,
-      onTap: onTakeBreak,
-    );
-    final label = roundLabel;
-    if (label == null) {
-      return Row(children: [Flexible(child: breakButton)]);
-    }
-    return Wrap(
-      alignment: WrapAlignment.spaceBetween,
-      crossAxisAlignment: WrapCrossAlignment.center,
-      spacing: gmMBoxInset,
-      runSpacing: gmMBoxInset,
-      children: [
-        breakButton,
-        // The button's ledge is part of its height; the chip gets the same
-        // room below, so the two pills sit on one centre line.
-        Padding(
-          padding: const EdgeInsets.only(bottom: gmMLedge),
-          child: MomentsChip(label: label, minHeight: gmTargetPrimary),
-        ),
-      ],
-    );
-  }
+  /// How far the top bar is from the sides.
+  static double _topInset(bool tablet) => tablet ? gmMSheetInset : gmMBoxInset;
+
+  MomentsRound? _round(AppLocalizations l10n) => switch (round) {
+    null => null,
+    final current => MomentsRound(
+      current: current,
+      total: todayRoundCount,
+      label: l10n.momentsCountOf(current, todayRoundCount),
+      spoken: l10n.momentsRoundOf(current, todayRoundCount),
+    ),
+  };
+
+  /// "Take a break" at the start; in a session the round at the end.
+  Widget _topRow(AppLocalizations l10n, double width) => MomentsPlayBar(
+    breakLabel: l10n.momentsTakeABreak,
+    onBreak: onTakeBreak,
+    round: _round(l10n),
+    width: width,
+  );
 
   /// Height everything but the board takes while playing, so the board can
   /// fill the rest. Measured at the text size in use with the idea open
@@ -511,14 +525,15 @@ class MomentsPairsView extends StatelessWidget {
       return height;
     }
 
-    final label = measure(
-      l10n.momentsTakeABreak,
-      theme.textTheme.titleMedium,
-      inner,
-      gmMCapLabel,
-    );
+    final tablet = MomentsFormFactor.from(context).isTablet;
     final topRow =
-        gmMBoxInset * 2 + max(gmTargetPrimary, label + gmMStackTight * 2);
+        gmMBoxInset * 2 +
+        MomentsPlayBar.heightOf(
+          context,
+          breakLabel: l10n.momentsTakeABreak,
+          round: _round(l10n),
+          width: width - 2 * _topInset(tablet),
+        );
     final heading = [
       l10n.momentsPairsTitle,
       l10n.momentsPairsLookAgain,
@@ -548,7 +563,7 @@ class MomentsPairsView extends StatelessWidget {
         : max(
                 gmTargetHero,
                 measure(
-                      l10n.momentsCarryOn,
+                      l10n.momentsContinue,
                       theme.textTheme.labelLarge,
                       inner,
                       gmMCapButton,
@@ -556,7 +571,7 @@ class MomentsPairsView extends StatelessWidget {
                     gmMStackTight * 2,
               ) +
               gmMLedge +
-              gmMSheetInset;
+              momentsBottomInset(context);
     return topRow +
         gmMSheetInset * 2 +
         heading.reduce(max) +

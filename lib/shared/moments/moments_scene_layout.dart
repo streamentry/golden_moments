@@ -2,7 +2,6 @@ import 'dart:math' as math;
 
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_foil.dart';
-import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_loading_widgets.dart';
 import 'package:golden_moments/shared/moments/moments_top_blur.dart';
@@ -27,15 +26,14 @@ const double momentsSceneMinFraction = 0.35;
 /// sheet when [sceneFit] is not cover). On an iPad on its side the
 /// screen splits 50/50: the picture on the start half, the content on the
 /// sheet colour on the other half in a column at most
-/// [gmMTabletSideColumn] wide, centred in that half. Back and the corner
-/// actions stay on the picture.
+/// [gmMTabletSideColumn] wide, centred in that half. [topAction] stays on the
+/// picture.
 ///
 /// A square drawing can be shown whole: pass [sceneFit] `BoxFit.contain`
 /// and a [sceneBackground] colour. With [sceneLabel] the picture is named
-/// for screen readers; without it the picture is decorative. With [onBack]
-/// a round Back button sits at the picture's top-start corner, spoken as
-/// [backLabel]. [cornerActions] are stacked at the picture's bottom-end
-/// corner (a round "Take a break" button, for example).
+/// for screen readers; without it the picture is decorative. [topAction] is
+/// the one button over the picture, at its top-start corner: the way out or
+/// Take a break.
 ///
 /// It sets no theme: callers wrap it in the player theme. The [children]
 /// are measured with intrinsic sizes, so they must not contain a
@@ -50,16 +48,11 @@ class MomentsSceneLayout extends StatelessWidget {
     this.sceneOpacity = 1,
     this.sceneLabel,
     this.livePicture,
-    this.onBack,
-    this.backLabel,
-    this.cornerActions = const [],
+    this.topAction,
     this.foil = false,
     this.holdButtons = false,
     this.pictureArea,
-  }) : assert(
-         onBack == null || backLabel != null,
-         'A Back button needs its spoken label.',
-       );
+  });
 
   final ImageProvider scene;
   final List<Widget> children;
@@ -78,12 +71,10 @@ class MomentsSceneLayout extends StatelessWidget {
   /// Shown in place of [scene] when the scene has a living version (sound
   /// and movement); [scene] stays its still picture.
   final Widget? livePicture;
-  final VoidCallback? onBack;
-  final String? backLabel;
 
-  /// Widgets stacked, in order from the top, at the picture's bottom-end
-  /// corner.
-  final List<Widget> cornerActions;
+  /// The one button at the picture's top start: the way out
+  /// (`MomentsExitButton`) or, during a session, Take a break.
+  final Widget? topAction;
 
   /// The scene has its own sound and movement (DESIGN.md › Pictures with
   /// sound and movement): on a phone a foil edge on the picture, fading in
@@ -97,9 +88,9 @@ class MomentsSceneLayout extends StatelessWidget {
   /// centred.
   final bool holdButtons;
 
-  /// Takes the place of the picture, with its Back button and corner actions,
-  /// on [sceneBackground] (a family photo shown whole). It is measured with
-  /// intrinsic sizes, like the [children].
+  /// Takes the place of the picture and [topAction], on [sceneBackground] (a
+  /// family photo shown whole). It is measured with intrinsic sizes, like the
+  /// [children].
   final Widget? pictureArea;
 
   @override
@@ -117,7 +108,7 @@ class MomentsSceneLayout extends StatelessWidget {
     return MomentsStatusBar(overPicture: true, child: page);
   }
 
-  /// The picture's Back button and corner actions, laid over it.
+  /// The picture with [topAction] laid over it.
   Widget _pictureStack(
     BuildContext context, {
     required bool rounded,
@@ -143,24 +134,14 @@ class MomentsSceneLayout extends StatelessWidget {
       children: [
         if (withPicture) _picture(rounded: rounded),
         if (withPicture) ...const [MomentsTopBlur(), MomentsTopShade()],
-        if (onBack != null)
+        if (topAction != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
             start: gmMBoxInset,
-            child: MomentsRoundIconButton(
-              icon: GmMIcon.arrowLeft,
-              label: backLabel!,
-              onTap: onBack,
-            ),
-          ),
-        if (cornerActions.isNotEmpty)
-          PositionedDirectional(
-            bottom: gmMBoxInset,
             end: gmMBoxInset,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              spacing: gmMBoxInset,
-              children: cornerActions,
+            child: Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: topAction,
             ),
           ),
       ],
@@ -168,8 +149,8 @@ class MomentsSceneLayout extends StatelessWidget {
   }
 
   /// iPad upright: the picture behind everything, the content on a sheet
-  /// docked at the bottom centre. Back and the corner actions sit on the
-  /// picture above the sheet. Too little room scrolls the page.
+  /// docked at the bottom centre. [topAction] sits on the picture above the
+  /// sheet. Too little room scrolls the page.
   Widget _docked(BuildContext context) {
     final whole = sceneFit != BoxFit.cover || pictureArea != null;
     return Stack(
@@ -262,11 +243,11 @@ class MomentsSceneLayout extends StatelessWidget {
                   ),
                 ),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(
+                  padding: EdgeInsets.fromLTRB(
                     gmMSheetInset,
                     gmMSheetInset,
                     gmMSheetInset,
-                    gmMSheetInset,
+                    momentsBottomInset(context),
                   ),
                   child: Center(
                     child: ConstrainedBox(
@@ -325,10 +306,10 @@ class MomentsSceneLayout extends StatelessWidget {
                       gmMSheetInset,
                       holdButtons
                           ? math.max(
-                              gmMSheetInset,
+                              momentsBottomInset(context),
                               viewport.maxHeight / 2 - gmMTabletSideHold,
                             )
-                          : gmMSheetInset,
+                          : momentsBottomInset(context),
                     ),
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(

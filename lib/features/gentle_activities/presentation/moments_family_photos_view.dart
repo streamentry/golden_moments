@@ -19,7 +19,7 @@ import 'package:provider/provider.dart';
 
 /// Looking at the family photos together (`GM_REDESIGN`): one whole photo at
 /// a time, its caption if the carer wrote one, and a question to ask out
-/// loud. A photo can be hidden on the spot, and that can be taken back.
+/// loud. A photo can be hidden from Look closer, and that can be taken back.
 /// Nobody has to name or remember anyone; Finish on the last photo records
 /// the day in History.
 class MomentsFamilyPhotosView extends StatefulWidget {
@@ -227,12 +227,18 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
                 gmMCarerStackedScale);
     final message = _message(context);
     final image = FileImage(photo.file);
-    void closer() => Navigator.of(context).push(
-      MomentsPlayerRoute<void>(
-        builder: (_) =>
-            MomentsPhotoCloser(photo: image, spoken: photo.spoken(l10n)),
-      ),
-    );
+    Future<void> closer() async {
+      final hide = await Navigator.of(context).push(
+        MomentsPlayerRoute<bool>(
+          builder: (_) =>
+              MomentsPhotoCloser(photo: image, spoken: photo.spoken(l10n)),
+        ),
+      );
+      if ((hide ?? false) && mounted) await _hide();
+    }
+
+    // Opened straight from a carer page, or from the list of pictures.
+    final fromCarer = widget.onChooseScene != null;
     return MomentsSceneLayout(
       scene: image,
       sceneBackground: theme.colorScheme.surfaceContainerLowest,
@@ -240,21 +246,13 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
       pictureArea: MomentsPhotoArea(
         photo: image,
         spoken: photo.spoken(l10n),
-        backLabel: l10n.commonBack,
-        onBack: () => Navigator.of(context).pop(),
-        onPhotoTap: closer,
-        actions: [
-          MomentsRoundIconButton(
-            icon: GmMIcon.expand,
-            label: l10n.momentsLookCloser,
-            onTap: closer,
-          ),
-          MomentsOutlineButton(
-            compact: true,
-            label: l10n.togetherHidePicture,
-            onTap: () => unawaited(_hide()),
-          ),
-        ],
+        exit: MomentsExitButton(
+          label: fromCarer ? l10n.momentsCarerArea : l10n.momentsAllPictures,
+          icon: fromCarer ? GmMIcon.carer : GmMIcon.themes,
+          onTap: () => Navigator.of(context).pop(),
+        ),
+        closerLabel: l10n.momentsLookCloser,
+        onCloser: () => unawaited(closer()),
       ),
       children: [
         Semantics(
@@ -297,6 +295,7 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
             action: MomentsOutlineButton(
               compact: true,
               label: open ? l10n.momentsHide : l10n.momentsShow,
+              alternative: open ? l10n.momentsShow : l10n.momentsHide,
               onTap: () => setState(() => _ideaOpen = !open),
             ),
           ),
@@ -305,6 +304,7 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
         MomentsStepButtons(
           previousLabel: l10n.togetherPrevious,
           nextLabel: last ? l10n.momentsFinish : l10n.togetherNext,
+          otherNextLabel: last ? l10n.togetherNext : l10n.momentsFinish,
           nextIcon: last ? GmMIcon.check : GmMIcon.arrowRight,
           onPrevious: _index == 0 ? null : () => _show(_index - 1),
           onNext: () => unawaited(_next()),
@@ -369,15 +369,20 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
           label: done == null
               ? l10n.momentsChooseAnotherScene
               : l10n.commonDone,
+          icon: done == null ? GmMIcon.themes : GmMIcon.check,
           onTap: done ?? _chooseScene,
         ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: done == null
-              ? l10n.momentsBackToHome
-              : l10n.momentsChooseAnotherScene,
-          onTap: done == null ? _home : _chooseScene,
-        ),
+        MomentsButtonRow([
+          if (done == null)
+            _homeButton(l10n)
+          else
+            MomentsRowButton(
+              label: l10n.momentsChooseAnotherScene,
+              icon: GmMIcon.themes,
+              onTap: _chooseScene,
+            ),
+        ]),
       ],
     );
   }
@@ -408,24 +413,35 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
         ],
         MomentsPrimaryButton(
           label: l10n.togetherUseIncluded,
+          icon: GmMIcon.themes,
           onTap: _chooseScene,
         ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: widget.onDone == null
-              ? l10n.momentsBackToHome
-              : l10n.commonDone,
-          onTap: widget.onDone ?? _home,
-        ),
+        MomentsButtonRow([
+          if (widget.onDone case final done?)
+            MomentsRowButton(
+              label: l10n.commonDone,
+              icon: GmMIcon.check,
+              onTap: done,
+            )
+          else
+            _homeButton(l10n),
+        ]),
       ],
     );
   }
+
+  MomentsRowButton _homeButton(AppLocalizations l10n) => MomentsRowButton(
+    label: l10n.momentsHome,
+    icon: GmMIcon.home,
+    onTap: _home,
+  );
 }
 
 /// One family photo on the whole screen, without the status bar. It opens
 /// whole; Make bigger, a touch (around that spot) or two fingers enlarge it
 /// and a finger then moves it, never past the photo's edges. Close returns to
-/// the photo as it was.
+/// the photo as it was; Hide this picture returns `true`.
 class MomentsPhotoCloser extends StatefulWidget {
   const new({required this.photo, required this.spoken, super.key});
 
@@ -612,16 +628,36 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
                 PositionedDirectional(
                   top: math.max(top, safe.top) + gmMBoxInset,
                   start: gmMBoxInset,
-                  child: MomentsRoundIconButton(
-                    icon: GmMIcon.close,
-                    label: l10n.commonClose,
-                    onTap: () => Navigator.of(context).pop(),
+                  end: gmMBoxInset,
+                  child: Row(
+                    spacing: gmMBoxInset,
+                    children: [
+                      MomentsRoundIconButton(
+                        icon: GmMIcon.close,
+                        label: l10n.commonClose,
+                        onTap: () => Navigator.of(context).pop(),
+                      ),
+                      Expanded(
+                        child: Align(
+                          alignment: AlignmentDirectional.centerEnd,
+                          child: MomentsSecondaryButton(
+                            icon: GmMIcon.eyeOff,
+                            label: l10n.togetherHidePicture,
+                            // The photo's screen hides it and offers Undo.
+                            onTap: () => Navigator.of(context).pop(true),
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
                 ),
                 Positioned(
                   left: gmMBoxInset,
                   right: gmMBoxInset,
-                  bottom: safe.bottom + gmMBoxInset,
+                  bottom: math.max(
+                    safe.bottom + gmMBoxInset,
+                    momentsBottomInset(context),
+                  ),
                   child: Center(
                     child: ValueListenableBuilder(
                       valueListenable: _view,
@@ -630,6 +666,9 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
                         label: _isBig(view)
                             ? l10n.momentsMakeSmaller
                             : l10n.momentsMakeBigger,
+                        alternative: _isBig(view)
+                            ? l10n.momentsMakeBigger
+                            : l10n.momentsMakeSmaller,
                         onTap: _toggle,
                       ),
                     ),
