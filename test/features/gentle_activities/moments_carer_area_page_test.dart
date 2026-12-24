@@ -88,14 +88,14 @@ void main() {
     addTearDown(() => _photoDir.deleteSync(recursive: true));
   });
 
-  testWidgets('Done sits at the top end and the page starts at the top', (
+  testWidgets('Home sits at the top start and the page starts at the top', (
     tester,
   ) async {
     await _pump(tester, area: _area(count: () async => 3));
-    final done = tester.getRect(find.text('Done'));
+    final done = tester.getRect(find.text('Home'));
     final title = tester.getRect(find.text('Carer area'));
-    // Done hugs the end edge (24 inset plus its own padding at most).
-    expect(390 - done.right, lessThan(56), reason: '$done');
+    // Home hugs the start edge (24 inset, its own padding and its icon).
+    expect(done.left, lessThan(80), reason: '$done');
     // A short page is not centred down the screen: the title is near the top.
     expect(title.top, lessThan(200), reason: '$title');
   });
@@ -103,7 +103,7 @@ void main() {
   testWidgets('shows three groups with a value on every row', (tester) async {
     await _pump(tester, area: _area(count: () async => 3));
     expect(find.text('Carer area'), findsOneWidget);
-    expect(find.text('Done'), findsOneWidget);
+    expect(find.text('Home'), findsOneWidget);
     expect(find.text('Play'), findsOneWidget);
     expect(find.text('About them'), findsOneWidget);
     for (final row in [
@@ -163,7 +163,7 @@ void main() {
 
   testWidgets('Done returns to Home', (tester) async {
     await _pump(tester);
-    await tester.tap(find.text('Done'));
+    await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
     expect(find.text('Carer area'), findsNothing);
     expect(find.text('home'), findsOneWidget);
@@ -239,7 +239,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Carer area'));
     await tester.pumpAndSettle();
-    expect(find.text('Done'), findsOneWidget);
+    expect(find.text('Home'), findsOneWidget);
   });
 
   testWidgets('a row shows what was just changed on return', (tester) async {
@@ -282,7 +282,7 @@ void main() {
     // No photos and no interests.
     expect(find.text('Chưa có'), findsNWidgets(2));
     expect(find.text('Sở thích của họ'), findsOneWidget);
-    expect(find.text('Xong'), findsOneWidget);
+    expect(find.text('Trang chính'), findsOneWidget);
   });
 
   for (final size in carerSizes) {

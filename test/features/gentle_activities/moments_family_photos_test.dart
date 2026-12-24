@@ -114,6 +114,15 @@ Future<void> _tap(WidgetTester tester, String text, {String? then}) async {
   await tester.pump(const Duration(milliseconds: 400));
 }
 
+/// Hide this picture is inside Look closer.
+Future<void> _hide(WidgetTester tester, {String? then}) async {
+  final semantics = tester.ensureSemantics();
+  await tester.tap(find.bySemanticsLabel('Look closer'));
+  await _until(tester, () => _shows('Hide this picture'));
+  semantics.dispose();
+  await _tap(tester, 'Hide this picture', then: then);
+}
+
 /// A page above another, so Back and the end have somewhere to go.
 Future<void> _pump(
   WidgetTester tester,
@@ -447,7 +456,7 @@ void main() {
       final ids = await _save(tester, 2);
       await _note(tester, ids[0], const PhotoAnnotation(caption: 'Lake'));
       await _pump(tester, view(), until: 'Lake');
-      await _tap(tester, 'Hide this picture', then: 'Undo');
+      await _hide(tester, then: 'Undo');
       expect(find.text('Family photos · 1 of 1'), findsOneWidget);
       expect(_saved(ids[0])!.hidden, isTrue);
       await _tap(tester, 'Undo', then: 'Family photos · 1 of 2');
@@ -459,9 +468,8 @@ void main() {
     testWidgets('hiding the last photo offers a way on', (tester) async {
       await _save(tester, 1);
       await _pump(tester, view(), until: 'Family photos · 1 of 1');
-      await _tap(
+      await _hide(
         tester,
-        'Hide this picture',
         then: 'There are no pictures to look at here right now.',
       );
       expect(find.text('Look at the included pictures'), findsOneWidget);
@@ -473,7 +481,7 @@ void main() {
       await _pump(tester, view(), until: 'Family photos · 1 of 1');
       File('${_folder.path}/annotations.json')
           .writeAsStringSync('{"version":9,"photos":{}}');
-      await _tap(tester, 'Hide this picture');
+      await _hide(tester);
       await _until(
         tester,
         () => find

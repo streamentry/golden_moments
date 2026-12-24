@@ -99,8 +99,8 @@ void main() {
         final page = tester.getRect(find.byType(MomentsSupportLevelPage));
         expect(page.left, greaterThanOrEqualTo(gmMCarerListWidth));
         expect(find.text('Support level'), findsNWidgets(2));
-        // Done stays at the top end of the list pane.
-        final done = tester.getRect(find.text('Done'));
+        // Home stays at the top of the list pane.
+        final done = tester.getRect(find.text('Home'));
         expect(done.right, lessThanOrEqualTo(gmMCarerListWidth));
         expect(done.top, lessThan(80));
         expect(tester.takeException(), isNull);
@@ -120,7 +120,7 @@ void main() {
         await tester.pumpAndSettle();
         expect(find.byType(MomentsInterestsPage), findsOneWidget);
         // Still the same route: one Done goes straight back Home.
-        await tester.tap(find.text('Done'));
+        await tester.tap(find.text('Home'));
         await tester.pumpAndSettle();
         expect(find.text('home'), findsOneWidget);
       });
@@ -206,8 +206,8 @@ void main() {
         await tester.tap(find.text('Enjoying it together'));
         await tester.pumpAndSettle();
         expect(find.byType(MomentsHelpTopicPage), findsOneWidget);
-        await tester.ensureVisible(find.text('Done'));
-        await tester.tap(find.text('Done'));
+        await tester.ensureVisible(find.text('Home'));
+        await tester.tap(find.text('Home'));
         await tester.pumpAndSettle();
         expect(find.text('home'), findsOneWidget);
       });

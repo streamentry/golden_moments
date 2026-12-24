@@ -66,6 +66,7 @@ Widget _moment(BuildContext context) => MomentsPictureMomentView(
   title: context.l10n.momentsRosesTogether,
   idea: context.l10n.momentsIdeaRoses,
   primaryLabel: context.l10n.momentsNextRound,
+  primaryIcon: GmMIcon.arrowRight,
   onPrimary: () => _calls.add('primary'),
   onTakeBreak: () => _calls.add('break'),
 );
@@ -75,6 +76,7 @@ Widget _look(BuildContext context) => MomentsPictureMomentView(
   roundLabel: context.l10n.momentsRoundOf(3, 3),
   idea: context.l10n.momentsIdeaGrow,
   primaryLabel: context.l10n.momentsAllForToday,
+  primaryIcon: GmMIcon.check,
   onPrimary: () => _calls.add('primary'),
   onTakeBreak: () => _calls.add('break'),
 );
@@ -104,7 +106,7 @@ void main() {
       expect(find.text('Next round'), findsOneWidget);
       expect(find.byType(MomentsPrimaryButton), findsOneWidget);
       // No music button, no score, no count.
-      expect(find.byType(MomentsRoundIconButton), findsOneWidget);
+      expect(find.byType(MomentsRoundIconButton), findsNothing);
     });
 
     testWidgets('Hide folds the idea and Show opens it again', (tester) async {
@@ -123,7 +125,7 @@ void main() {
     ) async {
       await _pumpHome(tester, _moment);
       await tester.tap(find.text('Next round'));
-      await tester.tap(find.byType(MomentsRoundIconButton));
+      await tester.tap(find.text('Take a break'));
       expect(_calls, ['primary', 'break']);
     });
 
@@ -142,7 +144,7 @@ void main() {
           hasTapAction: true,
         ),
       );
-      final size = tester.getSize(find.byType(MomentsRoundIconButton));
+      final size = tester.getSize(find.byType(MomentsSecondaryButton));
       expect(size.shortestSide, greaterThanOrEqualTo(gmTargetPrimary));
       handle.dispose();
     });
@@ -203,19 +205,20 @@ void main() {
       expect(sheet.width, gmMTabletSheetWidth);
       expect(sheet.center.dx, closeTo(410, 1));
       expect(button.center.dx, closeTo(410, 1));
-      // Take a break stays on the picture, at its bottom end.
-      var corner = tester.getRect(find.byType(MomentsRoundIconButton));
-      expect(corner.right, greaterThan(820 - 40));
+      // Take a break stays on the picture, at its top start.
+      var corner = tester.getRect(find.byType(MomentsSecondaryButton));
+      expect(corner.left, lessThan(40));
+      expect(corner.top, lessThan(80));
       expect(corner.bottom, lessThan(button.top));
 
       await _pumpHome(tester, _moment, size: const Size(1180, 820));
       button = tester.getRect(find.byType(MomentsPrimaryButton));
       expect(button.left, greaterThanOrEqualTo(590));
       expect(button.width, lessThanOrEqualTo(gmMTabletSideColumn));
-      corner = tester.getRect(find.byType(MomentsRoundIconButton));
+      corner = tester.getRect(find.byType(MomentsSecondaryButton));
       expect(corner.right, lessThanOrEqualTo(590));
-      expect(corner.right, greaterThan(590 - 40));
-      expect(corner.bottom, greaterThan(820 - 40));
+      expect(corner.left, lessThan(40));
+      expect(corner.top, lessThan(80));
       expect(tester.takeException(), isNull);
     });
 
@@ -254,7 +257,7 @@ void main() {
       expect(find.text('Roses'), findsOneWidget);
       expect(find.text('Shed'), findsOneWidget);
       expect(find.text('Vegetables'), findsOneWidget);
-      expect(find.text('Back to home'), findsOneWidget);
+      expect(find.text('Home'), findsOneWidget);
       expect(find.text('One more round'), findsOneWidget);
       expect(find.byType(MomentsPrimaryButton), findsOneWidget);
       // The three pictures are not buttons.
@@ -263,7 +266,7 @@ void main() {
 
     testWidgets('the two buttons call back', (tester) async {
       await _pumpHome(tester, _end);
-      await tester.tap(find.text('Back to home'));
+      await tester.tap(find.text('Home'));
       await tester.tap(find.text('One more round'));
       expect(_calls, ['home', 'more']);
     });
@@ -296,7 +299,7 @@ void main() {
       expect(find.text('Hoa hồng'), findsOneWidget);
       expect(find.text('Nhà kho'), findsOneWidget);
       expect(find.text('Rau củ'), findsOneWidget);
-      expect(find.text('Về trang chính'), findsOneWidget);
+      expect(find.text('Trang chính'), findsOneWidget);
       expect(find.text('Thêm một vòng'), findsOneWidget);
     });
 
@@ -315,12 +318,12 @@ void main() {
             );
             expect(tester.takeException(), isNull);
             await tester.scrollUntilVisible(
-              find.byType(MomentsOutlineButton),
+              find.byType(MomentsButtonRow),
               100,
               scrollable: find.byType(Scrollable).first,
             );
             expect(
-              find.byType(MomentsOutlineButton).hitTestable(),
+              find.byType(MomentsButtonRow).hitTestable(),
               findsOneWidget,
             );
             // A name never breaks inside a word: every name is one line,

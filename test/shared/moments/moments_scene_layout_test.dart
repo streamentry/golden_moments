@@ -279,8 +279,13 @@ void main() {
             sceneFit: BoxFit.contain,
             sceneBackground: gmMPlayerTextSecondary,
             sceneLabel: sceneLabel,
-            onBack: onBack,
-            backLabel: 'Back',
+            topAction: onBack == null
+                ? null
+                : MomentsExitButton(
+                    label: 'Home',
+                    icon: GmMIcon.home,
+                    onTap: onBack,
+                  ),
             children: [MomentsPrimaryButton(label: 'First', onTap: () {})],
           ),
         ),
@@ -311,29 +316,27 @@ void main() {
       handle.dispose();
     });
 
-    testWidgets('Back is a round 60+ button at the picture corner', (
+    testWidgets('the way out is a labelled 56+ button at the corner', (
       tester,
     ) async {
       var backs = 0;
       await pumpWith(tester, onBack: () => backs++);
-      final button = find.byType(MomentsRoundIconButton);
+      final button = find.byType(MomentsSecondaryButton);
       final size = tester.getSize(button);
-      expect(size.width, greaterThanOrEqualTo(60));
-      expect(size.height, greaterThanOrEqualTo(60));
+      expect(size.height, greaterThanOrEqualTo(gmTargetPrimary));
+      expect(find.text('Home'), findsOneWidget);
       expect(tester.getTopLeft(button).dx, lessThan(32));
       await tester.tap(button);
       expect(backs, 1);
     });
 
-    testWidgets('no Back button unless asked for', (tester) async {
+    testWidgets('no way out unless asked for', (tester) async {
       await pumpWith(tester);
-      expect(find.byType(MomentsRoundIconButton), findsNothing);
+      expect(find.byType(MomentsExitButton), findsNothing);
     });
   });
 
-  testWidgets('cornerActions sit at the picture bottom-end corner', (
-    tester,
-  ) async {
+  testWidgets('topAction sits at the picture top-start corner', (tester) async {
     tester.view
       ..devicePixelRatio = 1
       ..physicalSize = const Size(390, 844);
@@ -351,27 +354,24 @@ void main() {
             ),
             home: MomentsSceneLayout(
               scene: momentsHomeScene,
-              cornerActions: [
-                MomentsRoundIconButton(
-                  icon: GmMIcon.pause,
-                  label: 'Take a break',
-                  onTap: () {},
-                ),
-              ],
+              topAction: MomentsSecondaryButton(
+                icon: GmMIcon.pause,
+                label: 'Take a break',
+                onTap: () {},
+              ),
               children: [MomentsPrimaryButton(label: 'First', onTap: () {})],
             ),
           ),
         ),
       );
       await tester.pump();
-      final button = tester.getRect(find.byType(MomentsRoundIconButton));
+      final button = tester.getRect(find.byType(MomentsSecondaryButton));
       final picture = tester.getRect(_scene);
-      expect(button.bottom, lessThanOrEqualTo(picture.bottom));
-      expect(button.bottom, greaterThan(picture.bottom - 2 * gmMBoxInset - 1));
+      expect(button.top, picture.top + gmMBoxInset);
       if (direction == TextDirection.ltr) {
-        expect(button.right, picture.right - gmMBoxInset);
-      } else {
         expect(button.left, picture.left + gmMBoxInset);
+      } else {
+        expect(button.right, picture.right - gmMBoxInset);
       }
       expect(tester.takeException(), isNull);
     }

@@ -93,22 +93,22 @@ void main() {
     expect(find.text('Having a rest.'), findsOneWidget);
     // Outside Today: no round line and no restart.
     expect(find.textContaining('is waiting'), findsNothing);
-    expect(find.text('Start this round again'), findsNothing);
-    expect(find.text('Carry on'), findsOneWidget);
-    expect(find.text('Go home'), findsOneWidget);
-    // One filled action, and it is Carry on.
+    expect(find.text('Restart'), findsNothing);
+    expect(find.text('Continue'), findsOneWidget);
+    expect(find.text('Home'), findsOneWidget);
+    // One filled action, and it is Continue.
     expect(find.byType(MomentsPrimaryButton), findsOneWidget);
     expect(
       find.descendant(
         of: find.byType(MomentsPrimaryButton),
-        matching: find.text('Carry on'),
+        matching: find.text('Continue'),
       ),
       findsOneWidget,
     );
-    // Carry on comes first, above Go home.
+    // Continue comes first, above Home.
     expect(
-      tester.getTopLeft(find.text('Carry on')).dy,
-      lessThan(tester.getTopLeft(find.text('Go home')).dy),
+      tester.getTopLeft(find.text('Continue')).dy,
+      lessThan(tester.getTopLeft(find.text('Home')).dy),
     );
   });
 
@@ -117,7 +117,7 @@ void main() {
   ) async {
     await _pump(tester, round: 2);
     expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
-    await tester.tap(find.text('Start this round again'));
+    await tester.tap(find.text('Restart'));
     expect(_calls, ['again']);
     // Still one filled action.
     expect(find.byType(MomentsPrimaryButton), findsOneWidget);
@@ -132,8 +132,8 @@ void main() {
 
   testWidgets('each button calls its own action', (tester) async {
     await _pump(tester);
-    await tester.tap(find.text('Carry on'));
-    await tester.tap(find.text('Go home'));
+    await tester.tap(find.text('Continue'));
+    await tester.tap(find.text('Home'));
     expect(_calls, ['carry on', 'home']);
   });
 
@@ -141,7 +141,7 @@ void main() {
     await _pump(tester, locale: const Locale('vi'));
     expect(find.text('Đang nghỉ một chút.'), findsOneWidget);
     expect(find.text('Chơi tiếp'), findsOneWidget);
-    expect(find.text('Về trang chính'), findsOneWidget);
+    expect(find.text('Trang chính'), findsOneWidget);
   });
 
   testWidgets('the title is a heading, the buttons are buttons and the '
@@ -152,7 +152,7 @@ void main() {
       tester.getSemantics(find.text('Having a rest.')),
       matchesSemantics(isHeader: true, label: 'Having a rest.'),
     );
-    for (final label in ['Carry on', 'Go home']) {
+    for (final label in ['Continue', 'Home']) {
       expect(find.bySemanticsLabel(label), findsOneWidget, reason: label);
       expect(
         tester
@@ -189,11 +189,11 @@ void main() {
           await _pump(tester, size: size, textScale: scale);
           expect(tester.takeException(), isNull);
           await tester.scrollUntilVisible(
-            find.text('Go home'),
+            find.text('Home'),
             100,
             scrollable: find.byType(Scrollable).first,
           );
-          expect(find.text('Go home').hitTestable(), findsOneWidget);
+          expect(find.text('Home').hitTestable(), findsOneWidget);
         });
       }
     }
@@ -210,8 +210,8 @@ void main() {
 
     testWidgets('on a phone at 100% nothing needs scrolling', (tester) async {
       await _pump(tester);
-      expect(find.text('Carry on').hitTestable(), findsOneWidget);
-      expect(find.text('Go home').hitTestable(), findsOneWidget);
+      expect(find.text('Continue').hitTestable(), findsOneWidget);
+      expect(find.text('Home').hitTestable(), findsOneWidget);
     });
   });
 

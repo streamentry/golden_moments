@@ -55,7 +55,7 @@ Future<void> _pump(
   Locale locale = const Locale('en'),
   bool keepVisible = true,
   bool ideaOpen = true,
-  String? roundLabel,
+  int? round,
   bool carryOn = false,
   String idea = _idea,
   EdgeInsets padding = EdgeInsets.zero,
@@ -93,7 +93,7 @@ Future<void> _pump(
           onToggleIdea: () => _calls.add('idea'),
           onPlayAgain: () => _calls.add('again'),
           onDone: () => _calls.add('done'),
-          roundLabel: roundLabel,
+          round: round,
           onCarryOn: carryOn ? () => _calls.add('carry') : null,
           previewing: previewing,
           foil: foil,
@@ -559,17 +559,12 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('Take a break and the Round chip stay on the top row', (
+    testWidgets('Take a break and the round stay on the top row', (
       tester,
     ) async {
-      await _pump(
-        tester,
-        _board(),
-        size: landscape,
-        roundLabel: 'Round 1 of 3',
-      );
+      await _pump(tester, _board(), size: landscape, round: 1);
       final top = tester.getRect(find.text('Take a break'));
-      final chip = tester.getRect(find.text('Round 1 of 3'));
+      final chip = tester.getRect(find.text('1 of 3'));
       expect(top.top, lessThan(80));
       expect(chip.right, greaterThan(1100));
       expect(chip.top, lessThan(80));
@@ -651,30 +646,27 @@ void main() {
       return board;
     }
 
-    testWidgets('shows the round chip at the top end, Take a break at start', (
-      tester,
-    ) async {
-      await _pump(tester, _board(), roundLabel: 'Round 1 of 3');
-      expect(find.text('Round 1 of 3'), findsOneWidget);
-      final chip = tester.getRect(find.byType(MomentsChip));
-      final button = tester.getRect(find.text('Take a break'));
-      expect(chip.left, greaterThan(button.right));
-      expect(tester.takeException(), isNull);
-    });
+    testWidgets(
+      'shows the round at the top end, unframed, Take a break at start',
+      (tester) async {
+        await _pump(tester, _board(), round: 1);
+        expect(find.text('1 of 3'), findsOneWidget);
+        expect(find.byType(MomentsChip), findsNothing);
+        final chip = tester.getRect(find.byType(MomentsRoundDots));
+        final button = tester.getRect(find.text('Take a break'));
+        expect(chip.left, greaterThan(button.right));
+        expect(tester.takeException(), isNull);
+      },
+    );
 
-    testWidgets('no chip without a round label', (tester) async {
+    testWidgets('no dots without a round', (tester) async {
       await _pump(tester, _board());
-      expect(find.byType(MomentsChip), findsNothing);
+      expect(find.byType(MomentsRoundDots), findsNothing);
     });
 
-    testWidgets('a finished board drops the idea, so Carry on never cuts '
+    testWidgets('a finished board drops the idea, so Continue never cuts '
         'it in half', (tester) async {
-      await _pump(
-        tester,
-        finished(),
-        roundLabel: 'Round 2 of 3',
-        carryOn: true,
-      );
+      await _pump(tester, finished(), round: 2, carryOn: true);
       expect(find.text('Conversation idea'), findsNothing);
       // Nothing is left behind the pinned button: the page does not scroll.
       final scroll = tester.state<ScrollableState>(
@@ -683,52 +675,41 @@ void main() {
       expect(scroll.position.maxScrollExtent, 0);
     });
 
-    testWidgets('Carry on ends 24 above the screen edge, over the home '
-        'indicator area, as in the hi-fi', (tester) async {
+    testWidgets('Continue ends 20 above the Home bar', (tester) async {
       await _pump(
         tester,
         finished(),
-        roundLabel: 'Round 1 of 3',
+        round: 1,
         carryOn: true,
         padding: const EdgeInsets.only(top: 47, bottom: 34),
       );
       final button = tester.getRect(find.byType(MomentsPrimaryButton));
-      expect(844 - button.bottom, gmMSheetInset);
+      // The bar's top edge is 13 above the bottom of the screen.
+      expect(844 - 13 - button.bottom, greaterThanOrEqualTo(20));
     });
 
-    testWidgets('iPad on its side: Carry on sits under the board, never '
+    testWidgets('iPad on its side: Continue sits under the board, never '
         'over the bottom row', (tester) async {
       for (final size in const [Size(1180, 820), Size(1366, 1024)]) {
-        await _pump(
-          tester,
-          finished(),
-          size: size,
-          roundLabel: 'Round 1 of 3',
-          carryOn: true,
-        );
+        await _pump(tester, finished(), size: size, round: 1, carryOn: true);
         final button = tester.getRect(find.byType(MomentsPrimaryButton));
         final lowest = _tileRects(tester).map((r) => r.bottom).reduce(max);
         expect(button.top, greaterThanOrEqualTo(lowest), reason: '$size');
       }
     });
 
-    testWidgets('Carry on shows only when the board is complete', (
+    testWidgets('Continue shows only when the board is complete', (
       tester,
     ) async {
-      await _pump(tester, _board(), roundLabel: 'Round 1 of 3', carryOn: true);
-      expect(find.text('Carry on'), findsNothing);
-      await _pump(
-        tester,
-        finished(),
-        roundLabel: 'Round 1 of 3',
-        carryOn: true,
-      );
-      expect(find.text('Carry on'), findsOneWidget);
+      await _pump(tester, _board(), round: 1, carryOn: true);
+      expect(find.text('Continue'), findsNothing);
+      await _pump(tester, finished(), round: 1, carryOn: true);
+      expect(find.text('Continue'), findsOneWidget);
       expect(find.text('Play again'), findsNothing);
       expect(find.text('Done for now'), findsNothing);
       expect(find.byType(MomentsPrimaryButton), findsOneWidget);
-      await tester.ensureVisible(find.text('Carry on'));
-      await tester.tap(find.text('Carry on'));
+      await tester.ensureVisible(find.text('Continue'));
+      await tester.tap(find.text('Continue'));
       expect(_calls, ['carry']);
     });
 
@@ -746,7 +727,7 @@ void main() {
             finished(),
             size: size,
             textScale: scale,
-            roundLabel: 'Round 3 of 3',
+            round: 3,
             carryOn: true,
             locale: const Locale('vi'),
           );
@@ -774,13 +755,13 @@ void main() {
         testWidgets('$size: finishing moves nothing above the board'
             '${carry ? ' (Today)' : ''}', (tester) async {
           const inset = EdgeInsets.only(top: 59, bottom: 34);
-          final label = carry ? 'Round 1 of 3' : null;
+          final label = carry ? 1 : null;
           await _pump(
             tester,
             _board(),
             size: size,
             padding: inset,
-            roundLabel: label,
+            round: label,
             carryOn: carry,
           );
           final bar = tester.getRect(find.text('Take a break'));
@@ -791,7 +772,7 @@ void main() {
             finished(),
             size: size,
             padding: inset,
-            roundLabel: label,
+            round: label,
             carryOn: carry,
           );
           expect(tester.takeException(), isNull);
@@ -799,8 +780,8 @@ void main() {
           expect(tester.getRect(find.text('All pairs together.')), heading);
           expect(_tileRects(tester), tiles);
           // The last button is fully on screen above the home indicator.
-          final last = find.text(carry ? 'Carry on' : 'Done for now');
-          expect(find.text(carry ? 'Carry on' : 'Play again'), findsOneWidget);
+          final last = find.text(carry ? 'Continue' : 'Done for now');
+          expect(find.text(carry ? 'Continue' : 'Play again'), findsOneWidget);
           expect(
             tester.getRect(last).bottom,
             lessThanOrEqualTo(size.height - 34),
@@ -827,28 +808,27 @@ void main() {
     testWidgets('at large text the board keeps its size and the bars stay', (
       tester,
     ) async {
-      await _pump(tester, _board(), roundLabel: 'Round 1 of 3');
+      await _pump(tester, _board(), round: 1);
       final tile = _tileRects(tester).first;
-      await _pump(tester, _board(), roundLabel: 'Round 1 of 3', textScale: 3.1);
+      await _pump(tester, _board(), round: 1, textScale: 3.1);
       expect(_tileRects(tester).first.width, tile.width);
       await tester.drag(find.byType(Scrollable).first, const Offset(0, -600));
       await tester.pump();
       expect(find.text('Take a break').hitTestable(), findsOneWidget);
-      expect(find.text('Round 1 of 3').hitTestable(), findsOneWidget);
+      expect(find.text('1 of 3').hitTestable(), findsOneWidget);
     });
 
-    testWidgets('Take a break and the round chip share height and centre', (
+    testWidgets('Take a break and the round share their centre', (
       tester,
     ) async {
-      await _pump(tester, _board(), roundLabel: 'Round 1 of 3');
+      await _pump(tester, _board(), round: 1);
       final button = tester.getRect(
         find.ancestor(
           of: find.text('Take a break'),
           matching: find.byType(AnimatedContainer),
         ),
       );
-      final chip = tester.getRect(find.byType(MomentsChip));
-      expect(chip.height, button.height);
+      final chip = tester.getRect(find.byType(MomentsRoundDots));
       expect(chip.center.dy, button.center.dy);
     });
   });
@@ -881,7 +861,7 @@ void main() {
           finished(),
           size: size,
           textScale: 2,
-          roundLabel: 'Round 1 of 3',
+          round: 1,
           carryOn: true,
           padding: const EdgeInsets.only(top: 59, bottom: 34),
         );
@@ -893,20 +873,9 @@ void main() {
     testWidgets('the board lays out again when the text size changes', (
       tester,
     ) async {
-      await _pump(
-        tester,
-        finished(),
-        roundLabel: 'Round 1 of 3',
-        carryOn: true,
-      );
+      await _pump(tester, finished(), round: 1, carryOn: true);
       final before = _tileRects(tester);
-      await _pump(
-        tester,
-        finished(),
-        textScale: 2,
-        roundLabel: 'Round 1 of 3',
-        carryOn: true,
-      );
+      await _pump(tester, finished(), textScale: 2, round: 1, carryOn: true);
       expect(_tileRects(tester), isNot(before));
       expectLabelsClearOfCarryOn(tester);
     });

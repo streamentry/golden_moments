@@ -313,20 +313,25 @@ void main() {
   });
 
   group('an unfinished Today session', () {
-    testWidgets('shows Continue, the round dots and Start today again', (
-      tester,
-    ) async {
+    testWidgets('shows Continue, the round dots and Restart', (tester) async {
       await _pump(tester, todayRound: 2);
       expect(find.text('In the garden'), findsOneWidget);
       expect(find.text('Round 2 of 3'), findsOneWidget);
       expect(find.text('Continue'), findsOneWidget);
-      expect(find.text('Start today again'), findsOneWidget);
+      expect(find.text('Restart'), findsOneWidget);
       expect(find.text('Start'), findsNothing);
-      expect(find.byType(MomentsPrimaryButton), findsOneWidget);
+      // One gold button, and it is Continue.
+      final row = tester.widget<MomentsButtonRow>(
+        find.byType(MomentsButtonRow),
+      );
+      expect(
+        [for (final b in row.buttons) (b.label, b.main)],
+        [('Continue', true), ('Restart', false)],
+      );
       expect(find.text('Picture pairs'), findsOneWidget);
       expect(find.text('Look together'), findsOneWidget);
       await tester.tap(find.text('Continue'));
-      await tester.tap(find.text('Start today again'));
+      await tester.tap(find.text('Restart'));
       expect(_calls, ['continue', 'again']);
     });
 
@@ -348,7 +353,7 @@ void main() {
         final dots = tester
             .widgetList<DecoratedBox>(
               find.descendant(
-                of: find.byType(ExcludeSemantics),
+                of: find.byType(MomentsRoundDots),
                 matching: find.byWidgetPredicate(
                   (w) =>
                       w is DecoratedBox &&
@@ -367,7 +372,7 @@ void main() {
       await _pump(tester);
       expect(find.text('Start'), findsOneWidget);
       expect(find.text('Continue'), findsNothing);
-      expect(find.text('Start today again'), findsNothing);
+      expect(find.text('Restart'), findsNothing);
       expect(find.textContaining('Round'), findsNothing);
     });
 
@@ -378,7 +383,7 @@ void main() {
       await _pump(tester, todayRound: 2);
       expect(
         find.descendant(
-          of: find.byType(ExcludeSemantics),
+          of: find.byType(MomentsRoundDots),
           matching: find.byWidgetPredicate(
             (w) =>
                 w is DecoratedBox &&
@@ -395,7 +400,7 @@ void main() {
     testWidgets('Vietnamese copy is used in Vietnamese', (tester) async {
       await _pump(tester, todayRound: 3, locale: const Locale('vi'));
       expect(find.text('Chơi tiếp'), findsOneWidget);
-      expect(find.text('Bắt đầu lại hôm nay'), findsOneWidget);
+      expect(find.text('Chơi lại'), findsOneWidget);
       expect(find.text('Vòng 3 trên 3'), findsOneWidget);
     });
 

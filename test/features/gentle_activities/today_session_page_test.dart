@@ -346,7 +346,7 @@ void main() {
     await _open(tester, resume: _at(TodayStep.look3));
     await tester.tap(find.text('That’s all for today'));
     await _settle(tester);
-    await tester.tap(find.text('Back to home'));
+    await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
     expect(find.text('home screen'), findsOneWidget);
   });
@@ -361,7 +361,7 @@ void main() {
       // Round 1's board is finished; round 2 is the one waiting.
       expect(find.text('Round 1 of 3 is waiting.'), findsNothing);
       expect(find.text('Round 2 of 3 is waiting.'), findsOneWidget);
-      await tester.tap(find.text('Carry on'));
+      await tester.tap(find.text('Continue'));
       await _settle(tester);
       expect(
         find.text('Rose, wheelbarrow and butterfly are together again.'),
@@ -376,7 +376,7 @@ void main() {
       await _settle(tester);
       // On the whole scene no round is left to wait.
       expect(find.textContaining('is waiting'), findsNothing);
-      await tester.tap(find.text('Go home'));
+      await tester.tap(find.text('Home'));
       await tester.pumpAndSettle();
       expect(find.text('home screen'), findsOneWidget);
       expect(await _saved(), _at(TodayStep.look3));

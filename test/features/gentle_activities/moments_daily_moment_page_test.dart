@@ -55,9 +55,15 @@ void main() {
   }
 
   Future<void> tap(WidgetTester tester, String label) async {
-    await tester.ensureVisible(find.text(label));
+    // Previous has only an arrow; its name is spoken.
+    final button = label == 'Previous'
+        ? find.byWidgetPredicate(
+            (w) => w is MomentsRoundIconButton && w.label == label,
+          )
+        : find.text(label);
+    await tester.ensureVisible(button);
     await tester.pump();
-    await tester.tap(find.text(label));
+    await tester.tap(button);
     await settle(tester);
   }
 
@@ -100,7 +106,7 @@ void main() {
   ) async {
     await open(tester);
     await tap(tester, 'Next');
-    await tester.tap(find.bySemanticsLabel('Back'));
+    await tester.tap(find.text('Home'));
     await settle(tester);
     expect(find.text('opener'), findsOneWidget);
     expect((await history()).days, isEmpty);
@@ -122,7 +128,7 @@ void main() {
       findsOneWidget,
     );
     expect(find.textContaining('Saved on this device.'), findsNothing);
-    await tap(tester, 'Back to home');
+    await tap(tester, 'Home');
     expect(find.text('opener'), findsOneWidget);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.get('wellbeing.momentDays.v1'), 'x');
@@ -134,7 +140,7 @@ void main() {
     await tap(tester, 'Next');
     await tap(tester, 'Next');
     await tap(tester, 'Finish');
-    expect(find.text('Back to home'), findsNothing);
+    expect(find.text('Home'), findsNothing);
     await tap(tester, 'Done');
     expect(done, 1);
   });

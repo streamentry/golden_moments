@@ -123,7 +123,7 @@ void main() {
       await _settle(tester);
       await _tapText(tester, 'Done');
       await _settle(tester);
-      expect(find.text('Back to home'), findsNothing);
+      expect(find.text('Home'), findsNothing);
       expect(
         tester.getTopLeft(find.text('Done')).dy,
         lessThan(tester.getTopLeft(find.text('Choose another scene')).dy),
@@ -185,7 +185,7 @@ void main() {
     expect(find.text('That’s all for today'), findsNothing);
     await _tapText(tester, 'Done');
     await _settle(tester);
-    await _tapText(tester, 'Back to home');
+    await _tapText(tester, 'Home');
     await tester.pumpAndSettle();
     expect(find.text('Home'), findsOneWidget);
     expect(find.text('Choose a scene'), findsNothing);
@@ -207,7 +207,7 @@ void main() {
 
   testWidgets('Back on the list returns Home', (tester) async {
     await _list(tester, MomentsThemeActivity.picturePairs);
-    await tester.tap(find.text('Back'));
+    await tester.tap(find.text('Home'));
     await tester.pumpAndSettle();
     expect(find.text('Home'), findsOneWidget);
   });
@@ -360,7 +360,7 @@ void main() {
       await _settle(tester);
       await tester.tap(find.bySemanticsLabel('Take a break'));
       await _settle(tester);
-      await tester.tap(find.text('Carry on'));
+      await tester.tap(find.text('Continue'));
       await _settle(tester);
       expect(find.text('${two(left)} are together again.'), findsOneWidget);
     });
