@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Toate limbile",
   "momentsLanguageFound": "{count, plural, =1{1 limbă} few{{count} limbi} other{{count} de limbi}}",
   "momentsLanguageNone": "Nu s-a găsit nicio limbă",
-  "momentsLanguageNoneBody": "Verificați ortografia sau ștergeți căutarea pentru a vedea toate limbile."
+  "momentsLanguageNoneBody": "Verificați ortografia sau ștergeți căutarea pentru a vedea toate limbile.",
+  "momentsCountOf": "{current} din {total}",
+  "momentsHome": "Început",
+  "momentsAllPictures": "Toate imaginile",
+  "momentsRestart": "De la început"
 }

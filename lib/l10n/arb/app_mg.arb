@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Fiteny rehetra",
   "momentsLanguageFound": "{count, plural, =1{Fiteny 1} other{Fiteny {count}}}",
   "momentsLanguageNone": "Tsy misy fiteny hita",
-  "momentsLanguageNoneBody": "Hamarino ny tsipelina, na fafao ny karoka raha hijery ny fiteny rehetra."
+  "momentsLanguageNoneBody": "Hamarino ny tsipelina, na fafao ny karoka raha hijery ny fiteny rehetra.",
+  "momentsCountOf": "{current} amin'ny {total}",
+  "momentsHome": "Fandraisana",
+  "momentsAllPictures": "Ny sary rehetra",
+  "momentsRestart": "Avereno"
 }

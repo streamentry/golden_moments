@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ყველა ენა",
   "momentsLanguageFound": "{count, plural, =1{1 ენა} other{{count} ენა}}",
   "momentsLanguageNone": "ენა ვერ მოიძებნა",
-  "momentsLanguageNoneBody": "შეამოწმეთ მართლწერა ან გაასუფთავეთ ძიება, რომ ყველა ენა ნახოთ."
+  "momentsLanguageNoneBody": "შეამოწმეთ მართლწერა ან გაასუფთავეთ ძიება, რომ ყველა ენა ნახოთ.",
+  "momentsCountOf": "{current} {total}-დან",
+  "momentsHome": "მთავარი",
+  "momentsAllPictures": "ყველა სურათი",
+  "momentsRestart": "თავიდან დაწყება"
 }

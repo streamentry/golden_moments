@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Të gjitha gjuhët",
   "momentsLanguageFound": "{count, plural, =1{1 gjuhë} other{{count} gjuhë}}",
   "momentsLanguageNone": "Nuk u gjet asnjë gjuhë",
-  "momentsLanguageNoneBody": "Kontrolloni drejtshkrimin ose pastroni kërkimin për të parë të gjitha gjuhët."
+  "momentsLanguageNoneBody": "Kontrolloni drejtshkrimin ose pastroni kërkimin për të parë të gjitha gjuhët.",
+  "momentsCountOf": "{current} nga {total}",
+  "momentsHome": "Fillimi",
+  "momentsAllPictures": "Të gjitha figurat",
+  "momentsRestart": "Filloni nga e para"
 }

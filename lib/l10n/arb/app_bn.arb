@@ -990,5 +990,9 @@
   "momentsLanguageAll": "সব ভাষা",
   "momentsLanguageFound": "{count, plural, =1{১টি ভাষা} other{{count}টি ভাষা}}",
   "momentsLanguageNone": "কোনো ভাষা পাওয়া যায়নি",
-  "momentsLanguageNoneBody": "বানান দেখে নিন, অথবা সব ভাষা দেখতে খোঁজা মুছুন।"
+  "momentsLanguageNoneBody": "বানান দেখে নিন, অথবা সব ভাষা দেখতে খোঁজা মুছুন।",
+  "momentsCountOf": "{total}টির মধ্যে {current}",
+  "momentsHome": "হোম",
+  "momentsAllPictures": "সব ছবি",
+  "momentsRestart": "আবার শুরু করুন"
 }

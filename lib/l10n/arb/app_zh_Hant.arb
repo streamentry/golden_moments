@@ -990,5 +990,9 @@
   "momentsLanguageAll": "所有語言",
   "momentsLanguageFound": "{count, plural, =1{1 種語言} other{{count} 種語言}}",
   "momentsLanguageNone": "找不到語言",
-  "momentsLanguageNoneBody": "請檢查拼字，或清除搜尋內容以查看所有語言。"
+  "momentsLanguageNoneBody": "請檢查拼字，或清除搜尋內容以查看所有語言。",
+  "momentsCountOf": "{current} / {total}",
+  "momentsHome": "首頁",
+  "momentsAllPictures": "所有圖片",
+  "momentsRestart": "重新開始"
 }

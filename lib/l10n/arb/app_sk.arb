@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Všetky jazyky",
   "momentsLanguageFound": "{count, plural, =1{1 jazyk} few{{count} jazyky} many{{count} jazyka} other{{count} jazykov}}",
   "momentsLanguageNone": "Nenašiel sa žiadny jazyk",
-  "momentsLanguageNoneBody": "Skontrolujte pravopis alebo vymažte hľadanie, aby sa zobrazili všetky jazyky."
+  "momentsLanguageNoneBody": "Skontrolujte pravopis alebo vymažte hľadanie, aby sa zobrazili všetky jazyky.",
+  "momentsCountOf": "{current} z {total}",
+  "momentsHome": "Úvod",
+  "momentsAllPictures": "Všetky obrázky",
+  "momentsRestart": "Odznova"
 }

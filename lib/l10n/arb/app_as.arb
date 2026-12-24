@@ -990,5 +990,9 @@
   "momentsLanguageAll": "সকলো ভাষা",
   "momentsLanguageFound": "{count, plural, =1{1টা ভাষা} other{{count}টা ভাষা}}",
   "momentsLanguageNone": "কোনো ভাষা পোৱা নগ’ল",
-  "momentsLanguageNoneBody": "বানান চাওক, বা সকলো ভাষা চাবলৈ সন্ধান মচক।"
+  "momentsLanguageNoneBody": "বানান চাওক, বা সকলো ভাষা চাবলৈ সন্ধান মচক।",
+  "momentsCountOf": "{total}ৰ ভিতৰত {current}",
+  "momentsHome": "হোম",
+  "momentsAllPictures": "সকলো ছবি",
+  "momentsRestart": "আকৌ আৰম্ভ কৰক"
 }

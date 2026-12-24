@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alle sprog",
   "momentsLanguageFound": "{count, plural, =1{1 sprog} other{{count} sprog}}",
   "momentsLanguageNone": "Intet sprog fundet",
-  "momentsLanguageNoneBody": "Tjek stavningen, eller ryd søgningen for at se alle sprog."
+  "momentsLanguageNoneBody": "Tjek stavningen, eller ryd søgningen for at se alle sprog.",
+  "momentsCountOf": "{current} af {total}",
+  "momentsHome": "Forside",
+  "momentsAllPictures": "Alle billeder",
+  "momentsRestart": "Start forfra"
 }

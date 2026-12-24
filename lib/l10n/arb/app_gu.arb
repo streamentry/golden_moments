@@ -990,5 +990,9 @@
   "momentsLanguageAll": "બધી ભાષાઓ",
   "momentsLanguageFound": "{count, plural, =1{1 ભાષા} other{{count} ભાષાઓ}}",
   "momentsLanguageNone": "કોઈ ભાષા મળી નથી",
-  "momentsLanguageNoneBody": "જોડણી તપાસો, અથવા બધી ભાષાઓ જોવા માટે શોધ સાફ કરો."
+  "momentsLanguageNoneBody": "જોડણી તપાસો, અથવા બધી ભાષાઓ જોવા માટે શોધ સાફ કરો.",
+  "momentsCountOf": "{total} માંથી {current}",
+  "momentsHome": "હોમ",
+  "momentsAllPictures": "બધી તસવીરો",
+  "momentsRestart": "ફરી શરૂ કરો"
 }

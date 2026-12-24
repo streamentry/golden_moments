@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Tots els idiomes",
   "momentsLanguageFound": "{count, plural, =1{1 idioma} other{{count} idiomes}}",
   "momentsLanguageNone": "No s’ha trobat cap idioma",
-  "momentsLanguageNoneBody": "Revisi l’ortografia o esborri la cerca per veure tots els idiomes."
+  "momentsLanguageNoneBody": "Revisi l’ortografia o esborri la cerca per veure tots els idiomes.",
+  "momentsCountOf": "{current} de {total}",
+  "momentsHome": "Inici",
+  "momentsAllPictures": "Totes les imatges",
+  "momentsRestart": "Començar de nou"
 }

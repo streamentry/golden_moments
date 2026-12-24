@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Semua bahasa",
   "momentsLanguageFound": "{count, plural, =1{1 bahasa} other{{count} bahasa}}",
   "momentsLanguageNone": "Tiada bahasa ditemui",
-  "momentsLanguageNoneBody": "Semak ejaan, atau kosongkan carian untuk melihat semua bahasa."
+  "momentsLanguageNoneBody": "Semak ejaan, atau kosongkan carian untuk melihat semua bahasa.",
+  "momentsCountOf": "{current} daripada {total}",
+  "momentsHome": "Laman utama",
+  "momentsAllPictures": "Semua gambar",
+  "momentsRestart": "Mula semula"
 }

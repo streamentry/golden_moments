@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Visos kalbos",
   "momentsLanguageFound": "{count, plural, =1{1 kalba} one{{count} kalba} few{{count} kalbos} other{{count} kalbų}}",
   "momentsLanguageNone": "Kalba nerasta",
-  "momentsLanguageNoneBody": "Patikrinkite rašybą arba išvalykite paiešką, kad matytumėte visas kalbas."
+  "momentsLanguageNoneBody": "Patikrinkite rašybą arba išvalykite paiešką, kad matytumėte visas kalbas.",
+  "momentsCountOf": "{current} iš {total}",
+  "momentsHome": "Pradžia",
+  "momentsAllPictures": "Visi paveikslėliai",
+  "momentsRestart": "Pradėti iš naujo"
 }

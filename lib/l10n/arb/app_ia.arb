@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Tote le linguas",
   "momentsLanguageFound": "{count, plural, =1{1 lingua} other{{count} linguas}}",
   "momentsLanguageNone": "Nulle lingua trovate",
-  "momentsLanguageNoneBody": "Verifica le orthographia, o cancella le recerca pro vider tote le linguas."
+  "momentsLanguageNoneBody": "Verifica le orthographia, o cancella le recerca pro vider tote le linguas.",
+  "momentsCountOf": "{current} de {total}",
+  "momentsHome": "Initio",
+  "momentsAllPictures": "Tote le imagines",
+  "momentsRestart": "Comenciar de novo"
 }

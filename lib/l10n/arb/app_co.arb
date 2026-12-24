@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Tutte e lingue",
   "momentsLanguageFound": "{count, plural, =1{1 lingua} other{{count} lingue}}",
   "momentsLanguageNone": "Nisuna lingua truvata",
-  "momentsLanguageNoneBody": "Verificate l’ortografia, o sguassate a ricerca per vede tutte e lingue."
+  "momentsLanguageNoneBody": "Verificate l’ortografia, o sguassate a ricerca per vede tutte e lingue.",
+  "momentsCountOf": "{current} di {total}",
+  "momentsHome": "Accolta",
+  "momentsAllPictures": "Tutte l’imagine",
+  "momentsRestart": "Ricumincià"
 }

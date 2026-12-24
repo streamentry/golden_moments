@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Mitauro yese",
   "momentsLanguageFound": "{count, plural, =1{Mutauro 1} other{Mitauro {count}}}",
   "momentsLanguageNone": "Hapana mutauro wawanikwa",
-  "momentsLanguageNoneBody": "Tarisa maperetero, kana kubvisa zvatsvagwa kuti uone mitauro yese."
+  "momentsLanguageNoneBody": "Tarisa maperetero, kana kubvisa zvatsvagwa kuti uone mitauro yese.",
+  "momentsCountOf": "{current} pa{total}",
+  "momentsHome": "Pekutanga",
+  "momentsAllPictures": "Mifananidzo yese",
+  "momentsRestart": "Tangazve"
 }

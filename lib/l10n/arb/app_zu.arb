@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Zonke izilimi",
   "momentsLanguageFound": "{count, plural, =1{Ulimi olu-1} other{Izilimi ezingu-{count}}}",
   "momentsLanguageNone": "Alukho ulimi olutholakele",
-  "momentsLanguageNoneBody": "Hlolani isipelingi, noma nisule okuseshiwe ukuze nibone zonke izilimi."
+  "momentsLanguageNoneBody": "Hlolani isipelingi, noma nisule okuseshiwe ukuze nibone zonke izilimi.",
+  "momentsCountOf": "{current} kwezingu-{total}",
+  "momentsHome": "Ekuqaleni",
+  "momentsAllPictures": "Zonke izithombe",
+  "momentsRestart": "Qala kabusha"
 }

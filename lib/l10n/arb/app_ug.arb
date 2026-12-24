@@ -990,5 +990,9 @@
   "momentsLanguageAll": "بارلىق تىللار",
   "momentsLanguageFound": "{count, plural, =1{1 تىل} other{{count} تىل}}",
   "momentsLanguageNone": "تىل تېپىلمىدى",
-  "momentsLanguageNoneBody": "ئىملاسىنى تەكشۈرۈڭ ياكى بارلىق تىللارنى كۆرۈش ئۈچۈن ئىزدەشنى تازىلاڭ."
+  "momentsLanguageNoneBody": "ئىملاسىنى تەكشۈرۈڭ ياكى بارلىق تىللارنى كۆرۈش ئۈچۈن ئىزدەشنى تازىلاڭ.",
+  "momentsCountOf": "{current} / جەمئىي {total}",
+  "momentsHome": "باش بەت",
+  "momentsAllPictures": "بارلىق سۈرەتلەر",
+  "momentsRestart": "قايتا باشلاش"
 }

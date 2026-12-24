@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Ngā reo katoa",
   "momentsLanguageFound": "{count, plural, =1{1 reo} other{{count} reo}}",
   "momentsLanguageNone": "Kāore he reo i kitea",
-  "momentsLanguageNoneBody": "Tirohia te tuhinga kupu, mukua rānei te rapunga kia kite i ngā reo katoa."
+  "momentsLanguageNoneBody": "Tirohia te tuhinga kupu, mukua rānei te rapunga kia kite i ngā reo katoa.",
+  "momentsCountOf": "{current} o te {total}",
+  "momentsHome": "Kāinga",
+  "momentsAllPictures": "Ngā pikitia katoa",
+  "momentsRestart": "Tīmata anō"
 }

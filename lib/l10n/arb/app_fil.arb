@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Lahat ng wika",
   "momentsLanguageFound": "{count, plural, =1{1 wika} other{{count} wika}}",
   "momentsLanguageNone": "Walang nahanap na wika",
-  "momentsLanguageNoneBody": "Tingnan kung tama ang baybay, o i-clear ang paghahanap para makita ang bawat wika."
+  "momentsLanguageNoneBody": "Tingnan kung tama ang baybay, o i-clear ang paghahanap para makita ang bawat wika.",
+  "momentsCountOf": "{current} sa {total}",
+  "momentsHome": "Unang pahina",
+  "momentsAllPictures": "Lahat ng larawan",
+  "momentsRestart": "Ulitin"
 }

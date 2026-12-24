@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Asụsụ niile",
   "momentsLanguageFound": "{count, plural, =1{Asụsụ 1} other{Asụsụ {count}}}",
   "momentsLanguageNone": "Ahụghị asụsụ ọ bụla",
-  "momentsLanguageNoneBody": "Lelee mkpoputa okwu ahụ, ma ọ bụ hichapụ ihe a chọrọ iji hụ asụsụ niile."
+  "momentsLanguageNoneBody": "Lelee mkpoputa okwu ahụ, ma ọ bụ hichapụ ihe a chọrọ iji hụ asụsụ niile.",
+  "momentsCountOf": "{current} n'ime {total}",
+  "momentsHome": "Mbido",
+  "momentsAllPictures": "Onyonyo niile",
+  "momentsRestart": "Malite ọzọ"
 }

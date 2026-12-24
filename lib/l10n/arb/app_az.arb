@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Bütün dillər",
   "momentsLanguageFound": "{count, plural, =1{1 dil} other{{count} dil}}",
   "momentsLanguageNone": "Dil tapılmadı",
-  "momentsLanguageNoneBody": "Yazılışı yoxlayın və ya bütün dilləri görmək üçün axtarışı təmizləyin."
+  "momentsLanguageNoneBody": "Yazılışı yoxlayın və ya bütün dilləri görmək üçün axtarışı təmizləyin.",
+  "momentsCountOf": "{current} / {total}",
+  "momentsHome": "Əsas səhifə",
+  "momentsAllPictures": "Bütün şəkillər",
+  "momentsRestart": "Yenidən başlayın"
 }

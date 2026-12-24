@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Omnes linguae",
   "momentsLanguageFound": "{count, plural, =1{1 lingua} other{{count} linguae}}",
   "momentsLanguageNone": "Nulla lingua inventa est",
-  "momentsLanguageNoneBody": "Inspice orthographiam, aut dele quaesitum ut omnes linguas videas."
+  "momentsLanguageNoneBody": "Inspice orthographiam, aut dele quaesitum ut omnes linguas videas.",
+  "momentsCountOf": "{current} ex {total}",
+  "momentsHome": "Initium",
+  "momentsAllPictures": "Omnes imagines",
+  "momentsRestart": "Iterum incipe"
 }

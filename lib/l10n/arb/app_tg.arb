@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Ҳамаи забонҳо",
   "momentsLanguageFound": "{count, plural, =1{1 забон} other{{count} забон}}",
   "momentsLanguageNone": "Забоне ёфт нашуд",
-  "momentsLanguageNoneBody": "Имлоро санҷед ё барои дидани ҳамаи забонҳо ҷустуҷӯро пок кунед."
+  "momentsLanguageNoneBody": "Имлоро санҷед ё барои дидани ҳамаи забонҳо ҷустуҷӯро пок кунед.",
+  "momentsCountOf": "{current} аз {total}",
+  "momentsHome": "Саҳифаи асосӣ",
+  "momentsAllPictures": "Ҳамаи расмҳо",
+  "momentsRestart": "Аз нав оғоз кунед"
 }

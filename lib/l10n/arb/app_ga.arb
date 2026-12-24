@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Gach teanga",
   "momentsLanguageFound": "{count, plural, =1{1 teanga} two{{count} theanga} few{{count} theanga} many{{count} dteanga} other{{count} teanga}}",
   "momentsLanguageNone": "Níor aimsíodh aon teanga",
-  "momentsLanguageNoneBody": "Seiceáil an litriú, nó glan an cuardach chun gach teanga a fheiceáil."
+  "momentsLanguageNoneBody": "Seiceáil an litriú, nó glan an cuardach chun gach teanga a fheiceáil.",
+  "momentsCountOf": "{current} as {total}",
+  "momentsHome": "Baile",
+  "momentsAllPictures": "Gach pictiúr",
+  "momentsRestart": "Tosaigh arís"
 }

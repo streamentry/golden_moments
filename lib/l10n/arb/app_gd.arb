@@ -990,5 +990,9 @@
   "momentsLanguageAll": "A h-uile cànan",
   "momentsLanguageFound": "{count, plural, =1{1 chànan} two{{count} chànan} few{{count} cànanan} other{{count} cànan}}",
   "momentsLanguageNone": "Cha deach cànan a lorg",
-  "momentsLanguageNoneBody": "Thoir sùil air an litreachadh, no falamhaich an lorg gus gach cànan fhaicinn."
+  "momentsLanguageNoneBody": "Thoir sùil air an litreachadh, no falamhaich an lorg gus gach cànan fhaicinn.",
+  "momentsCountOf": "{current} à {total}",
+  "momentsHome": "Dachaigh",
+  "momentsAllPictures": "A h-uile dealbh",
+  "momentsRestart": "Tòisich a-rithist"
 }

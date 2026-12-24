@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Всички езици",
   "momentsLanguageFound": "{count, plural, =1{1 език} other{{count} езика}}",
   "momentsLanguageNone": "Няма намерен език",
-  "momentsLanguageNoneBody": "Проверете изписването или изчистете търсенето, за да видите всички езици."
+  "momentsLanguageNoneBody": "Проверете изписването или изчистете търсенето, за да видите всички езици.",
+  "momentsCountOf": "{current} от {total}",
+  "momentsHome": "Начало",
+  "momentsAllPictures": "Всички снимки",
+  "momentsRestart": "Започни отначало"
 }

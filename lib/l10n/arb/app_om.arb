@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Afaanota hunda",
   "momentsLanguageFound": "{count, plural, =1{Afaan 1} other{Afaanota {count}}}",
   "momentsLanguageNone": "Afaan hin argamne",
-  "momentsLanguageNoneBody": "Qubee isaa mirkaneessaa, ykn afaanota hunda arguuf barbaacha haqaa."
+  "momentsLanguageNoneBody": "Qubee isaa mirkaneessaa, ykn afaanota hunda arguuf barbaacha haqaa.",
+  "momentsCountOf": "{current} kan {total}",
+  "momentsHome": "Jalqaba",
+  "momentsAllPictures": "Suuraa hunda",
+  "momentsRestart": "Irra deebi’aa jalqabaa"
 }

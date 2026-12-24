@@ -990,5 +990,9 @@
   "momentsLanguageAll": "כל השפות",
   "momentsLanguageFound": "{count, plural, =1{שפה אחת} two{{count} שפות} other{{count} שפות}}",
   "momentsLanguageNone": "לא נמצאה שפה",
-  "momentsLanguageNoneBody": "אפשר לבדוק את האיות, או לנקות את החיפוש כדי לראות את כל השפות."
+  "momentsLanguageNoneBody": "אפשר לבדוק את האיות, או לנקות את החיפוש כדי לראות את כל השפות.",
+  "momentsCountOf": "{current} מתוך {total}",
+  "momentsHome": "מסך הבית",
+  "momentsAllPictures": "כל התמונות",
+  "momentsRestart": "להתחיל מחדש"
 }

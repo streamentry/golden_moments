@@ -990,5 +990,9 @@
   "momentsLanguageAll": "אַלע שפּראַכן",
   "momentsLanguageFound": "{count, plural, =1{1 שפּראַך} other{{count} שפּראַכן}}",
   "momentsLanguageNone": "קײן שפּראַך נישט געפֿונען",
-  "momentsLanguageNoneBody": "קוקט איבער דעם אויסלײג, אָדער מעקט אויס דאָס זוכן כּדי צו זען אַלע שפּראַכן."
+  "momentsLanguageNoneBody": "קוקט איבער דעם אויסלײג, אָדער מעקט אויס דאָס זוכן כּדי צו זען אַלע שפּראַכן.",
+  "momentsCountOf": "{current} פֿון {total}",
+  "momentsHome": "אָנהײב־עקראַן",
+  "momentsAllPictures": "אַלע בילדער",
+  "momentsRestart": "אָנהײבן פֿון ס׳נײַ"
 }

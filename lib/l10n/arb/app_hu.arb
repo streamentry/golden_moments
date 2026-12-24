@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Minden nyelv",
   "momentsLanguageFound": "{count, plural, =1{1 nyelv} other{{count} nyelv}}",
   "momentsLanguageNone": "Nincs találat a nyelvek között",
-  "momentsLanguageNoneBody": "Ellenőrizze a helyesírást, vagy törölje a keresést, hogy minden nyelvet lásson."
+  "momentsLanguageNoneBody": "Ellenőrizze a helyesírást, vagy törölje a keresést, hogy minden nyelvet lásson.",
+  "momentsCountOf": "{current} / {total}",
+  "momentsHome": "Kezdőlap",
+  "momentsAllPictures": "Minden kép",
+  "momentsRestart": "Kezdés elölről"
 }

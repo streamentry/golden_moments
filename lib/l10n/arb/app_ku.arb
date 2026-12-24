@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Hemû ziman",
   "momentsLanguageFound": "{count, plural, =1{1 ziman} other{{count} ziman}}",
   "momentsLanguageNone": "Tu ziman nehat dîtin",
-  "momentsLanguageNoneBody": "Rastnivîsê kontrol bikin, an lêgerînê paqij bikin da ku hemû zimanan bibînin."
+  "momentsLanguageNoneBody": "Rastnivîsê kontrol bikin, an lêgerînê paqij bikin da ku hemû zimanan bibînin.",
+  "momentsCountOf": "{current} ji {total}",
+  "momentsHome": "Rûpela sereke",
+  "momentsAllPictures": "Hemû wêne",
+  "momentsRestart": "Ji nû ve dest pê bikin"
 }

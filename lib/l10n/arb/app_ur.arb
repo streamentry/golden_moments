@@ -990,5 +990,9 @@
   "momentsLanguageAll": "تمام زبانیں",
   "momentsLanguageFound": "{count, plural, =1{1 زبان} other{{count} زبانیں}}",
   "momentsLanguageNone": "کوئی زبان نہیں ملی",
-  "momentsLanguageNoneBody": "ہجے دیکھ لیں، یا تمام زبانیں دیکھنے کے لیے تلاش صاف کریں۔"
+  "momentsLanguageNoneBody": "ہجے دیکھ لیں، یا تمام زبانیں دیکھنے کے لیے تلاش صاف کریں۔",
+  "momentsCountOf": "{total} میں سے {current}",
+  "momentsHome": "ہوم",
+  "momentsAllPictures": "تمام تصویریں",
+  "momentsRestart": "دوبارہ شروع کریں"
 }

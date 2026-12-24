@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Il-lingwi kollha",
   "momentsLanguageFound": "{count, plural, =1{lingwa 1} two{{count} lingwi} few{{count} lingwi} many{{count}-il lingwa} other{{count} lingwa}}",
   "momentsLanguageNone": "Ma nstabet l-ebda lingwa",
-  "momentsLanguageNoneBody": "Iċċekkja l-ispelling, jew neħħi t-tfittxija biex tara l-lingwi kollha."
+  "momentsLanguageNoneBody": "Iċċekkja l-ispelling, jew neħħi t-tfittxija biex tara l-lingwi kollha.",
+  "momentsCountOf": "{current} minn {total}",
+  "momentsHome": "Paġna ewlenija",
+  "momentsAllPictures": "Ir-ritratti kollha",
+  "momentsRestart": "Mill-ġdid"
 }

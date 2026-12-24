@@ -990,5 +990,9 @@
   "momentsLanguageAll": "सबै भाषा",
   "momentsLanguageFound": "{count, plural, =1{1 भाषा} other{{count} भाषा}}",
   "momentsLanguageNone": "कुनै भाषा भेटिएन",
-  "momentsLanguageNoneBody": "हिज्जे जाँच्नुहोस्, वा सबै भाषा हेर्न खोज खाली गर्नुहोस्।"
+  "momentsLanguageNoneBody": "हिज्जे जाँच्नुहोस्, वा सबै भाषा हेर्न खोज खाली गर्नुहोस्।",
+  "momentsCountOf": "{total} मध्ये {current}",
+  "momentsHome": "गृहपृष्ठ",
+  "momentsAllPictures": "सबै तस्बिर",
+  "momentsRestart": "फेरि सुरु गर्नुहोस्"
 }

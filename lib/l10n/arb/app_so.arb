@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Dhammaan luqadaha",
   "momentsLanguageFound": "{count, plural, =1{1 luqad} other{{count} luqadood}}",
   "momentsLanguageNone": "Luqad lama helin",
-  "momentsLanguageNoneBody": "Hubi higgaadda, ama tirtir raadinta si aad u aragto luqad kasta."
+  "momentsLanguageNoneBody": "Hubi higgaadda, ama tirtir raadinta si aad u aragto luqad kasta.",
+  "momentsCountOf": "{current} ee {total}",
+  "momentsHome": "Bilowga",
+  "momentsAllPictures": "Dhammaan sawirrada",
+  "momentsRestart": "Mar kale bilow"
 }

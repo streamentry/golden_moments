@@ -993,5 +993,9 @@
   "momentsLanguageAll": "Tất cả ngôn ngữ",
   "momentsLanguageFound": "{count, plural, other{{count} ngôn ngữ}}",
   "momentsLanguageNone": "Không tìm thấy ngôn ngữ",
-  "momentsLanguageNoneBody": "Kiểm tra lại chính tả, hoặc xóa nội dung tìm để xem mọi ngôn ngữ."
+  "momentsLanguageNoneBody": "Kiểm tra lại chính tả, hoặc xóa nội dung tìm để xem mọi ngôn ngữ.",
+  "momentsCountOf": "{current} trên {total}",
+  "momentsHome": "Trang chính",
+  "momentsAllPictures": "Tất cả hình",
+  "momentsRestart": "Chơi lại"
 }

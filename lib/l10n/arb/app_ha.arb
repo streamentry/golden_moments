@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Dukan harsuna",
   "momentsLanguageFound": "{count, plural, =1{Harshe 1} other{Harsuna {count}}}",
   "momentsLanguageNone": "Ba a sami harshe ba",
-  "momentsLanguageNoneBody": "Ku duba yadda aka rubuta, ko ku share binciken don ganin kowane harshe."
+  "momentsLanguageNoneBody": "Ku duba yadda aka rubuta, ko ku share binciken don ganin kowane harshe.",
+  "momentsCountOf": "{current} cikin {total}",
+  "momentsHome": "Shafin farko",
+  "momentsAllPictures": "Dukan hotuna",
+  "momentsRestart": "A sake farawa"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Бүх хэл",
   "momentsLanguageFound": "{count, plural, =1{1 хэл} other{{count} хэл}}",
   "momentsLanguageNone": "Хэл олдсонгүй",
-  "momentsLanguageNoneBody": "Зөв бичсэн эсэхээ шалгаарай, эсвэл бүх хэлийг харахын тулд хайлтыг арилгаарай."
+  "momentsLanguageNoneBody": "Зөв бичсэн эсэхээ шалгаарай, эсвэл бүх хэлийг харахын тулд хайлтыг арилгаарай.",
+  "momentsCountOf": "{current} / нийт {total}",
+  "momentsHome": "Нүүр хуудас",
+  "momentsAllPictures": "Бүх зураг",
+  "momentsRestart": "Дахин эхлэх"
 }

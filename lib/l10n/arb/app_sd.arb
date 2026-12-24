@@ -990,5 +990,9 @@
   "momentsLanguageAll": "سڀ ٻوليون",
   "momentsLanguageFound": "{count, plural, =1{1 ٻولي} other{{count} ٻوليون}}",
   "momentsLanguageNone": "ڪا ٻولي نه ملي",
-  "momentsLanguageNoneBody": "اسپيلنگ ڏسو، يا سڀ ٻوليون ڏسڻ لاءِ ڳولا صاف ڪريو."
+  "momentsLanguageNoneBody": "اسپيلنگ ڏسو، يا سڀ ٻوليون ڏسڻ لاءِ ڳولا صاف ڪريو.",
+  "momentsCountOf": "{total} مان {current}",
+  "momentsHome": "هوم",
+  "momentsAllPictures": "سڀ تصويرون",
+  "momentsRestart": "ٻيهر شروع ڪريو"
 }

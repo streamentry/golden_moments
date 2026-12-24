@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Lugha zote",
   "momentsLanguageFound": "{count, plural, =1{Lugha 1} other{Lugha {count}}}",
   "momentsLanguageNone": "Hakuna lugha iliyopatikana",
-  "momentsLanguageNoneBody": "Angalia tahajia, au futa utafutaji ili kuona kila lugha."
+  "momentsLanguageNoneBody": "Angalia tahajia, au futa utafutaji ili kuona kila lugha.",
+  "momentsCountOf": "{current} kati ya {total}",
+  "momentsHome": "Mwanzo",
+  "momentsAllPictures": "Picha zote",
+  "momentsRestart": "Anza upya"
 }

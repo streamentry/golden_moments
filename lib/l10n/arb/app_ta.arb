@@ -990,5 +990,9 @@
   "momentsLanguageAll": "எல்லா மொழிகளும்",
   "momentsLanguageFound": "{count, plural, =1{1 மொழி} other{{count} மொழிகள்}}",
   "momentsLanguageNone": "மொழி எதுவும் கிடைக்கவில்லை",
-  "momentsLanguageNoneBody": "எழுத்துகளைச் சரிபாருங்கள், அல்லது எல்லா மொழிகளையும் பார்க்கத் தேடலை அழியுங்கள்."
+  "momentsLanguageNoneBody": "எழுத்துகளைச் சரிபாருங்கள், அல்லது எல்லா மொழிகளையும் பார்க்கத் தேடலை அழியுங்கள்.",
+  "momentsCountOf": "{total} இல் {current}",
+  "momentsHome": "முகப்பு",
+  "momentsAllPictures": "எல்லாப் படங்களும்",
+  "momentsRestart": "மீண்டும் தொடங்கு"
 }

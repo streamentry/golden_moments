@@ -990,5 +990,9 @@
   "momentsLanguageAll": "అన్ని భాషలు",
   "momentsLanguageFound": "{count, plural, =1{1 భాష} other{{count} భాషలు}}",
   "momentsLanguageNone": "ఏ భాషా దొరకలేదు",
-  "momentsLanguageNoneBody": "అక్షరాలు సరిచూసుకోండి, లేదా అన్ని భాషలను చూడటానికి వెతుకులాటను క్లియర్ చేయండి."
+  "momentsLanguageNoneBody": "అక్షరాలు సరిచూసుకోండి, లేదా అన్ని భాషలను చూడటానికి వెతుకులాటను క్లియర్ చేయండి.",
+  "momentsCountOf": "{total}లో {current}",
+  "momentsHome": "హోమ్",
+  "momentsAllPictures": "అన్ని చిత్రాలు",
+  "momentsRestart": "మళ్లీ మొదలుపెట్టండి"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alle talen",
   "momentsLanguageFound": "{count, plural, =1{1 taal} other{{count} talen}}",
   "momentsLanguageNone": "Geen taal gevonden",
-  "momentsLanguageNoneBody": "Controleer de spelling of wis de zoekopdracht om alle talen te zien."
+  "momentsLanguageNoneBody": "Controleer de spelling of wis de zoekopdracht om alle talen te zien.",
+  "momentsCountOf": "{current} van {total}",
+  "momentsHome": "Begin",
+  "momentsAllPictures": "Alle plaatjes",
+  "momentsRestart": "Opnieuw"
 }

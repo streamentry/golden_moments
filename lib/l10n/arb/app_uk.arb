@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Усі мови",
   "momentsLanguageFound": "{count, plural, =1{1 мова} one{{count} мова} few{{count} мови} many{{count} мов} other{{count} мови}}",
   "momentsLanguageNone": "Мову не знайдено",
-  "momentsLanguageNoneBody": "Перевірте написання або очистьте пошук, щоб побачити всі мови."
+  "momentsLanguageNoneBody": "Перевірте написання або очистьте пошук, щоб побачити всі мови.",
+  "momentsCountOf": "{current} з {total}",
+  "momentsHome": "Головна",
+  "momentsAllPictures": "Усі картинки",
+  "momentsRestart": "Спочатку"
 }
