@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Huja kwanza wanapochagua picha.",
   "momentsFavoriteLocked": "Washa “Onyesha kwenye shughuli”.",
   "momentsShowInActivities": "Onyesha kwenye shughuli",
-  "momentsShowInActivitiesHelp": "Zima ili kuificha kwenye Anza, Jozi za picha, Tazameni pamoja na Wakati wa kila siku. Unaweza kuiwasha tena hapa.",
+  "momentsShowInActivitiesHelp": "Zima ili kuificha kwenye Anza, Jozi za picha, Tazameni pamoja na Picha za leo. Unaweza kuiwasha tena hapa.",
   "momentsShowInActivitiesOff": "Imefichwa kwenye kila shughuli. Washa ili kuionyesha tena.",
   "momentsShowInActivitiesMinimum": "Angalau picha {count} hubaki zimewashwa, ili kila shughuli ifanye kazi. Onyesha picha nyingine kwanza, kisha unaweza kuificha hii.",
   "momentsLibraryUnreadable": "Vipendwa vyako na picha ulizoficha havikuweza kusomwa. Hakuna kilichobadilishwa. Picha zote zinaonyeshwa kwa sasa, na huwezi kubadilisha vipendwa wala kuficha picha.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Geuza mbili kwa wakati mmoja.",
   "momentsHowManyPictures": "Picha ngapi",
   "momentsSmallestPictures": "Picha ndogo zaidi",
-  "momentsSimplePictures": "Picha rahisi"
+  "momentsSimplePictures": "Picha rahisi",
+  "momentsTodaysPictures": "Picha za leo",
+  "momentsChoosePictures": "Chagua picha",
+  "momentsNewEveryDay": "Mpya kila siku"
 }

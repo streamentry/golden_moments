@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ඔවුන් පින්තූරයක් තෝරන විට මුලින්ම එයි.",
   "momentsFavoriteLocked": "“ක්‍රියාකාරකම්වල පෙන්වන්න” සක්‍රිය කරන්න.",
   "momentsShowInActivities": "ක්‍රියාකාරකම්වල පෙන්වන්න",
-  "momentsShowInActivitiesHelp": "“ආරම්භ කරන්න”, “පින්තූර යුගල”, “එකට බලමු” සහ “දෛනික මොහොත” තුළින් එය සැඟවීමට අක්‍රිය කරන්න. ඔබට එය මෙතැනින් නැවත සක්‍රිය කළ හැකිය.",
+  "momentsShowInActivitiesHelp": "“ආරම්භ කරන්න”, “පින්තූර යුගල”, “එකට බලමු” සහ “අද පින්තූර” තුළින් එය සැඟවීමට අක්‍රිය කරන්න. ඔබට එය මෙතැනින් නැවත සක්‍රිය කළ හැකිය.",
   "momentsShowInActivitiesOff": "එය සියලු ක්‍රියාකාරකම්වලින් සඟවා ඇත. නැවත පෙන්වීමට සක්‍රිය කරන්න.",
   "momentsShowInActivitiesMinimum": "සියලු ක්‍රියාකාරකම් ක්‍රියා කිරීමට අවම වශයෙන් පින්තූර {count}ක් සක්‍රියව පවතී. මුලින් වෙනත් පින්තූරයක් පෙන්වන්න, එවිට මෙය සැඟවිය හැකිය.",
   "momentsLibraryUnreadable": "ඔබ සුරැකි ප්‍රියතම සහ සැඟවුණු පින්තූර කියවීමට නොහැකි විය. කිසිවක් වෙනස් කර නැත. දැනට සියලු පින්තූර පෙනෙන අතර, ප්‍රියතම වෙනස් කිරීමට හෝ පින්තූර සැඟවීමට නොහැක.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "වරකට දෙකක් හරවන්න.",
   "momentsHowManyPictures": "පින්තූර කීයක්ද",
   "momentsSmallestPictures": "කුඩාම පින්තූර",
-  "momentsSimplePictures": "සරල පින්තූර"
+  "momentsSimplePictures": "සරල පින්තූර",
+  "momentsTodaysPictures": "අද පින්තූර",
+  "momentsChoosePictures": "පින්තූර තෝරන්න",
+  "momentsNewEveryDay": "හැමදාම අලුත්"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "បង្ហាញមុនគេ ពេលគាត់ជ្រើសរើសរូបភាព។",
   "momentsFavoriteLocked": "បើក “បង្ហាញក្នុងសកម្មភាព”។",
   "momentsShowInActivities": "បង្ហាញក្នុងសកម្មភាព",
-  "momentsShowInActivitiesHelp": "បិទដើម្បីលាក់វាពី ចាប់ផ្តើម គូរូបភាព មើលជាមួយគ្នា និងពេលវេលាប្រចាំថ្ងៃ។ អ្នកអាចបើកវាវិញបាននៅទីនេះ។",
+  "momentsShowInActivitiesHelp": "បិទដើម្បីលាក់វាពី ចាប់ផ្តើម គូរូបភាព មើលជាមួយគ្នា និងរូបភាពថ្ងៃនេះ។ អ្នកអាចបើកវាវិញបាននៅទីនេះ។",
   "momentsShowInActivitiesOff": "វាត្រូវបានលាក់ពីសកម្មភាពទាំងអស់។ បើកដើម្បីបង្ហាញវាម្តងទៀត។",
   "momentsShowInActivitiesMinimum": "រូបភាពយ៉ាងតិច {count} ត្រូវបើកទុក ដើម្បីឱ្យសកម្មភាពទាំងអស់ដំណើរការ។ បង្ហាញរូបភាពផ្សេងមួយសិន រួចអ្នកអាចលាក់រូបភាពនេះបាន។",
   "momentsLibraryUnreadable": "មិនអាចអានចំណូលចិត្ត និងរូបភាពលាក់ដែលបានរក្សាទុកទេ។ គ្មានអ្វីត្រូវបានផ្លាស់ប្តូរទេ។ ពេលនេះរូបភាពទាំងអស់បង្ហាញ ហើយអ្នកមិនអាចប្តូរចំណូលចិត្ត ឬលាក់រូបភាពបានទេ។",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "បើកម្ដងពីរ។",
   "momentsHowManyPictures": "រូបភាពប៉ុន្មាន",
   "momentsSmallestPictures": "រូបភាពតូចបំផុត",
-  "momentsSimplePictures": "រូបភាពសាមញ្ញ"
+  "momentsSimplePictures": "រូបភាពសាមញ្ញ",
+  "momentsTodaysPictures": "រូបភាពថ្ងៃនេះ",
+  "momentsChoosePictures": "ជ្រើសរើសរូបភាព",
+  "momentsNewEveryDay": "ថ្មីរៀងរាល់ថ្ងៃ"
 }

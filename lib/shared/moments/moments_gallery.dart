@@ -1,5 +1,4 @@
 import 'package:golden_moments/design_system.dart';
-import 'package:golden_moments/shared/moments/moments_activity_marks.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_step_buttons.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
@@ -223,9 +222,10 @@ class _PlayerSamples extends StatelessWidget {
             ],
           ),
           const SizedBox(height: gmMStack),
-          MomentsActivityRow(
-            label: 'Daily moment',
-            illustration: const MomentsDailyMomentMark(),
+          MomentsTodayTile(
+            name: 'Today’s pictures',
+            detail: 'New every day',
+            image: const AssetImage('assets/images/moments/scene_roses.jpg'),
             onTap: tap,
           ),
           const SizedBox(height: gmMStack),

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kom eerste wanneer die persoon ’n prent kies.",
   "momentsFavoriteLocked": "Skakel “Wys in aktiwiteite” aan.",
   "momentsShowInActivities": "Wys in aktiwiteite",
-  "momentsShowInActivitiesHelp": "Skakel af om dit te versteek vir Begin, Prentpare, Kyk saam en Daaglikse oomblik. Jy kan dit hier weer aanskakel.",
+  "momentsShowInActivitiesHelp": "Skakel af om dit te versteek vir Begin, Prentpare, Kyk saam en Vandag se prente. Jy kan dit hier weer aanskakel.",
   "momentsShowInActivitiesOff": "Dit is vir elke aktiwiteit versteek. Skakel aan om dit weer te wys.",
   "momentsShowInActivitiesMinimum": "Ten minste {count} prente bly aan sodat elke aktiwiteit werk. Wys eers ’n ander prent, dan kan jy hierdie een versteek.",
   "momentsLibraryUnreadable": "Jou gestoorde gunstelinge en versteekte prente kon nie gelees word nie. Niks is verander nie. Alle prente word voorlopig gewys, en jy kan nie gunstelinge verander of prente versteek nie.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Draai twee op ’n slag om.",
   "momentsHowManyPictures": "Hoeveel prente",
   "momentsSmallestPictures": "Die kleinste prente",
-  "momentsSimplePictures": "Eenvoudige prente"
+  "momentsSimplePictures": "Eenvoudige prente",
+  "momentsTodaysPictures": "Vandag se prente",
+  "momentsChoosePictures": "Kies prente",
+  "momentsNewEveryDay": "Elke dag nuut"
 }

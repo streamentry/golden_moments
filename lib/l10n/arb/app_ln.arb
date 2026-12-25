@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Eyaka liboso ntango bazali kopona elilingi.",
   "momentsFavoriteLocked": "Fungola “Lakisa na misala”.",
   "momentsShowInActivities": "Lakisa na misala",
-  "momentsShowInActivitiesHelp": "Kanga mpo na kobomba yango na Banda, Bililingi mibale mibale, Tala elongo mpe Ntango ya mokolo. Okoki kofungola yango lisusu awa.",
+  "momentsShowInActivitiesHelp": "Kanga mpo na kobomba yango na Banda, Bililingi mibale mibale, Tala elongo mpe Bililingi ya lɛlɔ. Okoki kofungola yango lisusu awa.",
   "momentsShowInActivitiesOff": "Ebombami na misala nyonso. Fungola mpo na kolakisa yango lisusu.",
   "momentsShowInActivitiesMinimum": "Bililingi {count} to koleka etikalaka kolakisama, mpo misala nyonso etambola. Lakisa naino elilingi mosusu, na nsima okoki kobomba oyo.",
   "momentsLibraryUnreadable": "Oyo olingi mpe bililingi oyo obombaki ekokaki kotángama te. Eloko ebongwani te. Bililingi nyonso ezali komonana sikoyo, mpe okoki te kobongola oyo olingi to kobomba bililingi.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Bongola mibale na mbala moko.",
   "momentsHowManyPictures": "Bililingi boni",
   "momentsSmallestPictures": "Bililingi ya mike koleka",
-  "momentsSimplePictures": "Bililingi ya pete"
+  "momentsSimplePictures": "Bililingi ya pete",
+  "momentsTodaysPictures": "Bililingi ya lɛlɔ",
+  "momentsChoosePictures": "Pona bililingi",
+  "momentsNewEveryDay": "Ya sika mokolo na mokolo"
 }

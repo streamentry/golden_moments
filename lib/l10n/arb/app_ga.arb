@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Tagann sé ar dtús nuair a roghnaíonn siad pictiúr.",
   "momentsFavoriteLocked": "Cuir “Taispeáin i ngníomhaíochtaí” ar siúl.",
   "momentsShowInActivities": "Taispeáin i ngníomhaíochtaí",
-  "momentsShowInActivitiesHelp": "Múch é seo chun an pictiúr a fholú ó Tosaigh, Péirí pictiúr, Féach le chéile agus Nóiméad laethúil. Is féidir leat é a chur ar siúl arís anseo.",
+  "momentsShowInActivitiesHelp": "Múch é seo chun an pictiúr a fholú ó Tosaigh, Péirí pictiúr, Féach le chéile agus Pictiúir an lae inniu. Is féidir leat é a chur ar siúl arís anseo.",
   "momentsShowInActivitiesOff": "Tá sé i bhfolach ó gach gníomhaíocht. Cuir é seo ar siúl chun é a thaispeáint arís.",
   "momentsShowInActivitiesMinimum": "Fanann {count} pictiúr ar a laghad ar siúl, ionas go n-oibríonn gach gníomhaíocht. Taispeáin pictiúr eile ar dtús, agus ansin is féidir leat an ceann seo a fholú.",
   "momentsLibraryUnreadable": "Níorbh fhéidir na cinn is fearr ná na pictiúir i bhfolach a shábháil tú a léamh. Níor athraíodh aon rud. Tá gach pictiúr le feiceáil faoi láthair, agus ní féidir leat na cinn is fearr a athrú ná pictiúir a fholú.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Iompaigh dhá cheann in éineacht.",
   "momentsHowManyPictures": "Cé mhéad pictiúr",
   "momentsSmallestPictures": "Na pictiúir is lú",
-  "momentsSimplePictures": "Pictiúir shimplí"
+  "momentsSimplePictures": "Pictiúir shimplí",
+  "momentsTodaysPictures": "Pictiúir an lae inniu",
+  "momentsChoosePictures": "Roghnaigh pictiúir",
+  "momentsNewEveryDay": "Cinn nua gach lá"
 }

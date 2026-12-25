@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Venas unue, kiam la persono elektas bildon.",
   "momentsFavoriteLocked": "Ŝaltu „Montri en agadoj“.",
   "momentsShowInActivities": "Montri en agadoj",
-  "momentsShowInActivitiesHelp": "Malŝaltu por kaŝi ĝin el Komenci, Bildoparoj, Rigardi kune kaj Ĉiutaga momento. Vi povas reŝalti ĝin ĉi tie.",
+  "momentsShowInActivitiesHelp": "Malŝaltu por kaŝi ĝin el Komenci, Bildoparoj, Rigardi kune kaj Hodiaŭaj bildoj. Vi povas reŝalti ĝin ĉi tie.",
   "momentsShowInActivitiesOff": "Ĝi estas kaŝita el ĉiuj agadoj. Ŝaltu por montri ĝin denove.",
   "momentsShowInActivitiesMinimum": "Almenaŭ {count} bildoj restas ŝaltitaj, por ke ĉiu agado funkciu. Unue montru alian bildon, poste vi povos kaŝi ĉi tiun.",
   "momentsLibraryUnreadable": "Viaj konservitaj ŝatataj kaj kaŝitaj bildoj ne povis esti legitaj. Nenio estis ŝanĝita. Ĉiuj bildoj nun estas montrataj, kaj vi ne povas ŝanĝi ŝatatajn nek kaŝi bildojn.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Turnu du samtempe.",
   "momentsHowManyPictures": "Kiom da bildoj",
   "momentsSmallestPictures": "La plej malgrandaj bildoj",
-  "momentsSimplePictures": "Simplaj bildoj"
+  "momentsSimplePictures": "Simplaj bildoj",
+  "momentsTodaysPictures": "Hodiaŭaj bildoj",
+  "momentsChoosePictures": "Elekti bildojn",
+  "momentsNewEveryDay": "Novaj ĉiutage"
 }

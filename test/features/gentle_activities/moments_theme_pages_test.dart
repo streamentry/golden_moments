@@ -3,17 +3,21 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'coming_soon_scene.dart';
+import 'moments_carer_harness.dart';
 
 Widget _app(Widget Function(BuildContext) open) => MaterialApp(
   localizationsDelegates: AppLocalizations.localizationsDelegates,
@@ -115,19 +119,13 @@ void main() {
     );
     await tester.tap(find.text('Plan my day'));
     await tester.pumpAndSettle();
-    for (final next in ['Choose another scene', 'Done']) {
+    for (final next in ['Themes', 'Done']) {
       await _tapScene(tester, 'Cottage garden');
-      await _tapText(tester, 'Next round');
-      await _settle(tester);
-      await _tapText(tester, 'Next round');
-      await _settle(tester);
-      await _tapText(tester, 'Done');
-      await _settle(tester);
+      for (final step in ['Next', 'Next', 'Finish']) {
+        await _tapText(tester, step);
+        await _settle(tester);
+      }
       expect(find.text('Home'), findsNothing);
-      expect(
-        tester.getTopLeft(find.text('Done')).dy,
-        lessThan(tester.getTopLeft(find.text('Choose another scene')).dy),
-      );
       await _tapText(tester, next);
       await tester.pumpAndSettle();
     }
@@ -135,15 +133,47 @@ void main() {
     expect(find.byType(MomentsThemePickerPage), findsNothing);
   });
 
-  testWidgets('Look together walks a scene in three rounds, in the player '
+  testWidgets("opened from the carer area, today's pictures end with Done "
+      'too', (tester) async {
+    await _pump(
+      tester,
+      (_) => Builder(
+        builder: (context) => TextButton(
+          onPressed: () => openActivityFromCarer(
+            context,
+            (_, done) => MomentsThemePickerPage(
+              activity: MomentsThemeActivity.lookTogether,
+              onDone: done,
+            ),
+          ),
+          child: const Text('Plan my day'),
+        ),
+      ),
+    );
+    await _tapText(tester, 'Plan my day');
+    await _settle(tester);
+    await _tapText(tester, 'Today’s pictures');
+    await _settle(tester);
+    for (final step in ['Next', 'Next', 'Finish']) {
+      await _tapText(tester, step);
+      await _settle(tester);
+    }
+    expect(find.text('Home'), findsNothing);
+    await _tapText(tester, 'Done');
+    await tester.pumpAndSettle();
+    expect(find.text('Plan my day'), findsOneWidget);
+    expect(find.byType(MomentsThemePickerPage), findsNothing);
+  });
+
+  testWidgets('Look together walks a scene in three pictures, in the player '
       'theme', (tester) async {
     await _list(tester, MomentsThemeActivity.lookTogether);
-    expect(find.text('Choose a scene'), findsOneWidget);
+    expect(find.text('Choose pictures'), findsOneWidget);
     await _tapScene(tester, 'Cottage garden');
 
-    expect(find.text('Round 1 of 3'), findsOneWidget);
+    expect(find.text('In the garden · 1 of 3'), findsOneWidget);
     expect(find.text('Rose, wheelbarrow and butterfly'), findsOneWidget);
-    final theme = Theme.of(tester.element(find.text('Round 1 of 3')));
+    final theme = Theme.of(tester.element(find.text('Next')));
     expect(
       theme.colorScheme.surface,
       gmBuildMomentsTheme(
@@ -151,44 +181,158 @@ void main() {
         area: GmMomentsArea.player,
       ).colorScheme.surface,
     );
-    await _tapText(tester, 'Next round');
+    await _tapText(tester, 'Next');
     await _settle(tester);
-    expect(find.text('Round 2 of 3'), findsOneWidget);
+    expect(find.text('In the garden · 2 of 3'), findsOneWidget);
     expect(find.text('Birdhouse, garden bench and foxgloves'), findsOneWidget);
-    await _tapText(tester, 'Next round');
+    // Previous goes back.
+    final previous = find.byWidgetPredicate(
+      (w) => w is MomentsRoundIconButton && w.label == 'Previous',
+    );
+    await tester.ensureVisible(previous);
+    await tester.pump();
+    await tester.tap(previous);
     await _settle(tester);
-    expect(find.text('Round 3 of 3'), findsOneWidget);
-    // Not a Today session: the last step is simply Done.
-    expect(find.text('That’s all for today'), findsNothing);
-    await _tapText(tester, 'Done');
+    expect(find.text('Rose, wheelbarrow and butterfly'), findsOneWidget);
+    expect(tester.widget<MomentsRoundIconButton>(previous).onTap, isNull);
+    await _tapText(tester, 'Next');
+    await _settle(tester);
+    await _tapText(tester, 'Next');
+    await _settle(tester);
+    expect(find.text('In the garden · 3 of 3'), findsOneWidget);
+    expect(find.text('Cottage garden'), findsOneWidget);
+    await _tapText(tester, 'Finish');
     await _settle(tester);
 
-    // The end: the two corners with their things, and back to the list.
+    // The end: the two corners with their things and three ways on.
     // One whole sentence for this scene's time of day and theme.
     expect(find.text('A lovely afternoon in the garden.'), findsOneWidget);
     expect(find.text('Rose, wheelbarrow and butterfly'), findsOneWidget);
-    await _tapText(tester, 'Choose another scene');
+    await _tapText(tester, 'Look again');
+    await _settle(tester);
+    expect(find.text('In the garden · 1 of 3'), findsOneWidget);
+    // Themes is the way out at any picture.
+    await _tapText(tester, 'Themes');
     await tester.pumpAndSettle();
-    expect(find.text('Choose a scene'), findsOneWidget);
+    expect(find.text('Choose pictures'), findsOneWidget);
   });
 
-  testWidgets('Back to home at the end of a scene goes to the first screen', (
+  testWidgets('Look closer shows a painted picture alone, without Hide', (
+    tester,
+  ) async {
+    await _list(tester, MomentsThemeActivity.lookTogether);
+    await _tapScene(tester, 'Cottage garden');
+    await tester.tap(
+      find.byWidgetPredicate(
+        (w) => w is MomentsRoundIconButton && w.label == 'Look closer',
+      ),
+    );
+    await _settle(tester);
+    expect(find.byType(MomentsPhotoCloser), findsOneWidget);
+    expect(find.text('Hide this picture'), findsNothing);
+    await tester.tap(
+      find.byWidgetPredicate(
+        (w) => w is MomentsRoundIconButton && w.label == 'Close',
+      ),
+    );
+    await _settle(tester);
+    expect(find.text('In the garden · 1 of 3'), findsOneWidget);
+  });
+
+  testWidgets('Home at the end of a scene goes to the first screen', (
     tester,
   ) async {
     await _list(tester, MomentsThemeActivity.lookTogether);
     await _tapScene(tester, 'Orchard');
-    for (var i = 0; i < 2; i++) {
-      await _tapText(tester, 'Next round');
+    for (final step in ['Next', 'Next', 'Finish']) {
+      await _tapText(tester, step);
       await _settle(tester);
     }
-    // Not a Today session: the last step is simply Done.
-    expect(find.text('That’s all for today'), findsNothing);
-    await _tapText(tester, 'Done');
-    await _settle(tester);
     await _tapText(tester, 'Home');
     await tester.pumpAndSettle();
     expect(find.text('Home'), findsOneWidget);
-    expect(find.text('Choose a scene'), findsNothing);
+    expect(find.text('Choose pictures'), findsNothing);
+  });
+
+  group("Today's pictures in the list", () {
+    testWidgets('are the first choice of Look together and open in one tap', (
+      tester,
+    ) async {
+      await _list(tester, MomentsThemeActivity.lookTogether);
+      final card = find.byType(MomentsTodayTile);
+      final first = (await const DailyMomentStore().peek(DateTime.now())).first;
+      expect(tester.widget<MomentsTodayTile>(card).image, first.corner1);
+      expect(find.text('New every day'), findsOneWidget);
+      expect(
+        tester.getRect(card).bottom,
+        lessThan(tester.getRect(find.byType(MomentsThemeCard).first).top),
+      );
+      await tester.tap(card);
+      await _settle(tester);
+      expect(find.text('Today’s pictures · 1 of 3'), findsOneWidget);
+      await _tapText(tester, 'Themes');
+      await tester.pumpAndSettle();
+      expect(find.text('Choose pictures'), findsOneWidget);
+    });
+
+    testWidgets('are not in the list of Picture pairs', (tester) async {
+      await _list(tester, MomentsThemeActivity.picturePairs);
+      expect(find.byType(MomentsTodayTile), findsNothing);
+      expect(find.text('Choose a scene'), findsOneWidget);
+    });
+
+    for (final size in const [
+      Size(320, 568),
+      Size(375, 667),
+      Size(402, 874),
+      Size(834, 1210),
+      Size(1210, 834),
+    ]) {
+      for (final code in ['en', 'de', 'ar']) {
+        testWidgets('hold at 100% and 200% text at $size in $code', (
+          tester,
+        ) async {
+          for (final scale in [1.0, 2.0]) {
+            await tester.pumpWidget(const SizedBox());
+            await pumpCarer(
+              tester,
+              const MomentsThemePickerPage(
+                activity: MomentsThemeActivity.lookTogether,
+              ),
+              size: size,
+              textScale: scale,
+              locale: Locale(code),
+            );
+            expect(tester.takeException(), isNull, reason: '$scale');
+            final card = tester.getRect(find.byType(MomentsTodayTile));
+            expect(card.left, greaterThanOrEqualTo(0));
+            expect(card.right, lessThanOrEqualTo(size.width));
+            // In view without scrolling.
+            expect(card.top, lessThan(size.height));
+          }
+        });
+      }
+    }
+  });
+
+  testWidgets("a reminder opens the day's pictures, with Home as the way "
+      'out', (tester) async {
+    await _pump(tester, (_) => const MomentsReminderPictures());
+    await _settle(tester);
+    expect(find.text('Today’s pictures · 1 of 3'), findsOneWidget);
+    expect(find.text('Themes'), findsNothing);
+    for (final step in ['Next', 'Next', 'Finish']) {
+      await _tapText(tester, step);
+      await _settle(tester);
+    }
+    await _tapText(tester, 'Themes');
+    await _settle(tester);
+    expect(find.text('Choose pictures'), findsOneWidget);
+    // Home from that list is Home, not the pictures again.
+    await _tapText(tester, 'Home');
+    await tester.pumpAndSettle();
+    expect(find.byType(MomentsReminderPictures), findsNothing);
+    expect(find.text('Home'), findsOneWidget);
   });
 
   testWidgets('a scene not painted yet cannot be opened', (tester) async {

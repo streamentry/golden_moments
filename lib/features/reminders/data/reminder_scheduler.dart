@@ -47,15 +47,26 @@ class ReminderScheduler {
     }
     final inputs = await nudges.load();
     return await native.scheduleDatedReminders(
-      planReminders(
-        current,
-        clock(),
-        l10n,
-        inputs: inputs,
-        pictureNames: gmRedesign ? await _paintedPictures(l10n) : null,
-      ),
+      await remindersOf(current, clock(), l10n, inputs),
     );
   }
+
+  /// The reminders of this build of the app. In the redesign every one of them
+  /// opens Today's pictures, so it is named that and names the painted scenes.
+  static Future<List<PlannedReminder>> remindersOf(
+    ReminderSettings settings,
+    DateTime now,
+    AppLocalizations l10n,
+    NudgeInputs inputs, {
+    bool redesign = gmRedesign,
+  }) async => planReminders(
+    settings,
+    now,
+    l10n,
+    inputs: inputs,
+    pictureNames: redesign ? await _paintedPictures(l10n) : null,
+    activityName: redesign ? l10n.momentsTodaysPictures : null,
+  );
 
   /// The day's three painted scenes as `MomentsDailyMomentPage` will show
   /// them, leaving out what the carer has hidden.

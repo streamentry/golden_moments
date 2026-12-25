@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "מופיעה ראשונה כשבוחרים תמונה.",
   "momentsFavoriteLocked": "יש להפעיל את ״הצגה בפעילויות״.",
   "momentsShowInActivities": "הצגה בפעילויות",
-  "momentsShowInActivitiesHelp": "אפשר לכבות כדי להסתיר אותה מ״להתחיל״, מ״זוגות תמונות״, מ״מסתכלים יחד״ ומ״רגע יומי״. אפשר להפעיל שוב כאן.",
+  "momentsShowInActivitiesHelp": "אפשר לכבות כדי להסתיר אותה מ״להתחיל״, מ״זוגות תמונות״, מ״מסתכלים יחד״ ומ״התמונות של היום״. אפשר להפעיל שוב כאן.",
   "momentsShowInActivitiesOff": "היא מוסתרת מכל הפעילויות. אפשר להפעיל כדי להציג אותה שוב.",
   "momentsShowInActivitiesMinimum": "לפחות {count} תמונות נשארות מוצגות, כדי שכל הפעילויות יעבדו. קודם מציגים תמונה אחרת, ואז אפשר להסתיר את זו.",
   "momentsLibraryUnreadable": "לא ניתן היה לקרוא את המועדפות והמוסתרות ששמרתם. שום דבר לא שונה. בינתיים כל התמונות מוצגות, ולא ניתן לשנות מועדפות או להסתיר תמונות.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "הופכים שתיים בכל פעם.",
   "momentsHowManyPictures": "כמה תמונות",
   "momentsSmallestPictures": "התמונות הקטנות ביותר",
-  "momentsSimplePictures": "תמונות פשוטות"
+  "momentsSimplePictures": "תמונות פשוטות",
+  "momentsTodaysPictures": "התמונות של היום",
+  "momentsChoosePictures": "בחירת תמונות",
+  "momentsNewEveryDay": "חדשות בכל יום"
 }

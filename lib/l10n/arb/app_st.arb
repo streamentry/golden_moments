@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Se tla pele ha ba khetha setšoantšo.",
   "momentsFavoriteLocked": "Bulela “Bontša mesebetsing”.",
   "momentsShowInActivities": "Bontša mesebetsing",
-  "momentsShowInActivitiesHelp": "Tima ho se pata ho Qala, Lipara tsa litšoantšo, Sheba hammoho le Motsotso oa letsatsi. U ka se bulela hape mona.",
+  "momentsShowInActivitiesHelp": "Tima ho se pata ho Qala, Lipara tsa litšoantšo, Sheba hammoho le Litšoantšo tsa kajeno. U ka se bulela hape mona.",
   "momentsShowInActivitiesOff": "Se patiloe mesebetsing eohle. Bulela ho se bontša hape.",
   "momentsShowInActivitiesMinimum": "Bonyane litšoantšo tse {count} li lula li buletsoe, hore mesebetsi eohle e sebetse. Bontša setšoantšo se seng pele, ebe u ka pata sena.",
   "momentsLibraryUnreadable": "Tseo u li ratang le litšoantšo tse patiloeng ha lia ka tsa baloa. Ha ho letho le fetotsoeng. Litšoantšo tsohle lia bontšoa hona joale, ’me u ke ke ua fetola tse ratoang kapa ua pata litšoantšo.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Phetla tse peli ka nako.",
   "momentsHowManyPictures": "Litšoantšo tse kae",
   "momentsSmallestPictures": "Litšoantšo tse nyenyane ka ho fetisisa",
-  "momentsSimplePictures": "Litšoantšo tse bonolo"
+  "momentsSimplePictures": "Litšoantšo tse bonolo",
+  "momentsTodaysPictures": "Litšoantšo tsa kajeno",
+  "momentsChoosePictures": "Khetha litšoantšo",
+  "momentsNewEveryDay": "Tse ncha letsatsi le letsatsi"
 }

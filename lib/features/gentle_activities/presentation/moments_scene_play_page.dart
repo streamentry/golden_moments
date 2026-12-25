@@ -13,6 +13,7 @@ import 'package:golden_moments/features/gentle_activities/data/today_session.dar
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
@@ -45,7 +46,8 @@ String momentsSceneRoundKey(MomentsScene scene, int round) =>
 ///   first corner; the three of its right half, then its second corner; then
 ///   the whole scene and the end.
 /// - Look together: the first corner with its three things, the second, the
-///   whole scene and the end.
+///   whole scene and the end, on the screen Today's pictures has too
+///   ([MomentsPictureView]), so one can also go back.
 ///
 /// Every step forward is a tap; nothing advances by itself, nothing is
 /// counted. A pairs board left unfinished is kept for that round.
@@ -242,6 +244,16 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     unawaited(next == MomentsSceneStep.end ? _finish() : _save(next));
   }
 
+  /// Look together only: the picture before this one.
+  void _previous() => setState(
+    () => _step = _step == MomentsSceneStep.look3
+        ? MomentsSceneStep.moment2
+        : MomentsSceneStep.moment1,
+  );
+
+  /// The scene list is the screen underneath.
+  void _toThemes() => Navigator.of(context).pop();
+
   String _idea(int index) {
     final ideas = widget.scene.theme.ideas;
     return ideas[index % ideas.length](context.l10n);
@@ -347,10 +359,44 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     return _pairs ? l10n.momentsThingsTogether(things) : things;
   }
 
+  bool get _looking => !_pairs && _step != MomentsSceneStep.end;
+
+  /// The whole scene comes alive where it has sound and movement.
+  Widget? get _live => hasLiveScene(widget.scene.id)
+      ? LiveScene(sceneId: widget.scene.id, fallback: widget.scene.full)
+      : null;
+
+  /// Look together: the two corners, then the whole scene.
+  Widget _look() {
+    final l10n = context.l10n;
+    final scene = widget.scene;
+    final name = scene.name(l10n);
+    final index = _round - 1;
+    return MomentsPictureView(
+      picture: _roundScene,
+      livePicture: _step == MomentsSceneStep.look3 ? _live : null,
+      spoken: name,
+      group: scene.theme.name(l10n),
+      index: index,
+      count: 3,
+      title: _step == MomentsSceneStep.look3 ? name : _cornerTitle(_round),
+      idea: _showIdeas ? _idea(index) : null,
+      foil: scene.soundAndMovement,
+      exit: MomentsExitButton(
+        label: l10n.momentsLibraryThemes,
+        icon: GmMIcon.themes,
+        onTap: _toThemes,
+      ),
+      onPrevious: _previous,
+      onNext: _next,
+    );
+  }
+
   Widget _screen() {
     final l10n = context.l10n;
     final scene = widget.scene;
     if (!_pairsKnown) return const Scaffold(body: SizedBox.shrink());
+    if (_looking) return _look();
     switch (_step) {
       case MomentsSceneStep.round1:
         return _pairsRound(1);
@@ -373,10 +419,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       case MomentsSceneStep.look3:
         return _moment(
           scene: scene.full,
-          // The whole scene comes alive where it has sound and movement.
-          livePicture: hasLiveScene(scene.id)
-              ? LiveScene(sceneId: scene.id, fallback: scene.full)
-              : null,
+          livePicture: _live,
           title: null,
           idea: _idea(2),
           // Only the Today session ends "for today"; a scene chosen from
@@ -404,6 +447,20 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           );
         }
         final done = widget.onDone;
+        if (!_pairs) {
+          return MomentsSessionEndView(
+            scene: scene.full,
+            foil: scene.soundAndMovement,
+            title: scene.endTitle(l10n),
+            cards: cards,
+            buttons: MomentsLookEndButtons(
+              onLookAgain: () =>
+                  setState(() => _step = MomentsSceneStep.moment1),
+              onThemes: _toThemes,
+              onDone: done,
+            ),
+          );
+        }
         if (done != null) {
           return MomentsSessionEndView(
             scene: scene.full,
@@ -425,8 +482,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           cards: cards,
           primaryLabel: l10n.momentsChooseAnotherScene,
           primaryIcon: GmMIcon.themes,
-          // The scene list is the screen underneath.
-          onBackToHome: () => Navigator.of(context).pop(),
+          onBackToHome: _toThemes,
           secondaryLabel: l10n.momentsHome,
           secondaryIcon: GmMIcon.home,
           onOneMoreRound: () => Navigator.popUntil(context, (r) => r.isFirst),
@@ -439,7 +495,11 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     context,
     // Each step fades in over the last one (DESIGN.md › Motion).
     MomentsFadeThrough(
-      child: KeyedSubtree(key: ValueKey(_step), child: _screen()),
+      // Look together keeps one screen, so its buttons stay where they are.
+      child: KeyedSubtree(
+        key: ValueKey(_looking ? MomentsSceneStep.moment1 : _step),
+        child: _screen(),
+      ),
     ),
   );
 }

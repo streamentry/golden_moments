@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Ponúka sa ako prvý, keď si váš blízky vyberá obrázok.",
   "momentsFavoriteLocked": "Zapnite „Zobrazovať v aktivitách“.",
   "momentsShowInActivities": "Zobrazovať v aktivitách",
-  "momentsShowInActivitiesHelp": "Vypnutím obrázok skryjete v častiach Začať, Dvojice obrázkov, Pozrieť si spolu a Chvíľka dňa. Tu ho môžete znova zapnúť.",
+  "momentsShowInActivitiesHelp": "Vypnutím obrázok skryjete v častiach Začať, Dvojice obrázkov, Pozrieť si spolu a Dnešné obrázky. Tu ho môžete znova zapnúť.",
   "momentsShowInActivitiesOff": "Obrázok je skrytý vo všetkých aktivitách. Zapnutím ho znova zobrazíte.",
   "momentsShowInActivitiesMinimum": "Zapnuté zostávajú aspoň {count} obrázky, aby všetky aktivity fungovali. Najprv zobrazte iný obrázok, potom môžete skryť tento.",
   "momentsLibraryUnreadable": "Uložené obľúbené a skryté obrázky sa nepodarilo prečítať. Nič sa nezmenilo. Zatiaľ sa zobrazujú všetky obrázky a nemôžete meniť obľúbené ani obrázky skrývať.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Otáčajte vždy dva naraz.",
   "momentsHowManyPictures": "Koľko obrázkov",
   "momentsSmallestPictures": "Najmenšie obrázky",
-  "momentsSimplePictures": "Jednoduché obrázky"
+  "momentsSimplePictures": "Jednoduché obrázky",
+  "momentsTodaysPictures": "Dnešné obrázky",
+  "momentsChoosePictures": "Vybrať obrázky",
+  "momentsNewEveryDay": "Každý deň nové"
 }

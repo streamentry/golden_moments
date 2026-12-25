@@ -1008,45 +1008,75 @@ class _MomentsQuestionCardState extends State<MomentsQuestionCard> {
   }
 }
 
-// ── Home ──────────
-
-/// A full-width activity on Home (Daily moment): its mark, then its name.
-class MomentsActivityRow extends StatelessWidget {
+/// Today's pictures, first in the list of Look together: the day's first
+/// picture, the name and one line, on the gold of the screen's main action.
+class MomentsTodayTile extends StatelessWidget {
   const new({
-    required this.label,
-    required this.illustration,
+    required this.name,
+    required this.detail,
+    required this.image,
+    required this.onTap,
     super.key,
-    this.onTap,
   });
 
-  final String label;
-  final Widget illustration;
-  final VoidCallback? onTap;
+  final String name;
+  final String detail;
+  final ImageProvider image;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     return _Pressable(
-      fill: scheme.surfaceContainerHighest,
-      pressedFill: scheme.surfaceContainerHigh,
-      edge: gmMPlayerTileEdge,
+      fill: scheme.primary,
+      pressedFill: scheme.primaryContainer,
+      edge: gmMPlayerActionEdge,
       onTap: onTap,
       radius: gmMRadiusTile,
-      padding: const EdgeInsets.all(gmMBoxInset),
+      padding: const EdgeInsetsDirectional.fromSTEB(
+        gmMTileInset,
+        gmMTileInset,
+        gmMBoxInset,
+        gmMTileInset,
+      ),
+      semanticsLabel: '$name, $detail',
+      excludeChildSemantics: true,
       child: Row(
+        spacing: gmMBoxInset,
         children: [
-          ExcludeSemantics(child: illustration),
-          const SizedBox(width: gmMBoxInset),
-          Expanded(
-            child: MomentsCappedText(
-              label,
-              style: theme.textTheme.titleMedium?.copyWith(
-                color: scheme.onSurface,
-              ),
-              cap: gmMCapLabel,
+          SizedBox.square(
+            dimension: gmMTodayTilePicture,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: _CardImage(image),
             ),
           ),
+          Expanded(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: gmMLedge,
+              children: [
+                MomentsCappedText(
+                  name,
+                  style: theme.textTheme.labelLarge?.copyWith(
+                    color: scheme.onPrimary,
+                    height: 1.25,
+                  ),
+                  cap: gmMCapButton,
+                ),
+                MomentsCappedText(
+                  detail,
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    color: scheme.onPrimary,
+                  ),
+                  cap: gmMCapButton,
+                ),
+              ],
+            ),
+          ),
+          MomentsIcon(GmMIcon.arrowRight, color: scheme.onPrimary),
         ],
       ),
     );

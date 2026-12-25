@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ते चित्र निवडतात तेव्हा हे आधी येते.",
   "momentsFavoriteLocked": "“उपक्रमांमध्ये दाखवा” चालू करा.",
   "momentsShowInActivities": "उपक्रमांमध्ये दाखवा",
-  "momentsShowInActivitiesHelp": "“सुरू करा”, “चित्रांच्या जोड्या”, “एकत्र पाहूया” आणि “दिवसातील एक क्षण” यांमधून ते लपवण्यासाठी बंद करा. आपण ते इथे पुन्हा चालू करू शकता.",
+  "momentsShowInActivitiesHelp": "“सुरू करा”, “चित्रांच्या जोड्या”, “एकत्र पाहूया” आणि “आजची चित्रे” यांमधून ते लपवण्यासाठी बंद करा. आपण ते इथे पुन्हा चालू करू शकता.",
   "momentsShowInActivitiesOff": "हे सर्व उपक्रमांमधून लपवलेले आहे. पुन्हा दाखवण्यासाठी चालू करा.",
   "momentsShowInActivitiesMinimum": "प्रत्येक उपक्रम चालावा म्हणून किमान {count} चित्रे चालू राहतात. आधी दुसरे चित्र दाखवा, मग आपण हे लपवू शकता.",
   "momentsLibraryUnreadable": "आपली जतन केलेली आवडती आणि लपवलेली चित्रे वाचता आली नाहीत. काहीही बदललेले नाही. सध्या सर्व चित्रे दिसतात, आणि आपण आवडती बदलू शकत नाही किंवा चित्रे लपवू शकत नाही.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "एका वेळी दोन उलटा.",
   "momentsHowManyPictures": "किती चित्रे",
   "momentsSmallestPictures": "सर्वात लहान चित्रे",
-  "momentsSimplePictures": "सोपी चित्रे"
+  "momentsSimplePictures": "सोपी चित्रे",
+  "momentsTodaysPictures": "आजची चित्रे",
+  "momentsChoosePictures": "चित्रे निवडा",
+  "momentsNewEveryDay": "दररोज नवी"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Aparece primeiro quando a pessoa escolhe uma figura.",
   "momentsFavoriteLocked": "Ligue “Mostrar nas atividades”.",
   "momentsShowInActivities": "Mostrar nas atividades",
-  "momentsShowInActivitiesHelp": "Desligue para ocultar a figura em Começar, Pares de figuras, Olhar juntos e Momento do dia. Você pode ligar de novo aqui.",
+  "momentsShowInActivitiesHelp": "Desligue para ocultar a figura em Começar, Pares de figuras, Olhar juntos e Figuras de hoje. Você pode ligar de novo aqui.",
   "momentsShowInActivitiesOff": "Ela está oculta em todas as atividades. Ligue para mostrar de novo.",
   "momentsShowInActivitiesMinimum": "Pelo menos {count} figuras continuam visíveis, para que todas as atividades funcionem. Mostre outra figura primeiro e depois você poderá ocultar esta.",
   "momentsLibraryUnreadable": "Não foi possível ler seus favoritos e as figuras ocultas. Nada foi alterado. Por enquanto, todas as figuras aparecem, e você não pode mudar os favoritos nem ocultar figuras.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vire duas de cada vez.",
   "momentsHowManyPictures": "Quantas figuras",
   "momentsSmallestPictures": "As figuras menores",
-  "momentsSimplePictures": "Figuras simples"
+  "momentsSimplePictures": "Figuras simples",
+  "momentsTodaysPictures": "Figuras de hoje",
+  "momentsChoosePictures": "Escolher figuras",
+  "momentsNewEveryDay": "Novas todos os dias"
 }

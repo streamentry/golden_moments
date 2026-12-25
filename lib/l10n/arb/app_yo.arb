@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Ó máa ń kọ́kọ́ wá nígbà tí wọ́n bá ń yan àwòrán.",
   "momentsFavoriteLocked": "Ẹ tan “Fi hàn nínú àwọn iṣẹ́ ṣíṣe”.",
   "momentsShowInActivities": "Fi hàn nínú àwọn iṣẹ́ ṣíṣe",
-  "momentsShowInActivitiesHelp": "Ẹ pa á láti fi pamọ́ kúrò nínú Bẹ̀rẹ̀, Àwòrán méjì-méjì, Ẹ jọ wò ó àti Àkókò ojoojúmọ́. Ẹ lè tún tàn án níbí.",
+  "momentsShowInActivitiesHelp": "Ẹ pa á láti fi pamọ́ kúrò nínú Bẹ̀rẹ̀, Àwòrán méjì-méjì, Ẹ jọ wò ó àti Àwọn àwòrán òní. Ẹ lè tún tàn án níbí.",
   "momentsShowInActivitiesOff": "A ti fi pamọ́ kúrò nínú gbogbo iṣẹ́ ṣíṣe. Ẹ tàn án láti tún fi hàn.",
   "momentsShowInActivitiesMinimum": "Ó kéré tán, àwòrán {count} máa ń wà ní títàn, kí gbogbo iṣẹ́ ṣíṣe lè ṣiṣẹ́. Ẹ kọ́kọ́ fi àwòrán mìíràn hàn, lẹ́yìn náà ẹ lè fi èyí pamọ́.",
   "momentsLibraryUnreadable": "A kò lè ka àwọn àyànfẹ́ yín àti àwọn àwòrán tí ẹ fi pamọ́. A kò yí nǹkan kan padà. Gbogbo àwòrán ni ó ń hàn fún ìsinsìnyí, ẹ kò sì lè yí àwọn àyànfẹ́ padà tàbí fi àwòrán pamọ́.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Yí méjì padà lẹ́ẹ̀kan.",
   "momentsHowManyPictures": "Àwòrán mélòó",
   "momentsSmallestPictures": "Àwọn àwòrán tó kéré jù",
-  "momentsSimplePictures": "Àwọn àwòrán tó rọrùn"
+  "momentsSimplePictures": "Àwọn àwòrán tó rọrùn",
+  "momentsTodaysPictures": "Àwọn àwòrán òní",
+  "momentsChoosePictures": "Yan àwọn àwòrán",
+  "momentsNewEveryDay": "Tuntun lójoojúmọ́"
 }

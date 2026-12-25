@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kemur fyrst þegar viðkomandi velur mynd.",
   "momentsFavoriteLocked": "Kveiktu á „Sýna í verkefnum“.",
   "momentsShowInActivities": "Sýna í verkefnum",
-  "momentsShowInActivitiesHelp": "Slökktu til að fela myndina í Byrja, Myndapör, Skoða saman og Stund dagsins. Þú getur kveikt aftur á henni hér.",
+  "momentsShowInActivitiesHelp": "Slökktu til að fela myndina í Byrja, Myndapör, Skoða saman og Myndir dagsins. Þú getur kveikt aftur á henni hér.",
   "momentsShowInActivitiesOff": "Hún er falin í öllum verkefnum. Kveiktu til að sýna hana aftur.",
   "momentsShowInActivitiesMinimum": "Að minnsta kosti {count} myndir haldast sýnilegar svo að öll verkefni virki. Sýndu fyrst aðra mynd og þá getur þú falið þessa.",
   "momentsLibraryUnreadable": "Ekki tókst að lesa vistað uppáhald og faldar myndir. Engu var breytt. Allar myndir eru sýndar í bili og þú getur ekki breytt uppáhaldi eða falið myndir.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Snúið tveimur í einu.",
   "momentsHowManyPictures": "Hve margar myndir",
   "momentsSmallestPictures": "Minnstu myndirnar",
-  "momentsSimplePictures": "Einfaldar myndir"
+  "momentsSimplePictures": "Einfaldar myndir",
+  "momentsTodaysPictures": "Myndir dagsins",
+  "momentsChoosePictures": "Veldu myndir",
+  "momentsNewEveryDay": "Nýjar á hverjum degi"
 }

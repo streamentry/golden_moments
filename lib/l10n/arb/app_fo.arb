@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kemur fyrst, tá persónurin velur eina mynd.",
   "momentsFavoriteLocked": "Tendra „Vís í virksemi“.",
   "momentsShowInActivities": "Vís í virksemi",
-  "momentsShowInActivitiesHelp": "Sløkk fyri at fjala myndina í Byrja, Myndapør, Hygg saman og Dagsins løta. Tú kanst tendra hana aftur her.",
+  "momentsShowInActivitiesHelp": "Sløkk fyri at fjala myndina í Byrja, Myndapør, Hygg saman og Myndirnar í dag. Tú kanst tendra hana aftur her.",
   "momentsShowInActivitiesOff": "Hon er fjald í øllum virksemi. Tendra fyri at vísa hana aftur.",
   "momentsShowInActivitiesMinimum": "Í minsta lagi {count} myndir verða verandi sjónligar, so alt virksemi riggar. Vís fyrst eina aðra mynd, so kanst tú fjala hesa.",
   "momentsLibraryUnreadable": "Goymdu yndismyndirnar og fjaldu myndirnar hjá tær kundu ikki lesast. Einki er broytt. Allar myndir verða vístar í løtuni, og tú kanst ikki broyta yndismyndir ella fjala myndir.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vend tvær í senn.",
   "momentsHowManyPictures": "Hvussu nógvar myndir",
   "momentsSmallestPictures": "Tær minstu myndirnar",
-  "momentsSimplePictures": "Einfaldar myndir"
+  "momentsSimplePictures": "Einfaldar myndir",
+  "momentsTodaysPictures": "Myndirnar í dag",
+  "momentsChoosePictures": "Vel myndir",
+  "momentsNewEveryDay": "Nýggjar hvønn dag"
 }

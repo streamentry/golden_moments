@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Prima venit cum persona imaginem eligit.",
   "momentsFavoriteLocked": "Accende “In actionibus ostende”.",
   "momentsShowInActivities": "In actionibus ostende",
-  "momentsShowInActivitiesHelp": "Exstingue ut occultetur in Incipe, Paria imaginum, Simul specta et Momentum cotidianum. Hic iterum accendere potes.",
+  "momentsShowInActivitiesHelp": "Exstingue ut occultetur in Incipe, Paria imaginum, Simul specta et Imagines hodiernae. Hic iterum accendere potes.",
   "momentsShowInActivitiesOff": "In omnibus actionibus occulta est. Accende ut iterum ostendatur.",
   "momentsShowInActivitiesMinimum": "Saltem {count} imagines manent, ut omnis actio operetur. Primum aliam imaginem ostende, deinde hanc occultare potes.",
   "momentsLibraryUnreadable": "Dilecta tua et imagines occultae legi non potuerunt. Nihil mutatum est. Nunc omnes imagines ostenduntur, nec dilecta mutare nec imagines occultare potes.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Verte binas simul.",
   "momentsHowManyPictures": "Quot imagines",
   "momentsSmallestPictures": "Imagines minimae",
-  "momentsSimplePictures": "Imagines simplices"
+  "momentsSimplePictures": "Imagines simplices",
+  "momentsTodaysPictures": "Imagines hodiernae",
+  "momentsChoosePictures": "Elige imagines",
+  "momentsNewEveryDay": "Cotidie novae"
 }

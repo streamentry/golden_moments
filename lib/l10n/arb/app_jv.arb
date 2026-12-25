@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Medal rumiyin nalika piyambakipun milih gambar.",
   "momentsFavoriteLocked": "Uripaken “Tuduhaken ing kegiatan”.",
   "momentsShowInActivities": "Tuduhaken ing kegiatan",
-  "momentsShowInActivitiesHelp": "Pateni supados boten medal ing Wiwiti, Pasangan gambar, Mirsani sesarengan lan Wekdal saben dinten. Panjenengan saged nguripaken malih ing ngriki.",
+  "momentsShowInActivitiesHelp": "Pateni supados boten medal ing Wiwiti, Pasangan gambar, Mirsani sesarengan lan Gambar dinten menika. Panjenengan saged nguripaken malih ing ngriki.",
   "momentsShowInActivitiesOff": "Gambar menika kandhelikaken saking sedaya kegiatan. Uripaken kangge nuduhaken malih.",
   "momentsShowInActivitiesMinimum": "Sekirangipun {count} gambar tetep urip, supados sedaya kegiatan saged mlampah. Tuduhaken gambar sanes rumiyin, lajeng panjenengan saged ndhelikaken ingkang menika.",
   "momentsLibraryUnreadable": "Kesenengan lan gambar kandhelikaken ingkang panjenengan simpen boten saged kawaos. Boten wonten ingkang ewah. Kangge sakmenika sedaya gambar katuduhaken, lan panjenengan boten saged ngewahi kesenengan utawi ndhelikaken gambar.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Walik loro saben wektu.",
   "momentsHowManyPictures": "Pira gambar",
   "momentsSmallestPictures": "Gambar paling cilik",
-  "momentsSimplePictures": "Gambar prasaja"
+  "momentsSimplePictures": "Gambar prasaja",
+  "momentsTodaysPictures": "Gambar dinten menika",
+  "momentsChoosePictures": "Pilih gambar",
+  "momentsNewEveryDay": "Énggal saben dinten"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kommer først når personen velger et bilde.",
   "momentsFavoriteLocked": "Slå på «Vis i aktivitetene».",
   "momentsShowInActivities": "Vis i aktivitetene",
-  "momentsShowInActivitiesHelp": "Slå av for å skjule bildet i Start, Bildepar, Se sammen og Dagens stund. Du kan slå det på igjen her.",
+  "momentsShowInActivitiesHelp": "Slå av for å skjule bildet i Start, Bildepar, Se sammen og Dagens bilder. Du kan slå det på igjen her.",
   "momentsShowInActivitiesOff": "Det er skjult i alle aktivitetene. Slå på for å vise det igjen.",
   "momentsShowInActivitiesMinimum": "Minst {count} bilder forblir på, slik at alle aktivitetene fungerer. Vis et annet bilde først, så kan du skjule dette.",
   "momentsLibraryUnreadable": "De lagrede favorittene og skjulte bildene dine kunne ikke leses. Ingenting er endret. Alle bilder vises inntil videre, og du kan ikke endre favoritter eller skjule bilder.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Snu to om gangen.",
   "momentsHowManyPictures": "Hvor mange bilder",
   "momentsSmallestPictures": "De minste bildene",
-  "momentsSimplePictures": "Enkle bilder"
+  "momentsSimplePictures": "Enkle bilder",
+  "momentsTodaysPictures": "Dagens bilder",
+  "momentsChoosePictures": "Velg bilder",
+  "momentsNewEveryDay": "Nye hver dag"
 }

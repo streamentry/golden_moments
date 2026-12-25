@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Rikch'ata akllaptinku ñawpaqta hamun.",
   "momentsFavoriteLocked": "“Ruwaykunapi rikuchiy” nisqata ruwachiy.",
   "momentsShowInActivities": "Ruwaykunapi rikuchiy",
-  "momentsShowInActivitiesHelp": "Tukuchiy kaykunamanta pakanaykipaq: Qallariy, Yanantin rikch'akuna, Kuska qhaway, Sapa p'unchay ratu. Kaypi hukmanta ruwachiyta atinki.",
+  "momentsShowInActivitiesHelp": "Tukuchiy kaykunamanta pakanaykipaq: Qallariy, Yanantin rikch'akuna, Kuska qhaway, Kunan p'unchay rikch'akuna. Kaypi hukmanta ruwachiyta atinki.",
   "momentsShowInActivitiesOff": "Llapa ruwaykunamanta pakasqa. Hukmanta rikuchinaykipaq ruwachiy.",
   "momentsShowInActivitiesMinimum": "Pisillanpas {count} rikch'a ruwachisqa qhipan, llapa ruwaykuna llank'ananpaq. Ñawpaqta huk rikch'ata rikuchiy, chaymanta kayta pakayta atinki.",
   "momentsLibraryUnreadable": "Munasqaykikuna, pakasqa rikch'akunapas manam ñawinchasqachu karqan. Mana imapas tikrasqachu. Kunanqa llapa rikch'akuna rikukun, manataqmi munasqakunata tikrayta nitaq rikch'akunata pakayta atinkichu.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Iskaymanta iskay t'ikray.",
   "momentsHowManyPictures": "Hayk'a rikch'akuna",
   "momentsSmallestPictures": "Aswan huch'uy rikch'akuna",
-  "momentsSimplePictures": "Mana sasa rikch'akuna"
+  "momentsSimplePictures": "Mana sasa rikch'akuna",
+  "momentsTodaysPictures": "Kunan p'unchay rikch'akuna",
+  "momentsChoosePictures": "Rikch'akunata akllay",
+  "momentsNewEveryDay": "Sapa p'unchay musuq"
 }

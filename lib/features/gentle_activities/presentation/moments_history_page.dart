@@ -20,11 +20,13 @@ String momentsDayText(BuildContext context, DateTime day) {
   return MaterialLocalizations.of(context).formatFullDate(day);
 }
 
-/// The name an activity has everywhere else in the app.
+/// The name an activity has everywhere else in the app; days saved while it was
+/// called Daily moment keep that name.
 String momentsActivityName(AppLocalizations l10n, MomentActivity activity) =>
     switch (activity) {
       MomentActivity.todaysSession => l10n.momentsTodaysSession,
       MomentActivity.dailyMoment => l10n.wellbeingHomeDailyMoment,
+      MomentActivity.todaysPictures => l10n.momentsTodaysPictures,
       MomentActivity.picturePairs => l10n.momentsPicturePairs,
       MomentActivity.lookTogether => l10n.commonLookTogether,
       MomentActivity.familyPhotos => l10n.momentsFamilyPhotos,

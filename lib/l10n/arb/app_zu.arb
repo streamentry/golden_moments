@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Siza kuqala uma bekhetha isithombe.",
   "momentsFavoriteLocked": "Vulani “Khombisa emisebenzini”.",
   "momentsShowInActivities": "Khombisa emisebenzini",
-  "momentsShowInActivitiesHelp": "Valani ukuze nisifihle ku-Qala, Amapheya ezithombe, Bhekani ndawonye kanye ne-Isikhathi sansukuzonke. Ningasivula futhi lapha.",
+  "momentsShowInActivitiesHelp": "Valani ukuze nisifihle ku-Qala, Amapheya ezithombe, Bhekani ndawonye kanye ne-Izithombe zanamuhla. Ningasivula futhi lapha.",
   "momentsShowInActivitiesOff": "Sifihliwe kuyo yonke imisebenzi. Vulani ukuze nisikhombise futhi.",
   "momentsShowInActivitiesMinimum": "Okungenani izithombe ezingu-{count} zihlala zivuliwe, ukuze yonke imisebenzi isebenze. Khombisani esinye isithombe kuqala, bese nikwazi ukufihla lesi.",
   "momentsLibraryUnreadable": "Izintandokazi zenu nezithombe ezifihliwe azikwazanga ukufundwa. Akukho okushintshiwe. Zonke izithombe ziyakhonjiswa okwamanje, futhi anikwazi ukushintsha izintandokazi noma ukufihla izithombe.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Phendula ezimbili ngesikhathi.",
   "momentsHowManyPictures": "Zingaki izithombe",
   "momentsSmallestPictures": "Izithombe ezincane kakhulu",
-  "momentsSimplePictures": "Izithombe ezilula"
+  "momentsSimplePictures": "Izithombe ezilula",
+  "momentsTodaysPictures": "Izithombe zanamuhla",
+  "momentsChoosePictures": "Khethani izithombe",
+  "momentsNewEveryDay": "Ezintsha nsuku zonke"
 }

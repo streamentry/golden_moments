@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "对方选择图片时会先出现。",
   "momentsFavoriteLocked": "请打开“在活动中显示”。",
   "momentsShowInActivities": "在活动中显示",
-  "momentsShowInActivitiesHelp": "关闭后，它不会出现在“开始”“图片配对”“一起看看”和“每日时刻”中。您可以在这里重新打开。",
+  "momentsShowInActivitiesHelp": "关闭后，它不会出现在“开始”“图片配对”“一起看看”和“今天的图片”中。您可以在这里重新打开。",
   "momentsShowInActivitiesOff": "它在所有活动中都已隐藏。打开即可重新显示。",
   "momentsShowInActivitiesMinimum": "至少要有 {count} 张图片保持打开，这样每项活动才能正常进行。请先显示另一张图片，然后就可以隐藏这一张。",
   "momentsLibraryUnreadable": "无法读取您保存的收藏和隐藏的图片。没有任何更改。目前会显示所有图片，您暂时无法更改收藏或隐藏图片。",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "每次翻开两张。",
   "momentsHowManyPictures": "图片数量",
   "momentsSmallestPictures": "最小的图片",
-  "momentsSimplePictures": "简单图片"
+  "momentsSimplePictures": "简单图片",
+  "momentsTodaysPictures": "今天的图片",
+  "momentsChoosePictures": "选择图片",
+  "momentsNewEveryDay": "每天都有新图片"
 }

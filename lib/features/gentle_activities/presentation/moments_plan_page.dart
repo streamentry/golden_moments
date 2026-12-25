@@ -4,7 +4,6 @@ import 'dart:io';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/wellbeing/data/routines.dart';
@@ -36,25 +35,23 @@ class _MomentsPlanPageState extends State<MomentsPlanPage> {
   void _open(RoutineItem item) => unawaited(
     openActivityFromCarer(
       context,
-      (_, done) => switch (item) {
-        RoutineItem.dailyMoment => MomentsDailyMomentPage(onDone: done),
-        _ => MomentsThemePickerPage(
-          activity: item == RoutineItem.matchingGame
-              ? MomentsThemeActivity.picturePairs
-              : MomentsThemeActivity.lookTogether,
-          photoDirectory: widget.photoDirectory,
-          onDone: done,
-        ),
-      },
+      (_, done) => MomentsThemePickerPage(
+        activity: item == RoutineItem.matchingGame
+            ? MomentsThemeActivity.picturePairs
+            : MomentsThemeActivity.lookTogether,
+        photoDirectory: widget.photoDirectory,
+        onDone: done,
+      ),
     ),
   );
 
   /// An activity has the name it has on Home.
   static String _label(RoutineItem item, AppLocalizations l10n) =>
       switch (item) {
-        RoutineItem.dailyMoment => l10n.wellbeingHomeDailyMoment,
         RoutineItem.matchingGame => l10n.momentsPicturePairs,
-        RoutineItem.lookTogether => l10n.commonLookTogether,
+        // The day's pictures are the first choice in Look together.
+        RoutineItem.lookTogether ||
+        RoutineItem.dailyMoment => l10n.commonLookTogether,
         RoutineItem.drinkWater => l10n.wellbeingItemDrinkWater,
         RoutineItem.stepOutside => l10n.wellbeingItemStepOutside,
         RoutineItem.teaTogether => l10n.wellbeingItemTeaTogether,

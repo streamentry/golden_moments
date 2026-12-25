@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kënnt als éischt, wann d’Persoun e Bild wielt.",
   "momentsFavoriteLocked": "Schalt „An den Aktivitéite weisen“ un.",
   "momentsShowInActivities": "An den Aktivitéite weisen",
-  "momentsShowInActivitiesHelp": "Schalt dëst aus, fir d’Bild bei Ufänken, Billerpuer, Zesumme kucken an Deeglechen Ament ze verstoppen. Dir kënnt et hei erëm uschalten.",
+  "momentsShowInActivitiesHelp": "Schalt dëst aus, fir d’Bild bei Ufänken, Billerpuer, Zesumme kucken an D’Biller vun haut ze verstoppen. Dir kënnt et hei erëm uschalten.",
   "momentsShowInActivitiesOff": "D’Bild ass an allen Aktivitéite verstoppt. Schalt dëst un, fir et erëm ze weisen.",
   "momentsShowInActivitiesMinimum": "Op d’mannst {count} Biller bleiwen un, fir datt all Aktivitéit funktionéiert. Weist fir d’éischt en anert Bild, da kënnt Dir dëst verstoppen.",
   "momentsLibraryUnreadable": "Är gespäichert Favoriten a verstoppte Biller konnten net gelies ginn. Näischt gouf geännert. Am Moment ginn all d’Biller gewisen, an Dir kënnt keng Favoriten änneren oder Biller verstoppen.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Dréit ëmmer zwee mateneen ëm.",
   "momentsHowManyPictures": "Wéi vill Biller",
   "momentsSmallestPictures": "Déi klengst Biller",
-  "momentsSimplePictures": "Einfach Biller"
+  "momentsSimplePictures": "Einfach Biller",
+  "momentsTodaysPictures": "D’Biller vun haut",
+  "momentsChoosePictures": "Biller wielen",
+  "momentsNewEveryDay": "All Dag nei"
 }

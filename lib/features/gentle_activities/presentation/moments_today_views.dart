@@ -133,9 +133,10 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
 /// [cards] and its own button labels; two cards always stack.
 class MomentsSessionEndView extends StatelessWidget {
   const new({
-    required this.onBackToHome,
-    required this.onOneMoreRound,
     super.key,
+    this.onBackToHome,
+    this.onOneMoreRound,
+    this.buttons,
     this.scene,
     this.title,
     this.cards,
@@ -147,10 +148,13 @@ class MomentsSessionEndView extends StatelessWidget {
   });
 
   /// The primary button ("Home" unless [primaryLabel] says else).
-  final VoidCallback onBackToHome;
+  final VoidCallback? onBackToHome;
 
   /// The outline button ("One more round" unless [secondaryLabel] says else).
-  final VoidCallback onOneMoreRound;
+  final VoidCallback? onOneMoreRound;
+
+  /// Takes the place of both buttons (Look together).
+  final Widget? buttons;
   final ImageProvider? scene;
 
   /// The sentence at the top; Today's garden afternoon when null.
@@ -234,19 +238,23 @@ class MomentsSessionEndView extends StatelessWidget {
             ],
           ),
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(
-          label: primaryLabel ?? l10n.momentsHome,
-          icon: primaryIcon,
-          onTap: onBackToHome,
-        ),
-        const SizedBox(height: gmMBoxInset),
-        MomentsButtonRow([
-          MomentsRowButton(
-            label: secondaryLabel ?? l10n.momentsOneMoreRound,
-            icon: secondaryIcon,
-            onTap: onOneMoreRound,
+        if (buttons case final buttons?)
+          buttons
+        else ...[
+          MomentsPrimaryButton(
+            label: primaryLabel ?? l10n.momentsHome,
+            icon: primaryIcon,
+            onTap: onBackToHome,
           ),
-        ]),
+          const SizedBox(height: gmMBoxInset),
+          MomentsButtonRow([
+            MomentsRowButton(
+              label: secondaryLabel ?? l10n.momentsOneMoreRound,
+              icon: secondaryIcon,
+              onTap: onOneMoreRound,
+            ),
+          ]),
+        ],
       ],
     );
   }

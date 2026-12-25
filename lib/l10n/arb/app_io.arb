@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Venas unesme kande la persono selektas pikturo.",
   "momentsFavoriteLocked": "Aktivigez «Montrez en aktivaji».",
   "momentsShowInActivities": "Montrez en aktivaji",
-  "momentsShowInActivitiesHelp": "Desaktivigez por celar ol de Komencez, Pari de pikturi, Regardez kune e Momento di la dio. Vu povas aktivigar ol itere hike.",
+  "momentsShowInActivitiesHelp": "Desaktivigez por celar ol de Komencez, Pari de pikturi, Regardez kune e Pikturi di hodie. Vu povas aktivigar ol itere hike.",
   "momentsShowInActivitiesOff": "Ol esas celita de omna aktivaji. Aktivigez por montrar ol itere.",
   "momentsShowInActivitiesMinimum": "Adminime {count} pikturi restas aktiva, por ke omna aktivaji funcionez. Unesme montrez altra pikturo, pose vu povos celar ica.",
   "momentsLibraryUnreadable": "Vua registragita favorati e celita pikturi ne povis lektesar. Nulo chanjesis. Omna pikturi montresas nun, e vu ne povas chanjar favorati nek celar pikturi.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Turnez du samtempe.",
   "momentsHowManyPictures": "Quanta pikturi",
   "momentsSmallestPictures": "La maxim mikra pikturi",
-  "momentsSimplePictures": "Simpla pikturi"
+  "momentsSimplePictures": "Simpla pikturi",
+  "momentsTodaysPictures": "Pikturi di hodie",
+  "momentsChoosePictures": "Selektez pikturi",
+  "momentsNewEveryDay": "Nova omnadie"
 }

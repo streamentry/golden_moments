@@ -9,7 +9,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 enum MomentActivity {
   /// The three rounds started with Start on Home.
   todaysSession('todays_session'),
+
+  /// The day's three pictures up to the version that moved them into Look
+  /// together; days saved then keep this name.
   dailyMoment('daily_moment'),
+
+  /// The same three pictures since then.
+  todaysPictures('todays_pictures'),
   picturePairs('picture_pairs'),
   lookTogether('look_together'),
   familyPhotos('family_photos');

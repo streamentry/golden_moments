@@ -32,8 +32,8 @@ const double momentsSceneMinFraction = 0.35;
 /// A square drawing can be shown whole: pass [sceneFit] `BoxFit.contain`
 /// and a [sceneBackground] colour. With [sceneLabel] the picture is named
 /// for screen readers; without it the picture is decorative. [topAction] is
-/// the one button over the picture, at its top-start corner: the way out or
-/// Take a break.
+/// the button over the picture's top-start corner, the way out or Take a
+/// break; [topEndAction] is the round one at its top end, Look closer.
 ///
 /// It sets no theme: callers wrap it in the player theme. The [children]
 /// are measured with intrinsic sizes, so they must not contain a
@@ -49,6 +49,7 @@ class MomentsSceneLayout extends StatelessWidget {
     this.sceneLabel,
     this.livePicture,
     this.topAction,
+    this.topEndAction,
     this.foil = false,
     this.holdButtons = false,
     this.pictureArea,
@@ -75,6 +76,9 @@ class MomentsSceneLayout extends StatelessWidget {
   /// The one button at the picture's top start: the way out
   /// (`MomentsExitButton`) or, during a session, Take a break.
   final Widget? topAction;
+
+  /// A round button at the picture's top end (Look closer).
+  final Widget? topEndAction;
 
   /// The scene has its own sound and movement (DESIGN.md › Pictures with
   /// sound and movement): on a phone a foil edge on the picture, fading in
@@ -134,14 +138,24 @@ class MomentsSceneLayout extends StatelessWidget {
       children: [
         if (withPicture) _picture(rounded: rounded),
         if (withPicture) ...const [MomentsTopBlur(), MomentsTopShade()],
-        if (topAction != null)
+        if (topAction != null || topEndAction != null)
           PositionedDirectional(
             top: topInset + gmMBoxInset,
             start: gmMBoxInset,
             end: gmMBoxInset,
-            child: Align(
-              alignment: AlignmentDirectional.centerStart,
-              child: topAction,
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              spacing: gmMStackTight,
+              children: [
+                Expanded(
+                  child: Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    heightFactor: 1,
+                    child: topAction,
+                  ),
+                ),
+                ?topEndAction,
+              ],
             ),
           ),
       ],

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Şəkil seçəndə birinci gəlir.",
   "momentsFavoriteLocked": "“Fəaliyyətlərdə göstərin” ayarını yandırın.",
   "momentsShowInActivities": "Fəaliyyətlərdə göstərin",
-  "momentsShowInActivitiesHelp": "Söndürsəniz, Başlayın, Şəkil cütləri, Birlikdə baxın və Günün anı bölmələrində gizlədiləcək. Onu burada yenidən yandıra bilərsiniz.",
+  "momentsShowInActivitiesHelp": "Söndürsəniz, Başlayın, Şəkil cütləri, Birlikdə baxın və Bugünkü şəkillər bölmələrində gizlədiləcək. Onu burada yenidən yandıra bilərsiniz.",
   "momentsShowInActivitiesOff": "Bütün fəaliyyətlərdə gizlədilib. Yenidən göstərmək üçün yandırın.",
   "momentsShowInActivitiesMinimum": "Bütün fəaliyyətlərin işləməsi üçün ən azı {count} şəkil açıq qalır. Əvvəlcə başqa şəkli göstərin, sonra bunu gizlədə bilərsiniz.",
   "momentsLibraryUnreadable": "Saxlanmış sevimlilərinizi və gizli şəkillərinizi oxumaq mümkün olmadı. Heç nə dəyişdirilmədi. Hələlik bütün şəkillər göstərilir, sevimliləri dəyişə və ya şəkil gizlədə bilməzsiniz.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Hər dəfə ikisini çevirin.",
   "momentsHowManyPictures": "Neçə şəkil",
   "momentsSmallestPictures": "Ən kiçik şəkillər",
-  "momentsSimplePictures": "Sadə şəkillər"
+  "momentsSimplePictures": "Sadə şəkillər",
+  "momentsTodaysPictures": "Bugünkü şəkillər",
+  "momentsChoosePictures": "Şəkilləri seçin",
+  "momentsNewEveryDay": "Hər gün yeni"
 }

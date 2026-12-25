@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "তিনি ছবি বেছে নেওয়ার সময় এটি আগে আসে।",
   "momentsFavoriteLocked": "“কার্যক্রমে দেখান” চালু করুন।",
   "momentsShowInActivities": "কার্যক্রমে দেখান",
-  "momentsShowInActivitiesHelp": "“শুরু করুন”, “ছবির জোড়া”, “একসঙ্গে দেখুন” ও “দৈনিক মুহূর্ত” থেকে এটি লুকাতে বন্ধ করুন। আপনি এখানেই আবার চালু করতে পারবেন।",
+  "momentsShowInActivitiesHelp": "“শুরু করুন”, “ছবির জোড়া”, “একসঙ্গে দেখুন” ও “আজকের ছবি” থেকে এটি লুকাতে বন্ধ করুন। আপনি এখানেই আবার চালু করতে পারবেন।",
   "momentsShowInActivitiesOff": "এটি সব কার্যক্রম থেকে লুকানো আছে। আবার দেখাতে চালু করুন।",
   "momentsShowInActivitiesMinimum": "সব কার্যক্রম যাতে চলে, সেজন্য অন্তত {count}টি ছবি চালু থাকে। আগে অন্য একটি ছবি দেখান, তারপর এটি লুকাতে পারবেন।",
   "momentsLibraryUnreadable": "আপনার সংরক্ষিত প্রিয় ও লুকানো ছবিগুলো পড়া যায়নি। কিছুই বদলানো হয়নি। আপাতত সব ছবি দেখা যাচ্ছে, আর আপনি প্রিয় বদলাতে বা ছবি লুকাতে পারবেন না।",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "একবারে দুটি করে উল্টান।",
   "momentsHowManyPictures": "কতগুলো ছবি",
   "momentsSmallestPictures": "সবচেয়ে ছোট ছবি",
-  "momentsSimplePictures": "সহজ ছবি"
+  "momentsSimplePictures": "সহজ ছবি",
+  "momentsTodaysPictures": "আজকের ছবি",
+  "momentsChoosePictures": "ছবি বেছে নিন",
+  "momentsNewEveryDay": "প্রতিদিন নতুন"
 }

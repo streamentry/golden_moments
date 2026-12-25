@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "તેઓ તસવીર પસંદ કરે ત્યારે આ પહેલા આવે છે.",
   "momentsFavoriteLocked": "“પ્રવૃત્તિઓમાં બતાવો” ચાલુ કરો.",
   "momentsShowInActivities": "પ્રવૃત્તિઓમાં બતાવો",
-  "momentsShowInActivitiesHelp": "તેને “શરૂ કરો”, “તસવીરોની જોડી”, “સાથે જુઓ” અને “દિવસની ક્ષણ”માંથી છુપાવવા માટે બંધ કરો. આપ તેને અહીં ફરી ચાલુ કરી શકો છો.",
+  "momentsShowInActivitiesHelp": "તેને “શરૂ કરો”, “તસવીરોની જોડી”, “સાથે જુઓ” અને “આજની તસવીરો”માંથી છુપાવવા માટે બંધ કરો. આપ તેને અહીં ફરી ચાલુ કરી શકો છો.",
   "momentsShowInActivitiesOff": "તે બધી પ્રવૃત્તિઓમાંથી છુપાવેલી છે. ફરી બતાવવા માટે ચાલુ કરો.",
   "momentsShowInActivitiesMinimum": "દરેક પ્રવૃત્તિ ચાલે તે માટે ઓછામાં ઓછી {count} તસવીરો ચાલુ રહે છે. પહેલાં બીજી તસવીર બતાવો, પછી આપ આને છુપાવી શકશો.",
   "momentsLibraryUnreadable": "આપની સાચવેલી મનપસંદ અને છુપાવેલી તસવીરો વાંચી શકાઈ નથી. કશું બદલાયું નથી. હાલ બધી તસવીરો દેખાય છે, અને આપ મનપસંદ બદલી શકતા નથી કે તસવીરો છુપાવી શકતા નથી.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "એક સમયે બે ફેરવો.",
   "momentsHowManyPictures": "કેટલી તસવીરો",
   "momentsSmallestPictures": "સૌથી નાની તસવીરો",
-  "momentsSimplePictures": "સરળ તસવીરો"
+  "momentsSimplePictures": "સરળ તસવીરો",
+  "momentsTodaysPictures": "આજની તસવીરો",
+  "momentsChoosePictures": "તસવીરો પસંદ કરો",
+  "momentsNewEveryDay": "દરરોજ નવી"
 }

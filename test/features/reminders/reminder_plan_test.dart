@@ -4,10 +4,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
 import 'package:golden_moments/features/reminders/data/reminder_plan.dart';
+import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/features/todays_activity/data/todays_activity.dart';
 import 'package:golden_moments/features/wellbeing/data/daily_moment_pictures.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/l10n_helpers.dart';
 
@@ -82,6 +84,34 @@ void main() {
       expect(afternoon.title, 'This afternoon: Daily moment');
       final evening = reminderFor(dayOf(TodaysActivity.lookTogether, 19), l10n);
       expect(evening.title, 'This evening: Look together');
+    });
+
+    test('the redesign names every reminder Today’s pictures', () async {
+      SharedPreferences.setMockInitialValues({});
+      final plan = await ReminderScheduler.remindersOf(
+        _everyDay,
+        now,
+        l10n,
+        const NudgeInputs(),
+        redesign: true,
+      );
+      expect(plan, isNotEmpty);
+      for (final r in plan) {
+        expect(r.title, 'This morning: Today’s pictures');
+      }
+      // The app without the redesign keeps its names.
+      final old = await ReminderScheduler.remindersOf(
+        _everyDay,
+        now,
+        l10n,
+        const NudgeInputs(),
+        // ignore: avoid_redundant_argument_values, the flag can be on
+        redesign: false,
+      );
+      expect(
+        {for (final r in old) r.title},
+        {'This morning: Daily moment', 'This morning: Look together'},
+      );
     });
 
     test('a Daily moment names the three pictures that day shows', () {

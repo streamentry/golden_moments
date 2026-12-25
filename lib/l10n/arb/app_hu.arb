@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Képválasztáskor elöl jelenik meg.",
   "momentsFavoriteLocked": "Kapcsolja be ezt: „Megjelenítés a tevékenységekben”.",
   "momentsShowInActivities": "Megjelenítés a tevékenységekben",
-  "momentsShowInActivitiesHelp": "Kapcsolja ki, ha el szeretné rejteni itt: Kezdés, Képpárok, Nézzük együtt és Napi pillanat. Itt bármikor visszakapcsolhatja.",
+  "momentsShowInActivitiesHelp": "Kapcsolja ki, ha el szeretné rejteni itt: Kezdés, Képpárok, Nézzük együtt és A mai képek. Itt bármikor visszakapcsolhatja.",
   "momentsShowInActivitiesOff": "Minden tevékenységből el van rejtve. Kapcsolja be, hogy újra megjelenjen.",
   "momentsShowInActivitiesMinimum": "Legalább {count} kép bekapcsolva marad, hogy minden tevékenység működjön. Előbb jelenítsen meg egy másik képet, utána elrejtheti ezt.",
   "momentsLibraryUnreadable": "A mentett kedvenceket és rejtett képeket nem sikerült beolvasni. Semmi sem változott. Egyelőre minden kép megjelenik, és nem módosíthatja a kedvenceket, illetve nem rejthet el képeket.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Egyszerre kettőt fordítson meg.",
   "momentsHowManyPictures": "Hány kép",
   "momentsSmallestPictures": "A legkisebb képek",
-  "momentsSimplePictures": "Egyszerű képek"
+  "momentsSimplePictures": "Egyszerű képek",
+  "momentsTodaysPictures": "A mai képek",
+  "momentsChoosePictures": "Képek választása",
+  "momentsNewEveryDay": "Minden nap újak"
 }

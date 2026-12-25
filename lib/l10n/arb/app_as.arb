@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "তেওঁ ছবি বাছোঁতে এইখন আগতে আহে।",
   "momentsFavoriteLocked": "“কাৰ্যকলাপত দেখুৱাওক” অন কৰক।",
   "momentsShowInActivities": "কাৰ্যকলাপত দেখুৱাওক",
-  "momentsShowInActivitiesHelp": "“আৰম্ভ কৰক”, “ছবিৰ যোৰ”, “একেলগে চাওক” আৰু “দৈনিক মুহূৰ্ত”ৰ পৰা ইয়াক লুকুৱাবলৈ অফ কৰক। আপুনি ইয়াতে আকৌ অন কৰিব পাৰে।",
+  "momentsShowInActivitiesHelp": "“আৰম্ভ কৰক”, “ছবিৰ যোৰ”, “একেলগে চাওক” আৰু “আজিৰ ছবি”ৰ পৰা ইয়াক লুকুৱাবলৈ অফ কৰক। আপুনি ইয়াতে আকৌ অন কৰিব পাৰে।",
   "momentsShowInActivitiesOff": "ইয়াক সকলো কাৰ্যকলাপৰ পৰা লুকুৱাই ৰখা হৈছে। আকৌ দেখুৱাবলৈ অন কৰক।",
   "momentsShowInActivitiesMinimum": "সকলো কাৰ্যকলাপ চলি থাকিবলৈ অতি কমেও {count}খন ছবি অন থাকে। প্ৰথমে আন এখন ছবি দেখুৱাওক, তাৰ পিছত এইখন লুকুৱাব পাৰিব।",
   "momentsLibraryUnreadable": "আপোনাৰ সংৰক্ষিত প্ৰিয় আৰু লুকুৱাই ৰখা ছবিবোৰ পঢ়িব পৰা নগ’ল। একো সলনি কৰা হোৱা নাই। এতিয়াৰ বাবে সকলো ছবি দেখা যায়, আৰু আপুনি প্ৰিয় সলনি কৰিব বা ছবি লুকুৱাব নোৱাৰে।",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "একেলগে দুখনকৈ লুটিয়াওক।",
   "momentsHowManyPictures": "কিমানখন ছবি",
   "momentsSmallestPictures": "আটাইতকৈ সৰু ছবি",
-  "momentsSimplePictures": "সৰল ছবি"
+  "momentsSimplePictures": "সৰল ছবি",
+  "momentsTodaysPictures": "আজিৰ ছবি",
+  "momentsChoosePictures": "ছবি বাছক",
+  "momentsNewEveryDay": "প্ৰতিদিনে নতুন"
 }

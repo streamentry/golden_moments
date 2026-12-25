@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Chimabwera poyamba akamasankha chithunzi.",
   "momentsFavoriteLocked": "Yatsani “Onetsani m’zochita”.",
   "momentsShowInActivities": "Onetsani m’zochita",
-  "momentsShowInActivitiesHelp": "Zimitsani kuti chibisike ku Yambani, Zithunzi ziwiriziwiri, Yang’anani pamodzi ndi Mphindi ya tsiku. Mungayatsenso pano.",
+  "momentsShowInActivitiesHelp": "Zimitsani kuti chibisike ku Yambani, Zithunzi ziwiriziwiri, Yang’anani pamodzi ndi Zithunzi za lero. Mungayatsenso pano.",
   "momentsShowInActivitiesOff": "Chabisika m’zochita zonse. Yatsani kuti chionekenso.",
   "momentsShowInActivitiesMinimum": "Zithunzi zosachepera {count} zimakhala zooneka, kuti zochita zonse zigwire ntchito. Yambani mwaonetsa chithunzi china, kenako mungabise ichi.",
   "momentsLibraryUnreadable": "Zokondedwa zanu ndi zithunzi zobisika sizinathe kuwerengedwa. Palibe chomwe chasintha. Zithunzi zonse zikuoneka pakadali pano, ndipo simungasinthe zokondedwa kapena kubisa zithunzi.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Tembenuzani ziwiri nthawi imodzi.",
   "momentsHowManyPictures": "Zithunzi zingati",
   "momentsSmallestPictures": "Zithunzi zazing’ono kwambiri",
-  "momentsSimplePictures": "Zithunzi zosavuta"
+  "momentsSimplePictures": "Zithunzi zosavuta",
+  "momentsTodaysPictures": "Zithunzi za lero",
+  "momentsChoosePictures": "Sankhani zithunzi",
+  "momentsNewEveryDay": "Zatsopano tsiku lililonse"
 }

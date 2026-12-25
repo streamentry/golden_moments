@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kaluar pangheulana nalika anjeunna milih gambar.",
   "momentsFavoriteLocked": "Hurungkeun “Témbongkeun dina kagiatan”.",
   "momentsShowInActivities": "Témbongkeun dina kagiatan",
-  "momentsShowInActivitiesHelp": "Pareumkeun kanggo nyumputkeunana tina Mimitian, Pasangan gambar, Tingali babarengan sareng Momen poéan. Anjeun tiasa ngahurungkeunana deui di dieu.",
+  "momentsShowInActivitiesHelp": "Pareumkeun kanggo nyumputkeunana tina Mimitian, Pasangan gambar, Tingali babarengan sareng Gambar poé ieu. Anjeun tiasa ngahurungkeunana deui di dieu.",
   "momentsShowInActivitiesOff": "Gambar ieu disumputkeun tina sadaya kagiatan. Hurungkeun kanggo némbongkeunana deui.",
   "momentsShowInActivitiesMinimum": "Sahanteuna {count} gambar tetep hurung, supados sadaya kagiatan tiasa jalan. Témbongkeun heula gambar séjén, teras anjeun tiasa nyumputkeun nu ieu.",
   "momentsLibraryUnreadable": "Karesep sareng gambar disumputkeun anu disimpen ku anjeun teu tiasa dibaca. Teu aya anu robah. Kanggo ayeuna sadaya gambar ditémbongkeun, sareng anjeun teu tiasa ngarobah karesep atanapi nyumputkeun gambar.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Balikkeun dua sakali.",
   "momentsHowManyPictures": "Sabaraha gambar",
   "momentsSmallestPictures": "Gambar pangleutikna",
-  "momentsSimplePictures": "Gambar basajan"
+  "momentsSimplePictures": "Gambar basajan",
+  "momentsTodaysPictures": "Gambar poé ieu",
+  "momentsChoosePictures": "Pilih gambar",
+  "momentsNewEveryDay": "Anyar unggal poé"
 }

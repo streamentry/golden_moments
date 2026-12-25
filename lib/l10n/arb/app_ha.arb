@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Yana zuwa da farko idan suna zaɓar hoto.",
   "momentsFavoriteLocked": "Ku kunna “Nuna a ayyuka”.",
   "momentsShowInActivities": "Nuna a ayyuka",
-  "momentsShowInActivitiesHelp": "Ku kashe don ɓoye shi daga Fara, Hotuna bibbiyu, Mu kalla tare da Lokacin yau. Kuna iya sake kunna shi a nan.",
+  "momentsShowInActivitiesHelp": "Ku kashe don ɓoye shi daga Fara, Hotuna bibbiyu, Mu kalla tare da Hotunan yau. Kuna iya sake kunna shi a nan.",
   "momentsShowInActivitiesOff": "An ɓoye shi daga kowane aiki. Ku kunna don sake nuna shi.",
   "momentsShowInActivitiesMinimum": "Aƙalla hotuna {count} suna zama a kunne, domin kowane aiki ya yi aiki. Ku fara nuna wani hoto, sannan za ku iya ɓoye wannan.",
   "momentsLibraryUnreadable": "Ba a iya karanta mafi so da hotunan da kuka ɓoye ba. Ba a canza komai ba. Dukan hotuna suna bayyana a yanzu, kuma ba za ku iya canza mafi so ko ɓoye hotuna ba.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "A juya biyu a lokaci ɗaya.",
   "momentsHowManyPictures": "Hotuna nawa",
   "momentsSmallestPictures": "Hotuna mafi ƙanƙanta",
-  "momentsSimplePictures": "Hotuna masu sauƙi"
+  "momentsSimplePictures": "Hotuna masu sauƙi",
+  "momentsTodaysPictures": "Hotunan yau",
+  "momentsChoosePictures": "Zaɓi hotuna",
+  "momentsNewEveryDay": "Sababbi kowace rana"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Näkyy ensin, kun läheisenne valitsee kuvaa.",
   "momentsFavoriteLocked": "Kytkekää ”Näytä toiminnoissa” päälle.",
   "momentsShowInActivities": "Näytä toiminnoissa",
-  "momentsShowInActivitiesHelp": "Kytkekää pois, niin kuva ei näy kohdissa Aloita, Kuvaparit, Katsellaan yhdessä ja Päivän hetki. Voitte kytkeä sen takaisin päälle tässä.",
+  "momentsShowInActivitiesHelp": "Kytkekää pois, niin kuva ei näy kohdissa Aloita, Kuvaparit, Katsellaan yhdessä ja Tämän päivän kuvat. Voitte kytkeä sen takaisin päälle tässä.",
   "momentsShowInActivitiesOff": "Kuva on piilotettu kaikista toiminnoista. Kytkekää päälle, niin se näkyy taas.",
   "momentsShowInActivitiesMinimum": "Vähintään {count} kuvaa pysyy päällä, jotta kaikki toiminnot toimivat. Näyttäkää ensin jokin toinen kuva, niin voitte piilottaa tämän.",
   "momentsLibraryUnreadable": "Tallennettuja suosikkeja ja piilotettuja kuvia ei voitu lukea. Mitään ei muutettu. Toistaiseksi kaikki kuvat näkyvät, ettekä voi muuttaa suosikkeja tai piilottaa kuvia.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Käännä kaksi kerrallaan.",
   "momentsHowManyPictures": "Montako kuvaa",
   "momentsSmallestPictures": "Pienimmät kuvat",
-  "momentsSimplePictures": "Yksinkertaiset kuvat"
+  "momentsSimplePictures": "Yksinkertaiset kuvat",
+  "momentsTodaysPictures": "Tämän päivän kuvat",
+  "momentsChoosePictures": "Valitse kuvat",
+  "momentsNewEveryDay": "Uudet joka päivä"
 }

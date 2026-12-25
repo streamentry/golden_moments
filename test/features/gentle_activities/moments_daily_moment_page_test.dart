@@ -76,12 +76,14 @@ void main() {
 
   testWidgets("shows the day's three pictures, then the end", (tester) async {
     await open(tester);
-    expect(find.text('Daily moment · 1 of 3'), findsOneWidget);
+    expect(find.text('Today’s pictures · 1 of 3'), findsOneWidget);
     expect(find.text(names[0]), findsOneWidget);
-    expect(find.textContaining('What do you like about'), findsOneWidget);
+    // Each idea is of its picture's own theme.
+    final scenes = momentsDailyScenes(_day, momentsScenes);
+    expect(find.text(momentsDailyIdeas(scenes).first(l10n)), findsOneWidget);
     // Previous is there but does nothing on the first picture.
     await tap(tester, 'Previous');
-    expect(find.text('Daily moment · 1 of 3'), findsOneWidget);
+    expect(find.text('Today’s pictures · 1 of 3'), findsOneWidget);
     await tap(tester, 'Next');
     expect(find.text(names[1]), findsOneWidget);
     await tap(tester, 'Previous');
@@ -94,7 +96,7 @@ void main() {
     expect(find.text('A lovely moment together.'), findsOneWidget);
     expect(find.textContaining('Saved on this device.'), findsOneWidget);
     final entry = (await history()).entries.single;
-    expect(entry.activities, [MomentActivity.dailyMoment]);
+    expect(entry.activities, [MomentActivity.todaysPictures]);
 
     // The same three again, from the first.
     await tap(tester, 'Look again');
@@ -106,12 +108,12 @@ void main() {
   ) async {
     await open(tester);
     await tap(tester, 'Next');
-    await tester.tap(find.text('Home'));
+    await tester.tap(find.text('Themes'));
     await settle(tester);
     expect(find.text('opener'), findsOneWidget);
     expect((await history()).days, isEmpty);
     await tap(tester, 'opener');
-    expect(find.text('Daily moment · 1 of 3'), findsOneWidget);
+    expect(find.text('Today’s pictures · 1 of 3'), findsOneWidget);
     expect(find.text(names[0]), findsOneWidget);
   });
 
@@ -145,6 +147,20 @@ void main() {
     expect(done, 1);
   });
 
+  test('the ideas come from each theme and are never the same twice', () {
+    for (var d = 0; d < 400; d++) {
+      final scenes = momentsDailyScenes(
+        _day.add(Duration(days: d)),
+        momentsScenes,
+      );
+      final ideas = momentsDailyIdeas(scenes);
+      expect(ideas.toSet(), hasLength(3));
+      for (final (i, scene) in scenes.indexed) {
+        expect(scene.theme.ideas, contains(ideas[i]));
+      }
+    }
+  });
+
   testWidgets('no question when the carer turned ideas off', (tester) async {
     await const ConversationIdeasStore().save(enabled: false);
     await open(tester);
@@ -161,8 +177,19 @@ void main() {
     expect(tester.getRect(find.text('Next')), before);
   });
 
+  testWidgets('iPhone SE: everything on the picture screen is in view', (
+    tester,
+  ) async {
+    await open(tester, size: const Size(375, 667));
+    await tap(tester, 'Next');
+    for (final label in ['Themes', 'Next', 'Hide']) {
+      expect(find.text(label).hitTestable(), findsOneWidget, reason: label);
+    }
+  });
+
   for (final size in const [
     Size(320, 568),
+    Size(375, 667),
     Size(390, 844),
     Size(834, 1210),
     Size(1210, 834),

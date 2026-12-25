@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "그분이 그림을 고를 때 먼저 나와요.",
   "momentsFavoriteLocked": "“활동에 보이기”를 켜세요.",
   "momentsShowInActivities": "활동에 보이기",
-  "momentsShowInActivitiesHelp": "끄면 시작, 그림 짝 맞추기, 함께 보기, 오늘의 한때에 나오지 않아요. 여기에서 다시 켤 수 있어요.",
+  "momentsShowInActivitiesHelp": "끄면 시작, 그림 짝 맞추기, 함께 보기, 오늘의 그림에 나오지 않아요. 여기에서 다시 켤 수 있어요.",
   "momentsShowInActivitiesOff": "모든 활동에서 숨겨져 있어요. 켜면 다시 보여요.",
   "momentsShowInActivitiesMinimum": "모든 활동을 할 수 있도록 그림이 {count}장 이상 켜져 있어야 해요. 먼저 다른 그림을 보이게 하면 이 그림을 숨길 수 있어요.",
   "momentsLibraryUnreadable": "저장된 즐겨찾기와 숨긴 그림을 읽을 수 없었어요. 바뀐 것은 없어요. 지금은 모든 그림이 보이며, 즐겨찾기를 바꾸거나 그림을 숨길 수 없어요.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "한 번에 두 장씩 뒤집습니다.",
   "momentsHowManyPictures": "그림 수",
   "momentsSmallestPictures": "가장 작은 그림",
-  "momentsSimplePictures": "단순한 그림"
+  "momentsSimplePictures": "단순한 그림",
+  "momentsTodaysPictures": "오늘의 그림",
+  "momentsChoosePictures": "그림 고르기",
+  "momentsNewEveryDay": "매일 새로운 그림"
 }

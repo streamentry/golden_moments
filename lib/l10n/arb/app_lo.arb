@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ຂຶ້ນກ່ອນເມື່ອເພິ່ນເລືອກຮູບ.",
   "momentsFavoriteLocked": "ເປີດ “ສະແດງໃນກິດຈະກຳ”.",
   "momentsShowInActivities": "ສະແດງໃນກິດຈະກຳ",
-  "momentsShowInActivitiesHelp": "ປິດເພື່ອເຊື່ອງຮູບນີ້ຈາກ ເລີ່ມ, ຈັບຄູ່ຮູບ, ເບິ່ງນຳກັນ ແລະ ຊ່ວງເວລາປະຈຳວັນ. ທ່ານເປີດຄືນໄດ້ຢູ່ບ່ອນນີ້.",
+  "momentsShowInActivitiesHelp": "ປິດເພື່ອເຊື່ອງຮູບນີ້ຈາກ ເລີ່ມ, ຈັບຄູ່ຮູບ, ເບິ່ງນຳກັນ ແລະ ຮູບຂອງມື້ນີ້. ທ່ານເປີດຄືນໄດ້ຢູ່ບ່ອນນີ້.",
   "momentsShowInActivitiesOff": "ຮູບນີ້ຖືກເຊື່ອງຈາກທຸກກິດຈະກຳ. ເປີດເພື່ອສະແດງອີກ.",
   "momentsShowInActivitiesMinimum": "ຕ້ອງເປີດໄວ້ຢ່າງໜ້ອຍ {count} ຮູບ ເພື່ອໃຫ້ທຸກກິດຈະກຳໃຊ້ໄດ້. ສະແດງຮູບອື່ນກ່ອນ ແລ້ວທ່ານຈຶ່ງເຊື່ອງຮູບນີ້ໄດ້.",
   "momentsLibraryUnreadable": "ອ່ານລາຍການທີ່ມັກ ແລະ ຮູບທີ່ເຊື່ອງເຊິ່ງບັນທຶກໄວ້ບໍ່ໄດ້. ບໍ່ມີຫຍັງຖືກປ່ຽນແປງ. ຕອນນີ້ສະແດງທຸກຮູບ ແລະ ທ່ານຍັງປ່ຽນລາຍການທີ່ມັກ ຫຼື ເຊື່ອງຮູບບໍ່ໄດ້.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "ປີ້ນເທື່ອລະສອງຮູບ.",
   "momentsHowManyPictures": "ຈັກຮູບ",
   "momentsSmallestPictures": "ຮູບນ້ອຍທີ່ສຸດ",
-  "momentsSimplePictures": "ຮູບງ່າຍໆ"
+  "momentsSimplePictures": "ຮູບງ່າຍໆ",
+  "momentsTodaysPictures": "ຮູບຂອງມື້ນີ້",
+  "momentsChoosePictures": "ເລືອກຮູບ",
+  "momentsNewEveryDay": "ໃໝ່ທຸກມື້"
 }

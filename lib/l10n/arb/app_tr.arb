@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Resim seçerken önce gelir.",
   "momentsFavoriteLocked": "“Etkinliklerde göster” ayarını açın.",
   "momentsShowInActivities": "Etkinliklerde göster",
-  "momentsShowInActivitiesHelp": "Kapatırsanız Başla, Resim çiftleri, Birlikte bakın ve Günlük an bölümlerinde gizlenir. Buradan yeniden açabilirsiniz.",
+  "momentsShowInActivitiesHelp": "Kapatırsanız Başla, Resim çiftleri, Birlikte bakın ve Bugünün resimleri bölümlerinde gizlenir. Buradan yeniden açabilirsiniz.",
   "momentsShowInActivitiesOff": "Bu resim tüm etkinliklerde gizli. Yeniden göstermek için açın.",
   "momentsShowInActivitiesMinimum": "Her etkinliğin çalışması için en az {count} resim açık kalır. Önce başka bir resmi gösterin, sonra bunu gizleyebilirsiniz.",
   "momentsLibraryUnreadable": "Kayıtlı favorileriniz ve gizli resimleriniz okunamadı. Hiçbir şey değiştirilmedi. Şimdilik tüm resimler gösteriliyor; favorileri değiştiremez ve resim gizleyemezsiniz.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Her seferinde ikisini çevirin.",
   "momentsHowManyPictures": "Kaç resim",
   "momentsSmallestPictures": "En küçük resimler",
-  "momentsSimplePictures": "Sade resimler"
+  "momentsSimplePictures": "Sade resimler",
+  "momentsTodaysPictures": "Bugünün resimleri",
+  "momentsChoosePictures": "Resim seç",
+  "momentsNewEveryDay": "Her gün yeni"
 }

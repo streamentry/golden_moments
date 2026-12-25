@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Yn dod gyntaf pan fyddant yn dewis llun.",
   "momentsFavoriteLocked": "Trowch “Dangos mewn gweithgareddau” ymlaen.",
   "momentsShowInActivities": "Dangos mewn gweithgareddau",
-  "momentsShowInActivitiesHelp": "Diffoddwch hwn i’w guddio o Dechrau, Parau o luniau, Edrych gyda’n gilydd ac Eiliad y dydd. Gallwch ei droi yn ôl ymlaen yma.",
+  "momentsShowInActivitiesHelp": "Diffoddwch hwn i’w guddio o Dechrau, Parau o luniau, Edrych gyda’n gilydd ac Lluniau heddiw. Gallwch ei droi yn ôl ymlaen yma.",
   "momentsShowInActivitiesOff": "Mae wedi’i guddio o bob gweithgaredd. Trowch hwn ymlaen i’w ddangos eto.",
   "momentsShowInActivitiesMinimum": "Mae o leiaf {count} llun yn aros ymlaen, er mwyn i bob gweithgaredd weithio. Dangoswch lun arall yn gyntaf, yna gallwch guddio’r un hwn.",
   "momentsLibraryUnreadable": "Doedd dim modd darllen eich ffefrynnau a’ch lluniau cudd. Ni newidiwyd dim. Mae pob llun yn cael ei ddangos am y tro, ac ni allwch newid ffefrynnau na chuddio lluniau.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Trowch ddau ar y tro.",
   "momentsHowManyPictures": "Faint o luniau",
   "momentsSmallestPictures": "Y lluniau lleiaf",
-  "momentsSimplePictures": "Lluniau syml"
+  "momentsSimplePictures": "Lluniau syml",
+  "momentsTodaysPictures": "Lluniau heddiw",
+  "momentsChoosePictures": "Dewis lluniau",
+  "momentsNewEveryDay": "Rhai newydd bob dydd"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Nauuna ito kapag pumipili sila ng larawan.",
   "momentsFavoriteLocked": "Buksan ang “Ipakita sa mga gawain”.",
   "momentsShowInActivities": "Ipakita sa mga gawain",
-  "momentsShowInActivitiesHelp": "Patayin para itago ito sa Magsimula, Magkatugmang larawan, Tingnan nang magkasama at Sandali ng araw. Maaari ninyo itong buksan ulit dito.",
+  "momentsShowInActivitiesHelp": "Patayin para itago ito sa Magsimula, Magkatugmang larawan, Tingnan nang magkasama at Mga larawan ngayong araw. Maaari ninyo itong buksan ulit dito.",
   "momentsShowInActivitiesOff": "Nakatago ito sa lahat ng gawain. Buksan para ipakita ito ulit.",
   "momentsShowInActivitiesMinimum": "Hindi bababa sa {count} larawan ang nananatiling nakabukas para gumana ang bawat gawain. Magpakita muna ng ibang larawan, saka ninyo maitatago ang isang ito.",
   "momentsLibraryUnreadable": "Hindi nabasa ang naka-save ninyong mga paborito at nakatagong larawan. Walang binago. Ipinapakita muna ang lahat ng larawan, at hindi ninyo mababago ang mga paborito o maitatago ang mga larawan.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Magbaligtad ng dalawa sa bawat pagkakataon.",
   "momentsHowManyPictures": "Ilang larawan",
   "momentsSmallestPictures": "Ang pinakamaliliit na larawan",
-  "momentsSimplePictures": "Mga simpleng larawan"
+  "momentsSimplePictures": "Mga simpleng larawan",
+  "momentsTodaysPictures": "Mga larawan ngayong araw",
+  "momentsChoosePictures": "Pumili ng mga larawan",
+  "momentsNewEveryDay": "Bago araw-araw"
 }

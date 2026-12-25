@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "उहाँले तस्बिर छान्दा पहिले आउँछ।",
   "momentsFavoriteLocked": "“गतिविधिमा देखाउनुहोस्” चालु गर्नुहोस्।",
   "momentsShowInActivities": "गतिविधिमा देखाउनुहोस्",
-  "momentsShowInActivitiesHelp": "“सुरु गर्नुहोस्”, “तस्बिरका जोडी”, “सँगै हेरौँ” र “दैनिक क्षण” मा यो तस्बिर नदेखाउन स्विच बन्द गर्नुहोस्। यहीँबाट फेरि चालु गर्न सकिन्छ।",
+  "momentsShowInActivitiesHelp": "“सुरु गर्नुहोस्”, “तस्बिरका जोडी”, “सँगै हेरौँ” र “आजका तस्बिर” मा यो तस्बिर नदेखाउन स्विच बन्द गर्नुहोस्। यहीँबाट फेरि चालु गर्न सकिन्छ।",
   "momentsShowInActivitiesOff": "यो सबै गतिविधिबाट लुकाइएको छ। फेरि देखाउन चालु गर्नुहोस्।",
   "momentsShowInActivitiesMinimum": "सबै गतिविधि चलून् भनेर कम्तीमा {count} तस्बिर चालु रहन्छन्। पहिले अर्को तस्बिर देखाउनुहोस्, अनि यो लुकाउन सकिन्छ।",
   "momentsLibraryUnreadable": "सुरक्षित गरिएका मनपर्ने र लुकाइएका तस्बिर पढ्न सकिएन। केही पनि बदलिएको छैन। अहिलेलाई सबै तस्बिर देखिन्छन्, र मनपर्ने बदल्न वा तस्बिर लुकाउन सकिँदैन।",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "एक पटकमा दुईवटा पल्टाउनुहोस्।",
   "momentsHowManyPictures": "कति तस्बिर",
   "momentsSmallestPictures": "सबैभन्दा साना तस्बिर",
-  "momentsSimplePictures": "सरल तस्बिर"
+  "momentsSimplePictures": "सरल तस्बिर",
+  "momentsTodaysPictures": "आजका तस्बिर",
+  "momentsChoosePictures": "तस्बिर छान्नुहोस्",
+  "momentsNewEveryDay": "हरेक दिन नयाँ"
 }
