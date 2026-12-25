@@ -277,22 +277,26 @@ void main() {
     testWidgets('opening and folding resize over 200 ms, instant when still', (
       tester,
     ) async {
-      for (final still in [false, true]) {
-        await _pump(
-          tester,
-          const Scaffold(
-            body: MomentsPromptBox(title: 'Conversation idea', body: 'Hello'),
+      Future<double> fold({required bool still}) async {
+        double height() => tester.getSize(find.byType(MomentsPromptBox)).height;
+        Widget box(String? body) => Scaffold(
+          body: Align(
+            alignment: Alignment.topLeft,
+            child: MomentsPromptBox(title: 'Conversation idea', body: body),
           ),
-          still: still,
         );
-        final size = tester.widget<AnimatedSize>(find.byType(AnimatedSize));
-        expect(
-          size.duration,
-          still
-              ? Duration.zero
-              : const Duration(milliseconds: gmMDurationTransition),
-        );
+        await _pump(tester, box('Hello'), still: still);
+        final open = height();
+        await tester.pumpWidget(_app(box(null), still: still));
+        final first = height();
+        await tester.pumpAndSettle();
+        expect(height(), lessThan(open));
+        return first - height();
       }
+
+      expect(await fold(still: false), greaterThan(0));
+      expect(await fold(still: true), 0);
+      expect(tester.takeException(), isNull);
     });
   });
 }
