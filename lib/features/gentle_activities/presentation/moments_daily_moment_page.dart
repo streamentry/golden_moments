@@ -15,7 +15,8 @@ import 'package:provider/provider.dart';
 /// painted pictures (single ones while Painted is off), one at a time, each
 /// with a question of its theme to ask out loud. It opens from the list of
 /// Look together or from a reminder. Nothing is matched, timed or counted, and
-/// it can be left at any picture; only Finish on the last one records the day in
+/// it can be left at any picture; only Finish on the last one records the day
+/// in
 /// History.
 ///
 /// Leaving halfway saves nothing: next time it starts at the first picture.
