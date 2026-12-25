@@ -106,6 +106,20 @@ class GentleBoard {
     return true;
   }
 
+  /// Puts both tiles of [pictureId] with the found ones, for a picture that can
+  /// no longer be shown, so the rest of the board stays playable. Returns false
+  /// when there is nothing to change.
+  bool setAside(String pictureId) {
+    final at = [
+      for (var i = 0; i < cards.length; i++)
+        if (cards[i] == pictureId) i,
+    ];
+    if (at.isEmpty || _matched.containsAll(at)) return false;
+    _selected.removeWhere(at.contains);
+    _matched.addAll(at);
+    return true;
+  }
+
   /// Returns false for taps that do not change the activity.
   bool tap(int index) {
     if (index < 0 || index >= cards.length || isMatched(index) || complete) {

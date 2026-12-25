@@ -10,6 +10,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_first_run
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
@@ -53,7 +54,8 @@ class MomentsReminderPictures extends StatelessWidget {
 /// "Choose a scene" for [activity] (`GM_REDESIGN`): every theme with its
 /// six scenes in one list; a scene opens Picture pairs or Look together of
 /// that scene, in three rounds. Look together ("Choose pictures") has Today's
-/// pictures first, then the family photos.
+/// pictures first, then the family photos; Picture pairs has the family photos
+/// first when there are two or more.
 ///
 /// The themes the carer said they enjoy come first (first run or carer area ›
 /// Their interests), then the rest in the usual order.
@@ -75,7 +77,7 @@ class MomentsThemePickerPage extends StatefulWidget {
   final MomentHistoryStore historyStore;
   final DateTime Function() clock;
 
-  /// Where the family photos are; only Look together shows them.
+  /// Where the family photos are.
   final Future<Directory> Function() photoDirectory;
   final MomentsThemeActivity activity;
   final MomentsFirstRunStore store;
@@ -108,14 +110,16 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   /// opened (the carer area says so).
   List<FamilyPhoto> _photos = const [];
 
-  Future<void> _loadPhotos() async {
-    if (widget.activity != MomentsThemeActivity.lookTogether) return;
-    List<FamilyPhoto> photos;
+  Future<List<FamilyPhoto>> _readPhotos() async {
     try {
-      photos = await shownFamilyPhotos(await widget.photoDirectory());
+      return await shownFamilyPhotos(await widget.photoDirectory());
     } on Object {
-      photos = const [];
+      return const [];
     }
+  }
+
+  Future<void> _loadPhotos() async {
+    final photos = await _readPhotos();
     if (mounted) setState(() => _photos = photos);
   }
 
@@ -183,29 +187,67 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     );
   }
 
-  /// The theme's simple drawings, one board after another until they stop.
-  void _chooseSimple(MomentsTheme theme) {
+  /// A finished board counts as a day of Picture pairs, as a scene does.
+  void _recordPairs() => unawaited(
+    widget.historyStore.markDone(
+      widget.clock(),
+      activity: MomentActivity.picturePairs,
+    ),
+  );
+
+  /// One style of a theme, one board after another until they stop.
+  /// [sessionKey] keeps each style's unfinished board apart.
+  void _openPairs(
+    MomentsTheme theme,
+    List<ActivityPicture> pictures,
+    String sessionKey,
+  ) {
     Navigator.of(context).push(
       MomentsPlayerRoute<void>(
         builder: (_) => GentleGamePage(
-          pictures: theme.pictures,
+          pictures: pictures,
           theme: theme,
-          sessionKey: 'simple-${theme.id}',
-          // A finished board counts as a day of Picture pairs, as a scene
-          // does.
-          onBoardComplete: () => unawaited(
-            widget.historyStore.markDone(
-              widget.clock(),
-              activity: MomentActivity.picturePairs,
-            ),
-          ),
+          sessionKey: sessionKey,
+          onBoardComplete: _recordPairs,
         ),
       ),
     );
   }
 
+  /// The family photos as pictures of a board: only their number goes along,
+  /// never what the carer wrote about them.
+  static List<ActivityPicture> _boardPhotos(
+    AppLocalizations l10n,
+    List<FamilyPhoto> photos,
+  ) => [
+    for (final photo in photos)
+      ActivityPicture(
+        id: photo.id,
+        label: l10n.photosFamilyPhotoNumber(photo.number),
+        path: photo.file.path,
+      ),
+  ];
+
+  Future<void> _openPhotoPairs() async {
+    final l10n = context.l10n;
+    await Navigator.of(context).push(
+      MomentsPlayerRoute<void>(
+        builder: (_) => GentleGamePage(
+          pictures: _boardPhotos(l10n, _photos),
+          sessionKey: 'family',
+          familyPhotos: true,
+          ideas: [(l10n) => l10n.momentsIdeaLike],
+          onBoardComplete: _recordPairs,
+          refreshPictures: () async => _boardPhotos(l10n, await _readPhotos()),
+        ),
+      ),
+    );
+    if (mounted) await _loadPhotos();
+  }
+
   @override
   Widget build(BuildContext context) {
+    final pairs = widget.activity == MomentsThemeActivity.picturePairs;
     return _inPlayerTheme(
       context,
       MomentsSceneListView(
@@ -235,13 +277,14 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
             onTap: _openToday,
           ),
         },
-        familyPhotos: _choices == null || _photos.isEmpty
+        familyPhotos: _choices == null || _photos.length < (pairs ? 2 : 1)
             ? null
             : MomentsPhotosTile(
                 name: context.l10n.momentsFamilyPhotos,
                 detail: context.l10n.momentsPhotoCount(_photos.length),
                 image: FileImage(_photos.first.file),
-                onTap: () => unawaited(_openPhotos()),
+                onTap: () =>
+                    unawaited(pairs ? _openPhotoPairs() : _openPhotos()),
               ),
         fromCarer: widget.onDone != null,
         // Home is not always the screen underneath: a reminder's pictures
@@ -250,8 +293,15 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
             widget.onDone ??
             () => Navigator.of(context).popUntil((route) => route.isFirst),
         onChoose: (scene) => _choose(context, scene),
-        onSimplePictures: widget.activity == MomentsThemeActivity.picturePairs
-            ? _chooseSimple
+        onSimplePictures: pairs
+            ? (theme) => _openPairs(theme, theme.pictures, 'simple-${theme.id}')
+            : null,
+        onPhotoStyle: pairs
+            ? (theme) => _openPairs(
+                theme,
+                theme.photoStylePictures,
+                'photo-style-${theme.id}',
+              )
             : null,
       ),
     );

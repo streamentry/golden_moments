@@ -1,3 +1,4 @@
+import 'package:golden_moments/features/gentle_activities/data/moments_photo_style.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:material_ui/material_ui.dart';
@@ -37,6 +38,10 @@ class MomentsTheme {
       for (final picture in ActivityPicture.samples)
         if (picture.id == id) picture,
   ];
+
+  /// The theme's photo-style pictures; empty for a theme that has none.
+  List<ActivityPicture> get photoStylePictures =>
+      momentsPhotoStylePictures[id] ?? const [];
 }
 
 /// The eight themes in the order the picker shows them, four at a time.

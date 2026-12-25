@@ -14,10 +14,14 @@ class MomentsPhotoArea extends StatelessWidget {
     required this.photo,
     required this.spoken,
     required this.exit,
-    required this.closerLabel,
-    required this.onCloser,
     super.key,
-  });
+    this.closerLabel,
+    this.onCloser,
+    this.framed = false,
+  }) : assert(
+         (closerLabel == null) == (onCloser == null),
+         'Look closer needs its name and what it does.',
+       );
 
   final ImageProvider photo;
 
@@ -27,12 +31,15 @@ class MomentsPhotoArea extends StatelessWidget {
   /// The way out (`MomentsExitButton`).
   final Widget exit;
 
-  /// The spoken name of Look closer.
-  final String closerLabel;
+  /// The spoken name of Look closer; null shows no such button.
+  final String? closerLabel;
 
   /// Look closer; a touch on the photo does the same, so a screen reader is
   /// not told about it twice.
-  final VoidCallback onCloser;
+  final VoidCallback? onCloser;
+
+  /// A frame around the photo, as around a picture on a board.
+  final bool framed;
 
   @override
   Widget build(BuildContext context) {
@@ -62,11 +69,12 @@ class MomentsPhotoArea extends StatelessWidget {
                   child: exit,
                 ),
               ),
-              MomentsRoundIconButton(
-                icon: GmMIcon.expand,
-                label: closerLabel,
-                onTap: onCloser,
-              ),
+              if (closerLabel case final label?)
+                MomentsRoundIconButton(
+                  icon: GmMIcon.expand,
+                  label: label,
+                  onTap: onCloser,
+                ),
             ],
           ),
           const SizedBox(height: gmMBoxInset),
@@ -87,7 +95,9 @@ class MomentsPhotoArea extends StatelessWidget {
                           behavior: HitTestBehavior.opaque,
                           excludeFromSemantics: true,
                           onTap: onCloser,
-                          child: MomentsWholePhoto(photo),
+                          child: framed
+                              ? _FramedPhoto(photo)
+                              : MomentsWholePhoto(photo),
                         ),
                       ),
                     ),
@@ -97,6 +107,40 @@ class MomentsPhotoArea extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// [photo] whole, as large as its box allows, in a frame that follows its
+/// shape.
+class _FramedPhoto extends StatelessWidget {
+  const new(this.photo);
+
+  final ImageProvider photo;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Center(
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: scheme.surfaceContainerHighest,
+          borderRadius: BorderRadius.circular(gmMRadiusTile),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(gmMTileInset),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+            child: Image(
+              image: photo,
+              fit: BoxFit.contain,
+              excludeFromSemantics: true,
+              errorBuilder: (_, _, _) =>
+                  MomentsIcon(GmMIcon.photo, color: scheme.onSurfaceVariant),
+            ),
+          ),
+        ),
       ),
     );
   }
