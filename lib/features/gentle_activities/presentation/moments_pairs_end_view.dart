@@ -78,6 +78,7 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
       onTap: widget.onGoHome,
     );
     final photo = widget.photo;
+    final phone = !MomentsFormFactor.from(context).isTablet;
     final themeName = widget.themeName;
     return MomentsSceneLayout(
       foil: widget.foil,
@@ -86,15 +87,27 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
       // an iPad the sheet with the words needs a ground of its own.
       sceneBackground: photo == null
           ? null
-          : MomentsFormFactor.from(context).isTablet
-          ? scheme.surfaceContainerLowest
-          : scheme.surface,
+          : phone
+          ? scheme.surface
+          : scheme.surfaceContainerLowest,
       pictureArea: photo == null
           ? null
           : MomentsPhotoArea(
               photo: photo,
               spoken: widget.spoken,
-              exit: exit,
+              // The button is the colour of this page, so it takes the tone of
+              // the idea box to be seen.
+              exit: phone
+                  ? Theme(
+                      data: theme.copyWith(
+                        colorScheme: scheme.copyWith(
+                          surface: scheme.surfaceContainerHigh,
+                          surfaceContainerHigh: scheme.surfaceContainerLowest,
+                        ),
+                      ),
+                      child: exit,
+                    )
+                  : exit,
               framed: true,
             ),
       topAction: exit,
@@ -106,10 +119,13 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
             themeName == null
                 ? l10n.momentsPairsEndFamilyPhotos
                 : l10n.momentsPairsEnd(themeName),
-            style: theme.textTheme.displaySmall?.copyWith(
-              color: scheme.onSurface,
-            ),
-            cap: gmMCapDisplay,
+            // Smaller for photos, so that the photo keeps the room.
+            style:
+                (photo == null
+                        ? theme.textTheme.displaySmall
+                        : theme.textTheme.titleLarge)
+                    ?.copyWith(color: scheme.onSurface),
+            cap: photo == null ? gmMCapDisplay : gmMCapTitle,
           ),
         ),
         if (widget.showIdeas) ...[
