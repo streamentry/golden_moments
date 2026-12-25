@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Ka bona",
   "momentsSupportLevel": "Boemo ba thuso",
   "momentsSupportLevelIntro": "Qala ka bonolo. U ka fetola neng kapa neng; ha ho letho le lahlehang.",
-  "momentsLevelFaceUp": "{level} · Litšoantšo tse {pictures}, li shebile holimo",
-  "momentsLevelFaceDown": "{level} · Litšoantšo tse {pictures}, li shebile tlase",
-  "momentsLevelPictures": "{level} · Litšoantšo tse {pictures}",
-  "momentsLevelShort": "{level} · Tse {pictures} li shebile holimo",
-  "momentsLevelShortDown": "{level} · Tse {pictures} li shebile tlase",
   "momentsOnlyOnIpad": "Ho iPad feela",
   "momentsConversationIdeas": "Mehopolo ea puisano",
   "momentsShowIdeas": "Bontša mehopolo ea puisano",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ho {total}",
   "momentsHome": "Qalo",
   "momentsAllPictures": "Litšoantšo tsohle",
-  "momentsRestart": "Qala hape"
+  "momentsRestart": "Qala hape",
+  "momentsHowPicturesStart": "Kamoo litšoantšo li qalang kateng",
+  "momentsFaceUp": "Li shebile holimo",
+  "momentsFaceUpHelp": "Litšoantšo tsohle li lula li bonahala.",
+  "momentsFaceDown": "Li shebile tlase",
+  "momentsFaceDownHelp": "Phetla tse peli ka nako.",
+  "momentsHowManyPictures": "Litšoantšo tse kae",
+  "momentsSmallestPictures": "Litšoantšo tse nyenyane ka ho fetisisa",
+  "momentsSimplePictures": "Litšoantšo tse bonolo"
 }

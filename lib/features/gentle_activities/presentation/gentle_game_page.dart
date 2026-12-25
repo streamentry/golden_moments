@@ -3,11 +3,13 @@ import 'dart:math';
 
 import 'package:flutter/rendering.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/board_pictures.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
@@ -138,7 +140,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
   final GlobalKey _headingKey = GlobalKey();
 
   /// Moments redesign: whether the conversation idea is open (null: the
-  /// default, open while the board is small) and which idea is shown.
+  /// default, see [MomentsPairsView.ideaStartsOpen]) and which is shown.
   bool? _ideaOpen;
 
   /// Read once when the screen opens (carer area › Conversation ideas).
@@ -159,6 +161,13 @@ class _GentleGamePageState extends State<GentleGamePage> {
 
   /// Largest comfortable size no bigger than the pictures available.
   int get _pairs {
+    if (gmRedesign) {
+      return momentsPairsFor(
+        _prefs.pairs,
+        tablet: MomentsFormFactor.read(context).isTablet,
+        available: widget.pictures.length,
+      );
+    }
     final fits = GentlePreferences.pairChoices.where(
       (p) => p <= widget.pictures.length,
     );
@@ -452,7 +461,10 @@ class _GentleGamePageState extends State<GentleGamePage> {
     _idea = random.nextInt(3);
     final choices = List<ActivityPicture>.of(widget.pictures);
     if (!widget.keepPictureOrder) choices.shuffle(random);
-    _board = GentleBoard(choices.take(pairs).map((p) => p.id).toList());
+    final onBoard = gmRedesign
+        ? momentsDifferentPictures(choices, pairs)
+        : choices.take(pairs);
+    _board = GentleBoard([for (final p in onBoard) p.id]);
     _beginPreview();
   }
 
@@ -637,7 +649,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
         ];
     final ideas = [for (final source in sources) source(l10n)];
     final idea = ideas[_idea % ideas.length];
-    final ideaOpen = _ideaOpen ?? board.cards.length <= 4;
+    final ideaOpen =
+        _ideaOpen ??
+        MomentsPairsView.ideaStartsOpen(context, board.cards.length);
     final Widget screen;
     if (_showEnd && board.complete && !today && theme != null) {
       screen = MomentsPairsEndView(

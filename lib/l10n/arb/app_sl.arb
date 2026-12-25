@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "O bližnji osebi",
   "momentsSupportLevel": "Raven podpore",
   "momentsSupportLevelIntro": "Začnite z lahkim. Raven lahko kadar koli spremenite; nič se ne izgubi.",
-  "momentsLevelFaceUp": "{level} · slike: {pictures}, obrnjene navzgor",
-  "momentsLevelFaceDown": "{level} · slike: {pictures}, obrnjene navzdol",
-  "momentsLevelPictures": "{level} · slike: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} navzgor",
-  "momentsLevelShortDown": "{level} · {pictures} navzdol",
   "momentsOnlyOnIpad": "Samo na iPadu",
   "momentsConversationIdeas": "Zamisli za pogovor",
   "momentsShowIdeas": "Pokaži zamisli za pogovor",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} od {total}",
   "momentsHome": "Začetek",
   "momentsAllPictures": "Vse slike",
-  "momentsRestart": "Začni znova"
+  "momentsRestart": "Začni znova",
+  "momentsHowPicturesStart": "Kako se slike začnejo",
+  "momentsFaceUp": "Navzgor",
+  "momentsFaceUpHelp": "Vse slike ostanejo vidne.",
+  "momentsFaceDown": "Navzdol",
+  "momentsFaceDownHelp": "Obrnite po dve naenkrat.",
+  "momentsHowManyPictures": "Koliko slik",
+  "momentsSmallestPictures": "Najmanjše slike",
+  "momentsSimplePictures": "Preproste slike"
 }

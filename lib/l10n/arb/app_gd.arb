@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Mun deidhinn",
   "momentsSupportLevel": "Ìre taice",
   "momentsSupportLevelIntro": "Tòisich gu furasta. Faodaidh tu atharrachadh uair sam bith; cha chaillear càil.",
-  "momentsLevelFaceUp": "{level} · Dealbhan: {pictures}, aghaidh suas",
-  "momentsLevelFaceDown": "{level} · Dealbhan: {pictures}, aghaidh sìos",
-  "momentsLevelPictures": "{level} · Dealbhan: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} aghaidh suas",
-  "momentsLevelShortDown": "{level} · {pictures} aghaidh sìos",
   "momentsOnlyOnIpad": "Air iPad a-mhàin",
   "momentsConversationIdeas": "Cuspairean còmhraidh",
   "momentsShowIdeas": "Seall cuspairean còmhraidh",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} à {total}",
   "momentsHome": "Dachaigh",
   "momentsAllPictures": "A h-uile dealbh",
-  "momentsRestart": "Tòisich a-rithist"
+  "momentsRestart": "Tòisich a-rithist",
+  "momentsHowPicturesStart": "Mar a thòisicheas na dealbhan",
+  "momentsFaceUp": "Aghaidh suas",
+  "momentsFaceUpHelp": "Bidh gach dealbh ri fhaicinn.",
+  "momentsFaceDown": "Aghaidh sìos",
+  "momentsFaceDownHelp": "Tionndaidh dà dhealbh aig an aon àm.",
+  "momentsHowManyPictures": "Cia mheud dealbh",
+  "momentsSmallestPictures": "Na dealbhan as lugha",
+  "momentsSimplePictures": "Dealbhan sìmplidh"
 }

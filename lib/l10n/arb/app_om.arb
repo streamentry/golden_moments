@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Waa’ee isaanii",
   "momentsSupportLevel": "Sadarkaa gargaarsaa",
   "momentsSupportLevelIntro": "Salphaa irraa jalqabaa. Yeroo barbaaddanitti jijjiiruu dandeessu; wanti badu hin jiru.",
-  "momentsLevelFaceUp": "{level} · suuraa {pictures}, kan mul’atu",
-  "momentsLevelFaceDown": "{level} · suuraa {pictures}, kan gombifame",
-  "momentsLevelPictures": "{level} · suuraa {pictures}",
-  "momentsLevelShort": "{level} · {pictures} kan mul’atu",
-  "momentsLevelShortDown": "{level} · {pictures} kan gombifame",
   "momentsOnlyOnIpad": "iPad irratti qofa",
   "momentsConversationIdeas": "Yaadota haasaa",
   "momentsShowIdeas": "Yaadota haasaa agarsiisaa",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} kan {total}",
   "momentsHome": "Jalqaba",
   "momentsAllPictures": "Suuraa hunda",
-  "momentsRestart": "Irra deebi’aa jalqabaa"
+  "momentsRestart": "Irra deebi’aa jalqabaa",
+  "momentsHowPicturesStart": "Akkaataa suuraaleen itti jalqaban",
+  "momentsFaceUp": "Kan mul’atu",
+  "momentsFaceUpHelp": "Suuraan hundi ni mul’ata.",
+  "momentsFaceDown": "Kan gombifame",
+  "momentsFaceDownHelp": "Yeroo tokkotti lama garagalchi.",
+  "momentsHowManyPictures": "Suuraa meeqa",
+  "momentsSmallestPictures": "Suuraalee xixiqqoo",
+  "momentsSimplePictures": "Suuraalee salphaa"
 }

@@ -155,6 +155,38 @@ bool momentsWordsFit(
   );
 }
 
+/// The height of the tallest of [names] under a picture [width] wide, as
+/// [MomentsPictureTile] draws them, so every tile of a board keeps the same
+/// room.
+double momentsNamesHeight(
+  BuildContext context,
+  Iterable<String> names,
+  double width,
+) {
+  final style = Theme.of(context).textTheme.titleMedium;
+  final size = style?.fontSize ?? gmMCapSmall;
+  final wanted = MediaQuery.textScalerOf(context).scale(size) / size;
+  final direction = Directionality.of(context);
+  var tallest = 0.0;
+  for (final name in names) {
+    final whole = _wholeWordFactor(name, style, width, direction);
+    final painter = TextPainter(
+      text: TextSpan(text: name, style: style),
+      textDirection: direction,
+      textAlign: TextAlign.center,
+      textScaler: TextScaler.linear(
+        math.min(
+          math.min(wanted, gmMCapLabel / size),
+          math.max(gmMTextFloor / size, whole),
+        ),
+      ),
+    )..layout(maxWidth: width);
+    tallest = math.max(tallest, painter.height);
+    painter.dispose();
+  }
+  return tallest;
+}
+
 /// One pressable block: fill, optional 4 pt solid ledge, optional outline,
 /// colour-only press feedback, keyboard focus ring and button semantics.
 ///
@@ -785,6 +817,8 @@ class MomentsPictureTile extends StatelessWidget {
     super.key,
     this.onTap,
     this.foil = false,
+    this.nameRoom,
+    this.small = false,
   });
 
   final String label;
@@ -798,8 +832,18 @@ class MomentsPictureTile extends StatelessWidget {
   /// movement). Face up the tile is unchanged.
   final bool foil;
 
+  /// The height kept for the name under the picture, the same for every tile
+  /// of a board ([momentsNamesHeight]). Null shows no name: the picture fills
+  /// the tile, and the name is only spoken.
+  final double? nameRoom;
+
+  /// A tile of a board with many: tighter corners.
+  final bool small;
+
   @override
   Widget build(BuildContext context) {
+    final outer = small ? gmMRadiusBoardTileSmall : gmMRadiusBoardTile;
+    final inner = outer - gmMBoardTileInset;
     final scheme = Theme.of(context).colorScheme;
     final faceDown = state == MomentsTileState.faceDown;
     final selected = state == MomentsTileState.selected;
@@ -807,7 +851,7 @@ class MomentsPictureTile extends StatelessWidget {
 
     final matched = state == MomentsTileState.matched;
     Widget picture = ClipRRect(
-      borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+      borderRadius: BorderRadius.circular(inner),
       child: ColoredBox(
         color: faceDown ? gmMPlayerCardBack : gmMPlayerTextSecondary,
         child: faceDown
@@ -817,6 +861,7 @@ class MomentsPictureTile extends StatelessWidget {
                   line: scheme.surface,
                   gold: scheme.primary,
                   sheen: foil,
+                  radius: inner,
                 ),
                 child: const SizedBox.expand(),
               )
@@ -830,6 +875,22 @@ class MomentsPictureTile extends StatelessWidget {
                 errorBuilder: (_, _, _) => const SizedBox.expand(),
               ),
       ),
+    );
+    // The white frame of a picked tile is lost against a pale picture, so a
+    // thin dark line runs inside it. It lies over the picture's edge: only
+    // its colour changes, never the picture's size.
+    final line = scheme.surfaceContainerHigh;
+    picture = AnimatedContainer(
+      duration: _feedback(context),
+      curve: gmMCurve,
+      foregroundDecoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(inner),
+        border: Border.all(
+          color: selected ? line : line.withValues(alpha: 0),
+          width: gmMStrokeSelectedInner,
+        ),
+      ),
+      child: picture,
     );
     // A found pair dims over 200 ms (DESIGN.md › Motion).
     picture = AnimatedOpacity(
@@ -851,17 +912,13 @@ class MomentsPictureTile extends StatelessWidget {
           : scheme.surfaceContainerHigh,
       edge: gmMPlayerTileEdge,
       onTap: onTap,
-      radius: gmMRadiusTile,
-      minHeight: gmMTileMin,
-      minWidth: gmMTileMin,
-      padding: const EdgeInsets.all(gmMTileInset),
+      radius: outer,
+      padding: const EdgeInsets.all(gmMBoardTileInset),
       selected: selected,
       semanticsLabel: semanticsLabel,
       excludeChildSemantics: true,
       foreground: foil && faceDown
-          ? const MomentsFoilPainter(
-              radius: BorderRadius.all(Radius.circular(gmMRadiusTile)),
-            )
+          ? MomentsFoilPainter(radius: BorderRadius.all(Radius.circular(outer)))
           : null,
       child: Column(
         children: [
@@ -871,23 +928,29 @@ class MomentsPictureTile extends StatelessWidget {
             // card's back fills the whole tile, as it has no name.
             child: SizedBox.expand(child: picture),
           ),
-          if (!faceDown) ...[
-            const SizedBox(height: gmMStackTight),
+          if (nameRoom case final room? when !faceDown)
             // The label's colour follows the tile's fill, so picking a tile
             // or turning a pair back changes it gently, never in a jump.
-            TweenAnimationBuilder<Color?>(
-              tween: ColorTween(end: labelColor),
-              duration: _feedback(context),
-              curve: gmMCurve,
-              builder: (context, color, _) => MomentsCappedText(
-                label,
-                style: Theme.of(context).textTheme.titleMedium
-                    ?.copyWith(color: color),
-                cap: gmMCapLabel,
-                textAlign: TextAlign.center,
+            SizedBox(
+              height: room,
+              child: Center(
+                child: LayoutBuilder(
+                  builder: (context, box) => TweenAnimationBuilder<Color?>(
+                    tween: ColorTween(end: labelColor),
+                    duration: _feedback(context),
+                    curve: gmMCurve,
+                    builder: (context, color, _) => MomentsCappedText(
+                      label,
+                      style: Theme.of(context).textTheme.titleMedium
+                          ?.copyWith(color: color),
+                      cap: gmMCapLabel,
+                      textAlign: TextAlign.center,
+                      wordRoom: box.maxWidth,
+                    ),
+                  ),
+                ),
               ),
             ),
-          ],
         ],
       ),
     );
@@ -902,11 +965,16 @@ class MomentsPictureTile extends StatelessWidget {
         children: [
           tile,
           PositionedDirectional(
-            top: gmMTileInset,
-            end: gmMTileInset,
+            top: gmMBoardTileInset,
+            end: gmMBoardTileInset,
             child: ExcludeSemantics(
               child: _Appear(
-                child: _Badge(fill: scheme.tertiary, tick: scheme.onTertiary),
+                child: _Badge(
+                  fill: scheme.tertiary,
+                  tick: scheme.onTertiary,
+                  size: gmMBoardBadgeSize,
+                  iconSize: gmMBoardBadgeIcon,
+                ),
               ),
             ),
           ),
@@ -946,7 +1014,11 @@ class _TileBackPainter extends CustomPainter {
     required this.line,
     required this.gold,
     this.sheen = false,
+    this.radius = gmMRadiusTileImage,
   });
+
+  /// The panel's corners.
+  final double radius;
 
   final Color panel;
   final Color line;
@@ -1008,7 +1080,7 @@ class _TileBackPainter extends CustomPainter {
     canvas.drawRRect(
       RRect.fromRectAndRadius(
         (Offset.zero & size).deflate(gmMStrokeHairline * 0.75),
-        const Radius.circular(gmMRadiusTileImage),
+        Radius.circular(radius),
       ),
       Paint()
         ..color = line
@@ -1046,7 +1118,8 @@ class _TileBackPainter extends CustomPainter {
       old.panel != panel ||
       old.line != line ||
       old.gold != gold ||
-      old.sheen != sheen;
+      old.sheen != sheen ||
+      old.radius != radius;
 }
 
 /// The Golden Moments mark in one colour (two petals and a drop), as drawn
@@ -1101,19 +1174,26 @@ final Path _markPath = Path()
   ..close();
 
 class _Badge extends StatelessWidget {
-  const new({required this.fill, required this.tick});
+  const new({
+    required this.fill,
+    required this.tick,
+    this.size = gmMBadgeSize,
+    this.iconSize = gmMIconSize,
+  });
 
   final Color fill;
   final Color tick;
+  final double size;
+  final double iconSize;
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: gmMBadgeSize,
-      height: gmMBadgeSize,
+      width: size,
+      height: size,
       decoration: BoxDecoration(color: fill, shape: BoxShape.circle),
       alignment: Alignment.center,
-      child: MomentsIcon(GmMIcon.check, color: tick),
+      child: MomentsIcon(GmMIcon.check, color: tick, size: iconSize),
     );
   }
 }
@@ -1596,10 +1676,50 @@ class MomentsPromptBox extends StatelessWidget {
   final String? body;
   final Widget? action;
 
+  /// The height of the line with [title] and the button that says one of
+  /// [actions], in a box [width] wide.
+  static double headerHeight(
+    BuildContext context, {
+    required String title,
+    required List<String> actions,
+    required double width,
+  }) {
+    final style = Theme.of(context).textTheme.labelSmall;
+    final button = math.max(
+      gmTargetPrimary,
+      2 * (gmMChipInsetX + gmMStrokeControl) +
+          actions
+              .map((a) => momentsLineWidth(context, a, style, gmMCapSmall))
+              .reduce(math.max),
+    );
+    final room =
+        width - 2 * gmMBoxInset - gmMIconSize - 2 * gmMStackTight - button;
+    return math.max(
+      gmTargetPrimary + gmMLedge,
+      momentsTextHeight(context, title, style, gmMCapSmall, room),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
+    final words = body == null
+        ? const SizedBox(width: double.infinity)
+        : Padding(
+            padding: const EdgeInsets.only(
+              top: gmMStack,
+              bottom: gmMSection - gmMBoxInset,
+            ),
+            child: MomentsCrossFade(
+              child: MomentsCappedText(
+                body!,
+                key: ValueKey(body),
+                style: text.bodyLarge?.copyWith(color: scheme.onSurfaceVariant),
+                cap: gmMCapBody,
+              ),
+            ),
+          );
     return Container(
       padding: const EdgeInsets.all(gmMBoxInset),
       decoration: BoxDecoration(
@@ -1634,31 +1754,15 @@ class MomentsPromptBox extends StatelessWidget {
           ),
           // Opening and folding grow and shrink the box over 200 ms; a new
           // idea cross-fades in. Both are instant with Reduce Motion.
-          AnimatedSize(
-            duration: MediaQuery.disableAnimationsOf(context)
-                ? Duration.zero
-                : const Duration(milliseconds: gmMDurationTransition),
-            curve: gmMCurve,
-            alignment: AlignmentDirectional.topStart,
-            child: body == null
-                ? const SizedBox(width: double.infinity)
-                : Padding(
-                    padding: const EdgeInsets.only(
-                      top: gmMStack,
-                      bottom: gmMSection - gmMBoxInset,
-                    ),
-                    child: MomentsCrossFade(
-                      child: MomentsCappedText(
-                        body!,
-                        key: ValueKey(body),
-                        style: text.bodyLarge?.copyWith(
-                          color: scheme.onSurfaceVariant,
-                        ),
-                        cap: gmMCapBody,
-                      ),
-                    ),
-                  ),
-          ),
+          if (MediaQuery.disableAnimationsOf(context))
+            words
+          else
+            AnimatedSize(
+              duration: const Duration(milliseconds: gmMDurationTransition),
+              curve: gmMCurve,
+              alignment: AlignmentDirectional.topStart,
+              child: words,
+            ),
         ],
       ),
     );

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Over de ander",
   "momentsSupportLevel": "Mate van hulp",
   "momentsSupportLevelIntro": "Begin makkelijk. Je kunt het altijd veranderen; er gaat niets verloren.",
-  "momentsLevelFaceUp": "{level} · {pictures} plaatjes, open",
-  "momentsLevelFaceDown": "{level} · {pictures} plaatjes, omgedraaid",
-  "momentsLevelPictures": "{level} · {pictures} plaatjes",
-  "momentsLevelShort": "{level} · {pictures} open",
-  "momentsLevelShortDown": "{level} · {pictures} omgedraaid",
   "momentsOnlyOnIpad": "Alleen op iPad",
   "momentsConversationIdeas": "Gespreksideeën",
   "momentsShowIdeas": "Gespreksideeën tonen",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} van {total}",
   "momentsHome": "Begin",
   "momentsAllPictures": "Alle plaatjes",
-  "momentsRestart": "Opnieuw"
+  "momentsRestart": "Opnieuw",
+  "momentsHowPicturesStart": "Hoe de plaatjes beginnen",
+  "momentsFaceUp": "Open",
+  "momentsFaceUpHelp": "Alle plaatjes blijven zichtbaar.",
+  "momentsFaceDown": "Omgedraaid",
+  "momentsFaceDownHelp": "Draai er twee tegelijk om.",
+  "momentsHowManyPictures": "Hoeveel plaatjes",
+  "momentsSmallestPictures": "De kleinste plaatjes",
+  "momentsSimplePictures": "Eenvoudige plaatjes"
 }

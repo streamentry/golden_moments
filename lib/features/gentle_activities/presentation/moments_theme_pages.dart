@@ -9,9 +9,11 @@ import 'package:golden_moments/features/gentle_activities/data/moments_first_run
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
+import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -44,7 +46,13 @@ class MomentsThemePickerPage extends StatefulWidget {
     this.scenesOf = momentsScenesOf,
     this.onDone,
     this.photoDirectory = appFamilyPhotoDirectory,
+    this.historyStore = const MomentHistoryStore(),
+    this.clock = DateTime.now,
   });
+
+  /// Where a finished board of simple pictures is recorded.
+  final MomentHistoryStore historyStore;
+  final DateTime Function() clock;
 
   /// Where the family photos are; only Look together shows them.
   final Future<Directory> Function() photoDirectory;
@@ -133,6 +141,27 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     );
   }
 
+  /// The theme's simple drawings, one board after another until they stop.
+  void _chooseSimple(MomentsTheme theme) {
+    Navigator.of(context).push(
+      MomentsPlayerRoute<void>(
+        builder: (_) => GentleGamePage(
+          pictures: theme.pictures,
+          theme: theme,
+          sessionKey: 'simple-${theme.id}',
+          // A finished board counts as a day of Picture pairs, as a scene
+          // does.
+          onBoardComplete: () => unawaited(
+            widget.historyStore.markDone(
+              widget.clock(),
+              activity: MomentActivity.picturePairs,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return _inPlayerTheme(
@@ -166,6 +195,9 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
         fromCarer: widget.onDone != null,
         onBack: widget.onDone ?? () => Navigator.of(context).pop(),
         onChoose: (scene) => _choose(context, scene),
+        onSimplePictures: widget.activity == MomentsThemeActivity.picturePairs
+            ? _chooseSimple
+            : null,
       ),
     );
   }

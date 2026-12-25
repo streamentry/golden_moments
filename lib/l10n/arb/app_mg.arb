@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Momba azy",
   "momentsSupportLevel": "Haavon'ny fanampiana",
   "momentsSupportLevelIntro": "Atombohy amin'ny mora. Azonao ovaina na oviana na oviana; tsy misy zavatra very.",
-  "momentsLevelFaceUp": "{level} · sary {pictures}, hita maso",
-  "momentsLevelFaceDown": "{level} · sary {pictures}, mihohoka",
-  "momentsLevelPictures": "{level} · sary {pictures}",
-  "momentsLevelShort": "{level} · {pictures} hita maso",
-  "momentsLevelShortDown": "{level} · {pictures} mihohoka",
   "momentsOnlyOnIpad": "Amin'ny iPad ihany",
   "momentsConversationIdeas": "Hevitra hiresahana",
   "momentsShowIdeas": "Asehoy ny hevitra hiresahana",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} amin'ny {total}",
   "momentsHome": "Fandraisana",
   "momentsAllPictures": "Ny sary rehetra",
-  "momentsRestart": "Avereno"
+  "momentsRestart": "Avereno",
+  "momentsHowPicturesStart": "Fanombohan’ny sary",
+  "momentsFaceUp": "Hita maso",
+  "momentsFaceUpHelp": "Hita foana ny sary rehetra.",
+  "momentsFaceDown": "Mihohoka",
+  "momentsFaceDownHelp": "Avadiho roa isaky ny mandeha.",
+  "momentsHowManyPictures": "Sary firy",
+  "momentsSmallestPictures": "Ny sary kely indrindra",
+  "momentsSimplePictures": "Sary tsotra"
 }

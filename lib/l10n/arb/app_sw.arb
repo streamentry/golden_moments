@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Kuhusu mtu unayemtunza",
   "momentsSupportLevel": "Kiwango cha usaidizi",
   "momentsSupportLevelIntro": "Anza na rahisi. Unaweza kubadilisha wakati wowote; hakuna kinachopotea.",
-  "momentsLevelFaceUp": "{level} · Picha {pictures}, zimefunuliwa",
-  "momentsLevelFaceDown": "{level} · Picha {pictures}, zimefunikwa",
-  "momentsLevelPictures": "{level} · Picha {pictures}",
-  "momentsLevelShort": "{level} · {pictures} zimefunuliwa",
-  "momentsLevelShortDown": "{level} · {pictures} zimefunikwa",
   "momentsOnlyOnIpad": "Kwenye iPad pekee",
   "momentsConversationIdeas": "Mawazo ya mazungumzo",
   "momentsShowIdeas": "Onyesha mawazo ya mazungumzo",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} kati ya {total}",
   "momentsHome": "Mwanzo",
   "momentsAllPictures": "Picha zote",
-  "momentsRestart": "Anza upya"
+  "momentsRestart": "Anza upya",
+  "momentsHowPicturesStart": "Jinsi picha zinavyoanza",
+  "momentsFaceUp": "Zimefunuliwa",
+  "momentsFaceUpHelp": "Picha zote zinaendelea kuonekana.",
+  "momentsFaceDown": "Zimefunikwa",
+  "momentsFaceDownHelp": "Geuza mbili kwa wakati mmoja.",
+  "momentsHowManyPictures": "Picha ngapi",
+  "momentsSmallestPictures": "Picha ndogo zaidi",
+  "momentsSimplePictures": "Picha rahisi"
 }

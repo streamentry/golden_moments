@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Sou moun nan",
   "momentsSupportLevel": "Nivo èd",
   "momentsSupportLevelIntro": "Kòmanse ak sa ki fasil. Ou ka chanje l nenpòt lè; ou p ap pèdi anyen.",
-  "momentsLevelFaceUp": "{level} · {pictures} foto, fas anlè",
-  "momentsLevelFaceDown": "{level} · {pictures} foto, fas anba",
-  "momentsLevelPictures": "{level} · {pictures} foto",
-  "momentsLevelShort": "{level} · {pictures} fas anlè",
-  "momentsLevelShortDown": "{level} · {pictures} fas anba",
   "momentsOnlyOnIpad": "Sou iPad sèlman",
   "momentsConversationIdeas": "Lide pou pale",
   "momentsShowIdeas": "Montre lide pou pale",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} sou {total}",
   "momentsHome": "Kòmansman",
   "momentsAllPictures": "Tout foto yo",
-  "momentsRestart": "Kòmanse ankò"
+  "momentsRestart": "Kòmanse ankò",
+  "momentsHowPicturesStart": "Kijan foto yo kòmanse",
+  "momentsFaceUp": "Fas anlè",
+  "momentsFaceUpHelp": "Tout foto yo rete parèt.",
+  "momentsFaceDown": "Fas anba",
+  "momentsFaceDownHelp": "Vire de alafwa.",
+  "momentsHowManyPictures": "Konbyen foto",
+  "momentsSmallestPictures": "Foto ki pi piti yo",
+  "momentsSimplePictures": "Foto senp"
 }

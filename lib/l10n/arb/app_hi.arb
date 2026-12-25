@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "उनके बारे में",
   "momentsSupportLevel": "मदद का स्तर",
   "momentsSupportLevelIntro": "आसान से शुरू करें। इसे कभी भी बदल सकते हैं; कुछ भी नहीं खोता।",
-  "momentsLevelFaceUp": "{level} · {pictures} तस्वीरें, सामने दिखती हुई",
-  "momentsLevelFaceDown": "{level} · {pictures} तस्वीरें, उलटी रखी हुई",
-  "momentsLevelPictures": "{level} · {pictures} तस्वीरें",
-  "momentsLevelShort": "{level} · {pictures} सीधी",
-  "momentsLevelShortDown": "{level} · {pictures} उलटी",
   "momentsOnlyOnIpad": "सिर्फ़ iPad पर",
   "momentsConversationIdeas": "बातचीत के सुझाव",
   "momentsShowIdeas": "बातचीत के सुझाव दिखाएँ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} में से {current}",
   "momentsHome": "होम",
   "momentsAllPictures": "सभी तस्वीरें",
-  "momentsRestart": "फिर से शुरू करें"
+  "momentsRestart": "फिर से शुरू करें",
+  "momentsHowPicturesStart": "तस्वीरें कैसे शुरू हों",
+  "momentsFaceUp": "सीधी",
+  "momentsFaceUpHelp": "हर तस्वीर दिखती रहती है।",
+  "momentsFaceDown": "उलटी",
+  "momentsFaceDownHelp": "एक बार में दो पलटें।",
+  "momentsHowManyPictures": "कितनी तस्वीरें",
+  "momentsSmallestPictures": "सबसे छोटी तस्वीरें",
+  "momentsSimplePictures": "सरल तस्वीरें"
 }

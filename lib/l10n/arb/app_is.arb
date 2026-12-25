@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Um viðkomandi",
   "momentsSupportLevel": "Stuðningsstig",
   "momentsSupportLevelIntro": "Byrjaðu á léttu. Þú getur breytt þessu hvenær sem er og ekkert glatast.",
-  "momentsLevelFaceUp": "{level} · {pictures} myndir, snúa upp",
-  "momentsLevelFaceDown": "{level} · {pictures} myndir, snúa niður",
-  "momentsLevelPictures": "{level} · {pictures} myndir",
-  "momentsLevelShort": "{level} · {pictures} snúa upp",
-  "momentsLevelShortDown": "{level} · {pictures} snúa niður",
   "momentsOnlyOnIpad": "Aðeins á iPad",
   "momentsConversationIdeas": "Hugmyndir að spjalli",
   "momentsShowIdeas": "Sýna hugmyndir að spjalli",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} af {total}",
   "momentsHome": "Upphaf",
   "momentsAllPictures": "Allar myndir",
-  "momentsRestart": "Byrja aftur"
+  "momentsRestart": "Byrja aftur",
+  "momentsHowPicturesStart": "Hvernig myndirnar byrja",
+  "momentsFaceUp": "Snúa upp",
+  "momentsFaceUpHelp": "Allar myndir sjást áfram.",
+  "momentsFaceDown": "Snúa niður",
+  "momentsFaceDownHelp": "Snúið tveimur í einu.",
+  "momentsHowManyPictures": "Hve margar myndir",
+  "momentsSmallestPictures": "Minnstu myndirnar",
+  "momentsSimplePictures": "Einfaldar myndir"
 }

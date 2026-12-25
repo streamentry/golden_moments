@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Despre persoană",
   "momentsSupportLevel": "Nivel de ajutor",
   "momentsSupportLevelIntro": "Începeți cu ceva ușor. Puteți schimba oricând; nu se pierde nimic.",
-  "momentsLevelFaceUp": "{level} · {pictures} imagini, cu fața în sus",
-  "momentsLevelFaceDown": "{level} · {pictures} imagini, cu fața în jos",
-  "momentsLevelPictures": "{level} · {pictures} imagini",
-  "momentsLevelShort": "{level} · {pictures} cu fața în sus",
-  "momentsLevelShortDown": "{level} · {pictures} cu fața în jos",
   "momentsOnlyOnIpad": "Doar pe iPad",
   "momentsConversationIdeas": "Idei de conversație",
   "momentsShowIdeas": "Afișați ideile de conversație",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} din {total}",
   "momentsHome": "Început",
   "momentsAllPictures": "Toate imaginile",
-  "momentsRestart": "De la început"
+  "momentsRestart": "De la început",
+  "momentsHowPicturesStart": "Cum încep imaginile",
+  "momentsFaceUp": "Cu fața în sus",
+  "momentsFaceUpHelp": "Toate imaginile rămân la vedere.",
+  "momentsFaceDown": "Cu fața în jos",
+  "momentsFaceDownHelp": "Întoarceți câte două odată.",
+  "momentsHowManyPictures": "Câte imagini",
+  "momentsSmallestPictures": "Cele mai mici imagini",
+  "momentsSimplePictures": "Imagini simple"
 }

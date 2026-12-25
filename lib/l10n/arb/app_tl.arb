@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Tungkol sa kanila",
   "momentsSupportLevel": "Antas ng tulong",
   "momentsSupportLevelIntro": "Magsimula sa madali. Mababago ninyo ito anumang oras; walang mawawala.",
-  "momentsLevelFaceUp": "{level} · {pictures} larawan, nakaharap",
-  "momentsLevelFaceDown": "{level} · {pictures} larawan, nakataob",
-  "momentsLevelPictures": "{level} · {pictures} larawan",
-  "momentsLevelShort": "{level} · {pictures} nakaharap",
-  "momentsLevelShortDown": "{level} · {pictures} nakataob",
   "momentsOnlyOnIpad": "Sa iPad lang",
   "momentsConversationIdeas": "Mga ideya sa kuwentuhan",
   "momentsShowIdeas": "Ipakita ang mga ideya sa kuwentuhan",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} sa {total}",
   "momentsHome": "Unang pahina",
   "momentsAllPictures": "Lahat ng larawan",
-  "momentsRestart": "Ulitin"
+  "momentsRestart": "Ulitin",
+  "momentsHowPicturesStart": "Paano magsisimula ang mga larawan",
+  "momentsFaceUp": "Nakaharap",
+  "momentsFaceUpHelp": "Nakikita ang lahat ng larawan.",
+  "momentsFaceDown": "Nakataob",
+  "momentsFaceDownHelp": "Magbaligtad ng dalawa sa bawat pagkakataon.",
+  "momentsHowManyPictures": "Ilang larawan",
+  "momentsSmallestPictures": "Ang pinakamaliliit na larawan",
+  "momentsSimplePictures": "Mga simpleng larawan"
 }

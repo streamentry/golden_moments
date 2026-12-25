@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Mayelana nabo",
   "momentsSupportLevel": "Izinga losizo",
   "momentsSupportLevelIntro": "Qalani ngokulula. Ningakushintsha noma nini; akukho okulahlekayo.",
-  "momentsLevelFaceUp": "{level} · Izithombe ezingu-{pictures}, zibheke phezulu",
-  "momentsLevelFaceDown": "{level} · Izithombe ezingu-{pictures}, zibheke phansi",
-  "momentsLevelPictures": "{level} · Izithombe ezingu-{pictures}",
-  "momentsLevelShort": "{level} · {pictures} zibheke phezulu",
-  "momentsLevelShortDown": "{level} · {pictures} zibheke phansi",
   "momentsOnlyOnIpad": "Ku-iPad kuphela",
   "momentsConversationIdeas": "Imibono yengxoxo",
   "momentsShowIdeas": "Khombisa imibono yengxoxo",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} kwezingu-{total}",
   "momentsHome": "Ekuqaleni",
   "momentsAllPictures": "Zonke izithombe",
-  "momentsRestart": "Qala kabusha"
+  "momentsRestart": "Qala kabusha",
+  "momentsHowPicturesStart": "Indlela izithombe eziqala ngayo",
+  "momentsFaceUp": "Zibheke phezulu",
+  "momentsFaceUpHelp": "Zonke izithombe zihlala zibonakala.",
+  "momentsFaceDown": "Zibheke phansi",
+  "momentsFaceDownHelp": "Phendula ezimbili ngesikhathi.",
+  "momentsHowManyPictures": "Zingaki izithombe",
+  "momentsSmallestPictures": "Izithombe ezincane kakhulu",
+  "momentsSimplePictures": "Izithombe ezilula"
 }

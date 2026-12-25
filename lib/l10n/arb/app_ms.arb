@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Tentang dirinya",
   "momentsSupportLevel": "Tahap bantuan",
   "momentsSupportLevelIntro": "Mulakan dengan yang mudah. Anda boleh mengubahnya bila-bila masa; tiada apa-apa yang hilang.",
-  "momentsLevelFaceUp": "{level} · {pictures} gambar, terbuka",
-  "momentsLevelFaceDown": "{level} · {pictures} gambar, tertutup",
-  "momentsLevelPictures": "{level} · {pictures} gambar",
-  "momentsLevelShort": "{level} · {pictures} terbuka",
-  "momentsLevelShortDown": "{level} · {pictures} tertutup",
   "momentsOnlyOnIpad": "Hanya pada iPad",
   "momentsConversationIdeas": "Idea perbualan",
   "momentsShowIdeas": "Tunjukkan idea perbualan",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} daripada {total}",
   "momentsHome": "Laman utama",
   "momentsAllPictures": "Semua gambar",
-  "momentsRestart": "Mula semula"
+  "momentsRestart": "Mula semula",
+  "momentsHowPicturesStart": "Cara gambar bermula",
+  "momentsFaceUp": "Terbuka",
+  "momentsFaceUpHelp": "Semua gambar kekal kelihatan.",
+  "momentsFaceDown": "Tertutup",
+  "momentsFaceDownHelp": "Balikkan dua pada satu masa.",
+  "momentsHowManyPictures": "Berapa gambar",
+  "momentsSmallestPictures": "Gambar paling kecil",
+  "momentsSimplePictures": "Gambar ringkas"
 }

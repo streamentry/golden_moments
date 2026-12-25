@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Babagan piyambakipun",
   "momentsSupportLevel": "Tataran bantuan",
   "momentsSupportLevelIntro": "Wiwiti saking ingkang gampil. Panjenengan saged ngewahi kapan kemawon; boten wonten ingkang ical.",
-  "momentsLevelFaceUp": "{level} · {pictures} gambar, kabikak",
-  "momentsLevelFaceDown": "{level} · {pictures} gambar, katutup",
-  "momentsLevelPictures": "{level} · {pictures} gambar",
-  "momentsLevelShort": "{level} · {pictures} kabikak",
-  "momentsLevelShortDown": "{level} · {pictures} katutup",
   "momentsOnlyOnIpad": "Namung ing iPad",
   "momentsConversationIdeas": "Bahan rembagan",
   "momentsShowIdeas": "Tuduhaken bahan rembagan",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} saking {total}",
   "momentsHome": "Kaca wiwitan",
   "momentsAllPictures": "Sedaya gambar",
-  "momentsRestart": "Wiwiti malih"
+  "momentsRestart": "Wiwiti malih",
+  "momentsHowPicturesStart": "Carane gambar diwiwiti",
+  "momentsFaceUp": "Kabikak",
+  "momentsFaceUpHelp": "Kabeh gambar tetep katon.",
+  "momentsFaceDown": "Katutup",
+  "momentsFaceDownHelp": "Walik loro saben wektu.",
+  "momentsHowManyPictures": "Pira gambar",
+  "momentsSmallestPictures": "Gambar paling cilik",
+  "momentsSimplePictures": "Gambar prasaja"
 }

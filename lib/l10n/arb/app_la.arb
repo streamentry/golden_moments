@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "De persona",
   "momentsSupportLevel": "Gradus auxilii",
   "momentsSupportLevelIntro": "Incipe a facili. Mutare potes quandocumque vis; nihil perditur.",
-  "momentsLevelFaceUp": "{level} · {pictures} imagines, apertae",
-  "momentsLevelFaceDown": "{level} · {pictures} imagines, inversae",
-  "momentsLevelPictures": "{level} · {pictures} imagines",
-  "momentsLevelShort": "{level} · {pictures} apertae",
-  "momentsLevelShortDown": "{level} · {pictures} inversae",
   "momentsOnlyOnIpad": "Tantum in iPad",
   "momentsConversationIdeas": "Argumenta colloquii",
   "momentsShowIdeas": "Ostende argumenta colloquii",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ex {total}",
   "momentsHome": "Initium",
   "momentsAllPictures": "Omnes imagines",
-  "momentsRestart": "Iterum incipe"
+  "momentsRestart": "Iterum incipe",
+  "momentsHowPicturesStart": "Quomodo imagines incipiant",
+  "momentsFaceUp": "Apertae",
+  "momentsFaceUpHelp": "Omnes imagines visibiles manent.",
+  "momentsFaceDown": "Inversae",
+  "momentsFaceDownHelp": "Verte binas simul.",
+  "momentsHowManyPictures": "Quot imagines",
+  "momentsSmallestPictures": "Imagines minimae",
+  "momentsSimplePictures": "Imagines simplices"
 }

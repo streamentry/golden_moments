@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Paymanta",
   "momentsSupportLevel": "Hayk'a yanapay",
   "momentsSupportLevelIntro": "Mana sasawan qallariy. Ima pachapas tikrayta atinki; manam imapas chinkanchu.",
-  "momentsLevelFaceUp": "{level} · {pictures} rikch'a, rikukuq",
-  "momentsLevelFaceDown": "{level} · {pictures} rikch'a, t'ikrasqa",
-  "momentsLevelPictures": "{level} · {pictures} rikch'a",
-  "momentsLevelShort": "{level} · {pictures} rikukuq",
-  "momentsLevelShortDown": "{level} · {pictures} t'ikrasqa",
   "momentsOnlyOnIpad": "iPadllapi",
   "momentsConversationIdeas": "Rimanapaq yuyaykuna",
   "momentsShowIdeas": "Rimanapaq yuyaykunata rikuchiy",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}manta {current}",
   "momentsHome": "Qallariy",
   "momentsAllPictures": "Llapa rikch'akuna",
-  "momentsRestart": "Hukmanta qallariy"
+  "momentsRestart": "Hukmanta qallariy",
+  "momentsHowPicturesStart": "Imaynam rikch'akuna qallarin",
+  "momentsFaceUp": "Rikukuq",
+  "momentsFaceUpHelp": "Tukuy rikch'akuna rikukuspa qhipan.",
+  "momentsFaceDown": "T'ikrasqa",
+  "momentsFaceDownHelp": "Iskaymanta iskay t'ikray.",
+  "momentsHowManyPictures": "Hayk'a rikch'akuna",
+  "momentsSmallestPictures": "Aswan huch'uy rikch'akuna",
+  "momentsSimplePictures": "Mana sasa rikch'akuna"
 }

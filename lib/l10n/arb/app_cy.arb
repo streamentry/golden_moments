@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Amdanyn nhw",
   "momentsSupportLevel": "Lefel cymorth",
   "momentsSupportLevelIntro": "Dechreuwch yn hawdd. Gallwch ei newid unrhyw bryd; does dim yn cael ei golli.",
-  "momentsLevelFaceUp": "{level} · {pictures} llun, wyneb i fyny",
-  "momentsLevelFaceDown": "{level} · {pictures} llun, wyneb i lawr",
-  "momentsLevelPictures": "{level} · {pictures} llun",
-  "momentsLevelShort": "{level} · {pictures} wyneb i fyny",
-  "momentsLevelShortDown": "{level} · {pictures} wyneb i lawr",
   "momentsOnlyOnIpad": "Ar iPad yn unig",
   "momentsConversationIdeas": "Syniadau am sgwrs",
   "momentsShowIdeas": "Dangos syniadau am sgwrs",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} o {total}",
   "momentsHome": "Hafan",
   "momentsAllPictures": "Pob llun",
-  "momentsRestart": "Dechrau eto"
+  "momentsRestart": "Dechrau eto",
+  "momentsHowPicturesStart": "Sut mae’r lluniau’n dechrau",
+  "momentsFaceUp": "Wyneb i fyny",
+  "momentsFaceUpHelp": "Mae pob llun yn aros yn y golwg.",
+  "momentsFaceDown": "Wyneb i lawr",
+  "momentsFaceDownHelp": "Trowch ddau ar y tro.",
+  "momentsHowManyPictures": "Faint o luniau",
+  "momentsSmallestPictures": "Y lluniau lleiaf",
+  "momentsSimplePictures": "Lluniau syml"
 }

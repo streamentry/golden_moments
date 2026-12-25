@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Ол туралы",
   "momentsSupportLevel": "Көмек деңгейі",
   "momentsSupportLevelIntro": "Жеңілінен бастаңыз. Оны кез келген уақытта өзгерте аласыз, ештеңе жоғалмайды.",
-  "momentsLevelFaceUp": "{level} · {pictures} сурет, беті жоғары",
-  "momentsLevelFaceDown": "{level} · {pictures} сурет, беті төмен",
-  "momentsLevelPictures": "{level} · {pictures} сурет",
-  "momentsLevelShort": "{level} · {pictures} беті жоғары",
-  "momentsLevelShortDown": "{level} · {pictures} беті төмен",
   "momentsOnlyOnIpad": "Тек iPad құрылғысында",
   "momentsConversationIdeas": "Әңгімеге арналған ойлар",
   "momentsShowIdeas": "Әңгімеге арналған ойларды көрсету",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / барлығы {total}",
   "momentsHome": "Басты бет",
   "momentsAllPictures": "Барлық сурет",
-  "momentsRestart": "Қайта бастау"
+  "momentsRestart": "Қайта бастау",
+  "momentsHowPicturesStart": "Суреттер қалай басталады",
+  "momentsFaceUp": "Беті жоғары",
+  "momentsFaceUpHelp": "Барлық сурет көрініп тұрады.",
+  "momentsFaceDown": "Беті төмен",
+  "momentsFaceDownHelp": "Бір уақытта екеуін аударыңыз.",
+  "momentsHowManyPictures": "Қанша сурет",
+  "momentsSmallestPictures": "Ең кішкентай суреттер",
+  "momentsSimplePictures": "Қарапайым суреттер"
 }

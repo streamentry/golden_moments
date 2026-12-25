@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Za iwo",
   "momentsSupportLevel": "Mlingo wa thandizo",
   "momentsSupportLevelIntro": "Yambani ndi zosavuta. Mungasinthe nthawi iliyonse; palibe chomwe chidzatayika.",
-  "momentsLevelFaceUp": "{level} · zithunzi {pictures}, zooneka",
-  "momentsLevelFaceDown": "{level} · zithunzi {pictures}, zovundikira",
-  "momentsLevelPictures": "{level} · zithunzi {pictures}",
-  "momentsLevelShort": "{level} · {pictures} zooneka",
-  "momentsLevelShortDown": "{level} · {pictures} zovundikira",
   "momentsOnlyOnIpad": "Pa iPad pokha",
   "momentsConversationIdeas": "Mfundo zocheza",
   "momentsShowIdeas": "Onetsani mfundo zocheza",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} mwa {total}",
   "momentsHome": "Koyambira",
   "momentsAllPictures": "Zithunzi zonse",
-  "momentsRestart": "Yambaninso"
+  "momentsRestart": "Yambaninso",
+  "momentsHowPicturesStart": "Mmene zithunzi zimayambira",
+  "momentsFaceUp": "Zooneka",
+  "momentsFaceUpHelp": "Zithunzi zonse zimaonekabe.",
+  "momentsFaceDown": "Zovundikira",
+  "momentsFaceDownHelp": "Tembenuzani ziwiri nthawi imodzi.",
+  "momentsHowManyPictures": "Zithunzi zingati",
+  "momentsSmallestPictures": "Zithunzi zazing’ono kwambiri",
+  "momentsSimplePictures": "Zithunzi zosavuta"
 }

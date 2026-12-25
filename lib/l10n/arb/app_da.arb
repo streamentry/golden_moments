@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Om personen",
   "momentsSupportLevel": "Støtteniveau",
   "momentsSupportLevelIntro": "Begynd let. Du kan ændre det når som helst, og intet går tabt.",
-  "momentsLevelFaceUp": "{level} · {pictures} billeder, billedsiden op",
-  "momentsLevelFaceDown": "{level} · {pictures} billeder, billedsiden ned",
-  "momentsLevelPictures": "{level} · {pictures} billeder",
-  "momentsLevelShort": "{level} · {pictures} med billedsiden op",
-  "momentsLevelShortDown": "{level} · {pictures} med billedsiden ned",
   "momentsOnlyOnIpad": "Kun på iPad",
   "momentsConversationIdeas": "Samtaleidéer",
   "momentsShowIdeas": "Vis samtaleidéer",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} af {total}",
   "momentsHome": "Forside",
   "momentsAllPictures": "Alle billeder",
-  "momentsRestart": "Start forfra"
+  "momentsRestart": "Start forfra",
+  "momentsHowPicturesStart": "Sådan starter billederne",
+  "momentsFaceUp": "Med billedsiden op",
+  "momentsFaceUpHelp": "Alle billeder kan ses hele tiden.",
+  "momentsFaceDown": "Med billedsiden ned",
+  "momentsFaceDownHelp": "Vend to ad gangen.",
+  "momentsHowManyPictures": "Hvor mange billeder",
+  "momentsSmallestPictures": "De mindste billeder",
+  "momentsSimplePictures": "Enkle billeder"
 }

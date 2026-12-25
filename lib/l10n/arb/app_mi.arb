@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Mōna",
   "momentsSupportLevel": "Taumata tautoko",
   "momentsSupportLevelIntro": "Tīmata i te mea ngāwari. Ka taea te panoni i ngā wā katoa; kāore he mea e ngaro.",
-  "momentsLevelFaceUp": "{level} · {pictures} pikitia, e kitea ana",
-  "momentsLevelFaceDown": "{level} · {pictures} pikitia, kua hurihia",
-  "momentsLevelPictures": "{level} · {pictures} pikitia",
-  "momentsLevelShort": "{level} · {pictures} e kitea ana",
-  "momentsLevelShortDown": "{level} · {pictures} kua hurihia",
   "momentsOnlyOnIpad": "Mō te iPad anake",
   "momentsConversationIdeas": "He whakaaro kōrero",
   "momentsShowIdeas": "Whakaaturia ngā whakaaro kōrero",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} o te {total}",
   "momentsHome": "Kāinga",
   "momentsAllPictures": "Ngā pikitia katoa",
-  "momentsRestart": "Tīmata anō"
+  "momentsRestart": "Tīmata anō",
+  "momentsHowPicturesStart": "Me pēhea te tīmata o ngā pikitia",
+  "momentsFaceUp": "E kitea ana",
+  "momentsFaceUpHelp": "Ka kitea tonu ngā pikitia katoa.",
+  "momentsFaceDown": "Kua hurihia",
+  "momentsFaceDownHelp": "Hurihia kia rua i te wā kotahi.",
+  "momentsHowManyPictures": "E hia ngā pikitia",
+  "momentsSmallestPictures": "Ngā pikitia iti rawa",
+  "momentsSimplePictures": "Ngā pikitia māmā"
 }

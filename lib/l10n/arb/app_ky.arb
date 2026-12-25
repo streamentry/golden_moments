@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Ал жөнүндө",
   "momentsSupportLevel": "Жардам деңгээли",
   "momentsSupportLevelIntro": "Жеңилинен баштаңыз. Аны каалаган убакта өзгөртө аласыз, эч нерсе жоголбойт.",
-  "momentsLevelFaceUp": "{level} · {pictures} сүрөт, бети өйдө",
-  "momentsLevelFaceDown": "{level} · {pictures} сүрөт, бети ылдый",
-  "momentsLevelPictures": "{level} · {pictures} сүрөт",
-  "momentsLevelShort": "{level} · {pictures} бети өйдө",
-  "momentsLevelShortDown": "{level} · {pictures} бети ылдый",
   "momentsOnlyOnIpad": "iPad түзмөгүндө гана",
   "momentsConversationIdeas": "Баарлашуу үчүн ойлор",
   "momentsShowIdeas": "Баарлашуу үчүн ойлорду көрсөтүү",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / баары {total}",
   "momentsHome": "Башкы бет",
   "momentsAllPictures": "Бардык сүрөттөр",
-  "momentsRestart": "Кайра баштоо"
+  "momentsRestart": "Кайра баштоо",
+  "momentsHowPicturesStart": "Сүрөттөр кантип башталат",
+  "momentsFaceUp": "Бети өйдө",
+  "momentsFaceUpHelp": "Бардык сүрөт көрүнүп турат.",
+  "momentsFaceDown": "Бети ылдый",
+  "momentsFaceDownHelp": "Бир убакта экөөнү оодарыңыз.",
+  "momentsHowManyPictures": "Канча сүрөт",
+  "momentsSmallestPictures": "Эң кичине сүрөттөр",
+  "momentsSimplePictures": "Жөнөкөй сүрөттөр"
 }

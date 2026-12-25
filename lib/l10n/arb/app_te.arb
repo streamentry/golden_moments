@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "వారి గురించి",
   "momentsSupportLevel": "సహాయం స్థాయి",
   "momentsSupportLevelIntro": "సులభమైన దానితో మొదలుపెట్టండి. ఎప్పుడైనా మార్చవచ్చు; ఏదీ పోదు.",
-  "momentsLevelFaceUp": "{level} · {pictures} చిత్రాలు, పైకి కనిపించేలా",
-  "momentsLevelFaceDown": "{level} · {pictures} చిత్రాలు, బోర్లించి",
-  "momentsLevelPictures": "{level} · {pictures} చిత్రాలు",
-  "momentsLevelShort": "{level} · {pictures} పైకి కనిపించేలా",
-  "momentsLevelShortDown": "{level} · {pictures} బోర్లించి",
   "momentsOnlyOnIpad": "iPadలో మాత్రమే",
   "momentsConversationIdeas": "మాట్లాడుకోవడానికి విషయాలు",
   "momentsShowIdeas": "మాట్లాడుకోవడానికి విషయాలను చూపించండి",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}లో {current}",
   "momentsHome": "హోమ్",
   "momentsAllPictures": "అన్ని చిత్రాలు",
-  "momentsRestart": "మళ్లీ మొదలుపెట్టండి"
+  "momentsRestart": "మళ్లీ మొదలుపెట్టండి",
+  "momentsHowPicturesStart": "చిత్రాలు ఎలా మొదలవుతాయి",
+  "momentsFaceUp": "పైకి కనిపించేలా",
+  "momentsFaceUpHelp": "అన్ని చిత్రాలూ కనిపిస్తూ ఉంటాయి.",
+  "momentsFaceDown": "బోర్లించి",
+  "momentsFaceDownHelp": "ఒకేసారి రెండు తిప్పండి.",
+  "momentsHowManyPictures": "ఎన్ని చిత్రాలు",
+  "momentsSmallestPictures": "అతి చిన్న చిత్రాలు",
+  "momentsSimplePictures": "సులభమైన చిత్రాలు"
 }

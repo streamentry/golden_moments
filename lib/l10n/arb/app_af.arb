@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Oor die persoon",
   "momentsSupportLevel": "Vlak van hulp",
   "momentsSupportLevelIntro": "Begin maklik. Jy kan dit enige tyd verander; niks gaan verlore nie.",
-  "momentsLevelFaceUp": "{level} · {pictures} prente, gesig na bo",
-  "momentsLevelFaceDown": "{level} · {pictures} prente, gesig na onder",
-  "momentsLevelPictures": "{level} · {pictures} prente",
-  "momentsLevelShort": "{level} · {pictures} gesig na bo",
-  "momentsLevelShortDown": "{level} · {pictures} gesig na onder",
   "momentsOnlyOnIpad": "Net op iPad",
   "momentsConversationIdeas": "Geselsidees",
   "momentsShowIdeas": "Wys geselsidees",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} van {total}",
   "momentsHome": "Tuisskerm",
   "momentsAllPictures": "Alle prente",
-  "momentsRestart": "Begin weer"
+  "momentsRestart": "Begin weer",
+  "momentsHowPicturesStart": "Hoe die prente begin",
+  "momentsFaceUp": "Gesig na bo",
+  "momentsFaceUpHelp": "Elke prent bly sigbaar.",
+  "momentsFaceDown": "Gesig na onder",
+  "momentsFaceDownHelp": "Draai twee op ’n slag om.",
+  "momentsHowManyPictures": "Hoeveel prente",
+  "momentsSmallestPictures": "Die kleinste prente",
+  "momentsSimplePictures": "Eenvoudige prente"
 }

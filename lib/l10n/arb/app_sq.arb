@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Rreth personit",
   "momentsSupportLevel": "Niveli i ndihmës",
   "momentsSupportLevelIntro": "Filloni me të lehtën. Mund ta ndryshoni kurdo; asgjë nuk humbet.",
-  "momentsLevelFaceUp": "{level} · {pictures} figura, të kthyera lart",
-  "momentsLevelFaceDown": "{level} · {pictures} figura, të kthyera poshtë",
-  "momentsLevelPictures": "{level} · {pictures} figura",
-  "momentsLevelShort": "{level} · {pictures} të kthyera lart",
-  "momentsLevelShortDown": "{level} · {pictures} të kthyera poshtë",
   "momentsOnlyOnIpad": "Vetëm në iPad",
   "momentsConversationIdeas": "Ide për bisedë",
   "momentsShowIdeas": "Shfaq ide për bisedë",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} nga {total}",
   "momentsHome": "Fillimi",
   "momentsAllPictures": "Të gjitha figurat",
-  "momentsRestart": "Filloni nga e para"
+  "momentsRestart": "Filloni nga e para",
+  "momentsHowPicturesStart": "Si nisin figurat",
+  "momentsFaceUp": "Të kthyera lart",
+  "momentsFaceUpHelp": "Të gjitha figurat mbeten të dukshme.",
+  "momentsFaceDown": "Të kthyera poshtë",
+  "momentsFaceDownHelp": "Kthejini nga dy njëherësh.",
+  "momentsHowManyPictures": "Sa figura",
+  "momentsSmallestPictures": "Figurat më të vogla",
+  "momentsSimplePictures": "Figura të thjeshta"
 }

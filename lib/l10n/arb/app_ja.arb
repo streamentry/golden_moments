@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ご本人について",
   "momentsSupportLevel": "サポートの段階",
   "momentsSupportLevelIntro": "やさしい段階から始めましょう。いつでも変更でき、何も失われません。",
-  "momentsLevelFaceUp": "{level} · 絵{pictures}枚、表向き",
-  "momentsLevelFaceDown": "{level} · 絵{pictures}枚、裏向き",
-  "momentsLevelPictures": "{level} · 絵{pictures}枚",
-  "momentsLevelShort": "{level} · 表向き{pictures}枚",
-  "momentsLevelShortDown": "{level} · 裏向き{pictures}枚",
   "momentsOnlyOnIpad": "iPadのみ",
   "momentsConversationIdeas": "会話のヒント",
   "momentsShowIdeas": "会話のヒントを表示",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "ホーム",
   "momentsAllPictures": "すべての絵",
-  "momentsRestart": "最初から"
+  "momentsRestart": "最初から",
+  "momentsHowPicturesStart": "絵の始まり方",
+  "momentsFaceUp": "表向き",
+  "momentsFaceUpHelp": "すべての絵が見えたままです。",
+  "momentsFaceDown": "裏向き",
+  "momentsFaceDownHelp": "一度に2枚ずつめくります。",
+  "momentsHowManyPictures": "絵の枚数",
+  "momentsSmallestPictures": "いちばん小さい絵",
+  "momentsSimplePictures": "シンプルな絵"
 }

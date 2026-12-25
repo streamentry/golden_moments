@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "तस्य विषये",
   "momentsSupportLevel": "साहाय्यस्तरः",
   "momentsSupportLevelIntro": "सरलात् आरभताम्। कदापि परिवर्तयितुं शक्यते; किमपि न नश्यति।",
-  "momentsLevelFaceUp": "{level} · {pictures} चित्राणि, दृश्यानि",
-  "momentsLevelFaceDown": "{level} · {pictures} चित्राणि, अधोमुखानि",
-  "momentsLevelPictures": "{level} · {pictures} चित्राणि",
-  "momentsLevelShort": "{level} · {pictures} दृश्यानि",
-  "momentsLevelShortDown": "{level} · {pictures} अधोमुखानि",
   "momentsOnlyOnIpad": "केवलं iPad यन्त्रे",
   "momentsConversationIdeas": "संवादविषयाः",
   "momentsShowIdeas": "संवादविषयान् दर्शय",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} मध्ये {current}",
   "momentsHome": "मुखपृष्ठम्",
   "momentsAllPictures": "सर्वाणि चित्राणि",
-  "momentsRestart": "पुनः आरभस्व"
+  "momentsRestart": "पुनः आरभस्व",
+  "momentsHowPicturesStart": "चित्राणि कथम् आरभन्ते",
+  "momentsFaceUp": "दृश्यानि",
+  "momentsFaceUpHelp": "सर्वाणि चित्राणि दृश्यानि तिष्ठन्ति।",
+  "momentsFaceDown": "अधोमुखानि",
+  "momentsFaceDownHelp": "एकदा द्वे परिवर्तयतु।",
+  "momentsHowManyPictures": "कति चित्राणि",
+  "momentsSmallestPictures": "लघुतमानि चित्राणि",
+  "momentsSimplePictures": "सरलानि चित्राणि"
 }

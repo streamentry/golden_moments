@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "À propos de votre proche",
   "momentsSupportLevel": "Niveau d’aide",
   "momentsSupportLevelIntro": "Commencez par le plus facile. Vous pouvez changer à tout moment ; rien n’est perdu.",
-  "momentsLevelFaceUp": "{level} · {pictures} images, face visible",
-  "momentsLevelFaceDown": "{level} · {pictures} images, face cachée",
-  "momentsLevelPictures": "{level} · {pictures} images",
-  "momentsLevelShort": "{level} · {pictures} face visible",
-  "momentsLevelShortDown": "{level} · {pictures} face cachée",
   "momentsOnlyOnIpad": "Seulement sur iPad",
   "momentsConversationIdeas": "Idées de conversation",
   "momentsShowIdeas": "Afficher les idées de conversation",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} sur {total}",
   "momentsHome": "Accueil",
   "momentsAllPictures": "Toutes les images",
-  "momentsRestart": "Recommencer"
+  "momentsRestart": "Recommencer",
+  "momentsHowPicturesStart": "Comment les images commencent",
+  "momentsFaceUp": "Face visible",
+  "momentsFaceUpHelp": "Toutes les images restent visibles.",
+  "momentsFaceDown": "Face cachée",
+  "momentsFaceDownHelp": "Retournez-en deux à la fois.",
+  "momentsHowManyPictures": "Combien d’images",
+  "momentsSmallestPictures": "Les images les plus petites",
+  "momentsSimplePictures": "Images simples"
 }

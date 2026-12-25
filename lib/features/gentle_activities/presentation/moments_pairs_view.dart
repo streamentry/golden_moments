@@ -12,16 +12,14 @@ import 'package:material_ui/material_ui.dart';
 /// The Picture pairs screen of the Moments redesign (`GM_REDESIGN`).
 ///
 /// "Take a break" at the top, then a green sheet with the heading, the board
-/// and a conversation idea; once every pair is found, Play again and Done
-/// for now. The tiles keep their size and place in every state: only their
-/// colour changes. It only lays out the screen; `GentleGamePage` keeps the
-/// board, saving and resuming, and passes the actions in.
+/// of 4 to 24 tiles and a conversation idea; once every pair is found, the end
+/// button takes the idea's place. The tiles keep their size and place in every
+/// state: only their colour changes. It only lays out the screen;
+/// `GentleGamePage` keeps the board, saving and resuming, and passes the
+/// actions in.
 ///
-/// On an iPad held upright the heading, board and idea share one column as
-/// wide as the board (tiles up to [gmMTabletTileMaxPortrait]). On its side
-/// the idea sits in a [gmMIdeaColumn] wide column beside the board (tiles up
-/// to [gmMTabletTileMaxLandscape]); hiding it folds the column away and the
-/// board recentres.
+/// On an iPad on its side the board is on the left, and the heading and the
+/// idea are in a [gmMIdeaColumn] wide column on the right.
 /// Where a scene with its own sound and movement shows its foil.
 enum MomentsPairsFoil {
   none,
@@ -91,6 +89,12 @@ class MomentsPairsView extends StatelessWidget {
   /// The foil of a scene with its own sound and movement (DESIGN.md ›
   /// Pictures with sound and movement).
   final MomentsPairsFoil foil;
+
+  /// Whether the conversation idea is open when a board of [tiles] opens: on
+  /// an iPad always; on a phone where the open idea fits under the board
+  /// (4 tiles, and 16, whose tiles are as wide as the phone allows anyway).
+  static bool ideaStartsOpen(BuildContext context, int tiles) =>
+      MomentsFormFactor.from(context).isTablet || tiles == 4 || tiles == 16;
 
   @override
   Widget build(BuildContext context) {
@@ -178,69 +182,38 @@ class MomentsPairsView extends StatelessWidget {
                 ? viewport.maxWidth
                 : min(viewport.maxWidth, gmMSheetMaxWidth);
             final innerWidth = width - gmMSheetInset * 2;
-            // iPad on its side: the idea sits in a column beside the board,
-            // so the board gets the width the column leaves. The room is kept
-            // while the idea is folded, so the tiles do not change size.
-            final beside = form.isLandscape && showIdeas;
-            final boardAvailable = beside
-                ? innerWidth - gmMIdeaColumn - gmMSheetInset
-                : innerWidth;
-            final maxHeight =
-                viewport.maxHeight -
-                _reserved(context, width, ideaBelow: !form.isLandscape);
-            final maxTile = !tablet
-                ? double.infinity
-                : form.isLandscape
-                ? gmMTabletTileMaxLandscape
-                : gmMTabletTileMaxPortrait;
+            final side = form.isLandscape;
+            final space = _Spacing.of(context);
+            final reserved = _reserved(context, width, space);
+            final sheetHeight = viewport.maxHeight - reserved.above;
             final metrics = _BoardMetrics.compute(
               context,
               count: board.cards.length,
-              width: boardAvailable,
-              maxHeight: maxHeight,
-              maxTile: maxTile,
-              tablet: tablet,
+              names: [
+                for (final id in board.cards.toSet())
+                  pictures[id]!.localizedLabel(l10n),
+              ],
+              width: side
+                  ? innerWidth - gmMIdeaColumn - gmMSheetInset
+                  : innerWidth,
+              maxHeight: sheetHeight - reserved.around,
+              maxTile: !tablet
+                  ? double.infinity
+                  : side
+                  ? gmMTabletTileMaxLandscape
+                  : gmMTabletTileMaxPortrait,
+              form: form,
+              space: space,
             );
             final boardWidget = _Board(view: this, metrics: metrics);
             final List<Widget> content;
-            Widget? dockedIdea;
-            // iPad upright: the end buttons sit in the bottom block.
-            var finishDocked = false;
-            if (!tablet) {
-              content = [
-                heading,
-                const SizedBox(height: gmMSheetInset),
-                boardWidget,
-                // A finished board hands the room under it to the end
-                // buttons; the idea comes back on the picture moment. Kept,
-                // the pinned buttons cut it in half.
-                if (ideaBox != null && finish == null) ...[
-                  const SizedBox(height: gmMSheetInset),
-                  ideaBox,
-                ],
-              ];
-            } else if (!form.isLandscape) {
-              content = [
-                Center(
-                  child: SizedBox(
-                    width: metrics.width,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        heading,
-                        const SizedBox(height: gmMSheetInset),
-                        boardWidget,
-                      ],
-                    ),
-                  ),
-                ),
-              ];
-              // As the hi-fi: the idea sits at the bottom of the sheet and
-              // the board is centred in the room above it. The bottom block
-              // always keeps the room of the open idea and of the end
-              // buttons, whichever is taller, so folding the idea or
-              // finishing the board never moves a tile (hi-fi: tiles never
-              // move). The end buttons take the idea's place there.
+            // At large text the board can be taller than its room. The end
+            // buttons are then pinned under the scroll area, so they are on
+            // screen when the last pair is found.
+            var finishPinned = false;
+            if (side) {
+              // What is not on screen now still keeps its room, so neither
+              // folding the idea nor finishing the board moves anything.
               Widget room(Widget child) => Visibility(
                 visible: false,
                 maintainSize: true,
@@ -248,64 +221,63 @@ class MomentsPairsView extends StatelessWidget {
                 maintainState: true,
                 child: child,
               );
-              finishDocked = true;
-              dockedIdea = Center(
-                child: SizedBox(
-                  width: metrics.width,
-                  child: Stack(
-                    alignment: Alignment.bottomCenter,
+              content = [
+                ConstrainedBox(
+                  constraints: BoxConstraints(
+                    minHeight: max(0, sheetHeight - space.top - space.bottom),
+                  ),
+                  child: Row(
                     children: [
-                      if (ideaBox != null)
-                        room(
-                          MomentsPromptBox(
-                            title: l10n.momentsConversationIdea,
-                            body: idea,
-                            action: MomentsOutlineButton(
-                              compact: true,
-                              label: l10n.momentsHide,
-                              alternative: l10n.momentsShow,
-                              onTap: onToggleIdea,
+                      Expanded(child: boardWidget),
+                      const SizedBox(width: gmMSheetInset),
+                      SizedBox(
+                        width: gmMIdeaColumn,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            heading,
+                            SizedBox(height: space.gap),
+                            Stack(
+                              children: [
+                                if (ideaBox != null)
+                                  room(
+                                    MomentsPromptBox(
+                                      title: l10n.momentsConversationIdea,
+                                      body: idea,
+                                      action: MomentsOutlineButton(
+                                        compact: true,
+                                        label: l10n.momentsHide,
+                                        alternative: l10n.momentsShow,
+                                        onTap: onToggleIdea,
+                                      ),
+                                    ),
+                                  ),
+                                room(_finish(l10n, placeholder: true)),
+                                ?finish ?? ideaBox,
+                              ],
                             ),
-                          ),
+                          ],
                         ),
-                      room(_finish(l10n, placeholder: true)),
-                      ?finish ?? ideaBox,
+                      ),
                     ],
                   ),
                 ),
-              );
+              ];
             } else {
-              // The board and the idea column are one centred group while
-              // ideas are on, open or folded: folded, the box keeps its
-              // "Conversation idea" line with Show, as upright, so Show is
-              // never alone, and the board never moves.
-              final column = ideaBox != null;
-              final groupWidth =
-                  metrics.width + (column ? gmMSheetInset + gmMIdeaColumn : 0);
-              final ideaSlot = ideaBox;
+              finishPinned =
+                  metrics.height + reserved.around > sheetHeight + 0.5;
+              final under = finishPinned && finish != null
+                  ? null
+                  : finish ?? ideaBox;
               content = [
-                Center(
-                  child: SizedBox(
-                    width: groupWidth,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        heading,
-                        const SizedBox(height: gmMSheetInset),
-                        Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            SizedBox(width: metrics.width, child: boardWidget),
-                            if (ideaSlot != null) ...[
-                              const SizedBox(width: gmMSheetInset),
-                              SizedBox(width: gmMIdeaColumn, child: ideaSlot),
-                            ],
-                          ],
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
+                heading,
+                SizedBox(height: space.gap),
+                boardWidget,
+                if (under != null) ...[
+                  SizedBox(height: space.gap - gmMLedge),
+                  under,
+                ],
               ];
             }
             // The top bar and the end buttons are pinned outside the scroll
@@ -317,14 +289,13 @@ class MomentsPairsView extends StatelessWidget {
                   child: SizedBox(
                     width: width,
                     child: Padding(
-                      // As the hi-fi: just under the status bar, the sheet
-                      // a little further below.
-                      // On iPad the hi-fi keeps 24 from the sides.
+                      // Just under the status bar, and as far above the
+                      // sheet. On iPad 24 from the sides.
                       padding: EdgeInsets.fromLTRB(
                         _topInset(tablet),
                         gmMStackTight,
                         _topInset(tablet),
-                        gmMSheetInset,
+                        gmMStackTight,
                       ),
                       child: _topRow(l10n, width - 2 * _topInset(tablet)),
                     ),
@@ -359,61 +330,21 @@ class MomentsPairsView extends StatelessWidget {
                           child: Column(
                             children: [
                               Expanded(
-                                child: LayoutBuilder(
-                                  builder: (context, area) =>
-                                      SingleChildScrollView(
-                                        padding: EdgeInsets.fromLTRB(
-                                          gmMSheetInset,
-                                          gmMSheetInset,
-                                          gmMSheetInset,
-                                          dockedIdea == null
-                                              ? gmMSheetInset
-                                              : momentsBottomInset(context),
-                                        ),
-                                        child: dockedIdea == null
-                                            ? Column(
-                                                crossAxisAlignment:
-                                                    CrossAxisAlignment.stretch,
-                                                children: content,
-                                              )
-                                            : ConstrainedBox(
-                                                constraints: BoxConstraints(
-                                                  minHeight: max(
-                                                    0,
-                                                    area.maxHeight -
-                                                        gmMSheetInset -
-                                                        momentsBottomInset(
-                                                          context,
-                                                        ),
-                                                  ),
-                                                ),
-                                                // The board sits centred above
-                                                // the bottom block, which keeps
-                                                // to the bottom.
-                                                child: Column(
-                                                  mainAxisAlignment:
-                                                      MainAxisAlignment
-                                                          .spaceBetween,
-                                                  crossAxisAlignment:
-                                                      CrossAxisAlignment
-                                                          .stretch,
-                                                  children: [
-                                                    const SizedBox.shrink(),
-                                                    ...content,
-                                                    Padding(
-                                                      padding:
-                                                          const EdgeInsets.only(
-                                                            top: gmMSheetInset,
-                                                          ),
-                                                      child: dockedIdea,
-                                                    ),
-                                                  ],
-                                                ),
-                                              ),
-                                      ),
+                                child: SingleChildScrollView(
+                                  padding: EdgeInsets.fromLTRB(
+                                    gmMSheetInset,
+                                    space.top,
+                                    gmMSheetInset,
+                                    space.bottom,
+                                  ),
+                                  child: Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.stretch,
+                                    children: content,
+                                  ),
                                 ),
                               ),
-                              if (finish != null && !finishDocked)
+                              if (finish != null && finishPinned)
                                 Padding(
                                   padding: EdgeInsets.fromLTRB(
                                     gmMSheetInset,
@@ -421,12 +352,7 @@ class MomentsPairsView extends StatelessWidget {
                                     gmMSheetInset,
                                     momentsBottomInset(context),
                                   ),
-                                  child: Center(
-                                    child: SizedBox(
-                                      width: tablet ? metrics.width : null,
-                                      child: finish,
-                                    ),
-                                  ),
+                                  child: finish,
                                 ),
                             ],
                           ),
@@ -496,17 +422,18 @@ class MomentsPairsView extends StatelessWidget {
     width: width,
   );
 
-  /// Height everything but the board takes while playing, so the board can
-  /// fill the rest. Measured at the text size in use with the idea open
-  /// over a single line, so the tiles are the same size whatever the idea
-  /// says and whether it is shown or folded; at large text the board leaves
-  /// room for the larger bars (a longer idea still scrolls the page). With
-  /// the idea beside the board ([ideaBelow] false) it takes no height.
-  double _reserved(
+  /// The height everything but the board takes: `above` the sheet, and
+  /// `around` the board inside it. Measured at the text size in use, for the
+  /// idea as it starts on this board ([ideaStartsOpen], over a single line)
+  /// or the end button, whichever is taller, so the tiles are the same size
+  /// whatever the idea says and whether it is shown or folded (a longer idea
+  /// scrolls the page). With the instruction and the idea beside the board
+  /// they take no height.
+  ({double above, double around}) _reserved(
     BuildContext context,
-    double width, {
-    required bool ideaBelow,
-  }) {
+    double width,
+    _Spacing space,
+  ) {
     final theme = Theme.of(context);
     final l10n = context.l10n;
     final inner = width - gmMSheetInset * 2;
@@ -525,135 +452,227 @@ class MomentsPairsView extends StatelessWidget {
       return height;
     }
 
-    final tablet = MomentsFormFactor.from(context).isTablet;
-    final topRow =
-        gmMBoxInset * 2 +
+    final form = MomentsFormFactor.from(context);
+    final above =
+        gmMStackTight * 2 +
         MomentsPlayBar.heightOf(
           context,
           breakLabel: l10n.momentsTakeABreak,
           round: _round(l10n),
-          width: width - 2 * _topInset(tablet),
+          width: width - 2 * _topInset(form.isTablet),
         );
+    if (form.isLandscape) {
+      return (above: above, around: space.top + space.bottom);
+    }
     final heading = [
       l10n.momentsPairsTitle,
       l10n.momentsPairsLookAgain,
       l10n.gentleGameAllPairsTogether,
       l10n.momentsPairsPreview,
     ].map((t) => measure(t, theme.textTheme.titleLarge, inner, gmMCapTitle));
-    final ideaHeader = max(
-      gmTargetPrimary,
-      measure(
-        l10n.momentsConversationIdea,
-        theme.textTheme.labelSmall,
-        inner,
-        gmMCapSmall,
-      ),
+    final top = space.top + heading.reduce(max) + space.gap;
+    // A phone on its side is too low for anything but the board; the rest is
+    // a scroll below.
+    if (space.low) return (above: above, around: top + space.bottom);
+    final ideaHeader = MomentsPromptBox.headerHeight(
+      context,
+      title: l10n.momentsConversationIdea,
+      actions: [l10n.momentsShow, l10n.momentsHide],
+      width: inner,
     );
     final ideaBody =
-        gmMStack + measure('x', theme.textTheme.bodyLarge, inner, gmMCapBody);
-    final below = showIdeas && ideaBelow;
-    final ideaBox = below
-        ? gmMBoxInset + ideaHeader + ideaBody + gmMSection + 16
-        : 0.0;
-    // With the idea beside the board (iPad on its side) nothing under the
-    // board makes way for the end button, so its room is kept from the start
-    // and the finished board does not slide under it.
-    final endButton = ideaBelow
+        gmMStack +
+        measure('x', theme.textTheme.bodyLarge, inner, gmMCapBody) +
+        gmMSection -
+        gmMBoxInset;
+    final ideaBox = !showIdeas
         ? 0.0
-        : max(
-                gmTargetHero,
-                measure(
-                      l10n.momentsContinue,
-                      theme.textTheme.labelLarge,
-                      inner,
-                      gmMCapButton,
-                    ) +
-                    gmMStackTight * 2,
+        : gmMBoxInset * 2 +
+              ideaHeader +
+              (ideaStartsOpen(context, board.cards.length) ? ideaBody : 0);
+    final button =
+        max(
+          gmTargetHero,
+          measure(
+                l10n.momentsContinue,
+                theme.textTheme.labelLarge,
+                inner,
+                gmMCapButton,
               ) +
-              gmMLedge +
-              momentsBottomInset(context);
-    return topRow +
-        gmMSheetInset * 2 +
-        heading.reduce(max) +
-        // The gap above the idea box goes with it.
-        gmMSheetInset * (below ? 2 : 1) +
-        ideaBox +
-        endButton;
+              gmMStackTight * 2,
+        ) +
+        gmMLedge;
+    return (
+      above: above,
+      around: top + space.gap - gmMLedge + max(ideaBox, button) + space.bottom,
+    );
   }
 }
 
-/// How the board's tiles are laid out: the tile size, the columns and the
-/// room each tile's label needs under its picture.
+/// The spacing of the sheet, by the room there is.
+class _Spacing {
+  const new({
+    required this.top,
+    required this.gap,
+    required this.bottom,
+    this.low = false,
+    this.short = false,
+  });
+
+  factory of(BuildContext context) {
+    final bottom = momentsBottomInset(context);
+    if (MomentsFormFactor.from(context).isTablet) {
+      return _Spacing(top: gmMSheetInset, gap: gmMSection, bottom: bottom);
+    }
+    final size = MediaQuery.sizeOf(context);
+    final low = size.width > size.height;
+    if (!low && size.height >= gmMBoardShortPhone) {
+      return _Spacing(top: gmMBoxInset, gap: gmMBoxInset, bottom: bottom);
+    }
+    // An iPhone SE has no Home bar to keep clear of.
+    final clear = MediaQuery.paddingOf(context).bottom > 0;
+    return _Spacing(
+      top: gmMBoxInset,
+      gap: gmMStack,
+      bottom: clear ? bottom : gmMBoxInset,
+      low: low,
+      short: !low,
+    );
+  }
+
+  /// Above the heading, between the parts, and under the last one.
+  final double top;
+  final double gap;
+  final double bottom;
+
+  /// A phone on its side.
+  final bool low;
+
+  /// An iPhone SE.
+  final bool short;
+}
+
+/// How the board's tiles are laid out (DESIGN.md › Picture pairs boards): the
+/// columns, the tile's size and the room its name needs under the picture.
 class _BoardMetrics {
   const new({
     required this.tile,
     required this.picture,
     required this.columns,
-    required this.extra,
+    required this.rows,
+    required this.gap,
+    this.nameRoom,
   });
 
-  /// Square-ish tiles as large as the room allows, never below [gmMTileMin]
-  /// wide and never above [maxTile]: two columns on a phone, three or four on
-  /// a wide screen, and every row full.
+  /// Tiles as large as the room allows, never below [gmMBoardTileMin] and
+  /// never above [maxTile].
   factory compute(
     BuildContext context, {
     required int count,
+    required List<String> names,
     required double width,
     required double maxHeight,
     required double maxTile,
-    required bool tablet,
+    required MomentsFormFactor form,
+    required _Spacing space,
   }) {
-    // Full rows only: 4 tiles 2 × 2, 6 in threes, 8 and 12 in fours.
-    final columns = (!tablet && width < 520) || count <= 4
-        ? 2
-        : (count <= 6 ? 3 : 4);
+    // Six tiles on a phone are large enough to carry their names.
+    final named = count == 6 && !form.isTablet;
+    double across(int columns, double gap) =>
+        (width - gap * (columns - 1)) / columns;
+    double nameWidth(int columns) =>
+        across(columns, gmMTileGap) - 2 * gmMBoardTileInset;
+    var columns = _columns(count, form, space);
+    // Three across on an iPhone SE, unless a word of a name would break.
+    if (named &&
+        space.short &&
+        !momentsWordsFit(
+          context,
+          names,
+          Theme.of(context).textTheme.titleMedium,
+          nameWidth(columns),
+        )) {
+      columns = 2;
+    }
     final rows = (count / columns).ceil();
-    final labelStyle = Theme.of(context).textTheme.titleMedium;
-    final labelSize = labelStyle?.fontSize ?? 19;
-    double extraFor(double scale) =>
-        // The label, its gap and the ledge sit under a square picture.
-        gmMStackTight +
-        scale * labelSize * (labelStyle?.height ?? 1.2) +
-        gmMLedge;
-    final extra = extraFor(
-      MediaQuery.textScalerOf(context)
-              .clamp(maxScaleFactor: gmMCapLabel / labelSize)
-              .scale(labelSize) /
-          labelSize,
-    );
-    final byWidth = (width - gmMTileGap * (columns - 1)) / columns;
-    // The tile is sized for its label at the text size in use, so at large
-    // text the board makes room for it rather than running under the bar.
-    final byHeight = (maxHeight - gmMTileGap * (rows - 1)) / rows - extra;
-    // iPad keeps square pictures. On a phone the tiles fill the board's
-    // width as in the hi-fi (six tiles: two wide columns), and the picture
-    // is as tall as the room allows, up to square.
-    final tile = max(
-      gmMTileMin,
-      tablet ? min(min(byWidth, byHeight), maxTile) : min(byWidth, maxTile),
-    ).floorToDouble();
-    final picture = tablet
-        ? tile
-        : max(gmMTileMin, min(tile, byHeight)).floorToDouble();
+    final gap = !form.isTablet && columns >= 4 ? gmMBoardGapDense : gmMTileGap;
+    final byWidth = min(across(columns, gap), maxTile);
+    // The ledge of the last row is not part of a gap.
+    final byHeight = (maxHeight - gmMLedge - gap * (rows - 1)) / rows;
+    if (!named) {
+      final tile = max(gmMBoardTileMin, min(byWidth, byHeight));
+      return _BoardMetrics(
+        tile: _floor(tile),
+        picture: _floor(tile),
+        columns: columns,
+        rows: rows,
+        gap: gap,
+      );
+    }
+    // The name takes room from the picture, which stays square: a lower tile
+    // is also narrower, and a narrower one may need two lines for a name.
+    double room(double tile) =>
+        momentsNamesHeight(context, names, tile - 2 * gmMBoardTileInset) +
+        gmMStackTight;
+    final least = columns == 2
+        ? min(byWidth, gmMTileMin)
+        : min(byWidth, across(columns, gap));
+    final tile = max(least, min(byWidth, byHeight - room(byWidth)));
+    final nameRoom = room(_floor(tile)).ceilToDouble();
     return _BoardMetrics(
-      tile: tile,
-      picture: picture,
+      tile: _floor(tile),
+      picture: _floor(max(gmMBoardTileMin, min(tile, byHeight - nameRoom))),
       columns: columns,
-      extra: extra,
+      rows: rows,
+      gap: gap,
+      nameRoom: nameRoom,
     );
   }
+
+  /// Columns by number of tiles; every row is full.
+  static int _columns(int count, MomentsFormFactor form, _Spacing space) {
+    // A phone on its side: two rows.
+    if (space.low) return min(8, count ~/ 2);
+    return switch (form) {
+      MomentsFormFactor.tabletLandscape => switch (count) {
+        <= 4 => 2,
+        6 => 3,
+        <= 16 => 4,
+        _ => 6,
+      },
+      _ => switch (count) {
+        6 when space.short => 3,
+        <= 8 => 2,
+        12 => 3,
+        _ => 4,
+      },
+    };
+  }
+
+  /// To the half point, so tiles stay sharp.
+  static double _floor(double size) => (size * 2).floorToDouble() / 2;
 
   /// The tile's width.
   final double tile;
 
-  /// The height of the picture part of a tile (the tile is this plus
-  /// [extra]); equal to [tile] when the picture is square.
+  /// The height of a tile without its name; equal to [tile] when the picture
+  /// is square.
   final double picture;
   final int columns;
-  final double extra;
+  final int rows;
+  final double gap;
+
+  /// See [MomentsPictureTile.nameRoom].
+  final double? nameRoom;
+
+  /// The tile's face, without its ledge.
+  double get face => picture + (nameRoom ?? 0);
 
   /// The width of a full row of tiles.
-  double get width => columns * tile + gmMTileGap * (columns - 1);
+  double get width => columns * tile + gap * (columns - 1);
+
+  /// The height of the board, down to the last row's ledge.
+  double get height => rows * face + gap * (rows - 1) + gmMLedge;
 }
 
 class _Board extends StatelessWidget {
@@ -666,20 +685,19 @@ class _Board extends StatelessWidget {
   Widget build(BuildContext context) {
     final board = view.board;
     final count = board.cards.length;
-    final tile = metrics.tile;
-    final extra = metrics.extra;
     final l10n = context.l10n;
     return Center(
       child: SizedBox(
         width: metrics.width,
         child: Wrap(
-          spacing: gmMTileGap,
-          runSpacing: gmMTileGap,
+          spacing: metrics.gap,
+          // A tile's box includes its ledge, which lies in the gap.
+          runSpacing: metrics.gap - gmMLedge,
           children: [
             for (var i = 0; i < count; i++)
               SizedBox(
-                width: tile,
-                height: metrics.picture + extra,
+                width: metrics.tile,
+                height: metrics.face + gmMLedge,
                 child: _tile(i, view.pictures[board.cards[i]]!, l10n),
               ),
           ],
@@ -714,6 +732,8 @@ class _Board extends StatelessWidget {
       semanticsLabel: matched ? '$name, ${l10n.commonMatched}' : name,
       onTap: matched || view.previewing ? null : () => view.onTile(index),
       foil: view.foil == MomentsPairsFoil.cards,
+      nameRoom: metrics.nameRoom,
+      small: metrics.tile < gmMBoardTileSmallBelow,
     );
   }
 

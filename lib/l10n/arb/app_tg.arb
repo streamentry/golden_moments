@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Дар бораи ӯ",
   "momentsSupportLevel": "Дараҷаи кӯмак",
   "momentsSupportLevelIntro": "Аз осонаш оғоз кунед. Онро ҳар вақт иваз карда метавонед, ҳеҷ чиз гум намешавад.",
-  "momentsLevelFaceUp": "{level} · {pictures} расм, рӯ ба боло",
-  "momentsLevelFaceDown": "{level} · {pictures} расм, рӯ ба поён",
-  "momentsLevelPictures": "{level} · {pictures} расм",
-  "momentsLevelShort": "{level} · {pictures} рӯ ба боло",
-  "momentsLevelShortDown": "{level} · {pictures} рӯ ба поён",
   "momentsOnlyOnIpad": "Танҳо дар iPad",
   "momentsConversationIdeas": "Мавзӯъҳо барои суҳбат",
   "momentsShowIdeas": "Мавзӯъҳоро барои суҳбат нишон диҳед",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} аз {total}",
   "momentsHome": "Саҳифаи асосӣ",
   "momentsAllPictures": "Ҳамаи расмҳо",
-  "momentsRestart": "Аз нав оғоз кунед"
+  "momentsRestart": "Аз нав оғоз кунед",
+  "momentsHowPicturesStart": "Расмҳо чӣ тавр оғоз меёбанд",
+  "momentsFaceUp": "Рӯ ба боло",
+  "momentsFaceUpHelp": "Ҳамаи расмҳо намоён мемонанд.",
+  "momentsFaceDown": "Рӯ ба поён",
+  "momentsFaceDownHelp": "Ҳар дафъа дутоашро гардонед.",
+  "momentsHowManyPictures": "Чанд расм",
+  "momentsSmallestPictures": "Хурдтарин расмҳо",
+  "momentsSimplePictures": "Расмҳои содда"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Nantu à a persona",
   "momentsSupportLevel": "Livellu d’aiutu",
   "momentsSupportLevelIntro": "Principiate cù u più faciule. Pudete cambià quandu vulete; nunda si perde.",
-  "momentsLevelFaceUp": "{level} · {pictures} imagine, scuperte",
-  "momentsLevelFaceDown": "{level} · {pictures} imagine, cuperte",
-  "momentsLevelPictures": "{level} · {pictures} imagine",
-  "momentsLevelShort": "{level} · {pictures} scuperte",
-  "momentsLevelShortDown": "{level} · {pictures} cuperte",
   "momentsOnlyOnIpad": "Solu nantu à iPad",
   "momentsConversationIdeas": "Idee per discorre",
   "momentsShowIdeas": "Mostrà l’idee per discorre",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} di {total}",
   "momentsHome": "Accolta",
   "momentsAllPictures": "Tutte l’imagine",
-  "momentsRestart": "Ricumincià"
+  "momentsRestart": "Ricumincià",
+  "momentsHowPicturesStart": "Cumu principianu e imagine",
+  "momentsFaceUp": "Scuperte",
+  "momentsFaceUpHelp": "Tutte l’imagine fermanu in vista.",
+  "momentsFaceDown": "Cuperte",
+  "momentsFaceDownHelp": "Vultatene duie à a volta.",
+  "momentsHowManyPictures": "Quante imagine",
+  "momentsSmallestPictures": "L’imagine più chjuche",
+  "momentsSimplePictures": "Imagine simplice"
 }

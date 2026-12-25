@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Ngeunaan anjeunna",
   "momentsSupportLevel": "Tingkat pitulung",
   "momentsSupportLevelIntro": "Mimitian ku nu gampang. Anjeun tiasa ngarobahna iraha waé; moal aya nu leungit.",
-  "momentsLevelFaceUp": "{level} · {pictures} gambar, kabuka",
-  "momentsLevelFaceDown": "{level} · {pictures} gambar, katutup",
-  "momentsLevelPictures": "{level} · {pictures} gambar",
-  "momentsLevelShort": "{level} · {pictures} kabuka",
-  "momentsLevelShortDown": "{level} · {pictures} katutup",
   "momentsOnlyOnIpad": "Ngan dina iPad",
   "momentsConversationIdeas": "Bahan obrolan",
   "momentsShowIdeas": "Témbongkeun bahan obrolan",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} tina {total}",
   "momentsHome": "Kaca utama",
   "momentsAllPictures": "Sadaya gambar",
-  "momentsRestart": "Mimitian deui"
+  "momentsRestart": "Mimitian deui",
+  "momentsHowPicturesStart": "Kumaha gambar dimimitian",
+  "momentsFaceUp": "Kabuka",
+  "momentsFaceUpHelp": "Sadaya gambar tetep katingali.",
+  "momentsFaceDown": "Katutup",
+  "momentsFaceDownHelp": "Balikkeun dua sakali.",
+  "momentsHowManyPictures": "Sabaraha gambar",
+  "momentsSmallestPictures": "Gambar pangleutikna",
+  "momentsSimplePictures": "Gambar basajan"
 }

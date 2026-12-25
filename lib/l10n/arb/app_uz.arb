@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "U haqida",
   "momentsSupportLevel": "Yordam darajasi",
   "momentsSupportLevelIntro": "Osonidan boshlang. Uni istalgan payt oʻzgartirishingiz mumkin; hech narsa yoʻqolmaydi.",
-  "momentsLevelFaceUp": "{level} · {pictures} ta rasm, yuzi ochiq",
-  "momentsLevelFaceDown": "{level} · {pictures} ta rasm, yuzi yopiq",
-  "momentsLevelPictures": "{level} · {pictures} ta rasm",
-  "momentsLevelShort": "{level} · {pictures} ta yuzi ochiq",
-  "momentsLevelShortDown": "{level} · {pictures} ta yuzi yopiq",
   "momentsOnlyOnIpad": "Faqat iPad’da",
   "momentsConversationIdeas": "Suhbat uchun gʻoyalar",
   "momentsShowIdeas": "Suhbat uchun gʻoyalarni koʻrsatish",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "Bosh sahifa",
   "momentsAllPictures": "Barcha rasmlar",
-  "momentsRestart": "Qaytadan boshlash"
+  "momentsRestart": "Qaytadan boshlash",
+  "momentsHowPicturesStart": "Rasmlar qanday boshlanadi",
+  "momentsFaceUp": "Yuzi ochiq",
+  "momentsFaceUpHelp": "Hamma rasmlar ko‘rinib turadi.",
+  "momentsFaceDown": "Yuzi yopiq",
+  "momentsFaceDownHelp": "Bir vaqtda ikkitasini oching.",
+  "momentsHowManyPictures": "Nechta rasm",
+  "momentsSmallestPictures": "Eng kichik rasmlar",
+  "momentsSimplePictures": "Oddiy rasmlar"
 }

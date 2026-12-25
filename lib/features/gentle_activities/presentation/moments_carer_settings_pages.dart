@@ -16,31 +16,25 @@ import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-/// The spoken and shown text of a level, as one row of the picker.
-String momentsLevelLabel(AppLocalizations l10n, SupportLevel level) =>
-    switch (level.keepVisible) {
-      true => l10n.momentsLevelFaceUp(level.number, level.pictures),
-      false => l10n.momentsLevelFaceDown(level.number, level.pictures),
-      null => l10n.momentsLevelPictures(level.number, level.pictures),
-    };
-
-/// The short form shown as the value of the Support level row.
-String momentsLevelValue(AppLocalizations l10n, GentlePreferences prefs) {
-  final level = SupportLevel.of(prefs);
-  // Levels 5 and 6 keep their own face-up choice, so only 1 to 4 name it.
-  return switch (level.keepVisible) {
-    true => l10n.momentsLevelShort(level.number, level.pictures),
-    false => l10n.momentsLevelShortDown(level.number, level.pictures),
-    null => l10n.momentsLevelPictures(level.number, level.pictures),
-  };
+/// The choices in force, shown as the value of the Support level row
+/// ("8 · Face up").
+String momentsSupportValue(
+  AppLocalizations l10n,
+  GentlePreferences prefs, {
+  required bool tablet,
+}) {
+  final pictures = 2 * momentsPairsFor(prefs.pairs, tablet: tablet);
+  final start = prefs.keepVisible ? l10n.momentsFaceUp : l10n.momentsFaceDown;
+  return '$pictures · $start';
 }
 
-/// "Support level": one card of six choices, the chosen one ticked.
+/// "Support level": two separate choices, how the pictures start and how many
+/// there are. Every number works both ways. Picking a row saves the existing
+/// comfort choices at once.
 ///
-/// Picking a row saves the existing comfort choices at once. Levels 5 and 6
-/// are shown greyed with "Coming soon", on every device, so the carer knows
-/// they are planned; a board of 4 or 6 pairs saved earlier plays as 3 pairs
-/// and shows the matching level 2 or 4 as chosen.
+/// 24 pictures are offered on an iPad only; saved there and opened on a
+/// phone, the largest phone board is ticked and the saved choice is kept
+/// until another is picked.
 class MomentsSupportLevelPage extends StatefulWidget {
   const new({
     super.key,
@@ -72,11 +66,8 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
     if (mounted) setState(() => _prefs = saved);
   }
 
-  Future<void> _choose(SupportLevel level) async {
-    final current = _prefs;
-    if (current == null || level.comingSoon) return;
-    final next = level.applyTo(current);
-    if (next == current) return;
+  Future<void> _choose(GentlePreferences next) async {
+    if (next == _prefs) return;
     final saved = await widget.store.save(next);
     // The tick moves only once the choice is kept, so it never shows
     // something the next game will not use.
@@ -88,25 +79,46 @@ class _MomentsSupportLevelPageState extends State<MomentsSupportLevelPage> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final prefs = _prefs;
-    final chosen = prefs == null ? null : SupportLevel.of(prefs);
+    final tablet = MomentsFormFactor.from(context).isTablet;
+    final choices = momentsPairChoices(tablet: tablet);
     return MomentsCarerScaffold(
       title: l10n.momentsSupportLevel,
       intro: l10n.momentsSupportLevelIntro,
       back: true,
       children: [
-        if (prefs != null)
+        if (prefs != null) ...[
           MomentsCarerGroup(
+            label: l10n.momentsHowPicturesStart,
             rows: [
-              for (final level in SupportLevel.all)
+              for (final (up, title, help) in [
+                (true, l10n.momentsFaceUp, l10n.momentsFaceUpHelp),
+                (false, l10n.momentsFaceDown, l10n.momentsFaceDownHelp),
+              ])
                 MomentsCarerRow(
-                  title: momentsLevelLabel(l10n, level),
-                  selected: level == chosen,
-                  disabled: level.comingSoon,
-                  subtitle: level.comingSoon ? l10n.momentsComingSoon : null,
-                  onTap: () => unawaited(_choose(level)),
+                  title: title,
+                  subtitle: help,
+                  selected: prefs.keepVisible == up,
+                  onTap: () =>
+                      unawaited(_choose(prefs.copyWith(keepVisible: up))),
                 ),
             ],
           ),
+          MomentsCarerGroup(
+            label: l10n.momentsHowManyPictures,
+            rows: [
+              for (final pairs in choices)
+                MomentsCarerRow(
+                  title: '${pairs * 2}',
+                  subtitle: pairs == choices.last
+                      ? l10n.momentsSmallestPictures
+                      : null,
+                  selected:
+                      momentsPairsFor(prefs.pairs, tablet: tablet) == pairs,
+                  onTap: () => unawaited(_choose(prefs.copyWith(pairs: pairs))),
+                ),
+            ],
+          ),
+        ],
       ],
     );
   }

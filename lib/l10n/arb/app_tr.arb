@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Onun hakkında",
   "momentsSupportLevel": "Destek düzeyi",
   "momentsSupportLevelIntro": "Kolaydan başlayın. İstediğiniz zaman değiştirebilirsiniz; hiçbir şey kaybolmaz.",
-  "momentsLevelFaceUp": "{level} · {pictures} resim, yüzü açık",
-  "momentsLevelFaceDown": "{level} · {pictures} resim, yüzü kapalı",
-  "momentsLevelPictures": "{level} · {pictures} resim",
-  "momentsLevelShort": "{level} · {pictures} açık",
-  "momentsLevelShortDown": "{level} · {pictures} kapalı",
   "momentsOnlyOnIpad": "Yalnızca iPad’de",
   "momentsConversationIdeas": "Sohbet fikirleri",
   "momentsShowIdeas": "Sohbet fikirlerini göster",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "Ana sayfa",
   "momentsAllPictures": "Tüm resimler",
-  "momentsRestart": "Yeniden başla"
+  "momentsRestart": "Yeniden başla",
+  "momentsHowPicturesStart": "Resimler nasıl başlasın",
+  "momentsFaceUp": "Açık",
+  "momentsFaceUpHelp": "Tüm resimler görünür kalır.",
+  "momentsFaceDown": "Kapalı",
+  "momentsFaceDownHelp": "Her seferinde ikisini çevirin.",
+  "momentsHowManyPictures": "Kaç resim",
+  "momentsSmallestPictures": "En küçük resimler",
+  "momentsSimplePictures": "Sade resimler"
 }

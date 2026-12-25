@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ਉਨ੍ਹਾਂ ਬਾਰੇ",
   "momentsSupportLevel": "ਮਦਦ ਦਾ ਪੱਧਰ",
   "momentsSupportLevelIntro": "ਸੌਖੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਇਸ ਨੂੰ ਕਦੇ ਵੀ ਬਦਲ ਸਕਦੇ ਹੋ; ਕੁਝ ਵੀ ਗੁਆਚਦਾ ਨਹੀਂ।",
-  "momentsLevelFaceUp": "{level} · {pictures} ਤਸਵੀਰਾਂ, ਸਿੱਧੀਆਂ",
-  "momentsLevelFaceDown": "{level} · {pictures} ਤਸਵੀਰਾਂ, ਪੁੱਠੀਆਂ",
-  "momentsLevelPictures": "{level} · {pictures} ਤਸਵੀਰਾਂ",
-  "momentsLevelShort": "{level} · {pictures} ਸਿੱਧੀਆਂ",
-  "momentsLevelShortDown": "{level} · {pictures} ਪੁੱਠੀਆਂ",
   "momentsOnlyOnIpad": "ਸਿਰਫ਼ iPad ਉੱਤੇ",
   "momentsConversationIdeas": "ਗੱਲਬਾਤ ਲਈ ਸੁਝਾਅ",
   "momentsShowIdeas": "ਗੱਲਬਾਤ ਲਈ ਸੁਝਾਅ ਦਿਖਾਓ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} ਵਿੱਚੋਂ {current}",
   "momentsHome": "ਮੁੱਖ ਪੰਨਾ",
   "momentsAllPictures": "ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ",
-  "momentsRestart": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ"
+  "momentsRestart": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ",
+  "momentsHowPicturesStart": "ਤਸਵੀਰਾਂ ਕਿਵੇਂ ਸ਼ੁਰੂ ਹੋਣ",
+  "momentsFaceUp": "ਸਿੱਧੀਆਂ",
+  "momentsFaceUpHelp": "ਹਰ ਤਸਵੀਰ ਦਿਸਦੀ ਰਹਿੰਦੀ ਹੈ।",
+  "momentsFaceDown": "ਪੁੱਠੀਆਂ",
+  "momentsFaceDownHelp": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਦੋ ਪਲਟੋ।",
+  "momentsHowManyPictures": "ਕਿੰਨੀਆਂ ਤਸਵੀਰਾਂ",
+  "momentsSmallestPictures": "ਸਭ ਤੋਂ ਛੋਟੀਆਂ ਤਸਵੀਰਾਂ",
+  "momentsSimplePictures": "ਸਰਲ ਤਸਵੀਰਾਂ"
 }

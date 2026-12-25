@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Re le persona",
   "momentsSupportLevel": "Nivello de adjuta",
   "momentsSupportLevelIntro": "Comencia con lo facile. Vos pote cambiar lo quandocunque; nihil es perdite.",
-  "momentsLevelFaceUp": "{level} · {pictures} imagines, discoperite",
-  "momentsLevelFaceDown": "{level} · {pictures} imagines, coperite",
-  "momentsLevelPictures": "{level} · {pictures} imagines",
-  "momentsLevelShort": "{level} · {pictures} discoperite",
-  "momentsLevelShortDown": "{level} · {pictures} coperite",
   "momentsOnlyOnIpad": "Solmente in iPad",
   "momentsConversationIdeas": "Ideas pro conversar",
   "momentsShowIdeas": "Monstrar ideas pro conversar",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} de {total}",
   "momentsHome": "Initio",
   "momentsAllPictures": "Tote le imagines",
-  "momentsRestart": "Comenciar de novo"
+  "momentsRestart": "Comenciar de novo",
+  "momentsHowPicturesStart": "Como comencia le imagines",
+  "momentsFaceUp": "Discoperite",
+  "momentsFaceUpHelp": "Tote le imagines resta visibile.",
+  "momentsFaceDown": "Coperite",
+  "momentsFaceDownHelp": "Torna duo a un vice.",
+  "momentsHowManyPictures": "Quante imagines",
+  "momentsSmallestPictures": "Le imagines le plus parve",
+  "momentsSimplePictures": "Imagines simple"
 }

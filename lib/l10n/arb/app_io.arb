@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Pri la persono",
   "momentsSupportLevel": "Nivelo di helpo",
   "momentsSupportLevelIntro": "Komencez facile. Vu povas chanjar ol irgatempe; nulo perdesas.",
-  "momentsLevelFaceUp": "{level} · {pictures} pikturi, videbla",
-  "momentsLevelFaceDown": "{level} · {pictures} pikturi, renversita",
-  "momentsLevelPictures": "{level} · {pictures} pikturi",
-  "momentsLevelShort": "{level} · {pictures} videbla",
-  "momentsLevelShortDown": "{level} · {pictures} renversita",
   "momentsOnlyOnIpad": "Nur sur iPad",
   "momentsConversationIdeas": "Idei por konverso",
   "momentsShowIdeas": "Montrez idei por konverso",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} de {total}",
   "momentsHome": "Chefa pagino",
   "momentsAllPictures": "Omna pikturi",
-  "momentsRestart": "Komencez itere"
+  "momentsRestart": "Komencez itere",
+  "momentsHowPicturesStart": "Quale la pikturi komencas",
+  "momentsFaceUp": "Videbla",
+  "momentsFaceUpHelp": "Omna pikturi restas videbla.",
+  "momentsFaceDown": "Renversita",
+  "momentsFaceDownHelp": "Turnez du samtempe.",
+  "momentsHowManyPictures": "Quanta pikturi",
+  "momentsSmallestPictures": "La maxim mikra pikturi",
+  "momentsSimplePictures": "Simpla pikturi"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "عن الشخص الذي ترعاه",
   "momentsSupportLevel": "مستوى المساعدة",
   "momentsSupportLevelIntro": "ابدأ بالسهل. يمكنك تغييره في أي وقت، ولن يضيع شيء.",
-  "momentsLevelFaceUp": "{level} · عدد الصور: {pictures}، مكشوفة",
-  "momentsLevelFaceDown": "{level} · عدد الصور: {pictures}، مقلوبة",
-  "momentsLevelPictures": "{level} · عدد الصور: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} مكشوفة",
-  "momentsLevelShortDown": "{level} · {pictures} مقلوبة",
   "momentsOnlyOnIpad": "على iPad فقط",
   "momentsConversationIdeas": "أفكار للحديث",
   "momentsShowIdeas": "إظهار أفكار للحديث",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} من {total}",
   "momentsHome": "الرئيسية",
   "momentsAllPictures": "كل الصور",
-  "momentsRestart": "ابدأ من جديد"
+  "momentsRestart": "ابدأ من جديد",
+  "momentsHowPicturesStart": "كيف تبدأ الصور",
+  "momentsFaceUp": "مكشوفة",
+  "momentsFaceUpHelp": "تبقى كل الصور ظاهرة.",
+  "momentsFaceDown": "مقلوبة",
+  "momentsFaceDownHelp": "تُقلب صورتان في كل مرة.",
+  "momentsHowManyPictures": "عدد الصور",
+  "momentsSmallestPictures": "أصغر الصور",
+  "momentsSimplePictures": "صور بسيطة"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Για το αγαπημένο σας πρόσωπο",
   "momentsSupportLevel": "Επίπεδο βοήθειας",
   "momentsSupportLevelIntro": "Ξεκινήστε από τα εύκολα. Μπορείτε να το αλλάξετε όποτε θέλετε, τίποτα δεν χάνεται.",
-  "momentsLevelFaceUp": "{level} · {pictures} εικόνες, ανοιχτές",
-  "momentsLevelFaceDown": "{level} · {pictures} εικόνες, γυρισμένες ανάποδα",
-  "momentsLevelPictures": "{level} · {pictures} εικόνες",
-  "momentsLevelShort": "{level} · {pictures} ανοιχτές",
-  "momentsLevelShortDown": "{level} · {pictures} ανάποδα",
   "momentsOnlyOnIpad": "Μόνο σε iPad",
   "momentsConversationIdeas": "Ιδέες για κουβέντα",
   "momentsShowIdeas": "Εμφάνιση ιδεών για κουβέντα",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} από {total}",
   "momentsHome": "Αρχική",
   "momentsAllPictures": "Όλες οι εικόνες",
-  "momentsRestart": "Από την αρχή"
+  "momentsRestart": "Από την αρχή",
+  "momentsHowPicturesStart": "Πώς ξεκινούν οι εικόνες",
+  "momentsFaceUp": "Ανοιχτές",
+  "momentsFaceUpHelp": "Όλες οι εικόνες μένουν ορατές.",
+  "momentsFaceDown": "Ανάποδα",
+  "momentsFaceDownHelp": "Γυρίστε δύο κάθε φορά.",
+  "momentsHowManyPictures": "Πόσες εικόνες",
+  "momentsSmallestPictures": "Οι πιο μικρές εικόνες",
+  "momentsSimplePictures": "Απλές εικόνες"
 }

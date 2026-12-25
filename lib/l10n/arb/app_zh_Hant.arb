@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "關於對方",
   "momentsSupportLevel": "協助程度",
   "momentsSupportLevelIntro": "從簡單的開始。您可以隨時變更，不會遺失任何內容。",
-  "momentsLevelFaceUp": "{level} · {pictures} 張圖片，正面朝上",
-  "momentsLevelFaceDown": "{level} · {pictures} 張圖片，正面朝下",
-  "momentsLevelPictures": "{level} · {pictures} 張圖片",
-  "momentsLevelShort": "{level} · {pictures} 張正面朝上",
-  "momentsLevelShortDown": "{level} · {pictures} 張正面朝下",
   "momentsOnlyOnIpad": "僅限 iPad",
   "momentsConversationIdeas": "聊天話題",
   "momentsShowIdeas": "顯示聊天話題",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "首頁",
   "momentsAllPictures": "所有圖片",
-  "momentsRestart": "重新開始"
+  "momentsRestart": "重新開始",
+  "momentsHowPicturesStart": "圖片開始時的樣子",
+  "momentsFaceUp": "正面朝上",
+  "momentsFaceUpHelp": "所有圖片始終可見。",
+  "momentsFaceDown": "正面朝下",
+  "momentsFaceDownHelp": "每次翻開兩張。",
+  "momentsHowManyPictures": "圖片數量",
+  "momentsSmallestPictures": "最小的圖片",
+  "momentsSimplePictures": "簡單圖片"
 }

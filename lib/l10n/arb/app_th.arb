@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "เกี่ยวกับคนที่คุณดูแล",
   "momentsSupportLevel": "ระดับการช่วยเหลือ",
   "momentsSupportLevelIntro": "เริ่มจากแบบง่ายก่อน เปลี่ยนได้ทุกเมื่อ ไม่มีอะไรหายไป",
-  "momentsLevelFaceUp": "{level} · {pictures} ภาพ หงายไว้",
-  "momentsLevelFaceDown": "{level} · {pictures} ภาพ คว่ำไว้",
-  "momentsLevelPictures": "{level} · {pictures} ภาพ",
-  "momentsLevelShort": "{level} · หงาย {pictures} ภาพ",
-  "momentsLevelShortDown": "{level} · คว่ำ {pictures} ภาพ",
   "momentsOnlyOnIpad": "เฉพาะบน iPad",
   "momentsConversationIdeas": "เรื่องชวนคุย",
   "momentsShowIdeas": "แสดงเรื่องชวนคุย",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} จาก {total}",
   "momentsHome": "หน้าแรก",
   "momentsAllPictures": "ภาพทั้งหมด",
-  "momentsRestart": "เริ่มใหม่"
+  "momentsRestart": "เริ่มใหม่",
+  "momentsHowPicturesStart": "ภาพเริ่มต้นอย่างไร",
+  "momentsFaceUp": "หงาย",
+  "momentsFaceUpHelp": "เห็นทุกภาพตลอดเวลา",
+  "momentsFaceDown": "คว่ำ",
+  "momentsFaceDownHelp": "พลิกครั้งละสองภาพ",
+  "momentsHowManyPictures": "จำนวนภาพ",
+  "momentsSmallestPictures": "ภาพขนาดเล็กที่สุด",
+  "momentsSimplePictures": "ภาพเรียบง่าย"
 }

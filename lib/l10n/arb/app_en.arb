@@ -2492,66 +2492,6 @@
   "@momentsSupportLevelIntro": {
     "description": "Moments redesign. Support level page: one line under the title."
   },
-  "momentsLevelFaceUp": "{level} · {pictures} pictures, face up",
-  "@momentsLevelFaceUp": {
-    "description": "Moments redesign. Support level row. Placeholders: level number and number of pictures on the board.",
-    "placeholders": {
-      "level": {
-        "type": "int"
-      },
-      "pictures": {
-        "type": "int"
-      }
-    }
-  },
-  "momentsLevelFaceDown": "{level} · {pictures} pictures, face down",
-  "@momentsLevelFaceDown": {
-    "description": "Moments redesign. Support level row. Placeholders: level number and number of pictures on the board.",
-    "placeholders": {
-      "level": {
-        "type": "int"
-      },
-      "pictures": {
-        "type": "int"
-      }
-    }
-  },
-  "momentsLevelPictures": "{level} · {pictures} pictures",
-  "@momentsLevelPictures": {
-    "description": "Moments redesign. Support level row for the larger boards. Placeholders: level number and number of pictures.",
-    "placeholders": {
-      "level": {
-        "type": "int"
-      },
-      "pictures": {
-        "type": "int"
-      }
-    }
-  },
-  "momentsLevelShort": "{level} · {pictures} face up",
-  "@momentsLevelShort": {
-    "description": "Moments redesign. Carer area: value of the support level row. Placeholders: level number and number of pictures.",
-    "placeholders": {
-      "level": {
-        "type": "int"
-      },
-      "pictures": {
-        "type": "int"
-      }
-    }
-  },
-  "momentsLevelShortDown": "{level} · {pictures} face down",
-  "@momentsLevelShortDown": {
-    "description": "Moments redesign. Carer area: value of the support level row. Placeholders: level number and number of pictures.",
-    "placeholders": {
-      "level": {
-        "type": "int"
-      },
-      "pictures": {
-        "type": "int"
-      }
-    }
-  },
   "momentsOnlyOnIpad": "Only on iPad",
   "@momentsOnlyOnIpad": {
     "description": "Moments redesign. Support level page: second line of a level that needs a larger screen."
@@ -4458,5 +4398,37 @@
   "momentsRestart": "Restart",
   "@momentsRestart": {
     "description": "Moments redesign. Button beside Continue (Home) that starts today's session from the beginning. One short word."
+  },
+  "momentsHowPicturesStart": "How the pictures start",
+  "@momentsHowPicturesStart": {
+    "description": "Moments redesign. Support level page: label over the two choices Face up and Face down."
+  },
+  "momentsFaceUp": "Face up",
+  "@momentsFaceUp": {
+    "description": "Moments redesign. Support level page: a choice; the pictures lie face up from the start. Also the end of a value such as \"8 · Face up\". Short."
+  },
+  "momentsFaceUpHelp": "Every picture stays in view.",
+  "@momentsFaceUpHelp": {
+    "description": "Moments redesign. Support level page: one line under Face up."
+  },
+  "momentsFaceDown": "Face down",
+  "@momentsFaceDown": {
+    "description": "Moments redesign. Support level page: a choice; the pictures lie face down, like cards. Also the end of a value such as \"8 · Face down\". Short."
+  },
+  "momentsFaceDownHelp": "Turn over two at a time.",
+  "@momentsFaceDownHelp": {
+    "description": "Moments redesign. Support level page: one line under Face down; two pictures are turned over at a time."
+  },
+  "momentsHowManyPictures": "How many pictures",
+  "@momentsHowManyPictures": {
+    "description": "Moments redesign. Support level page: label over the numbers of pictures on a board (4, 6, 8 …). Not a question."
+  },
+  "momentsSmallestPictures": "The smallest pictures",
+  "@momentsSmallestPictures": {
+    "description": "Moments redesign. Support level page: one line under the largest number; with that many pictures each one is smallest."
+  },
+  "momentsSimplePictures": "Simple pictures",
+  "@momentsSimplePictures": {
+    "description": "Moments redesign. Choose a scene, Picture pairs: tile that opens a theme’s plain drawings of single things, as opposed to painted scenes."
   }
 }

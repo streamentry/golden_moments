@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "O blízkom človeku",
   "momentsSupportLevel": "Úroveň podpory",
   "momentsSupportLevelIntro": "Začnite zľahka. Úroveň môžete kedykoľvek zmeniť; o nič neprídete.",
-  "momentsLevelFaceUp": "{level} · obrázkov: {pictures}, lícom nahor",
-  "momentsLevelFaceDown": "{level} · obrázkov: {pictures}, lícom nadol",
-  "momentsLevelPictures": "{level} · obrázkov: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} lícom nahor",
-  "momentsLevelShortDown": "{level} · {pictures} lícom nadol",
   "momentsOnlyOnIpad": "Len na iPade",
   "momentsConversationIdeas": "Námety na rozhovor",
   "momentsShowIdeas": "Zobrazovať námety na rozhovor",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} z {total}",
   "momentsHome": "Úvod",
   "momentsAllPictures": "Všetky obrázky",
-  "momentsRestart": "Odznova"
+  "momentsRestart": "Odznova",
+  "momentsHowPicturesStart": "Ako obrázky začínajú",
+  "momentsFaceUp": "Lícom nahor",
+  "momentsFaceUpHelp": "Všetky obrázky zostávajú viditeľné.",
+  "momentsFaceDown": "Lícom nadol",
+  "momentsFaceDownHelp": "Otáčajte vždy dva naraz.",
+  "momentsHowManyPictures": "Koľko obrázkov",
+  "momentsSmallestPictures": "Najmenšie obrázky",
+  "momentsSimplePictures": "Jednoduché obrázky"
 }

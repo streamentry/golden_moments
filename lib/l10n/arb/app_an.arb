@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Sobre a persona",
   "momentsSupportLevel": "Libel d’aduya",
   "momentsSupportLevelIntro": "Prenzipia por o mas fácil. Lo puez cambiar quan quieras; no se pierde cosa.",
-  "momentsLevelFaceUp": "{level} · {pictures} imachens, cara alto",
-  "momentsLevelFaceDown": "{level} · {pictures} imachens, cara abaixo",
-  "momentsLevelPictures": "{level} · {pictures} imachens",
-  "momentsLevelShort": "{level} · {pictures} cara alto",
-  "momentsLevelShortDown": "{level} · {pictures} cara abaixo",
   "momentsOnlyOnIpad": "Nomás en iPad",
   "momentsConversationIdeas": "Ideyas ta charrar",
   "momentsShowIdeas": "Amostrar ideyas ta charrar",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} de {total}",
   "momentsHome": "Inicio",
   "momentsAllPictures": "Todas las imachens",
-  "momentsRestart": "Prenzipiar de nuevo"
+  "momentsRestart": "Prenzipiar de nuevo",
+  "momentsHowPicturesStart": "Cómo empecipian as imachens",
+  "momentsFaceUp": "Cara alto",
+  "momentsFaceUpHelp": "Totas as imachens quedan a la vista.",
+  "momentsFaceDown": "Cara abaixo",
+  "momentsFaceDownHelp": "Se'n chiran dos cada vegada.",
+  "momentsHowManyPictures": "Quántas imachens",
+  "momentsSmallestPictures": "As imachens más chicotas",
+  "momentsSimplePictures": "Imachens simplas"
 }

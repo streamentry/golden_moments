@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Հարազատի մասին",
   "momentsSupportLevel": "Օգնության մակարդակ",
   "momentsSupportLevelIntro": "Սկսեք հեշտից։ Կարող եք ցանկացած պահի փոխել, ոչինչ չի կորչի։",
-  "momentsLevelFaceUp": "{level} · {pictures} նկար, երեսով վեր",
-  "momentsLevelFaceDown": "{level} · {pictures} նկար, երեսով վար",
-  "momentsLevelPictures": "{level} · {pictures} նկար",
-  "momentsLevelShort": "{level} · {pictures} երեսով վեր",
-  "momentsLevelShortDown": "{level} · {pictures} երեսով վար",
   "momentsOnlyOnIpad": "Միայն iPad-ում",
   "momentsConversationIdeas": "Զրույցի թեմաներ",
   "momentsShowIdeas": "Ցույց տալ զրույցի թեմաներ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current}՝ {total}-ից",
   "momentsHome": "Գլխավոր",
   "momentsAllPictures": "Բոլոր նկարները",
-  "momentsRestart": "Սկսել նորից"
+  "momentsRestart": "Սկսել նորից",
+  "momentsHowPicturesStart": "Ինչպես են սկսվում նկարները",
+  "momentsFaceUp": "Երեսով վեր",
+  "momentsFaceUpHelp": "Բոլոր նկարները տեսանելի են մնում։",
+  "momentsFaceDown": "Երեսով վար",
+  "momentsFaceDownHelp": "Շրջեք երկուական։",
+  "momentsHowManyPictures": "Քանի նկար",
+  "momentsSmallestPictures": "Ամենափոքր նկարները",
+  "momentsSimplePictures": "Պարզ նկարներ"
 }

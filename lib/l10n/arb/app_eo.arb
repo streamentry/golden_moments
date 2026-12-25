@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Pri la persono",
   "momentsSupportLevel": "Nivelo de helpo",
   "momentsSupportLevelIntro": "Komencu facile. Vi povas ŝanĝi ĝin iam ajn; nenio perdiĝas.",
-  "momentsLevelFaceUp": "{level} · {pictures} bildoj, videblaj",
-  "momentsLevelFaceDown": "{level} · {pictures} bildoj, renversitaj",
-  "momentsLevelPictures": "{level} · {pictures} bildoj",
-  "momentsLevelShort": "{level} · {pictures} videblaj",
-  "momentsLevelShortDown": "{level} · {pictures} renversitaj",
   "momentsOnlyOnIpad": "Nur sur iPad",
   "momentsConversationIdeas": "Ideoj por konversacio",
   "momentsShowIdeas": "Montri ideojn por konversacio",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} el {total}",
   "momentsHome": "Ĉefpaĝo",
   "momentsAllPictures": "Ĉiuj bildoj",
-  "momentsRestart": "Komenci denove"
+  "momentsRestart": "Komenci denove",
+  "momentsHowPicturesStart": "Kiel la bildoj komenciĝas",
+  "momentsFaceUp": "Videblaj",
+  "momentsFaceUpHelp": "Ĉiuj bildoj restas videblaj.",
+  "momentsFaceDown": "Renversitaj",
+  "momentsFaceDownHelp": "Turnu du samtempe.",
+  "momentsHowManyPictures": "Kiom da bildoj",
+  "momentsSmallestPictures": "La plej malgrandaj bildoj",
+  "momentsSimplePictures": "Simplaj bildoj"
 }

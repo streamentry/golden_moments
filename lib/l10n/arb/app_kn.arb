@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ಅವರ ಬಗ್ಗೆ",
   "momentsSupportLevel": "ಸಹಾಯದ ಮಟ್ಟ",
   "momentsSupportLevelIntro": "ಸುಲಭವಾದದ್ದರಿಂದ ಆರಂಭಿಸಿ. ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಾಯಿಸಬಹುದು; ಏನೂ ಕಳೆದುಹೋಗುವುದಿಲ್ಲ.",
-  "momentsLevelFaceUp": "{level} · {pictures} ಚಿತ್ರಗಳು, ಮೇಲ್ಮುಖವಾಗಿ",
-  "momentsLevelFaceDown": "{level} · {pictures} ಚಿತ್ರಗಳು, ಕೆಳಮುಖವಾಗಿ",
-  "momentsLevelPictures": "{level} · {pictures} ಚಿತ್ರಗಳು",
-  "momentsLevelShort": "{level} · {pictures} ಮೇಲ್ಮುಖ",
-  "momentsLevelShortDown": "{level} · {pictures} ಕೆಳಮುಖ",
   "momentsOnlyOnIpad": "iPad ನಲ್ಲಿ ಮಾತ್ರ",
   "momentsConversationIdeas": "ಮಾತಿಗೆ ವಿಷಯಗಳು",
   "momentsShowIdeas": "ಮಾತಿಗೆ ವಿಷಯಗಳನ್ನು ತೋರಿಸಿ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}ರಲ್ಲಿ {current}",
   "momentsHome": "ಮುಖಪುಟ",
   "momentsAllPictures": "ಎಲ್ಲಾ ಚಿತ್ರಗಳು",
-  "momentsRestart": "ಮತ್ತೆ ಆರಂಭಿಸಿ"
+  "momentsRestart": "ಮತ್ತೆ ಆರಂಭಿಸಿ",
+  "momentsHowPicturesStart": "ಚಿತ್ರಗಳು ಹೇಗೆ ಪ್ರಾರಂಭವಾಗುತ್ತವೆ",
+  "momentsFaceUp": "ಮೇಲ್ಮುಖ",
+  "momentsFaceUpHelp": "ಎಲ್ಲ ಚಿತ್ರಗಳೂ ಕಾಣುತ್ತಿರುತ್ತವೆ.",
+  "momentsFaceDown": "ಕೆಳಮುಖ",
+  "momentsFaceDownHelp": "ಒಮ್ಮೆಗೆ ಎರಡನ್ನು ತಿರುಗಿಸಿ.",
+  "momentsHowManyPictures": "ಎಷ್ಟು ಚಿತ್ರಗಳು",
+  "momentsSmallestPictures": "ಅತಿ ಚಿಕ್ಕ ಚಿತ್ರಗಳು",
+  "momentsSimplePictures": "ಸರಳ ಚಿತ್ರಗಳು"
 }

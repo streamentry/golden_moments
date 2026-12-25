@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "அவரைப் பற்றி",
   "momentsSupportLevel": "உதவியின் அளவு",
   "momentsSupportLevelIntro": "எளிதானதில் தொடங்குங்கள். எப்போது வேண்டுமானாலும் மாற்றலாம்; எதுவும் இழக்கப்படாது.",
-  "momentsLevelFaceUp": "{level} · {pictures} படங்கள், முகம் மேலே",
-  "momentsLevelFaceDown": "{level} · {pictures} படங்கள், கவிழ்த்தபடி",
-  "momentsLevelPictures": "{level} · {pictures} படங்கள்",
-  "momentsLevelShort": "{level} · {pictures} முகம் மேலே",
-  "momentsLevelShortDown": "{level} · {pictures} கவிழ்த்தபடி",
   "momentsOnlyOnIpad": "iPad இல் மட்டும்",
   "momentsConversationIdeas": "உரையாடல் யோசனைகள்",
   "momentsShowIdeas": "உரையாடல் யோசனைகளைக் காட்டு",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} இல் {current}",
   "momentsHome": "முகப்பு",
   "momentsAllPictures": "எல்லாப் படங்களும்",
-  "momentsRestart": "மீண்டும் தொடங்கு"
+  "momentsRestart": "மீண்டும் தொடங்கு",
+  "momentsHowPicturesStart": "படங்கள் தொடங்கும் விதம்",
+  "momentsFaceUp": "முகம் மேலே",
+  "momentsFaceUpHelp": "எல்லாப் படங்களும் தெரியும்.",
+  "momentsFaceDown": "கவிழ்த்தபடி",
+  "momentsFaceDownHelp": "ஒரே நேரத்தில் இரண்டைத் திருப்பவும்.",
+  "momentsHowManyPictures": "எத்தனை படங்கள்",
+  "momentsSmallestPictures": "மிகச் சிறிய படங்கள்",
+  "momentsSimplePictures": "எளிய படங்கள்"
 }

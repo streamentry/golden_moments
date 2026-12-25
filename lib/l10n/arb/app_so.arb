@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Iyaga ku saabsan",
   "momentsSupportLevel": "Heerka caawimaadda",
   "momentsSupportLevelIntro": "Ku bilow mid fudud. Waad beddeli kartaa mar kasta; waxba ma lumaan.",
-  "momentsLevelFaceUp": "{level} · {pictures} sawir, waa u muuqdaan",
-  "momentsLevelFaceDown": "{level} · {pictures} sawir, waa rogan yihiin",
-  "momentsLevelPictures": "{level} · {pictures} sawir",
-  "momentsLevelShort": "{level} · {pictures} muuqda",
-  "momentsLevelShortDown": "{level} · {pictures} rogan",
   "momentsOnlyOnIpad": "iPad kaliya",
   "momentsConversationIdeas": "Fikrado wada hadal",
   "momentsShowIdeas": "Tus fikradaha wada hadalka",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ee {total}",
   "momentsHome": "Bilowga",
   "momentsAllPictures": "Dhammaan sawirrada",
-  "momentsRestart": "Mar kale bilow"
+  "momentsRestart": "Mar kale bilow",
+  "momentsHowPicturesStart": "Sida sawirradu ku bilaabmaan",
+  "momentsFaceUp": "Muuqda",
+  "momentsFaceUpHelp": "Sawir kasta wuu muuqanayaa.",
+  "momentsFaceDown": "Rogan",
+  "momentsFaceDownHelp": "Laba mar rog.",
+  "momentsHowManyPictures": "Immisa sawir",
+  "momentsSmallestPictures": "Sawirrada ugu yaryar",
+  "momentsSimplePictures": "Sawirro fudud"
 }
