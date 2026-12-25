@@ -1111,7 +1111,8 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
   The picture is inset `moments-board-tile-inset`. The gap is `moments-tile-gap`, or
   `moments-board-gap-dense` between four columns on a phone. Tiles below 100 pt have the
   small radius. The whole board is on screen at every text size.
-- **Names** are written only on the six-picture phone board. Every tile speaks its name.
+- **Names** are written only on the six-picture phone board, under a picture that stays
+  square. Every tile speaks its name.
 - **A picked tile** has the white frame and, inside it, a thin dark green line, so it
   shows against a pale picture too. A state changes colour or icon only, never a tile's
   size or place.
