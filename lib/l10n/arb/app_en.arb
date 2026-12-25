@@ -4442,5 +4442,297 @@
   "momentsNewEveryDay": "New every day",
   "@momentsNewEveryDay": {
     "description": "Moments redesign. Under Today’s pictures on its card: there are new pictures every day. Short."
+  },
+  "momentsPhotoStyle": "Photo-style",
+  "@momentsPhotoStyle": {
+    "description": "Moments redesign. Name of a picture style: pictures made to look like photographs, though they are not photographs. Do not translate it as real photos. Also a tile that opens a theme’s pictures in this style."
+  },
+  "momentsPairsEndFamilyPhotos": "The family photos are together again.",
+  "@momentsPairsEndFamilyPhotos": {
+    "description": "Moments redesign. Title of the end of Picture pairs with the family’s own photos."
+  },
+  "momentsPictureCarRedSmall": "Red car",
+  "@momentsPictureCarRedSmall": {
+    "description": "Moments redesign. Name of a photo-style picture: red car."
+  },
+  "momentsPictureCar1960s": "Green and cream car",
+  "@momentsPictureCar1960s": {
+    "description": "Moments redesign. Name of a photo-style picture: green and cream car."
+  },
+  "momentsPictureCarBlack": "Black car",
+  "@momentsPictureCarBlack": {
+    "description": "Moments redesign. Name of a photo-style picture: black car."
+  },
+  "momentsPictureCarBlueEstate": "Dark blue station wagon",
+  "@momentsPictureCarBlueEstate": {
+    "description": "Moments redesign. Name of a photo-style picture: dark blue station wagon."
+  },
+  "momentsPictureCarBlueOpen": "Light blue convertible",
+  "@momentsPictureCarBlueOpen": {
+    "description": "Moments redesign. Name of a photo-style picture: light blue convertible."
+  },
+  "momentsPictureCarGreenPickup": "Green pickup truck",
+  "@momentsPictureCarGreenPickup": {
+    "description": "Moments redesign. Name of a photo-style picture: green pickup truck."
+  },
+  "momentsPictureCarOrange": "Orange car",
+  "@momentsPictureCarOrange": {
+    "description": "Moments redesign. Name of a photo-style picture: orange car."
+  },
+  "momentsPictureCarStriped": "Sports car with stripes",
+  "@momentsPictureCarStriped": {
+    "description": "Moments redesign. Name of a photo-style picture: sports car with stripes."
+  },
+  "momentsPictureCarWhiteSuv": "White car",
+  "@momentsPictureCarWhiteSuv": {
+    "description": "Moments redesign. Name of a photo-style picture: white car."
+  },
+  "momentsPictureCarYellow": "Yellow car",
+  "@momentsPictureCarYellow": {
+    "description": "Moments redesign. Name of a photo-style picture: yellow car."
+  },
+  "momentsPictureLandscapeAurora": "Northern lights",
+  "@momentsPictureLandscapeAurora": {
+    "description": "Moments redesign. Name of a photo-style picture: northern lights."
+  },
+  "momentsPictureLandscapeBeach": "Palm tree on a beach",
+  "@momentsPictureLandscapeBeach": {
+    "description": "Moments redesign. Name of a photo-style picture: palm tree on a beach."
+  },
+  "momentsPictureLandscapeCanyon": "Canyon",
+  "@momentsPictureLandscapeCanyon": {
+    "description": "Moments redesign. Name of a photo-style picture: canyon."
+  },
+  "momentsPictureLandscapeCliff": "White cliffs",
+  "@momentsPictureLandscapeCliff": {
+    "description": "Moments redesign. Name of a photo-style picture: white cliffs."
+  },
+  "momentsPictureLandscapeCoral": "Coral reef",
+  "@momentsPictureLandscapeCoral": {
+    "description": "Moments redesign. Name of a photo-style picture: coral reef."
+  },
+  "momentsPictureLandscapeDesert": "Sand dunes",
+  "@momentsPictureLandscapeDesert": {
+    "description": "Moments redesign. Name of a photo-style picture: sand dunes."
+  },
+  "momentsPictureLandscapeForest": "Forest path",
+  "@momentsPictureLandscapeForest": {
+    "description": "Moments redesign. Name of a photo-style picture: forest path."
+  },
+  "momentsPictureLandscapeIceberg": "Iceberg",
+  "@momentsPictureLandscapeIceberg": {
+    "description": "Moments redesign. Name of a photo-style picture: iceberg."
+  },
+  "momentsPictureLandscapeLake": "Lake with a dock",
+  "@momentsPictureLandscapeLake": {
+    "description": "Moments redesign. Name of a photo-style picture: lake with a dock."
+  },
+  "momentsPictureLandscapeRainforest": "Rainforest",
+  "@momentsPictureLandscapeRainforest": {
+    "description": "Moments redesign. Name of a photo-style picture: rainforest."
+  },
+  "momentsPictureLandscapeRange": "Mountain range",
+  "@momentsPictureLandscapeRange": {
+    "description": "Moments redesign. Name of a photo-style picture: mountain range."
+  },
+  "momentsPictureLandscapeRiver": "River",
+  "@momentsPictureLandscapeRiver": {
+    "description": "Moments redesign. Name of a photo-style picture: river."
+  },
+  "momentsPictureLandscapeSavannah": "Acacia tree",
+  "@momentsPictureLandscapeSavannah": {
+    "description": "Moments redesign. Name of a photo-style picture: acacia tree."
+  },
+  "momentsPictureLandscapeSnow": "Cabin in the snow",
+  "@momentsPictureLandscapeSnow": {
+    "description": "Moments redesign. Name of a photo-style picture: cabin in the snow."
+  },
+  "momentsPictureLandscapeSunset": "Sunset over the sea",
+  "@momentsPictureLandscapeSunset": {
+    "description": "Moments redesign. Name of a photo-style picture: sunset over the sea."
+  },
+  "momentsPictureLandscapeVolcano": "Volcano",
+  "@momentsPictureLandscapeVolcano": {
+    "description": "Moments redesign. Name of a photo-style picture: volcano."
+  },
+  "momentsPictureLandscapeWildflowers": "Wildflowers",
+  "@momentsPictureLandscapeWildflowers": {
+    "description": "Moments redesign. Name of a photo-style picture: wildflowers."
+  },
+  "momentsPictureMountainFuji": "Mount Fuji",
+  "@momentsPictureMountainFuji": {
+    "description": "Moments redesign. Name of a photo-style picture: Mount Fuji."
+  },
+  "momentsPictureMountainHills": "Autumn hills",
+  "@momentsPictureMountainHills": {
+    "description": "Moments redesign. Name of a photo-style picture: autumn hills."
+  },
+  "momentsPictureMountainMisty": "Misty hills",
+  "@momentsPictureMountainMisty": {
+    "description": "Moments redesign. Name of a photo-style picture: misty hills."
+  },
+  "momentsPictureMountainPeak": "Snowy mountain",
+  "@momentsPictureMountainPeak": {
+    "description": "Moments redesign. Name of a photo-style picture: snowy mountain."
+  },
+  "momentsPictureMountainRocky": "Rocky mountain",
+  "@momentsPictureMountainRocky": {
+    "description": "Moments redesign. Name of a photo-style picture: rocky mountain."
+  },
+  "momentsPictureMountainValley": "House in the mountains",
+  "@momentsPictureMountainValley": {
+    "description": "Moments redesign. Name of a photo-style picture: house in the mountains."
+  },
+  "momentsPictureFlowerRose": "Pink rose",
+  "@momentsPictureFlowerRose": {
+    "description": "Moments redesign. Name of a photo-style picture: pink rose."
+  },
+  "momentsPictureFlowerAnthurium": "Red anthurium",
+  "@momentsPictureFlowerAnthurium": {
+    "description": "Moments redesign. Name of a photo-style picture: red anthurium."
+  },
+  "momentsPictureFlowerChrysanthemum": "Orange chrysanthemum",
+  "@momentsPictureFlowerChrysanthemum": {
+    "description": "Moments redesign. Name of a photo-style picture: orange chrysanthemum."
+  },
+  "momentsPictureFlowerDelphinium": "Purple delphinium",
+  "@momentsPictureFlowerDelphinium": {
+    "description": "Moments redesign. Name of a photo-style picture: purple delphinium."
+  },
+  "momentsPictureFlowerFrangipani": "White frangipani",
+  "@momentsPictureFlowerFrangipani": {
+    "description": "Moments redesign. Name of a photo-style picture: white frangipani."
+  },
+  "momentsPictureFlowerHibiscus": "Red hibiscus",
+  "@momentsPictureFlowerHibiscus": {
+    "description": "Moments redesign. Name of a photo-style picture: red hibiscus."
+  },
+  "momentsPictureFlowerHydrangea": "Blue hydrangea",
+  "@momentsPictureFlowerHydrangea": {
+    "description": "Moments redesign. Name of a photo-style picture: blue hydrangea."
+  },
+  "momentsPictureFlowerPlumeria": "Pink frangipani",
+  "@momentsPictureFlowerPlumeria": {
+    "description": "Moments redesign. Name of a photo-style picture: pink frangipani."
+  },
+  "momentsPictureFlowerSaraca": "Orange ashoka flowers",
+  "@momentsPictureFlowerSaraca": {
+    "description": "Moments redesign. Name of a photo-style picture: orange ashoka flowers."
+  },
+  "momentsPictureDessertPancakes": "Pancakes",
+  "@momentsPictureDessertPancakes": {
+    "description": "Moments redesign. Name of a photo-style picture: pancakes."
+  },
+  "momentsPictureDessertCaramelCake": "Caramel cake",
+  "@momentsPictureDessertCaramelCake": {
+    "description": "Moments redesign. Name of a photo-style picture: caramel cake."
+  },
+  "momentsPictureDessertCrepe": "Crepes with strawberries",
+  "@momentsPictureDessertCrepe": {
+    "description": "Moments redesign. Name of a photo-style picture: crepes with strawberries."
+  },
+  "momentsPictureDessertMacarons": "Macarons",
+  "@momentsPictureDessertMacarons": {
+    "description": "Moments redesign. Name of a photo-style picture: macarons."
+  },
+  "momentsPictureDessertPastries": "Fruit tarts",
+  "@momentsPictureDessertPastries": {
+    "description": "Moments redesign. Name of a photo-style picture: fruit tarts."
+  },
+  "momentsPictureDessertSundae": "Ice cream sundae",
+  "@momentsPictureDessertSundae": {
+    "description": "Moments redesign. Name of a photo-style picture: ice cream sundae."
+  },
+  "momentsPictureStreetBao": "Steamed buns",
+  "@momentsPictureStreetBao": {
+    "description": "Moments redesign. Name of a photo-style picture: steamed buns."
+  },
+  "momentsPictureStreetBurger": "Hamburger",
+  "@momentsPictureStreetBurger": {
+    "description": "Moments redesign. Name of a photo-style picture: hamburger."
+  },
+  "momentsPictureStreetDumplings": "Steamed dumplings",
+  "@momentsPictureStreetDumplings": {
+    "description": "Moments redesign. Name of a photo-style picture: steamed dumplings."
+  },
+  "momentsPictureStreetPancakeRoll": "Banana crepe",
+  "@momentsPictureStreetPancakeRoll": {
+    "description": "Moments redesign. Name of a photo-style picture: banana crepe."
+  },
+  "momentsPictureStreetPizza": "Slice of pizza",
+  "@momentsPictureStreetPizza": {
+    "description": "Moments redesign. Name of a photo-style picture: slice of pizza."
+  },
+  "momentsPictureStreetRamen": "Noodle soup",
+  "@momentsPictureStreetRamen": {
+    "description": "Moments redesign. Name of a photo-style picture: noodle soup."
+  },
+  "momentsPictureStreetSamosa": "Samosas",
+  "@momentsPictureStreetSamosa": {
+    "description": "Moments redesign. Name of a photo-style picture: samosas."
+  },
+  "momentsPictureStreetSatay": "Chicken skewers",
+  "@momentsPictureStreetSatay": {
+    "description": "Moments redesign. Name of a photo-style picture: chicken skewers."
+  },
+  "momentsPictureStreetTaco": "Tacos",
+  "@momentsPictureStreetTaco": {
+    "description": "Moments redesign. Name of a photo-style picture: tacos."
+  },
+  "momentsPictureStreetTakoyaki": "Takoyaki",
+  "@momentsPictureStreetTakoyaki": {
+    "description": "Moments redesign. Name of a photo-style picture: takoyaki."
+  },
+  "momentsPictureFarmBuffalo": "Water buffalo",
+  "@momentsPictureFarmBuffalo": {
+    "description": "Moments redesign. Name of a photo-style picture: water buffalo."
+  },
+  "momentsPictureFarmDuck": "Duck with ducklings",
+  "@momentsPictureFarmDuck": {
+    "description": "Moments redesign. Name of a photo-style picture: duck with ducklings."
+  },
+  "momentsPictureFarmRooster": "Rooster",
+  "@momentsPictureFarmRooster": {
+    "description": "Moments redesign. Name of a photo-style picture: rooster."
+  },
+  "momentsPictureSafariCheetah": "Cheetah",
+  "@momentsPictureSafariCheetah": {
+    "description": "Moments redesign. Name of a photo-style picture: cheetah."
+  },
+  "momentsPictureSafariCrocodile": "Crocodile",
+  "@momentsPictureSafariCrocodile": {
+    "description": "Moments redesign. Name of a photo-style picture: crocodile."
+  },
+  "momentsPictureSafariJaguar": "Jaguar",
+  "@momentsPictureSafariJaguar": {
+    "description": "Moments redesign. Name of a photo-style picture: jaguar."
+  },
+  "momentsPictureSafariPeacock": "Peacock",
+  "@momentsPictureSafariPeacock": {
+    "description": "Moments redesign. Name of a photo-style picture: peacock."
+  },
+  "momentsPictureSafariPolarBear": "Polar bear",
+  "@momentsPictureSafariPolarBear": {
+    "description": "Moments redesign. Name of a photo-style picture: polar bear."
+  },
+  "momentsPictureSafariRaccoon": "Raccoon",
+  "@momentsPictureSafariRaccoon": {
+    "description": "Moments redesign. Name of a photo-style picture: raccoon."
+  },
+  "momentsPictureSafariRhino": "Rhinoceros",
+  "@momentsPictureSafariRhino": {
+    "description": "Moments redesign. Name of a photo-style picture: rhinoceros."
+  },
+  "momentsPictureSafariTiger": "Tiger",
+  "@momentsPictureSafariTiger": {
+    "description": "Moments redesign. Name of a photo-style picture: tiger."
+  },
+  "momentsPictureSafariTurtle": "Sea turtle",
+  "@momentsPictureSafariTurtle": {
+    "description": "Moments redesign. Name of a photo-style picture: sea turtle."
+  },
+  "momentsPictureSafariWolf": "Wolf",
+  "@momentsPictureSafariWolf": {
+    "description": "Moments redesign. Name of a photo-style picture: wolf."
   }
 }

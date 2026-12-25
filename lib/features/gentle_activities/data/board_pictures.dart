@@ -39,6 +39,35 @@ const momentsLookAlikes = <Set<String>>[
   {'mountain', 'waterfall'},
   {'shop-bell', 'school-bell'},
   {'postbag', 'flour-sack'},
+  // Photo-style pictures, compared side by side at the size of a phone's
+  // smallest tile.
+  {'flower-anthurium', 'flower-hibiscus'},
+  {'flower-chrysanthemum', 'flower-saraca'},
+  {'dessert-crepe', 'dessert-pastries'},
+  {'street-pancake-roll', 'street-pizza'},
+  {'street-dumplings', 'street-takoyaki'},
+  {'street-samosa', 'street-satay'},
+  {'farm-goat', 'farm-horse'},
+  {'farm-buffalo', 'safari-elephant', 'safari-rhino'},
+  {'safari-cheetah', 'safari-jaguar'},
+  {'safari-raccoon', 'safari-wolf'},
+  {'safari-fox', 'safari-squirrel'},
+  {'car-black', 'car-blue-estate'},
+  {'car-orange', 'car-red-small'},
+  {'car-striped', 'car-white-suv'},
+  {
+    'landscape-iceberg',
+    'landscape-range',
+    'landscape-volcano',
+    'mountain-fuji',
+    'mountain-peak',
+    'mountain-rocky',
+  },
+  {'landscape-canyon', 'landscape-desert'},
+  {'landscape-forest', 'landscape-rainforest'},
+  {'landscape-lake', 'landscape-river'},
+  {'landscape-snow', 'mountain-valley'},
+  {'landscape-sunset', 'mountain-misty'},
 ];
 
 /// The first [count] pictures of [from] to put beside [chosen] on one board:

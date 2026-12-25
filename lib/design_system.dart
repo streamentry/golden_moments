@@ -1202,6 +1202,10 @@ const double gmMPhotoMinHeight = 224;
 /// The square photo on the Family photos tile above the scenes.
 const double gmMPhotosTilePicture = 112;
 
+/// Where an upright family photo is cropped to a board tile, from -1 (top) to
+/// 1 (bottom).
+const double gmMPhotoTileAlignY = -0.5;
+
 /// The square picture on the Today's pictures tile above them.
 const double gmMTodayTilePicture = 80;
 

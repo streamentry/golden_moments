@@ -50,6 +50,8 @@ class MomentsPairsView extends StatelessWidget {
     this.showIdeas = true,
     this.previewing = false,
     this.foil = MomentsPairsFoil.none,
+    this.familyPhotos = false,
+    this.onPictureError,
   });
 
   final GentleBoard board;
@@ -89,6 +91,13 @@ class MomentsPairsView extends StatelessWidget {
   /// The foil of a scene with its own sound and movement (DESIGN.md ›
   /// Pictures with sound and movement).
   final MomentsPairsFoil foil;
+
+  /// The pictures are family photos: they fill their tiles, and no name is
+  /// written at any size.
+  final bool familyPhotos;
+
+  /// The picture with this id cannot be shown.
+  final ValueChanged<String>? onPictureError;
 
   /// Whether the conversation idea is open when a board of [tiles] opens: on
   /// an iPad always; on a phone where the open idea fits under the board
@@ -204,6 +213,7 @@ class MomentsPairsView extends StatelessWidget {
                   : gmMTabletTileMaxPortrait,
               form: form,
               space: space,
+              showNames: !familyPhotos,
             );
             final boardWidget = _Board(view: this, metrics: metrics);
             final List<Widget> content;
@@ -575,9 +585,10 @@ class _BoardMetrics {
     required double maxTile,
     required MomentsFormFactor form,
     required _Spacing space,
+    required bool showNames,
   }) {
     // Six tiles on a phone are large enough to carry their names.
-    final named = count == 6 && !form.isTablet;
+    final named = showNames && count == 6 && !form.isTablet;
     double across(int columns, double gap) =>
         (width - gap * (columns - 1)) / columns;
     double nameWidth(int columns) =>
@@ -738,6 +749,10 @@ class _Board extends StatelessWidget {
       foil: view.foil == MomentsPairsFoil.cards,
       nameRoom: metrics.nameRoom,
       small: metrics.tile < gmMBoardTileSmallBelow,
+      fit: view.familyPhotos ? BoxFit.cover : BoxFit.contain,
+      onImageError: view.onPictureError == null
+          ? null
+          : () => view.onPictureError!(picture.id),
     );
   }
 

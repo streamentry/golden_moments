@@ -217,6 +217,23 @@
       ]
     },
     {
+      "id": "moments-photo-style-pictures",
+      "paths": [
+        "assets/images/photo_style/"
+      ],
+      "count": 84,
+      "register": "docs/photo-style-image-sources.json",
+      "recorded": "per image: SHA-256, byte size, SHA-256 of the original and, for 76 of them, the prompt",
+      "source": "Generated with a GPT image tool in December 2026 to take the place of 84 stock photographs. They look like photographs and are not; never call them real photos.",
+      "used_by": "lib/features/gentle_activities/data/moments_photo_style.dart (Picture pairs, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of the tool's terms for commercial use of generated images",
+        "a person's check for vehicle designs, logos or other protected likenesses",
+        "a person's review date"
+      ]
+    },
+    {
       "id": "moments-first-run-illustrations",
       "paths": [
         "assets/images/moments/interest_bread.jpg",

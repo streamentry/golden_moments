@@ -819,10 +819,21 @@ class MomentsPictureTile extends StatelessWidget {
     this.foil = false,
     this.nameRoom,
     this.small = false,
+    this.fit = BoxFit.contain,
+    this.onImageError,
   });
 
   final String label;
   final ImageProvider? image;
+
+  /// The app's own pictures are square. A family photo fills the tile
+  /// ([BoxFit.cover]) and is cropped to it, keeping more of the top of an
+  /// upright photo, where faces usually are.
+  final BoxFit fit;
+
+  /// The picture cannot be shown. Called after the frame, and again each time
+  /// the tile is built.
+  final VoidCallback? onImageError;
   final MomentsTileState state;
   final String semanticsLabel;
   final VoidCallback? onTap;
@@ -869,10 +880,20 @@ class MomentsPictureTile extends StatelessWidget {
             ? const SizedBox.expand()
             : Image(
                 image: image!,
-                fit: BoxFit.contain,
+                fit: fit,
+                alignment: fit == BoxFit.cover
+                    ? const Alignment(0, gmMPhotoTileAlignY)
+                    : Alignment.center,
                 excludeFromSemantics: true,
                 // A missing photo leaves plain paper, never a broken image.
-                errorBuilder: (_, _, _) => const SizedBox.expand(),
+                errorBuilder: (_, _, _) {
+                  if (onImageError case final report?) {
+                    WidgetsBinding.instance.addPostFrameCallback(
+                      (_) => report(),
+                    );
+                  }
+                  return const SizedBox.expand();
+                },
               ),
       ),
     );

@@ -35,6 +35,7 @@ class MomentsSceneListView extends StatelessWidget {
     this.todaysPictures,
     this.familyPhotos,
     this.onSimplePictures,
+    this.onPhotoStyle,
     this.fromCarer = false,
     super.key,
   });
@@ -64,6 +65,10 @@ class MomentsSceneListView extends StatelessWidget {
   /// Opens a theme's simple drawings as a board of their own: one wide tile
   /// first in every theme. Null (Look together) shows no such tile.
   final ValueChanged<MomentsTheme>? onSimplePictures;
+
+  /// Opens a theme's photo-style pictures the same way, from a tile under
+  /// Simple pictures in the themes that have some.
+  final ValueChanged<MomentsTheme>? onPhotoStyle;
 
   @override
   Widget build(BuildContext context) {
@@ -204,6 +209,17 @@ class MomentsSceneListView extends StatelessWidget {
             name: l10n.momentsSimplePictures,
             detail: l10n.momentsPictureCount(group.pictures.length),
             image: AssetImage(group.pictures.first.asset!),
+            onTap: () => open(group),
+          ),
+          const SizedBox(height: gmMTileGap),
+        ],
+        if ((onPhotoStyle, simple) case (final open?, final group?)
+            when group.photoStylePictures.isNotEmpty) ...[
+          MomentsPhotosTile(
+            key: ValueKey('photo-style-${group.id}'),
+            name: l10n.momentsPhotoStyle,
+            detail: l10n.momentsPictureCount(group.photoStylePictures.length),
+            image: AssetImage(group.photoStylePictures.first.asset!),
             onTap: () => open(group),
           ),
           const SizedBox(height: gmMTileGap),

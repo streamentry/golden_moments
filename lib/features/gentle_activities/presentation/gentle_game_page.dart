@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/rendering.dart';
@@ -45,6 +46,8 @@ class GentleGamePage extends StatefulWidget {
     this.breakRound,
     this.breakScene,
     this.soundAndMovement = false,
+    this.familyPhotos = false,
+    this.refreshPictures,
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
         : null,
@@ -105,6 +108,15 @@ class GentleGamePage extends StatefulWidget {
   /// otherwise.
   final bool soundAndMovement;
 
+  /// Moments only: [pictures] are family photos. No name is on the board, one
+  /// that cannot be opened is set aside so the rest stays playable, and the end
+  /// shows one of them large.
+  final bool familyPhotos;
+
+  /// Moments only: read again before Play again, so a photo hidden or removed
+  /// since is not in the next board. With fewer than two left the page closes.
+  final Future<List<ActivityPicture>> Function()? refreshPictures;
+
   /// How long a mismatched pair stays in view before it turns back on its
   /// own. Moments: one second, so the player sees how the game works; the
   /// classic board (null) waits for the next tap.
@@ -122,6 +134,12 @@ class GentleGamePage extends StatefulWidget {
 
 class _GentleGamePageState extends State<GentleGamePage> {
   GentleBoard? _board;
+
+  /// What the boards are made of; see [GentleGamePage.refreshPictures].
+  late List<ActivityPicture> _pictures = widget.pictures;
+
+  /// Family photos that could not be shown.
+  final Set<String> _unreadable = {};
   Timer? _turnBack;
 
   /// A new face-down board is showing its pictures before it turns over.
@@ -159,13 +177,18 @@ class _GentleGamePageState extends State<GentleGamePage> {
   /// before the person has been asked about it.
   bool _resumeSettled = false;
 
+  List<ActivityPicture> get _usable => [
+    for (final picture in _pictures)
+      if (!_unreadable.contains(picture.id)) picture,
+  ];
+
   /// Largest comfortable size no bigger than the pictures available.
   int get _pairs {
     if (gmRedesign) {
       return momentsPairsFor(
         _prefs.pairs,
         tablet: MomentsFormFactor.read(context).isTablet,
-        available: widget.pictures.length,
+        available: _usable.length,
       );
     }
     final fits = GentlePreferences.pairChoices.where(
@@ -229,7 +252,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final session = await widget.sessionStore.load(widget.sessionKey);
     if (session == null || !mounted || !_untouched) return;
     final restored = session.toBoard(
-      availablePictureIds: {for (final p in widget.pictures) p.id},
+      availablePictureIds: {for (final p in _usable) p.id},
       renamed: ActivityPicture.legacyIds,
     );
     if (restored == null) {
@@ -327,6 +350,40 @@ class _GentleGamePageState extends State<GentleGamePage> {
     });
     // A Today round keeps the new layout in place of the old board.
     if (widget.keepUntouchedBoard) _persist();
+  }
+
+  Future<void> _playAgain() async {
+    final refresh = widget.refreshPictures;
+    if (refresh != null) {
+      final fresh = await refresh();
+      if (!mounted) return;
+      _pictures = fresh;
+      if (_usable.length < 2) {
+        await Navigator.of(context).maybePop();
+        return;
+      }
+    }
+    _restart();
+  }
+
+  /// A family photo cannot be opened. A board nobody has touched is laid out
+  /// again without it; otherwise its two tiles join the found ones and the
+  /// rest stays where it is.
+  void _photoFailed(String id) {
+    final board = _board;
+    if (!mounted || board == null || !_unreadable.add(id)) return;
+    if (_untouched && !board.complete && _usable.length >= 2) {
+      setState(_start);
+      return;
+    }
+    if (!board.cards.contains(id) || board.complete) return;
+    final found = board.matchedIndices.isNotEmpty;
+    setState(() => board.setAside(id));
+    _persist();
+    if (board.complete && found) {
+      unawaited(_recordCompletion());
+      widget.onBoardComplete?.call();
+    }
   }
 
   void _tap(int index) {
@@ -459,7 +516,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     }
     final random = Random();
     _idea = random.nextInt(3);
-    final choices = List<ActivityPicture>.of(widget.pictures);
+    final choices = _usable;
     if (!widget.keepPictureOrder) choices.shuffle(random);
     final onBoard = gmRedesign
         ? momentsDifferentPictures(choices, pairs)
@@ -653,7 +710,20 @@ class _GentleGamePageState extends State<GentleGamePage> {
         _ideaOpen ??
         MomentsPairsView.ideaStartsOpen(context, board.cards.length);
     final Widget screen;
-    if (_showEnd && board.complete && !today && theme != null) {
+    if (_showEnd && board.complete && !today && widget.familyPhotos) {
+      final shown = _pictures.where(
+        (p) => board.cards.contains(p.id) && !_unreadable.contains(p.id),
+      );
+      screen = MomentsPairsEndView.familyPhotos(
+        photo: shown.isEmpty ? null : FileImage(File(shown.first.path!)),
+        spoken: shown.isEmpty ? '' : shown.first.label,
+        idea: idea,
+        showIdeas: _showIdeas,
+        onPlayAgain: () => unawaited(_playAgain()),
+        onChooseAnotherTheme: () => Navigator.of(context).maybePop(),
+        onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+      );
+    } else if (_showEnd && board.complete && !today && theme != null) {
       screen = MomentsPairsEndView(
         scene: theme.scene,
         foil: widget.soundAndMovement,
@@ -667,7 +737,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
     } else {
       screen = MomentsPairsView(
         board: board,
-        pictures: {for (final p in widget.pictures) p.id: p},
+        pictures: {for (final p in _pictures) p.id: p},
+        familyPhotos: widget.familyPhotos,
+        onPictureError: widget.familyPhotos ? _photoFailed : null,
         keepVisible: _prefs.keepVisible || _previewing,
         previewing: _previewing,
         idea: idea,
@@ -683,7 +755,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         // theme it carries on to the scene that ends it.
         onCarryOn: today
             ? _finishRound
-            : theme == null
+            : theme == null && !widget.familyPhotos
             ? null
             : () => setState(() => _showEnd = true),
         showIdeas: _showIdeas,
