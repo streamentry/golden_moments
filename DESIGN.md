@@ -1180,11 +1180,17 @@ until somebody chooses. Kept on the device only (`moments_picture_styles_v1`) an
 
 - **First run**, step 3 of 4: "Which pictures do they like?" Several may be chosen; those
   come first and nothing is turned off. Not sure yet clears the others; Not sure yet, nothing
-  or Skip leave the usual order. Steps 2 and 3 have Back. Who finished the first run before
+  or Skip leave the usual order and count as no choice. Steps 2 and 3 have Back. Who finished the first run before
   does not see it again.
 - **Carer area › Picture styles**: a switch for each style, Show first among the ones that are
   on, and Family photos. The last style that is on is locked. Turning a style off deletes
   nothing.
+- **Start follows the choice** (product owner Tuấn, 2026-12-26). Once Photo-style or Simple
+  was chosen to come first (first run or Show first), Start and Start playing open Picture
+  pairs of a theme that has that style, the person's interests first; Today's pictures and the
+  reminder use single pictures of it. With Painted chosen, or nothing chosen, Start is the
+  painted session. A choice is saved as one, because choosing only Photo-style gives the usual
+  order. An unfinished painted session keeps Continue and Restart on Home.
 - **A style that is off is in no activity.** With Painted off, Start on Home opens a theme (the
   person's interests first) instead of a painted session, Today's pictures and the reminder use
   single pictures, and an unfinished painted session is kept but not offered until Painted is
@@ -1293,10 +1299,11 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
 
 ### Home picture and scene shades
 
-- Home shows the first corner picture of the scene Start will play, picked ahead
+- Home shows the first corner picture of the painted scene Start will play, picked ahead
   from the person's interests; with an unfinished session, the first corner of
   that session's scene. Start then opens on exactly that scene (product owner
   Tuấn, 2026-12-14). Before any scene is chosen, the garden scene shows.
+  While Start opens a theme (Picture styles) the painting is decoration.
 - On an iPhone the Home picture is as wide as the screen and shown whole at the
   top (402 × 603), never cropped at the sides; the loading and iOS launch screens
   show it the same way, so nothing moves between them (`MomentsHomePicture`,
@@ -1343,7 +1350,7 @@ then the whole scene, which moves and sounds where it can.
 carer area Done takes the place of Home and returns to the page it came from.
 
 **Today's pictures**: the first corner of three scenes (three single pictures while
-Painted is off) chosen by the date, never a
+Start opens a theme, see Picture styles) chosen by the date, never a
 hidden scene, and not the scene of an unfinished Today session. The same day shows
 the same three. Leaving at any picture saves nothing; Finish records the day in
 History and shows "A lovely moment together." with whether it was saved. Finishing

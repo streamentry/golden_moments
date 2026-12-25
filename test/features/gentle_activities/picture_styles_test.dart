@@ -97,6 +97,84 @@ void main() {
     });
   });
 
+  group('what Start opens', () {
+    const none = MomentsPictureStyles();
+
+    test('is the painted session until somebody chose another style', () {
+      expect(none.startPlaysTheme, isFalse);
+      expect(none.withFirst({}).startPlaysTheme, isFalse);
+      expect(none.withFirst({_painted}).startPlaysTheme, isFalse);
+      // The same order as choosing nothing, but it was chosen.
+      expect(none.withFirst({_photo}).order, none.order);
+      expect(none.withFirst({_photo}).startPlaysTheme, isTrue);
+      expect(none.withFirst({_simple}).startPlaysTheme, isTrue);
+      expect(
+        none.withFirst({_simple}).withFirst({_painted}).startPlaysTheme,
+        isFalse,
+      );
+    });
+
+    test('a switch is not a choice of what comes first', () {
+      expect(none.withStyle(_photo, on: false).startPlaysTheme, isFalse);
+      expect(none.withFamilyPhotos(on: false).startPlaysTheme, isFalse);
+      expect(none.withStyle(_painted, on: false).startPlaysTheme, isTrue);
+      final chosen = none.withFirst({_photo});
+      expect(
+        chosen
+            .withStyle(_simple, on: false)
+            .withFamilyPhotos(on: false)
+            .startPlaysTheme,
+        isTrue,
+      );
+      // With the chosen one off, the next one that is on counts.
+      expect(
+        none
+            .withFirst({_photo})
+            .withStyle(_photo, on: false)
+            .withStyle(_simple, on: false)
+            .startPlaysTheme,
+        isFalse,
+      );
+    });
+
+    test('a choice is saved and read again', () async {
+      const store = PictureStylesStore();
+      await store.change((now) => now.withFirst({_photo}));
+      expect((await store.load()).startPlaysTheme, isTrue);
+    });
+
+    for (final (saved, playsTheme) in [
+      // As earlier builds saved it, without "chosen".
+      ('["photo","simple","painted"],"off":[]', false),
+      ('["photo","simple","painted"],"off":["photo"]', false),
+      ('["simple","photo","painted"],"off":[]', true),
+      ('["photo","painted","simple"],"off":[]', true),
+      ('["painted","photo","simple"],"off":[]', false),
+      ('["photo","simple","painted"],"off":["painted"]', true),
+    ]) {
+      test('saved by an earlier build: $saved', () async {
+        SharedPreferences.setMockInitialValues({
+          PictureStylesStore.storageKey: '{"v":1,"order":$saved,"family":true}',
+        });
+        expect(
+          (await const PictureStylesStore().load()).startPlaysTheme,
+          playsTheme,
+        );
+      });
+    }
+
+    for (final style in [_photo, _simple]) {
+      test('has only themes with ${style.name} pictures once it is chosen', () {
+        final themes = MomentsAvailablePictures(
+          none.withFirst({style}),
+          momentsScenes,
+        ).startThemes();
+        expect(themes.length, greaterThanOrEqualTo(momentsDailyCount));
+        expect({for (final t in themes) t.styles.first}, {style});
+      });
+    }
+  });
+
   group('the pictures of a theme', () {
     test('take the preferred style, or the next that is on and has some', () {
       List<MomentsPictureStyle> of(String id, MomentsPictureStyles styles) =>
@@ -173,6 +251,61 @@ void main() {
           LastGameStore.storageKey: saved,
         });
         expect(await store.load(), isNull);
+      });
+    }
+  });
+
+  group("the day's pictures agree with Start", () {
+    final day = DateTime(2026, 12, 25);
+
+    for (final (name, styles, single) in [
+      ('nothing chosen', const MomentsPictureStyles(), false),
+      (
+        'Painted chosen',
+        const MomentsPictureStyles().withFirst({_painted}),
+        false,
+      ),
+      (
+        'Photo-style chosen',
+        const MomentsPictureStyles().withFirst({_photo}),
+        true,
+      ),
+      (
+        'Simple chosen',
+        const MomentsPictureStyles().withFirst({_simple}),
+        true,
+      ),
+    ]) {
+      test('$name, and the reminder names them', () async {
+        SharedPreferences.setMockInitialValues({
+          PictureStylesStore.storageKey: jsonEncode(styles.toJson()),
+        });
+        final pictures = await const DailyMomentStore().pictures(day);
+        expect(pictures, hasLength(momentsDailyCount));
+        for (final p in pictures) {
+          final asset = p.image.assetName;
+          expect(asset.contains('/scenes/'), !single);
+          if (single) {
+            expect(
+              asset.contains('photo_style/'),
+              styles.order.first == _photo,
+            );
+          }
+        }
+        final l10n = await AppLocalizations.delegate.load(const Locale('en'));
+        // The first reminder is for the day after.
+        final planned = await ReminderScheduler.remindersOf(
+          const ReminderSettings(enabled: true),
+          day,
+          l10n,
+          const NudgeInputs(),
+          redesign: true,
+        );
+        final text = [for (final r in planned) '${r.title} ${r.body}'].join();
+        expect(
+          [for (final s in momentsScenes) s.name(l10n)].any(text.contains),
+          !single,
+        );
       });
     }
   });

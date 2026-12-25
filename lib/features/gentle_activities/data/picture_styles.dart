@@ -25,6 +25,7 @@ class MomentsPictureStyles {
     this.order = MomentsPictureStyle.values,
     this.off = const {},
     this.familyPhotos = true,
+    this.chosen = false,
   });
 
   /// What a saved record says. A part that cannot be understood takes its
@@ -39,14 +40,20 @@ class MomentsPictureStyles {
     ];
     final order = styles(json['order']);
     final off = styles(json['off']).toSet();
+    final all = [
+      ...order,
+      for (final style in MomentsPictureStyle.values)
+        if (!order.contains(style)) style,
+    ];
     return MomentsPictureStyles(
-      order: [
-        ...order,
-        for (final style in MomentsPictureStyle.values)
-          if (!order.contains(style)) style,
-      ],
+      order: all,
       off: off.length == MomentsPictureStyle.values.length ? const {} : off,
       familyPhotos: json['family'] != false,
+      // Records of earlier builds do not say; an order other than the usual
+      // one can only come from a choice.
+      chosen:
+          json['chosen'] == true ||
+          !listEquals(all, MomentsPictureStyle.values),
     );
   }
 
@@ -57,6 +64,10 @@ class MomentsPictureStyles {
   /// Whether the family photos are offered in the activities.
   final bool familyPhotos;
 
+  /// Whether somebody said which style comes first (first run or Show first).
+  /// The order alone cannot tell: Photo-style first is also the usual order.
+  final bool chosen;
+
   /// The styles in use, the one to show first at the front. Never empty.
   List<MomentsPictureStyle> get enabled => [
     for (final style in order)
@@ -64,6 +75,13 @@ class MomentsPictureStyles {
   ];
 
   bool isOn(MomentsPictureStyle style) => !off.contains(style);
+
+  /// Whether Start opens Picture pairs of a theme rather than a painted
+  /// session: Painted is off, or another style was chosen to come first.
+  /// Today's pictures and the reminder show single pictures then.
+  bool get startPlaysTheme =>
+      !isOn(MomentsPictureStyle.painted) ||
+      (chosen && enabled.first != MomentsPictureStyle.painted);
 
   /// Whether [style] may be turned off: the last one on may not.
   bool mayTurnOff(MomentsPictureStyle style) =>
@@ -83,11 +101,12 @@ class MomentsPictureStyles {
             }
           : {...off, style},
       familyPhotos: familyPhotos,
+      chosen: chosen,
     );
   }
 
   /// [first] at the front in their usual order, the others after them as they
-  /// were. Turns nothing on or off.
+  /// were. Turns nothing on or off. Naming none is not a choice.
   MomentsPictureStyles withFirst(Set<MomentsPictureStyle> first) =>
       MomentsPictureStyles(
         order: [
@@ -98,16 +117,23 @@ class MomentsPictureStyles {
         ],
         off: off,
         familyPhotos: familyPhotos,
+        chosen: chosen || first.isNotEmpty,
       );
 
   MomentsPictureStyles withFamilyPhotos({required bool on}) =>
-      MomentsPictureStyles(order: order, off: off, familyPhotos: on);
+      MomentsPictureStyles(
+        order: order,
+        off: off,
+        familyPhotos: on,
+        chosen: chosen,
+      );
 
   Map<String, Object> toJson() => {
     'v': 1,
     'order': [for (final style in order) style.name],
     'off': [for (final style in off) style.name]..sort(),
     'family': familyPhotos,
+    'chosen': chosen,
   };
 
   @override
@@ -115,13 +141,15 @@ class MomentsPictureStyles {
       other is MomentsPictureStyles &&
       listEquals(other.order, order) &&
       setEquals(other.off, off) &&
-      other.familyPhotos == familyPhotos;
+      other.familyPhotos == familyPhotos &&
+      other.chosen == chosen;
 
   @override
   int get hashCode => Object.hash(
     Object.hashAll(order),
     Object.hashAllUnordered(off),
     familyPhotos,
+    chosen,
   );
 }
 
@@ -236,6 +264,20 @@ class MomentsAvailablePictures {
           when pictures.styles.isNotEmpty)
         pictures,
   ];
+
+  /// The themes Start, Today's pictures and the reminder take their pictures
+  /// from while [MomentsPictureStyles.startPlaysTheme]: those that have the
+  /// chosen style. With Painted off every theme counts, each in the first
+  /// style it has.
+  List<MomentsThemePictures> startThemes() {
+    final all = themes();
+    if (!painted) return all;
+    final chosen = [
+      for (final pictures in all)
+        if (pictures.styles.first == styles.enabled.first) pictures,
+    ];
+    return chosen.isEmpty ? all : chosen;
+  }
 }
 
 /// The last game of Picture pairs that was played: a theme and its style, or

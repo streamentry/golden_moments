@@ -78,8 +78,8 @@ class ReminderScheduler {
   }
 
   /// The day's three pictures as `MomentsDailyMomentPage` will show them: the
-  /// painted scenes the carer has not hidden, or single pictures while Painted
-  /// is off.
+  /// painted scenes the carer has not hidden, or single pictures while Start
+  /// plays a theme.
   static Future<DayPictureNames> _dayPictures(
     AppLocalizations l10n,
     MomentsAvailablePictures available,
@@ -89,16 +89,16 @@ class ReminderScheduler {
         ? session.sceneId
         : null;
     List<String> names(DateTime day) => [
-      if (available.painted)
+      if (available.styles.startPlaysTheme)
+        for (final picture in momentsDaySinglePictures(day, available))
+          picture.name(l10n)
+      else
         for (final scene in momentsDailyScenes(
           day,
           available.scenes,
           avoid: avoid,
         ))
-          scene.name(l10n)
-      else
-        for (final picture in momentsDaySinglePictures(day, available))
-          picture.name(l10n),
+          scene.name(l10n),
     ];
     return names;
   }

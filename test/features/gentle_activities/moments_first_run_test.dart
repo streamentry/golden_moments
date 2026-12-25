@@ -783,6 +783,69 @@ void main() {
     }
   }, skip: !gmRedesign);
 
+  for (final (chosen, playsTheme) in [
+    ('Photo-style', true),
+    ('Simple', true),
+    ('Painted', false),
+    ('Not sure yet', false),
+  ]) {
+    for (final unfinished in [false, true]) {
+      testWidgets('Start playing after $chosen'
+          '${unfinished ? ', with a painted session saved before' : ''}', (
+        tester,
+      ) async {
+        if (unfinished) {
+          await const TodayProgressStore().save(
+            const TodayProgress(
+              TodayStep.round2,
+              sceneId: 'garden-pond',
+              seed: 4,
+            ),
+          );
+        }
+        await _pumpHome(tester);
+        await _tap(tester, 'Skip');
+        await _tap(tester, 'Skip');
+        await _tap(tester, chosen);
+        await _tap(
+          tester,
+          chosen == 'Not sure yet' ? 'Continue' : 'Continue · 1 chosen',
+        );
+        await tester.tap(find.text('Start playing'));
+        for (var i = 0; i < 20; i++) {
+          await tester.pump(const Duration(milliseconds: 100));
+        }
+        if (!playsTheme) {
+          final page = tester.widget<TodaySessionPage>(
+            find.byType(TodaySessionPage),
+          );
+          expect(page.resume?.sceneId, unfinished ? 'garden-pond' : null);
+          return;
+        }
+        expect(find.byType(TodaySessionPage), findsNothing);
+        final tiles = tester.widgetList<MomentsPictureTile>(
+          find.byType(MomentsPictureTile),
+        );
+        expect(tiles, isNotEmpty);
+        for (final tile in tiles) {
+          expect(
+            (tile.image! as AssetImage).assetName.contains('photo_style/'),
+            chosen == 'Photo-style',
+          );
+        }
+        if (!unfinished) return;
+        // The painted one waits on Home.
+        expect(
+          (await const TodayProgressStore().load())?.sceneId,
+          'garden-pond',
+        );
+        tester.state<NavigatorState>(find.byType(Navigator).first).pop();
+        await tester.pumpAndSettle();
+        expect(find.text('Continue'), findsOneWidget);
+      }, skip: !gmRedesign);
+    }
+  }
+
   testWidgets('after the hand-over, a break and Go to home show Continue', (
     tester,
   ) async {

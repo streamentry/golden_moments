@@ -12,12 +12,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Today's pictures (`GM_REDESIGN`, once "Daily moment"): the day's three
-/// painted pictures (single ones while Painted is off), one at a time, each
-/// with a question of its theme to ask out loud. It opens from the list of
-/// Look together or from a reminder. Nothing is matched, timed or counted, and
-/// it can be left at any picture; only Finish on the last one records the day
-/// in
-/// History.
+/// painted pictures (single ones while Start plays a theme), one at a time,
+/// each with a question of its theme to ask out loud. It opens from the list
+/// of Look together or from a reminder. Nothing is matched, timed or counted,
+/// and it can be left at any picture; only Finish on the last one records the
+/// day in History.
 ///
 /// Leaving halfway saves nothing: next time it starts at the first picture.
 /// The same day always shows the same three.

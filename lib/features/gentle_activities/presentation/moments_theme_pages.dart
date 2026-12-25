@@ -403,7 +403,7 @@ class _MomentsStartThemePageState extends State<MomentsStartThemePage> {
     final available = await MomentsAvailablePictures.load();
     final interests = await const MomentsFirstRunStore().loadInterests();
     final last = await const LastGameStore().load();
-    final themes = available.themes();
+    final themes = available.startThemes();
     final enjoyed = [
       for (final pictures in themes)
         if (interests.contains(pictures.theme.id)) pictures,

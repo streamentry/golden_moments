@@ -65,6 +65,9 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
   Set<MomentsPictureStyle> _styles = const {};
   bool _notSure = false;
 
+  /// The saving of [_styles]: what opens after the first run depends on it.
+  Future<bool>? _stylesSaved;
+
   @override
   void initState() {
     super.initState();
@@ -116,18 +119,17 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
   /// The chosen styles come first; the others stay on after them. Nothing
   /// chosen is the usual order, also when they came back and changed it.
   void _continueFromStyles(Set<MomentsPictureStyle> chosen) {
-    unawaited(
-      widget.stylesStore.change(
-        (now) => MomentsPictureStyles(
-          off: now.off,
-          familyPhotos: now.familyPhotos,
-        ).withFirst(chosen),
-      ),
+    _stylesSaved = widget.stylesStore.change(
+      (now) => MomentsPictureStyles(
+        off: now.off,
+        familyPhotos: now.familyPhotos,
+      ).withFirst(chosen),
     );
     _go(_Phase.privacy);
   }
 
   Future<void> _start() async {
+    await _stylesSaved;
     // Never throws; if it could not be kept the first run simply shows again
     // next time, which is harmless.
     await widget.store.markDone();

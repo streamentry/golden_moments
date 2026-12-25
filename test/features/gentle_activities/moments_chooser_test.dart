@@ -19,6 +19,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_s
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pictures_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
 import 'package:golden_moments/l10n/fallback_localizations.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -685,6 +686,101 @@ void main() {
       expect(find.text('Choose a theme'), findsOneWidget);
       await _tap(tester, find.text('Home'));
       expect(find.text('Start'), findsOneWidget);
+    });
+
+    for (final style in [
+      MomentsPictureStyle.photo,
+      MomentsPictureStyle.simple,
+    ]) {
+      testWidgets('Start plays a theme in ${style.name} once that was chosen, '
+          'also when what they enjoy has none', (tester) async {
+        // Music has no photo-style pictures.
+        _save(
+          styles: const MomentsPictureStyles().withFirst({style}),
+          interests: ['music'],
+        );
+        await _pumpHome(tester);
+        await _tap(tester, find.text('Start'));
+        final game = tester.widget<MomentsThemeGamePage>(
+          find.byType(MomentsThemeGamePage),
+        );
+        expect(
+          game.pictures.theme.id == 'music',
+          style == MomentsPictureStyle.simple,
+        );
+        expect(
+          _assets(tester),
+          everyElement(
+            style == MomentsPictureStyle.photo
+                ? contains('photo_style/')
+                : isNot(contains('photo_style/')),
+          ),
+        );
+      });
+    }
+
+    testWidgets('Start follows Show first when it is changed later', (
+      tester,
+    ) async {
+      Future<void> showFirst(MomentsPictureStyle style) async {
+        await _pump(
+          tester,
+          const MomentsPictureStylesPage(photoDirectory: _noPhotos),
+        );
+        await _tap(tester, find.byKey(ValueKey('first-${style.name}')));
+        await _pumpHome(tester);
+        await tester.tap(find.text('Start'));
+        for (var i = 0; i < 10; i++) {
+          await tester.pump(const Duration(milliseconds: 100));
+        }
+      }
+
+      await _pumpHome(tester);
+      await tester.tap(find.text('Start'));
+      for (var i = 0; i < 10; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      expect(find.byType(TodaySessionPage), findsOneWidget);
+      // Finished, so that Home has Start again and not Continue.
+      await tester.pumpWidget(const SizedBox());
+      await TodaySessionPage.reset();
+      // It is marked already, and a tap on it says so.
+      await showFirst(MomentsPictureStyle.photo);
+      expect(find.byType(MomentsThemeGamePage), findsOneWidget);
+      await showFirst(MomentsPictureStyle.painted);
+      expect(find.byType(TodaySessionPage), findsOneWidget);
+    });
+
+    testWidgets('an unfinished painted session keeps Continue and Restart '
+        'when another style is chosen', (tester) async {
+      for (final button in ['Continue', 'Restart']) {
+        _save(
+          styles: const MomentsPictureStyles().withFirst({
+            MomentsPictureStyle.simple,
+          }),
+        );
+        await const TodayProgressStore().save(
+          const TodayProgress(
+            TodayStep.round2,
+            sceneId: 'garden-pond',
+            seed: 4,
+          ),
+        );
+        await _pumpHome(tester);
+        expect(find.text('Start'), findsNothing);
+        await tester.tap(find.text(button));
+        for (var i = 0; i < 10; i++) {
+          await tester.pump(const Duration(milliseconds: 100));
+        }
+        final page = tester.widget<TodaySessionPage>(
+          find.byType(TodaySessionPage),
+        );
+        expect(
+          button == 'Continue' ? page.resume?.sceneId : page.scene?.id,
+          'garden-pond',
+        );
+        await tester.pumpWidget(const SizedBox());
+      }
     });
 
     testWidgets('an unfinished board of an earlier version comes back, with '

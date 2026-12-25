@@ -89,8 +89,9 @@ List<MomentsDayPicture> momentsDaySceneList(List<MomentsScene> scenes) {
   ];
 }
 
-/// The three pictures of [day] while Painted is off: single pictures of the
-/// style each theme shows first, from three themes, by the same fixed order of
+/// The three pictures of [day] while Start plays a theme
+/// ([MomentsPictureStyles.startPlaysTheme]): single pictures of the style
+/// each theme shows first, from three themes, by the same fixed order of
 /// the day as the scenes ([momentsDailyOrder]). Nothing has to be saved for
 /// them, and the reminders can name those of a day to come.
 List<MomentsDayPicture> momentsDaySinglePictures(
@@ -98,7 +99,7 @@ List<MomentsDayPicture> momentsDaySinglePictures(
   MomentsAvailablePictures available,
 ) {
   final all = [
-    for (final pictures in available.themes())
+    for (final pictures in available.startThemes())
       if (pictures.styles.first case final style)
         for (final picture in pictures.pictures(style))
           (
@@ -151,9 +152,9 @@ class DailyMomentStore {
       stylesStore: styles,
       scenePreferencesStore: scenePreferences,
     );
-    return available.painted
-        ? momentsDaySceneList(await (keep ? open(day) : peek(day)))
-        : momentsDaySinglePictures(day, available);
+    return available.styles.startPlaysTheme
+        ? momentsDaySinglePictures(day, available)
+        : momentsDaySceneList(await (keep ? open(day) : peek(day)));
   }
 
   /// The three scenes of [day], without saving anything.
