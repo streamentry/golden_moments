@@ -58,6 +58,7 @@ ICON_ORDER = [
     # Buttons
     ("play",         "play"),
     ("themes",       "themes"),
+    ("pictures",     "pictures"),
 ]
 
 SUPPORTED_CMDS = frozenset("MLHVCAZ")

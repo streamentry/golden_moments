@@ -47,6 +47,10 @@ class GentleGamePage extends StatefulWidget {
     this.breakScene,
     this.soundAndMovement = false,
     this.familyPhotos = false,
+    this.earlierPictures = const [],
+    this.onThemes,
+    this.onPictures,
+    this.onDone,
     this.refreshPictures,
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
@@ -87,8 +91,7 @@ class GentleGamePage extends StatefulWidget {
   final bool keepPictureOrder;
 
   /// Picture pairs of a theme (Moments only): its ideas, its cover for the
-  /// break and for the end, and its name in "The garden pictures are
-  /// together again."
+  /// break and its name in "The flower pictures are together again."
   final MomentsTheme? theme;
 
   /// Moments only: the conversation ideas to show; otherwise the theme's,
@@ -112,6 +115,22 @@ class GentleGamePage extends StatefulWidget {
   /// that cannot be opened is set aside so the rest stays playable, and the end
   /// shows one of them large.
   final bool familyPhotos;
+
+  /// Moments only: pictures that are no longer among [pictures] but may be on
+  /// an unfinished board saved by an earlier version. They only bring that
+  /// board back; a new one never uses them.
+  final List<ActivityPicture> earlierPictures;
+
+  /// Moments only: Themes at the end; the page underneath when null.
+  final VoidCallback? onThemes;
+
+  /// Moments only: Pictures at the end, to play the theme with other ones.
+  /// Null when it has no others.
+  final VoidCallback? onPictures;
+
+  /// Moments only: opened from the carer area, the end has Done, which
+  /// returns there, in place of Home.
+  final VoidCallback? onDone;
 
   /// Moments only: read again before Play again, so a photo hidden or removed
   /// since is not in the next board. With fewer than two left the page closes.
@@ -252,7 +271,10 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final session = await widget.sessionStore.load(widget.sessionKey);
     if (session == null || !mounted || !_untouched) return;
     final restored = session.toBoard(
-      availablePictureIds: {for (final p in _usable) p.id},
+      availablePictureIds: {
+        for (final p in _usable) p.id,
+        for (final p in widget.earlierPictures) p.id,
+      },
       renamed: ActivityPicture.legacyIds,
     );
     if (restored == null) {
@@ -710,34 +732,40 @@ class _GentleGamePageState extends State<GentleGamePage> {
         _ideaOpen ??
         MomentsPairsView.ideaStartsOpen(context, board.cards.length);
     final Widget screen;
-    if (_showEnd && board.complete && !today && widget.familyPhotos) {
-      final shown = _pictures.where(
-        (p) => board.cards.contains(p.id) && !_unreadable.contains(p.id),
-      );
-      screen = MomentsPairsEndView.familyPhotos(
-        photo: shown.isEmpty ? null : FileImage(File(shown.first.path!)),
-        spoken: shown.isEmpty ? '' : shown.first.label,
+    final onBoard = {
+      for (final p in widget.earlierPictures) p.id: p,
+      for (final p in _pictures) p.id: p,
+    };
+    if (_showEnd &&
+        board.complete &&
+        !today &&
+        (widget.familyPhotos || theme != null)) {
+      // One of the pictures just put together.
+      final shown = [
+        for (final id in board.cards)
+          if (onBoard[id] case final picture? when !_unreadable.contains(id))
+            picture,
+      ].firstOrNull;
+      screen = MomentsPairsEndView(
+        picture: switch (shown) {
+          ActivityPicture(:final path?) => FileImage(File(path)),
+          ActivityPicture(:final asset?) => AssetImage(asset),
+          _ => null,
+        },
+        spoken: shown?.localizedLabel(l10n) ?? '',
+        themeName: widget.familyPhotos ? null : theme?.shortName(l10n),
         idea: idea,
         showIdeas: _showIdeas,
         onPlayAgain: () => unawaited(_playAgain()),
-        onChooseAnotherTheme: () => Navigator.of(context).maybePop(),
+        onThemes: widget.onThemes ?? () => Navigator.of(context).maybePop(),
+        onPictures: widget.onPictures,
         onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
-      );
-    } else if (_showEnd && board.complete && !today && theme != null) {
-      screen = MomentsPairsEndView(
-        scene: theme.scene,
-        foil: widget.soundAndMovement,
-        themeName: theme.shortName(l10n),
-        idea: idea,
-        showIdeas: _showIdeas,
-        onPlayAgain: _restart,
-        onChooseAnotherTheme: () => Navigator.of(context).maybePop(),
-        onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+        onDone: widget.onDone,
       );
     } else {
       screen = MomentsPairsView(
         board: board,
-        pictures: {for (final p in _pictures) p.id: p},
+        pictures: onBoard,
         familyPhotos: widget.familyPhotos,
         onPictureError: widget.familyPhotos ? _photoFailed : null,
         keepVisible: _prefs.keepVisible || _previewing,

@@ -1,11 +1,13 @@
 import 'dart:convert';
 
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/utils/prefs_order.dart';
+import 'package:material_ui/material_ui.dart' show AssetImage;
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// How many pictures a Daily moment has.
@@ -69,6 +71,58 @@ List<String Function(AppLocalizations)> momentsDailyIdeas(
   ];
 }
 
+/// One of the day's three pictures as it is shown and named.
+class MomentsDayPicture {
+  const new({required this.image, required this.name, required this.idea});
+
+  final AssetImage image;
+  final String Function(AppLocalizations) name;
+  final String Function(AppLocalizations) idea;
+}
+
+/// The day's [scenes] as pictures: the first corner of each, with its name.
+List<MomentsDayPicture> momentsDaySceneList(List<MomentsScene> scenes) {
+  final ideas = momentsDailyIdeas(scenes);
+  return [
+    for (final (i, scene) in scenes.indexed)
+      MomentsDayPicture(image: scene.corner1, name: scene.name, idea: ideas[i]),
+  ];
+}
+
+/// The three pictures of [day] while Painted is off: single pictures of the
+/// style each theme shows first, from three themes, by the same fixed order of
+/// the day as the scenes ([momentsDailyOrder]). Nothing has to be saved for
+/// them, and the reminders can name those of a day to come.
+List<MomentsDayPicture> momentsDaySinglePictures(
+  DateTime day,
+  MomentsAvailablePictures available,
+) {
+  final all = [
+    for (final pictures in available.themes())
+      if (pictures.styles.first case final style)
+        for (final picture in pictures.pictures(style))
+          (
+            order: momentsDailyOrder(day, '${style.name}-${picture.id}'),
+            theme: pictures.theme,
+            picture: picture,
+          ),
+  ]..sort((a, b) => a.order.compareTo(b.order));
+  final themes = <String>{};
+  final ids = <String>{};
+  return [
+    for (final (:theme, :picture, order: _) in all)
+      if (themes.length < momentsDailyCount &&
+          !ids.contains(picture.id) &&
+          themes.add(theme.id) &&
+          ids.add(picture.id))
+        MomentsDayPicture(
+          image: AssetImage(picture.asset!),
+          name: picture.localizedLabel,
+          idea: theme.pictureIdeas[themes.length % theme.pictureIdeas.length],
+        ),
+  ];
+}
+
 /// Keeps the three scenes of the day, so opening Daily moment again shows
 /// the same ones even after a Today session or a hidden scene.
 ///
@@ -78,12 +132,29 @@ class DailyMomentStore {
   const new({
     this.scenePreferences = const ScenePreferencesStore(),
     this.today = const TodayProgressStore(),
+    this.styles = const PictureStylesStore(),
   });
 
   final ScenePreferencesStore scenePreferences;
   final TodayProgressStore today;
+  final PictureStylesStore styles;
 
   static const storageKey = 'moments_daily_scenes_v1';
+
+  /// The pictures of [day] as Today's pictures shows them. With [keep] the
+  /// painted ones stay the same for the rest of the day.
+  Future<List<MomentsDayPicture>> pictures(
+    DateTime day, {
+    bool keep = false,
+  }) async {
+    final available = await MomentsAvailablePictures.load(
+      stylesStore: styles,
+      scenePreferencesStore: scenePreferences,
+    );
+    return available.painted
+        ? momentsDaySceneList(await (keep ? open(day) : peek(day)))
+        : momentsDaySinglePictures(day, available);
+  }
 
   /// The three scenes of [day], without saving anything.
   Future<List<MomentsScene>> peek(DateTime day) async {

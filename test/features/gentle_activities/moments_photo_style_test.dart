@@ -10,7 +10,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_photo_sty
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/l10n/fallback_localizations.dart';
 import 'package:golden_moments/l10n/l10n.dart';

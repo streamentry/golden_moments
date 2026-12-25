@@ -8,9 +8,9 @@ import 'package:golden_moments/features/gentle_activities/data/family_album.dart
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/photo_annotations.dart';
 import 'package:golden_moments/features/gentle_activities/data/photo_importer.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/shared/moments/moments.dart';

@@ -6,6 +6,7 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_info_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
@@ -15,6 +16,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_h
 import 'package:golden_moments/features/gentle_activities/presentation/moments_history_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_library_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_styles_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_plan_page.dart';
 import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
@@ -41,6 +43,7 @@ class MomentsCarerAreaPage extends StatefulWidget {
     this.preferencesStore = const GentlePreferencesStore(),
     this.ideasStore = const ConversationIdeasStore(),
     this.firstRunStore = const MomentsFirstRunStore(),
+    this.stylesStore = const PictureStylesStore(),
     this.reminderStore = const ReminderSettingsStore(),
     this.countPhotos = countFamilyPhotos,
     this.photoDirectory = appFamilyPhotoDirectory,
@@ -53,6 +56,7 @@ class MomentsCarerAreaPage extends StatefulWidget {
   final GentlePreferencesStore preferencesStore;
   final ConversationIdeasStore ideasStore;
   final MomentsFirstRunStore firstRunStore;
+  final PictureStylesStore stylesStore;
   final ReminderSettingsStore reminderStore;
   final Future<int> Function() countPhotos;
   final Future<Directory> Function() photoDirectory;
@@ -65,6 +69,7 @@ class MomentsCarerAreaPage extends StatefulWidget {
 /// The Moments pages that open in the right pane of the iPad split view.
 enum _Pane {
   supportLevel,
+  pictureStyles,
   conversationIdeas,
   interests,
   library,
@@ -89,6 +94,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
   bool _wasSplit = false;
   GentlePreferences? _prefs;
   bool? _ideas;
+  MomentsPictureStyles? _styles;
   List<String>? _interests;
   int? _photos;
   bool? _reminders;
@@ -104,6 +110,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
   Future<void> _load() async {
     final prefs = await widget.preferencesStore.load();
     final ideas = await widget.ideasStore.load();
+    final styles = await widget.stylesStore.load();
     final interests = await widget.firstRunStore.loadInterests();
     int? photos;
     try {
@@ -123,6 +130,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
     setState(() {
       _prefs = prefs;
       _ideas = ideas;
+      _styles = styles;
       _interests = interests;
       _photos = photos;
       _reminders = reminders;
@@ -239,10 +247,29 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
     unawaited(_load());
   }
 
+  /// The reminders name the pictures of their day, which may be others now.
+  void _refreshReminders() {
+    if (!widget.showReminder) return;
+    unawaited(
+      ReminderScheduler(
+        native: widget.native,
+        store: widget.reminderStore,
+      ).refresh(context.l10n),
+    );
+  }
+
   /// The page of a row; the same one on a phone and in the pane.
   Widget _page(_Pane pane) => switch (pane) {
     _Pane.supportLevel => MomentsSupportLevelPage(
       onChanged: () => unawaited(_load()),
+    ),
+    _Pane.pictureStyles => MomentsPictureStylesPage(
+      store: widget.stylesStore,
+      photoDirectory: widget.photoDirectory,
+      onChanged: () {
+        unawaited(_load());
+        _refreshReminders();
+      },
     ),
     _Pane.conversationIdeas => MomentsConversationIdeasPage(
       onChanged: () => unawaited(_load()),
@@ -251,19 +278,7 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
       store: widget.firstRunStore,
       onChanged: () => unawaited(_load()),
     ),
-    _Pane.library => MomentsLibraryPage(
-      onShownChanged: () {
-        // The reminders name the pictures of their day.
-        if (widget.showReminder) {
-          unawaited(
-            ReminderScheduler(
-              native: widget.native,
-              store: widget.reminderStore,
-            ).refresh(context.l10n),
-          );
-        }
-      },
-    ),
+    _Pane.library => MomentsLibraryPage(onShownChanged: _refreshReminders),
     _Pane.photos => MomentsPhotosPage(
       directory: widget.photoDirectory,
       onChanged: () => unawaited(_load()),
@@ -327,6 +342,16 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
                     prefs,
                     tablet: MomentsFormFactor.from(context).isTablet,
                   ),
+            split: split,
+          ),
+          _row(
+            _Pane.pictureStyles,
+            title: l10n.momentsPictureStyles,
+            icon: GmMIcon.pictures,
+            value: switch (_styles) {
+              final styles? => l10n.momentsStylesOn(styles.enabled.length),
+              null => null,
+            },
             split: split,
           ),
           _row(

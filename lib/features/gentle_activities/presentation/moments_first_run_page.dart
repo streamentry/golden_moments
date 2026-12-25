@@ -4,6 +4,7 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_interests.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
 import 'package:golden_moments/features/home/presentation/moments_loading_view.dart';
@@ -12,14 +13,15 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Where the first run has got to.
-enum _Phase { loading, whoPlays, interests, privacy, done }
+enum _Phase { loading, whoPlays, interests, styles, privacy, done }
 
 /// Shows the first run (`GM_REDESIGN`) instead of [home] until it has been
 /// finished, then [home] itself, so the player's Home is what lies underneath
 /// once play starts.
 ///
-/// Three steps: who plays, what they enjoy, what stays on the device. Skip on
-/// the first two only moves on. "Start playing" is the one thing that
+/// Four steps: who plays, what they enjoy, which pictures they like, what
+/// stays on the device. Skip on the first three only moves on, and the second
+/// and third have Back. "Start playing" is the one thing that
 /// finishes it: it saves the done flag, shows [home] and calls
 /// [onStartPlaying] (which opens the first round on top of it). When
 /// [enabled] is false the gate is invisible and [home] shows at once.
@@ -31,6 +33,7 @@ class MomentsFirstRunGate extends StatefulWidget {
     this.enabled = gmRedesign,
     this.homeReady = true,
     this.store = const MomentsFirstRunStore(),
+    this.stylesStore = const PictureStylesStore(),
     this.photosPageBuilder = _familyPhotosPage,
   });
 
@@ -43,6 +46,7 @@ class MomentsFirstRunGate extends StatefulWidget {
   /// Only Home waits; the first run's own steps never do.
   final bool homeReady;
   final MomentsFirstRunStore store;
+  final PictureStylesStore stylesStore;
 
   /// The page "Add family photos" opens; replaceable in tests.
   final Widget Function() photosPageBuilder;
@@ -58,6 +62,8 @@ Widget _familyPhotosPage() => Builder(
 class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
   late _Phase _phase = widget.enabled ? _Phase.loading : _Phase.done;
   List<String> _interests = const [];
+  Set<MomentsPictureStyle> _styles = const {};
+  bool _notSure = false;
 
   @override
   void initState() {
@@ -91,6 +97,33 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
 
   void _continueFromInterests() {
     unawaited(widget.store.saveInterests(_interests));
+    _go(_Phase.styles);
+  }
+
+  void _toggleStyle(MomentsPictureStyle style) => setState(() {
+    _notSure = false;
+    _styles = {
+      for (final other in MomentsPictureStyle.values)
+        if ((other == style) != _styles.contains(other)) other,
+    };
+  });
+
+  void _toggleNotSure() => setState(() {
+    _notSure = !_notSure;
+    _styles = const {};
+  });
+
+  /// The chosen styles come first; the others stay on after them. Nothing
+  /// chosen is the usual order, also when they came back and changed it.
+  void _continueFromStyles(Set<MomentsPictureStyle> chosen) {
+    unawaited(
+      widget.stylesStore.change(
+        (now) => MomentsPictureStyles(
+          off: now.off,
+          familyPhotos: now.familyPhotos,
+        ).withFirst(chosen),
+      ),
+    );
     _go(_Phase.privacy);
   }
 
@@ -143,7 +176,18 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
           selected: _interests,
           onToggle: _toggle,
           onContinue: _continueFromInterests,
-          onSkip: () => _go(_Phase.privacy),
+          onSkip: () => _go(_Phase.styles),
+          onBack: () => _go(_Phase.whoPlays),
+        );
+      case _Phase.styles:
+        return MomentsStylesView(
+          selected: _styles,
+          notSure: _notSure,
+          onToggle: _toggleStyle,
+          onNotSure: _toggleNotSure,
+          onContinue: () => _continueFromStyles(_styles),
+          onSkip: () => _continueFromStyles(const {}),
+          onBack: () => _go(_Phase.interests),
         );
       case _Phase.privacy:
         return _playerTheme(

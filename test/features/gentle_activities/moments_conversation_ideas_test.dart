@@ -7,9 +7,9 @@ import 'package:golden_moments/features/gentle_activities/data/today_session.dar
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_settings_pages.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_look_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';

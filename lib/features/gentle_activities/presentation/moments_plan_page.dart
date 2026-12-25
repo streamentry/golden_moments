@@ -4,7 +4,7 @@ import 'dart:io';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/wellbeing/data/routines.dart';
 import 'package:golden_moments/l10n/l10n.dart';

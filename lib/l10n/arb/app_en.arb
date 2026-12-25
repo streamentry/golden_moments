@@ -2329,17 +2329,17 @@
   "@momentsMoreThemes": {
     "description": "Moments redesign. Button on the theme picker: shows the next four themes."
   },
-  "momentsThemeGarden": "In the garden",
+  "momentsThemeGarden": "Flowers",
   "@momentsThemeGarden": {
-    "description": "Moments redesign. Theme name."
+    "description": "Moments redesign. Name of the theme with flowers and garden things. Short; also an interest to choose."
   },
-  "momentsThemeKitchen": "Kitchen",
+  "momentsThemeKitchen": "Food",
   "@momentsThemeKitchen": {
-    "description": "Moments redesign. Theme name."
+    "description": "Moments redesign. Name of the theme with food and the kitchen. Short; also an interest to choose."
   },
-  "momentsThemeSeaside": "At the seaside",
+  "momentsThemeSeaside": "Places",
   "@momentsThemeSeaside": {
-    "description": "Moments redesign. Theme name."
+    "description": "Moments redesign. Name of the theme with places and scenery: mountains, the sea, forests. Short."
   },
   "momentsThemeMusic": "Music",
   "@momentsThemeMusic": {
@@ -2624,18 +2624,6 @@
   "@momentsWhatEnjoyLine": {
     "description": "Moments redesign. First run step 2: line under the title."
   },
-  "momentsInterestFood": "Food, cooking",
-  "@momentsInterestFood": {
-    "description": "Moments redesign. First run step 2 tile for the Kitchen theme."
-  },
-  "momentsInterestCars": "Cars, travel",
-  "@momentsInterestCars": {
-    "description": "Moments redesign. First run step 2 tile for the Cars and travel theme."
-  },
-  "momentsInterestGarden": "Garden",
-  "@momentsInterestGarden": {
-    "description": "Moments redesign. First run step 2 tile for the Garden theme."
-  },
   "momentsContinueChosen": "Continue · {count} chosen",
   "@momentsContinueChosen": {
     "description": "Moments redesign. First run step 2 button once some themes are chosen. Placeholder: how many.",
@@ -2708,15 +2696,15 @@
       }
     }
   },
-  "momentsThemeShortGarden": "garden",
+  "momentsThemeShortGarden": "flower",
   "@momentsThemeShortGarden": {
     "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
   },
-  "momentsThemeShortKitchen": "kitchen",
+  "momentsThemeShortKitchen": "food",
   "@momentsThemeShortKitchen": {
     "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
   },
-  "momentsThemeShortSeaside": "seaside",
+  "momentsThemeShortSeaside": "scenery",
   "@momentsThemeShortSeaside": {
     "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
   },
@@ -4427,10 +4415,6 @@
   "@momentsSmallestPictures": {
     "description": "Moments redesign. Support level page: one line under the largest number; with that many pictures each one is smallest."
   },
-  "momentsSimplePictures": "Simple pictures",
-  "@momentsSimplePictures": {
-    "description": "Moments redesign. Choose a scene, Picture pairs: tile that opens a theme’s plain drawings of single things, as opposed to painted scenes."
-  },
   "momentsTodaysPictures": "Today’s pictures",
   "@momentsTodaysPictures": {
     "description": "Moments redesign. The day’s three pictures: a card in Look together, the line above each picture, the name in History and in a reminder (“This morning: Today’s pictures”)."
@@ -4734,5 +4718,90 @@
   "momentsPictureSafariWolf": "Wolf",
   "@momentsPictureSafariWolf": {
     "description": "Moments redesign. Name of a photo-style picture: wolf."
+  },
+  "momentsFirstThemes": "First themes",
+  "@momentsFirstThemes": {
+    "description": "Moments redesign. Theme chooser. Button in place of “More themes” on the last group: goes back to the first four themes."
+  },
+  "momentsPictures": "Pictures",
+  "@momentsPictures": {
+    "description": "Moments redesign. End of a round. Button, short: play the same theme with other pictures."
+  },
+  "momentsWhichPictures": "Which pictures?",
+  "@momentsWhichPictures": {
+    "description": "Moments redesign. Title of the page where one picks the kind of pictures (photo-style, simple or painted) for a theme."
+  },
+  "momentsJustPlayed": "Just played",
+  "@momentsJustPlayed": {
+    "description": "Moments redesign. Which pictures page: under the kind of pictures the last round had."
+  },
+  "momentsStyleSimple": "Simple",
+  "@momentsStyleSimple": {
+    "description": "Moments redesign. A kind of picture: simple drawings with bold outlines. Short."
+  },
+  "momentsStylePainted": "Painted",
+  "@momentsStylePainted": {
+    "description": "Moments redesign. A kind of picture: painted scenes with more detail. Short."
+  },
+  "momentsStyleNotSure": "Not sure yet",
+  "@momentsStyleNotSure": {
+    "description": "Moments redesign. First run: the choice for someone who does not know yet which kind of pictures the person likes. Short."
+  },
+  "momentsStylesTitle": "Which pictures do they like?",
+  "@momentsStylesTitle": {
+    "description": "Moments redesign. First run step 3 title. “They” is the person who plays."
+  },
+  "momentsStylesTitleLine": "Choose any. You can change this later.",
+  "@momentsStylesTitleLine": {
+    "description": "Moments redesign. First run step 3: one line under the title. Several may be chosen."
+  },
+  "momentsPictureStyles": "Picture styles",
+  "@momentsPictureStyles": {
+    "description": "Moments redesign. Carer area: row and page title for which kinds of pictures the activities use."
+  },
+  "momentsStylesOn": "{count, plural, =1{1 style on} other{{count} styles on}}",
+  "@momentsStylesOn": {
+    "description": "Moments redesign. Carer area: value of the Picture styles row, how many kinds of pictures are turned on. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPictureStylesLine": "Turn off anything they don’t enjoy. Nothing is deleted.",
+  "@momentsPictureStylesLine": {
+    "description": "Moments redesign. Picture styles page: one line under the title. “They” is the person who plays."
+  },
+  "momentsPictureStyle": "Picture style",
+  "@momentsPictureStyle": {
+    "description": "Moments redesign. Picture styles page: heading above the three switches."
+  },
+  "momentsStylePhotoLine": "Look like real photos.",
+  "@momentsStylePhotoLine": {
+    "description": "Moments redesign. Under “Photo-style”: these pictures look like photos but are not real photos."
+  },
+  "momentsStyleSimpleLine": "One clear thing, bold outlines.",
+  "@momentsStyleSimpleLine": {
+    "description": "Moments redesign. Under “Simple”: what these pictures are like."
+  },
+  "momentsStylePaintedLine": "More detail to look at.",
+  "@momentsStylePaintedLine": {
+    "description": "Moments redesign. Under “Painted”: what these pictures are like."
+  },
+  "momentsOneStyleOn": "One style always stays on.",
+  "@momentsOneStyleOn": {
+    "description": "Moments redesign. Picture styles page: note under the three switches."
+  },
+  "momentsShowFirst": "Show first",
+  "@momentsShowFirst": {
+    "description": "Moments redesign. Picture styles page: heading above the choice of which kind of pictures comes first."
+  },
+  "momentsAlsoShow": "Also show",
+  "@momentsAlsoShow": {
+    "description": "Moments redesign. Picture styles page: heading above the switch for family photos."
+  },
+  "momentsPaintedScenes": "Painted scenes",
+  "@momentsPaintedScenes": {
+    "description": "Moments redesign. Theme chooser: the last card, which opens the list of every painted scene with the favorites first."
   }
 }

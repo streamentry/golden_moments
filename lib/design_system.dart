@@ -1088,8 +1088,11 @@ const double gmMTabletTileMaxLandscape = 280;
 const double gmMCarerListWidth = 380;
 // The bar at the start edge of the row whose page is open beside the list.
 const double gmMCarerCurrentBar = 4;
-// "More themes" never stretches past this.
-const double gmMThemeMoreMaxWidth = 400;
+// Theme chooser: a card's picture is square where there is room and at least
+// this tall; the page scrolls rather than make it shorter. The name under it
+// keeps this much height.
+const double gmMThemePictureMin = 88;
+const double gmMThemeNameMin = 46;
 // Carer pages: the bar under the status bar that holds Back or Done, the
 // link centred in it.
 const double gmMCarerNavHeight = 60;
@@ -1100,6 +1103,8 @@ const double gmMChoiceFigure = 148;
 // First-run interest tile: the picture band's height (the picture is shown
 // whole on cream inside it).
 const double gmMInterestPhoto = 104;
+// First-run style tile on a phone: the band its picture fills.
+const double gmMStylePhoto = 120;
 // Shade over the top of a scene so the status bar and chips stay legible.
 const double gmMSceneShadeOpacity = 0.6;
 // Player Home (hi-fi 2a): the scene shade under the status bar and the chip

@@ -27,6 +27,7 @@ class MomentsPictureView extends StatefulWidget {
     super.key,
     this.livePicture,
     this.foil = false,
+    this.framed = false,
   });
 
   final ImageProvider picture;
@@ -61,6 +62,10 @@ class MomentsPictureView extends StatefulWidget {
   /// The scene has its own sound and movement: the picture gets the foil.
   final bool foil;
 
+  /// A picture of one thing (simple or photo-style): shown whole in a frame,
+  /// not cut to fill the top of the screen as a painted scene is.
+  final bool framed;
+
   @override
   State<MomentsPictureView> createState() => _MomentsPictureViewState();
 }
@@ -85,8 +90,28 @@ class _MomentsPictureViewState extends State<MomentsPictureView> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final last = widget.index == widget.count - 1;
+    final phone = !MomentsFormFactor.from(context).isTablet;
     return MomentsSceneLayout(
       scene: widget.picture,
+      sceneBackground: !widget.framed
+          ? null
+          : phone
+          ? scheme.surface
+          : scheme.surfaceContainerLowest,
+      pictureArea: !widget.framed
+          ? null
+          : MomentsOnSheet(
+              // Only a phone's page is the colour of the buttons.
+              active: phone,
+              child: MomentsPhotoArea(
+                photo: widget.picture,
+                spoken: widget.spoken,
+                exit: widget.exit,
+                closerLabel: l10n.momentsLookCloser,
+                onCloser: _lookCloser,
+                framed: true,
+              ),
+            ),
       livePicture: widget.livePicture,
       sceneLabel: widget.spoken,
       foil: widget.foil,

@@ -203,10 +203,14 @@ class MomentsCarerSwitchRow extends StatelessWidget {
     required this.onChanged,
     super.key,
     this.subtitle,
+    this.image,
   });
 
   final String title;
   final String? subtitle;
+
+  /// A picture of what is turned on or off, at the start of the row.
+  final ImageProvider? image;
   final bool value;
   final ValueChanged<bool>? onChanged;
 
@@ -232,6 +236,21 @@ class MomentsCarerSwitchRow extends StatelessWidget {
       excludeChildSemantics: true,
       child: Row(
         children: [
+          if (image case final image?) ...[
+            ClipRRect(
+              borderRadius: BorderRadius.circular(gmMRadiusTileImage),
+              child: Image(
+                image: image,
+                width: gmMTodayTilePicture,
+                height: gmMTodayTilePicture,
+                fit: BoxFit.cover,
+                excludeFromSemantics: true,
+                errorBuilder: (_, _, _) =>
+                    const SizedBox.square(dimension: gmMTodayTilePicture),
+              ),
+            ),
+            const SizedBox(width: gmMBoxInset),
+          ],
           Expanded(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -1008,8 +1027,8 @@ class _MomentsQuestionCardState extends State<MomentsQuestionCard> {
   }
 }
 
-/// Today's pictures, first in the list of Look together: the day's first
-/// picture, the name and one line, on the gold of the screen's main action.
+/// The one gold tile of a chooser: Today's pictures in Look together, Play
+/// again in Picture pairs. A picture, the name and one line.
 class MomentsTodayTile extends StatelessWidget {
   const new({
     required this.name,
@@ -1017,7 +1036,49 @@ class MomentsTodayTile extends StatelessWidget {
     required this.image,
     required this.onTap,
     super.key,
+    this.largeName = false,
   });
+
+  /// The name in the size of a title (Play again).
+  final bool largeName;
+
+  static (TextStyle?, double) _nameStyle(
+    BuildContext context, {
+    required bool largeName,
+  }) {
+    final text = Theme.of(context).textTheme;
+    return largeName
+        ? (text.titleLarge, gmMCapTitle)
+        : (text.labelLarge?.copyWith(height: 1.25), gmMCapButton);
+  }
+
+  /// How tall a tile [width] wide is with these words.
+  static double heightOf(
+    BuildContext context, {
+    required double width,
+    required String name,
+    required String detail,
+    bool largeName = false,
+  }) {
+    final (style, cap) = _nameStyle(context, largeName: largeName);
+    final room =
+        width -
+        (gmMTileInset + gmMTodayTilePicture + 3 * gmMBoxInset + gmMIconSize);
+    return 2 * gmMTileInset +
+        gmMLedge +
+        math.max(
+          gmMTodayTilePicture,
+          momentsTextHeight(context, name, style, cap, room) +
+              gmMLedge +
+              momentsTextHeight(
+                context,
+                detail,
+                Theme.of(context).textTheme.bodyLarge,
+                gmMCapButton,
+                room,
+              ),
+        );
+  }
 
   final String name;
   final String detail;
@@ -1028,6 +1089,7 @@ class MomentsTodayTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final (nameStyle, nameCap) = _nameStyle(context, largeName: largeName);
     return _Pressable(
       fill: scheme.primary,
       pressedFill: scheme.primaryContainer,
@@ -1060,11 +1122,8 @@ class MomentsTodayTile extends StatelessWidget {
               children: [
                 MomentsCappedText(
                   name,
-                  style: theme.textTheme.labelLarge?.copyWith(
-                    color: scheme.onPrimary,
-                    height: 1.25,
-                  ),
-                  cap: gmMCapButton,
+                  style: nameStyle?.copyWith(color: scheme.onPrimary),
+                  cap: nameCap,
                 ),
                 MomentsCappedText(
                   detail,

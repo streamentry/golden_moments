@@ -21,7 +21,11 @@ export 'moments_motion.dart'
         MomentsHaptics,
         MomentsPlayerRoute;
 export 'moments_photo_parts.dart'
-    show MomentsPhotoArea, MomentsPhotoMessage, MomentsWholePhoto;
+    show
+        MomentsOnSheet,
+        MomentsPhotoArea,
+        MomentsPhotoMessage,
+        MomentsWholePhoto;
 export 'moments_scene_layout.dart'
     show MomentsSceneLayout, MomentsTopShade, momentsSceneMinFraction;
 export 'moments_step_buttons.dart' show MomentsPlayerNotice, MomentsStepButtons;

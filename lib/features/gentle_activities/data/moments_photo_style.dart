@@ -3,144 +3,15 @@ import 'package:golden_moments/l10n/l10n.dart';
 
 /// Pictures that look like photographs, by theme id. They are
 /// AI-generated, not photographs (`docs/photo-style-image-sources.json`), so
-/// no text calls them real photos. The first one stands for the set in the
-/// scene list. Themes that are not here have none.
+/// no text calls them real photos. The first one stands for the set on the
+/// theme's card. Themes that are not here have none.
 const momentsPhotoStylePictures = <String, List<ActivityPicture>>{
-  'garden': [
-    ActivityPicture(
-      id: 'flower-rose',
-      label: 'Pink rose',
-      asset: 'assets/images/photo_style/flower-rose.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-anthurium',
-      label: 'Red anthurium',
-      asset: 'assets/images/photo_style/flower-anthurium.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-chrysanthemum',
-      label: 'Orange chrysanthemum',
-      asset: 'assets/images/photo_style/flower-chrysanthemum.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-delphinium',
-      label: 'Purple delphinium',
-      asset: 'assets/images/photo_style/flower-delphinium.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-frangipani',
-      label: 'White frangipani',
-      asset: 'assets/images/photo_style/flower-frangipani.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-hibiscus',
-      label: 'Red hibiscus',
-      asset: 'assets/images/photo_style/flower-hibiscus.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-hydrangea',
-      label: 'Blue hydrangea',
-      asset: 'assets/images/photo_style/flower-hydrangea.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-plumeria',
-      label: 'Pink frangipani',
-      asset: 'assets/images/photo_style/flower-plumeria.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-saraca',
-      label: 'Orange ashoka flowers',
-      asset: 'assets/images/photo_style/flower-saraca.webp',
-    ),
-    ActivityPicture(
-      id: 'flower-sunflower',
-      label: 'Sunflower',
-      asset: 'assets/images/photo_style/flower-sunflower.webp',
-    ),
-  ],
-  'kitchen': [
-    ActivityPicture(
-      id: 'dessert-pancakes',
-      label: 'Pancakes',
-      asset: 'assets/images/photo_style/dessert-pancakes.webp',
-    ),
-    ActivityPicture(
-      id: 'dessert-caramel-cake',
-      label: 'Caramel cake',
-      asset: 'assets/images/photo_style/dessert-caramel-cake.webp',
-    ),
-    ActivityPicture(
-      id: 'dessert-crepe',
-      label: 'Crepes with strawberries',
-      asset: 'assets/images/photo_style/dessert-crepe.webp',
-    ),
-    ActivityPicture(
-      id: 'dessert-macarons',
-      label: 'Macarons',
-      asset: 'assets/images/photo_style/dessert-macarons.webp',
-    ),
-    ActivityPicture(
-      id: 'dessert-pastries',
-      label: 'Fruit tarts',
-      asset: 'assets/images/photo_style/dessert-pastries.webp',
-    ),
-    ActivityPicture(
-      id: 'dessert-sundae',
-      label: 'Ice cream sundae',
-      asset: 'assets/images/photo_style/dessert-sundae.webp',
-    ),
-    ActivityPicture(
-      id: 'street-bao',
-      label: 'Steamed buns',
-      asset: 'assets/images/photo_style/street-bao.webp',
-    ),
-    ActivityPicture(
-      id: 'street-burger',
-      label: 'Hamburger',
-      asset: 'assets/images/photo_style/street-burger.webp',
-    ),
-    ActivityPicture(
-      id: 'street-dumplings',
-      label: 'Steamed dumplings',
-      asset: 'assets/images/photo_style/street-dumplings.webp',
-    ),
-    ActivityPicture(
-      id: 'street-pancake-roll',
-      label: 'Banana crepe',
-      asset: 'assets/images/photo_style/street-pancake-roll.webp',
-    ),
-    ActivityPicture(
-      id: 'street-pizza',
-      label: 'Slice of pizza',
-      asset: 'assets/images/photo_style/street-pizza.webp',
-    ),
-    ActivityPicture(
-      id: 'street-ramen',
-      label: 'Noodle soup',
-      asset: 'assets/images/photo_style/street-ramen.webp',
-    ),
-    ActivityPicture(
-      id: 'street-samosa',
-      label: 'Samosas',
-      asset: 'assets/images/photo_style/street-samosa.webp',
-    ),
-    ActivityPicture(
-      id: 'street-satay',
-      label: 'Chicken skewers',
-      asset: 'assets/images/photo_style/street-satay.webp',
-    ),
-    ActivityPicture(
-      id: 'street-taco',
-      label: 'Tacos',
-      asset: 'assets/images/photo_style/street-taco.webp',
-    ),
-    ActivityPicture(
-      id: 'street-takoyaki',
-      label: 'Takoyaki',
-      asset: 'assets/images/photo_style/street-takoyaki.webp',
-    ),
-  ],
   'animals': [
+    ActivityPicture(
+      id: 'farm-cow',
+      label: 'Cow',
+      asset: 'assets/images/photo_style/farm-cow.webp',
+    ),
     ActivityPicture(
       id: 'farm-rabbit',
       label: 'Rabbit',
@@ -150,11 +21,6 @@ const momentsPhotoStylePictures = <String, List<ActivityPicture>>{
       id: 'farm-buffalo',
       label: 'Water buffalo',
       asset: 'assets/images/photo_style/farm-buffalo.webp',
-    ),
-    ActivityPicture(
-      id: 'farm-cow',
-      label: 'Cow',
-      asset: 'assets/images/photo_style/farm-cow.webp',
     ),
     ActivityPicture(
       id: 'farm-duck',
@@ -313,6 +179,147 @@ const momentsPhotoStylePictures = <String, List<ActivityPicture>>{
       label: 'Yellow car',
       asset: 'assets/images/photo_style/car-yellow.webp',
     ),
+  ],
+  'kitchen': [
+    ActivityPicture(
+      id: 'dessert-pancakes',
+      label: 'Pancakes',
+      asset: 'assets/images/photo_style/dessert-pancakes.webp',
+    ),
+    ActivityPicture(
+      id: 'dessert-caramel-cake',
+      label: 'Caramel cake',
+      asset: 'assets/images/photo_style/dessert-caramel-cake.webp',
+    ),
+    ActivityPicture(
+      id: 'dessert-crepe',
+      label: 'Crepes with strawberries',
+      asset: 'assets/images/photo_style/dessert-crepe.webp',
+    ),
+    ActivityPicture(
+      id: 'dessert-macarons',
+      label: 'Macarons',
+      asset: 'assets/images/photo_style/dessert-macarons.webp',
+    ),
+    ActivityPicture(
+      id: 'dessert-pastries',
+      label: 'Fruit tarts',
+      asset: 'assets/images/photo_style/dessert-pastries.webp',
+    ),
+    ActivityPicture(
+      id: 'dessert-sundae',
+      label: 'Ice cream sundae',
+      asset: 'assets/images/photo_style/dessert-sundae.webp',
+    ),
+    ActivityPicture(
+      id: 'street-bao',
+      label: 'Steamed buns',
+      asset: 'assets/images/photo_style/street-bao.webp',
+    ),
+    ActivityPicture(
+      id: 'street-burger',
+      label: 'Hamburger',
+      asset: 'assets/images/photo_style/street-burger.webp',
+    ),
+    ActivityPicture(
+      id: 'street-dumplings',
+      label: 'Steamed dumplings',
+      asset: 'assets/images/photo_style/street-dumplings.webp',
+    ),
+    ActivityPicture(
+      id: 'street-pancake-roll',
+      label: 'Banana crepe',
+      asset: 'assets/images/photo_style/street-pancake-roll.webp',
+    ),
+    ActivityPicture(
+      id: 'street-pizza',
+      label: 'Slice of pizza',
+      asset: 'assets/images/photo_style/street-pizza.webp',
+    ),
+    ActivityPicture(
+      id: 'street-ramen',
+      label: 'Noodle soup',
+      asset: 'assets/images/photo_style/street-ramen.webp',
+    ),
+    ActivityPicture(
+      id: 'street-samosa',
+      label: 'Samosas',
+      asset: 'assets/images/photo_style/street-samosa.webp',
+    ),
+    ActivityPicture(
+      id: 'street-satay',
+      label: 'Chicken skewers',
+      asset: 'assets/images/photo_style/street-satay.webp',
+    ),
+    ActivityPicture(
+      id: 'street-taco',
+      label: 'Tacos',
+      asset: 'assets/images/photo_style/street-taco.webp',
+    ),
+    ActivityPicture(
+      id: 'street-takoyaki',
+      label: 'Takoyaki',
+      asset: 'assets/images/photo_style/street-takoyaki.webp',
+    ),
+  ],
+  'garden': [
+    ActivityPicture(
+      id: 'flower-hibiscus',
+      label: 'Red hibiscus',
+      asset: 'assets/images/photo_style/flower-hibiscus.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-rose',
+      label: 'Pink rose',
+      asset: 'assets/images/photo_style/flower-rose.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-anthurium',
+      label: 'Red anthurium',
+      asset: 'assets/images/photo_style/flower-anthurium.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-chrysanthemum',
+      label: 'Orange chrysanthemum',
+      asset: 'assets/images/photo_style/flower-chrysanthemum.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-delphinium',
+      label: 'Purple delphinium',
+      asset: 'assets/images/photo_style/flower-delphinium.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-frangipani',
+      label: 'White frangipani',
+      asset: 'assets/images/photo_style/flower-frangipani.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-hydrangea',
+      label: 'Blue hydrangea',
+      asset: 'assets/images/photo_style/flower-hydrangea.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-plumeria',
+      label: 'Pink frangipani',
+      asset: 'assets/images/photo_style/flower-plumeria.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-saraca',
+      label: 'Orange ashoka flowers',
+      asset: 'assets/images/photo_style/flower-saraca.webp',
+    ),
+    ActivityPicture(
+      id: 'flower-sunflower',
+      label: 'Sunflower',
+      asset: 'assets/images/photo_style/flower-sunflower.webp',
+    ),
+  ],
+  'seaside': [
+    ActivityPicture(
+      id: 'mountain-peak',
+      label: 'Snowy mountain',
+      asset: 'assets/images/photo_style/mountain-peak.webp',
+    ),
     ActivityPicture(
       id: 'landscape-aurora',
       label: 'Northern lights',
@@ -417,11 +424,6 @@ const momentsPhotoStylePictures = <String, List<ActivityPicture>>{
       id: 'mountain-misty',
       label: 'Misty hills',
       asset: 'assets/images/photo_style/mountain-misty.webp',
-    ),
-    ActivityPicture(
-      id: 'mountain-peak',
-      label: 'Snowy mountain',
-      asset: 'assets/images/photo_style/mountain-peak.webp',
     ),
     ActivityPicture(
       id: 'mountain-rocky',

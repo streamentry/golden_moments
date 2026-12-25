@@ -10,6 +10,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_daily.dar
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
@@ -19,8 +20,8 @@ import 'package:golden_moments/features/gentle_activities/presentation/help_priv
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
@@ -205,8 +206,16 @@ class _GentleHomePageState extends State<GentleHomePage>
     bool canUse(String? id) => usable.any((scene) => scene.id == id);
     // A session whose scene has been hidden since waits, still saved, until
     // the scene is shown again or another one is started.
+    // The same while Painted is off: Start then plays a theme (see
+    // [_openToday]).
+    final painted = (await const PictureStylesStore().load()).isOn(
+      MomentsPictureStyle.painted,
+    );
     final unfinished =
-        progress != null && progress.unfinished && canUse(progress.sceneId);
+        painted &&
+        progress != null &&
+        progress.unfinished &&
+        canUse(progress.sceneId);
     // Keep the scene Home already shows until it has been played.
     var upcoming = _upcoming;
     final last = await const TodayProgressStore().loadLastScene();
@@ -259,8 +268,13 @@ class _GentleHomePageState extends State<GentleHomePage>
       momentsHomeScene;
 
   /// Start opens a random scene; Continue opens the saved one at its step.
-  void _openToday([TodayProgress? resume]) =>
-      _open(TodaySessionPage(resume: resume, scene: _upcoming));
+  /// While the carer has Painted turned off, Start plays Picture pairs of a
+  /// random theme in the style shown first.
+  void _openToday([TodayProgress? resume]) => _open(
+    PictureStylesStore.lastKnown.isOn(MomentsPictureStyle.painted)
+        ? TodaySessionPage(resume: resume, scene: _upcoming)
+        : const MomentsStartThemePage(),
+  );
 
   Future<void> _startAfterFirstRun() async {
     final interests = await const MomentsFirstRunStore().loadInterests();

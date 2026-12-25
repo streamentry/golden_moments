@@ -5,7 +5,7 @@ import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Developer gallery for the Moments redesign: every shared widget and state
-/// and all 40 icons, in the player and carer areas, with a high-contrast
+/// and all 41 icons, in the player and carer areas, with a high-contrast
 /// switch.
 ///
 /// Shown only in a build with both `GM_REDESIGN` and `GM_GALLERY` set. Its
