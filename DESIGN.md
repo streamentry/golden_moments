@@ -1085,6 +1085,46 @@ Approved with the button review (product owner Tuấn, 2026-12-24).
 - A touch changes colour, icon or words, never size or place: a button with two labels
   (Hide and Show) keeps the room of the longer one.
 
+### Picture pairs boards
+
+Approved with the boards review (product owner Tuấn, 2026-12-24; the largest counts
+await Hồng's confirmation and are set in one place, `support_level.dart`).
+
+- **Two choices, no levels.** How the pictures start (Face up, Face down) and how many
+  there are (4, 6, 8, 12, 16; 24 on an iPad only). Every count works both ways. 4 face up
+  is the default. A count the device or the picture set cannot give plays as the next
+  smaller one; the saved choice is not changed.
+- **Columns × rows.** Every row is full.
+
+  | Pictures | iPhone | iPhone SE | iPad upright | iPad on its side |
+  |---|---|---|---|---|
+  | 4 | 2×2 | 2×2 | 2×2 | 2×2 |
+  | 6 | 2×3, names | 3×2, names | 2×3 | 3×2 |
+  | 8 | 2×4 | 2×4 | 2×4 | 4×2 |
+  | 12 | 3×4 | 3×4 | 3×4 | 4×3 |
+  | 16 | 4×4 | 4×4 | 4×4 | 4×4 |
+  | 24 | – | – | 4×6 | 6×4 |
+
+  On an iPhone SE six pictures go back to two columns when a word of a name would break.
+  A phone on its side has two rows.
+- **Tiles are square and as large as the room allows**, at least `moments-board-tile-min`.
+  The picture is inset `moments-board-tile-inset`. The gap is `moments-tile-gap`, or
+  `moments-board-gap-dense` between four columns on a phone. Tiles below 100 pt have the
+  small radius. The whole board is on screen at every text size.
+- **Names** are written only on the six-picture phone board. Every tile speaks its name.
+- **A picked tile** has the white frame and, inside it, a thin dark green line, so it
+  shows against a pale picture too. A state changes colour or icon only, never a tile's
+  size or place.
+- **The conversation idea** is under the board. It starts open on an iPad, and on a phone
+  with 4 or 16 pictures; otherwise it starts folded. On an iPad on its side the instruction
+  and the idea are a `moments-idea-column` column right of the board, centred on it. The
+  column keeps the room of the open idea, so nothing moves when it folds.
+- **Pictures.** A board shows single things, never a whole painted scene. No picture comes
+  twice, and things easily taken for one another (teapot and kettle) are kept apart while
+  the set has others (`board_pictures.dart`). One board has one style: the painted tiles of
+  one theme, or the simple drawings of one theme.
+- **Simple pictures** are the first, wide card under each theme in the Picture pairs list.
+
 ### Carer parts
 
 - **Notice** (`MomentsNotice`): `moments-fb-info` pair, radius `moments-thumb`,
@@ -1135,7 +1175,7 @@ Approved with the button review (product owner Tuấn, 2026-12-24).
 - A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
 - A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. Its back fills the whole tile, as in hi-fi 49: a `moments-player-card-back` panel on the raised green with a hairline diamond lattice, and the Golden Moments mark in gold inside a gold ring (at most 76 pt). A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
 - A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting colour over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. No sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
-- Face-down levels (3 and 4): a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorise), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
+- Pictures that start face down: a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorise), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
 
@@ -1175,10 +1215,10 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   2026-12-13); it never runs in play.
   No lock, price, "full set" word, Preview or "Ready to play": every
   scene is open (Tuấn, 2026-12-13).
-- Face-down levels: each card back gets a 3 pt inner foil edge and a soft
+- Face down: each card back gets a 3 pt inner foil edge and a soft
   diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
   all inside the card.
-- Face-up levels: the pairs sheet gets a 3 pt foil frame 8 pt inside its top
+- Face up: the pairs sheet gets a 3 pt foil frame 8 pt inside its top
   and sides (radius 40), full colour to 30 % of its height, fading out by 82 %.
 - Picture moment, iPhone: a 3 pt inner foil edge on the picture, clear in its
   top 30 %, growing to full colour by 78 % and along the bottom curve.
