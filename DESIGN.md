@@ -248,6 +248,8 @@ rounded:
   moments-sheet: 48px
   moments-tile: 28px
   moments-tile-image: 20px
+  moments-board-tile: 24px
+  moments-board-tile-small: 18px
   moments-box: 24px
   moments-thumb: 20px
   moments-field: 16px
@@ -276,6 +278,10 @@ spacing:
   moments-section: 20px
   moments-tile-gap: 12px
   moments-tile-inset: 8px
+  moments-board-tile-inset: 4px
+  moments-board-gap-dense: 8px
+  moments-board-tile-min: 56px
+  moments-board-badge: 28px
   moments-chip-inset-x: 16px
   moments-ledge: 4px
   moments-button-gap: 10px
@@ -289,7 +295,7 @@ spacing:
   moments-tablet-sheet-width: 560px
   moments-tablet-side-column: 480px
   moments-form-max-width: 600px
-  moments-idea-column: 340px
+  moments-idea-column: 300px
   moments-tablet-tile-max-portrait: 320px
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px

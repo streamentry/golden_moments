@@ -1043,6 +1043,10 @@ const double gmMStack = 12;
 const double gmMSection = 20;
 const double gmMTileGap = 12;
 const double gmMTileInset = 8;
+// Picture pairs boards of 4 to 24 tiles: the frame around a tile's picture.
+const double gmMBoardTileInset = 4;
+// Four columns on a phone leave this gap.
+const double gmMBoardGapDense = 8;
 // Face-down card back (hi-fi 49): the lattice's spacing along a row and the
 // largest emblem disc.
 const double gmMCardBackLatticeStep = 18.3;
@@ -1076,8 +1080,8 @@ const double gmMTabletSheetWidth = 560;
 const double gmMTabletSideColumn = 480;
 // First-run form column.
 const double gmMFormMaxWidth = 600;
-// Landscape play: the conversation idea beside the board.
-const double gmMIdeaColumn = 340;
+// Landscape play: the instruction and the conversation idea beside the board.
+const double gmMIdeaColumn = 300;
 const double gmMTabletTileMaxPortrait = 320;
 const double gmMTabletTileMaxLandscape = 280;
 // Carer area: the list pane of the split view.
@@ -1185,6 +1189,9 @@ const double gmMScenePlaceholderDotsY = -0.5;
 const double gmMRadiusSheet = 48;
 const double gmMRadiusTile = 28;
 const double gmMRadiusTileImage = 20;
+// A board tile, and one narrower than gmMBoardTileSmallBelow.
+const double gmMRadiusBoardTile = 24;
+const double gmMRadiusBoardTileSmall = 18;
 const double gmMRadiusBox = 24;
 const double gmMRadiusThumb = 20;
 const double gmMThumbSize = 64;
@@ -1226,12 +1233,24 @@ const double gmMStrokeChoice = 1.5;
 const double gmMStrokeIcon = 2.5;
 const double gmMStrokeCarerRule = 4;
 const double gmMStrokeSelected = 4;
+// The dark line inside the white frame of the picked board tile.
+const double gmMStrokeSelectedInner = 3;
 const double gmMStrokeFocus = 4;
 const double gmMStrokeFocusGap = 3;
 
 // ── Sizes ──────────────────────────────────────────────────────────────────
 const double gmMTileMin = 120;
 const double gmMBadgeSize = 36;
+
+/// A board tile never gets smaller than this; then the page scrolls. The
+/// smallest supported iPhone shows 16 tiles at 62.
+const double gmMBoardTileMin = 56;
+const double gmMBoardTileSmallBelow = 100;
+const double gmMBoardBadgeSize = 28;
+const double gmMBoardBadgeIcon = 20;
+
+/// A phone lower than this (an iPhone SE) has closer spacing on a board.
+const double gmMBoardShortPhone = 700;
 const double gmMIconSize = 24;
 const double gmMPlayerIconSize = 28;
 

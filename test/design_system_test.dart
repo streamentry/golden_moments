@@ -1042,6 +1042,12 @@ void main() {
         'moments-pulse-dot': gmMPulseDotSize,
         'moments-home-bar-room': gmMHomeBarRoom,
         'moments-heart': gmMHeartSize,
+        'moments-board-tile-inset': gmMBoardTileInset,
+        'moments-board-gap-dense': gmMBoardGapDense,
+        'moments-board-tile-min': gmMBoardTileMin,
+        'moments-board-badge': gmMBoardBadgeSize,
+        'moments-board-tile': gmMRadiusBoardTile,
+        'moments-board-tile-small': gmMRadiusBoardTileSmall,
       };
       for (final MapEntry(:key, :value) in expected.entries) {
         expect(sp(key), value, reason: '$key drifted from its Dart constant');
