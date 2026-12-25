@@ -322,10 +322,7 @@ void main() {
               100,
               scrollable: find.byType(Scrollable).first,
             );
-            expect(
-              find.byType(MomentsButtonRow).hitTestable(),
-              findsOneWidget,
-            );
+            expect(find.byType(MomentsButtonRow).hitTestable(), findsOneWidget);
             // A name never breaks inside a word: every name is one line,
             // as tall as the shortest one ("Shed").
             final names = locale.languageCode == 'en'
