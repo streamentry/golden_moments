@@ -973,7 +973,7 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - **Targets:** ≥48×48 for every control, ≥56 high for buttons, 64 for the Home hero action and tiles ≥64 (as large as the screen allows). Interactive elements are at least 8px apart.
 - **Contrast:** text ≥4.5:1, with body text aimed at ≥7:1. Control boundaries and selection indicators are ≥3:1. Re-measure when a color token changes; the figures in the Colors tables are the record.
 - **Text scale:** check 100%, 150% and 200%, portrait and landscape, on iPhone SE, iPhone Pro Max and iPad. Nothing essential clips or truncates. Fraunces is wider than Roboto, so re-check every headline that sits beside an icon or an action at 200%.
-- **Screen readers:** every tile is a button with a position and state. Hidden tiles use generic labels and never leak their picture. Visible family-photo tiles may include the user's saved caption and description in their semantic label; those labels are user-entered, not automatically generated. Live regions announce turn guidance. Decorative icons, prints, glows and rules are excluded.
+- **Screen readers:** every tile is a button with a position and state. Hidden tiles use generic labels and never leak their picture. Visible family-photo tiles may include the user's saved caption and description in their semantic label (legacy board only; the Moments board says "Family photo 2", see Picture pairs boards); those labels are user-entered, not automatically generated. Live regions announce turn guidance. Decorative icons, prints, glows and rules are excluded.
 - **Motion and sound:** the app and the website are fully usable with Reduce Motion on and the sound off.
 - **Focus:** keyboard and switch-access focus is visible (a 3px `primary` ring, ≥3:1) and follows the reading order.
 - **Store labels:** declare an App Store *Accessibility Nutrition Label* feature (VoiceOver, Larger Text, Sufficient Contrast, Reduced Motion, Differentiate Without Color) only after it has passed on a real device for the submitted build.
@@ -1123,8 +1123,24 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
 - **Pictures.** A board shows single things, never a whole painted scene. No picture comes
   twice, and things easily taken for one another (teapot and kettle) are kept apart while
   the set has others (`board_pictures.dart`). One board has one style: the painted tiles of
-  one theme, or the simple drawings of one theme.
+  one theme, the simple drawings of one theme, the photo-style pictures of one theme, or
+  family photos.
 - **Simple pictures** are the first, wide card under each theme in the Picture pairs list.
+- **Photo-style** is the wide card below it, in the four themes that have such pictures:
+  garden 10, kitchen 16, animals 24, cars and travel 34. These 84 pictures were generated
+  with an AI image tool (`docs/photo-style-image-sources.json`). They look like photographs
+  and are not: never call them real photos. A car is named by its colour or kind, never by
+  a make (product owner Tuấn, 2026-12-24).
+- **Family photos** are the card at the top of the list, above every theme, when at least
+  two photos are shown; a hidden photo is never used. The board is the largest size up to
+  the chosen one that the photos can fill, and the chosen size stays saved. It never tests
+  who anybody is: no caption or description on the board, on the end screen or for a screen
+  reader, at any size. A tile speaks "Family photo 2, tile 5". A photo fills its square
+  tile; an upright one is cropped around a point a little above its middle
+  (`gmMPhotoTileAlignY`, -0.5), where faces mostly are. A photo that cannot be read any
+  more is taken off an untouched board; once play has begun its pair is set aside as found,
+  so the round can always end. The end screen shows one of the photos, whole, in a frame of
+  its own shape. Photos are only read (product owner Tuấn, 2026-12-24).
 
 ### Carer parts
 

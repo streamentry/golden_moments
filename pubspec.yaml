@@ -89,6 +89,8 @@ flutter:
     # Moments redesign scenes (docs/specs/asset-provenance.json).
     - assets/images/moments/
     - assets/images/scenes/
+    # AI-generated, photo-like pictures (docs/photo-style-image-sources.json).
+    - assets/images/photo_style/
     - assets/sounds/
     # Living picture of Rocky bay (Moments, scenes with sound and movement).
     - assets/live/animals-pond/
