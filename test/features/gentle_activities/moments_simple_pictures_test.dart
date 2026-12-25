@@ -95,6 +95,8 @@ void main() {
       final ids = {
         for (final t in momentsThemes) ...t.pictureIds,
         for (final s in momentsScenes) ...[...s.round1, ...s.round2],
+        for (final t in momentsThemes)
+          for (final p in t.photoStylePictures) p.id,
       };
       for (final group in momentsLookAlikes) {
         expect(ids, containsAll(group));
