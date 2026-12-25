@@ -32,18 +32,17 @@ class _StepLabel extends StatelessWidget {
     );
     final onBack = this.onBack;
     if (onBack == null) return label;
-    return Row(
-      mainAxisSize: MainAxisSize.min,
+    // At large text the step goes under Back rather than break a word.
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
       spacing: gmMStackTight,
       children: [
-        Flexible(
-          child: MomentsCarerTextButton(
-            label: context.l10n.commonBack,
-            icon: GmMIcon.chevronLeft,
-            onTap: onBack,
-          ),
+        MomentsCarerTextButton(
+          label: context.l10n.commonBack,
+          icon: GmMIcon.chevronLeft,
+          onTap: onBack,
         ),
-        Flexible(child: label),
+        label,
       ],
     );
   }

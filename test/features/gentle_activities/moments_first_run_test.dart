@@ -564,6 +564,33 @@ void main() {
       }
     }
 
+    for (final language in ['en', 'de', 'vi']) {
+      for (final width in [375.0, 402.0]) {
+        testWidgets('Back, the step and Skip are one line each in $language '
+            'at $width', (tester) async {
+          await _pump(tester, size: Size(width, 874), locale: Locale(language));
+          final l10n = lookupAppLocalizations(Locale(language));
+          await _tap(tester, l10n.momentsSkip);
+          final rects = [
+            for (final text in [
+              l10n.commonBack,
+              l10n.momentsStepOf(2, 4),
+              l10n.momentsSkip,
+            ])
+              tester.getRect(find.text(text)),
+          ];
+          for (final rect in rects) {
+            expect(rect.height, lessThan(34));
+          }
+          // On one row, but in German: there the step goes under Back.
+          if (language != 'de') {
+            expect(rects[1].center.dy, closeTo(rects[0].center.dy, 2));
+            expect(rects[2].center.dy, closeTo(rects[0].center.dy, 2));
+          }
+        });
+      }
+    }
+
     testWidgets('step 2 tiles keep the minimum size at 200% text', (
       tester,
     ) async {

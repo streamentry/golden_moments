@@ -88,27 +88,27 @@ class MomentsCarerScaffold extends StatelessWidget {
           final showBack =
               back && !(inPane && (ModalRoute.of(context)?.isFirst ?? true));
           final topRow = showBack || topStart != null || topEnd != null
-              // Space between, not a Spacer: a Spacer took a fixed
-              // share, so the room the start text did not use was
-              // left at the end and pushed "Skip" or "Done" inwards,
-              // by a different amount on each screen.
-              ? Row(
-                  // Alone, the end action still goes to the end.
-                  mainAxisAlignment: showBack || topStart != null
-                      ? MainAxisAlignment.spaceBetween
-                      : MainAxisAlignment.end,
-                  children: [
-                    if (showBack) Flexible(child: _Back(label: backLabel)),
-                    if (topStart != null) Flexible(child: topStart!),
-                    if (topEnd != null)
-                      Flexible(
+              // The end action takes the room of its words, at most half; the
+              // rest is the start's, so neither breaks while there is room.
+              ? LayoutBuilder(
+                  builder: (context, room) => Row(
+                    children: [
+                      Expanded(
                         child: Align(
-                          alignment: AlignmentDirectional.centerEnd,
-                          widthFactor: 1,
-                          child: topEnd,
+                          alignment: AlignmentDirectional.centerStart,
+                          heightFactor: 1,
+                          child: showBack ? _Back(label: backLabel) : topStart,
                         ),
                       ),
-                  ],
+                      if (topEnd != null)
+                        ConstrainedBox(
+                          constraints: BoxConstraints(
+                            maxWidth: room.maxWidth / 2,
+                          ),
+                          child: topEnd,
+                        ),
+                    ],
+                  ),
                 )
               : null;
           final content = <Widget>[

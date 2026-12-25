@@ -211,7 +211,8 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
         width: cardWidth,
         pictureHeight: picture,
         labelHeight: names,
-        wholePicture: item.wholePicture && picture < square,
+        // A sliver off the edge of a drawing's plain ground is no loss.
+        wholePicture: item.wholePicture && picture < square * 0.85,
         onTap: item.onTap,
       );
     }

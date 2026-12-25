@@ -1178,7 +1178,7 @@ Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one choo
 Product owner Tuấn, 2026-12-25. Three styles: Photo-style, Simple, Painted, in that order
 until somebody chooses. Kept on the device only (`moments_picture_styles_v1`) and never sent.
 
-- **First run**, step 3 of 4: "What pictures are easiest to see?" Several may be chosen; those
+- **First run**, step 3 of 4: "Which pictures do they like?" Several may be chosen; those
   come first and nothing is turned off. Not sure yet clears the others; Not sure yet, nothing
   or Skip leave the usual order. Steps 2 and 3 have Back. Who finished the first run before
   does not see it again.

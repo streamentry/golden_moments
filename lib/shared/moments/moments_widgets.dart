@@ -1638,7 +1638,7 @@ class MomentsThemeCard extends StatelessWidget {
               )
             : Image(
                 image: image,
-                fit: wholePicture ? BoxFit.contain : BoxFit.cover,
+                fit: BoxFit.cover,
                 excludeFromSemantics: true,
                 // A missing picture leaves a plain frame, never a broken
                 // image.
@@ -1692,7 +1692,12 @@ class MomentsThemeCard extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (pictureHeight case final height?)
+          if (pictureHeight case final height? when wholePicture)
+            // A whole drawing is square: the frame takes its shape.
+            Center(
+              child: SizedBox.square(dimension: height, child: picture),
+            )
+          else if (pictureHeight case final height?)
             SizedBox(height: height, child: picture)
           else
             AspectRatio(aspectRatio: 1, child: picture),
