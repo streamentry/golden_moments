@@ -58,6 +58,7 @@ Future<void> _pump(
   double scale = 1,
   String language = 'en',
   bool? ideaOpen,
+  List<ActivityPicture>? pictures,
 }) async {
   tester.view
     ..devicePixelRatio = 1
@@ -87,7 +88,7 @@ Future<void> _pump(
         home: Builder(
           builder: (context) => MomentsPairsView(
             board: board,
-            pictures: {for (final p in _set(pairs)) p.id: p},
+            pictures: {for (final p in pictures ?? _set(pairs)) p.id: p},
             keepVisible: keepVisible,
             idea: 'Ask: “What do you like about this picture?”',
             ideaOpen:
@@ -294,6 +295,36 @@ void main() {
       }
     }
     handle.dispose();
+  });
+
+  testWidgets('a picture over a long name stays square', (tester) async {
+    final garden = momentsThemes.firstWhere((t) => t.id == 'garden').pictures;
+    final long = [
+      for (final id in ['cactus', 'bee', 'sun'])
+        garden.firstWhere((p) => p.id == id),
+    ];
+    for (final name in ['iPhone SE', 'iPhone 15 Pro']) {
+      for (final scale in [1.0, 1.3, 2.0]) {
+        await _pump(
+          tester,
+          GentleBoard([for (final p in long) p.id]),
+          _devices[name]!,
+          scale: scale,
+          pictures: long,
+        );
+        expect(find.text(long.first.label), findsNWidgets(2));
+        for (final e in find.byType(MomentsPictureTile).evaluate()) {
+          final tile = find.byWidget(e.widget);
+          final picture = tester.getSize(
+            find.descendant(of: tile, matching: find.byType(ClipRRect)).first,
+          );
+          expect(picture.width, closeTo(picture.height, 0.6));
+          if (scale == 1) {
+            expect(picture.width, greaterThan(90), reason: name);
+          }
+        }
+      }
+    }
   });
 
   testWidgets('a board of 24 opened on a phone still plays', (tester) async {

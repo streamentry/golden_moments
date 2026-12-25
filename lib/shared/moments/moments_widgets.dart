@@ -923,10 +923,12 @@ class MomentsPictureTile extends StatelessWidget {
       child: Column(
         children: [
           Expanded(
-            // The picture fills the room the tile gives it: square on a
-            // square tile, wider on a phone's six-tile board; a face-down
+            // The picture is square: it fills a square tile, and over a name
+            // at large text it may be narrower than the tile. A face-down
             // card's back fills the whole tile, as it has no name.
-            child: SizedBox.expand(child: picture),
+            child: nameRoom != null && !faceDown
+                ? Center(child: AspectRatio(aspectRatio: 1, child: picture))
+                : SizedBox.expand(child: picture),
           ),
           if (nameRoom case final room? when !faceDown)
             // The label's colour follows the tile's fill, so picking a tile

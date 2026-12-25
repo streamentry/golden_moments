@@ -617,7 +617,11 @@ class _BoardMetrics {
     final least = columns == 2
         ? min(byWidth, gmMTileMin)
         : min(byWidth, across(columns, gap));
-    final tile = max(least, min(byWidth, byHeight - room(byWidth)));
+    // Each time the tile gets narrower its name may need another line.
+    var tile = byWidth;
+    while (tile > least && tile > byHeight - room(_floor(tile))) {
+      tile = max(least, min(tile - 0.5, byHeight - room(_floor(tile))));
+    }
     final nameRoom = room(_floor(tile)).ceilToDouble();
     return _BoardMetrics(
       tile: _floor(tile),
