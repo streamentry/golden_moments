@@ -4092,7 +4092,7 @@
   "@momentsShowInActivities": {
     "description": "Options of one picture: switch that is off when the picture is hidden. Short."
   },
-  "momentsShowInActivitiesHelp": "Turn off to hide it from Start, Picture pairs, Look together and Daily moment. You can turn it back on here.",
+  "momentsShowInActivitiesHelp": "Turn off to hide it from Start, Picture pairs, Look together and Today’s pictures. You can turn it back on here.",
   "@momentsShowInActivitiesHelp": {
     "description": "Line under Show in activities while it is on. Use the app's names of the activities."
   },
@@ -4430,5 +4430,17 @@
   "momentsSimplePictures": "Simple pictures",
   "@momentsSimplePictures": {
     "description": "Moments redesign. Choose a scene, Picture pairs: tile that opens a theme’s plain drawings of single things, as opposed to painted scenes."
+  },
+  "momentsTodaysPictures": "Today’s pictures",
+  "@momentsTodaysPictures": {
+    "description": "Moments redesign. The day’s three pictures: a card in Look together, the line above each picture, the name in History and in a reminder (“This morning: Today’s pictures”)."
+  },
+  "momentsChoosePictures": "Choose pictures",
+  "@momentsChoosePictures": {
+    "description": "Moments redesign. Title of the list in Look together: today’s pictures, family photos and scenes."
+  },
+  "momentsNewEveryDay": "New every day",
+  "@momentsNewEveryDay": {
+    "description": "Moments redesign. Under Today’s pictures on its card: there are new pictures every day. Short."
   }
 }

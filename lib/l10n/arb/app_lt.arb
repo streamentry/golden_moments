@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Rodomas pirmas, kai artimasis renkasi paveikslėlį.",
   "momentsFavoriteLocked": "Įjunkite „Rodyti veiklose“.",
   "momentsShowInActivities": "Rodyti veiklose",
-  "momentsShowInActivitiesHelp": "Išjunkite, kad paveikslėlis nebūtų rodomas skiltyse „Pradėti“, „Paveikslėlių poros“, „Žiūrėkime kartu“ ir „Dienos akimirka“. Čia galite jį vėl įjungti.",
+  "momentsShowInActivitiesHelp": "Išjunkite, kad paveikslėlis nebūtų rodomas skiltyse „Pradėti“, „Paveikslėlių poros“, „Žiūrėkime kartu“ ir „Šiandienos paveikslėliai“. Čia galite jį vėl įjungti.",
   "momentsShowInActivitiesOff": "Paslėptas visose veiklose. Įjunkite, kad vėl būtų rodomas.",
   "momentsShowInActivitiesMinimum": "Lieka įjungti bent {count} paveikslėliai, kad veiktų visos veiklos. Pirmiausia parodykite kitą paveikslėlį, tada galėsite paslėpti šį.",
   "momentsLibraryUnreadable": "Nepavyko perskaityti išsaugotų mėgstamų ir paslėptų paveikslėlių. Niekas nebuvo pakeista. Kol kas rodomi visi paveikslėliai, o mėgstamų keisti ar paveikslėlių slėpti negalite.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Atverskite po du iš karto.",
   "momentsHowManyPictures": "Kiek paveikslėlių",
   "momentsSmallestPictures": "Mažiausi paveikslėliai",
-  "momentsSimplePictures": "Paprasti paveikslėliai"
+  "momentsSimplePictures": "Paprasti paveikslėliai",
+  "momentsTodaysPictures": "Šiandienos paveikslėliai",
+  "momentsChoosePictures": "Pasirinkti paveikslėlius",
+  "momentsNewEveryDay": "Kasdien nauji"
 }

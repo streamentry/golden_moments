@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Vient en premier quand votre proche choisit une image.",
   "momentsFavoriteLocked": "Activez « Afficher dans les activités ».",
   "momentsShowInActivities": "Afficher dans les activités",
-  "momentsShowInActivitiesHelp": "Désactivez pour la masquer dans Commencer, Paires d’images, Regarder ensemble et Moment du jour. Vous pouvez réactiver ici.",
+  "momentsShowInActivitiesHelp": "Désactivez pour la masquer dans Commencer, Paires d’images, Regarder ensemble et Les images du jour. Vous pouvez réactiver ici.",
   "momentsShowInActivitiesOff": "Elle est masquée dans toutes les activités. Activez pour l’afficher à nouveau.",
   "momentsShowInActivitiesMinimum": "Au moins {count} images restent affichées, pour que chaque activité fonctionne. Affichez d’abord une autre image, puis vous pourrez masquer celle-ci.",
   "momentsLibraryUnreadable": "Vos favoris et vos images masquées n’ont pas pu être lus. Rien n’a été modifié. Toutes les images s’affichent pour l’instant, et vous ne pouvez ni modifier les favoris ni masquer d’images.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Retournez-en deux à la fois.",
   "momentsHowManyPictures": "Combien d’images",
   "momentsSmallestPictures": "Les images les plus petites",
-  "momentsSimplePictures": "Images simples"
+  "momentsSimplePictures": "Images simples",
+  "momentsTodaysPictures": "Les images du jour",
+  "momentsChoosePictures": "Choisir des images",
+  "momentsNewEveryDay": "Nouvelles chaque jour"
 }

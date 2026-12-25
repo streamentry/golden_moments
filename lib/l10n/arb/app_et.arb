@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "On esimene, kui lähedane pilti valib.",
   "momentsFavoriteLocked": "Lülitage „Näita tegevustes“ sisse.",
   "momentsShowInActivities": "Näita tegevustes",
-  "momentsShowInActivitiesHelp": "Lülitage välja, et peita pilt jaotistest Alusta, Pildipaarid, Vaatame koos ja Päeva hetk. Siin saate selle jälle sisse lülitada.",
+  "momentsShowInActivitiesHelp": "Lülitage välja, et peita pilt jaotistest Alusta, Pildipaarid, Vaatame koos ja Tänased pildid. Siin saate selle jälle sisse lülitada.",
   "momentsShowInActivitiesOff": "See on kõigist tegevustest peidetud. Lülitage sisse, et seda jälle näidata.",
   "momentsShowInActivitiesMinimum": "Vähemalt {count} pilti jääb sisse, et kõik tegevused toimiksid. Lülitage kõigepealt sisse mõni teine pilt, siis saate selle peita.",
   "momentsLibraryUnreadable": "Teie salvestatud lemmikuid ja peidetud pilte ei saanud lugeda. Midagi ei muudetud. Praegu näidatakse kõiki pilte ning lemmikuid ei saa muuta ega pilte peita.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Pöörake korraga kaks.",
   "momentsHowManyPictures": "Mitu pilti",
   "momentsSmallestPictures": "Kõige väiksemad pildid",
-  "momentsSimplePictures": "Lihtsad pildid"
+  "momentsSimplePictures": "Lihtsad pildid",
+  "momentsTodaysPictures": "Tänased pildid",
+  "momentsChoosePictures": "Vali pildid",
+  "momentsNewEveryDay": "Iga päev uued"
 }

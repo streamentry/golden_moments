@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kjem først når personen vel eit bilete.",
   "momentsFavoriteLocked": "Slå på «Vis i aktivitetar».",
   "momentsShowInActivities": "Vis i aktivitetar",
-  "momentsShowInActivitiesHelp": "Slå av for å gøyme biletet i Start, Biletpar, Sjå saman og Dagleg augneblink. Du kan slå det på igjen her.",
+  "momentsShowInActivitiesHelp": "Slå av for å gøyme biletet i Start, Biletpar, Sjå saman og Dagens bilete. Du kan slå det på igjen her.",
   "momentsShowInActivitiesOff": "Det er gøymt i alle aktivitetane. Slå på for å vise det igjen.",
   "momentsShowInActivitiesMinimum": "Minst {count} bilete blir verande på, slik at alle aktivitetane fungerer. Vis eit anna bilete først, så kan du gøyme dette.",
   "momentsLibraryUnreadable": "Dei lagra favorittane og gøymde bileta dine kunne ikkje lesast. Ingenting er endra. Alle bilete blir viste inntil vidare, og du kan ikkje endre favorittar eller gøyme bilete.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Snu to om gongen.",
   "momentsHowManyPictures": "Kor mange bilete",
   "momentsSmallestPictures": "Dei minste bileta",
-  "momentsSimplePictures": "Enkle bilete"
+  "momentsSimplePictures": "Enkle bilete",
+  "momentsTodaysPictures": "Dagens bilete",
+  "momentsChoosePictures": "Vel bilete",
+  "momentsNewEveryDay": "Nye kvar dag"
 }

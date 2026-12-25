@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Surt primer quan la persona tria una imatge.",
   "momentsFavoriteLocked": "Activi «Mostrar a les activitats».",
   "momentsShowInActivities": "Mostrar a les activitats",
-  "momentsShowInActivitiesHelp": "Desactivi-ho per amagar-la a Començar, Parelles d’imatges, Mirar plegats i Moment del dia. Ho pot tornar a activar aquí.",
+  "momentsShowInActivitiesHelp": "Desactivi-ho per amagar-la a Començar, Parelles d’imatges, Mirar plegats i Imatges d’avui. Ho pot tornar a activar aquí.",
   "momentsShowInActivitiesOff": "Està amagada a totes les activitats. Activi-ho per tornar-la a mostrar.",
   "momentsShowInActivitiesMinimum": "Sempre queden visibles almenys {count} imatges, perquè funcionin totes les activitats. Mostri primer una altra imatge i després podrà amagar aquesta.",
   "momentsLibraryUnreadable": "No s’han pogut llegir les seves preferides ni les imatges amagades. No s’ha canviat res. De moment es mostren totes les imatges, i no pot canviar les preferides ni amagar imatges.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Gireu-ne dues cada vegada.",
   "momentsHowManyPictures": "Quantes imatges",
   "momentsSmallestPictures": "Les imatges més petites",
-  "momentsSimplePictures": "Imatges senzilles"
+  "momentsSimplePictures": "Imatges senzilles",
+  "momentsTodaysPictures": "Imatges d’avui",
+  "momentsChoosePictures": "Triar imatges",
+  "momentsNewEveryDay": "Noves cada dia"
 }

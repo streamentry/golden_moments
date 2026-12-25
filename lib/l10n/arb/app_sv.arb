@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kommer först när personen väljer en bild.",
   "momentsFavoriteLocked": "Slå på ”Visa i aktiviteter”.",
   "momentsShowInActivities": "Visa i aktiviteter",
-  "momentsShowInActivitiesHelp": "Stäng av för att dölja bilden i Starta, Bildpar, Titta tillsammans och Dagens stund. Du kan slå på den igen här.",
+  "momentsShowInActivitiesHelp": "Stäng av för att dölja bilden i Starta, Bildpar, Titta tillsammans och Dagens bilder. Du kan slå på den igen här.",
   "momentsShowInActivitiesOff": "Den är dold i alla aktiviteter. Slå på för att visa den igen.",
   "momentsShowInActivitiesMinimum": "Minst {count} bilder förblir på så att alla aktiviteter fungerar. Visa en annan bild först, så kan du dölja den här.",
   "momentsLibraryUnreadable": "Dina sparade favoriter och dolda bilder kunde inte läsas. Inget har ändrats. Alla bilder visas tills vidare, och du kan inte ändra favoriter eller dölja bilder.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vänd två i taget.",
   "momentsHowManyPictures": "Hur många bilder",
   "momentsSmallestPictures": "De minsta bilderna",
-  "momentsSimplePictures": "Enkla bilder"
+  "momentsSimplePictures": "Enkla bilder",
+  "momentsTodaysPictures": "Dagens bilder",
+  "momentsChoosePictures": "Välj bilder",
+  "momentsNewEveryDay": "Nya varje dag"
 }

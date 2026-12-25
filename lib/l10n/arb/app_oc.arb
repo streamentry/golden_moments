@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Ven en primièr quand la persona causís un imatge.",
   "momentsFavoriteLocked": "Activatz « Mostrar dins las activitats ».",
   "momentsShowInActivities": "Mostrar dins las activitats",
-  "momentsShowInActivitiesHelp": "Desactivatz per l'amagar dins Començar, Parelhs d'imatges, Agachar amassa e Moment del jorn. Podètz tornar activar aicí.",
+  "momentsShowInActivitiesHelp": "Desactivatz per l'amagar dins Començar, Parelhs d'imatges, Agachar amassa e Los imatges d’uèi. Podètz tornar activar aicí.",
   "momentsShowInActivitiesOff": "Es amagat dins totas las activitats. Activatz per lo tornar mostrar.",
   "momentsShowInActivitiesMinimum": "Almens {count} imatges demòran visibles, per que cada activitat foncione. Mostratz d'en primièr un autre imatge, puèi poiretz amagar aqueste.",
   "momentsLibraryUnreadable": "Vòstres favorits e vòstres imatges amagats an pas pogut èstre legits. Res a pas cambiat. Pel moment, totes los imatges son mostrats, e podètz pas cambiar los favorits ni amagar d'imatges.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Viratz-ne dos a l’encòp.",
   "momentsHowManyPictures": "Quant d’imatges",
   "momentsSmallestPictures": "Los imatges mai pichons",
-  "momentsSimplePictures": "Imatges simples"
+  "momentsSimplePictures": "Imatges simples",
+  "momentsTodaysPictures": "Los imatges d’uèi",
+  "momentsChoosePictures": "Causir d’imatges",
+  "momentsNewEveryDay": "Novèls cada jorn"
 }

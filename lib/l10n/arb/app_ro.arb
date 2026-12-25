@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Apare prima când persoana alege o imagine.",
   "momentsFavoriteLocked": "Porniți „Afișați în activități”.",
   "momentsShowInActivities": "Afișați în activități",
-  "momentsShowInActivitiesHelp": "Opriți pentru a o ascunde din Începeți, Perechi de imagini, Priviți împreună și Moment al zilei. O puteți porni din nou aici.",
+  "momentsShowInActivitiesHelp": "Opriți pentru a o ascunde din Începeți, Perechi de imagini, Priviți împreună și Imaginile de astăzi. O puteți porni din nou aici.",
   "momentsShowInActivitiesOff": "Este ascunsă din toate activitățile. Porniți pentru a o afișa din nou.",
   "momentsShowInActivitiesMinimum": "Cel puțin {count} imagini rămân afișate, pentru ca toate activitățile să funcționeze. Afișați mai întâi altă imagine, apoi o puteți ascunde pe aceasta.",
   "momentsLibraryUnreadable": "Favoritele și imaginile ascunse nu au putut fi citite. Nu s-a schimbat nimic. Deocamdată sunt afișate toate imaginile și nu puteți schimba favoritele sau ascunde imagini.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Întoarceți câte două odată.",
   "momentsHowManyPictures": "Câte imagini",
   "momentsSmallestPictures": "Cele mai mici imagini",
-  "momentsSimplePictures": "Imagini simple"
+  "momentsSimplePictures": "Imagini simple",
+  "momentsTodaysPictures": "Imaginile de astăzi",
+  "momentsChoosePictures": "Alegeți imagini",
+  "momentsNewEveryDay": "Noi în fiecare zi"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Đứng đầu khi chọn tranh.",
   "momentsFavoriteLocked": "Bật “Hiện trong hoạt động” trước.",
   "momentsShowInActivities": "Hiện trong hoạt động",
-  "momentsShowInActivitiesHelp": "Tắt để ẩn tranh khỏi Bắt đầu, Ghép tranh, Cùng ngắm và Khoảnh khắc mỗi ngày. Có thể bật lại tại đây.",
+  "momentsShowInActivitiesHelp": "Tắt để ẩn tranh khỏi Bắt đầu, Ghép tranh, Cùng ngắm và Hình hôm nay. Có thể bật lại tại đây.",
   "momentsShowInActivitiesOff": "Tranh đang ẩn khỏi mọi hoạt động. Bật để hiện lại.",
   "momentsShowInActivitiesMinimum": "Luôn còn ít nhất {count} tranh để mọi hoạt động dùng được. Hãy hiện lại một tranh khác trước, rồi mới ẩn được tranh này.",
   "momentsLibraryUnreadable": "Không đọc được tranh yêu thích và tranh ẩn đã lưu. Không có gì bị thay đổi. Hiện tại mọi tranh đều hiện, và chưa thể đổi yêu thích hay ẩn tranh.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Mỗi lần lật hai hình.",
   "momentsHowManyPictures": "Số hình",
   "momentsSmallestPictures": "Hình nhỏ nhất",
-  "momentsSimplePictures": "Hình đơn giản"
+  "momentsSimplePictures": "Hình đơn giản",
+  "momentsTodaysPictures": "Hình hôm nay",
+  "momentsChoosePictures": "Chọn hình",
+  "momentsNewEveryDay": "Mỗi ngày hình mới"
 }

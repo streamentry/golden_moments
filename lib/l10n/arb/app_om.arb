@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Yeroo isaan suuraa filatan dura dhufa.",
   "momentsFavoriteLocked": "“Hojiiwwan keessatti agarsiisaa” banaa.",
   "momentsShowInActivities": "Hojiiwwan keessatti agarsiisaa",
-  "momentsShowInActivitiesHelp": "Jalqabaa, Suuraa lama lama, Waliin ilaalaa fi Yeroo Guyyaa irraa dhoksuuf cufaa. As irratti deebisaa banuu dandeessu.",
+  "momentsShowInActivitiesHelp": "Jalqabaa, Suuraa lama lama, Waliin ilaalaa fi Suuraalee har’aa irraa dhoksuuf cufaa. As irratti deebisaa banuu dandeessu.",
   "momentsShowInActivitiesOff": "Hojiiwwan hunda irraa dhokfameera. Deebisaa agarsiisuuf banaa.",
   "momentsShowInActivitiesMinimum": "Hojiiwwan hundi akka hojjetaniif, yoo xiqqaate suuraan {count} mul’atanii hafu. Dura suuraa biraa agarsiisaa, sana booda kana dhoksuu dandeessu.",
   "momentsLibraryUnreadable": "Kanneen jaallattanii fi suuraawwan dhoksitan dubbifamuu hin dandeenye. Wanti jijjiirame hin jiru. Ammaaf suuraawwan hundi ni mul’atu, kanneen jaallataman jijjiiruu ykn suuraa dhoksuu hin dandeessan.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Yeroo tokkotti lama garagalchi.",
   "momentsHowManyPictures": "Suuraa meeqa",
   "momentsSmallestPictures": "Suuraalee xixiqqoo",
-  "momentsSimplePictures": "Suuraalee salphaa"
+  "momentsSimplePictures": "Suuraalee salphaa",
+  "momentsTodaysPictures": "Suuraalee har’aa",
+  "momentsChoosePictures": "Suuraalee filadhaa",
+  "momentsNewEveryDay": "Guyyaa hunda haaraa"
 }

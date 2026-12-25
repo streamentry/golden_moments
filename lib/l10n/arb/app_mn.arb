@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Түүнийг зураг сонгоход эхэнд гарна.",
   "momentsFavoriteLocked": "“Үйл ажиллагаанд харуулах”-ыг асаагаарай.",
   "momentsShowInActivities": "Үйл ажиллагаанд харуулах",
-  "momentsShowInActivitiesHelp": "“Эхлэх”, “Зургийн хос”, “Хамт харцгаая”, “Өдрийн нэг мөч” хэсгээс нуухын тулд унтраагаарай. Эндээс буцааж асааж болно.",
+  "momentsShowInActivitiesHelp": "“Эхлэх”, “Зургийн хос”, “Хамт харцгаая”, “Өнөөдрийн зургууд” хэсгээс нуухын тулд унтраагаарай. Эндээс буцааж асааж болно.",
   "momentsShowInActivitiesOff": "Энэ зураг бүх үйл ажиллагаанаас нуугдсан. Дахин гаргахын тулд асаагаарай.",
   "momentsShowInActivitiesMinimum": "Бүх үйл ажиллагаа ажиллахын тулд дор хаяж {count} зураг асаалттай үлдэнэ. Эхлээд өөр зураг гаргаад, дараа нь үүнийг нууж болно.",
   "momentsLibraryUnreadable": "Хадгалсан дуртай болон нуусан зургуудыг уншиж чадсангүй. Юу ч өөрчлөгдөөгүй. Одоогоор бүх зураг харагдана. Дуртай зургуудыг өөрчлөх, зураг нуух боломжгүй.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Нэг удаад хоёрыг эргүүлнэ.",
   "momentsHowManyPictures": "Хэдэн зураг",
   "momentsSmallestPictures": "Хамгийн жижиг зургууд",
-  "momentsSimplePictures": "Энгийн зургууд"
+  "momentsSimplePictures": "Энгийн зургууд",
+  "momentsTodaysPictures": "Өнөөдрийн зургууд",
+  "momentsChoosePictures": "Зураг сонгох",
+  "momentsNewEveryDay": "Өдөр бүр шинэ"
 }

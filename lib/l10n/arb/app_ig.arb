@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Ọ na-ebu ụzọ mgbe onye ahụ na-ahọrọ onyonyo.",
   "momentsFavoriteLocked": "Gbanye “Gosi n'ọrụ ndị a”.",
   "momentsShowInActivities": "Gosi n'ọrụ ndị a",
-  "momentsShowInActivitiesHelp": "Gbanyụọ ya iji zoo ya na Malite, Onyonyo abụọ abụọ, Lekọọ ọnụ na Oge kwa ụbọchị. Ị nwere ike ịgbanyeghachi ya ebe a.",
+  "momentsShowInActivitiesHelp": "Gbanyụọ ya iji zoo ya na Malite, Onyonyo abụọ abụọ, Lekọọ ọnụ na Onyonyo taa. Ị nwere ike ịgbanyeghachi ya ebe a.",
   "momentsShowInActivitiesOff": "E zoro ya n'ọrụ niile. Gbanye ya iji gosi ya ọzọ.",
   "momentsShowInActivitiesMinimum": "Opekata mpe onyonyo {count} na-anọ na-egosi, ka ọrụ niile wee rụọ ọrụ. Buru ụzọ gosi onyonyo ọzọ, mgbe ahụ ị ga-enwe ike izo nke a.",
   "momentsLibraryUnreadable": "Enweghị ike ịgụ ndị kacha masị na onyonyo i zoro ezo. Ọ dịghị ihe gbanwere. Onyonyo niile na-egosi ugbu a, ị gaghịkwa enwe ike ịgbanwe ndị kacha masị ma ọ bụ zoo onyonyo.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Tụgharịa abụọ n’otu oge.",
   "momentsHowManyPictures": "Onyonyo ole",
   "momentsSmallestPictures": "Onyonyo kacha nta",
-  "momentsSimplePictures": "Onyonyo dị mfe"
+  "momentsSimplePictures": "Onyonyo dị mfe",
+  "momentsTodaysPictures": "Onyonyo taa",
+  "momentsChoosePictures": "Họrọ onyonyo",
+  "momentsNewEveryDay": "Ọhụrụ kwa ụbọchị"
 }

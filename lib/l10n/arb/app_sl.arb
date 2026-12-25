@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Na voljo je najprej, ko bližnja oseba izbira sliko.",
   "momentsFavoriteLocked": "Vklopite „Pokaži pri dejavnostih“.",
   "momentsShowInActivities": "Pokaži pri dejavnostih",
-  "momentsShowInActivitiesHelp": "Izklopite, da sliko skrijete v razdelkih Začni, Pari slik, Skupaj poglejmo in Trenutek dneva. Tukaj jo lahko znova vklopite.",
+  "momentsShowInActivitiesHelp": "Izklopite, da sliko skrijete v razdelkih Začni, Pari slik, Skupaj poglejmo in Današnje slike. Tukaj jo lahko znova vklopite.",
   "momentsShowInActivitiesOff": "Skrita je pri vseh dejavnostih. Vklopite, da jo znova pokažete.",
   "momentsShowInActivitiesMinimum": "Vsaj {count} slike ostanejo vklopljene, da vse dejavnosti delujejo. Najprej pokažite drugo sliko, nato lahko skrijete to.",
   "momentsLibraryUnreadable": "Shranjenih priljubljenih in skritih slik ni bilo mogoče prebrati. Nič ni bilo spremenjeno. Zaenkrat so prikazane vse slike, priljubljenih pa ne morete spreminjati in slik ne morete skriti.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Obrnite po dve naenkrat.",
   "momentsHowManyPictures": "Koliko slik",
   "momentsSmallestPictures": "Najmanjše slike",
-  "momentsSimplePictures": "Preproste slike"
+  "momentsSimplePictures": "Preproste slike",
+  "momentsTodaysPictures": "Današnje slike",
+  "momentsChoosePictures": "Izberi slike",
+  "momentsNewEveryDay": "Vsak dan nove"
 }

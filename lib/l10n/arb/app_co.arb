@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Vene prima quandu a persona sceglie un’imagine.",
   "momentsFavoriteLocked": "Attivate “Mostrà in l’attività”.",
   "momentsShowInActivities": "Mostrà in l’attività",
-  "momentsShowInActivitiesHelp": "Spignite per piattalla in Principià, Coppie d’imagine, Fighjemu inseme è Mumentu cutidianu. Pudete attivà torna quì.",
+  "momentsShowInActivitiesHelp": "Spignite per piattalla in Principià, Coppie d’imagine, Fighjemu inseme è L’imagine d’oghje. Pudete attivà torna quì.",
   "momentsShowInActivitiesOff": "Hè piattata in tutte l’attività. Attivate per mustralla torna.",
   "momentsShowInActivitiesMinimum": "Almenu {count} imagine firmanu visibule, da chì ogni attività funzioni. Mostrate prima un’altra imagine, dopu puderete piattà questa.",
   "momentsLibraryUnreadable": "E vostre favurite è l’imagine piattate ùn anu pussutu esse lette. Nunda ùn hè statu cambiatu. Per avà sò mustrate tutte l’imagine, è ùn pudete cambià e favurite nè piattà imagine.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vultatene duie à a volta.",
   "momentsHowManyPictures": "Quante imagine",
   "momentsSmallestPictures": "L’imagine più chjuche",
-  "momentsSimplePictures": "Imagine simplice"
+  "momentsSimplePictures": "Imagine simplice",
+  "momentsTodaysPictures": "L’imagine d’oghje",
+  "momentsChoosePictures": "Sceglie l’imagine",
+  "momentsNewEveryDay": "Nove ogni ghjornu"
 }

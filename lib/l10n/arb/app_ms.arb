@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Muncul dahulu apabila dia memilih gambar.",
   "momentsFavoriteLocked": "Hidupkan “Tunjukkan dalam aktiviti”.",
   "momentsShowInActivities": "Tunjukkan dalam aktiviti",
-  "momentsShowInActivitiesHelp": "Matikan untuk menyembunyikannya daripada Mula, Pasangan gambar, Lihat bersama dan Detik harian. Anda boleh menghidupkannya semula di sini.",
+  "momentsShowInActivitiesHelp": "Matikan untuk menyembunyikannya daripada Mula, Pasangan gambar, Lihat bersama dan Gambar hari ini. Anda boleh menghidupkannya semula di sini.",
   "momentsShowInActivitiesOff": "Gambar ini disembunyikan daripada semua aktiviti. Hidupkan untuk menunjukkannya semula.",
   "momentsShowInActivitiesMinimum": "Sekurang-kurangnya {count} gambar kekal hidup supaya semua aktiviti berfungsi. Tunjukkan gambar lain dahulu, kemudian anda boleh menyembunyikan yang ini.",
   "momentsLibraryUnreadable": "Kegemaran dan gambar tersembunyi yang anda simpan tidak dapat dibaca. Tiada apa-apa yang diubah. Buat masa ini semua gambar ditunjukkan, dan anda tidak boleh mengubah kegemaran atau menyembunyikan gambar.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Balikkan dua pada satu masa.",
   "momentsHowManyPictures": "Berapa gambar",
   "momentsSmallestPictures": "Gambar paling kecil",
-  "momentsSimplePictures": "Gambar ringkas"
+  "momentsSimplePictures": "Gambar ringkas",
+  "momentsTodaysPictures": "Gambar hari ini",
+  "momentsChoosePictures": "Pilih gambar",
+  "momentsNewEveryDay": "Baharu setiap hari"
 }

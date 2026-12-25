@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "對方選擇圖片時會先出現。",
   "momentsFavoriteLocked": "請開啟「在活動中顯示」。",
   "momentsShowInActivities": "在活動中顯示",
-  "momentsShowInActivitiesHelp": "關閉後，它不會出現在「開始」、「圖片配對」、「一起看看」和「每日時刻」中。您可以在這裡重新開啟。",
+  "momentsShowInActivitiesHelp": "關閉後，它不會出現在「開始」、「圖片配對」、「一起看看」和「今天的圖片」中。您可以在這裡重新開啟。",
   "momentsShowInActivitiesOff": "它在所有活動中都已隱藏。開啟即可再次顯示。",
   "momentsShowInActivitiesMinimum": "至少要有 {count} 張圖片保持開啟，每項活動才能正常進行。請先顯示另一張圖片，就可以隱藏這一張。",
   "momentsLibraryUnreadable": "無法讀取您儲存的最愛和隱藏的圖片。沒有任何變更。目前會顯示所有圖片，您暫時無法變更最愛或隱藏圖片。",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "每次翻開兩張。",
   "momentsHowManyPictures": "圖片數量",
   "momentsSmallestPictures": "最小的圖片",
-  "momentsSimplePictures": "簡單圖片"
+  "momentsSimplePictures": "簡單圖片",
+  "momentsTodaysPictures": "今天的圖片",
+  "momentsChoosePictures": "選擇圖片",
+  "momentsNewEveryDay": "每天都有新圖片"
 }

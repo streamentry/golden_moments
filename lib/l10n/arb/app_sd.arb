@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "تصوير چونڊڻ وقت پهرين اچي ٿي.",
   "momentsFavoriteLocked": "“سرگرمين ۾ ڏيکاريو” آن ڪريو.",
   "momentsShowInActivities": "سرگرمين ۾ ڏيکاريو",
-  "momentsShowInActivitiesHelp": "ان کي “شروع ڪريو”، “تصويرن جا جوڙا”، “گڏجي ڏسو” ۽ “ڏينهن جو پل” مان لڪائڻ لاءِ آف ڪريو. توهان ان کي هتي ٻيهر آن ڪري سگھو ٿا.",
+  "momentsShowInActivitiesHelp": "ان کي “شروع ڪريو”، “تصويرن جا جوڙا”، “گڏجي ڏسو” ۽ “اڄ جون تصويرون” مان لڪائڻ لاءِ آف ڪريو. توهان ان کي هتي ٻيهر آن ڪري سگھو ٿا.",
   "momentsShowInActivitiesOff": "اها سڀني سرگرمين کان لڪايل آهي. ٻيهر ڏيکارڻ لاءِ آن ڪريو.",
   "momentsShowInActivitiesMinimum": "گھٽ ۾ گھٽ {count} تصويرون ڏيکاريل رهن ٿيون، ته جيئن هر سرگرمي هلي سگھي. پهرين ٻي تصوير ڏيکاريو، پوءِ توهان هيءَ لڪائي سگھو ٿا.",
   "momentsLibraryUnreadable": "توهان جون محفوظ ٿيل پسنديده ۽ لڪايل تصويرون پڙهي نه سگھيون. ڪجھ به نه بدليو ويو. هينئر لاءِ سڀ تصويرون ڏيکاريل آهن، ۽ توهان پسنديده نٿا بدلائي سگھو ۽ نه ئي تصويرون لڪائي سگھو ٿا.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "هڪ وقت ۾ ٻه اُٿلايو.",
   "momentsHowManyPictures": "ڪيتريون تصويرون",
   "momentsSmallestPictures": "سڀ کان ننڍيون تصويرون",
-  "momentsSimplePictures": "سادي تصويرون"
+  "momentsSimplePictures": "سادي تصويرون",
+  "momentsTodaysPictures": "اڄ جون تصويرون",
+  "momentsChoosePictures": "تصويرون چونڊيو",
+  "momentsNewEveryDay": "هر روز نيون"
 }

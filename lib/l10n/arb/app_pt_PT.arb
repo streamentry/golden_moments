@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Aparece primeiro quando a pessoa escolhe uma imagem.",
   "momentsFavoriteLocked": "Ligue «Mostrar nas atividades».",
   "momentsShowInActivities": "Mostrar nas atividades",
-  "momentsShowInActivitiesHelp": "Desligue para a ocultar em Começar, Pares de imagens, Ver em conjunto e Momento do dia. Pode voltar a ligar aqui.",
+  "momentsShowInActivitiesHelp": "Desligue para a ocultar em Começar, Pares de imagens, Ver em conjunto e Imagens de hoje. Pode voltar a ligar aqui.",
   "momentsShowInActivitiesOff": "Está oculta em todas as atividades. Ligue para a mostrar novamente.",
   "momentsShowInActivitiesMinimum": "Pelo menos {count} imagens continuam visíveis, para que todas as atividades funcionem. Mostre primeiro outra imagem e depois já pode ocultar esta.",
   "momentsLibraryUnreadable": "Não foi possível ler os seus favoritos e as imagens ocultas. Nada foi alterado. Por agora, são mostradas todas as imagens, e não pode alterar os favoritos nem ocultar imagens.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vire duas de cada vez.",
   "momentsHowManyPictures": "Quantas imagens",
   "momentsSmallestPictures": "As imagens mais pequenas",
-  "momentsSimplePictures": "Imagens simples"
+  "momentsSimplePictures": "Imagens simples",
+  "momentsTodaysPictures": "Imagens de hoje",
+  "momentsChoosePictures": "Escolher imagens",
+  "momentsNewEveryDay": "Novas todos os dias"
 }

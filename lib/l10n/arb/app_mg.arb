@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Miseho aloha rehefa misafidy sary izy.",
   "momentsFavoriteLocked": "Alefaso ny “Asehoy amin'ny hetsika”.",
   "momentsShowInActivities": "Asehoy amin'ny hetsika",
-  "momentsShowInActivitiesHelp": "Vonoy raha hanafina azy amin'ny Atombohy, Sary mitovy tsiroaroa, Mijery miaraka ary Fotoana isan'andro. Azonao alefa indray eto izy.",
+  "momentsShowInActivitiesHelp": "Vonoy raha hanafina azy amin'ny Atombohy, Sary mitovy tsiroaroa, Mijery miaraka ary Ny sary androany. Azonao alefa indray eto izy.",
   "momentsShowInActivitiesOff": "Miafina amin'ny hetsika rehetra izy. Alefaso raha hampiseho azy indray.",
   "momentsShowInActivitiesMinimum": "Sary {count} farafahakeliny no mijanona miseho, mba handehanan'ny hetsika rehetra. Asehoy aloha ny sary hafa, dia azonao afenina ity iray ity.",
   "momentsLibraryUnreadable": "Tsy voavaky ny ankafizina sy ny sary nafeninao. Tsy nisy niova. Miseho avokoa ny sary rehetra amin'izao, ary tsy afaka manova ankafizina na manafina sary ianao.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Avadiho roa isaky ny mandeha.",
   "momentsHowManyPictures": "Sary firy",
   "momentsSmallestPictures": "Ny sary kely indrindra",
-  "momentsSimplePictures": "Sary tsotra"
+  "momentsSimplePictures": "Sary tsotra",
+  "momentsTodaysPictures": "Ny sary androany",
+  "momentsChoosePictures": "Misafidiana sary",
+  "momentsNewEveryDay": "Vaovao isan’andro"
 }

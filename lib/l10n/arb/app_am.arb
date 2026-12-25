@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ስዕል ሲመርጡ መጀመሪያ ይመጣል።",
   "momentsFavoriteLocked": "“በእንቅስቃሴዎች አሳይ” የሚለውን ያብሩ።",
   "momentsShowInActivities": "በእንቅስቃሴዎች አሳይ",
-  "momentsShowInActivitiesHelp": "ከ“ጀምር”፣ “ጥንድ ስዕሎች”፣ “አብረን እንመልከት” እና “የዕለቱ ጊዜ” ለመደበቅ ያጥፉ። እዚህ መልሰው ማብራት ይችላሉ።",
+  "momentsShowInActivitiesHelp": "ከ“ጀምር”፣ “ጥንድ ስዕሎች”፣ “አብረን እንመልከት” እና “የዛሬ ስዕሎች” ለመደበቅ ያጥፉ። እዚህ መልሰው ማብራት ይችላሉ።",
   "momentsShowInActivitiesOff": "ከሁሉም እንቅስቃሴዎች ተደብቋል። እንደገና ለማሳየት ያብሩ።",
   "momentsShowInActivitiesMinimum": "ሁሉም እንቅስቃሴዎች እንዲሠሩ ቢያንስ {count} ስዕሎች እንደበሩ ይቆያሉ። መጀመሪያ ሌላ ስዕል ያሳዩ፤ ከዚያ ይህን መደበቅ ይችላሉ።",
   "momentsLibraryUnreadable": "የተቀመጡትን ተወዳጆችዎንና የተደበቁ ስዕሎችን ማንበብ አልተቻለም። ምንም አልተለወጠም። ለአሁን ሁሉም ስዕሎች ይታያሉ፤ ተወዳጆችን መቀየር ወይም ስዕሎችን መደበቅ አይችሉም።",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "በአንድ ጊዜ ሁለት ይገልብጡ።",
   "momentsHowManyPictures": "ስንት ስዕሎች",
   "momentsSmallestPictures": "በጣም ትናንሾቹ ስዕሎች",
-  "momentsSimplePictures": "ቀላል ስዕሎች"
+  "momentsSimplePictures": "ቀላል ስዕሎች",
+  "momentsTodaysPictures": "የዛሬ ስዕሎች",
+  "momentsChoosePictures": "ስዕሎችን ይምረጡ",
+  "momentsNewEveryDay": "በየቀኑ አዲስ"
 }

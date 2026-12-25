@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Pojawia się jako pierwszy, gdy bliska osoba wybiera obrazek.",
   "momentsFavoriteLocked": "Włącz „Pokazuj w zajęciach”.",
   "momentsShowInActivities": "Pokazuj w zajęciach",
-  "momentsShowInActivitiesHelp": "Wyłącz, aby ukryć obrazek w częściach Zacznij, Pary obrazków, Oglądajcie razem i Chwila dnia. Możesz go tutaj ponownie włączyć.",
+  "momentsShowInActivitiesHelp": "Wyłącz, aby ukryć obrazek w częściach Zacznij, Pary obrazków, Oglądajcie razem i Dzisiejsze obrazki. Możesz go tutaj ponownie włączyć.",
   "momentsShowInActivitiesOff": "Obrazek jest ukryty we wszystkich zajęciach. Włącz, aby znów go pokazywać.",
   "momentsShowInActivitiesMinimum": "Co najmniej {count} obrazki pozostają włączone, aby wszystkie zajęcia działały. Najpierw pokaż inny obrazek, a potem możesz ukryć ten.",
   "momentsLibraryUnreadable": "Nie udało się odczytać zapisanych ulubionych i ukrytych obrazków. Nic nie zostało zmienione. Na razie pokazują się wszystkie obrazki i nie można zmieniać ulubionych ani ukrywać obrazków.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Odwracaj po dwa naraz.",
   "momentsHowManyPictures": "Ile obrazków",
   "momentsSmallestPictures": "Najmniejsze obrazki",
-  "momentsSimplePictures": "Proste obrazki"
+  "momentsSimplePictures": "Proste obrazki",
+  "momentsTodaysPictures": "Dzisiejsze obrazki",
+  "momentsChoosePictures": "Wybierz obrazki",
+  "momentsNewEveryDay": "Codziennie nowe"
 }

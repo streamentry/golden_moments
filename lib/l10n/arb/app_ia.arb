@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Veni primo quando le persona elige un imagine.",
   "momentsFavoriteLocked": "Activa “Monstrar in le activitates”.",
   "momentsShowInActivities": "Monstrar in le activitates",
-  "momentsShowInActivitiesHelp": "Disactiva pro celar lo in Comenciar, Pares de imagines, Reguardar insimul e Momento quotidian. Vos pote reactivar lo hic.",
+  "momentsShowInActivitiesHelp": "Disactiva pro celar lo in Comenciar, Pares de imagines, Reguardar insimul e Imagines de hodie. Vos pote reactivar lo hic.",
   "momentsShowInActivitiesOff": "Illo es celate in tote le activitates. Activa pro monstrar lo de novo.",
   "momentsShowInActivitiesMinimum": "Al minus {count} imagines remane visibile, a fin que cata activitate functiona. Monstra primo un altere imagine, postea vos pote celar iste.",
   "momentsLibraryUnreadable": "Vostre favorites e imagines celate non poteva esser legite. Nihil ha essite cambiate. Pro le momento tote le imagines es monstrate, e vos non pote cambiar le favorites ni celar imagines.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Torna duo a un vice.",
   "momentsHowManyPictures": "Quante imagines",
   "momentsSmallestPictures": "Le imagines le plus parve",
-  "momentsSimplePictures": "Imagines simple"
+  "momentsSimplePictures": "Imagines simple",
+  "momentsTodaysPictures": "Imagines de hodie",
+  "momentsChoosePictures": "Eliger imagines",
+  "momentsNewEveryDay": "Nove cata die"
 }

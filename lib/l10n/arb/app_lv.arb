@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Tiek rādīts pirmais, kad tuvinieks izvēlas attēlu.",
   "momentsFavoriteLocked": "Ieslēdziet „Rādīt aktivitātēs”.",
   "momentsShowInActivities": "Rādīt aktivitātēs",
-  "momentsShowInActivitiesHelp": "Izslēdziet, lai attēls netiktu rādīts sadaļās „Sākt”, „Attēlu pāri”, „Skatīties kopā” un „Dienas brīdis”. Šeit to var atkal ieslēgt.",
+  "momentsShowInActivitiesHelp": "Izslēdziet, lai attēls netiktu rādīts sadaļās „Sākt”, „Attēlu pāri”, „Skatīties kopā” un „Šodienas attēli”. Šeit to var atkal ieslēgt.",
   "momentsShowInActivitiesOff": "Attēls ir paslēpts visās aktivitātēs. Ieslēdziet, lai to atkal rādītu.",
   "momentsShowInActivitiesMinimum": "Vismaz {count} attēli paliek ieslēgti, lai visas aktivitātes darbotos. Vispirms parādiet citu attēlu, tad varēsiet paslēpt šo.",
   "momentsLibraryUnreadable": "Jūsu saglabāto izlasi un paslēptos attēlus neizdevās nolasīt. Nekas netika mainīts. Pagaidām tiek rādīti visi attēli, un jūs nevarat mainīt izlasi vai paslēpt attēlus.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Apgrieziet pa diviem reizē.",
   "momentsHowManyPictures": "Cik attēlu",
   "momentsSmallestPictures": "Vismazākie attēli",
-  "momentsSimplePictures": "Vienkārši attēli"
+  "momentsSimplePictures": "Vienkārši attēli",
+  "momentsTodaysPictures": "Šodienas attēli",
+  "momentsChoosePictures": "Izvēlēties attēlus",
+  "momentsNewEveryDay": "Katru dienu jauni"
 }

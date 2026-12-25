@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Muncul lebih dulu saat ia memilih gambar.",
   "momentsFavoriteLocked": "Nyalakan “Tampilkan di kegiatan”.",
   "momentsShowInActivities": "Tampilkan di kegiatan",
-  "momentsShowInActivitiesHelp": "Matikan untuk menyembunyikannya dari Mulai, Pasangan gambar, Lihat bersama, dan Momen harian. Anda dapat menyalakannya lagi di sini.",
+  "momentsShowInActivitiesHelp": "Matikan untuk menyembunyikannya dari Mulai, Pasangan gambar, Lihat bersama, dan Gambar hari ini. Anda dapat menyalakannya lagi di sini.",
   "momentsShowInActivitiesOff": "Gambar ini tersembunyi dari semua kegiatan. Nyalakan untuk menampilkannya lagi.",
   "momentsShowInActivitiesMinimum": "Setidaknya {count} gambar tetap menyala agar semua kegiatan berjalan. Tampilkan gambar lain dulu, lalu Anda dapat menyembunyikan yang ini.",
   "momentsLibraryUnreadable": "Favorit dan gambar tersembunyi yang Anda simpan tidak dapat dibaca. Tidak ada yang diubah. Untuk saat ini semua gambar ditampilkan, dan Anda tidak dapat mengubah favorit atau menyembunyikan gambar.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Balik dua gambar setiap kali.",
   "momentsHowManyPictures": "Berapa gambar",
   "momentsSmallestPictures": "Gambar paling kecil",
-  "momentsSimplePictures": "Gambar sederhana"
+  "momentsSimplePictures": "Gambar sederhana",
+  "momentsTodaysPictures": "Gambar hari ini",
+  "momentsChoosePictures": "Pilih gambar",
+  "momentsNewEveryDay": "Baru setiap hari"
 }

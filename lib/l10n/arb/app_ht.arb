@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Li vin an premye lè moun nan chwazi yon foto.",
   "momentsFavoriteLocked": "Limen “Montre l nan aktivite yo”.",
   "momentsShowInActivities": "Montre l nan aktivite yo",
-  "momentsShowInActivitiesHelp": "Etenn li pou kache foto a nan Kòmanse, Pè foto, Gade ansanm ak Moman chak jou. Ou ka limen l ankò isit la.",
+  "momentsShowInActivitiesHelp": "Etenn li pou kache foto a nan Kòmanse, Pè foto, Gade ansanm ak Foto jodi a. Ou ka limen l ankò isit la.",
   "momentsShowInActivitiesOff": "Li kache nan tout aktivite yo. Limen pou montre l ankò.",
   "momentsShowInActivitiesMinimum": "Omwen {count} foto rete parèt, pou tout aktivite yo ka mache. Montre yon lòt foto anvan, apre sa ou ka kache sa a.",
   "momentsLibraryUnreadable": "Nou pa t ka li pi renmen ou yo ak foto ki kache yo. Anyen pa chanje. Tout foto yo parèt pou kounye a, epi ou pa ka chanje pi renmen yo ni kache foto.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vire de alafwa.",
   "momentsHowManyPictures": "Konbyen foto",
   "momentsSmallestPictures": "Foto ki pi piti yo",
-  "momentsSimplePictures": "Foto senp"
+  "momentsSimplePictures": "Foto senp",
+  "momentsTodaysPictures": "Foto jodi a",
+  "momentsChoosePictures": "Chwazi foto",
+  "momentsNewEveryDay": "Nouvo chak jou"
 }

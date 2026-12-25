@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ਜਦੋਂ ਉਹ ਤਸਵੀਰ ਚੁਣਦੇ ਹਨ, ਇਹ ਪਹਿਲਾਂ ਆਉਂਦੀ ਹੈ।",
   "momentsFavoriteLocked": "“ਗਤੀਵਿਧੀਆਂ ਵਿੱਚ ਦਿਖਾਓ” ਚਾਲੂ ਕਰੋ।",
   "momentsShowInActivities": "ਗਤੀਵਿਧੀਆਂ ਵਿੱਚ ਦਿਖਾਓ",
-  "momentsShowInActivitiesHelp": "“ਸ਼ੁਰੂ ਕਰੋ”, “ਤਸਵੀਰਾਂ ਦੇ ਜੋੜੇ”, “ਮਿਲ ਕੇ ਦੇਖੋ” ਅਤੇ “ਰੋਜ਼ਾਨਾ ਪਲ” ਤੋਂ ਲੁਕਾਉਣ ਲਈ ਬੰਦ ਕਰੋ। ਤੁਸੀਂ ਇਸ ਨੂੰ ਇੱਥੇ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹੋ।",
+  "momentsShowInActivitiesHelp": "“ਸ਼ੁਰੂ ਕਰੋ”, “ਤਸਵੀਰਾਂ ਦੇ ਜੋੜੇ”, “ਮਿਲ ਕੇ ਦੇਖੋ” ਅਤੇ “ਅੱਜ ਦੀਆਂ ਤਸਵੀਰਾਂ” ਤੋਂ ਲੁਕਾਉਣ ਲਈ ਬੰਦ ਕਰੋ। ਤੁਸੀਂ ਇਸ ਨੂੰ ਇੱਥੇ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹੋ।",
   "momentsShowInActivitiesOff": "ਇਹ ਹਰ ਗਤੀਵਿਧੀ ਤੋਂ ਲੁਕੀ ਹੋਈ ਹੈ। ਦੁਬਾਰਾ ਦਿਖਾਉਣ ਲਈ ਚਾਲੂ ਕਰੋ।",
   "momentsShowInActivitiesMinimum": "ਘੱਟੋ-ਘੱਟ {count} ਤਸਵੀਰਾਂ ਚਾਲੂ ਰਹਿੰਦੀਆਂ ਹਨ, ਤਾਂ ਜੋ ਹਰ ਗਤੀਵਿਧੀ ਚੱਲੇ। ਪਹਿਲਾਂ ਕੋਈ ਹੋਰ ਤਸਵੀਰ ਦਿਖਾਓ, ਫਿਰ ਤੁਸੀਂ ਇਸ ਨੂੰ ਲੁਕਾ ਸਕਦੇ ਹੋ।",
   "momentsLibraryUnreadable": "ਤੁਹਾਡੀਆਂ ਸੰਭਾਲੀਆਂ ਪਸੰਦੀਦਾ ਅਤੇ ਲੁਕੀਆਂ ਤਸਵੀਰਾਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ। ਕੁਝ ਵੀ ਬਦਲਿਆ ਨਹੀਂ ਗਿਆ। ਫ਼ਿਲਹਾਲ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਦਿਖਦੀਆਂ ਹਨ, ਅਤੇ ਤੁਸੀਂ ਪਸੰਦੀਦਾ ਬਦਲ ਜਾਂ ਤਸਵੀਰਾਂ ਲੁਕਾ ਨਹੀਂ ਸਕਦੇ।",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਦੋ ਪਲਟੋ।",
   "momentsHowManyPictures": "ਕਿੰਨੀਆਂ ਤਸਵੀਰਾਂ",
   "momentsSmallestPictures": "ਸਭ ਤੋਂ ਛੋਟੀਆਂ ਤਸਵੀਰਾਂ",
-  "momentsSimplePictures": "ਸਰਲ ਤਸਵੀਰਾਂ"
+  "momentsSimplePictures": "ਸਰਲ ਤਸਵੀਰਾਂ",
+  "momentsTodaysPictures": "ਅੱਜ ਦੀਆਂ ਤਸਵੀਰਾਂ",
+  "momentsChoosePictures": "ਤਸਵੀਰਾਂ ਚੁਣੋ",
+  "momentsNewEveryDay": "ਹਰ ਰੋਜ਼ ਨਵੀਆਂ"
 }

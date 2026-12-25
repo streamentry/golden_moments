@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Dolazi prva kada osoba bira sliku.",
   "momentsFavoriteLocked": "Uključite „Prikaži u aktivnostima“.",
   "momentsShowInActivities": "Prikaži u aktivnostima",
-  "momentsShowInActivitiesHelp": "Isključite da se slika ne pojavljuje u dijelovima Započni, Parovi slika, Gledajmo zajedno i Dnevni trenutak. Ovdje je možete ponovo uključiti.",
+  "momentsShowInActivitiesHelp": "Isključite da se slika ne pojavljuje u dijelovima Započni, Parovi slika, Gledajmo zajedno i Današnje slike. Ovdje je možete ponovo uključiti.",
   "momentsShowInActivitiesOff": "Skrivena je iz svih aktivnosti. Uključite da se ponovo prikazuje.",
   "momentsShowInActivitiesMinimum": "Najmanje {count} slike ostaju uključene, da bi svaka aktivnost radila. Prvo prikažite neku drugu sliku, pa onda možete sakriti ovu.",
   "momentsLibraryUnreadable": "Vaše sačuvane omiljene i skrivene slike nisu se mogle pročitati. Ništa nije promijenjeno. Zasad se prikazuju sve slike i ne možete mijenjati omiljene niti skrivati slike.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Okrećite po dvije odjednom.",
   "momentsHowManyPictures": "Koliko slika",
   "momentsSmallestPictures": "Najmanje slike",
-  "momentsSimplePictures": "Jednostavne slike"
+  "momentsSimplePictures": "Jednostavne slike",
+  "momentsTodaysPictures": "Današnje slike",
+  "momentsChoosePictures": "Odaberi slike",
+  "momentsNewEveryDay": "Svaki dan nove"
 }

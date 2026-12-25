@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Komt eerst als de ander een plaatje kiest.",
   "momentsFavoriteLocked": "Zet “Tonen in activiteiten” aan.",
   "momentsShowInActivities": "Tonen in activiteiten",
-  "momentsShowInActivitiesHelp": "Zet dit uit om het plaatje te verbergen bij Start, Plaatjesparen, Samen kijken en Dagelijks moment. Je kunt het hier weer aanzetten.",
+  "momentsShowInActivitiesHelp": "Zet dit uit om het plaatje te verbergen bij Start, Plaatjesparen, Samen kijken en De plaatjes van vandaag. Je kunt het hier weer aanzetten.",
   "momentsShowInActivitiesOff": "Het is verborgen in alle activiteiten. Zet dit aan om het weer te tonen.",
   "momentsShowInActivitiesMinimum": "Er blijven minstens {count} plaatjes aan staan, zodat elke activiteit werkt. Toon eerst een ander plaatje, dan kun je dit verbergen.",
   "momentsLibraryUnreadable": "Je bewaarde favorieten en verborgen plaatjes konden niet worden gelezen. Er is niets veranderd. Voorlopig worden alle plaatjes getoond en kun je geen favorieten wijzigen of plaatjes verbergen.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Draai er twee tegelijk om.",
   "momentsHowManyPictures": "Hoeveel plaatjes",
   "momentsSmallestPictures": "De kleinste plaatjes",
-  "momentsSimplePictures": "Eenvoudige plaatjes"
+  "momentsSimplePictures": "Eenvoudige plaatjes",
+  "momentsTodaysPictures": "De plaatjes van vandaag",
+  "momentsChoosePictures": "Kies plaatjes",
+  "momentsNewEveryDay": "Elke dag nieuw"
 }

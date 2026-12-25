@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Del e para kur personi zgjedh një figurë.",
   "momentsFavoriteLocked": "Aktivizoni „Shfaq në aktivitete“.",
   "momentsShowInActivities": "Shfaq në aktivitete",
-  "momentsShowInActivitiesHelp": "Çaktivizojeni për ta fshehur nga Fillo, Çifte figurash, Shikojmë së bashku dhe Çasti i ditës. Mund ta aktivizoni sërish këtu.",
+  "momentsShowInActivitiesHelp": "Çaktivizojeni për ta fshehur nga Fillo, Çifte figurash, Shikojmë së bashku dhe Figurat e sotme. Mund ta aktivizoni sërish këtu.",
   "momentsShowInActivitiesOff": "Është e fshehur nga çdo aktivitet. Aktivizojeni për ta shfaqur përsëri.",
   "momentsShowInActivitiesMinimum": "Të paktën {count} figura mbeten aktive, që çdo aktivitet të funksionojë. Shfaqni më parë një figurë tjetër, pastaj mund ta fshihni këtë.",
   "momentsLibraryUnreadable": "Të preferuarat dhe figurat e fshehura që keni ruajtur nuk u lexuan dot. Asgjë nuk u ndryshua. Tani për tani shfaqen të gjitha figurat dhe nuk mund të ndryshoni të preferuarat ose të fshihni figura.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Kthejini nga dy njëherësh.",
   "momentsHowManyPictures": "Sa figura",
   "momentsSmallestPictures": "Figurat më të vogla",
-  "momentsSimplePictures": "Figura të thjeshta"
+  "momentsSimplePictures": "Figura të thjeshta",
+  "momentsTodaysPictures": "Figurat e sotme",
+  "momentsChoosePictures": "Zgjidhni figura",
+  "momentsNewEveryDay": "Të reja çdo ditë"
 }

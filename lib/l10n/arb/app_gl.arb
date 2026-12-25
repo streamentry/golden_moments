@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Sae primeiro cando a persoa escolle unha imaxe.",
   "momentsFavoriteLocked": "Activa “Mostrar nas actividades”.",
   "momentsShowInActivities": "Mostrar nas actividades",
-  "momentsShowInActivitiesHelp": "Desactívao para agochala en Comezar, Parellas de imaxes, Mirar xuntos e Momento do día. Podes volver activalo aquí.",
+  "momentsShowInActivitiesHelp": "Desactívao para agochala en Comezar, Parellas de imaxes, Mirar xuntos e Imaxes de hoxe. Podes volver activalo aquí.",
   "momentsShowInActivitiesOff": "Está agochada en todas as actividades. Actívao para mostrala de novo.",
   "momentsShowInActivitiesMinimum": "Sempre quedan visibles polo menos {count} imaxes, para que funcionen todas as actividades. Mostra antes outra imaxe e logo poderás agochar esta.",
   "momentsLibraryUnreadable": "Non se puideron ler os teus favoritos nin as imaxes agochadas. Non se cambiou nada. Polo de agora móstranse todas as imaxes, e non podes cambiar os favoritos nin agochar imaxes.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vírense de dúas en dúas.",
   "momentsHowManyPictures": "Cantas imaxes",
   "momentsSmallestPictures": "As imaxes máis pequenas",
-  "momentsSimplePictures": "Imaxes sinxelas"
+  "momentsSimplePictures": "Imaxes sinxelas",
+  "momentsTodaysPictures": "Imaxes de hoxe",
+  "momentsChoosePictures": "Escoller imaxes",
+  "momentsNewEveryDay": "Novas cada día"
 }

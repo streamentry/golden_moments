@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Jiġi l-ewwel meta jagħżlu ritratt.",
   "momentsFavoriteLocked": "Ixgħel “Uri fl-attivitajiet”.",
   "momentsShowInActivities": "Uri fl-attivitajiet",
-  "momentsShowInActivitiesHelp": "Itfi biex taħbih minn Ibda, Pari ta' ritratti, Ħarsa flimkien u Mument ta' kuljum. Tista' terġa' tixgħelu hawn.",
+  "momentsShowInActivitiesHelp": "Itfi biex taħbih minn Ibda, Pari ta' ritratti, Ħarsa flimkien u Ir-ritratti tal-lum. Tista' terġa' tixgħelu hawn.",
   "momentsShowInActivitiesOff": "Huwa moħbi mill-attivitajiet kollha. Ixgħel biex terġa' turih.",
   "momentsShowInActivitiesMinimum": "Mill-inqas {count} ritratti jibqgħu mixgħula, biex kull attività taħdem. L-ewwel uri ritratt ieħor, imbagħad tista' taħbi dan.",
   "momentsLibraryUnreadable": "Il-favoriti u r-ritratti moħbija li ħżint ma setgħux jinqraw. Ma nbidel xejn. Għalissa jidhru r-ritratti kollha, u ma tistax tibdel il-favoriti jew taħbi ritratti.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Aqleb tnejn kull darba.",
   "momentsHowManyPictures": "Kemm ritratti",
   "momentsSmallestPictures": "L-iżgħar ritratti",
-  "momentsSimplePictures": "Ritratti sempliċi"
+  "momentsSimplePictures": "Ritratti sempliċi",
+  "momentsTodaysPictures": "Ir-ritratti tal-lum",
+  "momentsChoosePictures": "Agħżel ritratti",
+  "momentsNewEveryDay": "Ġodda kuljum"
 }

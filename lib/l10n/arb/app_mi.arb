@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Ka puta i te tuatahi ina kōwhiri ia i tētahi pikitia.",
   "momentsFavoriteLocked": "Whakakāngia te “Whakaatu i ngā mahi”.",
   "momentsShowInActivities": "Whakaatu i ngā mahi",
-  "momentsShowInActivitiesHelp": "Whakawetohia hei huna i a ia i Tīmata, i Pikitia takirua, i Tirohia ngātahi me Wā o ia rā. Ka taea te whakakā anō i konei.",
+  "momentsShowInActivitiesHelp": "Whakawetohia hei huna i a ia i Tīmata, i Pikitia takirua, i Tirohia ngātahi me Ngā pikitia o tēnei rā. Ka taea te whakakā anō i konei.",
   "momentsShowInActivitiesOff": "Kua huna i ngā mahi katoa. Whakakāngia kia puta anō.",
   "momentsShowInActivitiesMinimum": "Kia {count} neke atu ngā pikitia ka noho kā, kia pai ai ngā mahi katoa. Whakaaturia tētahi atu pikitia i te tuatahi, kātahi ka taea te huna i tēnei.",
   "momentsLibraryUnreadable": "Kāore i taea te pānui ō tino pai me ngā pikitia huna. Kāore he mea i panoni. Kei te puta ngā pikitia katoa i tēnei wā, ā, kāore e taea e koe te panoni i ngā tino pai, te huna pikitia rānei.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Hurihia kia rua i te wā kotahi.",
   "momentsHowManyPictures": "E hia ngā pikitia",
   "momentsSmallestPictures": "Ngā pikitia iti rawa",
-  "momentsSimplePictures": "Ngā pikitia māmā"
+  "momentsSimplePictures": "Ngā pikitia māmā",
+  "momentsTodaysPictures": "Ngā pikitia o tēnei rā",
+  "momentsChoosePictures": "Kōwhiria he pikitia",
+  "momentsNewEveryDay": "He mea hou ia rā"
 }

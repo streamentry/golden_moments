@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "تصویر چنتے وقت یہ پہلے آتی ہے۔",
   "momentsFavoriteLocked": "“سرگرمیوں میں دکھائیں” آن کریں۔",
   "momentsShowInActivities": "سرگرمیوں میں دکھائیں",
-  "momentsShowInActivitiesHelp": "اسے “شروع کریں”، “تصویروں کی جوڑیاں”، “مل کر دیکھیں” اور “روزانہ کا لمحہ” سے چھپانے کے لیے آف کریں۔ آپ اسے یہیں دوبارہ آن کر سکتے ہیں۔",
+  "momentsShowInActivitiesHelp": "اسے “شروع کریں”، “تصویروں کی جوڑیاں”، “مل کر دیکھیں” اور “آج کی تصویریں” سے چھپانے کے لیے آف کریں۔ آپ اسے یہیں دوبارہ آن کر سکتے ہیں۔",
   "momentsShowInActivitiesOff": "یہ تمام سرگرمیوں سے چھپی ہوئی ہے۔ دوبارہ دکھانے کے لیے آن کریں۔",
   "momentsShowInActivitiesMinimum": "کم از کم {count} تصاویر دکھائی دیتی رہتی ہیں، تاکہ ہر سرگرمی چل سکے۔ پہلے کوئی اور تصویر دکھائیں، پھر آپ اسے چھپا سکتے ہیں۔",
   "momentsLibraryUnreadable": "آپ کی محفوظ پسندیدہ اور چھپی ہوئی تصاویر پڑھی نہیں جا سکیں۔ کچھ بھی تبدیل نہیں کیا گیا۔ فی الحال تمام تصاویر دکھائی دیتی ہیں، اور آپ پسندیدہ تبدیل نہیں کر سکتے نہ تصاویر چھپا سکتے ہیں۔",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "ایک وقت میں دو پلٹیں۔",
   "momentsHowManyPictures": "کتنی تصاویر",
   "momentsSmallestPictures": "سب سے چھوٹی تصاویر",
-  "momentsSimplePictures": "سادہ تصاویر"
+  "momentsSimplePictures": "سادہ تصاویر",
+  "momentsTodaysPictures": "آج کی تصویریں",
+  "momentsChoosePictures": "تصویریں چنیں",
+  "momentsNewEveryDay": "ہر روز نئی"
 }

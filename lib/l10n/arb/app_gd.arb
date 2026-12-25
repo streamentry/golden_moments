@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Thig e an toiseach nuair a thaghas iad dealbh.",
   "momentsFavoriteLocked": "Cuir air “Seall ann an gnìomhachdan”.",
   "momentsShowInActivities": "Seall ann an gnìomhachdan",
-  "momentsShowInActivitiesHelp": "Cuir seo dheth gus an dealbh fhalach o Tòisich, Paidhrichean dhealbhan, Coimhead còmhla agus Mòmaid làitheil. Faodaidh tu a chur air a-rithist an seo.",
+  "momentsShowInActivitiesHelp": "Cuir seo dheth gus an dealbh fhalach o Tòisich, Paidhrichean dhealbhan, Coimhead còmhla agus Dealbhan an latha an-diugh. Faodaidh tu a chur air a-rithist an seo.",
   "momentsShowInActivitiesOff": "Tha e falaichte o gach gnìomhachd. Cuir seo air gus a shealltainn a-rithist.",
   "momentsShowInActivitiesMinimum": "Fuirichidh co-dhiù {count} dealbh air, gus an obraich gach gnìomhachd. Seall dealbh eile an toiseach, is an uair sin faodaidh tu am fear seo fhalach.",
   "momentsLibraryUnreadable": "Cha b’ urrainnear na h-annsachdan is na dealbhan falaichte a shàbhail thu a leughadh. Cha deach càil atharrachadh. Tha gach dealbh ga shealltainn an-dràsta, is chan urrainn dhut annsachdan atharrachadh no dealbhan fhalach.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Tionndaidh dà dhealbh aig an aon àm.",
   "momentsHowManyPictures": "Cia mheud dealbh",
   "momentsSmallestPictures": "Na dealbhan as lugha",
-  "momentsSimplePictures": "Dealbhan sìmplidh"
+  "momentsSimplePictures": "Dealbhan sìmplidh",
+  "momentsTodaysPictures": "Dealbhan an latha an-diugh",
+  "momentsChoosePictures": "Tagh dealbhan",
+  "momentsNewEveryDay": "Feadhainn ùra gach latha"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "د انځور ټاکلو پر مهال لومړی راځي.",
   "momentsFavoriteLocked": "«په فعالیتونو کې ښکاره کړئ» چالان کړئ.",
   "momentsShowInActivities": "په فعالیتونو کې ښکاره کړئ",
-  "momentsShowInActivitiesHelp": "بند یې کړئ چې له «پیل»، «د انځورونو جوړې»، «یوځای وګورئ» او «ورځنی شېبه» پټ شي. دلته یې بیا چالانولای شئ.",
+  "momentsShowInActivitiesHelp": "بند یې کړئ چې له «پیل»، «د انځورونو جوړې»، «یوځای وګورئ» او «د نن انځورونه» پټ شي. دلته یې بیا چالانولای شئ.",
   "momentsShowInActivitiesOff": "دا له ټولو فعالیتونو پټ دی. چالان یې کړئ چې بیا ښکاره شي.",
   "momentsShowInActivitiesMinimum": "لږترلږه {count} انځورونه ښکاره پاتې کېږي، چې هر فعالیت کار وکړي. لومړی بل انځور ښکاره کړئ، بیا دا پټولای شئ.",
   "momentsLibraryUnreadable": "ستاسو خوندي شوې خوښې او پټ انځورونه نه شول لوستل کېدای. هېڅ شی نه دی بدل شوی. اوس لپاره ټول انځورونه ښکاري، او تاسو خوښې نه شئ بدلولای او انځورونه نه شئ پټولای.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "هر ځل دوه واړوئ.",
   "momentsHowManyPictures": "څو انځورونه",
   "momentsSmallestPictures": "تر ټولو واړه انځورونه",
-  "momentsSimplePictures": "ساده انځورونه"
+  "momentsSimplePictures": "ساده انځورونه",
+  "momentsTodaysPictures": "د نن انځورونه",
+  "momentsChoosePictures": "انځورونه وټاکئ",
+  "momentsNewEveryDay": "هره ورځ نوي"
 }

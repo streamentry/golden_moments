@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "تظهر أولًا عند اختيار صورة.",
   "momentsFavoriteLocked": "فعّل «إظهار في الأنشطة».",
   "momentsShowInActivities": "إظهار في الأنشطة",
-  "momentsShowInActivitiesHelp": "أوقفه لإخفائها من «ابدأ» و«أزواج الصور» و«انظرا معًا» و«لحظة اليوم». يمكنك تفعيله من جديد هنا.",
+  "momentsShowInActivitiesHelp": "أوقفه لإخفائها من «ابدأ» و«أزواج الصور» و«انظرا معًا» و«صور اليوم». يمكنك تفعيله من جديد هنا.",
   "momentsShowInActivitiesOff": "هي مخفية من كل الأنشطة. فعّله لإظهارها مجددًا.",
   "momentsShowInActivitiesMinimum": "يبقى ما لا يقل عن {count} من الصور ظاهرًا، حتى تعمل كل الأنشطة. أظهِر صورة أخرى أولًا، ثم يمكنك إخفاء هذه.",
   "momentsLibraryUnreadable": "تعذّرت قراءة الصور المفضّلة والمخفية المحفوظة. لم يتغيّر شيء. تظهر كل الصور حاليًا، ولا يمكنك تغيير المفضّلة أو إخفاء الصور.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "تُقلب صورتان في كل مرة.",
   "momentsHowManyPictures": "عدد الصور",
   "momentsSmallestPictures": "أصغر الصور",
-  "momentsSimplePictures": "صور بسيطة"
+  "momentsSimplePictures": "صور بسيطة",
+  "momentsTodaysPictures": "صور اليوم",
+  "momentsChoosePictures": "اختر صورًا",
+  "momentsNewEveryDay": "جديدة كل يوم"
 }

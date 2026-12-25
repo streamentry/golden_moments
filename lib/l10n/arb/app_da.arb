@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kommer først, når personen vælger et billede.",
   "momentsFavoriteLocked": "Slå »Vis i aktiviteter« til.",
   "momentsShowInActivities": "Vis i aktiviteter",
-  "momentsShowInActivitiesHelp": "Slå fra for at skjule billedet i Start, Billedpar, Se sammen og Dagens øjeblik. Du kan slå det til igen her.",
+  "momentsShowInActivitiesHelp": "Slå fra for at skjule billedet i Start, Billedpar, Se sammen og Dagens billeder. Du kan slå det til igen her.",
   "momentsShowInActivitiesOff": "Det er skjult i alle aktiviteter. Slå til for at vise det igen.",
   "momentsShowInActivitiesMinimum": "Mindst {count} billeder forbliver slået til, så alle aktiviteter virker. Vis først et andet billede, så kan du skjule dette.",
   "momentsLibraryUnreadable": "Dine gemte favoritter og skjulte billeder kunne ikke læses. Intet er ændret. Alle billeder vises indtil videre, og du kan ikke ændre favoritter eller skjule billeder.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Vend to ad gangen.",
   "momentsHowManyPictures": "Hvor mange billeder",
   "momentsSmallestPictures": "De mindste billeder",
-  "momentsSimplePictures": "Enkle billeder"
+  "momentsSimplePictures": "Enkle billeder",
+  "momentsTodaysPictures": "Dagens billeder",
+  "momentsChoosePictures": "Vælg billeder",
+  "momentsNewEveryDay": "Nye hver dag"
 }

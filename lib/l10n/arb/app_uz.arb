@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Rasm tanlashda birinchi chiqadi.",
   "momentsFavoriteLocked": "«Mashgʻulotlarda koʻrsatish»ni yoqing.",
   "momentsShowInActivities": "Mashgʻulotlarda koʻrsatish",
-  "momentsShowInActivitiesHelp": "Oʻchirib qoʻysangiz, rasm Boshlash, Rasm juftliklari, Birga qarash va Kundalik lahza boʻlimlarida yashiriladi. Uni shu yerda yana yoqishingiz mumkin.",
+  "momentsShowInActivitiesHelp": "Oʻchirib qoʻysangiz, rasm Boshlash, Rasm juftliklari, Birga qarash va Bugungi rasmlar boʻlimlarida yashiriladi. Uni shu yerda yana yoqishingiz mumkin.",
   "momentsShowInActivitiesOff": "U barcha mashgʻulotlardan yashirilgan. Yana koʻrsatish uchun yoqing.",
   "momentsShowInActivitiesMinimum": "Har bir mashgʻulot ishlashi uchun kamida {count} ta rasm yoqilgan boʻlib qoladi. Avval boshqa rasmni koʻrsating, keyin bunisini yashirishingiz mumkin.",
   "momentsLibraryUnreadable": "Saqlangan sevimlilaringiz va yashirin rasmlaringizni oʻqib boʻlmadi. Hech narsa oʻzgartirilmadi. Hozircha barcha rasmlar koʻrsatiladi, sevimlilarni oʻzgartira olmaysiz va rasmlarni yashira olmaysiz.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Bir vaqtda ikkitasini oching.",
   "momentsHowManyPictures": "Nechta rasm",
   "momentsSmallestPictures": "Eng kichik rasmlar",
-  "momentsSimplePictures": "Oddiy rasmlar"
+  "momentsSimplePictures": "Oddiy rasmlar",
+  "momentsTodaysPictures": "Bugungi rasmlar",
+  "momentsChoosePictures": "Rasm tanlash",
+  "momentsNewEveryDay": "Har kuni yangi"
 }

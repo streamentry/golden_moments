@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Kommt zuerst, wenn die Person ein Bild auswählt.",
   "momentsFavoriteLocked": "Schalten Sie „In Aktivitäten zeigen“ ein.",
   "momentsShowInActivities": "In Aktivitäten zeigen",
-  "momentsShowInActivitiesHelp": "Schalten Sie dies aus, um das Bild bei Start, Bildpaare, Gemeinsam anschauen und Moment des Tages auszublenden. Sie können es hier wieder einschalten.",
+  "momentsShowInActivitiesHelp": "Schalten Sie dies aus, um das Bild bei Start, Bildpaare, Gemeinsam anschauen und Bilder von heute auszublenden. Sie können es hier wieder einschalten.",
   "momentsShowInActivitiesOff": "Das Bild ist in allen Aktivitäten ausgeblendet. Schalten Sie dies ein, um es wieder zu zeigen.",
   "momentsShowInActivitiesMinimum": "Mindestens {count} Bilder bleiben sichtbar, damit jede Aktivität funktioniert. Zeigen Sie zuerst ein anderes Bild, dann können Sie dieses ausblenden.",
   "momentsLibraryUnreadable": "Ihre gespeicherten Favoriten und ausgeblendeten Bilder konnten nicht gelesen werden. Es wurde nichts geändert. Im Moment werden alle Bilder gezeigt, und Sie können keine Favoriten ändern oder Bilder ausblenden.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Immer zwei auf einmal umdrehen.",
   "momentsHowManyPictures": "Wie viele Bilder",
   "momentsSmallestPictures": "Die kleinsten Bilder",
-  "momentsSimplePictures": "Einfache Bilder"
+  "momentsSimplePictures": "Einfache Bilder",
+  "momentsTodaysPictures": "Bilder von heute",
+  "momentsChoosePictures": "Bilder auswählen",
+  "momentsNewEveryDay": "Jeden Tag neu"
 }

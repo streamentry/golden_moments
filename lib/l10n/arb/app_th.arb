@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "แสดงก่อนเมื่อเขาเลือกภาพ",
   "momentsFavoriteLocked": "เปิด “แสดงในกิจกรรม”",
   "momentsShowInActivities": "แสดงในกิจกรรม",
-  "momentsShowInActivitiesHelp": "ปิดเพื่อซ่อนภาพนี้จาก เริ่ม จับคู่ภาพ ดูด้วยกัน และช่วงเวลาประจำวัน เปิดกลับมาได้ที่นี่",
+  "momentsShowInActivitiesHelp": "ปิดเพื่อซ่อนภาพนี้จาก เริ่ม จับคู่ภาพ ดูด้วยกัน และภาพของวันนี้ เปิดกลับมาได้ที่นี่",
   "momentsShowInActivitiesOff": "ภาพนี้ซ่อนจากทุกกิจกรรม เปิดเพื่อแสดงอีกครั้ง",
   "momentsShowInActivitiesMinimum": "ต้องเปิดไว้อย่างน้อย {count} ภาพ เพื่อให้ทุกกิจกรรมใช้งานได้ แสดงภาพอื่นก่อน แล้วจึงซ่อนภาพนี้ได้",
   "momentsLibraryUnreadable": "อ่านรายการโปรดและภาพที่ซ่อนซึ่งบันทึกไว้ไม่ได้ ไม่มีอะไรถูกเปลี่ยนแปลง ตอนนี้แสดงทุกภาพ และคุณยังเปลี่ยนรายการโปรดหรือซ่อนภาพไม่ได้",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "พลิกครั้งละสองภาพ",
   "momentsHowManyPictures": "จำนวนภาพ",
   "momentsSmallestPictures": "ภาพขนาดเล็กที่สุด",
-  "momentsSimplePictures": "ภาพเรียบง่าย"
+  "momentsSimplePictures": "ภาพเรียบง่าย",
+  "momentsTodaysPictures": "ภาพของวันนี้",
+  "momentsChoosePictures": "เลือกภาพ",
+  "momentsNewEveryDay": "ภาพใหม่ทุกวัน"
 }

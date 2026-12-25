@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Dema wêneyek tê hilbijartin, ev pêşî tê.",
   "momentsFavoriteLocked": "“Di çalakiyan de nîşan bidin” vekin.",
   "momentsShowInActivities": "Di çalakiyan de nîşan bidin",
-  "momentsShowInActivitiesHelp": "Bigirin da ku ji “Dest pê bikin”, “Cotên wêneyan”, “Bi hev re binêrin” û “Kêliya rojane” were veşartin. Hûn dikarin li vir dîsa vekin.",
+  "momentsShowInActivitiesHelp": "Bigirin da ku ji “Dest pê bikin”, “Cotên wêneyan”, “Bi hev re binêrin” û “Wêneyên îro” were veşartin. Hûn dikarin li vir dîsa vekin.",
   "momentsShowInActivitiesOff": "Ew ji hemû çalakiyan veşartî ye. Vekin da ku dîsa were nîşandan.",
   "momentsShowInActivitiesMinimum": "Herî kêm {count} wêne xuya dimînin, da ku her çalakî bixebite. Pêşî wêneyekî din nîşan bidin, paşê hûn dikarin vî wêneyî veşêrin.",
   "momentsLibraryUnreadable": "Bijare û wêneyên veşartî yên we yên tomarkirî nehatin xwendin. Tiştek nehatiye guhertin. Niha hemû wêne tên nîşandan, û hûn nikarin bijareyan biguherînin an wêneyan veşêrin.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Her carê du heban bizivirînin.",
   "momentsHowManyPictures": "Çend wêne",
   "momentsSmallestPictures": "Wêneyên herî biçûk",
-  "momentsSimplePictures": "Wêneyên sade"
+  "momentsSimplePictures": "Wêneyên sade",
+  "momentsTodaysPictures": "Wêneyên îro",
+  "momentsChoosePictures": "Wêneyan hilbijêrin",
+  "momentsNewEveryDay": "Her roj nû"
 }

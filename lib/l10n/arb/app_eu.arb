@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Lehenik agertzen da pertsonak irudi bat aukeratzen duenean.",
   "momentsFavoriteLocked": "Aktibatu “Erakutsi jardueretan”.",
   "momentsShowInActivities": "Erakutsi jardueretan",
-  "momentsShowInActivitiesHelp": "Desaktibatu atal hauetan ezkutatzeko: Hasi, Irudi-bikoteak, Begiratu elkarrekin eta Eguneko une bat. Hemen berriro aktiba dezakezu.",
+  "momentsShowInActivitiesHelp": "Desaktibatu atal hauetan ezkutatzeko: Hasi, Irudi-bikoteak, Begiratu elkarrekin eta Gaurko irudiak. Hemen berriro aktiba dezakezu.",
   "momentsShowInActivitiesOff": "Jarduera guztietan ezkutuan dago. Aktibatu berriro erakusteko.",
   "momentsShowInActivitiesMinimum": "Gutxienez {count} irudi aktibatuta geratzen dira, jarduera guztiek funtziona dezaten. Erakutsi beste irudi bat lehenik, eta gero hau ezkutatu ahal izango duzu.",
   "momentsLibraryUnreadable": "Gordetako gogokoak eta ezkutuko irudiak ezin izan dira irakurri. Ez da ezer aldatu. Oraingoz irudi guztiak ikusten dira, eta ezin duzu gogokorik aldatu edo irudirik ezkutatu.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Irauli bi aldi bakoitzean.",
   "momentsHowManyPictures": "Zenbat irudi",
   "momentsSmallestPictures": "Irudirik txikienak",
-  "momentsSimplePictures": "Irudi errazak"
+  "momentsSimplePictures": "Irudi errazak",
+  "momentsTodaysPictures": "Gaurko irudiak",
+  "momentsChoosePictures": "Aukeratu irudiak",
+  "momentsNewEveryDay": "Berriak egunero"
 }

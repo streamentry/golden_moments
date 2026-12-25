@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "هنگام انتخاب تصویر، اول می‌آید.",
   "momentsFavoriteLocked": "«نمایش در فعالیت‌ها» را روشن کنید.",
   "momentsShowInActivities": "نمایش در فعالیت‌ها",
-  "momentsShowInActivitiesHelp": "خاموش کنید تا از «شروع»، «جفت‌های تصویر»، «با هم نگاه کنیم» و «لحظهٔ روز» پنهان شود. می‌توانید همین‌جا دوباره روشنش کنید.",
+  "momentsShowInActivitiesHelp": "خاموش کنید تا از «شروع»، «جفت‌های تصویر»، «با هم نگاه کنیم» و «تصویرهای امروز» پنهان شود. می‌توانید همین‌جا دوباره روشنش کنید.",
   "momentsShowInActivitiesOff": "از همهٔ فعالیت‌ها پنهان است. برای نمایش دوباره، روشن کنید.",
   "momentsShowInActivitiesMinimum": "دست‌کم {count} تصویر نمایان می‌ماند تا همهٔ فعالیت‌ها کار کنند. اول تصویر دیگری را نمایان کنید، بعد می‌توانید این یکی را پنهان کنید.",
   "momentsLibraryUnreadable": "مورد علاقه‌ها و تصویرهای پنهان ذخیره‌شدهٔ شما خوانده نشدند. چیزی تغییر نکرد. فعلاً همهٔ تصویرها نشان داده می‌شوند و نمی‌توانید مورد علاقه‌ها را تغییر دهید یا تصویری را پنهان کنید.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "هر بار دو تصویر را برگردانید.",
   "momentsHowManyPictures": "چند تصویر",
   "momentsSmallestPictures": "کوچک‌ترین تصویرها",
-  "momentsSimplePictures": "تصویرهای ساده"
+  "momentsSimplePictures": "تصویرهای ساده",
+  "momentsTodaysPictures": "تصویرهای امروز",
+  "momentsChoosePictures": "انتخاب تصویرها",
+  "momentsNewEveryDay": "هر روز تازه"
 }

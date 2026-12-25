@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ସେ ଛବି ବାଛିବା ବେଳେ ପ୍ରଥମେ ଆସେ।",
   "momentsFavoriteLocked": "“କାର୍ଯ୍ୟକଳାପରେ ଦେଖାନ୍ତୁ” ଚାଲୁ କରନ୍ତୁ।",
   "momentsShowInActivities": "କାର୍ଯ୍ୟକଳାପରେ ଦେଖାନ୍ତୁ",
-  "momentsShowInActivitiesHelp": "“ଆରମ୍ଭ କରନ୍ତୁ”, “ଛବି ଯୋଡ଼ି”, “ମିଶି ଦେଖନ୍ତୁ” ଓ “ଦୈନିକ ମୁହୂର୍ତ୍ତ”ରୁ ଏହାକୁ ଲୁଚାଇବା ପାଇଁ ସୁଇଚ୍ ବନ୍ଦ କରନ୍ତୁ। ଆପଣ ଏଠାରେ ଏହାକୁ ପୁଣି ଚାଲୁ କରିପାରିବେ।",
+  "momentsShowInActivitiesHelp": "“ଆରମ୍ଭ କରନ୍ତୁ”, “ଛବି ଯୋଡ଼ି”, “ମିଶି ଦେଖନ୍ତୁ” ଓ “ଆଜିର ଛବି”ରୁ ଏହାକୁ ଲୁଚାଇବା ପାଇଁ ସୁଇଚ୍ ବନ୍ଦ କରନ୍ତୁ। ଆପଣ ଏଠାରେ ଏହାକୁ ପୁଣି ଚାଲୁ କରିପାରିବେ।",
   "momentsShowInActivitiesOff": "ଏହା ସବୁ କାର୍ଯ୍ୟକଳାପରୁ ଲୁଚାଯାଇଛି। ପୁଣି ଦେଖାଇବାକୁ ଚାଲୁ କରନ୍ତୁ।",
   "momentsShowInActivitiesMinimum": "ସବୁ କାର୍ଯ୍ୟକଳାପ ଚାଲିବା ପାଇଁ ଅତିକମ୍‌ରେ {count}ଟି ଛବି ଚାଲୁ ରହେ। ପ୍ରଥମେ ଅନ୍ୟ ଏକ ଛବି ଦେଖାନ୍ତୁ, ତା’ପରେ ଆପଣ ଏହାକୁ ଲୁଚାଇପାରିବେ।",
   "momentsLibraryUnreadable": "ଆପଣଙ୍କ ସେଭ୍ ହୋଇଥିବା ପ୍ରିୟ ଓ ଲୁଚାଯାଇଥିବା ଛବି ପଢ଼ିହେଲା ନାହିଁ। କିଛି ବଦଳାଯାଇ ନାହିଁ। ଏବେ ପାଇଁ ସବୁ ଛବି ଦେଖାଯାଉଛି, ଏବଂ ଆପଣ ପ୍ରିୟ ବଦଳାଇ କିମ୍ବା ଛବି ଲୁଚାଇ ପାରିବେ ନାହିଁ।",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "ଥରକେ ଦୁଇଟି ଓଲଟାନ୍ତୁ।",
   "momentsHowManyPictures": "କେତୋଟି ଛବି",
   "momentsSmallestPictures": "ସବୁଠାରୁ ଛୋଟ ଛବି",
-  "momentsSimplePictures": "ସରଳ ଛବି"
+  "momentsSimplePictures": "ସରଳ ଛବି",
+  "momentsTodaysPictures": "ଆଜିର ଛବି",
+  "momentsChoosePictures": "ଛବି ବାଛନ୍ତୁ",
+  "momentsNewEveryDay": "ପ୍ରତିଦିନ ନୂଆ"
 }

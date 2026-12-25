@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Sale primero quan a persona triga una imachen.",
   "momentsFavoriteLocked": "Activa «Amostrar en as actividaz».",
   "momentsShowInActivities": "Amostrar en as actividaz",
-  "momentsShowInActivitiesHelp": "Desactiva-lo ta amagar-la en Prenzipiar, Parellas d’imachens, Mirar chuntos y Momento diario. Lo puez tornar a activar aquí.",
+  "momentsShowInActivitiesHelp": "Desactiva-lo ta amagar-la en Prenzipiar, Parellas d’imachens, Mirar chuntos y Imachens de hue. Lo puez tornar a activar aquí.",
   "momentsShowInActivitiesOff": "Ye amagata en todas as actividaz. Activa-lo ta amostrar-la de nuevo.",
   "momentsShowInActivitiesMinimum": "A lo menos {count} imachens se quedan visibles, ta que funcionen todas as actividaz. Amuestra primero atra imachen y dimpués podrás amagar ista.",
   "momentsLibraryUnreadable": "No s’han podito leyer os tuyos favoritos ni as imachens amagatas. No s’ha cambiato cosa. Por agora s’amuestran todas as imachens, y no puez cambiar os favoritos ni amagar imachens.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Se'n chiran dos cada vegada.",
   "momentsHowManyPictures": "Quántas imachens",
   "momentsSmallestPictures": "As imachens más chicotas",
-  "momentsSimplePictures": "Imachens simplas"
+  "momentsSimplePictures": "Imachens simplas",
+  "momentsTodaysPictures": "Imachens de hue",
+  "momentsChoosePictures": "Trigar imachens",
+  "momentsNewEveryDay": "Nuevas cada día"
 }

@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Komt earst as de oar in plaatsje kiest.",
   "momentsFavoriteLocked": "Set “Sjen litte yn aktiviteiten” oan.",
   "momentsShowInActivities": "Sjen litte yn aktiviteiten",
-  "momentsShowInActivitiesHelp": "Set dit út om it plaatsje te ferbergjen by Begjinne, Plaatsjepearen, Tegearre sjen en Deistich momint. Jo kinne it hjir wer oansette.",
+  "momentsShowInActivitiesHelp": "Set dit út om it plaatsje te ferbergjen by Begjinne, Plaatsjepearen, Tegearre sjen en De plaatsjes fan hjoed. Jo kinne it hjir wer oansette.",
   "momentsShowInActivitiesOff": "It is ferburgen yn alle aktiviteiten. Set dit oan om it wer sjen te litten.",
   "momentsShowInActivitiesMinimum": "Der bliuwe op syn minst {count} plaatsjes oan stean, sadat elke aktiviteit wurket. Lit earst in oar plaatsje sjen, dan kinne jo dit ferbergje.",
   "momentsLibraryUnreadable": "Jo bewarre favoriten en ferburgen plaatsjes koene net lêzen wurde. Der is neat feroare. Foarearst binne alle plaatsjes te sjen, en jo kinne gjin favoriten feroarje of plaatsjes ferbergje.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Draai der twa tagelyk om.",
   "momentsHowManyPictures": "Hoefolle plaatsjes",
   "momentsSmallestPictures": "De lytste plaatsjes",
-  "momentsSimplePictures": "Ienfâldige plaatsjes"
+  "momentsSimplePictures": "Ienfâldige plaatsjes",
+  "momentsTodaysPictures": "De plaatsjes fan hjoed",
+  "momentsChoosePictures": "Kies plaatsjes",
+  "momentsNewEveryDay": "Alle dagen nij"
 }

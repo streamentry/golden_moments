@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "Marka hore ayuu yimaadaa marka ay sawir doortaan.",
   "momentsFavoriteLocked": "Daar “Ku tus waxqabadyada”.",
   "momentsShowInActivities": "Ku tus waxqabadyada",
-  "momentsShowInActivitiesHelp": "Dami si aad uga qariso Bilow, Lammaane sawirro ah, Wada eeg iyo Daqiiqadda maalinta. Halkan ayaad mar kale ka daari kartaa.",
+  "momentsShowInActivitiesHelp": "Dami si aad uga qariso Bilow, Lammaane sawirro ah, Wada eeg iyo Sawirrada maanta. Halkan ayaad mar kale ka daari kartaa.",
   "momentsShowInActivitiesOff": "Waa laga qariyay waxqabad kasta. Daar si aad mar kale u tusto.",
   "momentsShowInActivitiesMinimum": "Ugu yaraan {count} sawir ayaa daaran, si waxqabad kastaa u shaqeeyo. Marka hore tus sawir kale, kadib waad qarin kartaa kan.",
   "momentsLibraryUnreadable": "Kuwa aad jeceshahay iyo sawirrada la qariyay lama akhrin karin. Waxba lama beddelin. Dhammaan sawirradu hadda way muuqdaan, mana beddeli kartid kuwa aad jeceshahay mana qarin kartid sawirro.",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "Laba mar rog.",
   "momentsHowManyPictures": "Immisa sawir",
   "momentsSmallestPictures": "Sawirrada ugu yaryar",
-  "momentsSimplePictures": "Sawirro fudud"
+  "momentsSimplePictures": "Sawirro fudud",
+  "momentsTodaysPictures": "Sawirrada maanta",
+  "momentsChoosePictures": "Dooro sawirro",
+  "momentsNewEveryDay": "Cusub maalin kasta"
 }

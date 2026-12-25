@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "ご本人が絵を選ぶとき、先に出てきます。",
   "momentsFavoriteLocked": "「レクリエーションで使う」をオンにしてください。",
   "momentsShowInActivities": "レクリエーションで使う",
-  "momentsShowInActivitiesHelp": "オフにすると、「はじめる」「絵合わせ」「いっしょに眺める」「今日のひととき」に出てこなくなります。ここでまたオンに戻せます。",
+  "momentsShowInActivitiesHelp": "オフにすると、「はじめる」「絵合わせ」「いっしょに眺める」「今日の絵」に出てこなくなります。ここでまたオンに戻せます。",
   "momentsShowInActivitiesOff": "どのレクリエーションにも出てきません。オンにすると、また表示されます。",
   "momentsShowInActivitiesMinimum": "すべてのレクリエーションを楽しめるように、少なくとも{count}枚の絵はオンのままになります。先に別の絵を表示すると、この絵を隠せます。",
   "momentsLibraryUnreadable": "保存されたお気に入りと非表示の絵を読み込めませんでした。何も変更されていません。今はすべての絵が表示され、お気に入りの変更や絵を隠すことはできません。",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "一度に2枚ずつめくります。",
   "momentsHowManyPictures": "絵の枚数",
   "momentsSmallestPictures": "いちばん小さい絵",
-  "momentsSimplePictures": "シンプルな絵"
+  "momentsSimplePictures": "シンプルな絵",
+  "momentsTodaysPictures": "今日の絵",
+  "momentsChoosePictures": "絵を選ぶ",
+  "momentsNewEveryDay": "毎日新しい絵"
 }

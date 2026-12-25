@@ -924,7 +924,7 @@
   "momentsFavoriteHelp": "जब वे कोई तस्वीर चुनते हैं, तो यह पहले आती है।",
   "momentsFavoriteLocked": "“गतिविधियों में दिखाएँ” चालू करें।",
   "momentsShowInActivities": "गतिविधियों में दिखाएँ",
-  "momentsShowInActivitiesHelp": "इसे “शुरू करें”, “तस्वीरों की जोड़ियाँ”, “साथ मिलकर देखें” और “दैनिक पल” से छिपाने के लिए बंद करें। इसे यहीं फिर से चालू किया जा सकता है।",
+  "momentsShowInActivitiesHelp": "इसे “शुरू करें”, “तस्वीरों की जोड़ियाँ”, “साथ मिलकर देखें” और “आज की तस्वीरें” से छिपाने के लिए बंद करें। इसे यहीं फिर से चालू किया जा सकता है।",
   "momentsShowInActivitiesOff": "यह हर गतिविधि से छिपी है। फिर से दिखाने के लिए चालू करें।",
   "momentsShowInActivitiesMinimum": "कम से कम {count} तस्वीरें चालू रहती हैं, ताकि हर गतिविधि चल सके। पहले कोई दूसरी तस्वीर दिखाएँ, फिर आप इसे छिपा सकते हैं।",
   "momentsLibraryUnreadable": "आपकी सहेजी गई पसंदीदा और छिपी तस्वीरें पढ़ी नहीं जा सकीं। कुछ भी बदला नहीं गया। फ़िलहाल सारी तस्वीरें दिख रही हैं, और आप पसंदीदा बदल या तस्वीरें छिपा नहीं सकते।",
@@ -997,5 +997,8 @@
   "momentsFaceDownHelp": "एक बार में दो पलटें।",
   "momentsHowManyPictures": "कितनी तस्वीरें",
   "momentsSmallestPictures": "सबसे छोटी तस्वीरें",
-  "momentsSimplePictures": "सरल तस्वीरें"
+  "momentsSimplePictures": "सरल तस्वीरें",
+  "momentsTodaysPictures": "आज की तस्वीरें",
+  "momentsChoosePictures": "तस्वीरें चुनें",
+  "momentsNewEveryDay": "हर दिन नई"
 }
