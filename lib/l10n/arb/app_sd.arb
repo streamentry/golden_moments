@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "انهن بابت",
   "momentsSupportLevel": "مدد جي سطح",
   "momentsSupportLevelIntro": "آسان کان شروع ڪريو. توهان ان کي ڪنهن به وقت بدلائي سگھو ٿا؛ ڪجھ به ضايع نٿو ٿئي.",
-  "momentsLevelFaceUp": "{level} · {pictures} تصويرون، سڌيون",
-  "momentsLevelFaceDown": "{level} · {pictures} تصويرون، اونڌيون",
-  "momentsLevelPictures": "{level} · {pictures} تصويرون",
-  "momentsLevelShort": "{level} · {pictures} سڌيون",
-  "momentsLevelShortDown": "{level} · {pictures} اونڌيون",
   "momentsOnlyOnIpad": "رڳو iPad تي",
   "momentsConversationIdeas": "ڳالهه ٻولهه لاءِ خيال",
   "momentsShowIdeas": "ڳالهه ٻولهه جا خيال ڏيکاريو",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} مان {current}",
   "momentsHome": "هوم",
   "momentsAllPictures": "سڀ تصويرون",
-  "momentsRestart": "ٻيهر شروع ڪريو"
+  "momentsRestart": "ٻيهر شروع ڪريو",
+  "momentsHowPicturesStart": "تصويرون ڪيئن شروع ٿين",
+  "momentsFaceUp": "سڌيون",
+  "momentsFaceUpHelp": "هر تصوير نظر ايندي رهي ٿي.",
+  "momentsFaceDown": "اونڌيون",
+  "momentsFaceDownHelp": "هڪ وقت ۾ ٻه اُٿلايو.",
+  "momentsHowManyPictures": "ڪيتريون تصويرون",
+  "momentsSmallestPictures": "سڀ کان ننڍيون تصويرون",
+  "momentsSimplePictures": "سادي تصويرون"
 }

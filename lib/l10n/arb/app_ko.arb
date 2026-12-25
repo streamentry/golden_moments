@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "함께하는 분에 대해",
   "momentsSupportLevel": "도움 단계",
   "momentsSupportLevelIntro": "쉬운 단계부터 시작하세요. 언제든 바꿀 수 있고, 사라지는 것은 없어요.",
-  "momentsLevelFaceUp": "{level} · 그림 {pictures}장, 앞면",
-  "momentsLevelFaceDown": "{level} · 그림 {pictures}장, 뒷면",
-  "momentsLevelPictures": "{level} · 그림 {pictures}장",
-  "momentsLevelShort": "{level} · 앞면 {pictures}장",
-  "momentsLevelShortDown": "{level} · 뒷면 {pictures}장",
   "momentsOnlyOnIpad": "iPad에서만",
   "momentsConversationIdeas": "이야깃거리",
   "momentsShowIdeas": "이야깃거리 보이기",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "홈",
   "momentsAllPictures": "모든 그림",
-  "momentsRestart": "처음부터 다시"
+  "momentsRestart": "처음부터 다시",
+  "momentsHowPicturesStart": "그림이 시작되는 방식",
+  "momentsFaceUp": "앞면",
+  "momentsFaceUpHelp": "모든 그림이 계속 보입니다.",
+  "momentsFaceDown": "뒷면",
+  "momentsFaceDownHelp": "한 번에 두 장씩 뒤집습니다.",
+  "momentsHowManyPictures": "그림 수",
+  "momentsSmallestPictures": "가장 작은 그림",
+  "momentsSimplePictures": "단순한 그림"
 }

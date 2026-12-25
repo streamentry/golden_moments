@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ତାଙ୍କ ବିଷୟରେ",
   "momentsSupportLevel": "ସହାୟତା ସ୍ତର",
   "momentsSupportLevelIntro": "ସହଜରୁ ଆରମ୍ଭ କରନ୍ତୁ। ଆପଣ ଯେକୌଣସି ସମୟରେ ବଦଳାଇ ପାରିବେ; କିଛି ହଜିବ ନାହିଁ।",
-  "momentsLevelFaceUp": "{level} · {pictures}ଟି ଛବି, ଦେଖାଯାଉଥିବା",
-  "momentsLevelFaceDown": "{level} · {pictures}ଟି ଛବି, ଓଲଟା",
-  "momentsLevelPictures": "{level} · {pictures}ଟି ଛବି",
-  "momentsLevelShort": "{level} · {pictures}ଟି ଦେଖାଯାଉଥିବା",
-  "momentsLevelShortDown": "{level} · {pictures}ଟି ଓଲଟା",
   "momentsOnlyOnIpad": "କେବଳ iPad ରେ",
   "momentsConversationIdeas": "କଥାବାର୍ତ୍ତାର ପ୍ରସଙ୍ଗ",
   "momentsShowIdeas": "କଥାବାର୍ତ୍ତାର ପ୍ରସଙ୍ଗ ଦେଖାନ୍ତୁ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}ଟି ମଧ୍ୟରୁ {current}",
   "momentsHome": "ମୂଳ ପୃଷ୍ଠା",
   "momentsAllPictures": "ସବୁ ଛବି",
-  "momentsRestart": "ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ"
+  "momentsRestart": "ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ",
+  "momentsHowPicturesStart": "ଛବିଗୁଡ଼ିକ କିପରି ଆରମ୍ଭ ହୁଏ",
+  "momentsFaceUp": "ଦେଖାଯାଉଥିବା",
+  "momentsFaceUpHelp": "ସବୁ ଛବି ଦେଖାଯାଏ।",
+  "momentsFaceDown": "ଓଲଟା",
+  "momentsFaceDownHelp": "ଥରକେ ଦୁଇଟି ଓଲଟାନ୍ତୁ।",
+  "momentsHowManyPictures": "କେତୋଟି ଛବି",
+  "momentsSmallestPictures": "ସବୁଠାରୁ ଛୋଟ ଛବି",
+  "momentsSimplePictures": "ସରଳ ଛବି"
 }

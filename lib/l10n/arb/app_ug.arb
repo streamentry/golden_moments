@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ئۇ ھەققىدە",
   "momentsSupportLevel": "ياردەم دەرىجىسى",
   "momentsSupportLevelIntro": "ئاسىنىدىن باشلاڭ. ئۇنى خالىغان ۋاقىتتا ئۆزگەرتەلەيسىز، ھېچ نەرسە يوقاپ كەتمەيدۇ.",
-  "momentsLevelFaceUp": "{level} · {pictures} سۈرەت، يۈزى ئۈستىگە",
-  "momentsLevelFaceDown": "{level} · {pictures} سۈرەت، يۈزى ئاستىغا",
-  "momentsLevelPictures": "{level} · {pictures} سۈرەت",
-  "momentsLevelShort": "{level} · {pictures} يۈزى ئۈستىگە",
-  "momentsLevelShortDown": "{level} · {pictures} يۈزى ئاستىغا",
   "momentsOnlyOnIpad": "پەقەت iPad دا",
   "momentsConversationIdeas": "پاراڭ تېمىلىرى",
   "momentsShowIdeas": "پاراڭ تېمىلىرىنى كۆرسىتىش",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / جەمئىي {total}",
   "momentsHome": "باش بەت",
   "momentsAllPictures": "بارلىق سۈرەتلەر",
-  "momentsRestart": "قايتا باشلاش"
+  "momentsRestart": "قايتا باشلاش",
+  "momentsHowPicturesStart": "سۈرەتلەر قانداق باشلىنىدۇ",
+  "momentsFaceUp": "يۈزى ئۈستىگە",
+  "momentsFaceUpHelp": "ھەممە سۈرەت كۆرۈنۈپ تۇرىدۇ.",
+  "momentsFaceDown": "يۈزى ئاستىغا",
+  "momentsFaceDownHelp": "بىر قېتىمدا ئىككىنى ئۆرۈڭ.",
+  "momentsHowManyPictures": "قانچە سۈرەت",
+  "momentsSmallestPictures": "ئەڭ كىچىك سۈرەتلەر",
+  "momentsSimplePictures": "ئاددىي سۈرەتلەر"
 }

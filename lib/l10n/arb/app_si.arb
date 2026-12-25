@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ඔවුන් ගැන",
   "momentsSupportLevel": "සහාය මට්ටම",
   "momentsSupportLevelIntro": "පහසුවෙන් පටන් ගන්න. ඕනෑම වේලාවක වෙනස් කළ හැකිය; කිසිවක් නැති නොවේ.",
-  "momentsLevelFaceUp": "{level} · පින්තූර {pictures}, පෙනෙන සේ",
-  "momentsLevelFaceDown": "{level} · පින්තූර {pictures}, මුනින් අතට",
-  "momentsLevelPictures": "{level} · පින්තූර {pictures}",
-  "momentsLevelShort": "{level} · {pictures} පෙනෙන සේ",
-  "momentsLevelShortDown": "{level} · {pictures} මුනින් අතට",
   "momentsOnlyOnIpad": "iPad හි පමණි",
   "momentsConversationIdeas": "සංවාද අදහස්",
   "momentsShowIdeas": "සංවාද අදහස් පෙන්වන්න",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}න් {current}",
   "momentsHome": "මුල් පිටුව",
   "momentsAllPictures": "සියලු පින්තූර",
-  "momentsRestart": "නැවත ආරම්භ කරන්න"
+  "momentsRestart": "නැවත ආරම්භ කරන්න",
+  "momentsHowPicturesStart": "පින්තූර පටන් ගන්නා ආකාරය",
+  "momentsFaceUp": "පෙනෙන සේ",
+  "momentsFaceUpHelp": "සියලු පින්තූර පෙනෙමින් පවතී.",
+  "momentsFaceDown": "මුනින් අතට",
+  "momentsFaceDownHelp": "වරකට දෙකක් හරවන්න.",
+  "momentsHowManyPictures": "පින්තූර කීයක්ද",
+  "momentsSmallestPictures": "කුඩාම පින්තූර",
+  "momentsSimplePictures": "සරල පින්තූර"
 }

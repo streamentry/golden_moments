@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "O bliskiej osobie",
   "momentsSupportLevel": "Poziom wsparcia",
   "momentsSupportLevelIntro": "Zacznij od łatwego. Możesz go zmienić w każdej chwili; nic nie przepadnie.",
-  "momentsLevelFaceUp": "{level} · obrazki: {pictures}, odkryte",
-  "momentsLevelFaceDown": "{level} · obrazki: {pictures}, zakryte",
-  "momentsLevelPictures": "{level} · obrazki: {pictures}",
-  "momentsLevelShort": "{level} · odkryte: {pictures}",
-  "momentsLevelShortDown": "{level} · zakryte: {pictures}",
   "momentsOnlyOnIpad": "Tylko na iPadzie",
   "momentsConversationIdeas": "Pomysły na rozmowę",
   "momentsShowIdeas": "Pokazuj pomysły na rozmowę",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} z {total}",
   "momentsHome": "Początek",
   "momentsAllPictures": "Wszystkie obrazki",
-  "momentsRestart": "Od nowa"
+  "momentsRestart": "Od nowa",
+  "momentsHowPicturesStart": "Jak zaczynają obrazki",
+  "momentsFaceUp": "Odkryte",
+  "momentsFaceUpHelp": "Wszystkie obrazki są cały czas widoczne.",
+  "momentsFaceDown": "Zakryte",
+  "momentsFaceDownHelp": "Odwracaj po dwa naraz.",
+  "momentsHowManyPictures": "Ile obrazków",
+  "momentsSmallestPictures": "Najmniejsze obrazki",
+  "momentsSimplePictures": "Proste obrazki"
 }

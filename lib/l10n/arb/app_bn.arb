@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "তাঁর সম্পর্কে",
   "momentsSupportLevel": "সহায়তার মাত্রা",
   "momentsSupportLevelIntro": "সহজ দিয়ে শুরু করুন। যেকোনো সময় বদলাতে পারেন; কিছুই হারায় না।",
-  "momentsLevelFaceUp": "{level} · {pictures}টি ছবি, সোজা করে রাখা",
-  "momentsLevelFaceDown": "{level} · {pictures}টি ছবি, উল্টো করে রাখা",
-  "momentsLevelPictures": "{level} · {pictures}টি ছবি",
-  "momentsLevelShort": "{level} · {pictures}টি সোজা",
-  "momentsLevelShortDown": "{level} · {pictures}টি উল্টো",
   "momentsOnlyOnIpad": "শুধু iPad-এ",
   "momentsConversationIdeas": "কথা বলার বিষয়",
   "momentsShowIdeas": "কথা বলার বিষয় দেখান",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}টির মধ্যে {current}",
   "momentsHome": "হোম",
   "momentsAllPictures": "সব ছবি",
-  "momentsRestart": "আবার শুরু করুন"
+  "momentsRestart": "আবার শুরু করুন",
+  "momentsHowPicturesStart": "ছবিগুলো কীভাবে শুরু হবে",
+  "momentsFaceUp": "সোজা",
+  "momentsFaceUpHelp": "সব ছবি দেখা যায়।",
+  "momentsFaceDown": "উল্টো",
+  "momentsFaceDownHelp": "একবারে দুটি করে উল্টান।",
+  "momentsHowManyPictures": "কতগুলো ছবি",
+  "momentsSmallestPictures": "সবচেয়ে ছোট ছবি",
+  "momentsSimplePictures": "সহজ ছবি"
 }

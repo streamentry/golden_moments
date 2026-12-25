@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "તેમના વિશે",
   "momentsSupportLevel": "મદદનું સ્તર",
   "momentsSupportLevelIntro": "સહેલાથી શરૂ કરો. આપ તે ગમે ત્યારે બદલી શકો છો; કશું ગુમાવાતું નથી.",
-  "momentsLevelFaceUp": "{level} · {pictures} તસવીરો, સામે દેખાતી",
-  "momentsLevelFaceDown": "{level} · {pictures} તસવીરો, ઊંધી મૂકેલી",
-  "momentsLevelPictures": "{level} · {pictures} તસવીરો",
-  "momentsLevelShort": "{level} · {pictures} સીધી",
-  "momentsLevelShortDown": "{level} · {pictures} ઊંધી",
   "momentsOnlyOnIpad": "ફક્ત iPad પર",
   "momentsConversationIdeas": "વાતચીત માટે સૂચનો",
   "momentsShowIdeas": "વાતચીત માટે સૂચનો બતાવો",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} માંથી {current}",
   "momentsHome": "હોમ",
   "momentsAllPictures": "બધી તસવીરો",
-  "momentsRestart": "ફરી શરૂ કરો"
+  "momentsRestart": "ફરી શરૂ કરો",
+  "momentsHowPicturesStart": "તસવીરો કેવી રીતે શરૂ થાય",
+  "momentsFaceUp": "સીધી",
+  "momentsFaceUpHelp": "દરેક તસવીર દેખાતી રહે છે.",
+  "momentsFaceDown": "ઊંધી",
+  "momentsFaceDownHelp": "એક સમયે બે ફેરવો.",
+  "momentsHowManyPictures": "કેટલી તસવીરો",
+  "momentsSmallestPictures": "સૌથી નાની તસવીરો",
+  "momentsSimplePictures": "સરળ તસવીરો"
 }

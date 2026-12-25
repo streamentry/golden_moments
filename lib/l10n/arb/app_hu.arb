@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "A hozzátartozóról",
   "momentsSupportLevel": "Segítség szintje",
   "momentsSupportLevelIntro": "Kezdjék könnyű szinttel. Bármikor módosíthatja; semmi sem vész el.",
-  "momentsLevelFaceUp": "{level} · {pictures} kép, képpel felfelé",
-  "momentsLevelFaceDown": "{level} · {pictures} kép, képpel lefelé",
-  "momentsLevelPictures": "{level} · {pictures} kép",
-  "momentsLevelShort": "{level} · {pictures} felfelé",
-  "momentsLevelShortDown": "{level} · {pictures} lefelé",
   "momentsOnlyOnIpad": "Csak iPaden",
   "momentsConversationIdeas": "Beszélgetési ötletek",
   "momentsShowIdeas": "Beszélgetési ötletek megjelenítése",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "Kezdőlap",
   "momentsAllPictures": "Minden kép",
-  "momentsRestart": "Kezdés elölről"
+  "momentsRestart": "Kezdés elölről",
+  "momentsHowPicturesStart": "Hogyan kezdődnek a képek",
+  "momentsFaceUp": "Felfelé",
+  "momentsFaceUpHelp": "Minden kép látható marad.",
+  "momentsFaceDown": "Lefelé",
+  "momentsFaceDownHelp": "Egyszerre kettőt fordítson meg.",
+  "momentsHowManyPictures": "Hány kép",
+  "momentsSmallestPictures": "A legkisebb képek",
+  "momentsSimplePictures": "Egyszerű képek"
 }

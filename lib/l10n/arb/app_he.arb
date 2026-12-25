@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "על האדם היקר לכם",
   "momentsSupportLevel": "רמת עזרה",
   "momentsSupportLevelIntro": "כדאי להתחיל בקל. אפשר לשנות בכל רגע, ושום דבר לא הולך לאיבוד.",
-  "momentsLevelFaceUp": "{level} · {pictures} תמונות, גלויות",
-  "momentsLevelFaceDown": "{level} · {pictures} תמונות, הפוכות",
-  "momentsLevelPictures": "{level} · {pictures} תמונות",
-  "momentsLevelShort": "{level} · {pictures} גלויות",
-  "momentsLevelShortDown": "{level} · {pictures} הפוכות",
   "momentsOnlyOnIpad": "רק ב־iPad",
   "momentsConversationIdeas": "רעיונות לשיחה",
   "momentsShowIdeas": "הצגת רעיונות לשיחה",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} מתוך {total}",
   "momentsHome": "מסך הבית",
   "momentsAllPictures": "כל התמונות",
-  "momentsRestart": "להתחיל מחדש"
+  "momentsRestart": "להתחיל מחדש",
+  "momentsHowPicturesStart": "איך התמונות מתחילות",
+  "momentsFaceUp": "גלויות",
+  "momentsFaceUpHelp": "כל התמונות נשארות גלויות.",
+  "momentsFaceDown": "הפוכות",
+  "momentsFaceDownHelp": "הופכים שתיים בכל פעם.",
+  "momentsHowManyPictures": "כמה תמונות",
+  "momentsSmallestPictures": "התמונות הקטנות ביותר",
+  "momentsSimplePictures": "תמונות פשוטות"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Apie artimąjį",
   "momentsSupportLevel": "Pagalbos lygis",
   "momentsSupportLevelIntro": "Pradėkite nuo lengvo. Lygį galite pakeisti bet kada; niekas nedings.",
-  "momentsLevelFaceUp": "{level} · paveikslėlių: {pictures}, atversti",
-  "momentsLevelFaceDown": "{level} · paveikslėlių: {pictures}, užversti",
-  "momentsLevelPictures": "{level} · paveikslėlių: {pictures}",
-  "momentsLevelShort": "{level} · atversti: {pictures}",
-  "momentsLevelShortDown": "{level} · užversti: {pictures}",
   "momentsOnlyOnIpad": "Tik „iPad“",
   "momentsConversationIdeas": "Pokalbio idėjos",
   "momentsShowIdeas": "Rodyti pokalbio idėjas",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} iš {total}",
   "momentsHome": "Pradžia",
   "momentsAllPictures": "Visi paveikslėliai",
-  "momentsRestart": "Pradėti iš naujo"
+  "momentsRestart": "Pradėti iš naujo",
+  "momentsHowPicturesStart": "Kaip pradedami paveikslėliai",
+  "momentsFaceUp": "Atversti",
+  "momentsFaceUpHelp": "Visi paveikslėliai lieka matomi.",
+  "momentsFaceDown": "Užversti",
+  "momentsFaceDownHelp": "Atverskite po du iš karto.",
+  "momentsHowManyPictures": "Kiek paveikslėlių",
+  "momentsSmallestPictures": "Mažiausi paveikslėliai",
+  "momentsSimplePictures": "Paprasti paveikslėliai"
 }

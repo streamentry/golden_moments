@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Oer de oar",
   "momentsSupportLevel": "Mjitte fan help",
   "momentsSupportLevelIntro": "Begjin maklik. Jo kinne it altyd feroarje; der giet neat ferlern.",
-  "momentsLevelFaceUp": "{level} · {pictures} plaatsjes, iepen",
-  "momentsLevelFaceDown": "{level} · {pictures} plaatsjes, omdraaid",
-  "momentsLevelPictures": "{level} · {pictures} plaatsjes",
-  "momentsLevelShort": "{level} · {pictures} iepen",
-  "momentsLevelShortDown": "{level} · {pictures} omdraaid",
   "momentsOnlyOnIpad": "Allinnich op iPad",
   "momentsConversationIdeas": "Ideeën foar in petear",
   "momentsShowIdeas": "Ideeën foar in petear sjen litte",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} fan {total}",
   "momentsHome": "Begjin",
   "momentsAllPictures": "Alle plaatsjes",
-  "momentsRestart": "Opnij begjinne"
+  "momentsRestart": "Opnij begjinne",
+  "momentsHowPicturesStart": "Hoe’t de plaatsjes begjinne",
+  "momentsFaceUp": "Iepen",
+  "momentsFaceUpHelp": "Alle plaatsjes bliuwe te sjen.",
+  "momentsFaceDown": "Omdraaid",
+  "momentsFaceDownHelp": "Draai der twa tagelyk om.",
+  "momentsHowManyPictures": "Hoefolle plaatsjes",
+  "momentsSmallestPictures": "De lytste plaatsjes",
+  "momentsSimplePictures": "Ienfâldige plaatsjes"
 }

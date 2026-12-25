@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "তেওঁৰ বিষয়ে",
   "momentsSupportLevel": "সহায়ৰ স্তৰ",
   "momentsSupportLevelIntro": "সহজৰ পৰা আৰম্ভ কৰক। আপুনি যিকোনো সময়তে সলনি কৰিব পাৰে; একো হেৰাই নাযায়।",
-  "momentsLevelFaceUp": "{level} · {pictures}খন ছবি, পোনকৈ ৰখা",
-  "momentsLevelFaceDown": "{level} · {pictures}খন ছবি, উবুৰিয়াই ৰখা",
-  "momentsLevelPictures": "{level} · {pictures}খন ছবি",
-  "momentsLevelShort": "{level} · {pictures}খন পোনকৈ",
-  "momentsLevelShortDown": "{level} · {pictures}খন উবুৰিয়াই",
   "momentsOnlyOnIpad": "কেৱল iPad ত",
   "momentsConversationIdeas": "কথা পতাৰ বিষয়",
   "momentsShowIdeas": "কথা পতাৰ বিষয় দেখুৱাওক",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total}ৰ ভিতৰত {current}",
   "momentsHome": "হোম",
   "momentsAllPictures": "সকলো ছবি",
-  "momentsRestart": "আকৌ আৰম্ভ কৰক"
+  "momentsRestart": "আকৌ আৰম্ভ কৰক",
+  "momentsHowPicturesStart": "ছবিবোৰ কেনেকৈ আৰম্ভ হয়",
+  "momentsFaceUp": "পোনকৈ",
+  "momentsFaceUpHelp": "প্ৰতিখন ছবি দেখা গৈ থাকে।",
+  "momentsFaceDown": "উবুৰিয়াই",
+  "momentsFaceDownHelp": "একেলগে দুখনকৈ লুটিয়াওক।",
+  "momentsHowManyPictures": "কিমানখন ছবি",
+  "momentsSmallestPictures": "আটাইতকৈ সৰু ছবি",
+  "momentsSimplePictures": "সৰল ছবি"
 }

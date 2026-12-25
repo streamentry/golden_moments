@@ -320,7 +320,13 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
             _Pane.supportLevel,
             title: l10n.momentsSupportLevel,
             icon: GmMIcon.sliders,
-            value: prefs == null ? null : momentsLevelValue(l10n, prefs),
+            value: prefs == null
+                ? null
+                : momentsSupportValue(
+                    l10n,
+                    prefs,
+                    tablet: MomentsFormFactor.from(context).isTablet,
+                  ),
             split: split,
           ),
           _row(

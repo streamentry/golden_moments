@@ -36,7 +36,7 @@ void main() {
     expect(() => GentleBoard(['a']), throwsArgumentError);
     expect(() => GentleBoard(['a', 'a']), throwsArgumentError);
     expect(
-      () => GentleBoard(List.generate(7, (i) => '$i')),
+      () => GentleBoard(List.generate(GentleBoard.maxPairs + 1, (i) => '$i')),
       throwsArgumentError,
     );
   });

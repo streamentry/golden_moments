@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Pertsonari buruz",
   "momentsSupportLevel": "Laguntza-maila",
   "momentsSupportLevelIntro": "Hasi errazetik. Edozein unetan alda dezakezu; ez da ezer galtzen.",
-  "momentsLevelFaceUp": "{level} · {pictures} irudi, ikusgai",
-  "momentsLevelFaceDown": "{level} · {pictures} irudi, buruz behera",
-  "momentsLevelPictures": "{level} · {pictures} irudi",
-  "momentsLevelShort": "{level} · {pictures} ikusgai",
-  "momentsLevelShortDown": "{level} · {pictures} buruz behera",
   "momentsOnlyOnIpad": "iPad-ean bakarrik",
   "momentsConversationIdeas": "Hizketarako ideiak",
   "momentsShowIdeas": "Erakutsi hizketarako ideiak",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "Hasiera",
   "momentsAllPictures": "Irudi guztiak",
-  "momentsRestart": "Hasi berriro"
+  "momentsRestart": "Hasi berriro",
+  "momentsHowPicturesStart": "Nola hasten diren irudiak",
+  "momentsFaceUp": "Ikusgai",
+  "momentsFaceUpHelp": "Irudi guztiak ikusgai daude.",
+  "momentsFaceDown": "Buruz behera",
+  "momentsFaceDownHelp": "Irauli bi aldi bakoitzean.",
+  "momentsHowManyPictures": "Zenbat irudi",
+  "momentsSmallestPictures": "Irudirik txikienak",
+  "momentsSimplePictures": "Irudi errazak"
 }

@@ -32,6 +32,7 @@ class MomentsSceneListView extends StatelessWidget {
     this.scenesOf = momentsScenesOf,
     this.favorites = const [],
     this.familyPhotos,
+    this.onSimplePictures,
     this.fromCarer = false,
     super.key,
   });
@@ -54,6 +55,10 @@ class MomentsSceneListView extends StatelessWidget {
   /// The way to the family photos, above everything; null when there are none
   /// to look at.
   final Widget? familyPhotos;
+
+  /// Opens a theme's simple drawings as a board of their own: one wide tile
+  /// first in every theme. Null (Look together) shows no such tile.
+  final ValueChanged<MomentsTheme>? onSimplePictures;
 
   @override
   Widget build(BuildContext context) {
@@ -164,11 +169,11 @@ class MomentsSceneListView extends StatelessWidget {
         const SizedBox(height: gmMSection),
         familyPhotos!,
       ],
-      for (final (name, scenes, key) in [
+      for (final (name, scenes, key, simple) in [
         if (favorites.isNotEmpty)
-          (l10n.momentsFavorites, favorites, 'favorite'),
+          (l10n.momentsFavorites, favorites, 'favorite', null),
         for (final group in themes)
-          (group.name(l10n), scenesOf(group), 'scene'),
+          (group.name(l10n), scenesOf(group), 'scene', group),
       ]) ...[
         const SizedBox(height: gmMSection),
         Semantics(
@@ -182,6 +187,16 @@ class MomentsSceneListView extends StatelessWidget {
           ),
         ),
         const SizedBox(height: gmMBoxInset),
+        if ((onSimplePictures, simple) case (final open?, final group?)) ...[
+          MomentsPhotosTile(
+            key: ValueKey('simple-${group.id}'),
+            name: l10n.momentsSimplePictures,
+            detail: l10n.momentsPictureCount(group.pictures.length),
+            image: AssetImage(group.pictures.first.asset!),
+            onTap: () => open(group),
+          ),
+          const SizedBox(height: gmMTileGap),
+        ],
         ...() {
           final plain = [
             for (final scene in scenes)

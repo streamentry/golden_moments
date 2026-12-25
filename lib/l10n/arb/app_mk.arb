@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "За блиската личност",
   "momentsSupportLevel": "Ниво на помош",
   "momentsSupportLevelIntro": "Почнете со лесното. Можете да го смените во секое време, ништо не се губи.",
-  "momentsLevelFaceUp": "{level} · {pictures} слики, со лицето нагоре",
-  "momentsLevelFaceDown": "{level} · {pictures} слики, со лицето надолу",
-  "momentsLevelPictures": "{level} · {pictures} слики",
-  "momentsLevelShort": "{level} · {pictures} со лицето нагоре",
-  "momentsLevelShortDown": "{level} · {pictures} со лицето надолу",
   "momentsOnlyOnIpad": "Само на iPad",
   "momentsConversationIdeas": "Идеи за разговор",
   "momentsShowIdeas": "Прикажувајте идеи за разговор",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} од {total}",
   "momentsHome": "Почеток",
   "momentsAllPictures": "Сите слики",
-  "momentsRestart": "Почнете одново"
+  "momentsRestart": "Почнете одново",
+  "momentsHowPicturesStart": "Како почнуваат сликите",
+  "momentsFaceUp": "Со лицето нагоре",
+  "momentsFaceUpHelp": "Сите слики остануваат видливи.",
+  "momentsFaceDown": "Со лицето надолу",
+  "momentsFaceDownHelp": "Превртувајте по две одеднаш.",
+  "momentsHowManyPictures": "Колку слики",
+  "momentsSmallestPictures": "Најмалите слики",
+  "momentsSimplePictures": "Едноставни слики"
 }

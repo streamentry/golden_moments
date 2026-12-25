@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Sobre la persona",
   "momentsSupportLevel": "Nivell d’ajuda",
   "momentsSupportLevelIntro": "Comenci pel més fàcil. Ho pot canviar quan vulgui; no es perd res.",
-  "momentsLevelFaceUp": "{level} · {pictures} imatges, cara amunt",
-  "momentsLevelFaceDown": "{level} · {pictures} imatges, cara avall",
-  "momentsLevelPictures": "{level} · {pictures} imatges",
-  "momentsLevelShort": "{level} · {pictures} cara amunt",
-  "momentsLevelShortDown": "{level} · {pictures} cara avall",
   "momentsOnlyOnIpad": "Només a l’iPad",
   "momentsConversationIdeas": "Idees per conversar",
   "momentsShowIdeas": "Mostrar idees per conversar",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} de {total}",
   "momentsHome": "Inici",
   "momentsAllPictures": "Totes les imatges",
-  "momentsRestart": "Començar de nou"
+  "momentsRestart": "Començar de nou",
+  "momentsHowPicturesStart": "Com comencen les imatges",
+  "momentsFaceUp": "Cara amunt",
+  "momentsFaceUpHelp": "Totes les imatges queden a la vista.",
+  "momentsFaceDown": "Cara avall",
+  "momentsFaceDownHelp": "Gireu-ne dues cada vegada.",
+  "momentsHowManyPictures": "Quantes imatges",
+  "momentsSmallestPictures": "Les imatges més petites",
+  "momentsSimplePictures": "Imatges senzilles"
 }

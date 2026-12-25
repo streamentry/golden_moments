@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Dwar il-persuna",
   "momentsSupportLevel": "Livell ta' għajnuna",
   "momentsSupportLevelIntro": "Ibda bil-faċli. Tista' tibdlu meta trid; ma jintilef xejn.",
-  "momentsLevelFaceUp": "{level} · Ritratti: {pictures}, jidhru",
-  "momentsLevelFaceDown": "{level} · Ritratti: {pictures}, maqluba",
-  "momentsLevelPictures": "{level} · Ritratti: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} jidhru",
-  "momentsLevelShortDown": "{level} · {pictures} maqluba",
   "momentsOnlyOnIpad": "Fuq iPad biss",
   "momentsConversationIdeas": "Ideat għal taħdita",
   "momentsShowIdeas": "Uri ideat għal taħdita",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} minn {total}",
   "momentsHome": "Paġna ewlenija",
   "momentsAllPictures": "Ir-ritratti kollha",
-  "momentsRestart": "Mill-ġdid"
+  "momentsRestart": "Mill-ġdid",
+  "momentsHowPicturesStart": "Kif jibdew ir-ritratti",
+  "momentsFaceUp": "Jidhru",
+  "momentsFaceUpHelp": "Ir-ritratti kollha jibqgħu jidhru.",
+  "momentsFaceDown": "Maqluba",
+  "momentsFaceDownHelp": "Aqleb tnejn kull darba.",
+  "momentsHowManyPictures": "Kemm ritratti",
+  "momentsSmallestPictures": "L-iżgħar ritratti",
+  "momentsSimplePictures": "Ritratti sempliċi"
 }

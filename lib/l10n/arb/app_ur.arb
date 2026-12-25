@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ان کے بارے میں",
   "momentsSupportLevel": "مدد کی سطح",
   "momentsSupportLevelIntro": "آسان سے شروع کریں۔ آپ اسے کسی بھی وقت بدل سکتے ہیں؛ کچھ ضائع نہیں ہوتا۔",
-  "momentsLevelFaceUp": "{level} · {pictures} تصاویر، سیدھی",
-  "momentsLevelFaceDown": "{level} · {pictures} تصاویر، الٹی",
-  "momentsLevelPictures": "{level} · {pictures} تصاویر",
-  "momentsLevelShort": "{level} · {pictures} سیدھی",
-  "momentsLevelShortDown": "{level} · {pictures} الٹی",
   "momentsOnlyOnIpad": "صرف iPad پر",
   "momentsConversationIdeas": "گفتگو کے لیے خیالات",
   "momentsShowIdeas": "گفتگو کے خیالات دکھائیں",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} میں سے {current}",
   "momentsHome": "ہوم",
   "momentsAllPictures": "تمام تصویریں",
-  "momentsRestart": "دوبارہ شروع کریں"
+  "momentsRestart": "دوبارہ شروع کریں",
+  "momentsHowPicturesStart": "تصاویر کیسے شروع ہوں",
+  "momentsFaceUp": "سیدھی",
+  "momentsFaceUpHelp": "ہر تصویر نظر آتی رہتی ہے۔",
+  "momentsFaceDown": "الٹی",
+  "momentsFaceDownHelp": "ایک وقت میں دو پلٹیں۔",
+  "momentsHowManyPictures": "کتنی تصاویر",
+  "momentsSmallestPictures": "سب سے چھوٹی تصاویر",
+  "momentsSimplePictures": "سادہ تصاویر"
 }

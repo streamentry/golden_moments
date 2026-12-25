@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Nípa wọn",
   "momentsSupportLevel": "Ìpele ìrànlọ́wọ́",
   "momentsSupportLevelIntro": "Ẹ bẹ̀rẹ̀ pẹ̀lú èyí tí ó rọrùn. Ẹ lè yí i padà nígbàkigbà; kò sí ohun tí yóò sọnù.",
-  "momentsLevelFaceUp": "{level} · Àwòrán {pictures}, ojú wọn wà lókè",
-  "momentsLevelFaceDown": "{level} · Àwòrán {pictures}, a dojú wọn délẹ̀",
-  "momentsLevelPictures": "{level} · Àwòrán {pictures}",
-  "momentsLevelShort": "{level} · {pictures} ojú lókè",
-  "momentsLevelShortDown": "{level} · {pictures} ojú délẹ̀",
   "momentsOnlyOnIpad": "Lórí iPad nìkan",
   "momentsConversationIdeas": "Àwọn àbá fún ìjíròrò",
   "momentsShowIdeas": "Fi àwọn àbá fún ìjíròrò hàn",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} nínú {total}",
   "momentsHome": "Ìbẹ̀rẹ̀",
   "momentsAllPictures": "Gbogbo àwòrán",
-  "momentsRestart": "Bẹ̀rẹ̀ lẹ́ẹ̀kan sí i"
+  "momentsRestart": "Bẹ̀rẹ̀ lẹ́ẹ̀kan sí i",
+  "momentsHowPicturesStart": "Bí àwọn àwòrán ṣe ń bẹ̀rẹ̀",
+  "momentsFaceUp": "Ojú lókè",
+  "momentsFaceUpHelp": "Gbogbo àwòrán máa ń hàn.",
+  "momentsFaceDown": "Ojú délẹ̀",
+  "momentsFaceDownHelp": "Yí méjì padà lẹ́ẹ̀kan.",
+  "momentsHowManyPictures": "Àwòrán mélòó",
+  "momentsSmallestPictures": "Àwọn àwòrán tó kéré jù",
+  "momentsSimplePictures": "Àwọn àwòrán tó rọrùn"
 }

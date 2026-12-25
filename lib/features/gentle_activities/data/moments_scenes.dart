@@ -1,5 +1,6 @@
 import 'dart:math';
 
+import 'package:golden_moments/features/gentle_activities/data/board_pictures.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -196,6 +197,60 @@ List<ActivityPicture> momentsRoundThings(
     ..shuffle(Random(seed * 7 + round));
   final keep = order.take(count).toList()..sort();
   return [for (final i in keep) all[i]];
+}
+
+/// The pictures of a round's board of [pairs] pairs. Up to three pairs are the
+/// round's own things ([momentsRoundThings]). A larger board keeps all three
+/// and adds single painted things from the other scenes of the same theme
+/// ([scenes]; those that are [hidden] by the carer give none), so it stays in
+/// one style and never shows a whole scene. Only when these run out does it
+/// take the scene's own other three. The same [seed] gives the same board,
+/// and the two rounds add different things while there are enough.
+List<ActivityPicture> momentsRoundPictures(
+  MomentsScene scene,
+  int round,
+  int pairs,
+  int seed, {
+  bool Function(MomentsScene)? hidden,
+  List<MomentsScene> scenes = momentsScenes,
+}) {
+  final own = momentsRoundThings(scene, round, pairs, seed);
+  if (pairs <= own.length) return own;
+  final others = [
+    for (final other in scenes)
+      if (other.themeId == scene.themeId && other.id != scene.id && other.ready)
+        other,
+  ];
+  // Shuffled before the hidden ones are left out, so hiding a scene changes
+  // as little of a board as it can.
+  final pool = [
+    for (final other in others)
+      for (final r in const [1, 2])
+        for (final picture in other.pictures(r)) (other, picture),
+  ]..shuffle(Random(seed * 7));
+  final ownIds = {...scene.round1, ...scene.round2};
+  final free = [
+    for (final (other, picture) in pool)
+      if (!(hidden?.call(other) ?? false) && !ownIds.contains(picture.id))
+        picture,
+  ];
+  final add = pairs - own.length;
+  final first = momentsDifferentPictures(free, add, chosen: scene.pictures(1));
+  final firstIds = {for (final p in first) p.id};
+  final from = round == 1
+      ? free
+      : [
+          ...free.where((p) => !firstIds.contains(p.id)),
+          ...free.where((p) => firstIds.contains(p.id)),
+        ];
+  return [
+    ...own,
+    ...momentsDifferentPictures(
+      [...from, ...scene.pictures(round == 1 ? 2 : 1)],
+      add,
+      chosen: own,
+    ),
+  ];
 }
 
 /// "garden-bench" → "Garden bench".

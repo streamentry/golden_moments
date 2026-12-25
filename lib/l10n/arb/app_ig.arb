@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Banyere ya",
   "momentsSupportLevel": "Ogo enyemaka",
   "momentsSupportLevelIntro": "Jiri nke dị mfe malite. Ị nwere ike ịgbanwe ya mgbe ọ bụla; ọ dịghị ihe ga-efu.",
-  "momentsLevelFaceUp": "{level} · onyonyo {pictures}, na-ahụ anya",
-  "momentsLevelFaceDown": "{level} · onyonyo {pictures}, kpudoro ekpudo",
-  "momentsLevelPictures": "{level} · onyonyo {pictures}",
-  "momentsLevelShort": "{level} · {pictures} na-ahụ anya",
-  "momentsLevelShortDown": "{level} · {pictures} kpudoro ekpudo",
   "momentsOnlyOnIpad": "Naanị na iPad",
   "momentsConversationIdeas": "Echiche mkparịta ụka",
   "momentsShowIdeas": "Gosi echiche mkparịta ụka",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} n'ime {total}",
   "momentsHome": "Mbido",
   "momentsAllPictures": "Onyonyo niile",
-  "momentsRestart": "Malite ọzọ"
+  "momentsRestart": "Malite ọzọ",
+  "momentsHowPicturesStart": "Otu onyonyo si amalite",
+  "momentsFaceUp": "Na-ahụ anya",
+  "momentsFaceUpHelp": "Onyonyo niile na-ahụ anya.",
+  "momentsFaceDown": "Kpudoro ekpudo",
+  "momentsFaceDownHelp": "Tụgharịa abụọ n’otu oge.",
+  "momentsHowManyPictures": "Onyonyo ole",
+  "momentsSmallestPictures": "Onyonyo kacha nta",
+  "momentsSimplePictures": "Onyonyo dị mfe"
 }

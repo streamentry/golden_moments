@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "O osobi",
   "momentsSupportLevel": "Nivo podrške",
   "momentsSupportLevelIntro": "Počnite s lakim. Možete ga promijeniti u svakom trenutku; ništa se ne gubi.",
-  "momentsLevelFaceUp": "{level} · slika: {pictures}, okrenute licem gore",
-  "momentsLevelFaceDown": "{level} · slika: {pictures}, okrenute licem dolje",
-  "momentsLevelPictures": "{level} · slika: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} licem gore",
-  "momentsLevelShortDown": "{level} · {pictures} licem dolje",
   "momentsOnlyOnIpad": "Samo na iPadu",
   "momentsConversationIdeas": "Ideje za razgovor",
   "momentsShowIdeas": "Prikaži ideje za razgovor",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} od {total}",
   "momentsHome": "Početak",
   "momentsAllPictures": "Sve slike",
-  "momentsRestart": "Počni ispočetka"
+  "momentsRestart": "Počni ispočetka",
+  "momentsHowPicturesStart": "Kako slike počinju",
+  "momentsFaceUp": "Licem gore",
+  "momentsFaceUpHelp": "Sve slike ostaju vidljive.",
+  "momentsFaceDown": "Licem dolje",
+  "momentsFaceDownHelp": "Okrećite po dvije odjednom.",
+  "momentsHowManyPictures": "Koliko slika",
+  "momentsSmallestPictures": "Najmanje slike",
+  "momentsSimplePictures": "Jednostavne slike"
 }

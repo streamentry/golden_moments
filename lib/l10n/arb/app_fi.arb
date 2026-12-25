@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Tietoa läheisestä",
   "momentsSupportLevel": "Tuen taso",
   "momentsSupportLevelIntro": "Aloittakaa helposta. Tasoa voi vaihtaa milloin vain; mitään ei menetetä.",
-  "momentsLevelFaceUp": "{level} · {pictures} kuvaa, kuvapuoli ylöspäin",
-  "momentsLevelFaceDown": "{level} · {pictures} kuvaa, kuvapuoli alaspäin",
-  "momentsLevelPictures": "{level} · {pictures} kuvaa",
-  "momentsLevelShort": "{level} · {pictures} kuvapuoli ylös",
-  "momentsLevelShortDown": "{level} · {pictures} kuvapuoli alas",
   "momentsOnlyOnIpad": "Vain iPadissa",
   "momentsConversationIdeas": "Keskusteluideat",
   "momentsShowIdeas": "Näytä keskusteluideat",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current}/{total}",
   "momentsHome": "Alku",
   "momentsAllPictures": "Kaikki kuvat",
-  "momentsRestart": "Aloitus alusta"
+  "momentsRestart": "Aloitus alusta",
+  "momentsHowPicturesStart": "Miten kuvat alkavat",
+  "momentsFaceUp": "Kuvapuoli ylös",
+  "momentsFaceUpHelp": "Kaikki kuvat pysyvät näkyvissä.",
+  "momentsFaceDown": "Kuvapuoli alas",
+  "momentsFaceDownHelp": "Käännä kaksi kerrallaan.",
+  "momentsHowManyPictures": "Montako kuvaa",
+  "momentsSmallestPictures": "Pienimmät kuvat",
+  "momentsSimplePictures": "Yksinkertaiset kuvat"
 }

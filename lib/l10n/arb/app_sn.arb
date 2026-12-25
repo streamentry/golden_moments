@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Nezvavo",
   "momentsSupportLevel": "Mwero werubatsiro",
   "momentsSupportLevelIntro": "Tanga nezviri nyore. Unogona kuchinja chero nguva; hapana chinorasika.",
-  "momentsLevelFaceUp": "{level} · Mifananidzo {pictures}, yakatarisa kumusoro",
-  "momentsLevelFaceDown": "{level} · Mifananidzo {pictures}, yakatarisa pasi",
-  "momentsLevelPictures": "{level} · Mifananidzo {pictures}",
-  "momentsLevelShort": "{level} · {pictures} yakatarisa kumusoro",
-  "momentsLevelShortDown": "{level} · {pictures} yakatarisa pasi",
   "momentsOnlyOnIpad": "PaiPad chete",
   "momentsConversationIdeas": "Pfungwa dzekutaura",
   "momentsShowIdeas": "Ratidza pfungwa dzekutaura",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} pa{total}",
   "momentsHome": "Pekutanga",
   "momentsAllPictures": "Mifananidzo yese",
-  "momentsRestart": "Tangazve"
+  "momentsRestart": "Tangazve",
+  "momentsHowPicturesStart": "Matangiro emifananidzo",
+  "momentsFaceUp": "Yakatarisa kumusoro",
+  "momentsFaceUpHelp": "Mifananidzo yese inoramba ichionekwa.",
+  "momentsFaceDown": "Yakatarisa pasi",
+  "momentsFaceDownHelp": "Pindurai miviri panguva imwe.",
+  "momentsHowManyPictures": "Mifananidzo mingani",
+  "momentsSmallestPictures": "Mifananidzo midiki kwazvo",
+  "momentsSimplePictures": "Mifananidzo iri nyore"
 }

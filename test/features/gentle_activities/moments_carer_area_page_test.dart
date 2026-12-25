@@ -119,7 +119,7 @@ void main() {
     // The old menu is not part of the redesign.
     expect(find.text('Other activities'), findsNothing);
     // Values: the default level, ideas on, three photos saved.
-    expect(find.text('1 · 4 face up'), findsOneWidget);
+    expect(find.text('4 · Face up'), findsOneWidget);
     expect(find.text('On'), findsOneWidget);
     expect(find.text('3'), findsOneWidget);
     expect(find.text('Their interests'), findsOneWidget);
@@ -133,7 +133,7 @@ void main() {
     );
     await const ConversationIdeasStore().save(enabled: false);
     await _pump(tester);
-    expect(find.text('4 · 6 face down'), findsOneWidget);
+    expect(find.text('6 · Face down'), findsOneWidget);
     expect(find.text('Off'), findsOneWidget);
     // No photos yet and no interests chosen: both rows say None.
     expect(find.text('None'), findsNWidgets(2));
@@ -246,11 +246,11 @@ void main() {
     await _pump(tester);
     await tester.tap(find.text('Support level'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('2 · 6 pictures, face up'));
+    await tester.tap(find.text('6'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Carer area'));
     await tester.pumpAndSettle();
-    expect(find.text('2 · 6 face up'), findsOneWidget);
+    expect(find.text('6 · Face up'), findsOneWidget);
   });
 
   testWidgets('no capitals anywhere', (tester) async {
@@ -267,7 +267,7 @@ void main() {
     expect(row.rect.height, greaterThanOrEqualTo(56));
     expect(row.flagsCollection.isButton, isTrue);
     // The spoken label carries the value.
-    expect(row.label, contains('1 · 4 face up'));
+    expect(row.label, contains('4 · Face up'));
     handle.dispose();
   });
 

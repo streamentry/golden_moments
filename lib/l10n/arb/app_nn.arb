@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Om personen",
   "momentsSupportLevel": "Støttenivå",
   "momentsSupportLevelIntro": "Byrj enkelt. Du kan endre det når som helst, og ingenting går tapt.",
-  "momentsLevelFaceUp": "{level} · {pictures} bilete, biletsida opp",
-  "momentsLevelFaceDown": "{level} · {pictures} bilete, biletsida ned",
-  "momentsLevelPictures": "{level} · {pictures} bilete",
-  "momentsLevelShort": "{level} · {pictures} med biletsida opp",
-  "momentsLevelShortDown": "{level} · {pictures} med biletsida ned",
   "momentsOnlyOnIpad": "Berre på iPad",
   "momentsConversationIdeas": "Samtaleidear",
   "momentsShowIdeas": "Vis samtaleidear",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} av {total}",
   "momentsHome": "Framside",
   "momentsAllPictures": "Alle bilete",
-  "momentsRestart": "Start på nytt"
+  "momentsRestart": "Start på nytt",
+  "momentsHowPicturesStart": "Slik startar bileta",
+  "momentsFaceUp": "Med biletsida opp",
+  "momentsFaceUpHelp": "Alle bileta er synlege heile tida.",
+  "momentsFaceDown": "Med biletsida ned",
+  "momentsFaceDownHelp": "Snu to om gongen.",
+  "momentsHowManyPictures": "Kor mange bilete",
+  "momentsSmallestPictures": "Dei minste bileta",
+  "momentsSimplePictures": "Enkle bilete"
 }

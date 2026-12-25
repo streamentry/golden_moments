@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Lähedasest",
   "momentsSupportLevel": "Abi tase",
   "momentsSupportLevelIntro": "Alustage kergemast. Saate seda igal ajal muuta; midagi ei lähe kaotsi.",
-  "momentsLevelFaceUp": "{level} · {pictures} pilti, pildipool üleval",
-  "momentsLevelFaceDown": "{level} · {pictures} pilti, pildipool all",
-  "momentsLevelPictures": "{level} · {pictures} pilti",
-  "momentsLevelShort": "{level} · {pictures}, pilt üleval",
-  "momentsLevelShortDown": "{level} · {pictures}, pilt all",
   "momentsOnlyOnIpad": "Ainult iPadis",
   "momentsConversationIdeas": "Vestlusteemad",
   "momentsShowIdeas": "Näita vestlusteemasid",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current}/{total}",
   "momentsHome": "Avaleht",
   "momentsAllPictures": "Kõik pildid",
-  "momentsRestart": "Alusta uuesti"
+  "momentsRestart": "Alusta uuesti",
+  "momentsHowPicturesStart": "Kuidas pildid algavad",
+  "momentsFaceUp": "Pilt üleval",
+  "momentsFaceUpHelp": "Kõik pildid jäävad nähtavale.",
+  "momentsFaceDown": "Pilt all",
+  "momentsFaceDownHelp": "Pöörake korraga kaks.",
+  "momentsHowManyPictures": "Mitu pilti",
+  "momentsSmallestPictures": "Kõige väiksemad pildid",
+  "momentsSimplePictures": "Lihtsad pildid"
 }

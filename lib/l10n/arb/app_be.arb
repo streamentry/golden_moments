@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Пра блізкага чалавека",
   "momentsSupportLevel": "Узровень дапамогі",
   "momentsSupportLevelIntro": "Пачніце з простага. Узровень можна змяніць у любы час, нічога не страціцца.",
-  "momentsLevelFaceUp": "{level} · карцінак: {pictures}, малюнкам уверх",
-  "momentsLevelFaceDown": "{level} · карцінак: {pictures}, малюнкам уніз",
-  "momentsLevelPictures": "{level} · карцінак: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} малюнкам уверх",
-  "momentsLevelShortDown": "{level} · {pictures} малюнкам уніз",
   "momentsOnlyOnIpad": "Толькі на iPad",
   "momentsConversationIdeas": "Ідэі для размовы",
   "momentsShowIdeas": "Паказваць ідэі для размовы",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} з {total}",
   "momentsHome": "Галоўная",
   "momentsAllPictures": "Усе карцінкі",
-  "momentsRestart": "Пачаць зноў"
+  "momentsRestart": "Пачаць зноў",
+  "momentsHowPicturesStart": "Як пачынаюцца карцінкі",
+  "momentsFaceUp": "Малюнкам уверх",
+  "momentsFaceUpHelp": "Усе карцінкі застаюцца на віду.",
+  "momentsFaceDown": "Малюнкам уніз",
+  "momentsFaceDownHelp": "Адкрывайце па дзве за раз.",
+  "momentsHowManyPictures": "Колькі карцінак",
+  "momentsSmallestPictures": "Самыя маленькія карцінкі",
+  "momentsSimplePictures": "Простыя карцінкі"
 }

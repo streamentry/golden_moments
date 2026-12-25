@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Tentang dirinya",
   "momentsSupportLevel": "Tingkat bantuan",
   "momentsSupportLevelIntro": "Mulailah dari yang mudah. Anda bisa mengubahnya kapan saja; tidak ada yang hilang.",
-  "momentsLevelFaceUp": "{level} · {pictures} gambar, terbuka",
-  "momentsLevelFaceDown": "{level} · {pictures} gambar, tertutup",
-  "momentsLevelPictures": "{level} · {pictures} gambar",
-  "momentsLevelShort": "{level} · {pictures} terbuka",
-  "momentsLevelShortDown": "{level} · {pictures} tertutup",
   "momentsOnlyOnIpad": "Hanya di iPad",
   "momentsConversationIdeas": "Bahan obrolan",
   "momentsShowIdeas": "Tampilkan bahan obrolan",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} dari {total}",
   "momentsHome": "Beranda",
   "momentsAllPictures": "Semua gambar",
-  "momentsRestart": "Mulai lagi"
+  "momentsRestart": "Mulai lagi",
+  "momentsHowPicturesStart": "Cara gambar dimulai",
+  "momentsFaceUp": "Terbuka",
+  "momentsFaceUpHelp": "Semua gambar tetap terlihat.",
+  "momentsFaceDown": "Tertutup",
+  "momentsFaceDownHelp": "Balik dua gambar setiap kali.",
+  "momentsHowManyPictures": "Berapa gambar",
+  "momentsSmallestPictures": "Gambar paling kecil",
+  "momentsSimplePictures": "Gambar sederhana"
 }

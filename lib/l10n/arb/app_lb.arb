@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Iwwer d’Persoun",
   "momentsSupportLevel": "Hëllefsstuf",
   "momentsSupportLevelIntro": "Fänkt einfach un. Dir kënnt et zu all Moment änneren; näischt geet verluer.",
-  "momentsLevelFaceUp": "{level} · {pictures} Biller, opgedeckt",
-  "momentsLevelFaceDown": "{level} · {pictures} Biller, ëmgedréint",
-  "momentsLevelPictures": "{level} · {pictures} Biller",
-  "momentsLevelShort": "{level} · {pictures} opgedeckt",
-  "momentsLevelShortDown": "{level} · {pictures} ëmgedréint",
   "momentsOnlyOnIpad": "Nëmmen um iPad",
   "momentsConversationIdeas": "Iddie fir ze schwätzen",
   "momentsShowIdeas": "Iddie fir ze schwätzen weisen",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} vun {total}",
   "momentsHome": "Startsäit",
   "momentsAllPictures": "All Biller",
-  "momentsRestart": "Nei ufänken"
+  "momentsRestart": "Nei ufänken",
+  "momentsHowPicturesStart": "Wéi d’Biller ufänken",
+  "momentsFaceUp": "Opgedeckt",
+  "momentsFaceUpHelp": "All Biller bleiwe siichtbar.",
+  "momentsFaceDown": "Ëmgedréint",
+  "momentsFaceDownHelp": "Dréit ëmmer zwee mateneen ëm.",
+  "momentsHowManyPictures": "Wéi vill Biller",
+  "momentsSmallestPictures": "Déi klengst Biller",
+  "momentsSimplePictures": "Einfach Biller"
 }

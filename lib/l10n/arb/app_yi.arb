@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "װעגן דעם מענטש",
   "momentsSupportLevel": "מדרגה פֿון הילף",
   "momentsSupportLevelIntro": "הײבט אָן גרינג. איר קענט עס בײַטן װען איר װילט; גאָרנישט װערט פֿאַרלוירן.",
-  "momentsLevelFaceUp": "{level} · {pictures} בילדער, אָפֿן",
-  "momentsLevelFaceDown": "{level} · {pictures} בילדער, איבערגעדרײט",
-  "momentsLevelPictures": "{level} · {pictures} בילדער",
-  "momentsLevelShort": "{level} · {pictures} אָפֿן",
-  "momentsLevelShortDown": "{level} · {pictures} איבערגעדרײט",
   "momentsOnlyOnIpad": "נאָר אויף iPad",
   "momentsConversationIdeas": "געדאַנקען צום שמועסן",
   "momentsShowIdeas": "װײַזן געדאַנקען צום שמועסן",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} פֿון {total}",
   "momentsHome": "אָנהײב־עקראַן",
   "momentsAllPictures": "אַלע בילדער",
-  "momentsRestart": "אָנהײבן פֿון ס׳נײַ"
+  "momentsRestart": "אָנהײבן פֿון ס׳נײַ",
+  "momentsHowPicturesStart": "ווי די בילדער הייבן זיך אָן",
+  "momentsFaceUp": "אָפֿן",
+  "momentsFaceUpHelp": "אַלע בילדער בלײַבן זעבאַר.",
+  "momentsFaceDown": "איבערגעדרײט",
+  "momentsFaceDownHelp": "דרייט איבער צוויי אויף אַ מאָל.",
+  "momentsHowManyPictures": "ווי פֿיל בילדער",
+  "momentsSmallestPictures": "די קלענסטע בילדער",
+  "momentsSimplePictures": "פּשוטע בילדער"
 }

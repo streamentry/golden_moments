@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "त्यांच्याबद्दल",
   "momentsSupportLevel": "मदतीची पातळी",
   "momentsSupportLevelIntro": "सोप्यापासून सुरुवात करा. हे कधीही बदलता येते; काहीही गमावले जात नाही.",
-  "momentsLevelFaceUp": "{level} · {pictures} चित्रे, समोर दिसणारी",
-  "momentsLevelFaceDown": "{level} · {pictures} चित्रे, पालथी ठेवलेली",
-  "momentsLevelPictures": "{level} · {pictures} चित्रे",
-  "momentsLevelShort": "{level} · {pictures} उघडी",
-  "momentsLevelShortDown": "{level} · {pictures} पालथी",
   "momentsOnlyOnIpad": "फक्त iPad वर",
   "momentsConversationIdeas": "गप्पांसाठी विषय",
   "momentsShowIdeas": "गप्पांसाठी विषय दाखवा",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} पैकी {current}",
   "momentsHome": "होम",
   "momentsAllPictures": "सर्व चित्रे",
-  "momentsRestart": "पुन्हा सुरू करा"
+  "momentsRestart": "पुन्हा सुरू करा",
+  "momentsHowPicturesStart": "चित्रे कशी सुरू होतात",
+  "momentsFaceUp": "उघडी",
+  "momentsFaceUpHelp": "प्रत्येक चित्र दिसत राहते.",
+  "momentsFaceDown": "पालथी",
+  "momentsFaceDownHelp": "एका वेळी दोन उलटा.",
+  "momentsHowManyPictures": "किती चित्रे",
+  "momentsSmallestPictures": "सर्वात लहान चित्रे",
+  "momentsSimplePictures": "सोपी चित्रे"
 }

@@ -47,6 +47,7 @@ Widget _tile(MomentsTileState state, {String spoken = 'Rose'}) =>
       dimension: gmMTileMin + gmMSection,
       child: MomentsPictureTile(
         label: 'Rose',
+        nameRoom: 32,
         image: null,
         state: state,
         semanticsLabel: spoken,
@@ -241,6 +242,7 @@ void main() {
           children: [
             MomentsPictureTile(
               label: 'Rose',
+              nameRoom: 32,
               image: null,
               state: MomentsTileState.idle,
               semanticsLabel: 'Rose',
@@ -402,6 +404,7 @@ void main() {
           dimension: gmMTileMin,
           child: MomentsPictureTile(
             label: 'Rose',
+            nameRoom: 32,
             image: null,
             state: MomentsTileState.dimmed,
             semanticsLabel: 'Rose',
@@ -605,6 +608,7 @@ void main() {
             dimension: 160,
             child: MomentsPictureTile(
               label: 'Rose',
+              nameRoom: 32,
               image: null,
               state: state,
               semanticsLabel: 'Picture',

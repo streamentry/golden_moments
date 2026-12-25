@@ -75,5 +75,6 @@ export 'moments_widgets.dart'
         MomentsThemeTile,
         MomentsTileState,
         momentsLineWidth,
+        momentsNamesHeight,
         momentsTextHeight,
         momentsWordsFit;

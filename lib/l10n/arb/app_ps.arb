@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "د هغوی په اړه",
   "momentsSupportLevel": "د مرستې کچه",
   "momentsSupportLevelIntro": "له اسانه یې پیل کړئ. هر وخت یې بدلولای شئ؛ هېڅ شی له لاسه نه ځي.",
-  "momentsLevelFaceUp": "{level} · {pictures} انځورونه، مخ پورته",
-  "momentsLevelFaceDown": "{level} · {pictures} انځورونه، مخ ښکته",
-  "momentsLevelPictures": "{level} · {pictures} انځورونه",
-  "momentsLevelShort": "{level} · {pictures} مخ پورته",
-  "momentsLevelShortDown": "{level} · {pictures} مخ ښکته",
   "momentsOnlyOnIpad": "یوازې په iPad کې",
   "momentsConversationIdeas": "د خبرو لپاره مفکورې",
   "momentsShowIdeas": "د خبرو مفکورې ښکاره کړئ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "له {total} څخه {current}",
   "momentsHome": "کور پاڼه",
   "momentsAllPictures": "ټول انځورونه",
-  "momentsRestart": "بیا پیل کړئ"
+  "momentsRestart": "بیا پیل کړئ",
+  "momentsHowPicturesStart": "انځورونه څنګه پیلېږي",
+  "momentsFaceUp": "مخ پورته",
+  "momentsFaceUpHelp": "ټول انځورونه ښکاره پاتې کېږي.",
+  "momentsFaceDown": "مخ ښکته",
+  "momentsFaceDownHelp": "هر ځل دوه واړوئ.",
+  "momentsHowManyPictures": "څو انځورونه",
+  "momentsSmallestPictures": "تر ټولو واړه انځورونه",
+  "momentsSimplePictures": "ساده انځورونه"
 }

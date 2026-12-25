@@ -6,9 +6,11 @@ import 'dart:math';
 class GentleBoard {
   new(List<String> pictureIds, {Random? random}) {
     if (pictureIds.length < 2 ||
-        pictureIds.length > 6 ||
+        pictureIds.length > maxPairs ||
         pictureIds.toSet().length != pictureIds.length) {
-      throw ArgumentError('Choose between two and six different pictures.');
+      throw ArgumentError(
+        'Choose between two and $maxPairs different pictures.',
+      );
     }
     // Every board, four tiles included, is a plain shuffle: pairs land in
     // rows, columns or diagonals by chance, so no layout repeats round
@@ -43,7 +45,7 @@ class GentleBoard {
     final pairs = counts.length;
     if (cards.length != pairs * 2 ||
         pairs < 2 ||
-        pairs > 6 ||
+        pairs > maxPairs ||
         counts.values.any((n) => n != 2)) {
       return null;
     }
@@ -73,6 +75,9 @@ class GentleBoard {
     final board = GentleBoard._restored(cards, matched, selected);
     return board.complete ? null : board;
   }
+
+  /// The largest board there is: 24 tiles.
+  static const int maxPairs = 12;
 
   late final List<String> cards;
   final Set<int> _matched = {};

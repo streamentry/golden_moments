@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ກ່ຽວກັບເພິ່ນ",
   "momentsSupportLevel": "ລະດັບການຊ່ວຍເຫຼືອ",
   "momentsSupportLevelIntro": "ເລີ່ມຈາກແບບງ່າຍກ່ອນ. ທ່ານປ່ຽນໄດ້ທຸກເວລາ ບໍ່ມີຫຍັງເສຍໄປ.",
-  "momentsLevelFaceUp": "{level} · {pictures} ຮູບ, ຫງາຍໄວ້",
-  "momentsLevelFaceDown": "{level} · {pictures} ຮູບ, ຂວ້ຳໄວ້",
-  "momentsLevelPictures": "{level} · {pictures} ຮູບ",
-  "momentsLevelShort": "{level} · ຫງາຍ {pictures} ຮູບ",
-  "momentsLevelShortDown": "{level} · ຂວ້ຳ {pictures} ຮູບ",
   "momentsOnlyOnIpad": "ສະເພາະໃນ iPad",
   "momentsConversationIdeas": "ເລື່ອງຊວນລົມ",
   "momentsShowIdeas": "ສະແດງເລື່ອງຊວນລົມ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ຈາກ {total}",
   "momentsHome": "ໜ້າຫຼັກ",
   "momentsAllPictures": "ຮູບທັງໝົດ",
-  "momentsRestart": "ເລີ່ມໃໝ່"
+  "momentsRestart": "ເລີ່ມໃໝ່",
+  "momentsHowPicturesStart": "ຮູບເລີ່ມຕົ້ນແນວໃດ",
+  "momentsFaceUp": "ຫງາຍ",
+  "momentsFaceUpHelp": "ທຸກຮູບເຫັນໄດ້ຕະຫຼອດ.",
+  "momentsFaceDown": "ຂວ້ຳ",
+  "momentsFaceDownHelp": "ປີ້ນເທື່ອລະສອງຮູບ.",
+  "momentsHowManyPictures": "ຈັກຮູບ",
+  "momentsSmallestPictures": "ຮູບນ້ອຍທີ່ສຸດ",
+  "momentsSimplePictures": "ຮູບງ່າຍໆ"
 }

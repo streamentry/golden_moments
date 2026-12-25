@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Уның тураһында",
   "momentsSupportLevel": "Ярҙам кимәле",
   "momentsSupportLevelIntro": "Еңелдән башлағыҙ. Уны теләһә ҡасан үҙгәртә алаһығыҙ, бер нәмә лә юғалмай.",
-  "momentsLevelFaceUp": "{level} · {pictures} һүрәт, йөҙө өҫкә",
-  "momentsLevelFaceDown": "{level} · {pictures} һүрәт, йөҙө аҫҡа",
-  "momentsLevelPictures": "{level} · {pictures} һүрәт",
-  "momentsLevelShort": "{level} · {pictures} йөҙө өҫкә",
-  "momentsLevelShortDown": "{level} · {pictures} йөҙө аҫҡа",
   "momentsOnlyOnIpad": "iPad-та ғына",
   "momentsConversationIdeas": "Һөйләшеү өсөн фекерҙәр",
   "momentsShowIdeas": "Һөйләшеү өсөн фекерҙәрҙе күрһәтеү",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / барыһы {total}",
   "momentsHome": "Баш бит",
   "momentsAllPictures": "Бөтә һүрәттәр",
-  "momentsRestart": "Яңынан башлау"
+  "momentsRestart": "Яңынан башлау",
+  "momentsHowPicturesStart": "Һүрәттәр нисек башлана",
+  "momentsFaceUp": "Йөҙө өҫкә",
+  "momentsFaceUpHelp": "Һәр һүрәт күренеп тора.",
+  "momentsFaceDown": "Йөҙө аҫҡа",
+  "momentsFaceDownHelp": "Берҙән икене әйләндерегеҙ.",
+  "momentsHowManyPictures": "Нисә һүрәт",
+  "momentsSmallestPictures": "Иң бәләкәй һүрәттәр",
+  "momentsSimplePictures": "Ябай һүрәттәр"
 }

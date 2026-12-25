@@ -1,60 +1,35 @@
-import 'package:flutter/foundation.dart';
-import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
+/// How many pictures a carer can put on a Picture pairs board (Moments
+/// redesign). This is the one place that says which boards are offered:
+/// change a list here and the carer area, the game and the scenes follow.
+///
+/// Counted in pairs, as `GentlePreferences.pairs` is saved; the carer sees
+/// twice the number. Whether pictures start face up or face down is a
+/// separate choice, and every count works both ways.
+///
+/// The largest board on each device follows from tile size on the smallest
+/// screen (product owner Tuấn, 2026-12-24); it has not been tried with
+/// players yet.
+library;
 
-/// One numbered "Support level" of the carer area (Moments redesign): a name
-/// for a choice of board size and whether pictures start face up. It writes
-/// only the existing [GentlePreferences] fields; nothing is stored under a
-/// level of its own.
-@immutable
-class SupportLevel {
-  const new(
-    this.number, {
-    required this.pairs,
-    this.keepVisible,
-    this.comingSoon = false,
-  });
+/// 4, 6, 8, 12 or 16 pictures.
+const momentsPhonePairChoices = [2, 3, 4, 6, 8];
 
-  final int number;
+/// 4, 6, 8, 12, 16 or 24 pictures.
+const momentsTabletPairChoices = [2, 3, 4, 6, 8, 12];
 
-  /// Picture pairs on the board.
-  final int pairs;
+List<int> momentsPairChoices({required bool tablet}) =>
+    tablet ? momentsTabletPairChoices : momentsPhonePairChoices;
 
-  /// Pictures start face up (true) or face down (false); null leaves the
-  /// saved choice as it is.
-  final bool? keepVisible;
-
-  /// Shown as "Coming soon" and not offered: a scene round has three things,
-  /// so a board of 4 or 6 pairs has nothing to be played with yet.
-  final bool comingSoon;
-
-  int get pictures => pairs * 2;
-
-  /// The levels, easiest first.
-  static const all = [
-    SupportLevel(1, pairs: 2, keepVisible: true),
-    SupportLevel(2, pairs: 3, keepVisible: true),
-    SupportLevel(3, pairs: 2, keepVisible: false),
-    SupportLevel(4, pairs: 3, keepVisible: false),
-    SupportLevel(5, pairs: 4, comingSoon: true),
-    SupportLevel(6, pairs: 6, comingSoon: true),
-  ];
-
-  /// The level that matches saved choices; never null for a valid
-  /// [GentlePreferences.pairs]. Levels 5 and 6 are not offered, so a board of
-  /// 4 or 6 pairs saved by one plays as 3 pairs, face up or down as it was
-  /// saved; the saved data itself is left as it is.
-  static SupportLevel of(GentlePreferences prefs) {
-    final pairs = prefs.pairs > 3 ? 3 : prefs.pairs;
-    for (final level in all) {
-      if (level.pairs == pairs &&
-          (level.keepVisible ?? prefs.keepVisible) == prefs.keepVisible) {
-        return level;
-      }
-    }
-    return all.first;
+/// The number of pairs a board really has: the carer's saved choice
+/// [wanted], or the largest offered count below it when this device does not
+/// offer it (24 pictures saved on an iPad, opened on a phone) or the set has
+/// only [available] pictures. The saved choice itself is never changed. 0
+/// when [available] is too few for any board.
+int momentsPairsFor(int wanted, {required bool tablet, int? available}) {
+  var pairs = 0;
+  for (final choice in momentsPairChoices(tablet: tablet)) {
+    if (available != null && choice > available) break;
+    if (choice <= wanted || pairs == 0) pairs = choice;
   }
-
-  /// The choices after picking this level.
-  GentlePreferences applyTo(GentlePreferences prefs) =>
-      prefs.copyWith(pairs: pairs, keepVisible: keepVisible);
+  return pairs;
 }

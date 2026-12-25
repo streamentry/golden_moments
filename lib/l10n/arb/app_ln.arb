@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Mpo na ye",
   "momentsSupportLevel": "Meko ya lisungi",
   "momentsSupportLevelIntro": "Banda na oyo ya pɛtɛɛ. Okoki kobongola yango ntango nyonso; eloko moko te ekobunga.",
-  "momentsLevelFaceUp": "{level} · bililingi {pictures}, emonani",
-  "momentsLevelFaceDown": "{level} · bililingi {pictures}, ezipami",
-  "momentsLevelPictures": "{level} · bililingi {pictures}",
-  "momentsLevelShort": "{level} · {pictures} emonani",
-  "momentsLevelShortDown": "{level} · {pictures} ezipami",
   "momentsOnlyOnIpad": "Kaka na iPad",
   "momentsConversationIdeas": "Makanisi ya lisolo",
   "momentsShowIdeas": "Lakisa makanisi ya lisolo",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} na {total}",
   "momentsHome": "Ebandeli",
   "momentsAllPictures": "Bililingi nyonso",
-  "momentsRestart": "Banda lisusu"
+  "momentsRestart": "Banda lisusu",
+  "momentsHowPicturesStart": "Ndenge bililingi ebandaka",
+  "momentsFaceUp": "Emonani",
+  "momentsFaceUpHelp": "Bililingi nyonso emonanaka.",
+  "momentsFaceDown": "Ezipami",
+  "momentsFaceDownHelp": "Bongola mibale na mbala moko.",
+  "momentsHowManyPictures": "Bililingi boni",
+  "momentsSmallestPictures": "Bililingi ya mike koleka",
+  "momentsSimplePictures": "Bililingi ya pete"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "دربارهٔ او",
   "momentsSupportLevel": "میزان کمک",
   "momentsSupportLevelIntro": "از آسان شروع کنید. هر وقت بخواهید می‌توانید تغییرش دهید و چیزی از دست نمی‌رود.",
-  "momentsLevelFaceUp": "{level} · {pictures} تصویر، به رو",
-  "momentsLevelFaceDown": "{level} · {pictures} تصویر، به پشت",
-  "momentsLevelPictures": "{level} · {pictures} تصویر",
-  "momentsLevelShort": "{level} · {pictures} به رو",
-  "momentsLevelShortDown": "{level} · {pictures} به پشت",
   "momentsOnlyOnIpad": "فقط در iPad",
   "momentsConversationIdeas": "پیشنهادهایی برای گفت‌وگو",
   "momentsShowIdeas": "نمایش پیشنهادهای گفت‌وگو",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} از {total}",
   "momentsHome": "صفحهٔ اصلی",
   "momentsAllPictures": "همهٔ تصاویر",
-  "momentsRestart": "از نو شروع کنید"
+  "momentsRestart": "از نو شروع کنید",
+  "momentsHowPicturesStart": "تصویرها چگونه شروع می‌شوند",
+  "momentsFaceUp": "به رو",
+  "momentsFaceUpHelp": "همهٔ تصویرها دیده می‌شوند.",
+  "momentsFaceDown": "به پشت",
+  "momentsFaceDownHelp": "هر بار دو تصویر را برگردانید.",
+  "momentsHowManyPictures": "چند تصویر",
+  "momentsSmallestPictures": "کوچک‌ترین تصویرها",
+  "momentsSimplePictures": "تصویرهای ساده"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Про близьку людину",
   "momentsSupportLevel": "Рівень допомоги",
   "momentsSupportLevelIntro": "Почніть із простого. Рівень можна змінити будь-коли, нічого не зникне.",
-  "momentsLevelFaceUp": "{level} · картинок: {pictures}, лицем догори",
-  "momentsLevelFaceDown": "{level} · картинок: {pictures}, лицем донизу",
-  "momentsLevelPictures": "{level} · картинок: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} лицем догори",
-  "momentsLevelShortDown": "{level} · {pictures} лицем донизу",
   "momentsOnlyOnIpad": "Лише на iPad",
   "momentsConversationIdeas": "Ідеї для розмови",
   "momentsShowIdeas": "Показувати ідеї для розмови",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} з {total}",
   "momentsHome": "Головна",
   "momentsAllPictures": "Усі картинки",
-  "momentsRestart": "Спочатку"
+  "momentsRestart": "Спочатку",
+  "momentsHowPicturesStart": "Як починаються картинки",
+  "momentsFaceUp": "Лицем догори",
+  "momentsFaceUpHelp": "Усі картинки залишаються на видноті.",
+  "momentsFaceDown": "Лицем донизу",
+  "momentsFaceDownHelp": "Відкривайте по дві за раз.",
+  "momentsHowManyPictures": "Скільки картинок",
+  "momentsSmallestPictures": "Найменші картинки",
+  "momentsSimplePictures": "Прості картинки"
 }

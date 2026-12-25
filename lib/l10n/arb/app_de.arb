@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Über die Person",
   "momentsSupportLevel": "Unterstützungsstufe",
   "momentsSupportLevelIntro": "Fangen Sie leicht an. Sie können das jederzeit ändern; nichts geht verloren.",
-  "momentsLevelFaceUp": "{level} · {pictures} Bilder, offen",
-  "momentsLevelFaceDown": "{level} · {pictures} Bilder, verdeckt",
-  "momentsLevelPictures": "{level} · {pictures} Bilder",
-  "momentsLevelShort": "{level} · {pictures} offen",
-  "momentsLevelShortDown": "{level} · {pictures} verdeckt",
   "momentsOnlyOnIpad": "Nur auf dem iPad",
   "momentsConversationIdeas": "Gesprächsideen",
   "momentsShowIdeas": "Gesprächsideen zeigen",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} von {total}",
   "momentsHome": "Startseite",
   "momentsAllPictures": "Alle Bilder",
-  "momentsRestart": "Von vorn"
+  "momentsRestart": "Von vorn",
+  "momentsHowPicturesStart": "So beginnen die Bilder",
+  "momentsFaceUp": "Offen",
+  "momentsFaceUpHelp": "Alle Bilder bleiben sichtbar.",
+  "momentsFaceDown": "Verdeckt",
+  "momentsFaceDownHelp": "Immer zwei auf einmal umdrehen.",
+  "momentsHowManyPictures": "Wie viele Bilder",
+  "momentsSmallestPictures": "Die kleinsten Bilder",
+  "momentsSimplePictures": "Einfache Bilder"
 }

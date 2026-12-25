@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Game da su",
   "momentsSupportLevel": "Matakin taimako",
   "momentsSupportLevelIntro": "Ku fara da mai sauƙi. Kuna iya canza shi a kowane lokaci; ba abin da zai ɓace.",
-  "momentsLevelFaceUp": "{level} · hotuna {pictures}, a buɗe",
-  "momentsLevelFaceDown": "{level} · hotuna {pictures}, a kife",
-  "momentsLevelPictures": "{level} · hotuna {pictures}",
-  "momentsLevelShort": "{level} · {pictures} a buɗe",
-  "momentsLevelShortDown": "{level} · {pictures} a kife",
   "momentsOnlyOnIpad": "A iPad kaɗai",
   "momentsConversationIdeas": "Shawarwarin hira",
   "momentsShowIdeas": "Nuna shawarwarin hira",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} cikin {total}",
   "momentsHome": "Shafin farko",
   "momentsAllPictures": "Dukan hotuna",
-  "momentsRestart": "A sake farawa"
+  "momentsRestart": "A sake farawa",
+  "momentsHowPicturesStart": "Yadda hotuna ke farawa",
+  "momentsFaceUp": "A buɗe",
+  "momentsFaceUpHelp": "Kowane hoto yana nan a bayyane.",
+  "momentsFaceDown": "A kife",
+  "momentsFaceDownHelp": "A juya biyu a lokaci ɗaya.",
+  "momentsHowManyPictures": "Hotuna nawa",
+  "momentsSmallestPictures": "Hotuna mafi ƙanƙanta",
+  "momentsSimplePictures": "Hotuna masu sauƙi"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Түүний тухай",
   "momentsSupportLevel": "Туслах түвшин",
   "momentsSupportLevelIntro": "Хялбараас эхлээрэй. Та үүнийг хэдийд ч өөрчилж болно, юу ч алдагдахгүй.",
-  "momentsLevelFaceUp": "{level} · {pictures} зураг, нүүр дээшээ",
-  "momentsLevelFaceDown": "{level} · {pictures} зураг, нүүр доошоо",
-  "momentsLevelPictures": "{level} · {pictures} зураг",
-  "momentsLevelShort": "{level} · {pictures} нүүр дээшээ",
-  "momentsLevelShortDown": "{level} · {pictures} нүүр доошоо",
   "momentsOnlyOnIpad": "Зөвхөн iPad дээр",
   "momentsConversationIdeas": "Ярилцах санаанууд",
   "momentsShowIdeas": "Ярилцах санааг харуулах",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / нийт {total}",
   "momentsHome": "Нүүр хуудас",
   "momentsAllPictures": "Бүх зураг",
-  "momentsRestart": "Дахин эхлэх"
+  "momentsRestart": "Дахин эхлэх",
+  "momentsHowPicturesStart": "Зургууд хэрхэн эхлэх",
+  "momentsFaceUp": "Нүүр дээшээ",
+  "momentsFaceUpHelp": "Бүх зураг харагдсаар байна.",
+  "momentsFaceDown": "Нүүр доошоо",
+  "momentsFaceDownHelp": "Нэг удаад хоёрыг эргүүлнэ.",
+  "momentsHowManyPictures": "Хэдэн зураг",
+  "momentsSmallestPictures": "Хамгийн жижиг зургууд",
+  "momentsSimplePictures": "Энгийн зургууд"
 }

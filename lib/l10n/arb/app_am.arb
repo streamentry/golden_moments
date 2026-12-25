@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ስለ እሳቸው",
   "momentsSupportLevel": "የእገዛ ደረጃ",
   "momentsSupportLevelIntro": "በቀላሉ ይጀምሩ። በማንኛውም ጊዜ መቀየር ይችላሉ፤ ምንም አይጠፋም።",
-  "momentsLevelFaceUp": "{level} · {pictures} ስዕሎች፣ ፊታቸው ወደ ላይ",
-  "momentsLevelFaceDown": "{level} · {pictures} ስዕሎች፣ ፊታቸው ወደ ታች",
-  "momentsLevelPictures": "{level} · {pictures} ስዕሎች",
-  "momentsLevelShort": "{level} · {pictures} ወደ ላይ",
-  "momentsLevelShortDown": "{level} · {pictures} ወደ ታች",
   "momentsOnlyOnIpad": "በiPad ላይ ብቻ",
   "momentsConversationIdeas": "የውይይት ሐሳቦች",
   "momentsShowIdeas": "የውይይት ሐሳቦችን አሳይ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ከ{total}",
   "momentsHome": "መነሻ ገጽ",
   "momentsAllPictures": "ሁሉም ስዕሎች",
-  "momentsRestart": "እንደገና ይጀምሩ"
+  "momentsRestart": "እንደገና ይጀምሩ",
+  "momentsHowPicturesStart": "ስዕሎቹ እንዴት እንደሚጀምሩ",
+  "momentsFaceUp": "ወደ ላይ",
+  "momentsFaceUpHelp": "ሁሉም ስዕሎች እንደታዩ ይቆያሉ።",
+  "momentsFaceDown": "ወደ ታች",
+  "momentsFaceDownHelp": "በአንድ ጊዜ ሁለት ይገልብጡ።",
+  "momentsHowManyPictures": "ስንት ስዕሎች",
+  "momentsSmallestPictures": "በጣም ትናንሾቹ ስዕሎች",
+  "momentsSimplePictures": "ቀላል ስዕሎች"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Par tuvinieku",
   "momentsSupportLevel": "Atbalsta līmenis",
   "momentsSupportLevelIntro": "Sāciet ar vieglu. Līmeni varat mainīt jebkurā laikā; nekas nepazudīs.",
-  "momentsLevelFaceUp": "{level} · attēlu skaits: {pictures}, atklāti",
-  "momentsLevelFaceDown": "{level} · attēlu skaits: {pictures}, aizklāti",
-  "momentsLevelPictures": "{level} · attēlu skaits: {pictures}",
-  "momentsLevelShort": "{level} · atklāti: {pictures}",
-  "momentsLevelShortDown": "{level} · aizklāti: {pictures}",
   "momentsOnlyOnIpad": "Tikai iPad ierīcē",
   "momentsConversationIdeas": "Sarunu idejas",
   "momentsShowIdeas": "Rādīt sarunu idejas",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} no {total}",
   "momentsHome": "Sākums",
   "momentsAllPictures": "Visi attēli",
-  "momentsRestart": "Sākt no jauna"
+  "momentsRestart": "Sākt no jauna",
+  "momentsHowPicturesStart": "Kā attēli sākas",
+  "momentsFaceUp": "Atklāti",
+  "momentsFaceUpHelp": "Visi attēli paliek redzami.",
+  "momentsFaceDown": "Aizklāti",
+  "momentsFaceDownHelp": "Apgrieziet pa diviem reizē.",
+  "momentsHowManyPictures": "Cik attēlu",
+  "momentsSmallestPictures": "Vismazākie attēli",
+  "momentsSimplePictures": "Vienkārši attēli"
 }

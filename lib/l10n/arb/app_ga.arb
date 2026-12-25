@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Fúthu féin",
   "momentsSupportLevel": "Leibhéal tacaíochta",
   "momentsSupportLevelIntro": "Tosaigh go héasca. Is féidir leat é a athrú am ar bith; ní chailltear aon rud.",
-  "momentsLevelFaceUp": "{level} · Pictiúir: {pictures}, aghaidh aníos",
-  "momentsLevelFaceDown": "{level} · Pictiúir: {pictures}, aghaidh síos",
-  "momentsLevelPictures": "{level} · Pictiúir: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} aghaidh aníos",
-  "momentsLevelShortDown": "{level} · {pictures} aghaidh síos",
   "momentsOnlyOnIpad": "Ar iPad amháin",
   "momentsConversationIdeas": "Ábhair chomhrá",
   "momentsShowIdeas": "Taispeáin ábhair chomhrá",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} as {total}",
   "momentsHome": "Baile",
   "momentsAllPictures": "Gach pictiúr",
-  "momentsRestart": "Tosaigh arís"
+  "momentsRestart": "Tosaigh arís",
+  "momentsHowPicturesStart": "Conas a thosaíonn na pictiúir",
+  "momentsFaceUp": "Aghaidh aníos",
+  "momentsFaceUpHelp": "Fanann gach pictiúr le feiceáil.",
+  "momentsFaceDown": "Aghaidh síos",
+  "momentsFaceDownHelp": "Iompaigh dhá cheann in éineacht.",
+  "momentsHowManyPictures": "Cé mhéad pictiúr",
+  "momentsSmallestPictures": "Na pictiúir is lú",
+  "momentsSimplePictures": "Pictiúir shimplí"
 }

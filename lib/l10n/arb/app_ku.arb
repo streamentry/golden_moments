@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Derbarê wan de",
   "momentsSupportLevel": "Asta alîkariyê",
   "momentsSupportLevelIntro": "Bi hêsanî dest pê bikin. Hûn dikarin her gav biguherînin; tiştek winda nabe.",
-  "momentsLevelFaceUp": "{level} · {pictures} wêne, rûyê wan li jor",
-  "momentsLevelFaceDown": "{level} · {pictures} wêne, rûyê wan li jêr",
-  "momentsLevelPictures": "{level} · {pictures} wêne",
-  "momentsLevelShort": "{level} · {pictures} rû li jor",
-  "momentsLevelShortDown": "{level} · {pictures} rû li jêr",
   "momentsOnlyOnIpad": "Tenê li ser iPad",
   "momentsConversationIdeas": "Fikrên ji bo axaftinê",
   "momentsShowIdeas": "Fikrên axaftinê nîşan bidin",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ji {total}",
   "momentsHome": "Rûpela sereke",
   "momentsAllPictures": "Hemû wêne",
-  "momentsRestart": "Ji nû ve dest pê bikin"
+  "momentsRestart": "Ji nû ve dest pê bikin",
+  "momentsHowPicturesStart": "Wêne çawa dest pê dikin",
+  "momentsFaceUp": "Rû li jor",
+  "momentsFaceUpHelp": "Hemû wêne xuya dimînin.",
+  "momentsFaceDown": "Rû li jêr",
+  "momentsFaceDownHelp": "Her carê du heban bizivirînin.",
+  "momentsHowManyPictures": "Çend wêne",
+  "momentsSmallestPictures": "Wêneyên herî biçûk",
+  "momentsSimplePictures": "Wêneyên sade"
 }

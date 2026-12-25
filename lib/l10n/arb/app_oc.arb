@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Sus la persona",
   "momentsSupportLevel": "Nivèl d'ajuda",
   "momentsSupportLevelIntro": "Començatz pel mai aisit. Podètz cambiar quand volètz ; res es pas perdut.",
-  "momentsLevelFaceUp": "{level} · {pictures} imatges, de cara",
-  "momentsLevelFaceDown": "{level} · {pictures} imatges, revirats",
-  "momentsLevelPictures": "{level} · {pictures} imatges",
-  "momentsLevelShort": "{level} · {pictures} de cara",
-  "momentsLevelShortDown": "{level} · {pictures} revirats",
   "momentsOnlyOnIpad": "Sonque sus iPad",
   "momentsConversationIdeas": "Idèas de conversacion",
   "momentsShowIdeas": "Mostrar las idèas de conversacion",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} sus {total}",
   "momentsHome": "Acuèlh",
   "momentsAllPictures": "Totes los imatges",
-  "momentsRestart": "Tornar començar"
+  "momentsRestart": "Tornar començar",
+  "momentsHowPicturesStart": "Cossí començan los imatges",
+  "momentsFaceUp": "De cara",
+  "momentsFaceUpHelp": "Totes los imatges demòran visibles.",
+  "momentsFaceDown": "Revirats",
+  "momentsFaceDownHelp": "Viratz-ne dos a l’encòp.",
+  "momentsHowManyPictures": "Quant d’imatges",
+  "momentsSmallestPictures": "Los imatges mai pichons",
+  "momentsSimplePictures": "Imatges simples"
 }

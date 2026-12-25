@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Um persónin",
   "momentsSupportLevel": "Stuðulsstig",
   "momentsSupportLevelIntro": "Byrja lætt. Tú kanst altíð broyta tað, og einki fer fyri skeyti.",
-  "momentsLevelFaceUp": "{level} · {pictures} myndir, venda upp",
-  "momentsLevelFaceDown": "{level} · {pictures} myndir, venda niður",
-  "momentsLevelPictures": "{level} · {pictures} myndir",
-  "momentsLevelShort": "{level} · {pictures} venda upp",
-  "momentsLevelShortDown": "{level} · {pictures} venda niður",
   "momentsOnlyOnIpad": "Bara á iPad",
   "momentsConversationIdeas": "Hugskot til prát",
   "momentsShowIdeas": "Vís hugskot til prát",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} av {total}",
   "momentsHome": "Byrjan",
   "momentsAllPictures": "Allar myndir",
-  "momentsRestart": "Byrja av nýggjum"
+  "momentsRestart": "Byrja av nýggjum",
+  "momentsHowPicturesStart": "Hvussu myndirnar byrja",
+  "momentsFaceUp": "Venda upp",
+  "momentsFaceUpHelp": "Allar myndir eru sjónligar.",
+  "momentsFaceDown": "Venda niður",
+  "momentsFaceDownHelp": "Vend tvær í senn.",
+  "momentsHowManyPictures": "Hvussu nógvar myndir",
+  "momentsSmallestPictures": "Tær minstu myndirnar",
+  "momentsSimplePictures": "Einfaldar myndir"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Onun haqqında",
   "momentsSupportLevel": "Dəstək səviyyəsi",
   "momentsSupportLevelIntro": "Asandan başlayın. İstədiyiniz vaxt dəyişə bilərsiniz; heç nə itmir.",
-  "momentsLevelFaceUp": "{level} · {pictures} şəkil, üzü açıq",
-  "momentsLevelFaceDown": "{level} · {pictures} şəkil, üzü bağlı",
-  "momentsLevelPictures": "{level} · {pictures} şəkil",
-  "momentsLevelShort": "{level} · {pictures} üzü açıq",
-  "momentsLevelShortDown": "{level} · {pictures} üzü bağlı",
   "momentsOnlyOnIpad": "Yalnız iPad-də",
   "momentsConversationIdeas": "Söhbət ideyaları",
   "momentsShowIdeas": "Söhbət ideyalarını göstərin",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} / {total}",
   "momentsHome": "Əsas səhifə",
   "momentsAllPictures": "Bütün şəkillər",
-  "momentsRestart": "Yenidən başlayın"
+  "momentsRestart": "Yenidən başlayın",
+  "momentsHowPicturesStart": "Şəkillər necə başlayır",
+  "momentsFaceUp": "Üzü açıq",
+  "momentsFaceUpHelp": "Bütün şəkillər görünür.",
+  "momentsFaceDown": "Üzü bağlı",
+  "momentsFaceDownHelp": "Hər dəfə ikisini çevirin.",
+  "momentsHowManyPictures": "Neçə şəkil",
+  "momentsSmallestPictures": "Ən kiçik şəkillər",
+  "momentsSimplePictures": "Sadə şəkillər"
 }

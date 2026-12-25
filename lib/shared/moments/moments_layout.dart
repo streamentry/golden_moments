@@ -65,6 +65,12 @@ enum MomentsFormFactor {
   static MomentsFormFactor from(BuildContext context) =>
       of(MediaQuery.sizeOf(context));
 
+  /// [from] without listening to later changes; safe in `initState` and after
+  /// an `await`.
+  static MomentsFormFactor read(BuildContext context) => of(
+    context.getInheritedWidgetOfExactType<MediaQuery>()?.data.size ?? Size.zero,
+  );
+
   bool get isTablet => this != phone;
   bool get isLandscape => this == tabletLandscape;
 

@@ -137,7 +137,7 @@ void main() {
           ) async {
             await _pump(tester, _area(), size, scale);
             final title = tester.getRect(find.text('Support level'));
-            final value = tester.getRect(find.textContaining('face up').first);
+            final value = tester.getRect(find.textContaining('Face up').first);
             expect(value.top, greaterThanOrEqualTo(title.bottom - 1));
             expect(value.left, lessThan(title.right));
           });
@@ -168,7 +168,7 @@ void main() {
   testWidgets('at 100% a row keeps its value beside the title', (tester) async {
     await _pump(tester, _area(), const Size(390, 844), 1);
     final title = tester.getRect(find.text('Support level'));
-    final value = tester.getRect(find.textContaining('face up').first);
+    final value = tester.getRect(find.textContaining('Face up').first);
     expect(value.left, greaterThan(title.right));
   });
 

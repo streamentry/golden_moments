@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "ახლობლის შესახებ",
   "momentsSupportLevel": "დახმარების დონე",
   "momentsSupportLevelIntro": "დაიწყეთ მარტივით. შეცვლა ნებისმიერ დროს შეგიძლიათ, არაფერი დაიკარგება.",
-  "momentsLevelFaceUp": "{level} · {pictures} სურათი, პირაღმა",
-  "momentsLevelFaceDown": "{level} · {pictures} სურათი, პირქვე",
-  "momentsLevelPictures": "{level} · {pictures} სურათი",
-  "momentsLevelShort": "{level} · {pictures} პირაღმა",
-  "momentsLevelShortDown": "{level} · {pictures} პირქვე",
   "momentsOnlyOnIpad": "მხოლოდ iPad-ზე",
   "momentsConversationIdeas": "საუბრის იდეები",
   "momentsShowIdeas": "საუბრის იდეების ჩვენება",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} {total}-დან",
   "momentsHome": "მთავარი",
   "momentsAllPictures": "ყველა სურათი",
-  "momentsRestart": "თავიდან დაწყება"
+  "momentsRestart": "თავიდან დაწყება",
+  "momentsHowPicturesStart": "როგორ იწყება სურათები",
+  "momentsFaceUp": "Პირაღმა",
+  "momentsFaceUpHelp": "ყველა სურათი ჩანს.",
+  "momentsFaceDown": "Პირქვე",
+  "momentsFaceDownHelp": "ერთდროულად ორი გადააბრუნეთ.",
+  "momentsHowManyPictures": "რამდენი სურათი",
+  "momentsSmallestPictures": "ყველაზე პატარა სურათები",
+  "momentsSimplePictures": "მარტივი სურათები"
 }

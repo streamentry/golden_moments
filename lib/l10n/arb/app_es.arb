@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "Sobre la persona",
   "momentsSupportLevel": "Nivel de ayuda",
   "momentsSupportLevelIntro": "Empiece por lo fácil. Puede cambiarlo cuando quiera; no se pierde nada.",
-  "momentsLevelFaceUp": "{level} · {pictures} imágenes, boca arriba",
-  "momentsLevelFaceDown": "{level} · {pictures} imágenes, boca abajo",
-  "momentsLevelPictures": "{level} · {pictures} imágenes",
-  "momentsLevelShort": "{level} · {pictures} boca arriba",
-  "momentsLevelShortDown": "{level} · {pictures} boca abajo",
   "momentsOnlyOnIpad": "Solo en iPad",
   "momentsConversationIdeas": "Ideas para conversar",
   "momentsShowIdeas": "Mostrar ideas para conversar",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} de {total}",
   "momentsHome": "Inicio",
   "momentsAllPictures": "Todas las imágenes",
-  "momentsRestart": "Reiniciar"
+  "momentsRestart": "Reiniciar",
+  "momentsHowPicturesStart": "Cómo empiezan las imágenes",
+  "momentsFaceUp": "Boca arriba",
+  "momentsFaceUpHelp": "Todas las imágenes quedan a la vista.",
+  "momentsFaceDown": "Boca abajo",
+  "momentsFaceDownHelp": "Se giran de dos en dos.",
+  "momentsHowManyPictures": "Cuántas imágenes",
+  "momentsSmallestPictures": "Las imágenes más pequeñas",
+  "momentsSimplePictures": "Imágenes sencillas"
 }

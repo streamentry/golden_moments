@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "उहाँका बारेमा",
   "momentsSupportLevel": "सहयोगको तह",
   "momentsSupportLevelIntro": "सजिलोबाट सुरु गर्नुहोस्। जुनसुकै बेला बदल्न सकिन्छ; केही हराउँदैन।",
-  "momentsLevelFaceUp": "{level} · {pictures} तस्बिर, देखिने गरी",
-  "momentsLevelFaceDown": "{level} · {pictures} तस्बिर, घोप्टो पारेर",
-  "momentsLevelPictures": "{level} · {pictures} तस्बिर",
-  "momentsLevelShort": "{level} · {pictures} देखिने",
-  "momentsLevelShortDown": "{level} · {pictures} घोप्टो",
   "momentsOnlyOnIpad": "iPad मा मात्र",
   "momentsConversationIdeas": "कुराकानीका विषय",
   "momentsShowIdeas": "कुराकानीका विषय देखाउनुहोस्",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} मध्ये {current}",
   "momentsHome": "गृहपृष्ठ",
   "momentsAllPictures": "सबै तस्बिर",
-  "momentsRestart": "फेरि सुरु गर्नुहोस्"
+  "momentsRestart": "फेरि सुरु गर्नुहोस्",
+  "momentsHowPicturesStart": "तस्बिरहरू कसरी सुरु हुन्छन्",
+  "momentsFaceUp": "देखिने",
+  "momentsFaceUpHelp": "सबै तस्बिर देखिइरहन्छन्।",
+  "momentsFaceDown": "घोप्टो",
+  "momentsFaceDownHelp": "एक पटकमा दुईवटा पल्टाउनुहोस्।",
+  "momentsHowManyPictures": "कति तस्बिर",
+  "momentsSmallestPictures": "सबैभन्दा साना तस्बिर",
+  "momentsSimplePictures": "सरल तस्बिर"
 }

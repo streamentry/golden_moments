@@ -46,10 +46,17 @@ void main() {
         expect(theme.pictureIds.toSet().length, theme.pictureIds.length);
       });
 
-      test('has 6 to 12 pictures, all resolved in order', () {
-        expect(theme.pictureIds.length, inInclusiveRange(6, 12));
+      test('has at least 8 pictures, all resolved in order', () {
+        expect(theme.pictureIds.length, greaterThanOrEqualTo(8));
         expect(theme.pictures.map((p) => p.id), theme.pictureIds);
       });
     });
   }
+
+  test('every drawing the app has is in a theme, so a player can reach it', () {
+    final shown = {for (final t in momentsThemes) ...t.pictureIds};
+    final all = {for (final p in ActivityPicture.samples) p.id};
+    expect(all.difference(shown), isEmpty);
+    expect(shown, hasLength(183));
+  });
 }

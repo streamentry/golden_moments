@@ -7,6 +7,8 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_preference
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
@@ -53,6 +55,7 @@ class MomentsScenePlayPage extends StatefulWidget {
     required this.activity,
     this.ideasStore = const ConversationIdeasStore(),
     this.preferencesStore = const GentlePreferencesStore(),
+    this.scenePreferencesStore = const ScenePreferencesStore(),
     this.initial,
     this.seed,
     this.progressStore,
@@ -72,6 +75,9 @@ class MomentsScenePlayPage extends StatefulWidget {
   /// The carer's number of pairs, so a sentence names only the things that
   /// were on the board.
   final GentlePreferencesStore preferencesStore;
+
+  /// Which scenes the carer has hidden.
+  final ScenePreferencesStore scenePreferencesStore;
 
   /// The step to open at (the saved one when carrying on); the first step
   /// of the activity otherwise.
@@ -114,9 +120,12 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   /// Read once when the scene opens (carer area › Conversation ideas).
   bool _showIdeas = ConversationIdeasStore.lastKnown;
 
-  /// How many things of a round are on its board; Look together shows
-  /// all three.
+  /// How many pairs a round's board has; Look together shows a round's
+  /// three things.
   int _onBoard = 3;
+
+  /// Scenes the carer has hidden give no pictures to a large board.
+  ScenePreferences _scenes = const ScenePreferences();
 
   /// False until the carer's number of pairs is read, so a board never
   /// opens with three things and then changes to two.
@@ -171,21 +180,26 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     }
   }
 
-  /// The board takes as many of the round's things as the carer's number of
-  /// pairs, never more than the three a round has; of three, a board of two
-  /// takes two at random (see [momentsRoundThings]).
+  /// The board has the carer's number of pairs, as far as this device offers
+  /// it: of a round's three things a board of two takes two at random, and a
+  /// board of more than three adds others of the theme (see
+  /// [momentsRoundPictures]).
   Future<void> _loadPairs() async {
     final chosen = (await widget.preferencesStore.load()).pairs;
-    final fits = GentlePreferences.pairChoices.where((p) => p <= 3);
-    final pairs = fits.contains(chosen) ? chosen : fits.last;
+    final scenes = (await widget.scenePreferencesStore.load()).preferences;
     if (!mounted) return;
     setState(() {
-      _onBoard = pairs;
+      _scenes = scenes;
+      _onBoard = momentsPairsFor(
+        chosen,
+        tablet: MomentsFormFactor.read(context).isTablet,
+      );
       _pairsKnown = true;
     });
   }
 
-  /// The things of [round] that were (or are) on the board.
+  /// The scene's own things of [round] that were (or are) on the board; a
+  /// sentence names these only, however large the board is.
   List<ActivityPicture> _things(int round) =>
       momentsRoundThings(widget.scene, round, _onBoard, _seed);
 
@@ -263,7 +277,13 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   Widget _pairsRound(int round) {
     final scene = widget.scene;
     final key = momentsSceneRoundKey(scene, round);
-    final pictures = _things(round);
+    final pictures = momentsRoundPictures(
+      scene,
+      round,
+      _onBoard,
+      _seed,
+      hidden: _scenes.isHidden,
+    );
     final builder = widget.pairsBuilder;
     if (builder != null) {
       return builder(

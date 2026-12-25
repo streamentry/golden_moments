@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "О близком человеке",
   "momentsSupportLevel": "Уровень помощи",
   "momentsSupportLevelIntro": "Начните с простого. Уровень можно изменить в любой момент, ничего не пропадёт.",
-  "momentsLevelFaceUp": "{level} · картинок: {pictures}, лицом вверх",
-  "momentsLevelFaceDown": "{level} · картинок: {pictures}, лицом вниз",
-  "momentsLevelPictures": "{level} · картинок: {pictures}",
-  "momentsLevelShort": "{level} · {pictures} лицом вверх",
-  "momentsLevelShortDown": "{level} · {pictures} лицом вниз",
   "momentsOnlyOnIpad": "Только на iPad",
   "momentsConversationIdeas": "Идеи для разговора",
   "momentsShowIdeas": "Показывать идеи для разговора",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} из {total}",
   "momentsHome": "Главная",
   "momentsAllPictures": "Все картинки",
-  "momentsRestart": "Заново"
+  "momentsRestart": "Заново",
+  "momentsHowPicturesStart": "Как начинаются картинки",
+  "momentsFaceUp": "Лицом вверх",
+  "momentsFaceUpHelp": "Все картинки остаются на виду.",
+  "momentsFaceDown": "Лицом вниз",
+  "momentsFaceDownHelp": "Открывайте по две за раз.",
+  "momentsHowManyPictures": "Сколько картинок",
+  "momentsSmallestPictures": "Самые маленькие картинки",
+  "momentsSimplePictures": "Простые картинки"
 }

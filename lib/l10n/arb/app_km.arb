@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "អំពីគាត់",
   "momentsSupportLevel": "កម្រិតជំនួយ",
   "momentsSupportLevelIntro": "ចាប់ផ្តើមពីកម្រិតងាយ។ អ្នកអាចប្តូរវាបានគ្រប់ពេល គ្មានអ្វីបាត់បង់ទេ។",
-  "momentsLevelFaceUp": "{level} · រូបភាព {pictures} បើកផ្ងារ",
-  "momentsLevelFaceDown": "{level} · រូបភាព {pictures} ដាក់ផ្កាប់",
-  "momentsLevelPictures": "{level} · រូបភាព {pictures}",
-  "momentsLevelShort": "{level} · {pictures} បើកផ្ងារ",
-  "momentsLevelShortDown": "{level} · {pictures} ដាក់ផ្កាប់",
   "momentsOnlyOnIpad": "សម្រាប់តែ iPad",
   "momentsConversationIdeas": "គំនិតសម្រាប់សន្ទនា",
   "momentsShowIdeas": "បង្ហាញគំនិតសម្រាប់សន្ទនា",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{current} ក្នុងចំណោម {total}",
   "momentsHome": "ទំព័រដើម",
   "momentsAllPictures": "រូបភាពទាំងអស់",
-  "momentsRestart": "ចាប់ផ្តើមឡើងវិញ"
+  "momentsRestart": "ចាប់ផ្តើមឡើងវិញ",
+  "momentsHowPicturesStart": "របៀបដែលរូបភាពចាប់ផ្ដើម",
+  "momentsFaceUp": "បើកផ្ងារ",
+  "momentsFaceUpHelp": "រូបភាពទាំងអស់នៅតែមើលឃើញ។",
+  "momentsFaceDown": "ដាក់ផ្កាប់",
+  "momentsFaceDownHelp": "បើកម្ដងពីរ។",
+  "momentsHowManyPictures": "រូបភាពប៉ុន្មាន",
+  "momentsSmallestPictures": "រូបភាពតូចបំផុត",
+  "momentsSimplePictures": "រូបភាពសាមញ្ញ"
 }

@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "သူ့အကြောင်း",
   "momentsSupportLevel": "အကူအညီ အဆင့်",
   "momentsSupportLevelIntro": "လွယ်တာကနေ စပါ။ အချိန်မရွေး ပြောင်းနိုင်ပြီး ဘာမှ မပျောက်ပါ။",
-  "momentsLevelFaceUp": "{level} · ပုံ {pictures} ပုံ၊ ဖွင့်ထားသည်",
-  "momentsLevelFaceDown": "{level} · ပုံ {pictures} ပုံ၊ မှောက်ထားသည်",
-  "momentsLevelPictures": "{level} · ပုံ {pictures} ပုံ",
-  "momentsLevelShort": "{level} · {pictures} ပုံ ဖွင့်ထား",
-  "momentsLevelShortDown": "{level} · {pictures} ပုံ မှောက်ထား",
   "momentsOnlyOnIpad": "iPad တွင်သာ",
   "momentsConversationIdeas": "စကားစမြည် အကြံပြုချက်များ",
   "momentsShowIdeas": "စကားစမြည် အကြံပြုချက်များ ပြပါ",
@@ -994,5 +989,13 @@
   "momentsCountOf": "{total} ခုအနက် {current}",
   "momentsHome": "ပင်မစာမျက်နှာ",
   "momentsAllPictures": "ပုံအားလုံး",
-  "momentsRestart": "အစကပြန်စပါ"
+  "momentsRestart": "အစကပြန်စပါ",
+  "momentsHowPicturesStart": "ပုံများ စတင်ပုံ",
+  "momentsFaceUp": "ပုံ ဖွင့်ထား",
+  "momentsFaceUpHelp": "ပုံအားလုံးကို မြင်နေရသည်။",
+  "momentsFaceDown": "ပုံ မှောက်ထား",
+  "momentsFaceDownHelp": "တစ်ကြိမ်လျှင် နှစ်ပုံ လှန်ပါ။",
+  "momentsHowManyPictures": "ပုံ ဘယ်နှစ်ပုံ",
+  "momentsSmallestPictures": "အသေးဆုံး ပုံများ",
+  "momentsSimplePictures": "ရိုးရှင်းသော ပုံများ"
 }

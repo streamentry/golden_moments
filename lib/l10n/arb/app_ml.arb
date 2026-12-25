@@ -557,11 +557,6 @@
   "momentsGroupAboutThem": "അവരെക്കുറിച്ച്",
   "momentsSupportLevel": "സഹായത്തിന്റെ നില",
   "momentsSupportLevelIntro": "എളുപ്പമുള്ളതിൽ തുടങ്ങൂ. എപ്പോൾ വേണമെങ്കിലും മാറ്റാം; ഒന്നും നഷ്ടപ്പെടില്ല.",
-  "momentsLevelFaceUp": "{level} · {pictures} ചിത്രങ്ങൾ, കാണുന്ന വിധത്തിൽ",
-  "momentsLevelFaceDown": "{level} · {pictures} ചിത്രങ്ങൾ, കമഴ്ത്തിവച്ച്",
-  "momentsLevelPictures": "{level} · {pictures} ചിത്രങ്ങൾ",
-  "momentsLevelShort": "{level} · {pictures} കാണുന്ന വിധത്തിൽ",
-  "momentsLevelShortDown": "{level} · {pictures} കമഴ്ത്തിവച്ച്",
   "momentsOnlyOnIpad": "iPad-ൽ മാത്രം",
   "momentsConversationIdeas": "സംസാരിക്കാൻ വിഷയങ്ങൾ",
   "momentsShowIdeas": "സംസാരിക്കാൻ വിഷയങ്ങൾ കാണിക്കുക",
@@ -994,5 +989,13 @@
   "momentsCountOf": "ആകെ {total}-ൽ {current}",
   "momentsHome": "ഹോം",
   "momentsAllPictures": "എല്ലാ ചിത്രങ്ങളും",
-  "momentsRestart": "വീണ്ടും തുടങ്ങൂ"
+  "momentsRestart": "വീണ്ടും തുടങ്ങൂ",
+  "momentsHowPicturesStart": "ചിത്രങ്ങൾ തുടങ്ങുന്ന വിധം",
+  "momentsFaceUp": "കാണുന്ന വിധത്തിൽ",
+  "momentsFaceUpHelp": "എല്ലാ ചിത്രങ്ങളും കാണാം.",
+  "momentsFaceDown": "കമഴ്ത്തിവച്ച്",
+  "momentsFaceDownHelp": "ഒരേസമയം രണ്ടെണ്ണം മറിക്കുക.",
+  "momentsHowManyPictures": "എത്ര ചിത്രങ്ങൾ",
+  "momentsSmallestPictures": "ഏറ്റവും ചെറിയ ചിത്രങ്ങൾ",
+  "momentsSimplePictures": "ലളിതമായ ചിത്രങ്ങൾ"
 }
