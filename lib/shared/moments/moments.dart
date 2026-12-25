@@ -6,11 +6,7 @@
 library;
 
 export 'moments_activity_marks.dart'
-    show
-        MomentsDailyMomentMark,
-        MomentsLandscapePrint,
-        MomentsLookTogetherMark,
-        MomentsPairsMark;
+    show MomentsLandscapePrint, MomentsLookTogetherMark, MomentsPairsMark;
 export 'moments_equal_row.dart' show MomentsCardGrid, MomentsEqualRow;
 export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
@@ -32,7 +28,6 @@ export 'moments_step_buttons.dart' show MomentsPlayerNotice, MomentsStepButtons;
 export 'moments_top_blur.dart' show MomentsTopBlur, momentsTopBlurSigma;
 export 'moments_widgets.dart'
     show
-        MomentsActivityRow,
         MomentsActivityTile,
         MomentsBulletText,
         MomentsButtonRow,
@@ -74,6 +69,7 @@ export 'moments_widgets.dart'
         MomentsThemeCard,
         MomentsThemeTile,
         MomentsTileState,
+        MomentsTodayTile,
         momentsLineWidth,
         momentsNamesHeight,
         momentsTextHeight,

@@ -16,6 +16,25 @@ Future<Object?> _saved() async {
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
+  test("today's pictures join the days saved as Daily moment, which keep "
+      'their name', () async {
+    SharedPreferences.setMockInitialValues({
+      'wellbeing.momentDays.v1': '{"v":1,"days":["2026-11-02"]}',
+    });
+    expect(
+      await _store.markDone(_friday, activity: MomentActivity.todaysPictures),
+      isTrue,
+    );
+    final entries = (await _store.load()).entries;
+    expect(
+      [for (final entry in entries) entry.activities],
+      [
+        [MomentActivity.todaysPictures],
+        [MomentActivity.dailyMoment],
+      ],
+    );
+  });
+
   test('days saved by the version in the store read as Daily moment, and '
       'reading changes nothing', () async {
     const old = '{"v":1,"days":["2026-11-02","2026-11-06"]}';

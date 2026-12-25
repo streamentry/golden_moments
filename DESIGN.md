@@ -1242,11 +1242,10 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   top, 20 % at 11.6 %, clear from 23.2 % to 60 %, 55 % at 80 %, solid exactly at
   its bottom edge. iPad, measured on the screen: 60 %, 20 % at 8 %, clear from
   16 % to 50 %, 55 % at 68 %, solid by 84 %.
-- Home's activities: on an iPhone Picture pairs and Look together are two equal
-  tiles with Daily moment as a 78 high row under them; on an iPad three equal
-  tiles, content at the top. From 150 % text, or when a word would break, they
-  stand one above the other.
-- A scene picture above content (break, picture moment, Daily moment): a
+- Home's activities: Picture pairs and Look together, two equal tiles on every
+  device, content at the top. From 150 % text, or when a word would break, they
+  stand one above the other (product owner Tuấn, 2026-12-25).
+- A scene picture above content (break, picture moment, Look together): a
   scene-fade shade, 60 % under the whole status bar, gone 44 pt below it
   (`gmMPictureShadeFade`, product owner Tuấn, 2026-12-22).
   Under the status bar the picture is blurred, strongest at the top edge
@@ -1256,18 +1255,35 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   blur over a picture (product owner Tuấn, 2026-12-14): it only softens the
   picture under the status bar, and nothing that carries text is blurred.
 
-### Daily moment
+### Look together
 
-Three painted pictures, one at a time: the first corner of three scenes chosen by
-the date, never a hidden scene, and not the scene of an unfinished Today session.
-The same day shows the same three. Each has "Daily moment · 1 of 3", the scene's
-name, one conversation idea, and Previous and Next (`MomentsStepButtons`): both are
-always there, Previous dimmed on the first picture, Finish on the last; the row is
-equally tall on every picture. On an iPad on its side the buttons stay at one
-height and longer text grows upwards. Home leaves at any picture and saves nothing;
-Finish records the day in History and shows "A lovely moment together." with Home
-(Done when opened from the carer area) and Look again. Finishing it leaves
-no mark on Home (product owner Tuấn, 2026-12-22).
+The Daily moment is part of Look together since 2026-12-25 (product owner Tuấn).
+
+**Choose pictures.** The way out with "Look together" beside it (under it where a
+word would not fit), then one gold card, "Today's pictures" / "New every day", with
+the first picture of the day (`MomentsTodayTile`); one tap opens the day's three.
+Family photos follow, then the scenes by theme.
+
+**One screen for pictures** (`MomentsPictureView`), for Today's pictures and for a
+scene: "Today's pictures · 1 of 3" or "In the garden · 1 of 3", the name, one
+conversation idea of the picture's own theme, and Previous and Next
+(`MomentsStepButtons`): both are always there, Previous dimmed on the first picture,
+Finish on the last; the row is equally tall on every picture. On an iPad on its side
+the buttons stay at one height and longer text grows upwards. Themes stands at the
+picture's top start and the round Look closer at its top end; Look closer has no Hide
+for a painted picture. A scene shows its two corners, each named by its three things,
+then the whole scene, which moves and sounds where it can.
+
+**The end** has Look again (gold), then Themes and Home in one row; opened from the
+carer area Done takes the place of Home and returns to the page it came from.
+
+**Today's pictures**: the first corner of three scenes chosen by the date, never a
+hidden scene, and not the scene of an unfinished Today session. The same day shows
+the same three. Leaving at any picture saves nothing; Finish records the day in
+History and shows "A lovely moment together." with whether it was saved. Finishing
+leaves no mark on Home (product owner Tuấn, 2026-12-22). Every reminder is named
+Today's pictures and opens them directly, with Home as the way out. History calls
+days saved before the change "Daily moment", later ones "Today's pictures".
 
 ### Picture library
 
@@ -1295,8 +1311,8 @@ read are never written over. A change that was not saved stays on the page with 
 again". A list that cannot be read, or that a newer version wrote, says so and is
 never shown as an empty collection.
 
-**Looking together.** "Family photos" stands first under Look together, only when a
-photo can be shown; favorites come first and hidden ones are left out. A photo is
+**Looking together.** "Family photos" stands under Today's pictures in Look together,
+only when a photo can be shown; favorites come first and hidden ones are left out. A photo is
 always shown whole (`BoxFit.contain`) on the darkest green, with nothing drawn over
 it: All pictures and the round Look closer stand above it, and it keeps at least
 224 of height. The caption is the title; without one there is none. On a short
@@ -1327,7 +1343,7 @@ lock their field and outcomes while the tries stay usable. While notes are read 
 page is silent; it never says "nothing yet" too early.
 
 **Plan my day** starts at the part of the day the greeting on Home names, for someone
-cared for.
+cared for. Look together is one row, also where the plan suggests the Daily moment.
 Suggestions are dots with text; only activities have a chevron. "Me" has none.
 **Healthy habits** opens with what is not proven and never promises.
 

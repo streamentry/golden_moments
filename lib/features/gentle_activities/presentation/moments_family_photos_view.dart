@@ -438,15 +438,23 @@ class _MomentsFamilyPhotosViewState extends State<MomentsFamilyPhotosView> {
   );
 }
 
-/// One family photo on the whole screen, without the status bar. It opens
-/// whole; Make bigger, a touch (around that spot) or two fingers enlarge it
-/// and a finger then moves it, never past the photo's edges. Close returns to
-/// the photo as it was; Hide this picture returns `true`.
+/// One family photo or painted picture on the whole screen, without the status
+/// bar. It opens whole; Make bigger, a touch (around that spot) or two fingers
+/// enlarge it and a finger then moves it, never past the photo's edges. Close
+/// returns to the photo as it was; Hide this picture returns `true`.
 class MomentsPhotoCloser extends StatefulWidget {
-  const new({required this.photo, required this.spoken, super.key});
+  const new({
+    required this.photo,
+    required this.spoken,
+    super.key,
+    this.canHide = true,
+  });
 
   final ImageProvider photo;
   final String spoken;
+
+  /// Offers Hide this picture (family photos).
+  final bool canHide;
 
   @override
   State<MomentsPhotoCloser> createState() => _MomentsPhotoCloserState();
@@ -637,17 +645,18 @@ class _MomentsPhotoCloserState extends State<MomentsPhotoCloser>
                         label: l10n.commonClose,
                         onTap: () => Navigator.of(context).pop(),
                       ),
-                      Expanded(
-                        child: Align(
-                          alignment: AlignmentDirectional.centerEnd,
-                          child: MomentsSecondaryButton(
-                            icon: GmMIcon.eyeOff,
-                            label: l10n.togetherHidePicture,
-                            // The photo's screen hides it and offers Undo.
-                            onTap: () => Navigator.of(context).pop(true),
+                      if (widget.canHide)
+                        Expanded(
+                          child: Align(
+                            alignment: AlignmentDirectional.centerEnd,
+                            child: MomentsSecondaryButton(
+                              icon: GmMIcon.eyeOff,
+                              label: l10n.togetherHidePicture,
+                              // The photo's screen hides it and offers Undo.
+                              onTap: () => Navigator.of(context).pop(true),
+                            ),
                           ),
                         ),
-                      ),
                     ],
                   ),
                 ),

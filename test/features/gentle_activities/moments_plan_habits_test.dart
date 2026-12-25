@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_habits_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_plan_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -52,6 +52,25 @@ void main() {
     }
   });
 
+  testWidgets('Look together is one row, also where a plan had the Daily '
+      'moment', (tester) async {
+    for (final (hour, activities) in [
+      (9, ['Look together']),
+      (14, ['Picture pairs', 'Look together']),
+      (20, ['Look together']),
+    ]) {
+      await tester.pumpWidget(const SizedBox());
+      await plan(tester, hour);
+      expect(find.text('Daily moment'), findsNothing, reason: '$hour');
+      expect(find.text('Look together'), findsOneWidget, reason: '$hour');
+      expect(
+        find.text('Picture pairs'),
+        activities.length == 2 ? findsOneWidget : findsNothing,
+        reason: '$hour',
+      );
+    }
+  });
+
   testWidgets('for me there is nothing to open', (tester) async {
     await plan(tester, 20);
     expect(find.text('Start an activity'), findsOneWidget);
@@ -63,12 +82,12 @@ void main() {
 
   testWidgets('an activity opens and its end returns here', (tester) async {
     await plan(tester, 9);
-    await tester.tap(find.text('Daily moment'));
+    await tester.tap(find.text('Look together'));
     for (var i = 0; i < 10; i++) {
       await tester.pump(const Duration(milliseconds: 100));
     }
     tester
-        .widget<MomentsDailyMomentPage>(find.byType(MomentsDailyMomentPage))
+        .widget<MomentsThemePickerPage>(find.byType(MomentsThemePickerPage))
         .onDone!();
     await tester.pumpAndSettle();
     expect(find.text('Plan my day'), findsOneWidget);

@@ -70,28 +70,34 @@ List<RoutineItem> routineFor(PlanTime time, PlanFor who) {
 }
 
 /// The suggestions of the redesign's "Plan my day". For someone one cares for
-/// they are those of [routineFor]; "Me" is the carer, so only what is good
-/// for the carer is suggested and nothing opens (product owner Tuấn,
-/// 2026-12-22).
-List<RoutineItem> carerRoutineFor(PlanTime time, PlanFor who) =>
-    switch ((time, who)) {
-      (_, PlanFor.someoneICare) => routineFor(time, who),
-      (PlanTime.morning, PlanFor.me) => const [
-        RoutineItem.drinkWater,
-        RoutineItem.stepOutside,
-        RoutineItem.callSomeone,
-      ],
-      (PlanTime.afternoon, PlanFor.me) => const [
-        RoutineItem.stepOutside,
-        RoutineItem.callSomeone,
-        RoutineItem.drinkWater,
-      ],
-      (PlanTime.evening, PlanFor.me) => const [
-        RoutineItem.dimLights,
-        RoutineItem.callSomeone,
-        RoutineItem.drinkWater,
-      ],
-    };
+/// they are those of [routineFor], with Look together in the place of the
+/// Daily moment it now holds, once even where both were suggested; "Me" is
+/// the carer, so only what is good for the carer is suggested and nothing
+/// opens (product owner Tuấn, 2026-12-22 and 2026-12-25).
+List<RoutineItem> carerRoutineFor(PlanTime time, PlanFor who) => switch ((
+  time,
+  who,
+)) {
+  (_, PlanFor.someoneICare) => {
+    for (final item in routineFor(time, who))
+      if (item == RoutineItem.dailyMoment) RoutineItem.lookTogether else item,
+  }.toList(),
+  (PlanTime.morning, PlanFor.me) => const [
+    RoutineItem.drinkWater,
+    RoutineItem.stepOutside,
+    RoutineItem.callSomeone,
+  ],
+  (PlanTime.afternoon, PlanFor.me) => const [
+    RoutineItem.stepOutside,
+    RoutineItem.callSomeone,
+    RoutineItem.drinkWater,
+  ],
+  (PlanTime.evening, PlanFor.me) => const [
+    RoutineItem.dimLights,
+    RoutineItem.callSomeone,
+    RoutineItem.drinkWater,
+  ],
+};
 
 /// The part of the day it is at [now], as the greeting on Home says it:
 /// morning from five until noon, evening from six and through the night.

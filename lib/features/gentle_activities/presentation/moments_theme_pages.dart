@@ -5,11 +5,13 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_album.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
@@ -31,9 +33,27 @@ Widget _inPlayerTheme(BuildContext context, Widget child) {
   );
 }
 
+/// What a tapped reminder opens (`GM_REDESIGN`): the day's three pictures, with
+/// Home as the way out. Themes at the end opens the list of Look together.
+class MomentsReminderPictures extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) => MomentsDailyMomentPage(
+    onThemes: () => Navigator.of(context).push(
+      MomentsPlayerRoute<void>(
+        builder: (_) => const MomentsThemePickerPage(
+          activity: MomentsThemeActivity.lookTogether,
+        ),
+      ),
+    ),
+  );
+}
+
 /// "Choose a scene" for [activity] (`GM_REDESIGN`): every theme with its
 /// six scenes in one list; a scene opens Picture pairs or Look together of
-/// that scene, in three rounds.
+/// that scene, in three rounds. Look together ("Choose pictures") has Today's
+/// pictures first, then the family photos.
 ///
 /// The themes the carer said they enjoy come first (first run or carer area ›
 /// Their interests), then the rest in the usual order.
@@ -50,7 +70,8 @@ class MomentsThemePickerPage extends StatefulWidget {
     this.clock = DateTime.now,
   });
 
-  /// Where a finished board of simple pictures is recorded.
+  /// Where a finished board of simple pictures, or the day's pictures, is
+  /// recorded.
   final MomentHistoryStore historyStore;
   final DateTime Function() clock;
 
@@ -114,11 +135,19 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   /// Null until read, so a hidden scene never shows for a moment.
   ScenePreferences? _choices;
 
+  /// The first of the day's pictures; only Look together offers them.
+  MomentsScene? _today;
+
   Future<void> _load() async {
     final saved = await widget.store.loadInterests();
     final choices = await widget.scenePreferencesStore.load();
+    final today = widget.activity == MomentsThemeActivity.lookTogether
+        ? await DailyMomentStore(scenePreferences: widget.scenePreferencesStore)
+              .peek(widget.clock())
+        : const <MomentsScene>[];
     if (!mounted) return;
     setState(() {
+      _today = today.firstOrNull;
       _interests = saved;
       _choices = choices.preferences;
     });
@@ -128,6 +157,19 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     for (final scene in widget.scenesOf(theme))
       if (!(_choices?.isHidden(scene) ?? false)) scene,
   ];
+
+  void _openToday() => Navigator.of(context).push(
+    MomentsPlayerRoute<void>(
+      builder: (_) => MomentsDailyMomentPage(
+        dailyStore: DailyMomentStore(
+          scenePreferences: widget.scenePreferencesStore,
+        ),
+        historyStore: widget.historyStore,
+        clock: widget.clock,
+        onDone: widget.onDone,
+      ),
+    ),
+  );
 
   void _choose(BuildContext context, MomentsScene scene) {
     Navigator.of(context).push(
@@ -184,6 +226,15 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
             for (final scene in _shown(theme))
               if (scene.ready && (_choices?.isFavorite(scene) ?? false)) scene,
         ],
+        todaysPictures: switch (_today) {
+          null => null,
+          final scene => MomentsTodayTile(
+            name: context.l10n.momentsTodaysPictures,
+            detail: context.l10n.momentsNewEveryDay,
+            image: scene.corner1,
+            onTap: _openToday,
+          ),
+        },
         familyPhotos: _choices == null || _photos.isEmpty
             ? null
             : MomentsPhotosTile(
@@ -193,7 +244,11 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
                 onTap: () => unawaited(_openPhotos()),
               ),
         fromCarer: widget.onDone != null,
-        onBack: widget.onDone ?? () => Navigator.of(context).pop(),
+        // Home is not always the screen underneath: a reminder's pictures
+        // open this list too.
+        onBack:
+            widget.onDone ??
+            () => Navigator.of(context).popUntil((route) => route.isFirst),
         onChoose: (scene) => _choose(context, scene),
         onSimplePictures: widget.activity == MomentsThemeActivity.picturePairs
             ? _chooseSimple

@@ -50,7 +50,8 @@ List<DateTime> reminderDates(ReminderSettings settings, DateTime now) {
 }
 
 /// The words for a reminder at [at]: the title names the day's activity (the
-/// same one Home suggests for that date), framed for the time of day; the
+/// same one Home suggests for that date, unless [activityName] says what every
+/// reminder opens), framed for the time of day; the
 /// body is [line] (see `docs/retention/nudges.md`). Nothing counts days,
 /// mentions a missed one or promises a benefit.
 PlannedReminder reminderFor(
@@ -59,13 +60,16 @@ PlannedReminder reminderFor(
   List<ActivityPicture> pictures = ActivityPicture.samples,
   Nudge? line,
   DayPictureNames? pictureNames,
+  String? activityName,
 }) {
   final activity = TodaysActivity.forDay(at);
   final part = DayPart.of(at.hour);
-  final name = switch (activity) {
-    TodaysActivity.dailyMoment => l10n.wellbeingHomeDailyMoment,
-    TodaysActivity.lookTogether => l10n.commonLookTogether,
-  };
+  final name =
+      activityName ??
+      switch (activity) {
+        TodaysActivity.dailyMoment => l10n.wellbeingHomeDailyMoment,
+        TodaysActivity.lookTogether => l10n.commonLookTogether,
+      };
   final title = switch (part) {
     DayPart.morning => l10n.reminderTitleMorning(name),
     DayPart.afternoon => l10n.reminderTitleAfternoon(name),
@@ -95,6 +99,7 @@ List<PlannedReminder> planReminders(
   List<ActivityPicture> pictures = ActivityPicture.samples,
   NudgeInputs inputs = const NudgeInputs(),
   DayPictureNames? pictureNames,
+  String? activityName,
 }) {
   final dates = reminderDates(settings, now);
   final picker = NudgePicker(inputs: inputs, part: DayPart.of(settings.hour));
@@ -105,6 +110,7 @@ List<PlannedReminder> planReminders(
         l10n,
         pictures: pictures,
         pictureNames: pictureNames,
+        activityName: activityName,
         line: picker.lineFor(
           at,
           pictures: pictures,

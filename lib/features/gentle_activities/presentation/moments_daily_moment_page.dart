@@ -5,16 +5,18 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_view.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-/// The Daily moment of the redesign (`GM_REDESIGN`): the day's three painted
-/// pictures, one at a time, each with one question to ask out loud. Nothing
-/// is matched, timed or counted, and it can be left at any picture; only
-/// Finish on the last one records the day in History.
+/// Today's pictures (`GM_REDESIGN`, once "Daily moment"): the day's three
+/// painted pictures, one at a time, each with a question of its theme to ask
+/// out loud. It opens from the list of Look together or from a reminder.
+/// Nothing is matched, timed or counted, and it can be left at any picture;
+/// only Finish on the last one records the day in History.
 ///
 /// Leaving halfway saves nothing: next time it starts at the first picture.
 /// The same day always shows the same three.
@@ -22,15 +24,20 @@ class MomentsDailyMomentPage extends StatefulWidget {
   const new({
     super.key,
     this.onDone,
+    this.onThemes,
     this.dailyStore = const DailyMomentStore(),
     this.historyStore = const MomentHistoryStore(),
     this.ideasStore = const ConversationIdeasStore(),
     this.clock = DateTime.now,
   });
 
-  /// Opened from the carer area: the end's main button is "Done", which
-  /// returns to the page it was opened from. From Home it is "Back to home".
+  /// Opened from the carer area: the end has Done, which returns to the page
+  /// it was opened from, in place of Home.
   final VoidCallback? onDone;
+
+  /// Opened from a reminder, straight from Home: the way out is then Home, and
+  /// this opens the list of pictures. Null when that list is underneath.
+  final VoidCallback? onThemes;
   final DailyMomentStore dailyStore;
   final MomentHistoryStore historyStore;
   final ConversationIdeasStore ideasStore;
@@ -45,7 +52,6 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
   List<MomentsScene>? _scenes;
   int _index = 0;
   bool _showIdeas = ConversationIdeasStore.lastKnown;
-  bool _ideaOpen = true;
   bool _finishing = false;
 
   /// Null until Finish; then whether the day was recorded.
@@ -82,7 +88,10 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
     }
     if (_finishing) return;
     _finishing = true;
-    final saved = await widget.historyStore.markDone(widget.clock());
+    final saved = await widget.historyStore.markDone(
+      widget.clock(),
+      activity: MomentActivity.todaysPictures,
+    );
     _finishing = false;
     if (mounted) setState(() => _saved = saved);
   }
@@ -127,70 +136,23 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
 
   Widget _picture(BuildContext context, List<MomentsScene> scenes) {
     final l10n = context.l10n;
-    final theme = Theme.of(context);
     final scene = scenes[_index];
-    final ideas = [
-      l10n.momentsIdeaLike,
-      l10n.momentsIdeaCatchesEye,
-      l10n.momentsIdeaTalkOrMove,
-    ];
-    final last = _index == scenes.length - 1;
-    return MomentsSceneLayout(
-      scene: scene.corner1,
-      sceneLabel: scene.name(l10n),
-      holdButtons: true,
-      topAction: MomentsExitButton(
-        label: widget.onDone == null ? l10n.momentsHome : l10n.momentsCarerArea,
-        icon: widget.onDone == null ? GmMIcon.home : GmMIcon.carer,
+    final fromReminder = widget.onThemes != null;
+    return MomentsPictureView(
+      picture: scene.corner1,
+      spoken: scene.name(l10n),
+      group: l10n.momentsTodaysPictures,
+      index: _index,
+      count: scenes.length,
+      title: scene.name(l10n),
+      idea: _showIdeas ? momentsDailyIdeas(scenes)[_index](l10n) : null,
+      exit: MomentsExitButton(
+        label: fromReminder ? l10n.momentsHome : l10n.momentsLibraryThemes,
+        icon: fromReminder ? GmMIcon.home : GmMIcon.themes,
         onTap: _leave,
       ),
-      children: [
-        // One heading, read again for each new picture.
-        Semantics(
-          header: true,
-          liveRegion: true,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            spacing: gmMStackTight,
-            children: [
-              MomentsCappedText(
-                l10n.momentsLookCount(
-                  l10n.wellbeingHomeDailyMoment,
-                  _index + 1,
-                  scenes.length,
-                ),
-                style: theme.textTheme.labelSmall?.copyWith(
-                  color: theme.colorScheme.onSurfaceVariant,
-                ),
-                cap: gmMCapSmall,
-              ),
-              _title(context, scene.name(l10n)),
-            ],
-          ),
-        ),
-        const SizedBox(height: gmMSheetInset),
-        if (_showIdeas) ...[
-          MomentsPromptBox(
-            title: l10n.momentsConversationIdea,
-            body: _ideaOpen ? ideas[_index % ideas.length] : null,
-            action: MomentsOutlineButton(
-              compact: true,
-              label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
-              alternative: _ideaOpen ? l10n.momentsShow : l10n.momentsHide,
-              onTap: () => setState(() => _ideaOpen = !_ideaOpen),
-            ),
-          ),
-          const SizedBox(height: gmMSheetInset),
-        ],
-        MomentsStepButtons(
-          previousLabel: l10n.togetherPrevious,
-          nextLabel: last ? l10n.momentsFinish : l10n.togetherNext,
-          otherNextLabel: last ? l10n.togetherNext : l10n.momentsFinish,
-          nextIcon: last ? GmMIcon.check : GmMIcon.arrowRight,
-          onPrevious: _index == 0 ? null : () => setState(() => _index--),
-          onNext: () => unawaited(_next()),
-        ),
-      ],
+      onPrevious: () => setState(() => _index--),
+      onNext: () => unawaited(_next()),
     );
   }
 
@@ -215,19 +177,11 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
           child: saved ? line : MomentsPlayerNotice(child: line),
         ),
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(
-          label: widget.onDone == null ? l10n.momentsHome : l10n.commonDone,
-          icon: widget.onDone == null ? GmMIcon.home : GmMIcon.check,
-          onTap: widget.onDone ?? _leave,
+        MomentsLookEndButtons(
+          onLookAgain: _lookAgain,
+          onThemes: widget.onThemes ?? _leave,
+          onDone: widget.onDone,
         ),
-        const SizedBox(height: gmMBoxInset),
-        MomentsButtonRow([
-          MomentsRowButton(
-            label: l10n.momentsLookAgain,
-            icon: GmMIcon.restart,
-            onTap: _lookAgain,
-          ),
-        ]),
       ],
     );
   }

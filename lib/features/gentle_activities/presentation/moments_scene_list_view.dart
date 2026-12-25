@@ -12,7 +12,8 @@ enum MomentsThemeActivity { picturePairs, lookTogether }
 
 /// The Moments "Choose a scene" screen (`GM_REDESIGN`).
 ///
-/// The way out (Home), the activity's name, the title, then every theme in
+/// The way out (Home) with the activity's name beside it, the title ("Choose
+/// pictures" for Look together), Today's pictures, then every theme in
 /// [themes] order with its name and its six scenes as cards, two to a row on
 /// a phone and three on an iPad, in one scrolling list. A scene whose
 /// pictures are not in the app yet says "Coming soon" and cannot be opened.
@@ -31,6 +32,7 @@ class MomentsSceneListView extends StatelessWidget {
     this.themes = momentsThemes,
     this.scenesOf = momentsScenesOf,
     this.favorites = const [],
+    this.todaysPictures,
     this.familyPhotos,
     this.onSimplePictures,
     this.fromCarer = false,
@@ -52,7 +54,10 @@ class MomentsSceneListView extends StatelessWidget {
   /// also in its theme, where it always was.
   final List<MomentsScene> favorites;
 
-  /// The way to the family photos, above everything; null when there are none
+  /// The way to the day's pictures, above everything (Look together).
+  final Widget? todaysPictures;
+
+  /// The way to the family photos, above the themes; null when there are none
   /// to look at.
   final Widget? familyPhotos;
 
@@ -146,27 +151,33 @@ class MomentsSceneListView extends StatelessWidget {
       MomentsThemeActivity.picturePairs => l10n.momentsPicturePairs,
       MomentsThemeActivity.lookTogether => l10n.commonLookTogether,
     };
-    final children = <Widget>[
-      MomentsCappedText(
-        activityName,
-        style: theme.textTheme.labelSmall?.copyWith(
-          color: scheme.onSurfaceVariant,
-        ),
-        cap: gmMCapSmall,
+    final looking = activity == MomentsThemeActivity.lookTogether;
+    final activityLine = MomentsCappedText(
+      activityName,
+      style: theme.textTheme.labelSmall?.copyWith(
+        color: looking ? scheme.onSurface : scheme.onSurfaceVariant,
       ),
-      const SizedBox(height: gmMStackTight),
+      cap: gmMCapSmall,
+    );
+    final children = <Widget>[
+      // Look together has it beside the way out.
+      if (!looking) ...[activityLine, const SizedBox(height: gmMStackTight)],
       Semantics(
         header: true,
         child: MomentsCappedText(
-          l10n.momentsChooseScene,
+          looking ? l10n.momentsChoosePictures : l10n.momentsChooseScene,
           style: theme.textTheme.displaySmall?.copyWith(
             color: scheme.onSurface,
           ),
           cap: gmMCapDisplay,
         ),
       ),
+      if (todaysPictures != null) ...[
+        const SizedBox(height: gmMTileGap),
+        todaysPictures!,
+      ],
       if (familyPhotos != null) ...[
-        const SizedBox(height: gmMSection),
+        SizedBox(height: todaysPictures == null ? gmMSection : gmMTileGap),
         familyPhotos!,
       ],
       for (final (name, scenes, key, simple) in [
@@ -224,14 +235,57 @@ class MomentsSceneListView extends StatelessWidget {
         }(),
       ],
     ];
-    final back = Align(
-      alignment: AlignmentDirectional.centerStart,
-      child: MomentsExitButton(
-        label: fromCarer ? l10n.momentsCarerArea : l10n.momentsHome,
-        icon: fromCarer ? GmMIcon.carer : GmMIcon.home,
-        onTap: onBack,
-      ),
+    final exitLabel = fromCarer ? l10n.momentsCarerArea : l10n.momentsHome;
+    final exit = MomentsExitButton(
+      label: exitLabel,
+      icon: fromCarer ? GmMIcon.carer : GmMIcon.home,
+      onTap: onBack,
     );
+    // Beside the way out while every word fits there; under it otherwise.
+    final beside =
+        math.min(sheetWidth, MediaQuery.sizeOf(context).width) -
+        2 * gmMBoxInset -
+        (2 * gmMSection + gmMIconSize + gmMButtonGap) -
+        momentsLineWidth(
+          context,
+          exitLabel,
+          theme.textTheme.titleMedium,
+          gmMCapLabel,
+        ) -
+        gmMBoxInset;
+    final fitsBeside = activityName
+        .split(' ')
+        .every(
+          (word) =>
+              momentsLineWidth(
+                context,
+                word,
+                theme.textTheme.labelSmall,
+                gmMCapSmall,
+              ) <=
+              beside,
+        );
+    final back = looking && !fitsBeside
+        ? Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            spacing: gmMStackTight,
+            children: [exit, activityLine],
+          )
+        : looking
+        ? Row(
+            spacing: gmMBoxInset,
+            children: [
+              exit,
+              // Level with the button's face, not with its ledge.
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.only(bottom: gmMLedge),
+                  child: activityLine,
+                ),
+              ),
+            ],
+          )
+        : Align(alignment: AlignmentDirectional.centerStart, child: exit);
 
     final page = Scaffold(
       backgroundColor: scheme.surfaceContainerLowest,

@@ -13,7 +13,8 @@ import 'moments_carer_harness.dart';
 
 const String _key = 'wellbeing.momentDays.v1';
 const String _days =
-    '{"v":2,"days":{"2026-12-19":["todays_session","daily_moment"],'
+    '{"v":2,"days":{"2026-12-25":["todays_pictures"],'
+    '"2026-12-19":["todays_session","daily_moment"],'
     '"2026-12-17":["daily_moment"],"2026-11-29":["family_photos"]}}';
 
 /// A store whose clearing does not work.
@@ -53,6 +54,7 @@ void main() {
     expect(
       [for (final row in rows) (row.title, row.subtitle)],
       [
+        ('Friday, December 25', 'Today’s pictures'),
         ('Saturday, December 19', 'Today’s session · Daily moment'),
         ('Thursday, December 17', 'Daily moment'),
         ('Sunday, November 29', 'Family photos'),
@@ -70,7 +72,7 @@ void main() {
     // Yoruba has no date names in the app: a full date rather than an error.
     await open(tester, locale: const Locale('yo'));
     expect(tester.takeException(), isNull);
-    expect(find.byType(MomentsCarerRow), findsNWidgets(3));
+    expect(find.byType(MomentsCarerRow), findsNWidgets(4));
   });
 
   testWidgets('nothing saved: says so, with nothing to clear', (tester) async {
@@ -170,10 +172,17 @@ void main() {
           }
         }
 
-        await tapNext('Next round');
+        final looking = activity == MomentsThemeActivity.lookTogether;
+        await tapNext(looking ? 'Next' : 'Next round');
         // Leaving before the end records nothing.
         expect((await const MomentHistoryStore().load()).days, isEmpty);
-        await tapNext(today ? 'That’s all for today' : 'Done');
+        await tapNext(
+          today
+              ? 'That’s all for today'
+              : looking
+              ? 'Finish'
+              : 'Done',
+        );
         final entry = (await const MomentHistoryStore().load()).entries.single;
         expect(entry.day, DateTime(2026, 12, 19));
         expect(entry.activities, [name]);

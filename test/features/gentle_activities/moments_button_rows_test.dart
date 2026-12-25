@@ -84,7 +84,6 @@ Widget _home() => const MomentsHomeView(
   onStart: _nothing,
   onPicturePairs: _nothing,
   onLookTogether: _nothing,
-  onDailyMoment: _nothing,
   onForCarers: _nothing,
   onContinue: _nothing,
   onStartAgain: _nothing,

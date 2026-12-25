@@ -15,7 +15,7 @@ const momentsHomeScene = AssetImage('assets/images/moments/scene_home.jpg');
 /// The player Home screen of the Moments redesign (`GM_REDESIGN`).
 ///
 /// A full-bleed scene, a "For carers" chip at the top and a green sheet at
-/// the bottom with the greeting, the title, one Start button and the three
+/// the bottom with the greeting, the title, one Start button and the two
 /// activities. It only lays out the screen; `GentleHomePage` keeps the
 /// behaviour and passes the actions in.
 class MomentsHomeView extends StatelessWidget {
@@ -23,7 +23,6 @@ class MomentsHomeView extends StatelessWidget {
     required this.onStart,
     required this.onPicturePairs,
     required this.onLookTogether,
-    required this.onDailyMoment,
     required this.onForCarers,
     super.key,
     this.now,
@@ -41,7 +40,6 @@ class MomentsHomeView extends StatelessWidget {
   final VoidCallback onStart;
   final VoidCallback onPicturePairs;
   final VoidCallback onLookTogether;
-  final VoidCallback onDailyMoment;
   final VoidCallback onForCarers;
 
   /// The 1-based round of an unfinished Today session; null when none is
@@ -225,57 +223,30 @@ class MomentsHomeView extends StatelessWidget {
     return MomentsStatusBar(overPicture: true, child: page);
   }
 
-  /// Picture pairs, Look together and Daily moment. An iPad has three equal
-  /// tiles in a row; a phone two tiles and Daily moment as a row under them.
-  /// Where a name would not fit, or the text is large, they stand one above
-  /// the other.
+  /// Picture pairs and Look together, two equal tiles in a row. Where a name
+  /// would not fit, or the text is large, they stand one above the other.
   Widget _activities(BuildContext context) {
     final l10n = context.l10n;
-    final pairs = MomentsActivityTile(
-      label: l10n.momentsPicturePairs,
-      illustration: const MomentsPairsMark(),
-      onTap: onPicturePairs,
-    );
-    final look = MomentsActivityTile(
-      label: l10n.commonLookTogether,
-      illustration: const MomentsLookTogetherMark(),
-      onTap: onLookTogether,
-    );
-    final daily = l10n.wellbeingHomeDailyMoment;
-    final size = MediaQuery.sizeOf(context);
-    final form = MomentsFormFactor.of(size);
-    final room = _room(size);
+    final tiles = [
+      MomentsActivityTile(
+        label: l10n.momentsPicturePairs,
+        illustration: const MomentsPairsMark(),
+        onTap: onPicturePairs,
+      ),
+      MomentsActivityTile(
+        label: l10n.commonLookTogether,
+        illustration: const MomentsLookTogetherMark(),
+        onTap: onLookTogether,
+      ),
+    ];
     final names = [l10n.momentsPicturePairs, l10n.commonLookTogether];
-
-    if (form.isTablet && _fits(context, [...names, daily], room, 3)) {
-      return _tileRow([
-        pairs,
-        look,
-        MomentsActivityTile(
-          label: daily,
-          illustration: const MomentsDailyMomentMark(
-            height: gmMActivityTileMark,
-          ),
-          onTap: onDailyMoment,
-        ),
-      ]);
+    if (_fits(context, names, _room(MediaQuery.sizeOf(context)))) {
+      return _tileRow(tiles);
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       spacing: gmMTileGap,
-      children: [
-        if (_fits(context, names, room, 2))
-          _tileRow([pairs, look])
-        else ...[
-          pairs,
-          look,
-        ],
-        MomentsActivityRow(
-          label: daily,
-          illustration: const MomentsDailyMomentMark(),
-          onTap: onDailyMoment,
-        ),
-      ],
+      children: tiles,
     );
   }
 
@@ -295,19 +266,14 @@ class MomentsHomeView extends StatelessWidget {
       : math.min(size.width - 2 * gmMSheetMargin, gmMSheetMaxWidth) -
             2 * gmMSheetInset;
 
-  /// Whether [names] can stand [count] in a row: never at large text, and
-  /// never when a word would break.
-  static bool _fits(
-    BuildContext context,
-    List<String> names,
-    double room,
-    int count,
-  ) {
+  /// Whether [names] can stand side by side: never at large text, and never
+  /// when a word would break.
+  static bool _fits(BuildContext context, List<String> names, double room) {
     final scaler = MediaQuery.textScalerOf(context);
     final style = Theme.of(context).textTheme.titleMedium;
     final fontSize = style?.fontSize ?? gmMCapLabel;
     if (scaler.scale(fontSize) / fontSize >= gmMStackTextScale) return false;
-    final tile = (room - (count - 1) * gmMTileGap) / count - 2 * gmMStack;
+    final tile = (room - gmMTileGap) / 2 - 2 * gmMStack;
     return names.expand((name) => name.split(' ')).every((word) {
       final painter = TextPainter(
         text: TextSpan(text: word, style: style),

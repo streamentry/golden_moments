@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
-import 'package:golden_moments/features/reminders/data/reminder_plan.dart';
+import 'package:golden_moments/features/reminders/data/reminder_scheduler.dart';
 import 'package:golden_moments/features/reminders/data/reminder_settings.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/native/gm_native.dart';
@@ -91,7 +91,7 @@ class ReminderController extends ChangeNotifier {
   Future<bool> _schedule(ReminderSettings s, AppLocalizations l10n) async {
     final inputs = await nudges.load();
     return await native.scheduleDatedReminders(
-      planReminders(s, clock(), l10n, inputs: inputs),
+      await ReminderScheduler.remindersOf(s, clock(), l10n, inputs),
     );
   }
 

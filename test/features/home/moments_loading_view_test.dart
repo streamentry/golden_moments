@@ -231,7 +231,6 @@ void main() {
       onStart: () {},
       onPicturePairs: () {},
       onLookTogether: () {},
-      onDailyMoment: () {},
       onForCarers: () {},
     );
 

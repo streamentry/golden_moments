@@ -19,7 +19,6 @@ import 'package:golden_moments/features/gentle_activities/presentation/help_priv
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
@@ -240,7 +239,7 @@ class _GentleHomePageState extends State<GentleHomePage>
     });
   }
 
-  /// Start leaves the day's three pictures to Daily moment.
+  /// Start leaves the day's three pictures to Today's pictures.
   static Future<Set<String>> _dailySceneIds() async => {
     for (final scene in await const DailyMomentStore().peek(DateTime.now()))
       scene.id,
@@ -296,11 +295,7 @@ class _GentleHomePageState extends State<GentleHomePage>
   }
 
   void _openTodaysActivity(TodaysActivity activity) => _open(switch (activity) {
-    TodaysActivity.dailyMoment when gmRedesign =>
-      const MomentsDailyMomentPage(),
-    TodaysActivity.lookTogether when gmRedesign => const MomentsThemePickerPage(
-      activity: MomentsThemeActivity.lookTogether,
-    ),
+    _ when gmRedesign => const MomentsReminderPictures(),
     TodaysActivity.dailyMoment => const DailyMomentPage(
       pictures: ActivityPicture.samples,
     ),
@@ -478,7 +473,6 @@ class _GentleHomePageState extends State<GentleHomePage>
               activity: MomentsThemeActivity.lookTogether,
             ),
           ),
-          onDailyMoment: () => _open(const MomentsDailyMomentPage()),
           onForCarers: () => unawaited(_openCarerArea()),
         ),
       );

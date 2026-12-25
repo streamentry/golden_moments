@@ -4,6 +4,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_scenes.da
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
+import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/utils/prefs_order.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -44,6 +45,28 @@ List<MomentsScene> momentsDailyScenes(
       return byDay != 0 ? byDay : a.id.compareTo(b.id);
     });
   return order.take(momentsDailyCount).toList();
+}
+
+/// The conversation idea of each of the day's [scenes], from its own theme.
+/// The scene's place in its theme picks which one, so an idea is not always
+/// the theme's first, and two scenes of one theme never share one.
+List<String Function(AppLocalizations)> momentsDailyIdeas(
+  List<MomentsScene> scenes,
+) {
+  final used = <String Function(AppLocalizations)>{};
+  return [
+    for (final scene in scenes)
+      () {
+        final ideas = scene.theme.ideas;
+        final first = momentsScenesOf(scene.theme).indexOf(scene);
+        final idea = [
+          for (var i = 0; i < ideas.length; i++)
+            ideas[(first + i) % ideas.length],
+        ].firstWhere((idea) => !used.contains(idea), orElse: () => ideas.first);
+        used.add(idea);
+        return idea;
+      }(),
+  ];
 }
 
 /// Keeps the three scenes of the day, so opening Daily moment again shows

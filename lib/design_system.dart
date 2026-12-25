@@ -1144,10 +1144,6 @@ const double gmMDialogPinnedMinHeight = 420;
 /// A carer row with a switch.
 const double gmMCarerSwitchRowHeight = 64;
 
-/// The Daily moment mark on Home.
-const double gmMActivityRowMark = 42;
-const double gmMActivityTileMark = 62.84;
-
 /// From this text size on, tiles stand one above the other.
 const double gmMStackTextScale = 1.5;
 
@@ -1205,6 +1201,9 @@ const double gmMPhotoMinHeight = 224;
 
 /// The square photo on the Family photos tile above the scenes.
 const double gmMPhotosTilePicture = 112;
+
+/// The square picture on the Today's pictures tile above them.
+const double gmMTodayTilePicture = 80;
 
 /// The box a family photo is shown whole in on its options page.
 const double gmMPhotoOptionsHeight = 240;
