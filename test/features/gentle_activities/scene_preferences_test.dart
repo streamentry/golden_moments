@@ -9,6 +9,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_themes.da
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_home_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
@@ -149,9 +150,7 @@ void main() {
       const MaterialApp(
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
-        home: MomentsThemePickerPage(
-          activity: MomentsThemeActivity.lookTogether,
-        ),
+        home: MomentsScenesPage(activity: MomentsThemeActivity.lookTogether),
       ),
     );
     await tester.pump();

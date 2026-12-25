@@ -5,6 +5,32 @@ import 'package:golden_moments/shared/moments/moments_motion.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
+/// Player buttons on the sheet green itself: they are that colour, so here
+/// they take the tone of the idea box to be seen.
+class MomentsOnSheet extends StatelessWidget {
+  const new({required this.active, required this.child, super.key});
+
+  /// False leaves [child] as it is.
+  final bool active;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    if (!active) return child;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Theme(
+      data: theme.copyWith(
+        colorScheme: scheme.copyWith(
+          surface: scheme.surfaceContainerHigh,
+          surfaceContainerHigh: scheme.surfaceContainerLowest,
+        ),
+      ),
+      child: child,
+    );
+  }
+}
+
 /// The upper part of a family photo's screen, for
 /// `MomentsSceneLayout.pictureArea`: the way out at the start, the round Look
 /// closer at the end, and below them the photo, always whole. Nothing is drawn

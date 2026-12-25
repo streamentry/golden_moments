@@ -1,7 +1,7 @@
 import 'package:golden_moments/design_system.dart' show gmRedesign;
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
-import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/reminders/data/nudges.dart';
 import 'package:golden_moments/features/reminders/data/reminder_plan.dart';
@@ -52,35 +52,53 @@ class ReminderScheduler {
   }
 
   /// The reminders of this build of the app. In the redesign every one of them
-  /// opens Today's pictures, so it is named that and names the painted scenes.
+  /// opens Today's pictures, so it is named that and names the pictures it
+  /// will show.
   static Future<List<PlannedReminder>> remindersOf(
     ReminderSettings settings,
     DateTime now,
     AppLocalizations l10n,
     NudgeInputs inputs, {
     bool redesign = gmRedesign,
-  }) async => planReminders(
-    settings,
-    now,
-    l10n,
-    inputs: inputs,
-    pictureNames: redesign ? await _paintedPictures(l10n) : null,
-    activityName: redesign ? l10n.momentsTodaysPictures : null,
-  );
-
-  /// The day's three painted scenes as `MomentsDailyMomentPage` will show
-  /// them, leaving out what the carer has hidden.
-  static Future<DayPictureNames> _paintedPictures(AppLocalizations l10n) async {
-    final usable = momentsUsableScenes(
-      (await const ScenePreferencesStore().load()).preferences,
+  }) async {
+    if (!redesign) return planReminders(settings, now, l10n, inputs: inputs);
+    final available = await MomentsAvailablePictures.load();
+    return planReminders(
+      settings,
+      now,
+      l10n,
+      inputs: NudgeInputs(
+        seed: inputs.seed,
+        // No line about their photos while these are not among the activities.
+        hasOwnPhotos: inputs.hasOwnPhotos && available.styles.familyPhotos,
+      ),
+      pictureNames: await _dayPictures(l10n, available),
+      activityName: l10n.momentsTodaysPictures,
     );
+  }
+
+  /// The day's three pictures as `MomentsDailyMomentPage` will show them: the
+  /// painted scenes the carer has not hidden, or single pictures while Start
+  /// plays a theme.
+  static Future<DayPictureNames> _dayPictures(
+    AppLocalizations l10n,
+    MomentsAvailablePictures available,
+  ) async {
     final session = await const TodayProgressStore().load();
     final avoid = session != null && session.unfinished
         ? session.sceneId
         : null;
     List<String> names(DateTime day) => [
-      for (final scene in momentsDailyScenes(day, usable, avoid: avoid))
-        scene.name(l10n),
+      if (available.styles.startPlaysTheme)
+        for (final picture in momentsDaySinglePictures(day, available))
+          picture.name(l10n)
+      else
+        for (final scene in momentsDailyScenes(
+          day,
+          available.scenes,
+          avoid: avoid,
+        ))
+          scene.name(l10n),
     ];
     return names;
   }

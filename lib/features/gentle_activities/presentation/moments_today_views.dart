@@ -144,6 +144,7 @@ class MomentsSessionEndView extends StatelessWidget {
     this.primaryIcon = GmMIcon.home,
     this.secondaryLabel,
     this.secondaryIcon = GmMIcon.plus,
+    this.topAction,
     this.foil = false,
   });
 
@@ -164,6 +165,9 @@ class MomentsSessionEndView extends StatelessWidget {
   final GmMIcon primaryIcon;
   final String? secondaryLabel;
   final GmMIcon secondaryIcon;
+
+  /// The way out over the picture, where [buttons] has none.
+  final Widget? topAction;
 
   /// A scene with sound and movement: the picture gets the foil.
   final bool foil;
@@ -205,6 +209,7 @@ class MomentsSessionEndView extends StatelessWidget {
     });
     return MomentsSceneLayout(
       scene: scene ?? momentsHomeScene,
+      topAction: topAction,
       foil: foil,
       children: [
         Semantics(

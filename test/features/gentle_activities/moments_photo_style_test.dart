@@ -10,7 +10,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_photo_sty
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/l10n/fallback_localizations.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -121,14 +121,26 @@ void main() {
               tablet: tablet,
               available: pictures.length,
             );
-            expect(pairs, min(wanted, theme.id == 'garden' ? 8 : 12));
+            expect(
+              pairs,
+              min(
+                wanted,
+                const {'garden', 'travel'}.contains(theme.id) ? 8 : 12,
+              ),
+            );
             for (var seed = 0; seed < 40; seed++) {
               final board = momentsDifferentPictures(
                 [...pictures]..shuffle(Random(seed)),
                 pairs,
               );
               expect({for (final p in board) p.id}, hasLength(pairs));
-              expect(_alike(board), 0, reason: '$pairs pairs, seed $seed');
+              expect(
+                _alike(board),
+                // Ten cars, three of them much like another: a board of
+                // sixteen has to use one of those.
+                theme.id == 'travel' && pairs == 8 ? 1 : 0,
+                reason: '$pairs pairs, seed $seed',
+              );
             }
           }
         }
@@ -153,21 +165,30 @@ void main() {
   testWidgets('Picture pairs offers them where a theme has some', (
     tester,
   ) async {
-    await _open(tester, MomentsThemeActivity.picturePairs);
     for (final theme in momentsThemes) {
       expect(
-        find.byKey(ValueKey('photo-style-${theme.id}'), skipOffstage: false),
-        const {'garden', 'kitchen', 'animals', 'travel'}.contains(theme.id)
-            ? findsOneWidget
-            : findsNothing,
+        theme.photoStylePictures.isNotEmpty,
+        const {
+          'garden',
+          'kitchen',
+          'animals',
+          'travel',
+          'seaside',
+        }.contains(theme.id),
+        reason: theme.id,
       );
     }
-    expect(find.text('Photo-style', skipOffstage: false), findsNWidgets(4));
-  });
-
-  testWidgets('Look together does not', (tester) async {
-    await _open(tester, MomentsThemeActivity.lookTogether);
-    expect(find.text('Photo-style', skipOffstage: false), findsNothing);
+    // The card has the photo-style cover where there is one, and a simple
+    // drawing where there is none.
+    await _open(tester, MomentsThemeActivity.picturePairs);
+    String cover(String id) =>
+        (tester
+                    .widget<MomentsThemeCard>(find.byKey(ValueKey('theme-$id')))
+                    .image!
+                as AssetImage)
+            .assetName;
+    expect(cover('animals'), startsWith('assets/images/photo_style/'));
+    expect(cover('music'), isNot(contains('photo_style/')));
   });
 
   // The Moments board needs --dart-define=GM_REDESIGN=true.
@@ -183,7 +204,7 @@ void main() {
         GentlePreferences(pairs: count ~/ 2),
       );
       await _open(tester, MomentsThemeActivity.picturePairs, size: size);
-      final tile = find.byKey(const ValueKey('photo-style-animals'));
+      final tile = find.byKey(const ValueKey('theme-animals'));
       await tester.ensureVisible(tile);
       await tester.pumpAndSettle();
       await tester.tap(tile);

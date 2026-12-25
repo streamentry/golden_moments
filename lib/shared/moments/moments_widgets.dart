@@ -1202,10 +1202,14 @@ class _Badge extends StatelessWidget {
     required this.tick,
     this.size = gmMBadgeSize,
     this.iconSize = gmMIconSize,
+    this.outline,
   });
 
   final Color fill;
   final Color tick;
+
+  /// The line around an empty one.
+  final Color? outline;
   final double size;
   final double iconSize;
 
@@ -1214,7 +1218,14 @@ class _Badge extends StatelessWidget {
     return Container(
       width: size,
       height: size,
-      decoration: BoxDecoration(color: fill, shape: BoxShape.circle),
+      decoration: BoxDecoration(
+        color: fill,
+        shape: BoxShape.circle,
+        border: switch (outline) {
+          final color? => Border.all(color: color, width: gmMStrokeControl),
+          null => null,
+        },
+      ),
       alignment: Alignment.center,
       child: MomentsIcon(GmMIcon.check, color: tick, size: iconSize),
     );
@@ -1554,10 +1565,9 @@ class _SparklePainter extends CustomPainter {
 /// scene picture cover-cropped in a rounded frame and its name below, which
 /// wraps rather than truncating. Announced as a button named by [label].
 ///
-/// By default the picture is square and room for two lines of name is kept.
-/// With [expand] (the phone picker, as in the hi-fi) the picture fills
-/// whatever height the card is given and the name keeps [labelLines] lines,
-/// the most any card in its row needs, so the pictures of a row line up.
+/// By default the picture is square and room for [labelLines] lines of name is
+/// kept. A chooser that must fit its screen gives the [pictureHeight] and the
+/// [labelHeight] of all its cards instead ([heightOf]), so they line up.
 ///
 /// A card with a [note] ("Coming soon") has no picture yet: a plain frame
 /// with a picture outline, the name and the note below, in the muted text
@@ -1568,14 +1578,29 @@ class MomentsThemeCard extends StatelessWidget {
     required this.image,
     required this.onTap,
     super.key,
-    this.expand = false,
     this.labelLines = 2,
+    this.pictureHeight,
+    this.labelHeight = 0,
+    this.wholePicture = false,
     this.note,
     this.semanticsLabel,
     this.width,
   });
 
   final String label;
+
+  /// How tall the picture is; as tall as it is wide when null.
+  final double? pictureHeight;
+
+  /// The least room for the name.
+  final double labelHeight;
+
+  /// Shows a drawing whole where [pictureHeight] would cut it.
+  final bool wholePicture;
+
+  /// How tall a card with [pictureHeight] and [labelHeight] is.
+  static double heightOf(double pictureHeight, double labelHeight) =>
+      2 * gmMTileInset + pictureHeight + gmMStackTight + labelHeight + gmMLedge;
 
   /// The card's width where the caller knows it: a long word of the name is
   /// then drawn smaller rather than broken in the middle.
@@ -1584,7 +1609,6 @@ class MomentsThemeCard extends StatelessWidget {
   /// Null while the picture is not in the app yet (with a [note]).
   final ImageProvider? image;
   final VoidCallback? onTap;
-  final bool expand;
   final int labelLines;
 
   /// A line under the name, e.g. "Coming soon".
@@ -1628,16 +1652,19 @@ class MomentsThemeCard extends StatelessWidget {
     final name = Stack(
       alignment: Alignment.center,
       children: [
-        Opacity(
-          opacity: 0,
-          child: ExcludeSemantics(
-            child: MomentsCappedText(
-              List.filled(labelLines - 1, '\n').join(),
-              style: labelStyle,
-              cap: gmMCapLabel,
+        if (pictureHeight == null)
+          Opacity(
+            opacity: 0,
+            child: ExcludeSemantics(
+              child: MomentsCappedText(
+                List.filled(labelLines - 1, '\n').join(),
+                style: labelStyle,
+                cap: gmMCapLabel,
+              ),
             ),
-          ),
-        ),
+          )
+        else
+          SizedBox(height: labelHeight),
         MomentsCappedText(
           label,
           style: labelStyle,
@@ -1662,11 +1689,16 @@ class MomentsThemeCard extends StatelessWidget {
       semanticsLabel: semanticsLabel ?? label,
       excludeChildSemantics: true,
       child: Column(
-        mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
+        mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (expand)
-            Expanded(child: picture)
+          if (pictureHeight case final height? when wholePicture)
+            // A whole drawing is square: the frame takes its shape.
+            Center(
+              child: SizedBox.square(dimension: height, child: picture),
+            )
+          else if (pictureHeight case final height?)
+            SizedBox(height: height, child: picture)
           else
             AspectRatio(aspectRatio: 1, child: picture),
           const SizedBox(height: gmMStackTight),
@@ -2374,25 +2406,39 @@ class MomentsChoiceCard extends StatelessWidget {
 class MomentsInterestTile extends StatelessWidget {
   const new({
     required this.label,
-    required this.image,
+    required this.images,
     required this.selected,
     required this.onTap,
     super.key,
     this.width,
+    this.pictureHeight = gmMInterestPhoto,
+    this.whole = true,
   });
 
   final String label;
-  final ImageProvider image;
+
+  /// One picture, or three as a mosaic: the first above the other two.
+  final List<ImageProvider> images;
   final bool selected;
   final VoidCallback? onTap;
 
   /// The tile's width where the caller knows it: a long word of the name is
   /// then drawn smaller rather than broken in the middle.
   final double? width;
+  final double pictureHeight;
+
+  /// Shows the picture whole on cream; false lets it fill its band.
+  final bool whole;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    Widget picture(ImageProvider image) => Image(
+      image: image,
+      fit: whole ? BoxFit.contain : BoxFit.cover,
+      excludeFromSemantics: true,
+      errorBuilder: (_, _, _) => const SizedBox.expand(),
+    );
     final tile = _Pressable(
       fill: selected ? scheme.primaryContainer : scheme.surface,
       pressedFill: scheme.primaryContainer,
@@ -2419,17 +2465,30 @@ class MomentsInterestTile extends StatelessWidget {
           // A band of fixed height, as in the hi-fi, so all six tiles fit a
           // phone screen; the picture is shown whole on cream, never cut.
           SizedBox(
-            height: gmMInterestPhoto,
+            height: pictureHeight,
             child: ClipRRect(
               borderRadius: BorderRadius.circular(gmMRadiusTileImage),
               child: ColoredBox(
                 color: scheme.surfaceContainerLowest,
-                child: Image(
-                  image: image,
-                  fit: BoxFit.contain,
-                  excludeFromSemantics: true,
-                  errorBuilder: (_, _, _) => const SizedBox.expand(),
-                ),
+                child: images.length < 3
+                    ? picture(images.first)
+                    : Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        spacing: gmMLedge,
+                        children: [
+                          Expanded(child: picture(images.first)),
+                          Expanded(
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              spacing: gmMLedge,
+                              children: [
+                                for (final image in images.skip(1))
+                                  Expanded(child: picture(image)),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
               ),
             ),
           ),
@@ -2448,7 +2507,8 @@ class MomentsInterestTile extends StatelessWidget {
         ],
       ),
     );
-    if (!selected) return tile;
+    // The circle is always there, empty or with the tick: only its colours
+    // change.
     return Stack(
       children: [
         tile,
@@ -2456,7 +2516,13 @@ class MomentsInterestTile extends StatelessWidget {
           top: gmMTileInset + gmMStrokeSelected,
           end: gmMTileInset + gmMStrokeSelected,
           child: ExcludeSemantics(
-            child: _Badge(fill: scheme.primary, tick: scheme.onPrimary),
+            child: selected
+                ? _Badge(fill: scheme.primary, tick: scheme.onPrimary)
+                : _Badge(
+                    fill: scheme.surface,
+                    tick: scheme.surface,
+                    outline: scheme.outline,
+                  ),
           ),
         ),
       ],

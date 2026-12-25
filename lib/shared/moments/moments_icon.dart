@@ -82,7 +82,7 @@ class _GmPath {
 
 // ── Icon enum ──────────
 
-/// The 40 Moments line icons (24×24 viewBox, paths only).
+/// The 41 Moments line icons (24×24 viewBox, paths only).
 /// Drawn for this project; source SVGs in assets/icons/moments/.
 enum GmMIcon {
   // Play group
@@ -129,6 +129,7 @@ enum GmMIcon {
   // Buttons group
   play,
   themes,
+  pictures,
 }
 
 // ── Painter ──────────

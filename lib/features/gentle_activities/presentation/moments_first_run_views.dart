@@ -1,29 +1,49 @@
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_interests.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_game_page.dart'
+    show momentsStyleName;
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// How many steps the first run has.
-const momentsFirstRunSteps = 3;
+const momentsFirstRunSteps = 4;
 
-/// "Step 1 of 3" at the top start of a carer step.
+/// "Step 1 of 4" at the top start of a carer step, after Back where there is
+/// a step to go back to.
 class _StepLabel extends StatelessWidget {
-  const new(this.step);
+  const new(this.step, {this.onBack});
 
   final int step;
+  final VoidCallback? onBack;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    return MomentsCappedText(
+    final label = MomentsCappedText(
       context.l10n.momentsStepOf(step, momentsFirstRunSteps),
       style: theme.textTheme.labelSmall?.copyWith(
         color: theme.colorScheme.onSurfaceVariant,
       ),
       cap: gmMCapSmall,
+    );
+    final onBack = this.onBack;
+    if (onBack == null) return label;
+    // At large text the step goes under Back rather than break a word.
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: gmMStackTight,
+      children: [
+        MomentsCarerTextButton(
+          label: context.l10n.commonBack,
+          icon: GmMIcon.chevronLeft,
+          onTap: onBack,
+        ),
+        label,
+      ],
     );
   }
 }
@@ -135,7 +155,7 @@ class MomentsInterestGrid extends StatelessWidget {
         key: ValueKey('interest-${interest.themeId}'),
         label: interest.label(l10n),
         width: tileWidth,
-        image: interest.image,
+        images: [interest.image],
         selected: selected.contains(interest.themeId),
         onTap: () => onToggle(interest.themeId),
       ),
@@ -173,9 +193,11 @@ class MomentsInterestsView extends StatelessWidget {
     required this.onToggle,
     required this.onContinue,
     required this.onSkip,
+    required this.onBack,
     super.key,
   });
 
+  final VoidCallback onBack;
   final List<String> selected;
   final ValueChanged<String> onToggle;
   final VoidCallback onContinue;
@@ -185,28 +207,13 @@ class MomentsInterestsView extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final tablet = MomentsFormFactor.from(context).isTablet;
-    final button = MomentsCarerButton(
-      label: selected.isEmpty
-          ? l10n.commonContinue
-          : l10n.momentsContinueChosen(selected.length),
-      onTap: onContinue,
-    );
     return MomentsCarerScaffold(
       title: l10n.momentsWhatEnjoy,
       form: true,
       intro: l10n.momentsWhatEnjoyLine,
-      topStart: const _StepLabel(2),
+      topStart: _StepLabel(2, onBack: onBack),
       topEnd: MomentsCarerTextButton(label: l10n.momentsSkip, onTap: onSkip),
-      bottom: tablet
-          // Under the grid at the column's width.
-          ? button
-          : Center(
-              heightFactor: 1,
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
-                child: SizedBox(width: double.infinity, child: button),
-              ),
-            ),
+      bottom: _ContinueButton(chosen: selected.length, onTap: onContinue),
       children: [
         MomentsInterestGrid(
           selected: selected,
@@ -218,7 +225,142 @@ class MomentsInterestsView extends StatelessWidget {
   }
 }
 
-/// Step 3 (`GM_REDESIGN`, player look): what stays on the device, then the
+/// "Continue", with the count once something is chosen.
+class _ContinueButton extends StatelessWidget {
+  const new({required this.chosen, required this.onTap});
+
+  final int chosen;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final button = MomentsCarerButton(
+      label: chosen == 0
+          ? l10n.commonContinue
+          : l10n.momentsContinueChosen(chosen),
+      onTap: onTap,
+    );
+    // On an iPad under the grid at the column's width.
+    if (MomentsFormFactor.from(context).isTablet) return button;
+    return Center(
+      heightFactor: 1,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: gmMButtonMaxWidth),
+        child: SizedBox(width: double.infinity, child: button),
+      ),
+    );
+  }
+}
+
+/// The same car in each picture style, to choose a style by.
+AssetImage momentsStyleImage(MomentsPictureStyle style) => AssetImage(
+  switch (style) {
+    MomentsPictureStyle.photo => 'assets/images/photo_style/car-red-small.webp',
+    MomentsPictureStyle.simple => 'assets/images/moments/style_simple.jpg',
+    MomentsPictureStyle.painted => 'assets/images/moments/style_painted.jpg',
+  },
+);
+
+/// Step 3 (`GM_REDESIGN`, carer look): "Which pictures do they like?" Any
+/// number of the three styles, or Not sure yet, which clears them; choosing a
+/// style clears Not sure yet. "Continue" is always available.
+class MomentsStylesView extends StatelessWidget {
+  const new({
+    required this.selected,
+    required this.notSure,
+    required this.onToggle,
+    required this.onNotSure,
+    required this.onContinue,
+    required this.onSkip,
+    required this.onBack,
+    super.key,
+  });
+
+  final Set<MomentsPictureStyle> selected;
+  final bool notSure;
+  final ValueChanged<MomentsPictureStyle> onToggle;
+  final VoidCallback onNotSure;
+  final VoidCallback onContinue;
+  final VoidCallback onSkip;
+  final VoidCallback onBack;
+
+  /// The order of the tiles, as drawn.
+  static const List<MomentsPictureStyle> _styles = [
+    MomentsPictureStyle.simple,
+    MomentsPictureStyle.painted,
+    MomentsPictureStyle.photo,
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    return MomentsCarerScaffold(
+      title: l10n.momentsStylesTitle,
+      form: true,
+      intro: l10n.momentsStylesTitleLine,
+      topStart: _StepLabel(3, onBack: onBack),
+      topEnd: MomentsCarerTextButton(label: l10n.momentsSkip, onTap: onSkip),
+      bottom: _ContinueButton(chosen: selected.length, onTap: onContinue),
+      children: [LayoutBuilder(builder: _grid)],
+    );
+  }
+
+  Widget _grid(BuildContext context, BoxConstraints box) {
+    final l10n = context.l10n;
+    final form = MomentsFormFactor.from(context);
+    final columns = form == MomentsFormFactor.tabletLandscape ? 4 : 2;
+    final width = (box.maxWidth - (columns - 1) * gmMTileGap) / columns;
+    final height = form.isTablet
+        ? width - 2 * (gmMTileInset + gmMStrokeSelected)
+        : gmMStylePhoto;
+    final tiles = [
+      for (final style in _styles)
+        MomentsInterestTile(
+          key: ValueKey('style-${style.name}'),
+          label: momentsStyleName(l10n, style),
+          width: width,
+          pictureHeight: height,
+          whole: false,
+          images: [momentsStyleImage(style)],
+          selected: selected.contains(style),
+          onTap: () => onToggle(style),
+        ),
+      MomentsInterestTile(
+        key: const ValueKey('style-not-sure'),
+        label: l10n.momentsStyleNotSure,
+        width: width,
+        pictureHeight: height,
+        whole: false,
+        images: [
+          for (final style in MomentsPictureStyle.values)
+            momentsStyleImage(style),
+        ],
+        selected: notSure,
+        onTap: onNotSure,
+      ),
+    ];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: gmMTileGap,
+      children: [
+        for (var i = 0; i < tiles.length; i += columns)
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: gmMTileGap,
+              children: [
+                for (final tile in tiles.skip(i).take(columns))
+                  Expanded(child: tile),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+/// Step 4 (`GM_REDESIGN`, player look): what stays on the device, then the
 /// hand-over. "Start playing" is the one main button.
 class MomentsPrivacyView extends StatelessWidget {
   const new({required this.onStart, required this.onAddPhotos, super.key});
@@ -235,7 +377,7 @@ class MomentsPrivacyView extends StatelessWidget {
       scene: const AssetImage('assets/images/moments/scene_privacy.jpg'),
       children: [
         MomentsCappedText(
-          l10n.momentsStepOf(3, momentsFirstRunSteps),
+          l10n.momentsStepOf(4, momentsFirstRunSteps),
           style: theme.textTheme.labelSmall?.copyWith(
             color: scheme.onSurfaceVariant,
           ),

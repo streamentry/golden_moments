@@ -5,7 +5,6 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
-import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
@@ -13,15 +12,15 @@ import 'package:golden_moments/features/gentle_activities/data/today_session.dar
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_end_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_view.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:provider/provider.dart';
 
 /// The steps of a scene, in order. Look together skips the two pairs rounds.
 enum MomentsSceneStep { round1, moment1, round2, moment2, look3, end }
@@ -65,6 +64,10 @@ class MomentsScenePlayPage extends StatefulWidget {
     this.historyStore = const MomentHistoryStore(),
     this.clock = DateTime.now,
     this.onPlayAnother,
+    this.onPlayAgain,
+    this.onThemes,
+    this.onPictures,
+    this.onRoundPlayed,
     this.onDone,
     this.pairsBuilder,
     super.key,
@@ -102,6 +105,20 @@ class MomentsScenePlayPage extends StatefulWidget {
 
   /// Today only: "One more round" at the end plays another scene.
   final VoidCallback? onPlayAnother;
+
+  /// The Painted pictures of a theme: Play again at the end plays another of
+  /// its scenes, and the ways on are those of any other round
+  /// ([MomentsRoundEndButtons]).
+  final VoidCallback? onPlayAgain;
+
+  /// Themes at that end; the page underneath when null.
+  final VoidCallback? onThemes;
+
+  /// Pictures at that end; null when the theme has no others.
+  final VoidCallback? onPictures;
+
+  /// Called when a board of pairs is finished.
+  final VoidCallback? onRoundPlayed;
 
   /// Opened from the carer area: the end's main button is "Done", which
   /// returns to the carer page it was opened from.
@@ -268,7 +285,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
         reverseTransitionDuration: const Duration(
           milliseconds: gmMDurationTransition,
         ),
-        pageBuilder: (context, _, _) => _inPlayerTheme(
+        pageBuilder: (context, _, _) => momentsInPlayerTheme(
           context,
           MomentsBreakView(
             scene: _roundScene,
@@ -317,8 +334,10 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       onRoundFinished: _next,
       // The last pair found moves the saved step on, so a break (or leaving)
       // on the finished board never brings the round back.
-      onBoardComplete: () =>
-          unawaited(_save(MomentsSceneStep.values[_step.index + 1])),
+      onBoardComplete: () {
+        widget.onRoundPlayed?.call();
+        unawaited(_save(MomentsSceneStep.values[_step.index + 1]));
+      },
       ideas: [(_) => _idea(round - 1)],
       breakRound: round,
       breakScene: _roundScene,
@@ -461,6 +480,24 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
             ),
           );
         }
+        if (widget.onPlayAgain case final playAgain?) {
+          return MomentsSessionEndView(
+            scene: scene.full,
+            foil: scene.soundAndMovement,
+            title: scene.endTitle(l10n),
+            cards: cards,
+            topAction: momentsEndExit(
+              l10n,
+              onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+              onDone: done,
+            ),
+            buttons: MomentsRoundEndButtons(
+              onPlayAgain: playAgain,
+              onThemes: widget.onThemes ?? _toThemes,
+              onPictures: widget.onPictures,
+            ),
+          );
+        }
         if (done != null) {
           return MomentsSessionEndView(
             scene: scene.full,
@@ -491,7 +528,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
   }
 
   @override
-  Widget build(BuildContext context) => _inPlayerTheme(
+  Widget build(BuildContext context) => momentsInPlayerTheme(
     context,
     // Each step fades in over the last one (DESIGN.md › Motion).
     MomentsFadeThrough(
@@ -501,17 +538,5 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
         child: _screen(),
       ),
     ),
-  );
-}
-
-/// The player theme for a pushed Moments screen, following high contrast.
-Widget _inPlayerTheme(BuildContext context, Widget child) {
-  final highContrast = context.watch<HighContrastSetting?>()?.enabled;
-  return Theme(
-    data: gmBuildMomentsTheme(
-      highContrast: highContrast ?? false,
-      area: GmMomentsArea.player,
-    ),
-    child: child,
   );
 }

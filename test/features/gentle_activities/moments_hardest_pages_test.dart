@@ -3,10 +3,10 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_hardest_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/today/data/today_notes.dart';
 import 'package:golden_moments/features/today/presentation/today_words.dart';

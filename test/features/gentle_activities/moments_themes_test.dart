@@ -9,12 +9,12 @@ void main() {
 
   test('the eight themes are in the hi-fi order', () {
     expect(momentsThemes.map((t) => t.id), [
-      'garden',
-      'kitchen',
-      'seaside',
-      'music',
       'animals',
       'travel',
+      'kitchen',
+      'music',
+      'garden',
+      'seaside',
       'homelife',
       'work',
     ]);
@@ -23,12 +23,12 @@ void main() {
   test('theme names are in the hi-fi order', () async {
     final l10n = await AppLocalizations.delegate.load(const Locale('en'));
     expect(momentsThemes.map((t) => t.name(l10n)), [
-      'In the garden',
-      'Kitchen',
-      'At the seaside',
-      'Music',
       'Animals',
       'Cars and travel',
+      'Food',
+      'Music',
+      'Flowers',
+      'Places',
       'Home life',
       'Work and trades',
     ]);

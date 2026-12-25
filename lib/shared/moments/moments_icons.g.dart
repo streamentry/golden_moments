@@ -922,4 +922,47 @@ const Map<GmMIcon, List<_GmPath>> _kIconPaths = {
       ],
     ),
   ],
+  GmMIcon.pictures: [
+    _GmPath(
+      stroke: true,
+      accent: false,
+      segs: [
+        _GmSeg.moveTo(3.75, 7),
+        _GmSeg.arc(3.25, 3.25, 0, la: true, cw: true, x: 10.25, y: 7),
+        _GmSeg.arc(3.25, 3.25, 0, la: true, cw: true, x: 3.75, y: 7),
+        _GmSeg.close(),
+      ],
+    ),
+    _GmPath(
+      stroke: true,
+      accent: false,
+      segs: [
+        _GmSeg.moveTo(17, 3.75),
+        _GmSeg.lineTo(20.5, 10),
+        _GmSeg.lineTo(13.5, 10),
+        _GmSeg.close(),
+      ],
+    ),
+    _GmPath(
+      stroke: true,
+      accent: false,
+      segs: [
+        _GmSeg.moveTo(4.25, 14.25),
+        _GmSeg.lineTo(9.75, 19.75),
+        _GmSeg.moveTo(9.75, 14.25),
+        _GmSeg.lineTo(4.25, 19.75),
+      ],
+    ),
+    _GmPath(
+      stroke: true,
+      accent: false,
+      segs: [
+        _GmSeg.moveTo(14, 14),
+        _GmSeg.lineTo(20, 14),
+        _GmSeg.lineTo(20, 20),
+        _GmSeg.lineTo(14, 20),
+        _GmSeg.close(),
+      ],
+    ),
+  ],
 };

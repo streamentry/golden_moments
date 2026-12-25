@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
@@ -7,8 +8,8 @@ import 'package:golden_moments/features/gentle_activities/data/moments_daily.dar
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -16,7 +17,6 @@ import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'coming_soon_scene.dart';
 import 'moments_carer_harness.dart';
 
 Widget _app(Widget Function(BuildContext) open) => MaterialApp(
@@ -49,6 +49,10 @@ Future<void> _pump(
   await tester.pumpAndSettle();
 }
 
+/// No family photos: files are not read in these tests.
+Future<Directory> _noPhotos() async =>
+    Directory('${Directory.systemTemp.path}/golden-moments-none');
+
 /// Lets a scene picture decode (real time), then lets its fade finish.
 Future<void> _settle(WidgetTester tester) async {
   await tester.pump();
@@ -67,14 +71,8 @@ Future<void> _tapText(WidgetTester tester, String text) async {
   await tester.tap(find.text(text));
 }
 
-Future<void> _list(WidgetTester tester, MomentsThemeActivity activity) => _pump(
-  tester,
-  (_) => MomentsThemePickerPage(
-    activity: activity,
-    // Every real scene is painted; one stands in for "not yet".
-    scenesOf: scenesWithComingSoon('seaside-beach'),
-  ),
-);
+Future<void> _list(WidgetTester tester, MomentsThemeActivity activity) =>
+    _pump(tester, (_) => MomentsScenesPage(activity: activity));
 
 Future<void> _tapScene(WidgetTester tester, String name) async {
   await tester.scrollUntilVisible(find.text(name), 200);
@@ -107,7 +105,7 @@ void main() {
           builder: (context) => TextButton(
             onPressed: () => openActivityFromCarer(
               context,
-              (_, done) => MomentsThemePickerPage(
+              (_, done) => MomentsScenesPage(
                 activity: MomentsThemeActivity.lookTogether,
                 onDone: done,
               ),
@@ -130,7 +128,7 @@ void main() {
       await tester.pumpAndSettle();
     }
     expect(find.text('Plan my day'), findsOneWidget);
-    expect(find.byType(MomentsThemePickerPage), findsNothing);
+    expect(find.byType(MomentsScenesPage), findsNothing);
   });
 
   testWidgets("opened from the carer area, today's pictures end with Done "
@@ -143,6 +141,7 @@ void main() {
             context,
             (_, done) => MomentsThemePickerPage(
               activity: MomentsThemeActivity.lookTogether,
+              photoDirectory: _noPhotos,
               onDone: done,
             ),
           ),
@@ -168,10 +167,10 @@ void main() {
   testWidgets('Look together walks a scene in three pictures, in the player '
       'theme', (tester) async {
     await _list(tester, MomentsThemeActivity.lookTogether);
-    expect(find.text('Choose pictures'), findsOneWidget);
+    expect(find.text('Painted scenes'), findsOneWidget);
     await _tapScene(tester, 'Cottage garden');
 
-    expect(find.text('In the garden · 1 of 3'), findsOneWidget);
+    expect(find.text('Flowers · 1 of 3'), findsOneWidget);
     expect(find.text('Rose, wheelbarrow and butterfly'), findsOneWidget);
     final theme = Theme.of(tester.element(find.text('Next')));
     expect(
@@ -183,7 +182,7 @@ void main() {
     );
     await _tapText(tester, 'Next');
     await _settle(tester);
-    expect(find.text('In the garden · 2 of 3'), findsOneWidget);
+    expect(find.text('Flowers · 2 of 3'), findsOneWidget);
     expect(find.text('Birdhouse, garden bench and foxgloves'), findsOneWidget);
     // Previous goes back.
     final previous = find.byWidgetPredicate(
@@ -199,7 +198,7 @@ void main() {
     await _settle(tester);
     await _tapText(tester, 'Next');
     await _settle(tester);
-    expect(find.text('In the garden · 3 of 3'), findsOneWidget);
+    expect(find.text('Flowers · 3 of 3'), findsOneWidget);
     expect(find.text('Cottage garden'), findsOneWidget);
     await _tapText(tester, 'Finish');
     await _settle(tester);
@@ -210,11 +209,11 @@ void main() {
     expect(find.text('Rose, wheelbarrow and butterfly'), findsOneWidget);
     await _tapText(tester, 'Look again');
     await _settle(tester);
-    expect(find.text('In the garden · 1 of 3'), findsOneWidget);
+    expect(find.text('Flowers · 1 of 3'), findsOneWidget);
     // Themes is the way out at any picture.
     await _tapText(tester, 'Themes');
     await tester.pumpAndSettle();
-    expect(find.text('Choose pictures'), findsOneWidget);
+    expect(find.text('Painted scenes'), findsOneWidget);
   });
 
   testWidgets('Look closer shows a painted picture alone, without Hide', (
@@ -236,7 +235,7 @@ void main() {
       ),
     );
     await _settle(tester);
-    expect(find.text('In the garden · 1 of 3'), findsOneWidget);
+    expect(find.text('Flowers · 1 of 3'), findsOneWidget);
   });
 
   testWidgets('Home at the end of a scene goes to the first screen', (
@@ -251,14 +250,20 @@ void main() {
     await _tapText(tester, 'Home');
     await tester.pumpAndSettle();
     expect(find.text('Home'), findsOneWidget);
-    expect(find.text('Choose pictures'), findsNothing);
+    expect(find.text('Painted scenes'), findsNothing);
   });
 
   group("Today's pictures in the list", () {
     testWidgets('are the first choice of Look together and open in one tap', (
       tester,
     ) async {
-      await _list(tester, MomentsThemeActivity.lookTogether);
+      await _pump(
+        tester,
+        (_) => const MomentsThemePickerPage(
+          activity: MomentsThemeActivity.lookTogether,
+          photoDirectory: _noPhotos,
+        ),
+      );
       final card = find.byType(MomentsTodayTile);
       final first = (await const DailyMomentStore().peek(DateTime.now())).first;
       expect(tester.widget<MomentsTodayTile>(card).image, first.corner1);
@@ -276,9 +281,15 @@ void main() {
     });
 
     testWidgets('are not in the list of Picture pairs', (tester) async {
-      await _list(tester, MomentsThemeActivity.picturePairs);
+      await _pump(
+        tester,
+        (_) => const MomentsThemePickerPage(
+          activity: MomentsThemeActivity.picturePairs,
+          photoDirectory: _noPhotos,
+        ),
+      );
       expect(find.byType(MomentsTodayTile), findsNothing);
-      expect(find.text('Choose a scene'), findsOneWidget);
+      expect(find.text('Choose a theme'), findsOneWidget);
     });
 
     for (final size in const [
@@ -298,6 +309,7 @@ void main() {
               tester,
               const MomentsThemePickerPage(
                 activity: MomentsThemeActivity.lookTogether,
+                photoDirectory: _noPhotos,
               ),
               size: size,
               textScale: scale,
@@ -335,23 +347,9 @@ void main() {
     expect(find.text('Home'), findsOneWidget);
   });
 
-  testWidgets('a scene not painted yet cannot be opened', (tester) async {
+  testWidgets('Themes on the list goes back', (tester) async {
     await _list(tester, MomentsThemeActivity.picturePairs);
-    final card = find.byKey(const ValueKey('scene-seaside-beach'));
-    await tester.scrollUntilVisible(card, 200);
-    await tester.pumpAndSettle();
-    expect(
-      find.descendant(of: card, matching: find.text('Coming soon')),
-      findsOneWidget,
-    );
-    await tester.tap(card);
-    await tester.pumpAndSettle();
-    expect(find.text('Choose a scene'), findsOneWidget);
-  });
-
-  testWidgets('Back on the list returns Home', (tester) async {
-    await _list(tester, MomentsThemeActivity.picturePairs);
-    await tester.tap(find.text('Home'));
+    await tester.tap(find.text('Themes'));
     await tester.pumpAndSettle();
     expect(find.text('Home'), findsOneWidget);
   });
@@ -480,6 +478,9 @@ void main() {
         ),
       );
       await _settle(tester);
+      // The Moments board (GM_REDESIGN) first shows them for two seconds.
+      await tester.pump(const Duration(seconds: 3));
+      await tester.pumpAndSettle();
       // 2 pairs = 4 tiles, all face down.
       expect(find.bySemanticsLabel('Hidden picture, tile 1'), findsOneWidget);
       expect(find.bySemanticsLabel('Hidden picture, tile 4'), findsOneWidget);

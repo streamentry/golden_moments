@@ -23,6 +23,7 @@ Keep these stable story IDs for compatibility with earlier specifications:
 | P2 | Reuse pictures offline | Normalized independent copies survive restart; GM-027 |
 | P3 | Control copies | Confirm removal; original library files untouched; GM-020 and GM-027 |
 | V1 | Simply look | One picture at a time with optional prompt, no completion requirement; GM-008 |
+| T1 | Choose a theme and the pictures (Moments) | Four theme cards at a time in a fixed order; one tap starts a game; the last game is two taps from Home; a style or the family photos turned off in the carer area is in no activity and nothing is deleted (product owner Tuấn, 2026-12-25; DESIGN.md › Choosing a theme) |
 | L1 | Retain included content | All eight packs bundled; preserve identities and old storage; GM-023 |
 | L2 | Living pictures work offline | The 16 full-set scenes with sound and movement (about 45 MB under `assets/live/`) ship inside the app; no download or network step (product owner Tuấn, 2026-12-14) |
 

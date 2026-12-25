@@ -300,12 +300,15 @@ spacing:
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px
   moments-carer-current-bar: 4px
-  moments-theme-more-max-width: 400px
+  moments-theme-picture-min: 64px
+  moments-theme-picture-target: 88px
+  moments-theme-name-min: 46px
   moments-carer-nav-height: 60px
   # ── Moments first-run choice card ──────────────────────────────────────
   moments-choice-min-height: 128px
   moments-choice-figure: 148px
   moments-interest-photo: 104px
+  moments-style-photo: 120px
   # ── Moments loading screen ─────────────────────────────────────────────
   moments-loading-mark-phone: 104px
   moments-loading-mark-tablet-portrait: 136px
@@ -1125,14 +1128,12 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
   the set has others (`board_pictures.dart`). One board has one style: the painted tiles of
   one theme, the simple drawings of one theme, the photo-style pictures of one theme, or
   family photos.
-- **Simple pictures** are the first, wide card under each theme in the Picture pairs list.
-- **Photo-style** is the wide card below it, in the four themes that have such pictures:
-  garden 10, kitchen 16, animals 24, cars and travel 34. These 84 pictures were generated
-  with an AI image tool (`docs/photo-style-image-sources.json`). They look like photographs
-  and are not: never call them real photos. A car is named by its colour or kind, never by
-  a make (product owner Tuấn, 2026-12-24).
-- **Family photos** are the card at the top of the list, above every theme, when at least
-  two photos are shown; a hidden photo is never used. The board is the largest size up to
+- **Photo-style**: 84 pictures in five themes (Animals, Cars and travel, Food, Flowers,
+  Places), generated with an AI image tool (`docs/photo-style-image-sources.json`). They look
+  like photographs and are not: never call them real photos. A car is named by its colour or
+  kind, never by a make (product owner Tuấn, 2026-12-24).
+- **Family photos** are a card of the theme chooser when at least two photos are shown and
+  they are not turned off in Picture styles; a hidden photo is never used. The board is the largest size up to
   the chosen one that the photos can fill, and the chosen size stays saved. It never tests
   who anybody is: no caption or description on the board, on the end screen or for a screen
   reader, at any size. A tile speaks "Family photo 2, tile 5". A photo fills its square
@@ -1141,6 +1142,60 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
   more is taken off an untouched board; once play has begun its pair is set aside as found,
   so the round can always end. The end screen shows one of the photos, whole, in a frame of
   its own shape. Photos are only read (product owner Tuấn, 2026-12-24).
+
+### Choosing a theme
+
+Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one chooser
+(`MomentsChooserView`).
+
+- **Four cards at a time**, two to a row (four on an iPad on its side), nothing to scroll at
+  100 % text. A small phone first gives up room around the name, then picture height, from
+  `moments-theme-picture-target` down to `moments-theme-picture-min`. Only on an iPhone SE in a
+  language with long names, as German, is a little left to scroll.
+- **The order never changes** between visits: Animals, Cars and travel, Food, Family photos,
+  Music, Flowers, Places, Home life, Work and trades. The person's interests come first. A
+  theme with nothing to show leaves its place to the next. In Look together Family photos stand
+  first.
+- **More themes** swaps the cards in place and reads First themes on the last ones. Cards,
+  button and Play again stay where they are, also when the last group has fewer cards.
+- **Play again** (Picture pairs) appears under the cards once a round was played: the last
+  theme in the same style, two taps from Home. Its room is kept from the first visit, so its
+  arrival moves nothing. When the style is off or has no pictures the next one is used; when
+  the theme has none left the card is not shown.
+- **A tap on a theme starts it** in the first style that is on and has pictures for it. One
+  round has one style. Painted opens a painted scene of the theme with its three rounds, never
+  a hidden one, and another scene the next time.
+- **The end of a round** has Play again (gold), then Themes and Pictures in one row. Pictures
+  opens "Which pictures?": the styles that are on and have pictures for this theme, "Just
+  played" on the current one. It changes this game, not the carer's setting. With one style,
+  and for family photos, there is no Pictures button and Themes fills the row.
+- **Look together** of a theme shows up to twelve pictures from the styles that are on.
+- **Painted scenes**, the last card of both while Painted is on, lists every painted scene
+  with the favorites first, so that single scenes and favorites stay in reach.
+
+### Picture styles
+
+Product owner Tuấn, 2026-12-25. Three styles: Photo-style, Simple, Painted, in that order
+until somebody chooses. Kept on the device only (`moments_picture_styles_v1`) and never sent.
+
+- **First run**, step 3 of 4: "Which pictures do they like?" Several may be chosen; those
+  come first and nothing is turned off. Not sure yet clears the others; Not sure yet, nothing
+  or Skip leave the usual order and count as no choice. Steps 2 and 3 have Back. Who finished the first run before
+  does not see it again.
+- **Carer area › Picture styles**: a switch for each style, Show first among the ones that are
+  on, and Family photos. The last style that is on is locked. Turning a style off deletes
+  nothing.
+- **Start follows the choice** (product owner Tuấn, 2026-12-26). Once Photo-style or Simple
+  was chosen to come first (first run or Show first), Start and Start playing open Picture
+  pairs of a theme that has that style, the person's interests first; Today's pictures and the
+  reminder use single pictures of it. With Painted chosen, or nothing chosen, Start is the
+  painted session. A choice is saved as one, because choosing only Photo-style gives the usual
+  order. An unfinished painted session keeps Continue and Restart on Home.
+- **A style that is off is in no activity.** With Painted off, Start on Home opens a theme (the
+  person's interests first) instead of a painted session, Today's pictures and the reminder use
+  single pictures, and an unfinished painted session is kept but not offered until Painted is
+  on again. The paintings behind Home, the break and the end of family photos are decoration
+  and stay.
 
 ### Carer parts
 
@@ -1244,10 +1299,11 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
 
 ### Home picture and scene shades
 
-- Home shows the first corner picture of the scene Start will play, picked ahead
+- Home shows the first corner picture of the painted scene Start will play, picked ahead
   from the person's interests; with an unfinished session, the first corner of
   that session's scene. Start then opens on exactly that scene (product owner
   Tuấn, 2026-12-14). Before any scene is chosen, the garden scene shows.
+  While Start opens a theme (Picture styles) the painting is decoration.
 - On an iPhone the Home picture is as wide as the screen and shown whole at the
   top (402 × 603), never cropped at the sides; the loading and iOS launch screens
   show it the same way, so nothing moves between them (`MomentsHomePicture`,
@@ -1278,10 +1334,10 @@ The Daily moment is part of Look together since 2026-12-25 (product owner Tuấn
 **Choose pictures.** The way out with "Look together" beside it (under it where a
 word would not fit), then one gold card, "Today's pictures" / "New every day", with
 the first picture of the day (`MomentsTodayTile`); one tap opens the day's three.
-Family photos follow, then the scenes by theme.
+The themes follow, four at a time (Choosing a theme).
 
 **One screen for pictures** (`MomentsPictureView`), for Today's pictures and for a
-scene: "Today's pictures · 1 of 3" or "In the garden · 1 of 3", the name, one
+scene: "Today's pictures · 1 of 3" or "Flowers · 1 of 3", the name, one
 conversation idea of the picture's own theme, and Previous and Next
 (`MomentsStepButtons`): both are always there, Previous dimmed on the first picture,
 Finish on the last; the row is equally tall on every picture. On an iPad on its side
@@ -1293,7 +1349,8 @@ then the whole scene, which moves and sounds where it can.
 **The end** has Look again (gold), then Themes and Home in one row; opened from the
 carer area Done takes the place of Home and returns to the page it came from.
 
-**Today's pictures**: the first corner of three scenes chosen by the date, never a
+**Today's pictures**: the first corner of three scenes (three single pictures while
+Start opens a theme, see Picture styles) chosen by the date, never a
 hidden scene, and not the scene of an unfinished Today session. The same day shows
 the same three. Leaving at any picture saves nothing; Finish records the day in
 History and shows "A lovely moment together." with whether it was saved. Finishing
@@ -1327,8 +1384,8 @@ read are never written over. A change that was not saved stays on the page with 
 again". A list that cannot be read, or that a newer version wrote, says so and is
 never shown as an empty collection.
 
-**Looking together.** "Family photos" stands under Today's pictures in Look together,
-only when a photo can be shown; favorites come first and hidden ones are left out. A photo is
+**Looking together.** "Family photos" is the first theme card of Look together,
+only when a photo can be shown and they are not turned off in Picture styles; favorites come first and hidden ones are left out. A photo is
 always shown whole (`BoxFit.contain`) on the darkest green, with nothing drawn over
 it: All pictures and the round Look closer stand above it, and it keeps at least
 224 of height. The caption is the title; without one there is none. On a short

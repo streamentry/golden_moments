@@ -10,6 +10,7 @@ import 'package:golden_moments/features/gentle_activities/data/moments_daily.dar
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
@@ -19,8 +20,8 @@ import 'package:golden_moments/features/gentle_activities/presentation/help_priv
 import 'package:golden_moments/features/gentle_activities/presentation/home_menu_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_area_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_gate.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
@@ -205,8 +206,16 @@ class _GentleHomePageState extends State<GentleHomePage>
     bool canUse(String? id) => usable.any((scene) => scene.id == id);
     // A session whose scene has been hidden since waits, still saved, until
     // the scene is shown again or another one is started.
+    // The same while Painted is off. With another style chosen to come first
+    // it is still offered.
+    final painted = (await const PictureStylesStore().load()).isOn(
+      MomentsPictureStyle.painted,
+    );
     final unfinished =
-        progress != null && progress.unfinished && canUse(progress.sceneId);
+        painted &&
+        progress != null &&
+        progress.unfinished &&
+        canUse(progress.sceneId);
     // Keep the scene Home already shows until it has been played.
     var upcoming = _upcoming;
     final last = await const TodayProgressStore().loadLastScene();
@@ -253,12 +262,19 @@ class _GentleHomePageState extends State<GentleHomePage>
   }
 
   /// The picture behind Home: the first corner of the saved scene, or of
-  /// the scene Start plays next.
+  /// the scene Start plays next. While Start plays a theme it is decoration.
   ImageProvider get _homeScene =>
       (_today != null ? _sceneById(_today?.sceneId) : _upcoming)?.corner1 ??
       momentsHomeScene;
 
-  /// Start opens a random scene; Continue opens the saved one at its step.
+  /// Start opens a random painted scene, or Picture pairs of a random theme
+  /// in the style that was chosen to come first
+  /// ([MomentsPictureStyles.startPlaysTheme]).
+  void _openStart() => PictureStylesStore.lastKnown.startPlaysTheme
+      ? _open(const MomentsStartThemePage())
+      : _openToday();
+
+  /// The painted session: Continue opens the saved one at its step.
   void _openToday([TodayProgress? resume]) =>
       _open(TodaySessionPage(resume: resume, scene: _upcoming));
 
@@ -279,7 +295,11 @@ class _GentleHomePageState extends State<GentleHomePage>
         _upcomingFor = pickedFor;
       });
     }
-    _openToday(_today);
+    // A style they just chose opens even over an unfinished painted session,
+    // which stays saved behind Continue on Home.
+    _today == null || PictureStylesStore.lastKnown.startPlaysTheme
+        ? _openStart()
+        : _openToday(_today);
   }
 
   /// Starts the scene Home shows again from round 1, not another one.
@@ -458,7 +478,7 @@ class _GentleHomePageState extends State<GentleHomePage>
         home: MomentsHomeView(
           riseIn: true,
           scene: _homeScene,
-          onStart: _openToday,
+          onStart: _openStart,
           todayRound: _today?.step.round,
           todayTitle: _todayTheme?.name,
           onContinue: () => _openToday(_today),

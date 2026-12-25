@@ -4,7 +4,6 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
-import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_view.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -13,10 +12,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// Today's pictures (`GM_REDESIGN`, once "Daily moment"): the day's three
-/// painted pictures, one at a time, each with a question of its theme to ask
-/// out loud. It opens from the list of Look together or from a reminder.
-/// Nothing is matched, timed or counted, and it can be left at any picture;
-/// only Finish on the last one records the day in History.
+/// painted pictures (single ones while Start plays a theme), one at a time,
+/// each with a question of its theme to ask out loud. It opens from the list
+/// of Look together or from a reminder. Nothing is matched, timed or counted,
+/// and it can be left at any picture; only Finish on the last one records the
+/// day in History.
 ///
 /// Leaving halfway saves nothing: next time it starts at the first picture.
 /// The same day always shows the same three.
@@ -49,7 +49,7 @@ class MomentsDailyMomentPage extends StatefulWidget {
 
 class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
   /// Null until the day's pictures are known and the first one is decoded.
-  List<MomentsScene>? _scenes;
+  List<MomentsDayPicture>? _pictures;
   int _index = 0;
   bool _showIdeas = ConversationIdeasStore.lastKnown;
   bool _finishing = false;
@@ -64,25 +64,28 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
   }
 
   Future<void> _load() async {
-    final scenes = await widget.dailyStore.open(widget.clock());
+    final pictures = await widget.dailyStore.pictures(
+      widget.clock(),
+      keep: true,
+    );
     final ideas = await widget.ideasStore.load();
     if (!mounted) return;
-    await precacheImage(scenes.first.corner1, context).catchError((Object _) {
+    await precacheImage(pictures.first.image, context).catchError((Object _) {
       // The picture's place then stays calm green paper.
     });
     if (!mounted) return;
     setState(() {
-      _scenes = scenes;
+      _pictures = pictures;
       _showIdeas = ideas;
     });
-    for (final scene in scenes.skip(1)) {
+    for (final picture in pictures.skip(1)) {
       if (!mounted) return;
-      await precacheImage(scene.corner1, context).catchError((Object _) {});
+      await precacheImage(picture.image, context).catchError((Object _) {});
     }
   }
 
   Future<void> _next() async {
-    if (_index < _scenes!.length - 1) {
+    if (_index < _pictures!.length - 1) {
       setState(() => _index++);
       return;
     }
@@ -106,21 +109,21 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
   @override
   Widget build(BuildContext context) {
     final highContrast = context.watch<HighContrastSetting?>()?.enabled;
-    final scenes = _scenes;
+    final pictures = _pictures;
     return Theme(
       data: gmBuildMomentsTheme(
         highContrast: highContrast ?? false,
         area: GmMomentsArea.player,
       ),
       child: Builder(
-        builder: (context) => scenes == null
+        builder: (context) => pictures == null
             ? const Scaffold(body: SizedBox.shrink())
             : MomentsFadeThrough(
                 child: KeyedSubtree(
                   key: ValueKey(_saved == null),
                   child: _saved == null
-                      ? _picture(context, scenes)
-                      : _end(context, scenes.last, saved: _saved!),
+                      ? _picture(context, pictures)
+                      : _end(context, pictures.last, saved: _saved!),
                 ),
               ),
       ),
@@ -134,18 +137,18 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
     cap: gmMCapDisplay,
   );
 
-  Widget _picture(BuildContext context, List<MomentsScene> scenes) {
+  Widget _picture(BuildContext context, List<MomentsDayPicture> pictures) {
     final l10n = context.l10n;
-    final scene = scenes[_index];
+    final picture = pictures[_index];
     final fromReminder = widget.onThemes != null;
     return MomentsPictureView(
-      picture: scene.corner1,
-      spoken: scene.name(l10n),
+      picture: picture.image,
+      spoken: picture.name(l10n),
       group: l10n.momentsTodaysPictures,
       index: _index,
-      count: scenes.length,
-      title: scene.name(l10n),
-      idea: _showIdeas ? momentsDailyIdeas(scenes)[_index](l10n) : null,
+      count: pictures.length,
+      title: picture.name(l10n),
+      idea: _showIdeas ? picture.idea(l10n) : null,
       exit: MomentsExitButton(
         label: fromReminder ? l10n.momentsHome : l10n.momentsLibraryThemes,
         icon: fromReminder ? GmMIcon.home : GmMIcon.themes,
@@ -156,7 +159,11 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
     );
   }
 
-  Widget _end(BuildContext context, MomentsScene scene, {required bool saved}) {
+  Widget _end(
+    BuildContext context,
+    MomentsDayPicture picture, {
+    required bool saved,
+  }) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
@@ -168,7 +175,7 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
       cap: gmMCapBody,
     );
     return MomentsSceneLayout(
-      scene: scene.corner1,
+      scene: picture.image,
       children: [
         Semantics(header: true, child: _title(context, l10n.momentsDailyEnd)),
         SizedBox(height: saved ? gmMStack : gmMSheetInset),

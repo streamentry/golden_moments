@@ -10,7 +10,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_preference
 import 'package:golden_moments/features/gentle_activities/data/photo_annotations.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -207,11 +207,10 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await _list(tester);
     expect(find.text('Family photos'), findsOneWidget);
-    expect(find.text('2 photos'), findsOneWidget);
-    // At the top, above every theme.
+    // The fourth card, after Food.
     expect(
-      tester.getTopLeft(find.text('Family photos')).dy,
-      lessThan(tester.getTopLeft(find.text('In the garden')).dy),
+      tester.getCenter(find.text('Family photos')).dy,
+      closeTo(tester.getCenter(find.text('Food')).dy, 1),
     );
     _expectNoNames();
   });

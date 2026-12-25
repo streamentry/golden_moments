@@ -244,9 +244,23 @@
         "assets/images/moments/interest_teapot.jpg"
       ],
       "source": "Illustration made for this app with an image model from the designer's written brief, following the Moments image specification, and chosen by the designer. Owned by the app owner.",
-      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (the three first-run steps, GM_REDESIGN only) and the carer area's Their interests page.",
+      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (the first run, GM_REDESIGN only) and the carer area's Their interests page.",
       "rights_status": "unreviewed",
       "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-picture-style-samples",
+      "paths": [
+        "assets/images/moments/style_painted.jpg",
+        "assets/images/moments/style_simple.jpg"
+      ],
+      "source": "Sample pictures from the designer's design file (first-run style step), exported at 512 px. The third sample is a photo-style picture, listed under its own entry.",
+      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (style step) and the carer area's Picture styles page, GM_REDESIGN only.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of how each picture was made",
         "a person's review date"
       ]
     },

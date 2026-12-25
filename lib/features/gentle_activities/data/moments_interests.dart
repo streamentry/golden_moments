@@ -48,8 +48,8 @@ const momentsInterests = <MomentsInterest>[
 ];
 
 String _animals(AppLocalizations l10n) => l10n.momentsThemeAnimals;
-String _garden(AppLocalizations l10n) => l10n.momentsInterestGarden;
-String _food(AppLocalizations l10n) => l10n.momentsInterestFood;
-String _cars(AppLocalizations l10n) => l10n.momentsInterestCars;
+String _garden(AppLocalizations l10n) => l10n.momentsThemeGarden;
+String _food(AppLocalizations l10n) => l10n.momentsThemeKitchen;
+String _cars(AppLocalizations l10n) => l10n.momentsThemeTravel;
 String _music(AppLocalizations l10n) => l10n.momentsThemeMusic;
 String _homeLife(AppLocalizations l10n) => l10n.momentsThemeHomeLife;

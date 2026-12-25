@@ -42,7 +42,7 @@ void main() {
   ) async {
     _fullDisk('{"v":1,"favorites":["garden-cottage"],"hidden":[]}');
     await pumpCarer(tester, const MomentsLibraryPage());
-    await tap(tester, find.text('At the seaside'));
+    await tap(tester, find.text('Places'));
     await tap(tester, find.bySemanticsLabel('Favorite, Sandy beach'));
     expect(find.textContaining('could not be saved.'), findsOneWidget);
     expect((await saved()).favorites, {'garden-cottage', 'seaside-beach'});

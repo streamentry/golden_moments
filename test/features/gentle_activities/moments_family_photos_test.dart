@@ -8,9 +8,9 @@ import 'package:golden_moments/features/gentle_activities/data/family_album.dart
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/photo_annotations.dart';
 import 'package:golden_moments/features/gentle_activities/data/photo_importer.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_photos_pages.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -413,16 +413,15 @@ void main() {
       final ids = await _save(tester, 2);
       await _note(tester, ids[0], const PhotoAnnotation(hidden: true));
       await _pump(tester, picker, until: 'Family photos');
-      expect(find.text('1 photo'), findsOneWidget);
 
       await tester.pumpWidget(const SizedBox());
       await _note(tester, ids[1], const PhotoAnnotation(hidden: true));
-      await _pump(tester, picker, until: 'In the garden');
+      await _pump(tester, picker, until: 'Animals');
       await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 100)),
       );
       await tester.pump();
-      expect(find.byType(MomentsPhotosTile), findsNothing);
+      expect(find.text('Family photos'), findsNothing);
     });
 
     testWidgets('favorites first; Finish records the day', (tester) async {

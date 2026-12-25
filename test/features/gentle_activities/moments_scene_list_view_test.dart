@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
@@ -73,6 +74,7 @@ void main() {
 
   testWidgets('a ready scene is chosen by a tap', (tester) async {
     await _pump(tester);
+    await tester.ensureVisible(find.text('Rooftop garden'));
     await tester.tap(find.text('Rooftop garden'));
     expect(_chosen, ['garden-rooftop']);
   });
@@ -192,7 +194,7 @@ void main() {
     await _pump(tester, size: const Size(1180, 820));
     final list = find.byType(Scrollable).first;
     final position = tester.state<ScrollableState>(list).position;
-    final column = tester.getRect(find.text('Choose a scene'));
+    final column = tester.getRect(find.text('Painted scenes'));
     // Well outside the centred column, in the green margin.
     final margin = Offset(column.left / 2, 500);
     expect(margin.dx, lessThan(column.left - gmMSheetInset));

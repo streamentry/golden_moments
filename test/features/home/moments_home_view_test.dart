@@ -309,7 +309,7 @@ void main() {
   group('an unfinished Today session', () {
     testWidgets('shows Continue, the round dots and Restart', (tester) async {
       await _pump(tester, todayRound: 2);
-      expect(find.text('In the garden'), findsOneWidget);
+      expect(find.text('Flowers'), findsOneWidget);
       expect(find.text('Round 2 of 3'), findsOneWidget);
       expect(find.text('Continue'), findsOneWidget);
       expect(find.text('Restart'), findsOneWidget);
@@ -336,7 +336,7 @@ void main() {
         todayTitle: (l10n) => l10n.momentsThemeMusic,
       );
       expect(find.text('Music'), findsOneWidget);
-      expect(find.text('In the garden'), findsNothing);
+      expect(find.text('Flowers'), findsNothing);
     });
 
     for (final round in [1, 2, 3]) {
