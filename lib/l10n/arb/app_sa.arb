@@ -990,5 +990,9 @@
   "momentsLanguageAll": "सर्वाः भाषाः",
   "momentsLanguageFound": "{count, plural, =1{1 भाषा} other{{count} भाषाः}}",
   "momentsLanguageNone": "कापि भाषा न लब्धा",
-  "momentsLanguageNoneBody": "वर्णविन्यासं परीक्षताम्, अथवा सर्वाः भाषाः द्रष्टुम् अन्वेषणं निर्मार्ष्टु।"
+  "momentsLanguageNoneBody": "वर्णविन्यासं परीक्षताम्, अथवा सर्वाः भाषाः द्रष्टुम् अन्वेषणं निर्मार्ष्टु।",
+  "momentsCountOf": "{total} मध्ये {current}",
+  "momentsHome": "मुखपृष्ठम्",
+  "momentsAllPictures": "सर्वाणि चित्राणि",
+  "momentsRestart": "पुनः आरभस्व"
 }

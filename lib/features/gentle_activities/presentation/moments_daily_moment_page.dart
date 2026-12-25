@@ -139,8 +139,11 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
       scene: scene.corner1,
       sceneLabel: scene.name(l10n),
       holdButtons: true,
-      onBack: _leave,
-      backLabel: l10n.commonBack,
+      topAction: MomentsExitButton(
+        label: widget.onDone == null ? l10n.momentsHome : l10n.momentsCarerArea,
+        icon: widget.onDone == null ? GmMIcon.home : GmMIcon.carer,
+        onTap: _leave,
+      ),
       children: [
         // One heading, read again for each new picture.
         Semantics(
@@ -173,6 +176,7 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
             action: MomentsOutlineButton(
               compact: true,
               label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              alternative: _ideaOpen ? l10n.momentsShow : l10n.momentsHide,
               onTap: () => setState(() => _ideaOpen = !_ideaOpen),
             ),
           ),
@@ -181,6 +185,7 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
         MomentsStepButtons(
           previousLabel: l10n.togetherPrevious,
           nextLabel: last ? l10n.momentsFinish : l10n.togetherNext,
+          otherNextLabel: last ? l10n.togetherNext : l10n.momentsFinish,
           nextIcon: last ? GmMIcon.check : GmMIcon.arrowRight,
           onPrevious: _index == 0 ? null : () => setState(() => _index--),
           onNext: () => unawaited(_next()),
@@ -211,13 +216,18 @@ class _MomentsDailyMomentPageState extends State<MomentsDailyMomentPage> {
         ),
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(
-          label: widget.onDone == null
-              ? l10n.momentsBackToHome
-              : l10n.commonDone,
+          label: widget.onDone == null ? l10n.momentsHome : l10n.commonDone,
+          icon: widget.onDone == null ? GmMIcon.home : GmMIcon.check,
           onTap: widget.onDone ?? _leave,
         ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(label: l10n.momentsLookAgain, onTap: _lookAgain),
+        MomentsButtonRow([
+          MomentsRowButton(
+            label: l10n.momentsLookAgain,
+            icon: GmMIcon.restart,
+            onTap: _lookAgain,
+          ),
+        ]),
       ],
     );
   }

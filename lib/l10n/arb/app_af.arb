@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alle tale",
   "momentsLanguageFound": "{count, plural, =1{1 taal} other{{count} tale}}",
   "momentsLanguageNone": "Geen taal gevind nie",
-  "momentsLanguageNoneBody": "Gaan die spelling na, of maak die soektog skoon om alle tale te sien."
+  "momentsLanguageNoneBody": "Gaan die spelling na, of maak die soektog skoon om alle tale te sien.",
+  "momentsCountOf": "{current} van {total}",
+  "momentsHome": "Tuisskerm",
+  "momentsAllPictures": "Alle prente",
+  "momentsRestart": "Begin weer"
 }

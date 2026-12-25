@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alla språk",
   "momentsLanguageFound": "{count, plural, =1{1 språk} other{{count} språk}}",
   "momentsLanguageNone": "Inget språk hittades",
-  "momentsLanguageNoneBody": "Kontrollera stavningen, eller rensa sökningen för att se alla språk."
+  "momentsLanguageNoneBody": "Kontrollera stavningen, eller rensa sökningen för att se alla språk.",
+  "momentsCountOf": "{current} av {total}",
+  "momentsHome": "Startsida",
+  "momentsAllPictures": "Alla bilder",
+  "momentsRestart": "Börja om"
 }

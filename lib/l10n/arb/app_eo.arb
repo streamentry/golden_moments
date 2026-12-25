@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Ĉiuj lingvoj",
   "momentsLanguageFound": "{count, plural, =1{1 lingvo} other{{count} lingvoj}}",
   "momentsLanguageNone": "Neniu lingvo trovita",
-  "momentsLanguageNoneBody": "Kontrolu la literumadon, aŭ viŝu la serĉon por vidi ĉiujn lingvojn."
+  "momentsLanguageNoneBody": "Kontrolu la literumadon, aŭ viŝu la serĉon por vidi ĉiujn lingvojn.",
+  "momentsCountOf": "{current} el {total}",
+  "momentsHome": "Ĉefpaĝo",
+  "momentsAllPictures": "Ĉiuj bildoj",
+  "momentsRestart": "Komenci denove"
 }

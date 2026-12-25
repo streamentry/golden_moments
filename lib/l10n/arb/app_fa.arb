@@ -990,5 +990,9 @@
   "momentsLanguageAll": "همهٔ زبان‌ها",
   "momentsLanguageFound": "{count, plural, =1{1 زبان} other{{count} زبان}}",
   "momentsLanguageNone": "زبانی پیدا نشد",
-  "momentsLanguageNoneBody": "املا را بررسی کنید، یا جست‌وجو را پاک کنید تا همهٔ زبان‌ها را ببینید."
+  "momentsLanguageNoneBody": "املا را بررسی کنید، یا جست‌وجو را پاک کنید تا همهٔ زبان‌ها را ببینید.",
+  "momentsCountOf": "{current} از {total}",
+  "momentsHome": "صفحهٔ اصلی",
+  "momentsAllPictures": "همهٔ تصاویر",
+  "momentsRestart": "از نو شروع کنید"
 }

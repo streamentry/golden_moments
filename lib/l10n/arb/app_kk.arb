@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Барлық тілдер",
   "momentsLanguageFound": "{count, plural, =1{1 тіл} other{{count} тіл}}",
   "momentsLanguageNone": "Тіл табылмады",
-  "momentsLanguageNoneBody": "Жазылуын тексеріңіз немесе барлық тілді көру үшін іздеуді тазартыңыз."
+  "momentsLanguageNoneBody": "Жазылуын тексеріңіз немесе барлық тілді көру үшін іздеуді тазартыңыз.",
+  "momentsCountOf": "{current} / барлығы {total}",
+  "momentsHome": "Басты бет",
+  "momentsAllPictures": "Барлық сурет",
+  "momentsRestart": "Қайта бастау"
 }

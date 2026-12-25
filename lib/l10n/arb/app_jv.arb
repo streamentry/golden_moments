@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Sedaya basa",
   "momentsLanguageFound": "{count, plural, =1{1 basa} other{{count} basa}}",
   "momentsLanguageNone": "Basa boten kepanggih",
-  "momentsLanguageNoneBody": "Priksa ejaanipun, utawi busak padosan kangge mirsani sedaya basa."
+  "momentsLanguageNoneBody": "Priksa ejaanipun, utawi busak padosan kangge mirsani sedaya basa.",
+  "momentsCountOf": "{current} saking {total}",
+  "momentsHome": "Kaca wiwitan",
+  "momentsAllPictures": "Sedaya gambar",
+  "momentsRestart": "Wiwiti malih"
 }

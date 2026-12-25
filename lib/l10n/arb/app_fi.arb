@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Kaikki kielet",
   "momentsLanguageFound": "{count, plural, =1{1 kieli} other{{count} kieltä}}",
   "momentsLanguageNone": "Kieltä ei löytynyt",
-  "momentsLanguageNoneBody": "Tarkistakaa kirjoitusasu tai tyhjentäkää haku, niin näette kaikki kielet."
+  "momentsLanguageNoneBody": "Tarkistakaa kirjoitusasu tai tyhjentäkää haku, niin näette kaikki kielet.",
+  "momentsCountOf": "{current}/{total}",
+  "momentsHome": "Alku",
+  "momentsAllPictures": "Kaikki kuvat",
+  "momentsRestart": "Aloitus alusta"
 }

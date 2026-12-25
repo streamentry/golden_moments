@@ -990,5 +990,9 @@
   "momentsLanguageAll": "All Sproochen",
   "momentsLanguageFound": "{count, plural, =1{1 Sprooch} other{{count} Sproochen}}",
   "momentsLanguageNone": "Keng Sprooch fonnt",
-  "momentsLanguageNoneBody": "Kuckt d’Schreifweis no oder läscht d’Sich, fir all d’Sproochen ze gesinn."
+  "momentsLanguageNoneBody": "Kuckt d’Schreifweis no oder läscht d’Sich, fir all d’Sproochen ze gesinn.",
+  "momentsCountOf": "{current} vun {total}",
+  "momentsHome": "Startsäit",
+  "momentsAllPictures": "All Biller",
+  "momentsRestart": "Nei ufänken"
 }

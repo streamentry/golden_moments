@@ -1,16 +1,19 @@
+import 'dart:math' as math;
+
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
 import 'package:golden_moments/shared/moments/moments_layout.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Previous and Next under one picture of a few, in a `MomentsSceneLayout`.
+/// Previous and Next under one picture of a few, in a `MomentsSceneLayout`:
+/// Previous is a round button with only its arrow, spoken as [previousLabel];
+/// Next takes the rest of the row (DESIGN.md › Button rows).
 ///
 /// Both are always there: on the first picture Previous is dimmed and does
-/// nothing ([onPrevious] null), so Next never moves. Side by side while both
-/// words fit on one line, first with their icons, then without; otherwise one
-/// above the other with the main button first. It measures the words rather
-/// than going by a text size, so it holds in every language.
+/// nothing ([onPrevious] null), so Next never moves. With [otherNextLabel],
+/// the words Next has at another time ("Finish"), the row keeps the room of
+/// the longer ones, so its height is the same on every picture.
 class MomentsStepButtons extends StatelessWidget {
   const new({
     required this.previousLabel,
@@ -18,85 +21,72 @@ class MomentsStepButtons extends StatelessWidget {
     required this.onPrevious,
     required this.onNext,
     super.key,
+    this.otherNextLabel,
     this.nextIcon = GmMIcon.arrowRight,
   });
 
   final String previousLabel;
   final String nextLabel;
+  final String? otherNextLabel;
   final VoidCallback? onPrevious;
   final VoidCallback? onNext;
   final GmMIcon nextIcon;
 
   @override
   Widget build(BuildContext context) {
-    final content = MomentsFormFactor.sceneContentWidth(
-      MediaQuery.sizeOf(context),
-    );
-    final half = (content - gmMBoxInset) / 2;
-    // Previous has an outline inside its box, the main button none.
-    final previousRoom =
-        half -
-        2 * (gmMChipInsetX + gmMStrokeControl) -
-        _width(context, previousLabel);
-    final nextRoom = half - 2 * gmMSheetInset - _width(context, nextLabel);
-    const icon = gmMIconSize + gmMStackTight;
-    final sideBySide = previousRoom >= 0 && nextRoom >= 0;
-    final icons = !sideBySide || (previousRoom >= icon && nextRoom >= icon);
-
-    final previous = Opacity(
-      opacity: onPrevious == null ? gmMDimmedOpacity : 1,
-      child: MomentsOutlineButton(
-        label: previousLabel,
-        icon: icons ? GmMIcon.arrowLeft : null,
-        onTap: onPrevious,
-      ),
-    );
-    final next = MomentsPrimaryButton(
-      label: nextLabel,
-      icon: icons ? nextIcon : null,
-      onTap: onNext,
-    );
-    if (!sideBySide) {
-      return Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        spacing: gmMBoxInset,
-        children: [next, previous],
+    final size = MediaQuery.sizeOf(context);
+    final content = MomentsFormFactor.sceneContentWidth(size);
+    final width = MomentsFormFactor.of(size).isTablet
+        ? content
+        : math.min(content, gmMButtonMaxWidth);
+    final words =
+        width -
+        gmTargetHero -
+        gmMBoxInset -
+        2 * gmMSheetInset -
+        gmMIconSize -
+        gmMButtonGap;
+    final style = Theme.of(context).textTheme.labelLarge;
+    var height = gmTargetHero;
+    for (final label in [nextLabel, ?otherNextLabel]) {
+      height = math.max(
+        height,
+        momentsTextHeight(context, label, style, gmMCapButton, words) +
+            2 * gmMStackTight,
       );
     }
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Expanded(
-          // Level with the face of the taller main button, not its ledge.
-          child: Padding(
-            padding: const EdgeInsets.only(
-              top: (gmTargetHero - gmTargetPrimary) / 2,
+    return Align(
+      heightFactor: 1,
+      child: SizedBox(
+        width: width,
+        child: Row(
+          children: [
+            // Level with the face of the main button, not with its ledge.
+            Padding(
+              padding: const EdgeInsets.only(bottom: gmMLedge),
+              child: Opacity(
+                opacity: onPrevious == null ? gmMDimmedOpacity : 1,
+                child: MomentsRoundIconButton(
+                  outlined: true,
+                  icon: GmMIcon.arrowLeft,
+                  label: previousLabel,
+                  onTap: onPrevious,
+                ),
+              ),
             ),
-            child: previous,
-          ),
+            const SizedBox(width: gmMBoxInset),
+            Expanded(
+              child: MomentsPrimaryButton(
+                label: nextLabel,
+                icon: nextIcon,
+                minHeight: height,
+                onTap: onNext,
+              ),
+            ),
+          ],
         ),
-        const SizedBox(width: gmMBoxInset),
-        Expanded(child: next),
-      ],
+      ),
     );
-  }
-
-  /// How wide [label] is on one line, as the buttons draw it.
-  double _width(BuildContext context, String label) {
-    final style = Theme.of(context).textTheme.labelLarge;
-    final painter = TextPainter(
-      text: TextSpan(text: label, style: style),
-      textScaler: MediaQuery.textScalerOf(
-        context,
-      ).clamp(maxScaleFactor: gmMCapButton / (style?.fontSize ?? gmMCapButton)),
-      textDirection: Directionality.of(context),
-      maxLines: 1,
-    )..layout();
-    final width = painter.width;
-    painter.dispose();
-    // A hair of room, so rounding never breaks the word.
-    return width.ceilToDouble() + 1;
   }
 }
 

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Kõik keeled",
   "momentsLanguageFound": "{count, plural, =1{1 keel} other{{count} keelt}}",
   "momentsLanguageNone": "Keelt ei leitud",
-  "momentsLanguageNoneBody": "Kontrollige õigekirja või tühjendage otsing, et näha kõiki keeli."
+  "momentsLanguageNoneBody": "Kontrollige õigekirja või tühjendage otsing, et näha kõiki keeli.",
+  "momentsCountOf": "{current}/{total}",
+  "momentsHome": "Avaleht",
+  "momentsAllPictures": "Kõik pildid",
+  "momentsRestart": "Alusta uuesti"
 }

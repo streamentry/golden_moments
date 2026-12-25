@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Բոլոր լեզուները",
   "momentsLanguageFound": "{count, plural, =1{1 լեզու} other{{count} լեզու}}",
   "momentsLanguageNone": "Լեզու չի գտնվել",
-  "momentsLanguageNoneBody": "Ստուգեք ուղղագրությունը կամ մաքրեք որոնումը՝ բոլոր լեզուները տեսնելու համար։"
+  "momentsLanguageNoneBody": "Ստուգեք ուղղագրությունը կամ մաքրեք որոնումը՝ բոլոր լեզուները տեսնելու համար։",
+  "momentsCountOf": "{current}՝ {total}-ից",
+  "momentsHome": "Գլխավոր",
+  "momentsAllPictures": "Բոլոր նկարները",
+  "momentsRestart": "Սկսել նորից"
 }

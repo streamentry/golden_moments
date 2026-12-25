@@ -12,6 +12,7 @@ void main() {
     WidgetTester tester, {
     String previous = 'Previous',
     String next = 'Next',
+    String? otherNext,
     double width = 390,
   }) async {
     tester.view
@@ -31,6 +32,7 @@ void main() {
               MomentsStepButtons(
                 previousLabel: previous,
                 nextLabel: next,
+                otherNextLabel: otherNext,
                 onPrevious: () {},
                 onNext: () {},
               ),
@@ -41,33 +43,39 @@ void main() {
     );
   }
 
-  testWidgets('side by side with arrows while the words fit', (tester) async {
-    await pump(tester);
-    expect(
-      tester.getCenter(find.text('Previous')).dy,
-      closeTo(tester.getCenter(find.text('Next')).dy, 0.5),
-    );
-    expect(find.byType(MomentsIcon), findsNWidgets(2));
-  });
+  Finder round() => find.byType(MomentsRoundIconButton);
+  Finder main() => find.byType(MomentsPrimaryButton);
 
-  testWidgets('a longer word drops both arrows first', (tester) async {
-    await pump(tester, previous: 'Vorherige11');
-    expect(find.byType(MomentsIcon), findsNothing);
-    expect(
-      tester.getCenter(find.text('Vorherige11')).dy,
-      closeTo(tester.getCenter(find.text('Next')).dy, 0.5),
-    );
-  });
-
-  testWidgets('longer still: one above the other, the main one first', (
+  testWidgets('Previous is round with only its arrow, Next has the rest', (
     tester,
   ) async {
-    await pump(tester, previous: 'Vorheriges Bild ansehen');
+    final handle = tester.ensureSemantics();
+    await pump(tester);
+    expect(find.text('Previous'), findsNothing);
+    expect(find.bySemanticsLabel('Previous'), findsOneWidget);
+    expect(tester.getSize(round()), const Size.square(gmTargetHero));
     expect(
-      tester.getCenter(find.text('Next')).dy,
-      lessThan(tester.getCenter(find.text('Vorheriges Bild ansehen')).dy),
+      tester.getSize(main()).width,
+      390 - 2 * gmMSheetInset - gmTargetHero - gmMBoxInset,
     );
-    expect(find.byType(MomentsIcon), findsNWidgets(2));
+    handle.dispose();
+  });
+
+  testWidgets('a long word stays beside it, never under it', (tester) async {
+    await pump(tester, next: 'Nächstes Bild ansehen', width: 320);
+    final next = tester.getRect(main());
+    expect(next.left, greaterThan(tester.getRect(round()).right));
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('the row keeps the height of the longer of its two words', (
+    tester,
+  ) async {
+    const long = 'Weiter zum nächsten Bild ansehen';
+    await pump(tester, next: long, otherNext: 'Next');
+    final height = tester.getSize(main()).height;
+    expect(height, greaterThan(gmTargetHero + gmMLedge));
+    await pump(tester, otherNext: long);
+    expect(tester.getSize(main()).height, height);
   });
 }

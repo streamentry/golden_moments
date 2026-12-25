@@ -45,7 +45,7 @@ class MomentsHomeView extends StatelessWidget {
   final VoidCallback onForCarers;
 
   /// The 1-based round of an unfinished Today session; null when none is
-  /// saved. Then Continue replaces Start and Start today again is offered.
+  /// saved. Then Continue and Restart, in one row, replace Start.
   final int? todayRound;
 
   /// The name of the theme of the unfinished session's scene ("Music");
@@ -122,16 +122,27 @@ class MomentsHomeView extends StatelessWidget {
       ),
       const SizedBox(height: gmMSheetInset),
       if (round == null)
-        MomentsPrimaryButton(label: l10n.momentsStart, onTap: onStart)
+        MomentsPrimaryButton(
+          label: l10n.momentsStart,
+          icon: GmMIcon.play,
+          onTap: onStart,
+        )
       else ...[
         _RoundDots(round: round),
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(label: l10n.momentsContinue, onTap: onContinue),
-        const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: l10n.momentsStartTodayAgain,
-          onTap: onStartAgain,
-        ),
+        MomentsButtonRow(width: _room(MediaQuery.sizeOf(context)), [
+          MomentsRowButton(
+            main: true,
+            label: l10n.momentsContinue,
+            icon: GmMIcon.play,
+            onTap: onContinue,
+          ),
+          MomentsRowButton(
+            label: l10n.momentsRestart,
+            icon: GmMIcon.restart,
+            onTap: onStartAgain,
+          ),
+        ]),
       ],
       const SizedBox(height: gmMSheetInset),
       _activities(context),
@@ -405,29 +416,7 @@ class _RoundDots extends StatelessWidget {
     const total = todayRoundCount;
     return Row(
       children: [
-        ExcludeSemantics(
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (var i = 0; i < total; i++) ...[
-                if (i > 0) const SizedBox(width: gmMStackTight),
-                DecoratedBox(
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: i < round ? scheme.primary : null,
-                    border: Border.all(
-                      color: i < round
-                          ? scheme.primary
-                          : scheme.onSurfaceVariant,
-                      width: gmMStrokeControl,
-                    ),
-                  ),
-                  child: const SizedBox.square(dimension: gmMStack),
-                ),
-              ],
-            ],
-          ),
-        ),
+        MomentsRoundDots(current: round, total: total),
         const SizedBox(width: gmMStack),
         Flexible(
           child: MomentsCappedText(

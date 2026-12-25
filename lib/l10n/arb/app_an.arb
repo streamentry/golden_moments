@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Toz os idiomas",
   "momentsLanguageFound": "{count, plural, =1{1 idioma} other{{count} idiomas}}",
   "momentsLanguageNone": "No s’ha trobato garra idioma",
-  "momentsLanguageNoneBody": "Revisa a ortografía u borra a busca ta veyer toz os idiomas."
+  "momentsLanguageNoneBody": "Revisa a ortografía u borra a busca ta veyer toz os idiomas.",
+  "momentsCountOf": "{current} de {total}",
+  "momentsHome": "Inicio",
+  "momentsAllPictures": "Todas las imachens",
+  "momentsRestart": "Prenzipiar de nuevo"
 }

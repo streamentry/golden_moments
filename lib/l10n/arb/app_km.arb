@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ភាសាទាំងអស់",
   "momentsLanguageFound": "{count, plural, =1{ភាសា 1} other{ភាសា {count}}}",
   "momentsLanguageNone": "រកមិនឃើញភាសាទេ",
-  "momentsLanguageNoneBody": "ពិនិត្យអក្ខរាវិរុទ្ធ ឬសម្អាតការស្វែងរក ដើម្បីមើលភាសាទាំងអស់។"
+  "momentsLanguageNoneBody": "ពិនិត្យអក្ខរាវិរុទ្ធ ឬសម្អាតការស្វែងរក ដើម្បីមើលភាសាទាំងអស់។",
+  "momentsCountOf": "{current} ក្នុងចំណោម {total}",
+  "momentsHome": "ទំព័រដើម",
+  "momentsAllPictures": "រូបភាពទាំងអស់",
+  "momentsRestart": "ចាប់ផ្តើមឡើងវិញ"
 }

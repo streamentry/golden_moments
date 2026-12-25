@@ -120,14 +120,24 @@ class _MomentsLookViewState extends State<MomentsLookView> {
           ),
         ),
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(label: l10n.momentsLookAgain, onTap: _lookAgain),
-        const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: l10n.momentsChooseAnotherTheme,
-          onTap: widget.onChooseAnother,
+        MomentsPrimaryButton(
+          label: l10n.momentsLookAgain,
+          icon: GmMIcon.restart,
+          onTap: _lookAgain,
         ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(label: l10n.momentsGoHome, onTap: widget.onGoHome),
+        MomentsButtonRow([
+          MomentsRowButton(
+            label: l10n.momentsLibraryThemes,
+            icon: GmMIcon.themes,
+            onTap: widget.onChooseAnother,
+          ),
+          MomentsRowButton(
+            label: l10n.momentsHome,
+            icon: GmMIcon.home,
+            onTap: widget.onGoHome,
+          ),
+        ]),
       ];
     } else {
       children = [
@@ -150,6 +160,7 @@ class _MomentsLookViewState extends State<MomentsLookView> {
             action: MomentsOutlineButton(
               compact: true,
               label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              alternative: _ideaOpen ? l10n.momentsShow : l10n.momentsHide,
               onTap: () => setState(() => _ideaOpen = !_ideaOpen),
             ),
           ),
@@ -176,8 +187,14 @@ class _MomentsLookViewState extends State<MomentsLookView> {
         sceneFit: _ended ? BoxFit.cover : BoxFit.contain,
         sceneBackground: _ended ? null : gmMPlayerTextSecondary,
         sceneLabel: _ended ? null : picture.visibleSemanticLabel(l10n),
-        onBack: widget.onBack,
-        backLabel: l10n.commonBack,
+        // The end has Themes and Home among its own buttons.
+        topAction: _ended
+            ? null
+            : MomentsExitButton(
+                label: l10n.momentsLibraryThemes,
+                icon: GmMIcon.themes,
+                onTap: widget.onBack,
+              ),
         children: children,
       ),
     );

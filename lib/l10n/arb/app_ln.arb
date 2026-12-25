@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Nkota nyonso",
   "momentsLanguageFound": "{count, plural, =1{Lokota 1} other{Nkota {count}}}",
   "momentsLanguageNone": "Lokota ezwami te",
-  "momentsLanguageNoneBody": "Tala soki ekomami malamu, to longola boluki mpo na komona nkota nyonso."
+  "momentsLanguageNoneBody": "Tala soki ekomami malamu, to longola boluki mpo na komona nkota nyonso.",
+  "momentsCountOf": "{current} na {total}",
+  "momentsHome": "Ebandeli",
+  "momentsAllPictures": "Bililingi nyonso",
+  "momentsRestart": "Banda lisusu"
 }

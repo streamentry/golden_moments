@@ -365,32 +365,42 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
   /// One activity with the name it has on Home, or none when the moment is
   /// the carer's own.
   Widget? _activity(AppLocalizations l10n) {
-    MomentsCarerButton button(String label, VoidCallback onTap) =>
-        MomentsCarerButton(label: label, outlined: true, onTap: onTap);
+    MomentsCarerButton button(String label, GmMIcon icon, VoidCallback onTap) =>
+        MomentsCarerButton(
+          label: label,
+          icon: icon,
+          outlined: true,
+          onTap: onTap,
+        );
     return switch (widget.situation) {
       Situation.goHome || Situation.lateDay || Situation.hardToTalk => button(
         l10n.commonLookTogether,
+        GmMIcon.eye,
         () => _lookAtScenes(MomentsThemeActivity.lookTogether),
       ),
       Situation.sameQuestion ||
       Situation.saysNo ||
       Situation.nothingToDo => button(
         l10n.momentsPicturePairs,
+        GmMIcon.play,
         () => _lookAtScenes(MomentsThemeActivity.picturePairs),
       ),
       Situation.visit => switch (_photos) {
         null || FamilyPhotoState.some => button(
           l10n.momentsFamilyPhotos,
+          GmMIcon.photo,
           () => unawaited(_lookAtPhotos()),
         ),
         FamilyPhotoState.unreadable => button(
           l10n.momentsFamilyPhotos,
+          GmMIcon.photo,
           () => unawaited(_openPhotosPage()),
         ),
         FamilyPhotoState.none => _noted(
           l10n.momentsVisitNoPhotos,
           button(
             l10n.momentsAddFamilyPhotos,
+            GmMIcon.photo,
             () => unawaited(_openPhotosPage()),
           ),
         ),
@@ -398,6 +408,7 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
           l10n.momentsVisitPhotosHidden,
           button(
             l10n.momentsVisitChoosePhotos,
+            GmMIcon.photo,
             () => unawaited(_openPhotosPage()),
           ),
         ),
@@ -461,6 +472,7 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
             actions: [
               MomentsCarerButton(
                 label: l10n.commonTryAgain,
+                icon: GmMIcon.refresh,
                 onTap: () => unawaited(_read()),
               ),
             ],
@@ -509,10 +521,12 @@ class _MomentsSituationPageState extends State<MomentsSituationPage>
                   actions: [
                     MomentsCarerButton(
                       label: l10n.commonTryAgain,
+                      icon: GmMIcon.refresh,
                       onTap: () => unawaited(_choose(_note!.outcome)),
                     ),
                     MomentsCarerButton(
                       label: l10n.todayShare,
+                      icon: GmMIcon.share,
                       outlined: true,
                       onTap: () => unawaited(_shareAll()),
                     ),
@@ -667,6 +681,7 @@ class _MomentsNotesPageState extends State<MomentsNotesPage> {
       actions: [
         MomentsCarerButton(
           label: l10n.commonTryAgain,
+          icon: GmMIcon.refresh,
           onTap: () => unawaited(_load()),
         ),
       ],
@@ -702,6 +717,7 @@ class _MomentsNotesPageState extends State<MomentsNotesPage> {
       ),
     MomentsCarerButton(
       label: l10n.todayShare,
+      icon: GmMIcon.share,
       onTap: () => unawaited(_shareNotes(context, widget.share, notes)),
     ),
     const SizedBox(height: gmMStackTight),

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "සියලු භාෂා",
   "momentsLanguageFound": "{count, plural, =1{භාෂා 1} other{භාෂා {count}}}",
   "momentsLanguageNone": "භාෂාවක් හමු නොවීය",
-  "momentsLanguageNoneBody": "අක්ෂර වින්‍යාසය බලන්න, නැත්නම් සියලු භාෂා බැලීමට සෙවීම හිස් කරන්න."
+  "momentsLanguageNoneBody": "අක්ෂර වින්‍යාසය බලන්න, නැත්නම් සියලු භාෂා බැලීමට සෙවීම හිස් කරන්න.",
+  "momentsCountOf": "{total}න් {current}",
+  "momentsHome": "මුල් පිටුව",
+  "momentsAllPictures": "සියලු පින්තූර",
+  "momentsRestart": "නැවත ආරම්භ කරන්න"
 }

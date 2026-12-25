@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ဘာသာစကားအားလုံး",
   "momentsLanguageFound": "{count, plural, =1{ဘာသာစကား ၁ ခု} other{ဘာသာစကား {count} ခု}}",
   "momentsLanguageNone": "ဘာသာစကား ရှာမတွေ့ပါ",
-  "momentsLanguageNoneBody": "စာလုံးပေါင်းကို စစ်ပါ၊ သို့မဟုတ် ဘာသာစကားအားလုံး မြင်ရရန် ရှာထားတာကို ရှင်းပါ။"
+  "momentsLanguageNoneBody": "စာလုံးပေါင်းကို စစ်ပါ၊ သို့မဟုတ် ဘာသာစကားအားလုံး မြင်ရရန် ရှာထားတာကို ရှင်းပါ။",
+  "momentsCountOf": "{total} ခုအနက် {current}",
+  "momentsHome": "ပင်မစာမျက်နှာ",
+  "momentsAllPictures": "ပုံအားလုံး",
+  "momentsRestart": "အစကပြန်စပါ"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Lipuo tsohle",
   "momentsLanguageFound": "{count, plural, =1{Puo e le 1} other{Lipuo tse {count}}}",
   "momentsLanguageNone": "Ha ho puo e fumanoeng",
-  "momentsLanguageNoneBody": "Hlahloba mopeleto, kapa u hlakole patlo ho bona lipuo tsohle."
+  "momentsLanguageNoneBody": "Hlahloba mopeleto, kapa u hlakole patlo ho bona lipuo tsohle.",
+  "momentsCountOf": "{current} ho {total}",
+  "momentsHome": "Qalo",
+  "momentsAllPictures": "Litšoantšo tsohle",
+  "momentsRestart": "Qala hape"
 }

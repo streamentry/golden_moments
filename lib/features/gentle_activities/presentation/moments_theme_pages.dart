@@ -163,7 +163,8 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
                 image: FileImage(_photos.first.file),
                 onTap: () => unawaited(_openPhotos()),
               ),
-        onBack: () => Navigator.of(context).pop(),
+        fromCarer: widget.onDone != null,
+        onBack: widget.onDone ?? () => Navigator.of(context).pop(),
         onChoose: (scene) => _choose(context, scene),
       ),
     );

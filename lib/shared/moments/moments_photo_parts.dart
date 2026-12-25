@@ -6,18 +6,16 @@ import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// The upper part of a family photo's screen, for
-/// `MomentsSceneLayout.pictureArea`: Back at the start, [actions] at the end,
-/// and below them the photo, always whole. Nothing is drawn over it.
-///
-/// Actions that do not fit beside Back at large text go under one another.
+/// `MomentsSceneLayout.pictureArea`: the way out at the start, the round Look
+/// closer at the end, and below them the photo, always whole. Nothing is drawn
+/// over it.
 class MomentsPhotoArea extends StatelessWidget {
   const new({
     required this.photo,
     required this.spoken,
-    required this.backLabel,
-    required this.onBack,
-    required this.onPhotoTap,
-    required this.actions,
+    required this.exit,
+    required this.closerLabel,
+    required this.onCloser,
     super.key,
   });
 
@@ -25,13 +23,16 @@ class MomentsPhotoArea extends StatelessWidget {
 
   /// What a screen reader says for the photo.
   final String spoken;
-  final String backLabel;
-  final VoidCallback onBack;
 
-  /// A touch on the photo; one of [actions] does the same, so a screen reader
-  /// is not told about it twice.
-  final VoidCallback onPhotoTap;
-  final List<Widget> actions;
+  /// The way out (`MomentsExitButton`).
+  final Widget exit;
+
+  /// The spoken name of Look closer.
+  final String closerLabel;
+
+  /// Look closer; a touch on the photo does the same, so a screen reader is
+  /// not told about it twice.
+  final VoidCallback onCloser;
 
   @override
   Widget build(BuildContext context) {
@@ -53,22 +54,18 @@ class MomentsPhotoArea extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
             spacing: gmMStackTight,
             children: [
-              MomentsRoundIconButton(
-                icon: GmMIcon.arrowLeft,
-                label: backLabel,
-                onTap: onBack,
-              ),
               Expanded(
-                child: Wrap(
-                  alignment: WrapAlignment.end,
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  spacing: gmMStackTight,
-                  runSpacing: gmMStackTight,
-                  children: actions,
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: exit,
                 ),
+              ),
+              MomentsRoundIconButton(
+                icon: GmMIcon.expand,
+                label: closerLabel,
+                onTap: onCloser,
               ),
             ],
           ),
@@ -89,7 +86,7 @@ class MomentsPhotoArea extends StatelessWidget {
                         child: GestureDetector(
                           behavior: HitTestBehavior.opaque,
                           excludeFromSemantics: true,
-                          onTap: onPhotoTap,
+                          onTap: onCloser,
                           child: MomentsWholePhoto(photo),
                         ),
                       ),

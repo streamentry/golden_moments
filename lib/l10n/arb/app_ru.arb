@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Все языки",
   "momentsLanguageFound": "{count, plural, =1{1 язык} one{{count} язык} few{{count} языка} many{{count} языков} other{{count} языка}}",
   "momentsLanguageNone": "Язык не найден",
-  "momentsLanguageNoneBody": "Проверьте написание или очистите поиск, чтобы увидеть все языки."
+  "momentsLanguageNoneBody": "Проверьте написание или очистите поиск, чтобы увидеть все языки.",
+  "momentsCountOf": "{current} из {total}",
+  "momentsHome": "Главная",
+  "momentsAllPictures": "Все картинки",
+  "momentsRestart": "Заново"
 }

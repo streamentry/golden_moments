@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Бөтә телдәр",
   "momentsLanguageFound": "{count, plural, =1{1 тел} other{{count} тел}}",
   "momentsLanguageNone": "Тел табылманы",
-  "momentsLanguageNoneBody": "Яҙылышын тикшерегеҙ йәки бөтә телдәрҙе күреү өсөн эҙләүҙе таҙартығыҙ."
+  "momentsLanguageNoneBody": "Яҙылышын тикшерегеҙ йәки бөтә телдәрҙе күреү өсөн эҙләүҙе таҙартығыҙ.",
+  "momentsCountOf": "{current} / барыһы {total}",
+  "momentsHome": "Баш бит",
+  "momentsAllPictures": "Бөтә һүрәттәр",
+  "momentsRestart": "Яңынан башлау"
 }

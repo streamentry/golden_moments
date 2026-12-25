@@ -279,7 +279,6 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       key: ValueKey(key),
       pictures: pictures,
       sessionKey: key,
-      roundLabel: _roundLabel,
       keepPictureOrder: true,
       // Today: Continue on Home brings back this very layout.
       keepUntouchedBoard: widget.progressStore != null,
@@ -300,6 +299,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
     required String? title,
     required String idea,
     required String primary,
+    GmMIcon icon = GmMIcon.arrowRight,
     Widget? livePicture,
   }) {
     return MomentsPictureMomentView(
@@ -311,6 +311,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
       showIdeas: _showIdeas,
       idea: idea,
       primaryLabel: primary,
+      primaryIcon: icon,
       onPrimary: _next,
       onTakeBreak: () => unawaited(_takeBreak()),
       foil: widget.scene.soundAndMovement,
@@ -363,6 +364,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           primary: widget.progressStore != null
               ? l10n.momentsAllForToday
               : l10n.commonDone,
+          icon: GmMIcon.check,
         );
       case MomentsSceneStep.end:
         final cards = [
@@ -371,7 +373,7 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
         ];
         final another = widget.onPlayAnother;
         if (another != null) {
-          // Started from Home: Back to home, or one more scene.
+          // Started from Home: Home, or one more scene.
           return MomentsSessionEndView(
             scene: scene.full,
             foil: scene.soundAndMovement,
@@ -389,8 +391,10 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
             title: scene.endTitle(l10n),
             cards: cards,
             primaryLabel: l10n.commonDone,
+            primaryIcon: GmMIcon.check,
             onBackToHome: done,
             secondaryLabel: l10n.momentsChooseAnotherScene,
+            secondaryIcon: GmMIcon.themes,
             onOneMoreRound: () => Navigator.of(context).pop(),
           );
         }
@@ -400,9 +404,11 @@ class _MomentsScenePlayPageState extends State<MomentsScenePlayPage> {
           title: scene.endTitle(l10n),
           cards: cards,
           primaryLabel: l10n.momentsChooseAnotherScene,
+          primaryIcon: GmMIcon.themes,
           // The scene list is the screen underneath.
           onBackToHome: () => Navigator.of(context).pop(),
-          secondaryLabel: l10n.momentsBackToHome,
+          secondaryLabel: l10n.momentsHome,
+          secondaryIcon: GmMIcon.home,
           onOneMoreRound: () => Navigator.popUntil(context, (r) => r.isFirst),
         );
     }

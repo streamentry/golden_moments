@@ -55,6 +55,9 @@ ICON_ORDER = [
     ("alert",        "alert"),
     ("done",         "done"),
     ("expand",       "expand"),
+    # Buttons
+    ("play",         "play"),
+    ("themes",       "themes"),
 ]
 
 SUPPORTED_CMDS = frozenset("MLHVCAZ")

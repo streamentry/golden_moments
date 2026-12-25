@@ -15,7 +15,8 @@ export 'moments_equal_row.dart' show MomentsCardGrid, MomentsEqualRow;
 export 'moments_foil.dart';
 export 'moments_gallery.dart' show MomentsGallery;
 export 'moments_icon.dart' show GmMIcon, MomentsIcon;
-export 'moments_layout.dart' show MomentsFormFactor, MomentsStatusBar;
+export 'moments_layout.dart'
+    show MomentsFormFactor, MomentsStatusBar, momentsBottomInset;
 export 'moments_loading_widgets.dart' show MomentsPulseDots, MomentsSceneImage;
 export 'moments_motion.dart'
     show
@@ -34,6 +35,7 @@ export 'moments_widgets.dart'
         MomentsActivityRow,
         MomentsActivityTile,
         MomentsBulletText,
+        MomentsButtonRow,
         MomentsCappedText,
         MomentsCarerButton,
         MomentsCarerCard,
@@ -43,6 +45,7 @@ export 'moments_widgets.dart'
         MomentsCarerSwitchRow,
         MomentsChip,
         MomentsChoiceCard,
+        MomentsExitButton,
         MomentsFoilSceneCard,
         MomentsHiddenPictureRow,
         MomentsInterestTile,
@@ -54,12 +57,16 @@ export 'moments_widgets.dart'
         MomentsPhotosTile,
         MomentsPictureCard,
         MomentsPictureTile,
+        MomentsPlayBar,
         MomentsPrimaryButton,
         MomentsProgressBar,
         MomentsPromptBox,
         MomentsQuestionCard,
         MomentsReadingRow,
+        MomentsRound,
+        MomentsRoundDots,
         MomentsRoundIconButton,
+        MomentsRowButton,
         MomentsSearchField,
         MomentsSecondaryButton,
         MomentsSheet,
@@ -67,4 +74,6 @@ export 'moments_widgets.dart'
         MomentsThemeCard,
         MomentsThemeTile,
         MomentsTileState,
+        momentsLineWidth,
+        momentsTextHeight,
         momentsWordsFit;

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ทุกภาษา",
   "momentsLanguageFound": "{count, plural, =1{1 ภาษา} other{{count} ภาษา}}",
   "momentsLanguageNone": "ไม่พบภาษา",
-  "momentsLanguageNoneBody": "ตรวจตัวสะกด หรือล้างการค้นหาเพื่อดูทุกภาษา"
+  "momentsLanguageNoneBody": "ตรวจตัวสะกด หรือล้างการค้นหาเพื่อดูทุกภาษา",
+  "momentsCountOf": "{current} จาก {total}",
+  "momentsHome": "หน้าแรก",
+  "momentsAllPictures": "ภาพทั้งหมด",
+  "momentsRestart": "เริ่มใหม่"
 }

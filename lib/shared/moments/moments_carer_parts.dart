@@ -435,8 +435,8 @@ class MomentsSearchField extends StatelessWidget {
                   padding: const EdgeInsetsDirectional.only(end: gmMLedge),
                   child: IconButton(
                     constraints: const BoxConstraints.tightFor(
-                      width: gmTargetMin,
-                      height: gmTargetMin,
+                      width: gmTargetPrimary,
+                      height: gmTargetPrimary,
                     ),
                     tooltip: clearLabel,
                     onPressed: () {
@@ -570,30 +570,42 @@ class MomentsPictureCard extends StatelessWidget {
       outlineWidth: gmMStrokeHairline,
       radius: gmMRadiusTile,
       onTap: onTap,
-      padding: const EdgeInsets.fromLTRB(
+      // The heart's 56 touch area reaches the card's end edge; the picture
+      // and the words keep their own inset there.
+      padding: const EdgeInsetsDirectional.fromSTEB(
         gmMTileInset,
         gmMTileInset,
+        0,
         gmMTileInset,
-        gmMStack,
       ),
       semanticsLabel: [name, ?hidden, ?stateLabel].join(', '),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          picture,
-          const SizedBox(height: gmMStackTight),
+          Padding(
+            padding: const EdgeInsetsDirectional.only(end: gmMTileInset),
+            child: picture,
+          ),
+          const SizedBox(height: gmMLedge),
           ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: gmTargetMin),
+            constraints: const BoxConstraints(minHeight: gmTargetPrimary),
             child: Row(
               children: [
-                Expanded(child: words),
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: gmMLedge),
+                    child: words,
+                  ),
+                ),
                 if (onFavorite != null && hidden == null)
                   _Heart(
                     filled: favorite,
                     label: favoriteLabel ?? '',
                     onTap: onFavorite!,
-                  ),
+                  )
+                else
+                  const SizedBox(width: gmMTileInset),
               ],
             ),
           ),
@@ -814,7 +826,10 @@ class _Heart extends StatelessWidget {
       fill: scheme.surface.withValues(alpha: 0),
       pressedFill: scheme.primaryContainer,
       onTap: onTap,
-      minHeight: gmTargetMin,
+      // Drawn 44, touched on 56.
+      minHeight: gmMHeartSize,
+      minWidth: gmMHeartSize,
+      faceInset: (gmTargetPrimary - gmMHeartSize) / 2,
       toggled: filled,
       semanticsLabel: label,
       excludeChildSemantics: true,
@@ -1300,15 +1315,26 @@ class MomentsNoteRow extends StatelessWidget {
       child: TextButton(
         style: TextButton.styleFrom(
           foregroundColor: scheme.error,
-          minimumSize: const Size.square(gmTargetMin),
+          minimumSize: const Size.square(gmTargetPrimary),
           padding: EdgeInsets.symmetric(horizontal: large ? 0 : gmMStackTight),
         ),
         onPressed: onRemove,
-        child: MomentsCappedText(
-          removeLabel,
-          carer: true,
-          style: theme.textTheme.labelMedium?.copyWith(color: scheme.error),
-          cap: gmMCapLabel,
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          spacing: gmMStackTight,
+          children: [
+            MomentsIcon(GmMIcon.trash, color: scheme.error),
+            Flexible(
+              child: MomentsCappedText(
+                removeLabel,
+                carer: true,
+                style: theme.textTheme.labelMedium?.copyWith(
+                  color: scheme.error,
+                ),
+                cap: gmMCapLabel,
+              ),
+            ),
+          ],
         ),
       ),
     );

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ಎಲ್ಲಾ ಭಾಷೆಗಳು",
   "momentsLanguageFound": "{count, plural, =1{1 ಭಾಷೆ} other{{count} ಭಾಷೆಗಳು}}",
   "momentsLanguageNone": "ಯಾವ ಭಾಷೆಯೂ ಸಿಗಲಿಲ್ಲ",
-  "momentsLanguageNoneBody": "ಕಾಗುಣಿತವನ್ನು ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ಎಲ್ಲಾ ಭಾಷೆಗಳನ್ನು ನೋಡಲು ಹುಡುಕಾಟವನ್ನು ಅಳಿಸಿ."
+  "momentsLanguageNoneBody": "ಕಾಗುಣಿತವನ್ನು ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ಎಲ್ಲಾ ಭಾಷೆಗಳನ್ನು ನೋಡಲು ಹುಡುಕಾಟವನ್ನು ಅಳಿಸಿ.",
+  "momentsCountOf": "{total}ರಲ್ಲಿ {current}",
+  "momentsHome": "ಮುಖಪುಟ",
+  "momentsAllPictures": "ಎಲ್ಲಾ ಚಿತ್ರಗಳು",
+  "momentsRestart": "ಮತ್ತೆ ಆರಂಭಿಸಿ"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Totas las lengas",
   "momentsLanguageFound": "{count, plural, =1{1 lenga} other{{count} lengas}}",
   "momentsLanguageNone": "Cap de lenga pas trobada",
-  "momentsLanguageNoneBody": "Verificatz l'ortografia, o escafatz la recèrca per veire totas las lengas."
+  "momentsLanguageNoneBody": "Verificatz l'ortografia, o escafatz la recèrca per veire totas las lengas.",
+  "momentsCountOf": "{current} sus {total}",
+  "momentsHome": "Acuèlh",
+  "momentsAllPictures": "Totes los imatges",
+  "momentsRestart": "Tornar començar"
 }

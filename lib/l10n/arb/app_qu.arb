@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Llapa simikuna",
   "momentsLanguageFound": "{count, plural, =1{1 simi} other{{count} simi}}",
   "momentsLanguageNone": "Manam simi tarisqachu",
-  "momentsLanguageNoneBody": "Imayna qillqasqaykita qhaway, icha maskasqata qichuy llapa simikunata rikunaykipaq."
+  "momentsLanguageNoneBody": "Imayna qillqasqaykita qhaway, icha maskasqata qichuy llapa simikunata rikunaykipaq.",
+  "momentsCountOf": "{total}manta {current}",
+  "momentsHome": "Qallariy",
+  "momentsAllPictures": "Llapa rikch'akuna",
+  "momentsRestart": "Hukmanta qallariy"
 }

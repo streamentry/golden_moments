@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ທຸກພາສາ",
   "momentsLanguageFound": "{count, plural, =1{1 ພາສາ} other{{count} ພາສາ}}",
   "momentsLanguageNone": "ບໍ່ພົບພາສາ",
-  "momentsLanguageNoneBody": "ກວດການສະກົດຄຳ ຫຼື ລ້າງການຊອກຫາເພື່ອເບິ່ງທຸກພາສາ."
+  "momentsLanguageNoneBody": "ກວດການສະກົດຄຳ ຫຼື ລ້າງການຊອກຫາເພື່ອເບິ່ງທຸກພາສາ.",
+  "momentsCountOf": "{current} ຈາກ {total}",
+  "momentsHome": "ໜ້າຫຼັກ",
+  "momentsAllPictures": "ຮູບທັງໝົດ",
+  "momentsRestart": "ເລີ່ມໃໝ່"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alle språk",
   "momentsLanguageFound": "{count, plural, =1{1 språk} other{{count} språk}}",
   "momentsLanguageNone": "Fann ingen språk",
-  "momentsLanguageNoneBody": "Sjekk skrivemåten, eller tøm søket for å sjå alle språka."
+  "momentsLanguageNoneBody": "Sjekk skrivemåten, eller tøm søket for å sjå alle språka.",
+  "momentsCountOf": "{current} av {total}",
+  "momentsHome": "Framside",
+  "momentsAllPictures": "Alle bilete",
+  "momentsRestart": "Start på nytt"
 }

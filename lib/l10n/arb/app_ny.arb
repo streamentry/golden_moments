@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Zinenero zonse",
   "momentsLanguageFound": "{count, plural, =1{Chinenero 1} other{Zinenero {count}}}",
   "momentsLanguageNone": "Palibe chinenero chapezeka",
-  "momentsLanguageNoneBody": "Onani kalembedwe, kapena chotsani zofufuzidwa kuti muone zinenero zonse."
+  "momentsLanguageNoneBody": "Onani kalembedwe, kapena chotsani zofufuzidwa kuti muone zinenero zonse.",
+  "momentsCountOf": "{current} mwa {total}",
+  "momentsHome": "Koyambira",
+  "momentsAllPictures": "Zithunzi zonse",
+  "momentsRestart": "Yambaninso"
 }

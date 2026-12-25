@@ -1,11 +1,12 @@
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/shared/moments/moments_activity_marks.dart';
 import 'package:golden_moments/shared/moments/moments_icon.dart';
+import 'package:golden_moments/shared/moments/moments_step_buttons.dart';
 import 'package:golden_moments/shared/moments/moments_widgets.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Developer gallery for the Moments redesign: every shared widget and state
-/// and all 38 icons, in the player and carer areas, with a high-contrast
+/// and all 40 icons, in the player and carer areas, with a high-contrast
 /// switch.
 ///
 /// Shown only in a build with both `GM_REDESIGN` and `GM_GALLERY` set. Its
@@ -113,7 +114,44 @@ class _PlayerSamples extends StatelessWidget {
       child: MomentsSheet(
         children: [
           const _Heading('Primary button'),
-          MomentsPrimaryButton(label: 'Start', onTap: tap),
+          MomentsPrimaryButton(label: 'Start', icon: GmMIcon.play, onTap: tap),
+          const SizedBox(height: gmMStack),
+          const _Heading('Button rows and the step row'),
+          for (final row in [
+            [
+              MomentsRowButton(
+                main: true,
+                label: 'Continue',
+                icon: GmMIcon.play,
+                onTap: tap,
+              ),
+              MomentsRowButton(
+                label: 'Restart',
+                icon: GmMIcon.restart,
+                onTap: tap,
+              ),
+            ],
+            [
+              MomentsRowButton(
+                label: 'Themes',
+                icon: GmMIcon.themes,
+                onTap: tap,
+              ),
+              MomentsRowButton(label: 'Home', icon: GmMIcon.home, onTap: tap),
+            ],
+          ]) ...[
+            LayoutBuilder(
+              builder: (context, box) =>
+                  MomentsButtonRow(row, width: box.maxWidth),
+            ),
+            const SizedBox(height: gmMStack),
+          ],
+          MomentsStepButtons(
+            previousLabel: 'Previous',
+            nextLabel: 'Next',
+            onPrevious: tap,
+            onNext: tap,
+          ),
           const SizedBox(height: gmMStack),
           const _Heading('Secondary, outline and chips'),
           Wrap(
@@ -128,7 +166,8 @@ class _PlayerSamples extends StatelessWidget {
               ),
               MomentsOutlineButton(compact: true, label: 'Hide', onTap: tap),
               MomentsChip(label: 'For carers', icon: GmMIcon.carer, onTap: tap),
-              const MomentsChip(label: 'Round 1 of 3'),
+              const MomentsRoundDots(current: 1, total: 3),
+              const MomentsChip(label: 'Coming soon'),
             ],
           ),
           const SizedBox(height: gmMStack),

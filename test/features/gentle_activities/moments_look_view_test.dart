@@ -97,7 +97,7 @@ void main() {
       find.text('Ask: “What do you like about this picture?”'),
       findsOneWidget,
     );
-    expect(find.text('Previous'), findsOneWidget);
+    expect(find.bySemanticsLabel('Previous'), findsOneWidget);
     expect(find.text('Next'), findsOneWidget);
     // One filled action, and it is Next.
     expect(find.byType(MomentsPrimaryButton), findsOneWidget);
@@ -115,7 +115,7 @@ void main() {
     final handle = tester.ensureSemantics();
     await _pump(tester);
     expect(_previousEnabled(tester), isFalse);
-    await tester.tap(find.text('Previous'));
+    await tester.tap(find.bySemanticsLabel('Previous'));
     await tester.pump();
     expect(find.text('In the garden · 1 of 3'), findsOneWidget);
 
@@ -125,7 +125,7 @@ void main() {
     expect(find.text('Ask: “What catches your eye?”'), findsOneWidget);
     expect(_previousEnabled(tester), isTrue);
 
-    await tester.tap(find.text('Previous'));
+    await tester.tap(find.bySemanticsLabel('Previous'));
     await tester.pump();
     expect(find.text('In the garden · 1 of 3'), findsOneWidget);
     handle.dispose();
@@ -187,13 +187,13 @@ void main() {
     final handle = tester.ensureSemantics();
     await _pump(tester);
     expect(find.bySemanticsLabel('Sunflower'), findsOneWidget);
-    final back = tester.getSemantics(find.bySemanticsLabel('Back'));
+    final back = tester.getSemantics(find.text('Themes'));
     expect(back.flagsCollection.isButton, isTrue);
     expect(
-      tester.getSize(find.byType(MomentsRoundIconButton)).shortestSide,
-      greaterThanOrEqualTo(60),
+      tester.getSize(find.byType(MomentsExitButton)).shortestSide,
+      greaterThanOrEqualTo(gmTargetPrimary),
     );
-    await tester.tap(find.byType(MomentsRoundIconButton));
+    await tester.tap(find.byType(MomentsExitButton));
     expect(_calls, ['back']);
     await tester.tap(find.text('Next'));
     await tester.pump();
@@ -209,8 +209,8 @@ void main() {
       await _toEnd(tester);
       expect(find.text('That’s all the garden pictures.'), findsOneWidget);
       expect(find.text('Look again'), findsOneWidget);
-      expect(find.text('Choose another theme'), findsOneWidget);
-      expect(find.text('Go home'), findsOneWidget);
+      expect(find.text('Themes'), findsOneWidget);
+      expect(find.text('Home'), findsOneWidget);
       expect(find.text('Next'), findsNothing);
       expect(find.textContaining(' of 3'), findsNothing);
       expect(find.byType(MomentsPrimaryButton), findsOneWidget);
@@ -248,8 +248,8 @@ void main() {
     testWidgets('the other two actions call back', (tester) async {
       await _pump(tester);
       await _toEnd(tester);
-      await tester.tap(find.text('Choose another theme'));
-      await tester.tap(find.text('Go home'));
+      await tester.tap(find.text('Themes'));
+      await tester.tap(find.text('Home'));
       expect(_calls, ['another', 'home']);
     });
   });
@@ -260,27 +260,22 @@ void main() {
     await _toEndVi(tester);
     expect(find.text('Đã xem hết ảnh garden.'), findsOneWidget);
     expect(find.text('Xem lại'), findsOneWidget);
-    expect(find.text('Chọn chủ đề khác'), findsOneWidget);
+    expect(find.text('Chủ đề'), findsOneWidget);
   });
 
-  testWidgets('Previous and Next sit side by side while the words fit, and '
-      'stack with Next on top on a narrow screen at 200%', (tester) async {
+  testWidgets('Previous and Next stay side by side, also on a narrow '
+      'screen at 200%', (tester) async {
     for (final scale in [1.0, 2.0]) {
       await _pump(tester, textScale: scale);
       expect(
-        tester.getCenter(find.text('Previous')).dy,
+        tester.getCenter(find.bySemanticsLabel('Previous')).dy,
         closeTo(tester.getCenter(find.text('Next')).dy, 12),
       );
     }
     await _pump(tester, textScale: 2, size: const Size(320, 568));
-    await tester.scrollUntilVisible(
-      find.text('Previous'),
-      100,
-      scrollable: find.byType(Scrollable).first,
-    );
     expect(
-      tester.getTopLeft(find.text('Next')).dy,
-      lessThan(tester.getTopLeft(find.text('Previous')).dy),
+      tester.getCenter(find.bySemanticsLabel('Previous')).dy,
+      closeTo(tester.getCenter(find.text('Next')).dy, 12),
     );
   });
 
@@ -294,7 +289,7 @@ void main() {
       expect(prompt.width, lessThanOrEqualTo(gmMTabletSheetWidth));
       expect(prompt.center.dx, closeTo(410, 1));
       expect(next.center.dx, greaterThan(410));
-      final back = tester.getRect(find.byType(MomentsRoundIconButton));
+      final back = tester.getRect(find.byType(MomentsExitButton));
       expect(back.left, lessThan(40));
       // A 560 sheet docked at the bottom centre; the picture above it.
       final sheet = tester.getRect(find.byType(MomentsSheet));
@@ -308,7 +303,7 @@ void main() {
       tester,
     ) async {
       await _pump(tester, size: const Size(1180, 820));
-      final back = tester.getRect(find.byType(MomentsRoundIconButton));
+      final back = tester.getRect(find.byType(MomentsExitButton));
       expect(back.left, lessThan(40));
       expect(back.right, lessThan(590));
       final prompt = tester.getRect(find.byType(MomentsPromptBox));
@@ -316,7 +311,7 @@ void main() {
       expect(prompt.width, lessThanOrEqualTo(gmMTabletSideColumn));
       // Same order as on a phone: count, idea, then Previous and Next.
       final count = tester.getRect(find.textContaining('1 of 3'));
-      final previous = tester.getRect(find.text('Previous'));
+      final previous = tester.getRect(find.bySemanticsLabel('Previous'));
       expect(count.top, lessThan(prompt.top));
       expect(previous.top, greaterThan(prompt.bottom));
       // Next works from the right half.
@@ -366,11 +361,11 @@ void main() {
           await _toEnd(tester);
           expect(tester.takeException(), isNull);
           await tester.scrollUntilVisible(
-            find.text('Go home'),
+            find.text('Home'),
             100,
             scrollable: find.byType(Scrollable).first,
           );
-          expect(find.text('Go home').hitTestable(), findsOneWidget);
+          expect(find.text('Home').hitTestable(), findsOneWidget);
         });
       }
     }

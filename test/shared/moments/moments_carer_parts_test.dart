@@ -166,7 +166,7 @@ void main() {
       handle.dispose();
     });
 
-    testWidgets('search clears with one 48 button that is there only when '
+    testWidgets('search clears with one 56 button that is there only when '
         'something is typed', (tester) async {
       final controller = TextEditingController();
       addTearDown(controller.dispose);
@@ -187,7 +187,7 @@ void main() {
       expect(tester.getSize(find.byType(TextField)), before);
       expect(
         tester.getSize(find.byType(IconButton)),
-        const Size.square(gmTargetMin),
+        const Size.square(gmTargetPrimary),
       );
       await tester.tap(find.byTooltip('Clear'));
       await tester.pumpAndSettle();
@@ -248,8 +248,8 @@ void main() {
         Tristate.isTrue,
       );
       final target = tester.getSize(heart);
-      expect(target.width, greaterThanOrEqualTo(gmTargetMin));
-      expect(target.height, greaterThanOrEqualTo(gmTargetMin));
+      expect(target.width, greaterThanOrEqualTo(gmTargetPrimary));
+      expect(target.height, greaterThanOrEqualTo(gmTargetPrimary));
       await tester.tap(heart);
       expect((opened, hearts), (0, 1));
       await tester.tap(find.text('Pond'));

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Barcha tillar",
   "momentsLanguageFound": "{count, plural, =1{1 ta til} other{{count} ta til}}",
   "momentsLanguageNone": "Til topilmadi",
-  "momentsLanguageNoneBody": "Yozilishini tekshiring yoki barcha tillarni koʻrish uchun qidiruvni tozalang."
+  "momentsLanguageNoneBody": "Yozilishini tekshiring yoki barcha tillarni koʻrish uchun qidiruvni tozalang.",
+  "momentsCountOf": "{current} / {total}",
+  "momentsHome": "Bosh sahifa",
+  "momentsAllPictures": "Barcha rasmlar",
+  "momentsRestart": "Qaytadan boshlash"
 }

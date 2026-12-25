@@ -990,5 +990,9 @@
   "momentsLanguageAll": "すべての言語",
   "momentsLanguageFound": "{count, plural, =1{1言語} other{{count}言語}}",
   "momentsLanguageNone": "言語が見つかりません",
-  "momentsLanguageNoneBody": "つづりを確認するか、検索を消去してすべての言語を表示してください。"
+  "momentsLanguageNoneBody": "つづりを確認するか、検索を消去してすべての言語を表示してください。",
+  "momentsCountOf": "{current} / {total}",
+  "momentsHome": "ホーム",
+  "momentsAllPictures": "すべての絵",
+  "momentsRestart": "最初から"
 }

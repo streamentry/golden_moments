@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ሁሉም ቋንቋዎች",
   "momentsLanguageFound": "{count, plural, =1{1 ቋንቋ} other{{count} ቋንቋዎች}}",
   "momentsLanguageNone": "ምንም ቋንቋ አልተገኘም",
-  "momentsLanguageNoneBody": "የፊደል አጻጻፉን ያረጋግጡ ወይም ሁሉንም ቋንቋዎች ለማየት ፍለጋውን ያጽዱ።"
+  "momentsLanguageNoneBody": "የፊደል አጻጻፉን ያረጋግጡ ወይም ሁሉንም ቋንቋዎች ለማየት ፍለጋውን ያጽዱ።",
+  "momentsCountOf": "{current} ከ{total}",
+  "momentsHome": "መነሻ ገጽ",
+  "momentsAllPictures": "ሁሉም ስዕሎች",
+  "momentsRestart": "እንደገና ይጀምሩ"
 }

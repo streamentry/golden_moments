@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alle Sprachen",
   "momentsLanguageFound": "{count, plural, =1{1 Sprache} other{{count} Sprachen}}",
   "momentsLanguageNone": "Keine Sprache gefunden",
-  "momentsLanguageNoneBody": "Prüfen Sie die Schreibweise oder löschen Sie die Suche, um alle Sprachen zu sehen."
+  "momentsLanguageNoneBody": "Prüfen Sie die Schreibweise oder löschen Sie die Suche, um alle Sprachen zu sehen.",
+  "momentsCountOf": "{current} von {total}",
+  "momentsHome": "Startseite",
+  "momentsAllPictures": "Alle Bilder",
+  "momentsRestart": "Von vorn"
 }

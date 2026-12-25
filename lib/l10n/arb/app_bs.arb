@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Svi jezici",
   "momentsLanguageFound": "{count, plural, =1{1 jezik} one{{count} jezik} few{{count} jezika} other{{count} jezika}}",
   "momentsLanguageNone": "Nijedan jezik nije pronađen",
-  "momentsLanguageNoneBody": "Provjerite pravopis ili obrišite pretragu da vidite sve jezike."
+  "momentsLanguageNoneBody": "Provjerite pravopis ili obrišite pretragu da vidite sve jezike.",
+  "momentsCountOf": "{current} od {total}",
+  "momentsHome": "Početak",
+  "momentsAllPictures": "Sve slike",
+  "momentsRestart": "Počni ispočetka"
 }

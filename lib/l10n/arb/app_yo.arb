@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Gbogbo èdè",
   "momentsLanguageFound": "{count, plural, =1{Èdè 1} other{Èdè {count}}}",
   "momentsLanguageNone": "A kò rí èdè kankan",
-  "momentsLanguageNoneBody": "Ẹ yẹ bí ẹ ṣe kọ ọ́ wò, tàbí kí ẹ pa ohun tí ẹ wá rẹ́ láti rí gbogbo èdè."
+  "momentsLanguageNoneBody": "Ẹ yẹ bí ẹ ṣe kọ ọ́ wò, tàbí kí ẹ pa ohun tí ẹ wá rẹ́ láti rí gbogbo èdè.",
+  "momentsCountOf": "{current} nínú {total}",
+  "momentsHome": "Ìbẹ̀rẹ̀",
+  "momentsAllPictures": "Gbogbo àwòrán",
+  "momentsRestart": "Bẹ̀rẹ̀ lẹ́ẹ̀kan sí i"
 }

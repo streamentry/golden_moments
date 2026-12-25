@@ -14,6 +14,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/moments_s
 import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/today_session_page.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -104,6 +105,7 @@ Widget _moment({required bool showIdeas}) => Builder(
     title: context.l10n.momentsRosesTogether,
     idea: context.l10n.momentsIdeaRoses,
     primaryLabel: context.l10n.momentsNextRound,
+    primaryIcon: GmMIcon.arrowRight,
     onPrimary: () {},
     onTakeBreak: () {},
     showIdeas: showIdeas,

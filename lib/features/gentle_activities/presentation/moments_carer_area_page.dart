@@ -171,8 +171,9 @@ class _MomentsCarerAreaPageState extends State<MomentsCarerAreaPage> {
         MediaQuery.sizeOf(context).width >= gmMSplitMinWidth;
     final list = MomentsCarerScaffold(
       title: l10n.momentsCarerArea,
-      topEnd: MomentsCarerTextButton(
-        label: l10n.commonDone,
+      topStart: MomentsCarerTextButton(
+        label: l10n.momentsHome,
+        icon: GmMIcon.home,
         // Straight Home, whatever is open in the right pane.
         onTap: () => Navigator.of(context).pop(),
       ),

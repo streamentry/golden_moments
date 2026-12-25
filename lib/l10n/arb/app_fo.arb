@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Øll mál",
   "momentsLanguageFound": "{count, plural, =1{1 mál} other{{count} mál}}",
   "momentsLanguageNone": "Einki mál funnið",
-  "momentsLanguageNoneBody": "Kanna stavingina, ella rudda leitingina fyri at síggja øll mál."
+  "momentsLanguageNoneBody": "Kanna stavingina, ella rudda leitingina fyri at síggja øll mál.",
+  "momentsCountOf": "{current} av {total}",
+  "momentsHome": "Byrjan",
+  "momentsAllPictures": "Allar myndir",
+  "momentsRestart": "Byrja av nýggjum"
 }

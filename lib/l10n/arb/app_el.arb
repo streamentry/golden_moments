@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Όλες οι γλώσσες",
   "momentsLanguageFound": "{count, plural, =1{1 γλώσσα} other{{count} γλώσσες}}",
   "momentsLanguageNone": "Δεν βρέθηκε γλώσσα",
-  "momentsLanguageNoneBody": "Ελέγξτε την ορθογραφία ή καθαρίστε την αναζήτηση για να δείτε όλες τις γλώσσες."
+  "momentsLanguageNoneBody": "Ελέγξτε την ορθογραφία ή καθαρίστε την αναζήτηση για να δείτε όλες τις γλώσσες.",
+  "momentsCountOf": "{current} από {total}",
+  "momentsHome": "Αρχική",
+  "momentsAllPictures": "Όλες οι εικόνες",
+  "momentsRestart": "Από την αρχή"
 }

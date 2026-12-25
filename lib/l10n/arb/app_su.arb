@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Sadaya basa",
   "momentsLanguageFound": "{count, plural, =1{1 basa} other{{count} basa}}",
   "momentsLanguageNone": "Basa teu kapendak",
-  "momentsLanguageNoneBody": "Parios éjahanna, atanapi kosongkeun panéangan kanggo ningali sadaya basa."
+  "momentsLanguageNoneBody": "Parios éjahanna, atanapi kosongkeun panéangan kanggo ningali sadaya basa.",
+  "momentsCountOf": "{current} tina {total}",
+  "momentsHome": "Kaca utama",
+  "momentsAllPictures": "Sadaya gambar",
+  "momentsRestart": "Mimitian deui"
 }

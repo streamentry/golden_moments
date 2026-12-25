@@ -6,9 +6,9 @@ import 'package:material_ui/material_ui.dart';
 
 /// The Moments "Take a break" screen (`GM_REDESIGN`).
 ///
-/// A calm scene, "Having a rest.", Carry on and Go home. No warning, no
-/// timer and nothing is lost. In a Today session it also says which round is
-/// waiting ([round]) and offers "Start this round again" ([onStartRoundAgain]);
+/// A calm scene, "Having a rest.", Continue and Home. No warning, no timer
+/// and nothing is lost. In a Today session it also says which round is
+/// waiting ([round]) and offers Restart beside Home ([onStartRoundAgain]);
 /// outside Today there is no line under the title and no restart. The
 /// [scene] is the picture of what was being played (the round's scene or the
 /// theme's cover). The caller wraps it in the player theme and owns the
@@ -68,16 +68,25 @@ class MomentsBreakView extends StatelessWidget {
           ),
         ],
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(label: l10n.momentsCarryOn, onTap: onCarryOn),
-        if (onStartRoundAgain != null) ...[
-          const SizedBox(height: gmMBoxInset),
-          MomentsOutlineButton(
-            label: l10n.momentsStartRoundAgain,
-            onTap: onStartRoundAgain,
-          ),
-        ],
+        MomentsPrimaryButton(
+          label: l10n.momentsContinue,
+          icon: GmMIcon.play,
+          onTap: onCarryOn,
+        ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(label: l10n.momentsGoHome, onTap: onGoHome),
+        MomentsButtonRow([
+          if (onStartRoundAgain != null)
+            MomentsRowButton(
+              label: l10n.momentsRestart,
+              icon: GmMIcon.restart,
+              onTap: onStartRoundAgain,
+            ),
+          MomentsRowButton(
+            label: l10n.momentsHome,
+            icon: GmMIcon.home,
+            onTap: onGoHome,
+          ),
+        ]),
       ],
     );
   }

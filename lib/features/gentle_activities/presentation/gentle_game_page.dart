@@ -34,7 +34,6 @@ class GentleGamePage extends StatefulWidget {
     this.ideasStore = const ConversationIdeasStore(),
     this.sessionStore = const GentleSessionStore(),
     this.sessionKey = 'starter',
-    this.roundLabel,
     this.onRoundFinished,
     this.onBoardComplete,
     this.keepUntouchedBoard = false,
@@ -61,9 +60,6 @@ class GentleGamePage extends StatefulWidget {
 
   /// Separates saved boards by picture source (starter vs family photos).
   final String sessionKey;
-
-  /// Today session (Moments only): the chip "Round 1 of 3" in the top row.
-  final String? roundLabel;
 
   /// Today session (Moments only): when set, a finished board offers one
   /// "Carry on" that clears the round's saved board and calls this, instead
@@ -652,7 +648,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         showIdeas: _showIdeas,
         onPlayAgain: _restart,
         onChooseAnotherTheme: () => Navigator.of(context).maybePop(),
-        onBack: () => Navigator.of(context).maybePop(),
+        onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
       );
     } else {
       screen = MomentsPairsView(
@@ -668,7 +664,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         onToggleIdea: () => setState(() => _ideaOpen = !ideaOpen),
         onPlayAgain: _restart,
         onDone: () => Navigator.of(context).maybePop(),
-        roundLabel: widget.roundLabel,
+        round: widget.breakRound,
         // A finished board in a Today round carries on to its moment; in a
         // theme it carries on to the scene that ends it.
         onCarryOn: today

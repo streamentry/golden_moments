@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Öll tungumál",
   "momentsLanguageFound": "{count, plural, =1{1 tungumál} other{{count} tungumál}}",
   "momentsLanguageNone": "Ekkert tungumál fannst",
-  "momentsLanguageNoneBody": "Athugaðu stafsetninguna eða hreinsaðu leitina til að sjá öll tungumál."
+  "momentsLanguageNoneBody": "Athugaðu stafsetninguna eða hreinsaðu leitina til að sjá öll tungumál.",
+  "momentsCountOf": "{current} af {total}",
+  "momentsHome": "Upphaf",
+  "momentsAllPictures": "Allar myndir",
+  "momentsRestart": "Byrja aftur"
 }

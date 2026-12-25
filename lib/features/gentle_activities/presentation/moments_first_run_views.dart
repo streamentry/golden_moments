@@ -261,12 +261,19 @@ class MomentsPrivacyView extends StatelessWidget {
           cap: gmMCapBody,
         ),
         const SizedBox(height: gmMSheetInset),
-        MomentsPrimaryButton(label: l10n.momentsStartPlaying, onTap: onStart),
-        const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: l10n.momentsAddFamilyPhotos,
-          onTap: onAddPhotos,
+        MomentsPrimaryButton(
+          label: l10n.momentsStartPlaying,
+          icon: GmMIcon.play,
+          onTap: onStart,
         ),
+        const SizedBox(height: gmMBoxInset),
+        MomentsButtonRow([
+          MomentsRowButton(
+            label: l10n.momentsAddFamilyPhotos,
+            icon: GmMIcon.photo,
+            onTap: onAddPhotos,
+          ),
+        ]),
       ],
     );
   }

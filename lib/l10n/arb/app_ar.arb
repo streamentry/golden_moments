@@ -990,5 +990,9 @@
   "momentsLanguageAll": "كل اللغات",
   "momentsLanguageFound": "{count, plural, =1{لغة واحدة} two{لغتان} few{{count} لغات} many{{count} لغة} other{{count} لغة}}",
   "momentsLanguageNone": "لم يُعثر على لغة",
-  "momentsLanguageNoneBody": "تحقّق من الكتابة، أو امسح البحث لرؤية كل اللغات."
+  "momentsLanguageNoneBody": "تحقّق من الكتابة، أو امسح البحث لرؤية كل اللغات.",
+  "momentsCountOf": "{current} من {total}",
+  "momentsHome": "الرئيسية",
+  "momentsAllPictures": "كل الصور",
+  "momentsRestart": "ابدأ من جديد"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ਸਾਰੀਆਂ ਭਾਸ਼ਾਵਾਂ",
   "momentsLanguageFound": "{count, plural, =1{1 ਭਾਸ਼ਾ} other{{count} ਭਾਸ਼ਾਵਾਂ}}",
   "momentsLanguageNone": "ਕੋਈ ਭਾਸ਼ਾ ਨਹੀਂ ਮਿਲੀ",
-  "momentsLanguageNoneBody": "ਸ਼ਬਦ-ਜੋੜ ਦੇਖੋ, ਜਾਂ ਹਰ ਭਾਸ਼ਾ ਦੇਖਣ ਲਈ ਖੋਜ ਸਾਫ਼ ਕਰੋ।"
+  "momentsLanguageNoneBody": "ਸ਼ਬਦ-ਜੋੜ ਦੇਖੋ, ਜਾਂ ਹਰ ਭਾਸ਼ਾ ਦੇਖਣ ਲਈ ਖੋਜ ਸਾਫ਼ ਕਰੋ।",
+  "momentsCountOf": "{total} ਵਿੱਚੋਂ {current}",
+  "momentsHome": "ਮੁੱਖ ਪੰਨਾ",
+  "momentsAllPictures": "ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ",
+  "momentsRestart": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ"
 }

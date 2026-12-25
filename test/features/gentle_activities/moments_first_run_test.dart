@@ -654,11 +654,11 @@ void main() {
     await tester.tap(find.bySemanticsLabel('Take a break'));
     await tester.pumpAndSettle();
     expect(find.text('Having a rest.'), findsOneWidget);
-    await _tap(tester, 'Go home');
+    await _tap(tester, 'Home');
     expect(find.byType(TodaySessionPage), findsNothing);
     // Home is back with the unfinished session, not the fresh Start state.
     expect(find.text('Continue'), findsOneWidget);
-    expect(find.text('Start today again'), findsOneWidget);
+    expect(find.text('Restart'), findsOneWidget);
     expect(find.text('Start'), findsNothing);
   }, skip: !gmRedesign);
 
@@ -696,7 +696,7 @@ void main() {
         );
         await tester.pump(const Duration(milliseconds: 100));
       }
-      await tester.tap(find.text('Start today again'));
+      await tester.tap(find.text('Restart'));
       for (var i = 0; i < 10; i++) {
         await tester.pump(const Duration(milliseconds: 100));
       }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Visas valodas",
   "momentsLanguageFound": "{count, plural, zero{{count} valodu} =1{1 valoda} one{{count} valoda} other{{count} valodas}}",
   "momentsLanguageNone": "Valoda nav atrasta",
-  "momentsLanguageNoneBody": "Pārbaudiet pareizrakstību vai notīriet meklēšanu, lai redzētu visas valodas."
+  "momentsLanguageNoneBody": "Pārbaudiet pareizrakstību vai notīriet meklēšanu, lai redzētu visas valodas.",
+  "momentsCountOf": "{current} no {total}",
+  "momentsHome": "Sākums",
+  "momentsAllPictures": "Visi attēli",
+  "momentsRestart": "Sākt no jauna"
 }

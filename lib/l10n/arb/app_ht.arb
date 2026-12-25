@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Tout lang yo",
   "momentsLanguageFound": "{count, plural, =1{1 lang} other{{count} lang}}",
   "momentsLanguageNone": "Nou pa jwenn okenn lang",
-  "momentsLanguageNoneBody": "Verifye òtograf la, oswa efase rechèch la pou wè tout lang yo."
+  "momentsLanguageNoneBody": "Verifye òtograf la, oswa efase rechèch la pou wè tout lang yo.",
+  "momentsCountOf": "{current} sou {total}",
+  "momentsHome": "Kòmansman",
+  "momentsAllPictures": "Tout foto yo",
+  "momentsRestart": "Kòmanse ankò"
 }

@@ -990,5 +990,9 @@
   "momentsLanguageAll": "എല്ലാ ഭാഷകളും",
   "momentsLanguageFound": "{count, plural, =1{1 ഭാഷ} other{{count} ഭാഷകൾ}}",
   "momentsLanguageNone": "ഭാഷയൊന്നും കണ്ടെത്തിയില്ല",
-  "momentsLanguageNoneBody": "അക്ഷരത്തെറ്റുണ്ടോ എന്ന് നോക്കൂ, അല്ലെങ്കിൽ എല്ലാ ഭാഷകളും കാണാൻ തിരച്ചിൽ മായ്ക്കൂ."
+  "momentsLanguageNoneBody": "അക്ഷരത്തെറ്റുണ്ടോ എന്ന് നോക്കൂ, അല്ലെങ്കിൽ എല്ലാ ഭാഷകളും കാണാൻ തിരച്ചിൽ മായ്ക്കൂ.",
+  "momentsCountOf": "ആകെ {total}-ൽ {current}",
+  "momentsHome": "ഹോം",
+  "momentsAllPictures": "എല്ലാ ചിത്രങ്ങളും",
+  "momentsRestart": "വീണ്ടും തുടങ്ങൂ"
 }

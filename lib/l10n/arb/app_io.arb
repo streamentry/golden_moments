@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Omna lingui",
   "momentsLanguageFound": "{count, plural, =1{1 linguo} other{{count} lingui}}",
   "momentsLanguageNone": "Nula linguo trovita",
-  "momentsLanguageNoneBody": "Kontrolez l’espelado, od efacez la sercho por vidar omna lingui."
+  "momentsLanguageNoneBody": "Kontrolez l’espelado, od efacez la sercho por vidar omna lingui.",
+  "momentsCountOf": "{current} de {total}",
+  "momentsHome": "Chefa pagino",
+  "momentsAllPictures": "Omna pikturi",
+  "momentsRestart": "Komencez itere"
 }

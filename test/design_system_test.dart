@@ -1040,6 +1040,8 @@ void main() {
         'moments-loading-name-bottom-tablet-landscape':
             gmMLoadingNameBottomTabletLandscape,
         'moments-pulse-dot': gmMPulseDotSize,
+        'moments-home-bar-room': gmMHomeBarRoom,
+        'moments-heart': gmMHeartSize,
       };
       for (final MapEntry(:key, :value) in expected.entries) {
         expect(sp(key), value, reason: '$key drifted from its Dart constant');

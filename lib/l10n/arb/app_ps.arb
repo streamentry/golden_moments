@@ -990,5 +990,9 @@
   "momentsLanguageAll": "ټولې ژبې",
   "momentsLanguageFound": "{count, plural, =1{1 ژبه} other{{count} ژبې}}",
   "momentsLanguageNone": "هېڅ ژبه ونه موندل شوه",
-  "momentsLanguageNoneBody": "املا وګورئ، یا لټون پاک کړئ چې ټولې ژبې ووینئ."
+  "momentsLanguageNoneBody": "املا وګورئ، یا لټون پاک کړئ چې ټولې ژبې ووینئ.",
+  "momentsCountOf": "له {total} څخه {current}",
+  "momentsHome": "کور پاڼه",
+  "momentsAllPictures": "ټول انځورونه",
+  "momentsRestart": "بیا پیل کړئ"
 }

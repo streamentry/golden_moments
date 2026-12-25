@@ -29,7 +29,6 @@ final List<ActivityPicture> _round1 = [
 ];
 
 Widget _app({
-  String? roundLabel,
   VoidCallback? onRoundFinished,
   bool keepPictureOrder = false,
   String sessionKey = 'today-round-1',
@@ -44,7 +43,6 @@ Widget _app({
   home: GentleGamePage(
     pictures: pictures ?? _round1,
     sessionKey: sessionKey,
-    roundLabel: roundLabel,
     onRoundFinished: onRoundFinished,
     keepPictureOrder: keepPictureOrder,
     breakRound: breakRound,
@@ -140,8 +138,8 @@ void main() {
   testWidgets('without the new options the board is unchanged', (tester) async {
     await tester.pumpWidget(_app());
     await tester.pumpAndSettle();
-    expect(find.text('Round 1 of 3'), findsNothing);
-    expect(find.text('Carry on'), findsNothing);
+    expect(find.text('1 of 3'), findsNothing);
+    expect(find.text('Continue'), findsNothing);
   });
 
   // The Moments view is chosen when the app is built with
@@ -158,26 +156,26 @@ void main() {
       var finished = 0;
       await tester.pumpWidget(
         _app(
-          roundLabel: 'Round 1 of 3',
+          breakRound: 1,
           onRoundFinished: () => finished++,
           keepPictureOrder: true,
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Round 1 of 3'), findsOneWidget);
-      expect(find.text('Carry on'), findsNothing);
+      expect(find.text('1 of 3'), findsOneWidget);
+      expect(find.text('Continue'), findsNothing);
 
       await _findPair(tester, 'Rose');
-      expect(find.text('Carry on'), findsNothing);
+      expect(find.text('Continue'), findsNothing);
       await _findPair(tester, 'Watering can');
       await tester.pumpAndSettle();
-      expect(find.text('Carry on'), findsOneWidget);
+      expect(find.text('Continue'), findsOneWidget);
       expect(find.text('Play again'), findsNothing);
       expect(find.text('Done for now'), findsNothing);
       // Never advances by itself.
       expect(finished, 0);
 
-      await tester.tap(find.text('Carry on'));
+      await tester.tap(find.text('Continue'));
       await tester.pumpAndSettle();
       expect(finished, 1);
       handle.dispose();
@@ -191,11 +189,7 @@ void main() {
       addTearDown(tester.view.reset);
       const store = GentleSessionStore();
       await tester.pumpWidget(
-        _app(
-          roundLabel: 'Round 1 of 3',
-          onRoundFinished: () {},
-          keepPictureOrder: true,
-        ),
+        _app(breakRound: 1, onRoundFinished: () {}, keepPictureOrder: true),
       );
       await tester.pumpAndSettle();
       await _findPair(tester, 'Rose');
@@ -205,7 +199,7 @@ void main() {
       expect(await store.load('today-round-2'), isNull);
       await _findPair(tester, 'Watering can');
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Carry on'));
+      await tester.tap(find.text('Continue'));
       await tester.pumpAndSettle();
       expect(await store.load('today-round-1'), isNull);
       handle.dispose();
@@ -220,12 +214,7 @@ void main() {
         ..physicalSize = const Size(390, 844);
       addTearDown(tester.view.reset);
       await tester.pumpWidget(
-        _app(
-          roundLabel: 'Round 1 of 3',
-          onRoundFinished: () {},
-          keepPictureOrder: true,
-          breakRound: 1,
-        ),
+        _app(breakRound: 1, onRoundFinished: () {}, keepPictureOrder: true),
       );
       await tester.pumpAndSettle();
       Future<void> takeBreak() async {
@@ -238,7 +227,7 @@ void main() {
       await tester.pumpAndSettle();
       await takeBreak();
       expect(find.text('Round 1 of 3 is waiting.'), findsOneWidget);
-      await tester.tap(find.text('Carry on'));
+      await tester.tap(find.text('Continue'));
       await tester.pumpAndSettle();
 
       // Finished, it is the next round that waits.
@@ -259,10 +248,9 @@ void main() {
         await tester.pumpWidget(const SizedBox());
         await tester.pumpWidget(
           _app(
-            roundLabel: 'Round 1 of 3',
+            breakRound: 1,
             onRoundFinished: () {},
             keepPictureOrder: true,
-            breakRound: 1,
             keepUntouchedBoard: true,
           ),
         );
@@ -283,15 +271,13 @@ void main() {
         }
       }, skip: !gmRedesign);
 
-      testWidgets('Start this round again keeps the new layout', (
-        tester,
-      ) async {
+      testWidgets('Restart keeps the new layout', (tester) async {
         await open(tester);
         await _findPair(tester, 'Rose');
         await tester.pumpAndSettle();
         await tester.tap(find.bySemanticsLabel('Take a break'));
         await tester.pumpAndSettle();
-        await tester.tap(find.text('Start this round again'));
+        await tester.tap(find.text('Restart'));
         await tester.pumpAndSettle();
         final fresh = _layout(tester);
         final saved = await const GentleSessionStore().load('today-round-1');
@@ -338,9 +324,7 @@ void main() {
       testWidgets('outside Today an untouched board is not kept', (
         tester,
       ) async {
-        await tester.pumpWidget(
-          _app(roundLabel: 'Round 1 of 3', onRoundFinished: () {}),
-        );
+        await tester.pumpWidget(_app(breakRound: 1, onRoundFinished: () {}));
         await tester.pumpAndSettle();
         expect(await const GentleSessionStore().load('today-round-1'), isNull);
       });

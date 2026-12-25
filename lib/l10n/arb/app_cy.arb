@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Pob iaith",
   "momentsLanguageFound": "{count, plural, =1{1 iaith} other{{count} iaith}}",
   "momentsLanguageNone": "Heb ganfod iaith",
-  "momentsLanguageNoneBody": "Gwiriwch y sillafu, neu cliriwch y chwiliad i weld pob iaith."
+  "momentsLanguageNoneBody": "Gwiriwch y sillafu, neu cliriwch y chwiliad i weld pob iaith.",
+  "momentsCountOf": "{current} o {total}",
+  "momentsHome": "Hafan",
+  "momentsAllPictures": "Pob llun",
+  "momentsRestart": "Dechrau eto"
 }

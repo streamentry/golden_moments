@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Hizkuntza guztiak",
   "momentsLanguageFound": "{count, plural, =1{hizkuntza 1} other{{count} hizkuntza}}",
   "momentsLanguageNone": "Ez da hizkuntzarik aurkitu",
-  "momentsLanguageNoneBody": "Egiaztatu idazkera, edo garbitu bilaketa hizkuntza guztiak ikusteko."
+  "momentsLanguageNoneBody": "Egiaztatu idazkera, edo garbitu bilaketa hizkuntza guztiak ikusteko.",
+  "momentsCountOf": "{current} / {total}",
+  "momentsHome": "Hasiera",
+  "momentsAllPictures": "Irudi guztiak",
+  "momentsRestart": "Hasi berriro"
 }

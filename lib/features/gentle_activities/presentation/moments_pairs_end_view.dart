@@ -5,9 +5,8 @@ import 'package:material_ui/material_ui.dart';
 
 /// The end of Picture pairs of a theme (`GM_REDESIGN`): the theme's cover
 /// scene, "The garden pictures are together again.", one conversation idea,
-/// Play again and Choose another theme, with Back over the picture. No score
-/// and no count. The caller wraps it in the player theme and owns the
-/// navigation.
+/// Play again and Themes, with Home over the picture. No score and no count.
+/// The caller wraps it in the player theme and owns the navigation.
 class MomentsPairsEndView extends StatefulWidget {
   const new({
     required this.scene,
@@ -15,7 +14,7 @@ class MomentsPairsEndView extends StatefulWidget {
     required this.idea,
     required this.onPlayAgain,
     required this.onChooseAnotherTheme,
-    required this.onBack,
+    required this.onGoHome,
     super.key,
     this.showIdeas = true,
     this.foil = false,
@@ -30,7 +29,7 @@ class MomentsPairsEndView extends StatefulWidget {
   final String idea;
   final VoidCallback onPlayAgain;
   final VoidCallback onChooseAnotherTheme;
-  final VoidCallback onBack;
+  final VoidCallback onGoHome;
 
   /// False when a carer turned conversation ideas off.
   final bool showIdeas;
@@ -53,8 +52,11 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
     return MomentsSceneLayout(
       foil: widget.foil,
       scene: widget.scene,
-      onBack: widget.onBack,
-      backLabel: l10n.commonBack,
+      topAction: MomentsExitButton(
+        label: l10n.momentsHome,
+        icon: GmMIcon.home,
+        onTap: widget.onGoHome,
+      ),
       children: [
         Semantics(
           header: true,
@@ -75,6 +77,7 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
             action: MomentsOutlineButton(
               compact: true,
               label: _ideaOpen ? l10n.momentsHide : l10n.momentsShow,
+              alternative: _ideaOpen ? l10n.momentsShow : l10n.momentsHide,
               onTap: () => setState(() => _ideaOpen = !_ideaOpen),
             ),
           ),
@@ -82,13 +85,17 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
         const SizedBox(height: gmMSheetInset),
         MomentsPrimaryButton(
           label: l10n.commonPlayAgain,
+          icon: GmMIcon.restart,
           onTap: widget.onPlayAgain,
         ),
         const SizedBox(height: gmMBoxInset),
-        MomentsOutlineButton(
-          label: l10n.momentsChooseAnotherTheme,
-          onTap: widget.onChooseAnotherTheme,
-        ),
+        MomentsButtonRow([
+          MomentsRowButton(
+            label: l10n.momentsLibraryThemes,
+            icon: GmMIcon.themes,
+            onTap: widget.onChooseAnotherTheme,
+          ),
+        ]),
       ],
     );
   }

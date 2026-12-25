@@ -990,5 +990,9 @@
   "momentsLanguageAll": "Alle talen",
   "momentsLanguageFound": "{count, plural, =1{1 taal} other{{count} talen}}",
   "momentsLanguageNone": "Gjin taal fûn",
-  "momentsLanguageNoneBody": "Kontrolearje de stavering, of wiskje de sykopdracht om alle talen te sjen."
+  "momentsLanguageNoneBody": "Kontrolearje de stavering, of wiskje de sykopdracht om alle talen te sjen.",
+  "momentsCountOf": "{current} fan {total}",
+  "momentsHome": "Begjin",
+  "momentsAllPictures": "Alle plaatsjes",
+  "momentsRestart": "Opnij begjinne"
 }

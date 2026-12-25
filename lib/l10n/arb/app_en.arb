@@ -4434,5 +4434,29 @@
   "momentsLanguageNoneBody": "Check the spelling, or clear the search to see every language.",
   "@momentsLanguageNoneBody": {
     "description": "Language picker: under momentsLanguageNone."
+  },
+  "momentsCountOf": "{current} of {total}",
+  "@momentsCountOf": {
+    "description": "Moments redesign. Beside the round dots at the top of a board: which round this is, without the word Round. As short as possible.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsHome": "Home",
+  "@momentsHome": {
+    "description": "Moments redesign. Button with a house icon that leaves for the Home screen. Names the place; one short word."
+  },
+  "momentsAllPictures": "All pictures",
+  "@momentsAllPictures": {
+    "description": "Moments redesign. Button that leaves a picture for the list of all pictures. Names the place; short."
+  },
+  "momentsRestart": "Restart",
+  "@momentsRestart": {
+    "description": "Moments redesign. Button beside Continue (Home) that starts today's session from the beginning. One short word."
   }
 }
