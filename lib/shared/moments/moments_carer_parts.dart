@@ -1052,6 +1052,20 @@ class MomentsTodayTile extends StatelessWidget {
         : (text.labelLarge?.copyWith(height: 1.25), gmMCapButton);
   }
 
+  static double _wordRoom(double width) =>
+      width -
+      (gmMTileInset + gmMTodayTilePicture + 3 * gmMBoxInset + gmMIconSize);
+
+  /// Whether [name] is one line in the large size on a tile [width] wide.
+  static bool fitsLargeName(
+    BuildContext context, {
+    required double width,
+    required String name,
+  }) {
+    final (style, cap) = _nameStyle(context, largeName: true);
+    return momentsLineWidth(context, name, style, cap) <= _wordRoom(width);
+  }
+
   /// How tall a tile [width] wide is with these words.
   static double heightOf(
     BuildContext context, {
@@ -1061,9 +1075,7 @@ class MomentsTodayTile extends StatelessWidget {
     bool largeName = false,
   }) {
     final (style, cap) = _nameStyle(context, largeName: largeName);
-    final room =
-        width -
-        (gmMTileInset + gmMTodayTilePicture + 3 * gmMBoxInset + gmMIconSize);
+    final room = _wordRoom(width);
     return 2 * gmMTileInset +
         gmMLedge +
         math.max(

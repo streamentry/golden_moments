@@ -96,10 +96,10 @@ void main() {
     ];
     final usual = [for (final t in momentsThemes) t.id];
     expect(ids(const []), usual);
-    expect(ids(['music', 'animals']).take(2), ['music', 'animals']);
-    expect(ids(['travel', 'garden']), [
-      'garden',
+    expect(ids(['music', 'animals']).take(2), ['animals', 'music']);
+    expect(ids(['garden', 'travel']), [
       'travel',
+      'garden',
       ...usual.where((id) => id != 'garden' && id != 'travel'),
     ]);
     expect(ids(['nonsense']), usual);

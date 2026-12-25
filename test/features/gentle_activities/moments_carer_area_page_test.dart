@@ -212,6 +212,7 @@ void main() {
 
   testWidgets('Language, Display and Privacy open their pages', (tester) async {
     await _pump(tester);
+    await tester.ensureVisible(find.text('Language · Display · Privacy'));
     await tester.tap(find.text('Language · Display · Privacy'));
     await tester.pumpAndSettle();
     expect(find.text('English'), findsOneWidget);

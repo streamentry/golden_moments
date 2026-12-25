@@ -150,9 +150,7 @@ void main() {
       const MaterialApp(
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
-        home: MomentsThemePickerPage(
-          activity: MomentsThemeActivity.lookTogether,
-        ),
+        home: MomentsScenesPage(activity: MomentsThemeActivity.lookTogether),
       ),
     );
     await tester.pump();

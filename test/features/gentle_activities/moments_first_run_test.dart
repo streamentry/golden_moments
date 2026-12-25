@@ -5,6 +5,7 @@ import 'package:flutter/semantics.dart' show SemanticsNode;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_home_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_page.dart';
@@ -50,6 +51,18 @@ Future<void> _tap(WidgetTester tester, String text) async {
   await tester.pumpAndSettle();
 }
 
+/// The real Home behind the first run. Its picture is decoded in real time;
+/// until then Home shows its moving dots, which never settle.
+Future<void> _pumpHome(WidgetTester tester) async {
+  await pumpCarer(tester, const GentleHomePage());
+  await tester.runAsync(() async {
+    for (var i = 0; i < 20; i++) {
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+      await tester.pump(const Duration(milliseconds: 20));
+    }
+  });
+}
+
 SemanticsNode _node(WidgetTester tester, String label) =>
     tester.getSemantics(find.bySemanticsLabel(label));
 
@@ -62,14 +75,16 @@ Future<void> _toStep2(WidgetTester tester) async {
   await _tap(tester, 'Skip');
 }
 
-/// Taps through to step 3 by skipping steps 1 and 2.
-Future<void> _toStep3(WidgetTester tester) async {
+/// Taps through to step 4 by skipping the ones before it.
+Future<void> _toStep4(WidgetTester tester) async {
   await _toStep2(tester);
+  await _tap(tester, 'Skip');
   await _tap(tester, 'Skip');
 }
 
-Future<void> _toStep3Sized(WidgetTester tester, Size size) async {
+Future<void> _toStep4Sized(WidgetTester tester, Size size) async {
   await _pump(tester, size: size);
+  await _tap(tester, 'Skip');
   await _tap(tester, 'Skip');
   await _tap(tester, 'Skip');
 }
@@ -128,7 +143,7 @@ void main() {
   group('step 1: who will play', () {
     testWidgets('shows four cards with a label and a line', (tester) async {
       await _pump(tester);
-      expect(find.text('Step 1 of 3'), findsOneWidget);
+      expect(find.text('Step 1 of 4'), findsOneWidget);
       expect(find.text('Skip'), findsOneWidget);
       for (final text in [
         'Mum or Dad',
@@ -264,13 +279,13 @@ void main() {
       tester,
     ) async {
       await _toStep2(tester);
-      expect(find.text('Step 2 of 3'), findsOneWidget);
+      expect(find.text('Step 2 of 4'), findsOneWidget);
       expect(find.text('Choose any. Their themes come first.'), findsOneWidget);
       for (final text in [
         'Animals',
-        'Garden',
-        'Food, cooking',
-        'Cars, travel',
+        'Flowers',
+        'Food',
+        'Cars and travel',
         'Music',
         'Home life',
       ]) {
@@ -291,7 +306,7 @@ void main() {
       await _tap(tester, 'Animals');
       expect(_selected(tester, 'Animals'), isTrue);
       expect(tester.getSize(tile), before);
-      expect(_selected(tester, 'Garden'), isFalse);
+      expect(_selected(tester, 'Flowers'), isFalse);
 
       await _tap(tester, 'Animals');
       expect(_selected(tester, 'Animals'), isFalse);
@@ -302,10 +317,10 @@ void main() {
       await _toStep2(tester);
       await _tap(tester, 'Music');
       expect(find.text('Continue · 1 chosen'), findsOneWidget);
-      await _tap(tester, 'Garden');
+      await _tap(tester, 'Flowers');
       expect(find.text('Continue · 2 chosen'), findsOneWidget);
       await _tap(tester, 'Music');
-      await _tap(tester, 'Garden');
+      await _tap(tester, 'Flowers');
       expect(find.text('Continue'), findsOneWidget);
     });
 
@@ -316,7 +331,7 @@ void main() {
       await _tap(tester, 'Music');
       await _tap(tester, 'Animals');
       await _tap(tester, 'Continue · 2 chosen');
-      expect(find.text('Photos and names stay on this device'), findsOneWidget);
+      expect(find.text('Which pictures do they like?'), findsOneWidget);
       expect(await _store.loadInterests(), ['animals', 'music']);
       expect(await _store.isDone(), isFalse);
     });
@@ -326,7 +341,7 @@ void main() {
     ) async {
       await _toStep2(tester);
       await _tap(tester, 'Continue');
-      expect(find.text('Step 3 of 3'), findsOneWidget);
+      expect(find.text('Step 3 of 4'), findsOneWidget);
       expect(await _store.loadInterests(), isEmpty);
     });
 
@@ -334,16 +349,110 @@ void main() {
       await _toStep2(tester);
       await _tap(tester, 'Music');
       await _tap(tester, 'Skip');
-      expect(find.text('Step 3 of 3'), findsOneWidget);
+      expect(find.text('Step 3 of 4'), findsOneWidget);
       expect(await _store.loadInterests(), isEmpty);
       expect(await _store.isDone(), isFalse);
     });
   });
 
-  group('step 3: privacy', () {
+  group('step 3: which pictures they like', () {
+    Future<void> toStep3(WidgetTester tester) async {
+      await _toStep2(tester);
+      await _tap(tester, 'Skip');
+    }
+
+    Future<MomentsPictureStyles> saved() => const PictureStylesStore().load();
+
+    testWidgets('shows four tiles and a plain Continue', (tester) async {
+      await toStep3(tester);
+      expect(find.text('Step 3 of 4'), findsOneWidget);
+      for (final text in ['Simple', 'Painted', 'Photo-style', 'Not sure yet']) {
+        expect(find.text(text), findsOneWidget, reason: text);
+        expect(_selected(tester, text), isFalse, reason: text);
+      }
+      expect(find.text('Continue'), findsOneWidget);
+    });
+
+    testWidgets('several may be chosen, and no tile changes size', (
+      tester,
+    ) async {
+      await toStep3(tester);
+      final tile = find.byKey(const ValueKey('style-simple'));
+      final before = tester.getRect(tile);
+      await _tap(tester, 'Simple');
+      await _tap(tester, 'Painted');
+      expect(_selected(tester, 'Simple'), isTrue);
+      expect(_selected(tester, 'Painted'), isTrue);
+      expect(tester.getRect(tile), before);
+      expect(find.text('Continue · 2 chosen'), findsOneWidget);
+    });
+
+    testWidgets('Not sure yet clears the others, and they clear it', (
+      tester,
+    ) async {
+      await toStep3(tester);
+      await _tap(tester, 'Simple');
+      await _tap(tester, 'Not sure yet');
+      expect(_selected(tester, 'Simple'), isFalse);
+      expect(_selected(tester, 'Not sure yet'), isTrue);
+      expect(find.text('Continue'), findsOneWidget);
+      await _tap(tester, 'Painted');
+      expect(_selected(tester, 'Not sure yet'), isFalse);
+      expect(_selected(tester, 'Painted'), isTrue);
+    });
+
+    testWidgets('the chosen styles come first and none is turned off', (
+      tester,
+    ) async {
+      await toStep3(tester);
+      await _tap(tester, 'Painted');
+      await _tap(tester, 'Continue · 1 chosen');
+      expect(find.text('Photos and names stay on this device'), findsOneWidget);
+      expect((await saved()).enabled, [
+        MomentsPictureStyle.painted,
+        MomentsPictureStyle.photo,
+        MomentsPictureStyle.simple,
+      ]);
+    });
+
+    for (final way in ['Not sure yet', 'nothing', 'Skip']) {
+      testWidgets('$way leaves all three on in the usual order', (
+        tester,
+      ) async {
+        await toStep3(tester);
+        await _tap(tester, 'Painted');
+        await _tap(tester, way == 'Not sure yet' ? way : 'Painted');
+        await _tap(tester, way == 'Skip' ? way : 'Continue');
+        expect(find.text('Step 4 of 4'), findsOneWidget);
+        expect((await saved()).enabled, MomentsPictureStyle.values);
+      });
+    }
+
+    testWidgets('Back goes one step back and keeps what was chosen', (
+      tester,
+    ) async {
+      await _toStep2(tester);
+      await _tap(tester, 'Music');
+      await _tap(tester, 'Continue · 1 chosen');
+      await _tap(tester, 'Simple');
+      await _tap(tester, 'Back');
+      expect(find.text('What do they enjoy?'), findsOneWidget);
+      expect(_selected(tester, 'Music'), isTrue);
+      await _tap(tester, 'Back');
+      expect(find.text('Who will play with you?'), findsOneWidget);
+      expect(find.text('Back'), findsNothing);
+      await _tap(tester, 'Mum or Dad');
+      expect(_selected(tester, 'Music'), isTrue);
+      await _tap(tester, 'Continue · 1 chosen');
+      expect(_selected(tester, 'Simple'), isTrue);
+      expect(await _store.isDone(), isFalse);
+    });
+  });
+
+  group('step 4: privacy', () {
     testWidgets('shows the three lines and two buttons', (tester) async {
-      await _toStep3(tester);
-      expect(find.text('Step 3 of 3'), findsOneWidget);
+      await _toStep4(tester);
+      expect(find.text('Step 4 of 4'), findsOneWidget);
       expect(find.text('Photos and names stay on this device'), findsOneWidget);
       expect(
         find.text('No account. They are never sent to us.'),
@@ -358,7 +467,7 @@ void main() {
     testWidgets('Start playing finishes the first run and hands over', (
       tester,
     ) async {
-      await _toStep3(tester);
+      await _toStep4(tester);
       expect(_started, 0);
       await _tap(tester, 'Start playing');
       expect(await _store.isDone(), isTrue);
@@ -370,7 +479,7 @@ void main() {
     testWidgets('Add family photos opens the photos page and returns here', (
       tester,
     ) async {
-      await _toStep3(tester);
+      await _toStep4(tester);
       // The photos page shows a spinner while it loads, which never settles,
       // so let the route open and stop there.
       await tester.tap(find.text('Add family photos'));
@@ -384,12 +493,12 @@ void main() {
       await tester.tap(find.text('Carer area'));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 500));
-      expect(find.text('Step 3 of 3'), findsOneWidget);
+      expect(find.text('Step 4 of 4'), findsOneWidget);
       expect(find.text('Start playing'), findsOneWidget);
     });
 
     testWidgets('it is not shown again once finished', (tester) async {
-      await _toStep3(tester);
+      await _toStep4(tester);
       await _tap(tester, 'Start playing');
       await _pump(tester);
       expect(find.text('player home'), findsOneWidget);
@@ -399,15 +508,18 @@ void main() {
 
   testWidgets('the whole flow works in Vietnamese', (tester) async {
     await _pump(tester, locale: const Locale('vi'));
-    expect(find.text('Bước 1 trên 3'), findsOneWidget);
+    expect(find.text('Bước 1 trên 4'), findsOneWidget);
     expect(find.text('Ai sẽ chơi cùng bạn?'), findsOneWidget);
     expect(find.text('Bố hoặc mẹ'), findsOneWidget);
     expect(find.text('Ông, bà nội ngoại'), findsOneWidget);
     await _tap(tester, 'Bố hoặc mẹ');
     expect(find.text('Người ấy thích gì?'), findsOneWidget);
-    expect(find.text('Ăn uống, nấu nướng'), findsOneWidget);
-    await _tap(tester, 'Vườn');
+    expect(find.text('Món ăn'), findsOneWidget);
+    await _tap(tester, 'Hoa');
     expect(find.text('Tiếp tục · đã chọn 1'), findsOneWidget);
+    await _tap(tester, 'Tiếp tục · đã chọn 1');
+    expect(find.text('Người ấy thích tranh nào?'), findsOneWidget);
+    await _tap(tester, 'Đơn giản');
     await _tap(tester, 'Tiếp tục · đã chọn 1');
     expect(find.text('Ảnh và tên chỉ nằm trên máy này'), findsOneWidget);
     expect(
@@ -424,11 +536,12 @@ void main() {
     for (final size in carerSizes) {
       for (final scale in [1.0, 2.0]) {
         final name = '${size.width.toInt()}x${size.height.toInt()} at $scale';
-        for (final step in [1, 2, 3]) {
+        for (final step in [1, 2, 3, 4]) {
           testWidgets('step $step fits at $name', (tester) async {
             await _pump(tester, size: size, textScale: scale);
             if (step > 1) await _tap(tester, 'Skip');
             if (step > 2) await _tap(tester, 'Skip');
+            if (step > 3) await _tap(tester, 'Skip');
             expect(tester.takeException(), isNull);
             expectNoAllCapsText(tester);
             // Every control can be reached by scrolling.
@@ -436,8 +549,8 @@ void main() {
             expect(scrollable, findsWidgets);
             for (final button in [
               if (step == 1) 'Mum or Dad',
-              if (step == 2) 'Continue',
-              if (step == 3) 'Start playing',
+              if (step == 2 || step == 3) 'Continue',
+              if (step == 4) 'Start playing',
             ]) {
               final finder = find.text(button);
               await tester.ensureVisible(finder);
@@ -508,7 +621,7 @@ void main() {
         expect(column.width, lessThanOrEqualTo(gmMFormMaxWidth));
         // Centred top to bottom, with Step 1 and Skip at the top corners.
         expect(column.center.dy, closeTo(size.height / 2, 80));
-        final step = tester.getRect(find.text('Step 1 of 3'));
+        final step = tester.getRect(find.text('Step 1 of 4'));
         final skip = tester.getRect(find.text('Skip'));
         expect(step.left, lessThan(60));
         expect(skip.right, greaterThan(size.width - 60));
@@ -549,8 +662,8 @@ void main() {
         expect(tester.takeException(), isNull);
       });
 
-      testWidgets('step 3 is a split picture screen at $size', (tester) async {
-        await _toStep3Sized(tester, size);
+      testWidgets('step 4 is a split picture screen at $size', (tester) async {
+        await _toStep4Sized(tester, size);
         final button = tester.getRect(find.byType(MomentsPrimaryButton));
         if (size == landscape) {
           expect(button.left, greaterThanOrEqualTo(590));
@@ -585,13 +698,14 @@ void main() {
       Size(507, 1180),
     ]) {
       for (final scale in [1.0, 2.0]) {
-        for (final step in [1, 2, 3]) {
+        for (final step in [1, 2, 3, 4]) {
           testWidgets('step $step at $size and ${scale * 100}% text', (
             tester,
           ) async {
             await _pump(tester, size: size, textScale: scale);
             if (step > 1) await _tap(tester, 'Skip');
             if (step > 2) await _tap(tester, 'Skip');
+            if (step > 3) await _tap(tester, 'Skip');
             expect(tester.takeException(), isNull);
             expectNoAllCapsText(tester);
           });
@@ -601,8 +715,9 @@ void main() {
   });
 
   testWidgets('GentleHomePage hands over to the Today session', (tester) async {
-    await pumpCarer(tester, const GentleHomePage());
+    await _pumpHome(tester);
     expect(find.text('Who will play with you?'), findsOneWidget);
+    await _tap(tester, 'Skip');
     await _tap(tester, 'Skip');
     await _tap(tester, 'Skip');
     await _tap(tester, 'Start playing');
@@ -624,10 +739,11 @@ void main() {
     // hand-over must pick again for them (QA 2026-12-14).
     for (var run = 0; run < 3; run++) {
       SharedPreferences.setMockInitialValues({});
-      await pumpCarer(tester, const GentleHomePage());
+      await _pumpHome(tester);
       await _tap(tester, 'Skip');
       await _tap(tester, 'Music');
       await _tap(tester, 'Continue · 1 chosen');
+      await _tap(tester, 'Skip');
       await tester.tap(find.text('Start playing'));
       for (var i = 0; i < 20; i++) {
         await tester.pump(const Duration(milliseconds: 100));
@@ -643,7 +759,8 @@ void main() {
   testWidgets('after the hand-over, a break and Go to home show Continue', (
     tester,
   ) async {
-    await pumpCarer(tester, const GentleHomePage());
+    await _pumpHome(tester);
+    await _tap(tester, 'Skip');
     await _tap(tester, 'Skip');
     await _tap(tester, 'Skip');
     await _tap(tester, 'Start playing');
@@ -712,7 +829,7 @@ void main() {
   testWidgets('GentleHomePage shows no first run in the default build', (
     tester,
   ) async {
-    await pumpCarer(tester, const GentleHomePage());
+    await _pumpHome(tester);
     expect(find.text('Who will play with you?'), findsNothing);
   }, skip: gmRedesign);
 }

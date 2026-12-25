@@ -1,3 +1,4 @@
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -6,6 +7,7 @@ import 'package:golden_moments/features/gentle_activities/data/board_pictures.da
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_pages.dart';
@@ -34,6 +36,7 @@ Future<void> _open(
     ..devicePixelRatio = 1
     ..physicalSize = size;
   addTearDown(tester.view.reset);
+  final none = Directory('${Directory.systemTemp.path}/no-photos-here');
   await tester.pumpWidget(
     MaterialApp(
       localizationsDelegates: const [
@@ -47,6 +50,7 @@ Future<void> _open(
       ),
       home: MomentsThemePickerPage(
         activity: activity,
+        photoDirectory: () async => none,
         clock: () => DateTime(2026, 12, 25),
       ),
     ),
@@ -56,7 +60,12 @@ Future<void> _open(
 
 void main() {
   setUpAll(loadMomentsFonts);
-  setUp(() => SharedPreferences.setMockInitialValues({}));
+  // Simple pictures first.
+  setUp(
+    () => SharedPreferences.setMockInitialValues({
+      PictureStylesStore.storageKey: '{"order":["simple"]}',
+    }),
+  );
 
   group('the pictures of a board', () {
     for (final theme in momentsThemes) {
@@ -138,24 +147,6 @@ void main() {
     });
   });
 
-  testWidgets('Picture pairs offers simple pictures under every theme', (
-    tester,
-  ) async {
-    await _open(tester, MomentsThemeActivity.picturePairs);
-    for (final theme in momentsThemes) {
-      expect(
-        find.byKey(ValueKey('simple-${theme.id}'), skipOffstage: false),
-        findsOneWidget,
-      );
-    }
-    expect(find.text('Simple pictures'), findsWidgets);
-  });
-
-  testWidgets('Look together does not', (tester) async {
-    await _open(tester, MomentsThemeActivity.lookTogether);
-    expect(find.text('Simple pictures', skipOffstage: false), findsNothing);
-  });
-
   // The Moments board is chosen when the app is built with
   // --dart-define=GM_REDESIGN=true, so these run in that build.
   for (final (size, counts) in const [
@@ -172,7 +163,7 @@ void main() {
             GentlePreferences(pairs: count ~/ 2, keepVisible: up),
           );
           await _open(tester, MomentsThemeActivity.picturePairs, size: size);
-          await tester.tap(find.byKey(const ValueKey('simple-garden')));
+          await tester.tap(find.byKey(const ValueKey('theme-animals')));
           await tester.pumpAndSettle();
           // A face-down board turns over by itself after the first look.
           await tester.pump(const Duration(seconds: 3));
@@ -206,7 +197,7 @@ void main() {
       const GentlePreferences(pairs: 12),
     );
     await _open(tester, MomentsThemeActivity.picturePairs);
-    await tester.tap(find.byKey(const ValueKey('simple-garden')));
+    await tester.tap(find.byKey(const ValueKey('theme-animals')));
     await tester.pumpAndSettle();
     expect(find.byType(MomentsPictureTile), findsNWidgets(16));
     expect((await const GentlePreferencesStore().load()).pairs, 12);

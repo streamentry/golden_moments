@@ -300,7 +300,7 @@ void main() {
   testWidgets('a picture over a long name stays square', (tester) async {
     final garden = momentsThemes.firstWhere((t) => t.id == 'garden').pictures;
     final long = [
-      for (final id in ['cactus', 'bee', 'sun'])
+      for (final id in ['cactus', 'bee', 'butterfly'])
         garden.firstWhere((p) => p.id == id),
     ];
     for (final name in ['iPhone SE', 'iPhone 15 Pro']) {

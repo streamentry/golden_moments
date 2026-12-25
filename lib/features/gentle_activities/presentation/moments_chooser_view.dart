@@ -119,12 +119,9 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
 
     // The room every part takes at this text size, whichever themes are
     // shown, so that the pictures of the cards get what is left.
-    final names = math.max(
-      gmMThemeNameMin,
-      momentsNamesHeight(context, [
-        for (final item in widget.items) item.label,
-      ], square),
-    );
+    final namesNeed = momentsNamesHeight(context, [
+      for (final item in widget.items) item.label,
+    ], square);
     final more = _groups < 2
         ? 0.0
         : math.max(
@@ -146,16 +143,24 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
                 2 * (gmMStackTight + gmMStrokeControl),
           );
     final half = (room.width - gmMBoxInset) / 2;
+    // Large while it is one line, as in English; smaller in a language with a
+    // long name for it.
+    final againWidth = landscape ? half : room.width;
+    final largeAgain = MomentsTodayTile.fitsLargeName(
+      context,
+      width: againWidth,
+      name: l10n.commonPlayAgain,
+    );
     final again = !pairs
         ? 0.0
         : [
             for (final item in widget.items)
               MomentsTodayTile.heightOf(
                 context,
-                width: landscape ? half : room.width,
+                width: againWidth,
                 name: l10n.commonPlayAgain,
                 detail: item.label,
-                largeName: true,
+                largeName: largeAgain,
               ),
           ].reduce(math.max);
     final today = switch (widget.today) {
@@ -180,15 +185,20 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
             ? gmMBoxInset + math.max(more, again)
             : (more == 0 ? 0 : gmMStack + more) +
                   (again == 0 ? 0 : gmMStack + again)) +
-        rows * (gmMStack + MomentsThemeCard.heightOf(0, names));
-    final picture = math.min(
-      square,
-      math.max(
-        gmMThemePictureMin,
-        ((room.height - rest) / rows).floorToDouble(),
-      ),
+        rows * (gmMStack + MomentsThemeCard.heightOf(0, 0));
+    // What is left for the picture and the name of one card. A small phone
+    // takes it from the room around the name first, then from the picture;
+    // when even that is not enough the page scrolls, with taller pictures.
+    final left = ((room.height - rest) / rows).floorToDouble();
+    final fits = left - namesNeed >= math.min(gmMThemePictureMin, square);
+    final names = math.max(
+      namesNeed,
+      fits
+          ? math.min(gmMThemeNameMin, left - gmMThemePictureTarget)
+          : gmMThemeNameMin,
     );
-    final total = rest + rows * picture;
+    final picture = fits ? math.min(square, left - names) : square * 2 / 3;
+    final total = rest + rows * (names + picture);
 
     final from = _group * MomentsChooserView.perGroup;
     Widget card(int index) {
@@ -226,7 +236,7 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
                 name: tile.name,
                 detail: tile.detail,
                 image: tile.image,
-                largeName: true,
+                largeName: largeAgain,
                 onTap: tile.onTap,
               ),
             },

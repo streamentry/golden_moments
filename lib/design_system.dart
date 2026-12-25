@@ -1088,10 +1088,11 @@ const double gmMTabletTileMaxLandscape = 280;
 const double gmMCarerListWidth = 380;
 // The bar at the start edge of the row whose page is open beside the list.
 const double gmMCarerCurrentBar = 4;
-// Theme chooser: a card's picture is square where there is room and at least
-// this tall; the page scrolls rather than make it shorter. The name under it
-// keeps this much height.
-const double gmMThemePictureMin = 88;
+// Theme chooser: a card's picture is square where there is room. On a small
+// phone the 46 high place of the name gives way until the picture is 88 tall,
+// then the picture down to 64; below that the page scrolls.
+const double gmMThemePictureMin = 64;
+const double gmMThemePictureTarget = 88;
 const double gmMThemeNameMin = 46;
 // Carer pages: the bar under the status bar that holds Back or Done, the
 // link centred in it.

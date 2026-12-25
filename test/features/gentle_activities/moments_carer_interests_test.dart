@@ -95,9 +95,9 @@ void main() {
       expect(find.text('Carer area'), findsOneWidget);
       for (final text in [
         'Animals',
-        'Garden',
-        'Food, cooking',
-        'Cars, travel',
+        'Flowers',
+        'Food',
+        'Cars and travel',
         'Music',
         'Home life',
       ]) {
@@ -111,7 +111,7 @@ void main() {
     testWidgets('starts from what is saved', (tester) async {
       await _store.saveInterests(['travel']);
       await _pumpPage(tester);
-      expect(_selected(tester, 'Cars, travel'), isTrue);
+      expect(_selected(tester, 'Cars and travel'), isTrue);
       expect(_selected(tester, 'Music'), isFalse);
     });
 
@@ -132,7 +132,7 @@ void main() {
       await _pumpPage(tester);
       final tile = find.byKey(const ValueKey('interest-garden'));
       final before = tester.getSize(tile);
-      await _tap(tester, 'Garden');
+      await _tap(tester, 'Flowers');
       expect(tester.getSize(tile), before);
     });
 
@@ -143,7 +143,7 @@ void main() {
         find.text('Chọn bao nhiêu cũng được. Chủ đề họ thích sẽ hiện trước.'),
         findsOneWidget,
       );
-      expect(find.text('Ăn uống, nấu nướng'), findsOneWidget);
+      expect(find.text('Món ăn'), findsOneWidget);
     });
 
     for (final size in carerSizes) {

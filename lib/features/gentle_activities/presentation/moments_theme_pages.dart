@@ -485,7 +485,7 @@ class _MomentsScenesPageState extends State<MomentsScenesPage> {
     if (mounted) setState(() => _choices = saved.preferences);
   }
 
-  void _play(MomentsScene scene) => unawaited(
+  void _play(MomentsScene scene) {
     Navigator.of(context).push(
       MomentsPlayerRoute<void>(
         builder: (_) => MomentsScenePlayPage(
@@ -503,8 +503,8 @@ class _MomentsScenesPageState extends State<MomentsScenesPage> {
           ),
         ),
       ),
-    ),
-  );
+    );
+  }
 
   @override
   Widget build(BuildContext context) {

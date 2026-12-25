@@ -25,7 +25,9 @@ Future<void> _loadMomentsFonts() async {
 final _calls = <String>[];
 
 // Garden: sunflower, tulip, rose, daisies, …
-final List<ActivityPicture> _pictures = momentsThemes.first.pictures
+final List<ActivityPicture> _pictures = momentsThemes
+    .firstWhere((t) => t.id == 'garden')
+    .pictures
     .take(3)
     .toList();
 

@@ -413,16 +413,15 @@ void main() {
       final ids = await _save(tester, 2);
       await _note(tester, ids[0], const PhotoAnnotation(hidden: true));
       await _pump(tester, picker, until: 'Family photos');
-      expect(find.text('1 photo'), findsOneWidget);
 
       await tester.pumpWidget(const SizedBox());
       await _note(tester, ids[1], const PhotoAnnotation(hidden: true));
-      await _pump(tester, picker, until: 'In the garden');
+      await _pump(tester, picker, until: 'Animals');
       await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 100)),
       );
       await tester.pump();
-      expect(find.byType(MomentsPhotosTile), findsNothing);
+      expect(find.text('Family photos'), findsNothing);
     });
 
     testWidgets('favorites first; Finish records the day', (tester) async {

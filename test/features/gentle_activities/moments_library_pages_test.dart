@@ -71,7 +71,7 @@ void main() {
     tester,
   ) async {
     await open(tester);
-    await tap(tester, find.text('At the seaside'));
+    await tap(tester, find.text('Places'));
     await tap(tester, heart('Sandy beach'));
     expect((await saved()).favorites, {'seaside-beach'});
     expect(shown, 0);
@@ -79,7 +79,7 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await pumpCarer(
       tester,
-      const MomentsThemePickerPage(activity: MomentsThemeActivity.lookTogether),
+      const MomentsScenesPage(activity: MomentsThemeActivity.lookTogether),
     );
     expect(find.text('Favorites'), findsOneWidget);
     expect(
@@ -89,7 +89,7 @@ void main() {
     expect(find.byKey(const ValueKey('scene-seaside-beach')), findsOneWidget);
     expect(
       tester.getTopLeft(find.text('Favorites')).dy,
-      lessThan(tester.getTopLeft(find.text('In the garden')).dy),
+      lessThan(tester.getTopLeft(find.text('Flowers')).dy),
     );
   });
 
@@ -98,7 +98,7 @@ void main() {
   ) async {
     SharedPreferences.setMockInitialValues({_key: _saved});
     await open(tester);
-    await tap(tester, find.text('At the seaside'));
+    await tap(tester, find.text('Places'));
     await tap(tester, find.text('Fishing harbor'));
     await tap(tester, find.text('Show in activities'));
     expect(shown, 1);
@@ -116,7 +116,7 @@ void main() {
       _key: '{"v":1,"favorites":[],"hidden":[${ids.skip(4).join(',')}]}',
     });
     await open(tester);
-    await tap(tester, find.text('In the garden'));
+    await tap(tester, find.text('Flowers'));
     await tap(tester, find.text(momentsScenes.first.name(_l10n(tester))));
     expect(row(tester, 'Show in activities').onChanged, isNull);
     expect(row(tester, 'Show in activities').value, isTrue);
@@ -158,12 +158,12 @@ void main() {
     // Neither list opens, and no switch or heart can be used.
     await tap(tester, find.text('Favorites'));
     expect(find.text('Themes'), findsOneWidget);
-    await tap(tester, find.text('At the seaside'));
+    await tap(tester, find.text('Places'));
     expect(heart('Sandy beach'), findsNothing);
     await tap(tester, find.text('Sandy beach'));
     expect(row(tester, 'Favorite').onChanged, isNull);
     expect(row(tester, 'Show in activities').onChanged, isNull);
-    await tap(tester, find.text('At the seaside').first);
+    await tap(tester, find.text('Places').first);
     await tap(tester, find.text('Picture library'));
     // Cancel keeps it.
     await tap(tester, find.text('Clear these choices'));

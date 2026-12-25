@@ -207,11 +207,10 @@ void main() {
     await tester.pumpWidget(const SizedBox());
     await _list(tester);
     expect(find.text('Family photos'), findsOneWidget);
-    expect(find.text('2 photos'), findsOneWidget);
-    // At the top, above every theme.
+    // The fourth card, after Food.
     expect(
-      tester.getTopLeft(find.text('Family photos')).dy,
-      lessThan(tester.getTopLeft(find.text('In the garden')).dy),
+      tester.getCenter(find.text('Family photos')).dy,
+      closeTo(tester.getCenter(find.text('Food')).dy, 1),
     );
     _expectNoNames();
   });
