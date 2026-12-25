@@ -36,6 +36,7 @@ Widget _tile(MomentsTileState state) => Scaffold(
       child: MomentsPictureTile(
         key: const ValueKey('tile'),
         label: 'Rose',
+        nameRoom: 32,
         image: null,
         state: state,
         semanticsLabel: 'Rose',

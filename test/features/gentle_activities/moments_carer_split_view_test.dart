@@ -153,9 +153,9 @@ void main() {
         tester,
       ) async {
         await _pump(tester, size: size);
-        await tester.tap(find.text('2 · 6 pictures, face up'));
+        await tester.tap(find.text('6'));
         await tester.pumpAndSettle();
-        expect(find.text('2 · 6 face up'), findsOneWidget);
+        expect(find.text('6 · Face up'), findsOneWidget);
       });
 
       testWidgets('every page opens beside the list, and deeper pages go '
