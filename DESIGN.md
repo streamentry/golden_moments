@@ -300,7 +300,7 @@ spacing:
   moments-tablet-tile-max-landscape: 280px
   moments-carer-list-width: 380px
   moments-carer-current-bar: 4px
-  moments-theme-picture-min: 64px
+  moments-theme-picture-min: 60px
   moments-theme-picture-target: 88px
   moments-theme-name-min: 46px
   moments-carer-nav-height: 60px

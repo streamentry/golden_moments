@@ -5,8 +5,9 @@ part of 'moments_widgets.dart';
 /// moves or grows.
 ///
 /// All in one row while the system text is below 130% and every word fits on
-/// one line, long words in wider cells; two in a row otherwise. The whole height of a cell takes
-/// touches, 56 at least, while its pill is drawn 4 inside.
+/// one line, long words in wider cells; two in a row otherwise. The whole
+/// height of a cell takes touches, 56 at least, while its pill is drawn 4
+/// inside.
 class MomentsSegmentRow extends StatelessWidget {
   const new({
     required this.labels,

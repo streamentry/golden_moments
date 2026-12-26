@@ -1090,7 +1090,7 @@ const double gmMCarerListWidth = 380;
 const double gmMCarerCurrentBar = 4;
 // Theme chooser: a card's picture is square where there is room. On a small
 // phone the 46 high place of the name gives way until the picture is 88 tall,
-// then the picture down to 64; below that the page scrolls.
+// then the picture down to 60; below that the page scrolls.
 const double gmMThemePictureMin = 60;
 const double gmMThemePictureTarget = 88;
 const double gmMThemeNameMin = 46;

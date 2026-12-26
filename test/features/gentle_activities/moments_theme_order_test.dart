@@ -39,6 +39,9 @@ Future<void> _pump(WidgetTester tester) async {
     ),
   );
   await tester.pumpAndSettle();
+  // Painted has all eight themes, and the scenes one by one.
+  await tester.tap(find.text('Painted'));
+  await tester.pumpAndSettle();
 }
 
 /// The names on the cards, four at a time, until the last ones.
