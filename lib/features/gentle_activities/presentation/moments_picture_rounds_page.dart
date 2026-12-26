@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:io';
 import 'dart:math';
 
 import 'package:golden_moments/design_system.dart';
@@ -105,7 +104,8 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
   /// board never opens in one size and changes to another.
   List<ActivityPicture>? _board;
 
-  /// The picture shown on its own now.
+  /// The picture of this round: on the break and, after a board, on its own.
+  /// Null until one is asked for.
   ActivityPicture? _large;
   int _pairs = 2;
 
@@ -154,6 +154,7 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
         available: pictures.length,
       );
       _board = _rounds.first(_pairs);
+      _large = null;
       _step = MomentsSceneStep.round1;
     });
   }
@@ -175,13 +176,25 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
     _ => 3,
   };
 
+  /// One picture of the board for this whole round, so the break shows the
+  /// same one each time and the picture after the board is that one too.
+  ActivityPicture? _ofBoard(List<String> onBoard, Set<String> unreadable) {
+    final now = _large;
+    if (now != null &&
+        onBoard.contains(now.id) &&
+        !unreadable.contains(now.id)) {
+      return now;
+    }
+    return _large = _rounds.largeOf(onBoard, [
+      ..._rounds.pool,
+      ...widget.earlierPictures,
+    ], unreadable: unreadable);
+  }
+
   void _boardFinished(List<String> onBoard, Set<String> unreadable) =>
       setState(() {
         _rounds.played(onBoard, unreadable: unreadable);
-        _large = _rounds.largeOf(onBoard, [
-          ..._rounds.pool,
-          ...widget.earlierPictures,
-        ]);
+        _large = _ofBoard(onBoard, unreadable);
         _step = MomentsSceneStep.values[_step.index + 1];
       });
 
@@ -206,6 +219,7 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
             available: _rounds.usable.length,
           ),
         );
+        _large = null;
         _step = MomentsSceneStep.round2;
       } else {
         _large = _rounds.last() ?? _large;
@@ -217,36 +231,51 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
   String _idea(int index) =>
       widget.ideas[index % widget.ideas.length](context.l10n);
 
+  /// Behind the break only when no picture of the game can be opened.
   ImageProvider get _breakScene => widget.theme?.scene ?? momentsHomeScene;
 
-  static ImageProvider? _image(ActivityPicture? picture) => switch (picture) {
-    ActivityPicture(:final path?) => FileImage(File(path)),
-    ActivityPicture(:final asset?) => AssetImage(asset),
-    _ => null,
-  };
+  static ImageProvider? _image(ActivityPicture? picture) =>
+      picture == null ? null : momentsImageOf(picture);
 
-  Future<void> _takeBreak() => Navigator.of(context).push<void>(
-    PageRouteBuilder<void>(
-      transitionDuration: const Duration(milliseconds: gmMDurationTransition),
-      reverseTransitionDuration: const Duration(
-        milliseconds: gmMDurationTransition,
-      ),
-      pageBuilder: (context, _, _) => momentsInPlayerTheme(
-        context,
-        MomentsBreakView(
-          scene: _breakScene,
-          // The board of this round is done, so the next one is waiting.
-          round: _step == MomentsSceneStep.look3 ? null : _round + 1,
-          onCarryOn: () => Navigator.of(context).pop(),
-          onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+  bool _openingBreak = false;
+
+  Future<void> _takeBreak() async {
+    if (_openingBreak) return;
+    _openingBreak = true;
+    final large = _large;
+    final opens = large != null && await momentsPictureOpens(context, large);
+    _openingBreak = false;
+    if (!mounted) return;
+    await _showBreak(opens ? large : null);
+  }
+
+  Future<void> _showBreak(ActivityPicture? picture) => Navigator.of(context)
+      .push<void>(
+        PageRouteBuilder<void>(
+          transitionDuration: const Duration(
+            milliseconds: gmMDurationTransition,
+          ),
+          reverseTransitionDuration: const Duration(
+            milliseconds: gmMDurationTransition,
+          ),
+          pageBuilder: (context, _, _) => momentsInPlayerTheme(
+            context,
+            MomentsBreakView(
+              scene: _image(picture) ?? _breakScene,
+              wholePicture: picture != null,
+              spoken: picture?.localizedLabel(context.l10n) ?? '',
+              // The board of this round is done, so the next one is waiting.
+              round: _step == MomentsSceneStep.look3 ? null : _round + 1,
+              onCarryOn: () => Navigator.of(context).pop(),
+              onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
+            ),
+          ),
+          transitionsBuilder: (context, animation, _, child) =>
+              MediaQuery.disableAnimationsOf(context)
+              ? child
+              : FadeTransition(opacity: animation, child: child),
         ),
-      ),
-      transitionsBuilder: (context, animation, _, child) =>
-          MediaQuery.disableAnimationsOf(context)
-          ? child
-          : FadeTransition(opacity: animation, child: child),
-    ),
-  );
+      );
 
   Widget _pairsRound(List<ActivityPicture> board) {
     final ids = {for (final p in board) p.id};
@@ -268,6 +297,7 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
       ideas: [(_) => _idea(_round - 1)],
       breakRound: _round,
       breakScene: _breakScene,
+      breakPicture: _ofBoard,
       onBoardComplete: widget.onRoundPlayed,
       onBoardFinished: _boardFinished,
     );

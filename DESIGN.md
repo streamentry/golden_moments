@@ -1164,7 +1164,9 @@ Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one choo
   order, only the styles that are on, and no row when one is on. A tap swaps the cards in
   place and is saved as the style shown first, so Start follows. Selection changes colour
   only: nothing moves or grows. Each cell is a button of a group that reads out selected, at
-  least 56 high. A long word may take width from its neighbours. From 130 %
+  least 56 high. Cells are equal while every word has 12 on each
+  side in its pill; otherwise they follow the words, with the same room beside each, whichever
+  is chosen. From 130 %
   text, or when the words do not fit, there are two cells to a row and the page scrolls.
 - **The order never changes** between visits: Animals, Cars and travel, Food, Family photos,
   Music, Flowers, Places, Home life, Work and trades. The person's interests come first. A
@@ -1189,6 +1191,9 @@ Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one choo
     did not have. One comes back only when the theme has too few: the board is never made
     smaller to avoid it. The last picture is not one already shown large while there is another.
   - The old days keeps one region through all three rounds.
+  - The break shows a picture of the game, whole in its frame: one of the board, the same for
+    the whole round and also the one shown after it. The theme's painted scene stands there only
+    when no picture can be opened.
   - Take a break works in every step. Opened again, a game starts at round 1; a board left
     unfinished comes back in its own round without a question, as in a painted scene. A board
     saved by an earlier version is round 1.
@@ -1230,8 +1235,7 @@ Simple, Painted, The old days, in that order until somebody chooses. Kept on the
 - **A style that is off is in no activity.** With Painted off, Start on Home opens a theme (the
   person's interests first) instead of a painted session, Today's pictures and the reminder use
   single pictures, and an unfinished painted session is kept but not offered until Painted is
-  on again. The paintings behind Home, the break and the end of family photos are decoration
-  and stay.
+  on again. The painting behind Home is decoration and stays.
 
 ### Carer parts
 

@@ -91,12 +91,14 @@ class MomentsPictureRounds {
     return board;
   }
 
-  /// One of the pictures just put together, to look at after the round; null
+  /// One of the pictures of a board, to look at after the round; null
   /// when none of them can be shown.
   ActivityPicture? largeOf(
     Iterable<String> board,
-    List<ActivityPicture> known,
-  ) {
+    List<ActivityPicture> known, {
+    Iterable<String> unreadable = const [],
+  }) {
+    _unreadable.addAll(unreadable);
     final readable = [
       for (final id in board)
         if (!_unreadable.contains(id))

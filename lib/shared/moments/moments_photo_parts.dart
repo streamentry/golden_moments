@@ -39,8 +39,8 @@ class MomentsPhotoArea extends StatelessWidget {
   const new({
     required this.photo,
     required this.spoken,
-    required this.exit,
     super.key,
+    this.exit,
     this.closerLabel,
     this.onCloser,
     this.framed = false,
@@ -54,8 +54,9 @@ class MomentsPhotoArea extends StatelessWidget {
   /// What a screen reader says for the photo.
   final String spoken;
 
-  /// The way out (`MomentsExitButton`).
-  final Widget exit;
+  /// The way out (`MomentsExitButton`); null on a screen that has it among
+  /// its other buttons.
+  final Widget? exit;
 
   /// The spoken name of Look closer; null shows no such button.
   final String? closerLabel;
@@ -86,24 +87,26 @@ class MomentsPhotoArea extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Row(
-            spacing: gmMStackTight,
-            children: [
-              Expanded(
-                child: Align(
-                  alignment: AlignmentDirectional.centerStart,
-                  child: exit,
+          if (exit != null || closerLabel != null) ...[
+            Row(
+              spacing: gmMStackTight,
+              children: [
+                Expanded(
+                  child: Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: exit,
+                  ),
                 ),
-              ),
-              if (closerLabel case final label?)
-                MomentsRoundIconButton(
-                  icon: GmMIcon.expand,
-                  label: label,
-                  onTap: onCloser,
-                ),
-            ],
-          ),
-          const SizedBox(height: gmMBoxInset),
+                if (closerLabel case final label?)
+                  MomentsRoundIconButton(
+                    icon: GmMIcon.expand,
+                    label: label,
+                    onTap: onCloser,
+                  ),
+              ],
+            ),
+            const SizedBox(height: gmMBoxInset),
+          ],
           Expanded(
             child: ConstrainedBox(
               constraints: const BoxConstraints(minHeight: gmMPhotoMinHeight),

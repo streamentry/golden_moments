@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/rendering.dart';
@@ -42,6 +43,7 @@ class GentleGamePage extends StatefulWidget {
     this.ideas,
     this.breakRound,
     this.breakScene,
+    this.breakPicture,
     this.soundAndMovement = false,
     this.familyPhotos = false,
     this.earlierPictures = const [],
@@ -99,6 +101,12 @@ class GentleGamePage extends StatefulWidget {
   /// Moments only: the picture behind the break screen; otherwise the
   /// Home bench.
   final ImageProvider? breakScene;
+
+  /// A game of single pictures (Moments only): which picture of the board the
+  /// break shows in place of [breakScene]; null for none. Asked again without
+  /// a photo that could not be opened.
+  final ActivityPicture? Function(List<String> onBoard, Set<String> unreadable)?
+  breakPicture;
 
   /// Moments only: the scene has its own sound and movement, so the board
   /// shows the foil: on the card backs at face-down levels, on the sheet
@@ -736,10 +744,35 @@ class _GentleGamePageState extends State<GentleGamePage> {
     }
   }
 
+  bool _openingBreak = false;
+
+  /// The picture for the break, the first that can be opened.
+  Future<ActivityPicture?> _breakPicture() async {
+    while (mounted) {
+      final board = _board;
+      if (board == null) return null;
+      final picture = widget.breakPicture?.call(
+        board.cards.toSet().toList(),
+        _unreadable,
+      );
+      if (picture == null || await momentsPictureOpens(context, picture)) {
+        return picture;
+      }
+      _photoFailed(picture.id);
+      if (!_unreadable.contains(picture.id)) return null;
+    }
+    return null;
+  }
+
   /// Moments redesign: saves the board, then shows the break screen over
   /// it. Carry on returns to this very board; Go home leaves the game; in a
   /// Today round "Start this round again" returns to a fresh board.
   Future<void> _takeBreak() async {
+    if (_openingBreak) return;
+    _openingBreak = true;
+    final picture = await _breakPicture();
+    _openingBreak = false;
+    if (!mounted) return;
     final board = _board;
     // A board with nothing to keep is simply left as it is.
     if (_resumeSettled &&
@@ -760,7 +793,10 @@ class _GentleGamePageState extends State<GentleGamePage> {
         : round < todayRoundCount
         ? round + 1
         : null;
-    final scene = widget.breakScene ?? momentsHomeScene;
+    final scene = picture == null
+        ? widget.breakScene ?? momentsHomeScene
+        : momentsImageOf(picture)!;
+    final spoken = picture?.localizedLabel(context.l10n);
     final again = await Navigator.of(context).push<bool>(
       PageRouteBuilder<bool>(
         transitionDuration: const Duration(milliseconds: gmMDurationTransition),
@@ -769,6 +805,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         ),
         pageBuilder: (context, _, _) => _MomentsBreakPage(
           scene: scene,
+          spoken: spoken,
           foil: widget.soundAndMovement,
           round: waiting,
           onStartRoundAgain: round == null
@@ -1205,12 +1242,16 @@ class _SteadyHeight extends StatelessWidget {
 class _MomentsBreakPage extends StatelessWidget {
   const new({
     required this.scene,
+    this.spoken,
     this.round,
     this.onStartRoundAgain,
     this.foil = false,
   });
 
   final ImageProvider scene;
+
+  /// The name of a single picture; null for a scene.
+  final String? spoken;
   final bool foil;
   final int? round;
   final VoidCallback? onStartRoundAgain;
@@ -1225,6 +1266,8 @@ class _MomentsBreakPage extends StatelessWidget {
       ),
       child: MomentsBreakView(
         scene: scene,
+        wholePicture: spoken != null,
+        spoken: spoken ?? '',
         foil: foil,
         round: round,
         onStartRoundAgain: onStartRoundAgain,
@@ -1235,4 +1278,26 @@ class _MomentsBreakPage extends StatelessWidget {
       ),
     );
   }
+}
+
+/// The file of [picture]; null when it has none.
+ImageProvider? momentsImageOf(ActivityPicture picture) => switch (picture) {
+  ActivityPicture(:final path?) => FileImage(File(path)),
+  ActivityPicture(:final asset?) => AssetImage(asset),
+  _ => null,
+};
+
+/// Whether [picture] can be shown. Only a photo of the family can be gone.
+Future<bool> momentsPictureOpens(
+  BuildContext context,
+  ActivityPicture picture,
+) async {
+  if (picture.path == null) return picture.asset != null;
+  var opens = true;
+  await precacheImage(
+    momentsImageOf(picture)!,
+    context,
+    onError: (_, _) => opens = false,
+  );
+  return opens;
 }

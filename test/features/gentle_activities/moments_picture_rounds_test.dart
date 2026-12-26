@@ -281,8 +281,20 @@ void main() {
 
     testWidgets('a break in every step comes back to it', (tester) async {
       await open(tester);
+      late String ofRound;
       Future<void> pause(String? waiting) async {
         await _tap(tester, 'Take a break');
+        // A picture of the game, never the painted scene; the same each time
+        // in a round, and the one shown after the board.
+        final onBreak = _large(tester);
+        expect(onBreak, contains('photo_style/'));
+        await _tap(tester, 'Continue');
+        if (_tiles.evaluate().isNotEmpty) {
+          expect(_onBoard(tester), contains(onBreak));
+        }
+        await _tap(tester, 'Take a break');
+        expect(_large(tester), onBreak);
+        ofRound = onBreak;
         expect(
           find.textContaining('Round'),
           waiting == null ? findsNothing : findsOneWidget,
@@ -307,6 +319,7 @@ void main() {
         await _finish(tester);
         await _tap(tester, 'Continue');
         final picture = _large(tester);
+        expect(picture, ofRound);
         await pause('${round + 1}');
         expect(_large(tester), picture);
         await _tap(tester, 'Next round');

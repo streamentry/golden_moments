@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
@@ -736,6 +737,51 @@ void main() {
   });
 
   // The Moments board and Home need --dart-define=GM_REDESIGN=true.
+  group('the room beside the words of the style row', () {
+    for (final device in _devices.take(2)) {
+      for (final language in ['en', 'vi', 'de']) {
+        testWidgets('${device.name}, $language', (tester) async {
+          List<Rect>? cells;
+          for (var chosen = 0; chosen < 4; chosen++) {
+            await _pump(
+              tester,
+              _chooser(_pairs),
+              device: device,
+              language: language,
+            );
+            await _tap(tester, _segment(chosen));
+            final now = [
+              for (var i = 0; i < 4; i++) tester.getRect(_segment(i)),
+            ];
+            expect(now, cells ?? now, reason: 'nothing moves');
+            cells = now;
+          }
+          expect(cells!.map((r) => r.top).toSet(), hasLength(1));
+          final rooms = [
+            for (final (i, cell) in cells.indexed)
+              // The pill is drawn 2 inside its cell.
+              (cell.width -
+                      4 -
+                      tester
+                          .renderObject<RenderParagraph>(
+                            find.descendant(
+                              of: _segment(i),
+                              matching: find.byType(RichText),
+                            ),
+                          )
+                          .getMaxIntrinsicWidth(double.infinity)) /
+                  2,
+          ];
+          if (rooms.any((r) => r < 12)) {
+            for (final room in rooms) {
+              expect(room, closeTo(rooms.first, 0.6));
+            }
+          }
+        });
+      }
+    }
+  });
+
   group('playing', () {
     setUp(() => const GentlePreferencesStore().save(const GentlePreferences()));
 

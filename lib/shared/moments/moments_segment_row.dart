@@ -25,12 +25,17 @@ class MomentsSegmentRow extends StatelessWidget {
   /// Around the pill of a cell, on the side of each.
   static const double _inset = gmMLedge;
 
+  /// What a word has at least on each side inside its pill for all cells to
+  /// be the same.
+  static const double _wordRoom = gmMStack;
+
   static TextStyle? _style(BuildContext context) =>
       Theme.of(context).textTheme.labelSmall;
 
   /// How wide each label's cell is in one row of [width]: all the same while
-  /// every word fits, otherwise by the length of the words. Null when they do
-  /// not fit in one row.
+  /// every word has [_wordRoom] beside it, otherwise by the length of the
+  /// words with the same room beside each. Which one is chosen makes no
+  /// difference. Null when they do not fit in one row.
   static List<double>? _oneRow(
     BuildContext context,
     List<String> labels,
@@ -38,21 +43,25 @@ class MomentsSegmentRow extends StatelessWidget {
   ) {
     final scale = MediaQuery.textScalerOf(context).scale(1);
     if (scale >= gmMCarerStackedScale) return null;
-    final needs = [
+    final words = [
       for (final label in labels)
-        math.max(
-          gmTargetPrimary,
-          momentsLineWidth(context, label, _style(context), gmMCapSmall) +
-              2 * _inset,
-        ),
+        momentsLineWidth(context, label, _style(context), gmMCapSmall) +
+            2 * _inset,
     ];
-    final spare = width - _inset - needs.reduce((a, b) => a + b);
-    if (spare < 0) return null;
-    final same = (width - _inset) / labels.length;
-    if (needs.every((need) => need <= same)) {
+    final whole = width - _inset;
+    final same = whole / labels.length;
+    if (words.every((word) => word + 2 * _wordRoom - _inset <= same)) {
       return [for (final _ in labels) same];
     }
-    return [for (final need in needs) need + spare / labels.length];
+    double sum(List<double> widths) => widths.reduce((a, b) => a + b);
+    final share = (whole - sum(words)) / labels.length;
+    if (share >= 0 && words.every((word) => word + share >= gmTargetPrimary)) {
+      return [for (final word in words) word + share];
+    }
+    // A very short word still has a cell wide enough to tap.
+    final needs = [for (final word in words) math.max(gmTargetPrimary, word)];
+    final spare = (whole - sum(needs)) / labels.length;
+    return spare < 0 ? null : [for (final need in needs) need + spare];
   }
 
   /// The widths of the cells of one line of the row.

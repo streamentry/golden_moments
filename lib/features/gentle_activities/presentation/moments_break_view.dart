@@ -1,5 +1,6 @@
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
@@ -11,8 +12,9 @@ import 'package:material_ui/material_ui.dart';
 /// waiting ([round]) and offers Restart beside Home ([onStartRoundAgain]);
 /// outside Today there is no line under the title and no restart. The
 /// [scene] is the picture of what was being played (the round's scene or the
-/// theme's cover). The caller wraps it in the player theme and owns the
-/// navigation.
+/// theme's cover); in a game of single pictures one of them stands there,
+/// whole in its frame ([wholePicture]). The caller wraps it in the player
+/// theme and owns the navigation.
 class MomentsBreakView extends StatelessWidget {
   const new({
     required this.scene,
@@ -22,12 +24,21 @@ class MomentsBreakView extends StatelessWidget {
     this.round,
     this.onStartRoundAgain,
     this.foil = false,
+    this.wholePicture = false,
+    this.spoken = '',
   });
 
   /// A scene with sound and movement: the picture gets the foil.
   final bool foil;
 
   final ImageProvider scene;
+
+  /// [scene] is a single picture: shown whole in a frame, as on the picture
+  /// moment (`MomentsPictureMomentView`).
+  final bool wholePicture;
+
+  /// What a screen reader says for a [wholePicture].
+  final String spoken;
   final VoidCallback onCarryOn;
   final VoidCallback onGoHome;
 
@@ -46,6 +57,17 @@ class MomentsBreakView extends StatelessWidget {
     return MomentsSceneLayout(
       scene: scene,
       foil: foil,
+      sceneBackground: wholePicture ? momentsWholePictureGround(context) : null,
+      pictureArea: wholePicture
+          ? MomentsOnSheet(
+              active: !MomentsFormFactor.from(context).isTablet,
+              child: MomentsPhotoArea(
+                photo: scene,
+                spoken: spoken,
+                framed: true,
+              ),
+            )
+          : null,
       children: [
         Semantics(
           header: true,
