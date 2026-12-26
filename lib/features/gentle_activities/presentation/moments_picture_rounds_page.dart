@@ -20,6 +20,7 @@ import 'package:golden_moments/features/home/presentation/moments_home_view.dart
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
+import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Picture pairs with single pictures (`GM_REDESIGN`): photo-style, simple,
@@ -282,7 +283,7 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
       spoken: name ?? '',
       roundLabel: l10n.momentsRoundOf(_round, 3),
       // The last one has the screen to itself, as a painted scene has.
-      title: last || _family ? null : name,
+      title: last || _family || name == null ? null : _asTitle(name, l10n),
       showIdeas: _showIdeas,
       idea: _idea(_round - 1),
       primaryLabel: last ? l10n.commonDone : l10n.momentsNextRound,
@@ -325,3 +326,10 @@ class _MomentsPictureRoundsPageState extends State<MomentsPictureRoundsPage> {
     ),
   );
 }
+
+/// [name] with a capital first letter: some names in the picture library start
+/// with a small one. Georgian has no capitals inside a sentence or a title.
+String _asTitle(String name, AppLocalizations l10n) =>
+    l10n.localeName.startsWith('ka')
+    ? name
+    : toBeginningOfSentenceCase(name, l10n.localeName);

@@ -169,6 +169,7 @@ void main() {
       int pairs = 2,
       Size size = const Size(390, 844),
       List<ActivityPicture>? pictures,
+      Locale locale = const Locale('en'),
     }) async {
       await const GentlePreferencesStore().save(
         GentlePreferences(pairs: pairs),
@@ -186,6 +187,7 @@ void main() {
           clock: () => DateTime(2026, 12, 26),
         ),
         size: size,
+        locale: locale,
       );
       await tester.pumpAndSettle();
     }
@@ -255,6 +257,26 @@ void main() {
       await _tap(tester, 'Next round');
       expect(_tiles, findsNWidgets(24));
       expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('a name of the library starts with a capital as a title', (
+      tester,
+    ) async {
+      // In Vietnamese the library has "bò" for the cow.
+      final cow = _animals.pictures.firstWhere((p) => p.id == 'cow');
+      final dog = _animals.pictures.firstWhere((p) => p.id == 'dog');
+      await const GentleSessionStore().save(
+        'photo-style-animals',
+        GentleSession.fromBoard(GentleBoard([cow.id, dog.id])),
+      );
+      await open(tester, pictures: [cow, dog], locale: const Locale('vi'));
+      await _finish(tester);
+      await _tap(tester, 'Chơi tiếp');
+      expect(
+        find.text(_large(tester) == cow.asset ? 'Bò' : 'Con chó'),
+        findsOneWidget,
+      );
+      expect(find.text('bò'), findsNothing);
     });
 
     testWidgets('a break in every step comes back to it', (tester) async {
