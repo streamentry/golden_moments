@@ -169,6 +169,18 @@ Future<void> _finishBoard(WidgetTester tester) async {
   await _tap(tester, find.text('Continue'));
 }
 
+/// The three rounds: two boards with a picture after each, then one picture
+/// more, up to the end.
+Future<void> _finishGame(WidgetTester tester) async {
+  for (var round = 1; round <= 2; round++) {
+    expect(find.bySemanticsLabel('Round $round of 3'), findsOneWidget);
+    await _finishBoard(tester);
+    await _tap(tester, find.text('Next round'));
+  }
+  expect(find.text('Round 3 of 3'), findsOneWidget);
+  await _tap(tester, find.text('Done'));
+}
+
 List<String> _assets(WidgetTester tester) => [
   for (final tile in tester.widgetList<MomentsPictureTile>(
     find.byType(MomentsPictureTile),
@@ -735,7 +747,7 @@ void main() {
       await _until(tester, find.text('Food'));
       await _tap(tester, find.text('Food'));
       expect(_assets(tester), everyElement(contains('photo_style/')));
-      await _finishBoard(tester);
+      await _finishGame(tester);
       expect(
         find.text('The food pictures are together again.'),
         findsOneWidget,
@@ -744,7 +756,7 @@ void main() {
       expect(find.text('Which pictures?'), findsOneWidget);
       await _tap(tester, find.text('Simple'));
       expect(_assets(tester), everyElement(isNot(contains('photo_style/'))));
-      await _finishBoard(tester);
+      await _finishGame(tester);
       // This game only: the carer's first style is as it was.
       expect(
         (await const PictureStylesStore().load()).enabled.first,
@@ -771,7 +783,7 @@ void main() {
       await _tap(tester, _segment(3));
       await _tap(tester, find.text('Streets'));
       expect(_assets(tester), everyElement(contains('/old-streets-eu-')));
-      await _finishBoard(tester);
+      await _finishGame(tester);
       expect(
         find.text('The street pictures are together again.'),
         findsOneWidget,
@@ -779,7 +791,7 @@ void main() {
       expect(find.text('Pictures'), findsNothing);
       await _tap(tester, find.text('Play again'));
       expect(_assets(tester), everyElement(contains('/old-streets-asia-')));
-      await _finishBoard(tester);
+      await _finishGame(tester);
       await tester.tap(find.text('Themes'));
       await tester.pump();
       await _until(tester, _again);
@@ -791,7 +803,7 @@ void main() {
       await tester.tap(_again);
       await tester.pumpAndSettle();
       expect(_assets(tester), everyElement(contains('/old-streets-eu-')));
-      await _finishBoard(tester);
+      await _finishGame(tester);
       await tester.tap(find.text('Themes'));
       await tester.pump();
       await _until(tester, _segment(3));
@@ -819,15 +831,17 @@ void main() {
         await _pump(tester, _chooser(_pairs));
         await _tap(tester, find.text('Music'));
         final offered = places != MomentsOldDaysPlaces.europe;
+        // Without a question, as in a painted scene.
+        expect(find.text('Carry on'), findsNothing);
         expect(
-          find.text('Carry on'),
-          offered ? findsOneWidget : findsNothing,
+          _assets(tester).toSet(),
+          offered
+              ? {
+                  for (final id in ['drum', 'zither'])
+                    'assets/images/old_days/old-music-asia-$id.webp',
+                }
+              : everyElement(contains('-eu-')),
           reason: places.name,
-        );
-        if (offered) await _tap(tester, find.text('Carry on'));
-        expect(
-          _assets(tester),
-          everyElement(contains(offered ? '-asia-' : '-eu-')),
         );
       }
     });
@@ -845,7 +859,7 @@ void main() {
       await const GentlePreferencesStore().save(const GentlePreferences());
       await _pump(tester, _chooser(_pairs));
       await _tap(tester, find.text('Animals'));
-      await _finishBoard(tester);
+      await _finishGame(tester);
       expect(find.text('Pictures'), findsNothing);
       await _tap(tester, find.text('Themes'));
       expect(tester.widget<MomentsTodayTile>(_again).detail, 'Animals');
@@ -908,7 +922,7 @@ void main() {
       expect(game.pictures.theme.id, 'music');
       expect(_assets(tester), everyElement(isNot(contains('photo_style/'))));
       expect((await const TodayProgressStore().load())!.sceneId, 'garden-pond');
-      await _finishBoard(tester);
+      await _finishGame(tester);
       await _tap(tester, find.text('Themes'));
       await _until(tester, find.text('Choose a theme'));
       expect(find.text('Choose a theme'), findsOneWidget);
@@ -1026,7 +1040,6 @@ void main() {
       await _pump(tester, _chooser(_pairs));
       await _tap(tester, _more);
       await _tap(tester, find.text('Flowers'));
-      await _tap(tester, find.text('Carry on'));
       expect(
         {for (final a in _assets(tester)) a.split('/').last.split('.').first},
         {'sunflower', 'pumpkin'},

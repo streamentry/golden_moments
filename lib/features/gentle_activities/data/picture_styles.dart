@@ -5,6 +5,7 @@ import 'package:golden_moments/features/gentle_activities/data/gentle_session.da
 import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
+import 'package:golden_moments/features/gentle_activities/data/picture_rounds.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/shared/utils/prefs_order.dart';
@@ -371,8 +372,9 @@ class OldDaysRegionStore {
 }
 
 /// The region of the next game of [theme]: the one an unfinished board saved
-/// under [sessionKey] has while it may still be shown, otherwise the one
-/// [places] gives after the last game. It is remembered as the last one.
+/// under [sessionKey], in either round, has while it may still be shown,
+/// otherwise the one [places] gives after the last game. It is remembered as
+/// the last one.
 Future<MomentsOldDaysRegion> nextOldDaysRegion(
   MomentsOldDaysPlaces places, {
   MomentsTheme? theme,
@@ -380,7 +382,10 @@ Future<MomentsOldDaysRegion> nextOldDaysRegion(
   GentleSessionStore sessionStore = const GentleSessionStore(),
   OldDaysRegionStore store = const OldDaysRegionStore(),
 }) async {
-  final saved = sessionKey == null ? null : await sessionStore.load(sessionKey);
+  final saved = sessionKey == null
+      ? null
+      : await sessionStore.load(sessionKey) ??
+            await sessionStore.load(momentsSecondRoundKey(sessionKey));
   MomentsOldDaysRegion? region;
   if (saved != null && saved.cards.isNotEmpty) {
     for (final MapEntry(:key, value: pictures)

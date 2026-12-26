@@ -7,8 +7,8 @@ import 'package:golden_moments/features/gentle_activities/data/moments_scenes.da
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_rounds_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/wellbeing/data/moment_history.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -44,10 +44,10 @@ String momentsStyleLine(AppLocalizations l10n, MomentsPictureStyle style) =>
       MomentsPictureStyle.oldDays => l10n.momentsStyleOldDaysLine,
     };
 
-/// Picture pairs of one theme (`GM_REDESIGN`), one round after another until
-/// they stop. A round has pictures of one style only: a board of simple or
-/// photo-style pictures, or a painted scene of the theme in its three rounds,
-/// another scene each time. Pictures at the end changes the style for this
+/// Picture pairs of one theme (`GM_REDESIGN`), one game of three rounds after
+/// another until they stop. A game has pictures of one style only: single
+/// pictures ([MomentsPictureRoundsPage]), or a painted scene of the theme,
+/// another one each time. Pictures at the end changes the style for this
 /// game and leaves the carer's choice as it is.
 ///
 /// A theme of The old days has things of one region in a game; with a mix the
@@ -81,7 +81,7 @@ class MomentsThemeGamePage extends StatefulWidget {
   /// Opened from the carer area: Done at the end returns there.
   final VoidCallback? onDone;
 
-  /// Where a finished board is recorded as a day of Picture pairs.
+  /// Where a finished game is recorded as a day of Picture pairs.
   final MomentHistoryStore historyStore;
   final LastGameStore lastGameStore;
   final DateTime Function() clock;
@@ -188,16 +188,6 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
     );
   }
 
-  void _boardPlayed() {
-    _played();
-    unawaited(
-      widget.historyStore.markDone(
-        widget.clock(),
-        activity: MomentActivity.picturePairs,
-      ),
-    );
-  }
-
   void _themes() => switch (widget.onThemes) {
     final open? => open(),
     null => Navigator.of(context).pop(),
@@ -238,7 +228,7 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
         const Scaffold(body: SizedBox.shrink()),
       );
     }
-    return GentleGamePage(
+    return MomentsPictureRoundsPage(
       key: ValueKey('${_style.name}-$_game'),
       pictures: widget.pictures.pictures(_style, region: _region),
       // A board left by an earlier version may have pictures that are in
@@ -254,8 +244,10 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
       theme: theme,
       ideas: theme.pictureIdeas,
       sessionKey: _sessionKey,
-      refreshPictures: oldDays ? _nextOldDays : null,
-      onBoardComplete: _boardPlayed,
+      nextPictures: oldDays ? _nextOldDays : null,
+      historyStore: widget.historyStore,
+      clock: widget.clock,
+      onRoundPlayed: _played,
       onThemes: _themes,
       onPictures: onPictures,
       onDone: widget.onDone,

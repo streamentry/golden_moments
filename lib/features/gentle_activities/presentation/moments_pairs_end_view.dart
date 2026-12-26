@@ -1,15 +1,16 @@
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_today_views.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/moments/moments.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// The end of a board of Picture pairs (`GM_REDESIGN`): one of its pictures
-/// whole and as large as it fits, "The flower pictures are together again.",
-/// one conversation idea and the ways on ([MomentsRoundEndButtons]), with Home
-/// above. No score and no count. For family photos no name is written and
-/// nothing is asked about who is in them. The caller wraps it in the player
-/// theme and owns the navigation.
+/// The end of a game of Picture pairs with single pictures (`GM_REDESIGN`):
+/// one of them whole and as large as it fits, "The flower pictures are
+/// together again.", one conversation idea and the ways on
+/// ([MomentsRoundEndButtons]), with Home above. No score and no count. For
+/// family photos no name is written and nothing is asked about who is in
+/// them. The caller wraps it in the player theme and owns the navigation.
 class MomentsPairsEndView extends StatefulWidget {
   const new({
     required this.picture,
@@ -72,13 +73,9 @@ class _MomentsPairsEndViewState extends State<MomentsPairsEndView> {
     final themeName = widget.themeName;
     return MomentsSceneLayout(
       scene: picture ?? momentsHomeScene,
-      // On a phone the picture stands on the page itself, as in the drawing;
-      // on an iPad the sheet with the words needs a ground of its own.
       sceneBackground: picture == null
           ? null
-          : phone
-          ? scheme.surface
-          : scheme.surfaceContainerLowest,
+          : momentsWholePictureGround(context),
       pictureArea: picture == null
           ? null
           : MomentsOnSheet(

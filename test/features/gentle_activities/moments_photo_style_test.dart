@@ -199,7 +199,7 @@ void main() {
     (Size(390, 844), 16),
     (Size(834, 1210), 24),
   ]) {
-    testWidgets('a whole round of $count at $size, one style only', (
+    testWidgets('a whole game of $count at $size, one style only', (
       tester,
     ) async {
       await const GentlePreferencesStore().save(
@@ -213,19 +213,28 @@ void main() {
       await tester.pumpAndSettle();
       final tiles = find.byType(MomentsPictureTile);
       expect(tiles, findsNWidgets(count));
-      final images = [
-        for (final e in tiles.evaluate())
-          ((e.widget as MomentsPictureTile).image! as AssetImage).assetName,
-      ];
-      expect(images, everyElement(startsWith('assets/images/photo_style/')));
-      for (final image in images.toSet()) {
-        await tester.tap(tiles.at(images.indexOf(image)));
+      final shown = <String>{};
+      for (var round = 0; round < 2; round++) {
+        expect(tiles, findsNWidgets(count));
+        final images = [
+          for (final e in tiles.evaluate())
+            ((e.widget as MomentsPictureTile).image! as AssetImage).assetName,
+        ];
+        expect(images, everyElement(startsWith('assets/images/photo_style/')));
+        for (final image in images.toSet()) {
+          expect(shown.add(image), isTrue, reason: 'there are 24 animals');
+          await tester.tap(tiles.at(images.indexOf(image)));
+          await tester.pumpAndSettle();
+          await tester.tap(tiles.at(images.lastIndexOf(image)));
+          await tester.pumpAndSettle();
+        }
+        expect(find.text('All pairs together.'), findsOneWidget);
+        await tester.tap(find.text('Continue'));
         await tester.pumpAndSettle();
-        await tester.tap(tiles.at(images.lastIndexOf(image)));
+        await tester.tap(find.text('Next round'));
         await tester.pumpAndSettle();
       }
-      expect(find.text('All pairs together.'), findsOneWidget);
-      await tester.tap(find.text('Continue'));
+      await tester.tap(find.text('Done'));
       await tester.pumpAndSettle();
       expect(
         find.text('The animal pictures are together again.'),

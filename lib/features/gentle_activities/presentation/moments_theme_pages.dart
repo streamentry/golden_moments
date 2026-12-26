@@ -11,11 +11,11 @@ import 'package:golden_moments/features/gentle_activities/data/moments_themes.da
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_daily_moment_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_family_photos_view.dart';
+import 'package:golden_moments/features/gentle_activities/presentation/moments_picture_rounds_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_list_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_scene_play_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_theme_game_page.dart';
@@ -252,26 +252,23 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     unawaited(
       _open(
         _pairs
-            ? GentleGamePage(
+            ? MomentsPictureRoundsPage(
                 pictures: _boardPhotos(l10n, photos),
                 sessionKey: 'family',
-                familyPhotos: true,
-                ideas: [(l10n) => l10n.momentsIdeaLike],
+                // Never a question about who is in a photo.
+                ideas: [
+                  (l10n) => l10n.momentsIdeaLike,
+                  (l10n) => l10n.momentsIdeaCatchesEye,
+                ],
+                historyStore: widget.historyStore,
+                clock: widget.clock,
                 onDone: widget.onDone,
-                onBoardComplete: () {
-                  unawaited(
-                    widget.lastGameStore.save(
-                      const MomentsLastGame.familyPhotos(),
-                    ),
-                  );
-                  unawaited(
-                    widget.historyStore.markDone(
-                      widget.clock(),
-                      activity: MomentActivity.picturePairs,
-                    ),
-                  );
-                },
-                refreshPictures: () async =>
+                onRoundPlayed: () => unawaited(
+                  widget.lastGameStore.save(
+                    const MomentsLastGame.familyPhotos(),
+                  ),
+                ),
+                nextPictures: () async =>
                     _boardPhotos(l10n, await _readPhotos()),
               )
             : MomentsFamilyPhotosView(

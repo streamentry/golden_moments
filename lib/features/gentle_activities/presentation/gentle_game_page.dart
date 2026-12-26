@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/rendering.dart';
@@ -9,14 +8,12 @@ import 'package:golden_moments/features/gentle_activities/data/conversation_idea
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
-import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/support_level.dart';
 import 'package:golden_moments/features/gentle_activities/data/today_session.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/models/gentle_board.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_comfort_sheet.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_break_view.dart';
-import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_end_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_pairs_view.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/features/home/presentation/moments_home_view.dart';
@@ -38,20 +35,16 @@ class GentleGamePage extends StatefulWidget {
     this.sessionStore = const GentleSessionStore(),
     this.sessionKey = 'starter',
     this.onRoundFinished,
+    this.onBoardFinished,
     this.onBoardComplete,
     this.keepUntouchedBoard = false,
     this.keepPictureOrder = false,
-    this.theme,
     this.ideas,
     this.breakRound,
     this.breakScene,
     this.soundAndMovement = false,
     this.familyPhotos = false,
     this.earlierPictures = const [],
-    this.onThemes,
-    this.onPictures,
-    this.onDone,
-    this.refreshPictures,
     this.mismatchPause = gmRedesign
         ? const Duration(milliseconds: gmMDurationMismatchPause)
         : null,
@@ -75,6 +68,11 @@ class GentleGamePage extends StatefulWidget {
   /// of Play again and Done for now. Never called by itself.
   final VoidCallback? onRoundFinished;
 
+  /// A game of single pictures (Moments only): as [onRoundFinished], with the
+  /// pictures that were on the board and the ones that could not be opened.
+  final void Function(List<String> onBoard, Set<String> unreadable)?
+  onBoardFinished;
+
   /// Today session (Moments only): called once when the last pair is found,
   /// before "Carry on" is tapped, so a break taken on the finished board
   /// does not bring the round back.
@@ -90,12 +88,8 @@ class GentleGamePage extends StatefulWidget {
   /// them at random.
   final bool keepPictureOrder;
 
-  /// Picture pairs of a theme (Moments only): its ideas, its cover for the
-  /// break and its name in "The flower pictures are together again."
-  final MomentsTheme? theme;
-
-  /// Moments only: the conversation ideas to show; otherwise the theme's,
-  /// otherwise two generic ones.
+  /// Moments only: the conversation ideas to show; otherwise two generic
+  /// ones.
   final List<String Function(AppLocalizations)>? ideas;
 
   /// Today session (Moments only): the 1-based round, said on the break
@@ -103,7 +97,7 @@ class GentleGamePage extends StatefulWidget {
   final int? breakRound;
 
   /// Moments only: the picture behind the break screen; otherwise the
-  /// theme's cover, otherwise the Home bench.
+  /// Home bench.
   final ImageProvider? breakScene;
 
   /// Moments only: the scene has its own sound and movement, so the board
@@ -112,29 +106,13 @@ class GentleGamePage extends StatefulWidget {
   final bool soundAndMovement;
 
   /// Moments only: [pictures] are family photos. No name is on the board, one
-  /// that cannot be opened is set aside so the rest stays playable, and the end
-  /// shows one of them large.
+  /// that cannot be opened is set aside so the rest stays playable.
   final bool familyPhotos;
 
   /// Moments only: pictures that are no longer among [pictures] but may be on
   /// an unfinished board saved by an earlier version. They only bring that
   /// board back; a new one never uses them.
   final List<ActivityPicture> earlierPictures;
-
-  /// Moments only: Themes at the end; the page underneath when null.
-  final VoidCallback? onThemes;
-
-  /// Moments only: Pictures at the end, to play the theme with other ones.
-  /// Null when it has no others.
-  final VoidCallback? onPictures;
-
-  /// Moments only: opened from the carer area, the end has Done, which
-  /// returns there, in place of Home.
-  final VoidCallback? onDone;
-
-  /// Moments only: read again before Play again, so a photo hidden or removed
-  /// since is not in the next board. With fewer than two left the page closes.
-  final Future<List<ActivityPicture>> Function()? refreshPictures;
 
   /// How long a mismatched pair stays in view before it turns back on its
   /// own. Moments: one second, so the player sees how the game works; the
@@ -153,9 +131,6 @@ class GentleGamePage extends StatefulWidget {
 
 class _GentleGamePageState extends State<GentleGamePage> {
   GentleBoard? _board;
-
-  /// What the boards are made of; see [GentleGamePage.refreshPictures].
-  late List<ActivityPicture> _pictures = widget.pictures;
 
   /// Family photos that could not be shown.
   final Set<String> _unreadable = {};
@@ -184,10 +159,6 @@ class _GentleGamePageState extends State<GentleGamePage> {
   bool _showIdeas = ConversationIdeasStore.lastKnown;
   int _idea = 0;
 
-  /// Picture pairs of a theme: the finished board has been carried on to the
-  /// scene that ends it.
-  bool _showEnd = false;
-
   /// Placed on the Moments end buttons.
   final GlobalKey _playAgainKey = GlobalKey();
 
@@ -197,9 +168,13 @@ class _GentleGamePageState extends State<GentleGamePage> {
   bool _resumeSettled = false;
 
   List<ActivityPicture> get _usable => [
-    for (final picture in _pictures)
+    for (final picture in widget.pictures)
       if (!_unreadable.contains(picture.id)) picture,
   ];
+
+  /// A round of three: its board carries on to the picture after it.
+  bool get _inRounds =>
+      widget.onRoundFinished != null || widget.onBoardFinished != null;
 
   /// Largest comfortable size no bigger than the pictures available.
   int get _pairs {
@@ -285,7 +260,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
     // A Today round was opened by Continue (or the session it belongs to):
     // that was the choice, and "Start today again" on Home is the other
     // one, so the round comes back exactly as it was, without asking again.
-    final resume = widget.onRoundFinished != null
+    final resume = _inRounds
         ? true
         : await showDialog<bool>(
             context: context,
@@ -366,26 +341,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
     if (!widget.keepUntouchedBoard) {
       unawaited(widget.sessionStore.clear(widget.sessionKey));
     }
-    setState(() {
-      _showEnd = false;
-      _start();
-    });
+    setState(_start);
     // A Today round keeps the new layout in place of the old board.
     if (widget.keepUntouchedBoard) _persist();
-  }
-
-  Future<void> _playAgain() async {
-    final refresh = widget.refreshPictures;
-    if (refresh != null) {
-      final fresh = await refresh();
-      if (!mounted) return;
-      _pictures = fresh;
-      if (_usable.length < 2) {
-        await Navigator.of(context).maybePop();
-        return;
-      }
-    }
-    _restart();
   }
 
   /// A family photo cannot be opened. A board nobody has touched is laid out
@@ -716,12 +674,9 @@ class _GentleGamePageState extends State<GentleGamePage> {
   Widget _buildMoments(BuildContext context, GentleBoard board) {
     final l10n = context.l10n;
     final highContrast = context.watch<HighContrastSetting?>()?.enabled;
-    final today = widget.onRoundFinished != null;
-    final theme = widget.theme;
     // Open questions about what is on screen; never a recall question.
     final sources =
         widget.ideas ??
-        theme?.ideas ??
         <String Function(AppLocalizations)>[
           (l10n) => l10n.momentsIdeaCatchesEye,
           (l10n) => l10n.momentsIdeaLike,
@@ -731,69 +686,35 @@ class _GentleGamePageState extends State<GentleGamePage> {
     final ideaOpen =
         _ideaOpen ??
         MomentsPairsView.ideaStartsOpen(context, board.cards.length);
-    final Widget screen;
     final onBoard = {
       for (final p in widget.earlierPictures) p.id: p,
-      for (final p in _pictures) p.id: p,
+      for (final p in widget.pictures) p.id: p,
     };
-    if (_showEnd &&
-        board.complete &&
-        !today &&
-        (widget.familyPhotos || theme != null)) {
-      // One of the pictures just put together.
-      final shown = [
-        for (final id in board.cards)
-          if (onBoard[id] case final picture? when !_unreadable.contains(id))
-            picture,
-      ].firstOrNull;
-      screen = MomentsPairsEndView(
-        picture: switch (shown) {
-          ActivityPicture(:final path?) => FileImage(File(path)),
-          ActivityPicture(:final asset?) => AssetImage(asset),
-          _ => null,
-        },
-        spoken: shown?.localizedLabel(l10n) ?? '',
-        themeName: widget.familyPhotos ? null : theme?.shortName(l10n),
-        idea: idea,
-        showIdeas: _showIdeas,
-        onPlayAgain: () => unawaited(_playAgain()),
-        onThemes: widget.onThemes ?? () => Navigator.of(context).maybePop(),
-        onPictures: widget.onPictures,
-        onGoHome: () => Navigator.popUntil(context, (r) => r.isFirst),
-        onDone: widget.onDone,
-      );
-    } else {
-      screen = MomentsPairsView(
-        board: board,
-        pictures: onBoard,
-        familyPhotos: widget.familyPhotos,
-        onPictureError: widget.familyPhotos ? _photoFailed : null,
-        keepVisible: _prefs.keepVisible || _previewing,
-        previewing: _previewing,
-        idea: idea,
-        ideaOpen: ideaOpen,
-        finishKey: _playAgainKey,
-        onTile: _tap,
-        onTakeBreak: () => unawaited(_takeBreak()),
-        onToggleIdea: () => setState(() => _ideaOpen = !ideaOpen),
-        onPlayAgain: _restart,
-        onDone: () => Navigator.of(context).maybePop(),
-        round: widget.breakRound,
-        // A finished board in a Today round carries on to its moment; in a
-        // theme it carries on to the scene that ends it.
-        onCarryOn: today
-            ? _finishRound
-            : theme == null && !widget.familyPhotos
-            ? null
-            : () => setState(() => _showEnd = true),
-        showIdeas: _showIdeas,
-        foil: !widget.soundAndMovement
-            ? MomentsPairsFoil.none
-            : _prefs.keepVisible
-            ? MomentsPairsFoil.sheet
-            : MomentsPairsFoil.cards,
-      );
-    }
+    final screen = MomentsPairsView(
+      board: board,
+      pictures: onBoard,
+      familyPhotos: widget.familyPhotos,
+      onPictureError: widget.familyPhotos ? _photoFailed : null,
+      keepVisible: _prefs.keepVisible || _previewing,
+      previewing: _previewing,
+      idea: idea,
+      ideaOpen: ideaOpen,
+      finishKey: _playAgainKey,
+      onTile: _tap,
+      onTakeBreak: () => unawaited(_takeBreak()),
+      onToggleIdea: () => setState(() => _ideaOpen = !ideaOpen),
+      onPlayAgain: _restart,
+      onDone: () => Navigator.of(context).maybePop(),
+      round: widget.breakRound,
+      // A finished board in a round of three carries on to its moment.
+      onCarryOn: _inRounds ? _finishRound : null,
+      showIdeas: _showIdeas,
+      foil: !widget.soundAndMovement
+          ? MomentsPairsFoil.none
+          : _prefs.keepVisible
+          ? MomentsPairsFoil.sheet
+          : MomentsPairsFoil.cards,
+    );
     return Theme(
       data: gmBuildMomentsTheme(
         highContrast: highContrast ?? false,
@@ -808,6 +729,11 @@ class _GentleGamePageState extends State<GentleGamePage> {
     await widget.sessionStore.clear(widget.sessionKey);
     if (!mounted) return;
     widget.onRoundFinished?.call();
+    if (_board case final board?) {
+      widget.onBoardFinished?.call(board.cards.toSet().toList(), {
+        ..._unreadable,
+      });
+    }
   }
 
   /// Moments redesign: saves the board, then shows the break screen over
@@ -834,7 +760,7 @@ class _GentleGamePageState extends State<GentleGamePage> {
         : round < todayRoundCount
         ? round + 1
         : null;
-    final scene = widget.breakScene ?? widget.theme?.scene ?? momentsHomeScene;
+    final scene = widget.breakScene ?? momentsHomeScene;
     final again = await Navigator.of(context).push<bool>(
       PageRouteBuilder<bool>(
         transitionDuration: const Duration(milliseconds: gmMDurationTransition),

@@ -126,6 +126,28 @@ Future<void> _open(
   await _settle(tester);
 }
 
+/// From a finished board on to the end, playing the second board too.
+Future<void> _toEnd(WidgetTester tester) async {
+  await _tapOn(tester, 'Continue');
+  _expectNoNames();
+  await _tapOn(tester, 'Next round');
+  // A face-down board shows its pictures first.
+  await tester.pump(const Duration(seconds: 3));
+  await _settle(tester);
+  await _finish(tester);
+  await _tapOn(tester, 'Continue');
+  await _tapOn(tester, 'Next round');
+  _expectNoNames();
+  await _tapOn(tester, 'Done');
+}
+
+Future<void> _tapOn(WidgetTester tester, String label) async {
+  await tester.ensureVisible(find.text(label).first);
+  await _settle(tester);
+  await tester.tap(find.text(label).hitTestable());
+  await _settle(tester);
+}
+
 Future<void> _pair(WidgetTester tester, String label) async {
   final labels = [for (final t in _board(tester)) t.label];
   await tester.tap(_tiles.at(labels.indexOf(label)));
@@ -246,8 +268,7 @@ void main() {
         await _finish(tester);
         expect(find.text('All pairs together.'), findsOneWidget);
         _expectNoNames();
-        await tester.tap(find.text('Continue').hitTestable());
-        await _settle(tester);
+        await _toEnd(tester);
         expect(
           find.text('The family photos are together again.'),
           findsOneWidget,
@@ -261,15 +282,18 @@ void main() {
       });
     }
 
-    testWidgets('a finished board is a day of Picture pairs', (tester) async {
+    testWidgets('a finished game is a day of Picture pairs', (tester) async {
       await _save(tester, 2);
       await _open(tester);
       await _finish(tester);
       await _settle(tester);
       final prefs = await SharedPreferences.getInstance();
-      final saved = [for (final k in prefs.getKeys()) '${prefs.get(k)}'].join();
-      expect(saved, contains(MomentActivity.picturePairs.id));
-      expect(saved, isNot(contains('Rose')));
+      String saved() =>
+          [for (final k in prefs.getKeys()) '${prefs.get(k)}'].join();
+      expect(saved(), isNot(contains(MomentActivity.picturePairs.id)));
+      await _toEnd(tester);
+      expect(saved(), contains(MomentActivity.picturePairs.id));
+      expect(saved(), isNot(contains('Rose')));
     });
 
     testWidgets('hidden photos are never on the board', (tester) async {
@@ -326,8 +350,7 @@ void main() {
       );
       await _pair(tester, 'Family photo 3');
       expect(find.text('All pairs together.'), findsOneWidget);
-      await tester.tap(find.text('Continue').hitTestable());
-      await _settle(tester);
+      await _toEnd(tester);
       expect(
         find.text('The family photos are together again.'),
         findsOneWidget,
@@ -345,8 +368,7 @@ void main() {
       await _open(tester, pairs: 3);
       await _finish(tester);
       _setHidden(ids[0], hidden: true);
-      await tester.tap(find.text('Continue').hitTestable());
-      await _settle(tester);
+      await _toEnd(tester);
       await tester.tap(find.text('Play again'));
       await _until(tester, () => _tiles.evaluate().length == 4);
       expect(
@@ -355,8 +377,7 @@ void main() {
       );
       await _finish(tester);
       _setHidden(ids[1], hidden: true);
-      await tester.tap(find.text('Continue').hitTestable());
-      await _settle(tester);
+      await _toEnd(tester);
       await tester.tap(find.text('Play again'));
       await _until(tester, () => find.text('Animals').evaluate().isNotEmpty);
       await _settle(tester);

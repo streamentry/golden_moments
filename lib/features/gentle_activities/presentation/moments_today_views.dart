@@ -29,9 +29,18 @@ class MomentsPictureMomentView extends StatefulWidget {
     this.showIdeas = true,
     this.foil = false,
     this.livePicture,
+    this.wholePicture = false,
+    this.spoken = '',
   });
 
   final ImageProvider scene;
+
+  /// [scene] is a single picture, not a painted one: it is shown whole in a
+  /// frame, as at the end of a game (`MomentsPairsEndView`).
+  final bool wholePicture;
+
+  /// What a screen reader says for a [wholePicture].
+  final String spoken;
 
   /// The scene's living version, shown in place of [scene] when it has one.
   final Widget? livePicture;
@@ -69,15 +78,29 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final title = widget.title;
+    final whole = widget.wholePicture;
+    final takeBreak = MomentsSecondaryButton(
+      icon: GmMIcon.pause,
+      label: l10n.momentsTakeABreak,
+      onTap: widget.onTakeBreak,
+    );
     return MomentsSceneLayout(
       scene: widget.scene,
       foil: widget.foil,
       livePicture: widget.livePicture,
-      topAction: MomentsSecondaryButton(
-        icon: GmMIcon.pause,
-        label: l10n.momentsTakeABreak,
-        onTap: widget.onTakeBreak,
-      ),
+      sceneBackground: whole ? momentsWholePictureGround(context) : null,
+      pictureArea: whole
+          ? MomentsOnSheet(
+              active: !MomentsFormFactor.from(context).isTablet,
+              child: MomentsPhotoArea(
+                photo: widget.scene,
+                spoken: widget.spoken,
+                exit: takeBreak,
+                framed: true,
+              ),
+            )
+          : null,
+      topAction: takeBreak,
       children: [
         MomentsCappedText(
           widget.roundLabel,
@@ -121,6 +144,15 @@ class _MomentsPictureMomentViewState extends State<MomentsPictureMomentView> {
       ],
     );
   }
+}
+
+/// The ground of a single picture shown whole: on a phone it stands on the
+/// page itself; on an iPad the sheet with the words needs one of its own.
+Color momentsWholePictureGround(BuildContext context) {
+  final scheme = Theme.of(context).colorScheme;
+  return MomentsFormFactor.from(context).isTablet
+      ? scheme.surfaceContainerLowest
+      : scheme.surface;
 }
 
 /// The end of the Today session (`GM_REDESIGN`): the garden scene, one
