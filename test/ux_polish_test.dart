@@ -1,6 +1,5 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/data/services/local_pack_service.dart';
@@ -12,6 +11,7 @@ import 'package:golden_moments/features/gentle_activities/presentation/gentle_ho
 import 'package:golden_moments/features/gentle_activities/presentation/picture_view.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/widgets/pack_card.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Widget _app(Widget home, {double textScale = 1}) => MaterialApp(

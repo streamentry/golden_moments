@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/telemetry/app_telemetry.dart';
 import 'package:golden_moments/features/telemetry/presentation/telemetry_consent_tile.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 /// The heading, a plain explanation and the "Share anonymous usage statistics"

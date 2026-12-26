@@ -10,18 +10,21 @@ void main() {
     expect(board.cards.where((id) => id == 'a').length, 2);
     expect(board.cards.where((id) => id == 'b').length, 2);
   });
-  test('four tiles put each pair on a diagonal of the 2 x 2 board', () {
-    final firsts = <String>{};
-    for (var seed = 0; seed < 50; seed++) {
-      final cards = GentleBoard(['a', 'b'], random: Random(seed)).cards;
-      // Row by row: 0 1 / 2 3. Diagonals are tiles 0 and 3, and 1 and 2.
-      expect(cards[0], cards[3]);
-      expect(cards[1], cards[2]);
-      expect(cards[0], isNot(cards[1]));
-      firsts.add(cards[0]);
+  test('four tiles are a plain shuffle: rows, columns and diagonals all '
+      'come up', () {
+    final layouts = <String>{};
+    for (var seed = 0; seed < 60; seed++) {
+      final c = GentleBoard(['a', 'b'], random: Random(seed)).cards;
+      // Row by row: 0 1 / 2 3.
+      layouts.add(
+        c[0] == c[1]
+            ? 'rows'
+            : c[0] == c[2]
+            ? 'columns'
+            : 'diagonals',
+      );
     }
-    // Which picture is where is still left to chance.
-    expect(firsts, {'a', 'b'});
+    expect(layouts, {'rows', 'columns', 'diagonals'});
   });
   test('larger boards keep every picture twice', () {
     final cards = GentleBoard(['a', 'b', 'c'], random: Random(3)).cards;
@@ -33,7 +36,7 @@ void main() {
     expect(() => GentleBoard(['a']), throwsArgumentError);
     expect(() => GentleBoard(['a', 'a']), throwsArgumentError);
     expect(
-      () => GentleBoard(List.generate(7, (i) => '$i')),
+      () => GentleBoard(List.generate(GentleBoard.maxPairs + 1, (i) => '$i')),
       throwsArgumentError,
     );
   });
@@ -59,6 +62,22 @@ void main() {
     expect(board.waitingForNextTurn, isFalse);
     expect(board.isVisible(a, keepVisible: false), isFalse);
     expect(board.isSelected(otherA), isTrue);
+  });
+  test('turnBack puts a mismatched pair back, and only a mismatch', () {
+    final board = GentleBoard(['a', 'b'], random: Random(2));
+    final a = board.cards.indexOf('a');
+    final b = board.cards.indexOf('b');
+    expect(board.turnBack(), isFalse);
+    board.tap(a);
+    expect(board.turnBack(), isFalse);
+    expect(board.isSelected(a), isTrue);
+    board.tap(b);
+    expect(board.turnBack(), isTrue);
+    expect(board.waitingForNextTurn, isFalse);
+    expect(board.selectedIndices, isEmpty);
+    expect(board.isVisible(a, keepVisible: false), isFalse);
+    expect(board.isVisible(b, keepVisible: false), isFalse);
+    expect(board.matchedIndices, isEmpty);
   });
   test('matching completes without scores or timers', () {
     final board = GentleBoard(['a', 'b']);

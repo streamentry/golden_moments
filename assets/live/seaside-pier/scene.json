@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "id": "seaside-pier",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "sea",
+   "depth": 0.2,
+   "motion": "water_shader"
+  },
+  {
+   "name": "distance",
+   "depth": 0.08,
+   "motion": "rigid"
+  },
+  {
+   "name": "gulls",
+   "depth": 0.12,
+   "motion": "bob"
+  },
+  {
+   "name": "beach",
+   "depth": 0.3,
+   "motion": "rigid"
+  },
+  {
+   "name": "promenade",
+   "depth": 0.5,
+   "motion": "rigid"
+  },
+  {
+   "name": "table",
+   "depth": 0.8,
+   "motion": "rigid"
+  },
+  {
+   "name": "hydrangeas",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 14
+  },
+  {
+   "name": "blossom",
+   "depth": 1.0,
+   "motion": "sway",
+   "pivot": [
+    700,
+    -260
+   ]
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "bird_gull_a.m4a",
+    "weight": 3
+   },
+   {
+    "file": "bird_gull_b.m4a",
+    "weight": 3
+   },
+   {
+    "file": "bird_gull_c.m4a",
+    "weight": 2
+   },
+   {
+    "file": "bird_sparrow_a.m4a",
+    "weight": 1
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ },
+ "effects": [
+  {
+   "type": "smoke",
+   "after": "distance",
+   "at": [
+    1440,
+    818
+   ],
+   "spread": [
+    8,
+    5
+   ],
+   "travel": [
+    170,
+    -45
+   ],
+   "radius": [
+    24,
+    58
+   ],
+   "period_s": 8,
+   "count": 14,
+   "sway": 6,
+   "opacity": 1.0,
+   "color": "#fbf3e8"
+  }
+ ]
+}

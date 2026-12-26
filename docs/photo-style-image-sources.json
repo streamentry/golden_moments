@@ -1,0 +1,756 @@
+{
+  "meaning": "The photo-style pictures of Picture pairs (GM_REDESIGN). They look like photographs but are not: every one was generated with a GPT image tool in December 2026, to take the place of stock photographs whose rights nobody had cleared. No real place, animal, car or dish was photographed. Never call them real photos in the app, the store listing or the docs.",
+  "tool": "GPT image generation",
+  "approved_by": "product owner Tuấn, 2026-12-25 (looks); rights not reviewed",
+  "derivation": "1254 px PNG resized to 640 px and stored as lossy WebP (Pillow, quality 84); no crop, flip or retouch",
+  "images": [
+    {
+      "id": "car-1960s",
+      "name": "Green and cream car",
+      "asset": "assets/images/photo_style/car-1960s.webp",
+      "sha256": "d2af266e94fadb114009880c451deddd0c545d5c9edb15f6bf00dc2e71b9fffa",
+      "bytes": 54372,
+      "original_sha256": "46b25615e6b45a1c0084dac4f456f02d71b9bddc4d70f1989b8b3aa52cd741e6"
+    },
+    {
+      "id": "car-black",
+      "name": "Black car",
+      "asset": "assets/images/photo_style/car-black.webp",
+      "sha256": "e9c9e58fe532bcc2012c75ea0b341218cb93f0a79155c930e749a235768cfdee",
+      "bytes": 55364,
+      "original_sha256": "b4dfd130a402d7a99a8ee94caa065b8efedb720be2beb429f04bd2f3edceb0d5",
+      "prompt": "a black formal saloon car parked in front of a pale stone building, three-quarter front view, an invented model that does not resemble any real maker, plain wheel centres with no emblem, blank number plate."
+    },
+    {
+      "id": "car-blue-estate",
+      "name": "Dark blue station wagon",
+      "asset": "assets/images/photo_style/car-blue-estate.webp",
+      "sha256": "3af731ec29859e7c406c0337be47d88f72f2d2ade891a02830bc92ef61710272",
+      "bytes": 63066,
+      "original_sha256": "abd718945cb73bb1cea5e34ed6087050e2061da3176af449d979307988948f4a",
+      "prompt": "a dark blue family estate car with a plain simple front, a long flat roof and a roof rack, parked by a garage door, side view, an invented model that does not resemble any real maker, plain wheel centres with no emblem, blank number plate."
+    },
+    {
+      "id": "car-blue-open",
+      "name": "Light blue convertible",
+      "asset": "assets/images/photo_style/car-blue-open.webp",
+      "sha256": "df810490f4b53b70c9e5eaa1db104c2f02022eaacfb8532a2e114419ec26ce62",
+      "bytes": 57954,
+      "original_sha256": "bb40a99f72834f401918fe2b741385ea9dd1446e494bb4d5d9b43e6831d11d46",
+      "prompt": "a light blue open-top convertible car with cream seats parked on a coastal road, three-quarter front view, an invented model that copies no real maker, blank number plate."
+    },
+    {
+      "id": "car-green-pickup",
+      "name": "Green pickup truck",
+      "asset": "assets/images/photo_style/car-green-pickup.webp",
+      "sha256": "ff0926322af6f0a30720a74d185174953bc5f5aad4973f8440796aee1bd43617",
+      "bytes": 70072,
+      "original_sha256": "7d3aa7fd5a220b231a33a75224e75d003d15ed8ccdc0e6a685f6dad9d0d43883",
+      "prompt": "a green pickup truck with an open bed parked on a farm track, side view, an invented model that copies no real maker, blank number plate."
+    },
+    {
+      "id": "car-orange",
+      "name": "Orange car",
+      "asset": "assets/images/photo_style/car-orange.webp",
+      "sha256": "2b1a37c9dbba677d87cc5b14a1f8d59973b8024254dc3afbf9da80789e24cba4",
+      "bytes": 55992,
+      "original_sha256": "c8644be412806a8be16a224bed0971f8b046fb63089d8f98636d78999ed4e46e",
+      "prompt": "an orange two-door coupe car parked by the sea, three-quarter front view, an invented model that copies no real maker, blank number plate."
+    },
+    {
+      "id": "car-red-small",
+      "name": "Red car",
+      "asset": "assets/images/photo_style/car-red-small.webp",
+      "sha256": "5aa22bee361fca6a747dac6d1bff7ac225b0222b1e3b2d2b1d30bd61c86adcaf",
+      "bytes": 65856,
+      "original_sha256": "5e2b38f340fb8df86607ef00d43a8fc4ce67ae83fe597cb93fff81d5211b82c9",
+      "prompt": "a small bright red family hatchback of an invented generic design, seen from the side at a slight front angle, whole car filling most of the frame, boxy upright 1990s shape with five doors, plain rectangular headlights, flat bonnet, simple black bumper, plain silver wheels, blank number plate, parked on a quiet street with a plain light wall behind. It must not resemble any real car model; no round headlights, no retro bubble shape."
+    },
+    {
+      "id": "car-striped",
+      "name": "Sports car with stripes",
+      "asset": "assets/images/photo_style/car-striped.webp",
+      "sha256": "b3ebe3b5e3410fbbcaeeb65e1e57b6197ffd3b41259e12a2de8a657f4d6cdd0f",
+      "bytes": 63712,
+      "original_sha256": "8847c463ff8b8ca2ce4afd4e4d11a2921e3fee72a8e4f36583cf5513c35bcdd9",
+      "prompt": "a silver sports car with two wide dark green stripes over the bonnet, parked on plain tarmac, high three-quarter front view, an invented model that copies no real maker, blank number plate."
+    },
+    {
+      "id": "car-white-suv",
+      "name": "White car",
+      "asset": "assets/images/photo_style/car-white-suv.webp",
+      "sha256": "97f7c863f99f672be8750a7823eb3e67ad4f6d81b3d3d1fdaf8aba07c31f1c49",
+      "bytes": 94784,
+      "original_sha256": "431ebec7a1bef12955d0e488b4468d561ccff2e1aa904923090669fbbfd7c7a9",
+      "prompt": "a white off-road family car standing among red desert rocks, three-quarter front view, an invented model that copies no real maker, blank number plate."
+    },
+    {
+      "id": "car-yellow",
+      "name": "Yellow car",
+      "asset": "assets/images/photo_style/car-yellow.webp",
+      "sha256": "c35ab59382d047a0b72d1ede8c9700e82c3e241b561092d1d7eb2e67b2c368c2",
+      "bytes": 113396,
+      "original_sha256": "bf322728169dcdfc3f30ee87bce953518cb7acfb72616f0129b07db3adb31e8b",
+      "prompt": "a yellow taxi-coloured saloon car without any sign, parked by a park with green trees, side view, an invented model that copies no real maker, blank number plate."
+    },
+    {
+      "id": "dessert-caramel-cake",
+      "name": "Caramel cake",
+      "asset": "assets/images/photo_style/dessert-caramel-cake.webp",
+      "sha256": "c8a24245344a3993ea1ee020164d09f0da88587f5fabbcebf8fc2a4aec34f498",
+      "bytes": 80064,
+      "original_sha256": "47e361d4e975b0053ce05d0b962020e45576bd8c0fd21ba88cf84c39760c7556",
+      "prompt": "one slice of caramel layer cake on a blue plate."
+    },
+    {
+      "id": "dessert-crepe",
+      "name": "Crepes with strawberries",
+      "asset": "assets/images/photo_style/dessert-crepe.webp",
+      "sha256": "3f011cdd92d4a3db03584ec17d582588f51c7c50e4c9c5eeba1acfd082e7638c",
+      "bytes": 46270,
+      "original_sha256": "79dea73e187c7c5f9b2f9dce52c7e432649bfae5b00d3323ecb63ecf55fbec25",
+      "prompt": "rolled crepes with whipped cream and strawberries on a round white plate, seen from above."
+    },
+    {
+      "id": "dessert-macarons",
+      "name": "Macarons",
+      "asset": "assets/images/photo_style/dessert-macarons.webp",
+      "sha256": "2ed973113379e5d237afabab3cbf595d8e9011ba1eda2ba755aae534d5f189ca",
+      "bytes": 27840,
+      "original_sha256": "3d5d8fde40cd71ff370ef028bb47b55ead7065ea815e5da79d9b4c4f4be576bf",
+      "prompt": "a stack of three macarons in pink, violet and pale green on a white table."
+    },
+    {
+      "id": "dessert-pancakes",
+      "name": "Pancakes",
+      "asset": "assets/images/photo_style/dessert-pancakes.webp",
+      "sha256": "12cd27cb7f6ce7f94b025ef6ab96434029fdcc9a5e05bd2b4c54a2d0eb27d720",
+      "bytes": 43374,
+      "original_sha256": "6bb7ca430bf458d0044a35a2e2f1f1bbc4bcd61f3e01cdf9d56801e618f71cb6"
+    },
+    {
+      "id": "dessert-pastries",
+      "name": "Fruit tarts",
+      "asset": "assets/images/photo_style/dessert-pastries.webp",
+      "sha256": "52ea9df9fe644c7f51c7fa0d660fc3cbac534b3e76b18da6e36fc250731d9dc6",
+      "bytes": 59150,
+      "original_sha256": "adb4c3c8d3cf92f30459f83aa36e3f4fbbd88546c049ef17cdbea5643e23c16d",
+      "prompt": "four small fruit tarts with berries on a white plate, seen from slightly above."
+    },
+    {
+      "id": "dessert-sundae",
+      "name": "Ice cream sundae",
+      "asset": "assets/images/photo_style/dessert-sundae.webp",
+      "sha256": "656c4f0b19b9a9b7a198e2ab51265849a02f040ada9bc4e521f7620adf38ef96",
+      "bytes": 31764,
+      "original_sha256": "b4564484786d498ad082aebd28dd4eb464ce07598992cdfc093ade32aef5a538",
+      "prompt": "one tall glass of chocolate and vanilla ice cream sundae with whipped cream on a pale table."
+    },
+    {
+      "id": "farm-buffalo",
+      "name": "Water buffalo",
+      "asset": "assets/images/photo_style/farm-buffalo.webp",
+      "sha256": "f3d98c985645db3a24524076c516454df838885f81f195a4e3e94e956c12d1bc",
+      "bytes": 90554,
+      "original_sha256": "1cb953cd01722762e289b8473455bd0aaa41abbfade6fb09ec358896a8bb6117",
+      "prompt": "a calm water buffalo with curved horns standing in a green meadow, whole body, side view."
+    },
+    {
+      "id": "farm-cow",
+      "name": "Cow",
+      "asset": "assets/images/photo_style/farm-cow.webp",
+      "sha256": "22ef7fcdb91c223286fb21831a02154e711bc784683d5bb6e1e7eb55f91c252c",
+      "bytes": 101532,
+      "original_sha256": "ea6a2e61a203843f060b1f0e4db7dfad18e70509ddd3cc1880cb03757b43338e"
+    },
+    {
+      "id": "farm-duck",
+      "name": "Duck with ducklings",
+      "asset": "assets/images/photo_style/farm-duck.webp",
+      "sha256": "4e2fe8957aa9de376f7f3b3b31d90b7b4ca81221da670883ad532398ea753ce5",
+      "bytes": 52242,
+      "original_sha256": "17032ab02827d38e6fc3c97937875af8e6baeba58e0fe404ce8b536162368410",
+      "prompt": "a mother mallard duck swimming on calm water with four ducklings close behind her."
+    },
+    {
+      "id": "farm-goat",
+      "name": "Goat",
+      "asset": "assets/images/photo_style/farm-goat.webp",
+      "sha256": "03ea739219867236137864d24ed13247d42b4c0eefb67215e8d6a52efa7533eb",
+      "bytes": 95064,
+      "original_sha256": "4287f86f9bae9d0d84e6a52bcddff9f8b23015cba035e1129db3ae18196db611",
+      "prompt": "a white goat with short horns standing on grass beside a wooden fence, whole body."
+    },
+    {
+      "id": "farm-horse",
+      "name": "Horse",
+      "asset": "assets/images/photo_style/farm-horse.webp",
+      "sha256": "6d04a33766082fb681aa1fb9ac5d7221c311e24a5e89b691dbc7fc1a53e46473",
+      "bytes": 68928,
+      "original_sha256": "0fccd91e669b31f66f0338742e0d4a419cab37e805adee6e141b8d76a2e6e230",
+      "prompt": "a white horse standing in a sunny paddock, whole body, side view."
+    },
+    {
+      "id": "farm-pig",
+      "name": "Pig",
+      "asset": "assets/images/photo_style/farm-pig.webp",
+      "sha256": "d2ab4b30a3f5240b5f8fcb8b94cf8af0e0502d4ee552049b7bf78516d8dedadb",
+      "bytes": 98272,
+      "original_sha256": "2449bef8a0fd15d0adbe536bedea19a9aebefe31f48c8d63aec418e47c69717f",
+      "prompt": "a clean pink piglet standing on straw in a bright farmyard, whole body, side view with its face to the camera."
+    },
+    {
+      "id": "farm-rabbit",
+      "name": "Rabbit",
+      "asset": "assets/images/photo_style/farm-rabbit.webp",
+      "sha256": "ba02ce095381a930a5a1ae30ec7ee06a7f1367e5da6ce77ffaad11e63252187d",
+      "bytes": 40674,
+      "original_sha256": "9d32c22958ab290c422a135da7dea2a99fde3282b6fc3f5dcb3b53cab38d6324",
+      "prompt": "a white rabbit sitting on green grass, whole body, ears up."
+    },
+    {
+      "id": "farm-rooster",
+      "name": "Rooster",
+      "asset": "assets/images/photo_style/farm-rooster.webp",
+      "sha256": "c11cab5fe0cc0d61d527b35cc601f4644fd50607684bc83fff6cf90d1e480d99",
+      "bytes": 70614,
+      "original_sha256": "88c6f3c4b0d5f64cc52888931ae1f4a2515e61899994b70b0987e03a35f15fa2",
+      "prompt": "a rooster with a red comb and golden brown feathers standing on grass, whole body, side view."
+    },
+    {
+      "id": "flower-anthurium",
+      "name": "Red anthurium",
+      "asset": "assets/images/photo_style/flower-anthurium.webp",
+      "sha256": "7a9363d44d90190876614ec3843a149a44903a3b58c7a1586be4aba21549727d",
+      "bytes": 45364,
+      "original_sha256": "9ccff857434539aa056e8cbae78ee473b1e65038ba86dd177a713efc4a2050bd",
+      "prompt": "one glossy red anthurium flower with its pale yellow spike and dark green heart-shaped leaves."
+    },
+    {
+      "id": "flower-chrysanthemum",
+      "name": "Orange chrysanthemum",
+      "asset": "assets/images/photo_style/flower-chrysanthemum.webp",
+      "sha256": "779f032ecf11cfd24b05674a4c2b4269686ea28f00dfd53f4d2f4299011e8193",
+      "bytes": 48622,
+      "original_sha256": "1ab418c489cfbff175c74f30c63472800fdcf7476282b3dca17046073d2327cb",
+      "prompt": "one large golden orange chrysanthemum flower with many narrow petals, seen from the front."
+    },
+    {
+      "id": "flower-delphinium",
+      "name": "Purple delphinium",
+      "asset": "assets/images/photo_style/flower-delphinium.webp",
+      "sha256": "02cca5fd4435b8fa92f8c66e162f42fa7dab9ed2b4c90f191cd31fe1ee10446f",
+      "bytes": 33890,
+      "original_sha256": "aae100986ee5b300703ca5da8b521b1781810a93f3f1bfb1b4667e80d7f45d68",
+      "prompt": "one tall upright spike of violet-blue delphinium flowers in a garden, soft green behind it."
+    },
+    {
+      "id": "flower-frangipani",
+      "name": "White frangipani",
+      "asset": "assets/images/photo_style/flower-frangipani.webp",
+      "sha256": "ba4e6f2a7f1b18fd2739c594cfad9e9c2efde83352e4a7a9830f980fdef28cda",
+      "bytes": 22020,
+      "original_sha256": "dc96c1d6b9457032094b072536041e2bd9c916560a371cf33956f86927400d55",
+      "prompt": "one white and yellow frangipani flower with dark green leaves behind it."
+    },
+    {
+      "id": "flower-hibiscus",
+      "name": "Red hibiscus",
+      "asset": "assets/images/photo_style/flower-hibiscus.webp",
+      "sha256": "255115aa24d3ebf3a0d955f1596378ac2a00e8002ef650bf021b65db6faee6a0",
+      "bytes": 36934,
+      "original_sha256": "89e393b51539e4903ce6ec63086589cbf6bd50d44cc13f098c1c19a6fda7840d"
+    },
+    {
+      "id": "flower-hydrangea",
+      "name": "Blue hydrangea",
+      "asset": "assets/images/photo_style/flower-hydrangea.webp",
+      "sha256": "42c8f9898e674056caba30f27fc9623f02be2a2fad8e2edd91e9b078b7910f8b",
+      "bytes": 43126,
+      "original_sha256": "e7a6ae137f40b096fd67c006465720abade8aba99220360cc5071cf871d7d466",
+      "prompt": "one round blue hydrangea flower head with green leaves."
+    },
+    {
+      "id": "flower-plumeria",
+      "name": "Pink frangipani",
+      "asset": "assets/images/photo_style/flower-plumeria.webp",
+      "sha256": "c4a8d11a4677522ea5b2b2cc7e56734e27f10148aca4618cdc7f26aae56d7980",
+      "bytes": 34976,
+      "original_sha256": "320db5f839d5c8f629c90f231b793d4fe19c29c67ea29b24029c147b3f7e97d4",
+      "prompt": "a small cluster of three deep pink plumeria flowers on a branch."
+    },
+    {
+      "id": "flower-rose",
+      "name": "Pink rose",
+      "asset": "assets/images/photo_style/flower-rose.webp",
+      "sha256": "3d9b4c784a6875bd1b24365f01404e263944f92135221e705f93ed47b1081e6a",
+      "bytes": 27464,
+      "original_sha256": "42a8e8c08cc94b8a4e79f60288fec04d644bfa44a6ee77478900ba105db8adcd",
+      "prompt": "one open pink rose with green leaves softly blurred behind it."
+    },
+    {
+      "id": "flower-saraca",
+      "name": "Orange ashoka flowers",
+      "asset": "assets/images/photo_style/flower-saraca.webp",
+      "sha256": "d31aa87769cc7779fd7a67d341f6614751ce64b1463ea9e01266c02b6f08e574",
+      "bytes": 52404,
+      "original_sha256": "88068665eb08378f1ce886234c2ec6400c97e2453c2d8c1a96510ee412659028",
+      "prompt": "one round orange cluster of saraca ashoka flowers with long fine stamens on a branch with green leaves."
+    },
+    {
+      "id": "flower-sunflower",
+      "name": "Sunflower",
+      "asset": "assets/images/photo_style/flower-sunflower.webp",
+      "sha256": "4439c16e39e14234d7afb8e5b694b4766f450e72e94468f409163a888d134ebe",
+      "bytes": 65860,
+      "original_sha256": "3a846a77caf3239cd944ae2127d58e9c871815688a6dc027731b7134d4ac4ce3",
+      "prompt": "one open yellow sunflower facing the camera with a blue sky behind it."
+    },
+    {
+      "id": "landscape-aurora",
+      "name": "Northern lights",
+      "asset": "assets/images/photo_style/landscape-aurora.webp",
+      "sha256": "146baf5a3ad5fee500edf71b6dee168988e04ed1a2be6da8c251578c8b7d50d7",
+      "bytes": 20766,
+      "original_sha256": "8b9b2fc64803e2247d0a7a28ea7696299945e663898397e6a06275f9b79b9266",
+      "prompt": "green northern lights in a night sky above a snowy field and dark fir trees."
+    },
+    {
+      "id": "landscape-beach",
+      "name": "Palm tree on a beach",
+      "asset": "assets/images/photo_style/landscape-beach.webp",
+      "sha256": "d1c58ceefba7e6c6c3276d7a5d094e2d22ac5a7c76a4f44863521f91c4cb2e11",
+      "bytes": 58512,
+      "original_sha256": "2adb636a1b47faf8d4253f17f940389c0d0e7e40618ebdb660db8d2d9cafcc30",
+      "prompt": "a white sandy beach with turquoise sea and one leaning palm tree."
+    },
+    {
+      "id": "landscape-canyon",
+      "name": "Canyon",
+      "asset": "assets/images/photo_style/landscape-canyon.webp",
+      "sha256": "c0a05084522da04e145fef6b96f1664cec2f61a4774dc4dc6fa3157c4fb2f0b4",
+      "bytes": 86390,
+      "original_sha256": "9e1a19ab0b53c84e7b446b44e332f7cd05c5a6d5d020ee6bd5b2e01e18b505da",
+      "prompt": "a wide red rock canyon with layered cliffs in daylight."
+    },
+    {
+      "id": "landscape-cliff",
+      "name": "White cliffs",
+      "asset": "assets/images/photo_style/landscape-cliff.webp",
+      "sha256": "c0b598b77d781644665239e525998dcf04c01c747b8f08096025c7b1fafeec88",
+      "bytes": 99846,
+      "original_sha256": "3369502909321fcd56f17b95e4a2338253220b40b2be122a332075ccb2c49a5b",
+      "prompt": "tall white chalk cliffs beside a blue sea, green grass on top."
+    },
+    {
+      "id": "landscape-coral",
+      "name": "Coral reef",
+      "asset": "assets/images/photo_style/landscape-coral.webp",
+      "sha256": "8ee503b729c886e182b6ef04392a2a7c42cc915566ceea200027c8c1bd5625a8",
+      "bytes": 95324,
+      "original_sha256": "e54e89e5e9d0c7558c93c32df28ac296c5bce0750c37bfef2645f9e02f40a708",
+      "prompt": "a colourful coral reef with pink and orange corals and three small yellow fish in clear blue water."
+    },
+    {
+      "id": "landscape-desert",
+      "name": "Sand dunes",
+      "asset": "assets/images/photo_style/landscape-desert.webp",
+      "sha256": "04bd8b0f5326c2bc54783c376d8435d25dc3479fbb7b1b843af7cf3d17703437",
+      "bytes": 29954,
+      "original_sha256": "1d09ea78a5cec37f992a648a1dd8576e0ba8ae92ca3f66bc36f736ac58eea7b0",
+      "prompt": "smooth golden sand dunes under a clear sky."
+    },
+    {
+      "id": "landscape-forest",
+      "name": "Forest path",
+      "asset": "assets/images/photo_style/landscape-forest.webp",
+      "sha256": "01fdede7d7f79dbc39a42bf405570a446ed3b06f807f155820c9867494a025fc",
+      "bytes": 155674,
+      "original_sha256": "28f5d0006bda8feef86a85e476bfd2b969ff0871109d3fa4dd8412739e34aec6",
+      "prompt": "a quiet path through a tall green forest with soft light mist."
+    },
+    {
+      "id": "landscape-iceberg",
+      "name": "Iceberg",
+      "asset": "assets/images/photo_style/landscape-iceberg.webp",
+      "sha256": "d482dc2d83e928b358b39aab9519485e6c65d8454bb64001559fab84387a287c",
+      "bytes": 46150,
+      "original_sha256": "aec858db3a5955515ebc8e2189ee9d87cbd022f15e80dbd91bacd973955c1c58",
+      "prompt": "one large blue-white iceberg floating in a dark blue sea."
+    },
+    {
+      "id": "landscape-lake",
+      "name": "Lake with a dock",
+      "asset": "assets/images/photo_style/landscape-lake.webp",
+      "sha256": "e8ee988cccc52033402ceefbeda75cc7001e5201b9b22fe6831df22a768dad5e",
+      "bytes": 96946,
+      "original_sha256": "609c266218af5ddeb8fd4a785047e266d54bdbc947ee77e744a90a735b797d43",
+      "prompt": "a still blue lake with a small wooden jetty and pine trees reflected in the water."
+    },
+    {
+      "id": "landscape-rainforest",
+      "name": "Rainforest",
+      "asset": "assets/images/photo_style/landscape-rainforest.webp",
+      "sha256": "a0b263184d1df5f690ed091f95e2217f8b8e857ef00fb7f5a6ff6eaadddc2a14",
+      "bytes": 114776,
+      "original_sha256": "07e4d7aded539276b36f99e4765e81cdae75ef728c996d2ee8fc8d5d0eb2c006",
+      "prompt": "large bright green tropical leaves and tree ferns in a rainforest."
+    },
+    {
+      "id": "landscape-range",
+      "name": "Mountain range",
+      "asset": "assets/images/photo_style/landscape-range.webp",
+      "sha256": "2d74959a3a11a325d836a92ff942962d595068e0fdc6cc4f3c410677751fc9b4",
+      "bytes": 59174,
+      "original_sha256": "ba2fe7a840176a78ea646d7295a2b67f27387a88aba73aed772f55152ce7b72c",
+      "prompt": "a long jagged mountain range in warm evening light above a flat yellow plain."
+    },
+    {
+      "id": "landscape-river",
+      "name": "River",
+      "asset": "assets/images/photo_style/landscape-river.webp",
+      "sha256": "5422bd1ebac6d3ea860d796e8b6404f3dbe718e647d1a483550744684b379ac8",
+      "bytes": 127192,
+      "original_sha256": "763cdb5668c95dff1a280efc3dfe35f2d0ca7ba917ef3dbd95caee0c7d526b49",
+      "prompt": "a clear shallow river flowing over round stones between green banks."
+    },
+    {
+      "id": "landscape-savannah",
+      "name": "Acacia tree",
+      "asset": "assets/images/photo_style/landscape-savannah.webp",
+      "sha256": "8262dcf000e02e2faf3b14c145ca0b4f34849ac4903798a60af386134f071c6c",
+      "bytes": 72048,
+      "original_sha256": "242fd447977a0fea06c1065cf9a0764697e48db1dbdd49833251c58653f75ac5",
+      "prompt": "one wide flat-topped acacia tree on a golden grass plain."
+    },
+    {
+      "id": "landscape-snow",
+      "name": "Cabin in the snow",
+      "asset": "assets/images/photo_style/landscape-snow.webp",
+      "sha256": "18a15338a1ab6f01ed2d5a5afc116623186d5978af2ab2d440006925412cb6f1",
+      "bytes": 67656,
+      "original_sha256": "5ef643cf09a999717f2bd68de84e42c6ce55422ca63a1a103ffda825d0654b4e",
+      "prompt": "a snow-covered field with three snowy fir trees and a small wooden cabin under a pale blue sky."
+    },
+    {
+      "id": "landscape-sunset",
+      "name": "Sunset over the sea",
+      "asset": "assets/images/photo_style/landscape-sunset.webp",
+      "sha256": "f98fb31cb1529a89a3c70159181b1acf20f28fcec4bce6d83ae6cf6d9fc233d7",
+      "bytes": 34514,
+      "original_sha256": "1438aa214120152004ea05a4dfbd3d2ed7d2d9c230e31998cf7c6bddc4b26bb3",
+      "prompt": "an orange sunset over a calm sea, the round sun just above the horizon."
+    },
+    {
+      "id": "landscape-volcano",
+      "name": "Volcano",
+      "asset": "assets/images/photo_style/landscape-volcano.webp",
+      "sha256": "c55308b7c72ff88153359536df37fcc3f01d024c7358ba8fc54c2787776380ac",
+      "bytes": 57470,
+      "original_sha256": "f20a7598b580be280dbd42a7c19dd1815202e732cf4b9a07b829ed9a57730851",
+      "prompt": "a cone-shaped volcano with a thin wisp of white smoke at the top on a calm clear day, no lava."
+    },
+    {
+      "id": "landscape-waterfall",
+      "name": "Waterfall",
+      "asset": "assets/images/photo_style/landscape-waterfall.webp",
+      "sha256": "cff08fbe73e06744172f798f3cbe6ca53c275fe0059beaa66b642a332e19f26e",
+      "bytes": 118340,
+      "original_sha256": "125bd985b5647a274c110a72b94556d623c2b504fdd587e569402d77f319f3f4"
+    },
+    {
+      "id": "landscape-wildflowers",
+      "name": "Wildflowers",
+      "asset": "assets/images/photo_style/landscape-wildflowers.webp",
+      "sha256": "89d00304ea025230e908f89590d1f7d8765cbcf9633fd8cb82eff3298454b582",
+      "bytes": 91260,
+      "original_sha256": "fa4f15acf035fc8954a69b1914b9a66205d39f704fa38cf56c85d52f4e6498bb",
+      "prompt": "a meadow full of red poppies, white daisies and blue cornflowers."
+    },
+    {
+      "id": "mountain-fuji",
+      "name": "Mount Fuji",
+      "asset": "assets/images/photo_style/mountain-fuji.webp",
+      "sha256": "737ec83b459d7df7de6fb82213704119f044542eede3defde4e708769d6188b1",
+      "bytes": 42140,
+      "original_sha256": "f8dc3dc174a5008eae9394daf70c177239333da48ba758a7802c79fc3c06486f",
+      "prompt": "Mount Fuji filling most of the frame, with a snowy top under a clear blue sky, a narrow strip of calm lake at the bottom."
+    },
+    {
+      "id": "mountain-hills",
+      "name": "Autumn hills",
+      "asset": "assets/images/photo_style/mountain-hills.webp",
+      "sha256": "7fdf1965e5871b2a46e23df8e09d2bbc80afa92da711c3c5c69b50be2452654e",
+      "bytes": 104012,
+      "original_sha256": "b5b4d838c74cc38a41a6b6a552819403a0f2183183a9b25d683e3c8b0a3515f4",
+      "prompt": "rolling round hills covered in orange and red autumn forest."
+    },
+    {
+      "id": "mountain-misty",
+      "name": "Misty hills",
+      "asset": "assets/images/photo_style/mountain-misty.webp",
+      "sha256": "8421e7835e4faecc21b8ee0185428eef653b70dae3b8c8939fc41fbfd6cd779b",
+      "bytes": 10890,
+      "original_sha256": "b04b5dd721b92ec426f5931eb4b5ee6041b3fe1bace10e292e8ebc71b12e3d46",
+      "prompt": "layers of blue misty mountain ridges fading into the distance at dawn."
+    },
+    {
+      "id": "mountain-peak",
+      "name": "Snowy mountain",
+      "asset": "assets/images/photo_style/mountain-peak.webp",
+      "sha256": "b582bc66224d2450c9b5d3e8a5828b8c6c023815f0803779f11f9445b5aca29c",
+      "bytes": 77824,
+      "original_sha256": "2ab1bf4abfae5b496650d2e2ee4ea8cd7f48887108834aa06bf5094df0bb58eb"
+    },
+    {
+      "id": "mountain-rocky",
+      "name": "Rocky mountain",
+      "asset": "assets/images/photo_style/mountain-rocky.webp",
+      "sha256": "dc476cbea1ee4f7881ecb0cf1c3049180fdb5c68035ca0887f2ea0e2cdaabb6f",
+      "bytes": 85816,
+      "original_sha256": "d6ac67c78b44b34e11738b8db135cfe8d20cfb48382ecc051adff2beb1b1b753",
+      "prompt": "one steep bare rocky mountain summit of warm grey stone against a deep blue sky, no snow."
+    },
+    {
+      "id": "mountain-valley",
+      "name": "House in the mountains",
+      "asset": "assets/images/photo_style/mountain-valley.webp",
+      "sha256": "bf710b82fce8c9dedf6de56dc6dc40ca57374020840c4f5e7688e51cc1531452",
+      "bytes": 83966,
+      "original_sha256": "322d978cf20b889e7e9b5964fbdbb133bfbd9b4043b2ebc2f17b09d86412cde9",
+      "prompt": "a green alpine valley with one small wooden chalet and a winding path, mountains far behind."
+    },
+    {
+      "id": "safari-cheetah",
+      "name": "Cheetah",
+      "asset": "assets/images/photo_style/safari-cheetah.webp",
+      "sha256": "4eb17b6c6ec2ddf4d85641c5e6fc42c7b46aecf0946253618590a5c92bdd7f62",
+      "bytes": 70902,
+      "original_sha256": "04a1b3447927bd5d39b4931e3a488c61a92c313cbd76a6e9d096a2642142991a",
+      "prompt": "a slender cheetah with small solid black spots and black tear marks on its face, sitting upright on golden grass, whole body, calm, mouth closed."
+    },
+    {
+      "id": "safari-crocodile",
+      "name": "Crocodile",
+      "asset": "assets/images/photo_style/safari-crocodile.webp",
+      "sha256": "6f7c373e70d39e486f0eaab6e85183b76a04d09db8e26ec9855980492133aa47",
+      "bytes": 117064,
+      "original_sha256": "ef79ec324bf210839bfbf02e7eaae6834a6ab88e392bfac6f8bd99cff03095ea",
+      "prompt": "a crocodile resting on a sandy river bank, three-quarter front view from close by so it fills the frame, head and body large, mouth closed."
+    },
+    {
+      "id": "safari-elephant",
+      "name": "Elephant",
+      "asset": "assets/images/photo_style/safari-elephant.webp",
+      "sha256": "b1806fe977d10ce94d3a61bf1b9a81937718c62454549dff341f28228bf8e764",
+      "bytes": 81298,
+      "original_sha256": "5eb7d93941daaaadf3430386a58f951646c9317180daa9a9f2a8bca32f12ea13"
+    },
+    {
+      "id": "safari-fox",
+      "name": "Fox",
+      "asset": "assets/images/photo_style/safari-fox.webp",
+      "sha256": "5ab77c67031321841531343a434c8ff795a6ded5e8b22f83702022d9fc6cd08d",
+      "bytes": 34130,
+      "original_sha256": "91afac3d1b4963d0da9b0a9531631d19c235a4efdd28b59f9ac2856c7bbeb5ff",
+      "prompt": "a red fox with a white-tipped tail standing in a snowy field, whole body, side view."
+    },
+    {
+      "id": "safari-jaguar",
+      "name": "Jaguar",
+      "asset": "assets/images/photo_style/safari-jaguar.webp",
+      "sha256": "ec7dc6405903ab538b41b727d8a09f2977603b7f8489320855f1c58156716e63",
+      "bytes": 68440,
+      "original_sha256": "46f0588bdb9ba995d4efcc6b67ee2a8755e4531038982b8216d1ebf6a070c06a",
+      "prompt": "a jaguar with dark rosettes resting on a thick tree branch in green rainforest, calm, mouth closed."
+    },
+    {
+      "id": "safari-lion",
+      "name": "Lion",
+      "asset": "assets/images/photo_style/safari-lion.webp",
+      "sha256": "520bf89178da14623c3e89bb95988635a44f7afdb4f570530374f74d29b39a75",
+      "bytes": 61100,
+      "original_sha256": "5d9d1ff03f5517ad4fdca65e977cb6d787ff68fc403470a12cf2ed23a94feb88",
+      "prompt": "a male lion with a full mane lying calmly on green grass, mouth closed."
+    },
+    {
+      "id": "safari-macaw",
+      "name": "Parrot",
+      "asset": "assets/images/photo_style/safari-macaw.webp",
+      "sha256": "67491d538de7659d7e5ffe0f8173f2585ddb59b5112ec4b06e07cc7300117dbd",
+      "bytes": 34852,
+      "original_sha256": "40c3f8cf5d23b281321508eeb76d55982ad34fd8956851b4e53f0b7f4602cb74",
+      "prompt": "a blue and yellow macaw perched on a branch, whole body, green background."
+    },
+    {
+      "id": "safari-peacock",
+      "name": "Peacock",
+      "asset": "assets/images/photo_style/safari-peacock.webp",
+      "sha256": "08059ec534152d52f617cfe399f427b660e8d1bd895bfe36beb456f96299814c",
+      "bytes": 129836,
+      "original_sha256": "959dbae2711579def72a49f1c4dc6b514dc58602f216d55572ae55586f7c4d25",
+      "prompt": "a peacock facing the camera with its tail fully open in a round fan."
+    },
+    {
+      "id": "safari-polar-bear",
+      "name": "Polar bear",
+      "asset": "assets/images/photo_style/safari-polar-bear.webp",
+      "sha256": "6916ac5c49502f77369d7f3033a504830ed7bf07b4cce76813ed82faabe3fdf5",
+      "bytes": 42844,
+      "original_sha256": "e508964446bc3f23aeb8c734381359ee20d048c4339ef9319b59b1556d53fea7",
+      "prompt": "a white polar bear standing on ice, whole body, side view, blue water behind."
+    },
+    {
+      "id": "safari-raccoon",
+      "name": "Raccoon",
+      "asset": "assets/images/photo_style/safari-raccoon.webp",
+      "sha256": "f4958108f44663873abb94575ae66c5cb016e279df37cde0ed2ab192705fe8ca",
+      "bytes": 83328,
+      "original_sha256": "02d5584da7361eb0790d6050213c8654d910826725e7a81b2648dabf69818a8c",
+      "prompt": "a raccoon with a black eye mask and ringed tail sitting on green grass, whole body."
+    },
+    {
+      "id": "safari-rhino",
+      "name": "Rhinoceros",
+      "asset": "assets/images/photo_style/safari-rhino.webp",
+      "sha256": "be3b2b3b040d11aff163c0f3e9522f1f81866ba8a4281c71b4a8c3645ff5b254",
+      "bytes": 80454,
+      "original_sha256": "fc8f70764f55964d14061b9942155452f66dfc79efaf8a06e9aaf5f026d5129a",
+      "prompt": "a rhinoceros standing on red earth, whole body, side view, horn clearly visible."
+    },
+    {
+      "id": "safari-squirrel",
+      "name": "Squirrel",
+      "asset": "assets/images/photo_style/safari-squirrel.webp",
+      "sha256": "02d88676e7533ee74b28dc305bf9acb54471b0a17cd18f869b77d1aa1c868060",
+      "bytes": 73308,
+      "original_sha256": "89da6f9f40f7ea284f839d1127a76a35f23f34737e9e48c54ca11daefdeb6824",
+      "prompt": "a red squirrel with a bushy tail sitting on a log and holding a hazelnut."
+    },
+    {
+      "id": "safari-tiger",
+      "name": "Tiger",
+      "asset": "assets/images/photo_style/safari-tiger.webp",
+      "sha256": "1ec8324078726d2e23402d8b2aa4040ffd34a7c71e95cf4eb26fb0642e1eec5e",
+      "bytes": 93040,
+      "original_sha256": "f975f887b6ed312fc5bdea88c9452beb0aab67b5815824b1766145a6d8a2722b",
+      "prompt": "an orange tiger with black stripes walking calmly on forest ground, whole body, side view, mouth closed."
+    },
+    {
+      "id": "safari-turtle",
+      "name": "Sea turtle",
+      "asset": "assets/images/photo_style/safari-turtle.webp",
+      "sha256": "247f60d88e914ae66e8a21ff34e7d36cec217da3c57597e4474e7a5744e06ca9",
+      "bytes": 52540,
+      "original_sha256": "d9e83f6fcd2e045e8237d7dc6b200155818239814bdb02a1c21cf1b51139fbd2",
+      "prompt": "a brown sea turtle swimming in clear turquoise water, seen from above."
+    },
+    {
+      "id": "safari-wolf",
+      "name": "Wolf",
+      "asset": "assets/images/photo_style/safari-wolf.webp",
+      "sha256": "2abd9dae51df4bb467315abfca0e3f63eca3157954e45e6e894a475d6b6807dd",
+      "bytes": 98380,
+      "original_sha256": "bbc819234adc989ef98d6c89bbdb36261707d2a9069a29a1a820b3fa4032a2bc",
+      "prompt": "a grey wolf standing calmly in a pale birch forest, whole body, side view, mouth closed."
+    },
+    {
+      "id": "safari-zebra",
+      "name": "Zebra",
+      "asset": "assets/images/photo_style/safari-zebra.webp",
+      "sha256": "0f8f108c219c488df77c50b17d6576a6aa161953f3e9b1320dd087bd4f4c4631",
+      "bytes": 85172,
+      "original_sha256": "584fd4f6026183fa8d09651a7e15f9459f56b24245e8971b7f5b92c9791bf2b4",
+      "prompt": "a zebra standing on dry grass, whole body, side view, all four legs clearly visible and slightly apart."
+    },
+    {
+      "id": "street-bao",
+      "name": "Steamed buns",
+      "asset": "assets/images/photo_style/street-bao.webp",
+      "sha256": "0c2994bce516ff96fe68f9a1b47809258412180f2abae43173800fa818d88bdc",
+      "bytes": 24940,
+      "original_sha256": "0889d500fe0b3b3f268db547cfa63ed88a0e688edb20e6b150eff08f4e4c7ebc",
+      "prompt": "two folded steamed bao buns filled with pork and cucumber on a grey plate, seen from the side."
+    },
+    {
+      "id": "street-burger",
+      "name": "Hamburger",
+      "asset": "assets/images/photo_style/street-burger.webp",
+      "sha256": "dfe2b91426dfa3daf1faa0ec2c12e9e193e804ef8532e7394b1a49392999ca4b",
+      "bytes": 66784,
+      "original_sha256": "6687a4f3da2a8448e4f31f90f0aaa8d07489db76ef44cf024bc1f68d77a4a13a",
+      "prompt": "one hamburger with cheese, lettuce and tomato on a wooden board."
+    },
+    {
+      "id": "street-dumplings",
+      "name": "Steamed dumplings",
+      "asset": "assets/images/photo_style/street-dumplings.webp",
+      "sha256": "2b2f31352863ee2a9415b594125e729d4d53a5ab6ef20c56a605c8ba83f02a85",
+      "bytes": 58796,
+      "original_sha256": "1b221b554ca25fcf78088a55ba9fa0da59b4131446d3743e7d24f27aec15c0a0"
+    },
+    {
+      "id": "street-pancake-roll",
+      "name": "Banana crepe",
+      "asset": "assets/images/photo_style/street-pancake-roll.webp",
+      "sha256": "ee62adfb7f22b890c1a356148914daa2d80920a937b94d3240440148f3a92ff0",
+      "bytes": 74274,
+      "original_sha256": "8cff42e93ad744688e9732f4b554e49e927539700691c8e6bfcbe9059079def0",
+      "prompt": "a French crepe folded into a triangle with banana slices and chocolate sauce on a dark plate."
+    },
+    {
+      "id": "street-pizza",
+      "name": "Slice of pizza",
+      "asset": "assets/images/photo_style/street-pizza.webp",
+      "sha256": "d7475c348bbfff615bee8ce492ed6170b9c4642d0bb7d5b4e4d60117f6cd0198",
+      "bytes": 46090,
+      "original_sha256": "df89b400d33252909f561aa7ba1183591f526840fe1f7d5bb3610424dd749e7f",
+      "prompt": "one slice of pizza with melted cheese, tomato and basil on a white plate, seen from above."
+    },
+    {
+      "id": "street-ramen",
+      "name": "Noodle soup",
+      "asset": "assets/images/photo_style/street-ramen.webp",
+      "sha256": "3454f42db30f7ff87a98ca430e20ff7055006f04b72fccb4a20ce2b5601c2126",
+      "bytes": 57486,
+      "original_sha256": "453a548c888dd323901311718ce54480370bd6787f2b60d90aaacbf974e76605",
+      "prompt": "a bowl of ramen noodle soup with half an egg, sliced pork and green onion, seen from slightly above."
+    },
+    {
+      "id": "street-samosa",
+      "name": "Samosas",
+      "asset": "assets/images/photo_style/street-samosa.webp",
+      "sha256": "e82e91e1555d2b41aef166b1c47f430d180c1913fe7f48eecde51f78345c51fc",
+      "bytes": 56760,
+      "original_sha256": "501945fd4cd5a64e14e2cebd491c027794ddf8330c6b32b771401c60b3fd2672",
+      "prompt": "three golden triangular samosas on a green banana leaf."
+    },
+    {
+      "id": "street-satay",
+      "name": "Chicken skewers",
+      "asset": "assets/images/photo_style/street-satay.webp",
+      "sha256": "f560e3d058fdf16a97a8217e043fdd268f1ea8b757237d769c22500aeef052f3",
+      "bytes": 92910,
+      "original_sha256": "f7498114034d7ae2fce8b2d49b256bab1ad9ab9f45d00dfebe0bbe3b416799ec",
+      "prompt": "four grilled chicken satay skewers in a row on a banana leaf with a small bowl of peanut sauce."
+    },
+    {
+      "id": "street-taco",
+      "name": "Tacos",
+      "asset": "assets/images/photo_style/street-taco.webp",
+      "sha256": "e5822fa3c985b9fb0a063b61de27bfca8ea6996228024c395c5e19c6b9de9425",
+      "bytes": 71634,
+      "original_sha256": "ba81844c1a53713185632b9df43cff7c8f5265c0069d9a4041e153a64fb04673",
+      "prompt": "two tacos with meat, lettuce and tomato side by side on a wooden board."
+    },
+    {
+      "id": "street-takoyaki",
+      "name": "Takoyaki",
+      "asset": "assets/images/photo_style/street-takoyaki.webp",
+      "sha256": "96fe62c5744117c7d2cbcd71294bce8d91dc5f3e9f7f17d3690ffe1f89184245",
+      "bytes": 58962,
+      "original_sha256": "cddaa34998f9d5397d4c64154cf49d9c1bc028a11bf8f65ac528c7dc483da3d4",
+      "prompt": "six round takoyaki balls with brown sauce and green seaweed flakes in a paper boat tray."
+    }
+  ]
+}

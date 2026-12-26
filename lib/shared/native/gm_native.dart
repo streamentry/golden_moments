@@ -5,8 +5,9 @@ import 'package:flutter/services.dart';
 enum ReminderPermission { granted, denied, notDetermined }
 
 /// The few system features Golden Moments uses through its own iOS code
-/// (`ios/Runner/AppDelegate.swift`): Apple's rating prompt and local,
-/// on-device reminders. Nothing here uses the network or collects data.
+/// (`ios/Runner/AppDelegate.swift`): Apple's rating prompt, local, on-device
+/// reminders and what the system calls each language. Nothing here uses the
+/// network or collects data.
 ///
 /// Other platforms report [isSupported] as false and every call is a no-op,
 /// so screens can hide what a platform does not offer.
@@ -34,6 +35,24 @@ class GmNative {
       await channel.invokeMethod<void>('requestReview');
     } on Object {
       // Never let an optional prompt interrupt the app.
+    }
+  }
+
+  /// What the system calls each of [tags] in the language [inLanguage], by
+  /// tag. Without a name for one, or on other platforms, it is left out.
+  Future<Map<String, String>> languageNames(
+    List<String> tags, {
+    required String inLanguage,
+  }) async {
+    if (!isSupported) return const {};
+    try {
+      return await channel.invokeMapMethod<String, String>('languageNames', {
+            'tags': tags,
+            'in': inLanguage,
+          }) ??
+          const {};
+    } on Object {
+      return const {};
     }
   }
 

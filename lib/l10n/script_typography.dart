@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Extra line height for scripts whose letters need more room than Latin ones.
 ///

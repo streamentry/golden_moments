@@ -1,0 +1,148 @@
+{
+ "version": 1,
+ "id": "music-hall",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "hall",
+   "depth": 0.15,
+   "motion": "rigid"
+  },
+  {
+   "name": "lamps",
+   "depth": 0.2,
+   "motion": "neck",
+   "neck": {
+    "px": 3,
+    "period_s": 8,
+    "phase": 0,
+    "shape": "sway",
+    "dir": [
+     1,
+     0
+    ],
+    "root": 0.02,
+    "base": "top"
+   }
+  },
+  {
+   "name": "curtain",
+   "depth": 0.45,
+   "motion": "neck",
+   "neck": {
+    "px": 6,
+    "period_s": 8,
+    "phase": 1.5,
+    "shape": "sway",
+    "dir": [
+     1,
+     0
+    ],
+    "root": 0.05,
+    "base": "top"
+   }
+  },
+  {
+   "name": "stage",
+   "depth": 0.5,
+   "motion": "rigid"
+  },
+  {
+   "name": "triangle",
+   "depth": 0.52,
+   "motion": "neck",
+   "neck": {
+    "px": 3,
+    "period_s": 6,
+    "phase": 0.7,
+    "shape": "sway",
+    "dir": [
+     1,
+     0
+    ],
+    "root": 0.05,
+    "base": "top"
+   }
+  },
+  {
+   "name": "front_left",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "front_right",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "harp_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "handbell_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "triangle_a.m4a",
+    "weight": 1
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ },
+ "effects": [
+  {
+   "type": "dust",
+   "after": "hall",
+   "area": [
+    [
+     420,
+     300
+    ],
+    [
+     640,
+     250
+    ],
+    [
+     1180,
+     1500
+    ],
+    [
+     860,
+     1620
+    ]
+   ],
+   "count": 50,
+   "size": [
+    5,
+    10
+   ],
+   "drift": [
+    10,
+    -24
+   ],
+   "life_s": 12,
+   "wander": 7,
+   "opacity": 0.8,
+   "color": "#fff1cc"
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+  "meaning": "The pictures of The old days in Picture pairs and Look together (GM_REDESIGN). They look like snapshots on film but are not photographs: every one was generated with a GPT image tool in December 2026. No real place, vehicle, home or instrument was photographed. Never call them real or old photos in the app, the store listing or the docs.",
+  "tool": "GPT image generation",
+  "approved_by": "product owner Tuấn, 2026-12-26 (looks, all 64); rights not reviewed",
+  "derivation": "1254 px PNG resized to 640 px and stored as lossy WebP (Pillow, quality 84); no crop, flip or retouch",
+  "images": [
+    {
+      "id": "old-home-asia-fan",
+      "name": "Table fan",
+      "asset": "assets/images/old_days/old-home-asia-fan.webp",
+      "sha256": "1252e25575b0c8c43022fd34a73b041d9285eb334a2f20d34b883985d9e46460",
+      "bytes": 30628,
+      "original": "nha-a-quat.png",
+      "original_sha256": "53479f55fb9ec5b3e48b1da557e117bddeb3660031b11b3783a639c8dc834e29",
+      "prompt": "a pale green metal table fan of the 1970s with a round wire guard, on a wooden table by a pale wall in a Southeast Asian home."
+    },
+    {
+      "id": "old-home-asia-flask",
+      "name": "Flask",
+      "asset": "assets/images/old_days/old-home-asia-flask.webp",
+      "sha256": "9d172a37da050aa753ab65fb8fba44eba85dc89010ad5dd3b8b8c19a615e81a3",
+      "bytes": 17400,
+      "original": "nha-a-phich-nuoc.png",
+      "original_sha256": "f839071072f93ab95d79ecd3030816a845a3b92e116c160d88450a1ede08df51",
+      "prompt": "a tall vacuum flask with a metal body painted with pink peonies and a metal cup lid, on a wooden table in an Asian home."
+    },
+    {
+      "id": "old-home-asia-oil-lamp",
+      "name": "Oil lamp",
+      "asset": "assets/images/old_days/old-home-asia-oil-lamp.webp",
+      "sha256": "0115a7a46ae2e3351f6de3e7e5e31c548b929d466a2d3cc1f2c64f304840009f",
+      "bytes": 16024,
+      "original": "nha-a-den-dau.png",
+      "original_sha256": "758c455b50bcb40b3568edcf228ca7bfe15a495d2e8cd51d077698e639474f0b",
+      "prompt": "a glass and brass kerosene lamp with a tall clear chimney and a small steady flame, on a wooden table at dusk."
+    },
+    {
+      "id": "old-home-asia-rattan-chair",
+      "name": "Rattan chair",
+      "asset": "assets/images/old_days/old-home-asia-rattan-chair.webp",
+      "sha256": "00b69c9dff70a650d86619235bf65fb6a7a21bcaf1a8f9167ecbda0cd6b3ce2c",
+      "bytes": 48722,
+      "original": "nha-a-ghe-may.png",
+      "original_sha256": "ed3e26e8a12d233df4743e703ea78b3040035f8d0952d69c0cf9e48d04602ebd",
+      "prompt": "a round-backed rattan armchair with a plain cushion on a patterned cement tile floor, shuttered window beside it, in a Southeast Asian home."
+    },
+    {
+      "id": "old-home-asia-rice-cooker",
+      "name": "Rice cooker",
+      "asset": "assets/images/old_days/old-home-asia-rice-cooker.webp",
+      "sha256": "17e93f42a26913d4aac29b7f0d348bd5d1014a5c2845378831a0c0085828c4a3",
+      "bytes": 20392,
+      "original": "nha-a-noi-com.png",
+      "original_sha256": "52c6cf4f1ed72dc8a5406c4d0a48dae7c9dc755a075f744bb6a6f38465b53278",
+      "prompt": "a white 1970s electric rice cooker with a metal lid and one switch, on a wooden kitchen counter in a Japanese home."
+    },
+    {
+      "id": "old-home-asia-tea-set",
+      "name": "Tea set",
+      "asset": "assets/images/old_days/old-home-asia-tea-set.webp",
+      "sha256": "7dbbec161fc74a694ec06a9002fb034b665ef49cd77c70aff3f39af8d446d40d",
+      "bytes": 33506,
+      "original": "nha-a-bo-am-tra.png",
+      "original_sha256": "8c4e694982bedd20b6244bbaa5e8b3b31225b68128115e728975dda02598230a",
+      "prompt": "a small blue and white porcelain teapot with four little handleless cups on a round lacquer tray, on a dark wooden table."
+    },
+    {
+      "id": "old-home-asia-television",
+      "name": "Television",
+      "asset": "assets/images/old_days/old-home-asia-television.webp",
+      "sha256": "e56744bf27c89c52c62476ac3b6961143e7e9754c618474deafa0d6ccaa5a43b",
+      "bytes": 25928,
+      "original": "nha-a-tivi.png",
+      "original_sha256": "515a82c4a2820a64a015ab920690fe4af2b6121f746a2ef9329fc9688223b0e8",
+      "prompt": "a 1970s television set in a wooden cabinet with sliding shutter doors open and a dark blank screen, a small embroidered cloth on top, in an East Asian living room."
+    },
+    {
+      "id": "old-home-asia-wall-clock",
+      "name": "Wall clock",
+      "asset": "assets/images/old_days/old-home-asia-wall-clock.webp",
+      "sha256": "deaa15adf1c5b146aec1301b65ba9218ecbb8bb2d8179f3109135416544ca59d",
+      "bytes": 15376,
+      "original": "nha-a-dong-ho.png",
+      "original_sha256": "1d00aa212f0d5646a5f8cab72da3aadeb072ad1ab7e62054c2219526d3870275",
+      "prompt": "a wooden pendulum wall clock with a round white face, simple marks instead of figures and two hands, on a pale green wall in an Asian home."
+    },
+    {
+      "id": "old-home-eu-armchair",
+      "name": "Armchair",
+      "asset": "assets/images/old_days/old-home-eu-armchair.webp",
+      "sha256": "87d39a0d24615bfb28d759aab48266013a74924451881b87ebc45ecb4bbeddde",
+      "bytes": 50460,
+      "original": "nha-eu-ghe-banh.png",
+      "original_sha256": "11027929c5d8b0bca2be1ca930a140339315309013a80ffd57a72986bca7182d",
+      "prompt": "a floral upholstered armchair with a crocheted cover on its back, beside a plain wall on a brown carpet."
+    },
+    {
+      "id": "old-home-eu-clock",
+      "name": "Mantel clock",
+      "asset": "assets/images/old_days/old-home-eu-clock.webp",
+      "sha256": "432fa0943e44a255a4bd138adfcd4c73f6f3499d6248865da7d56a6f270e16f2",
+      "bytes": 19924,
+      "original": "nha-eu-dong-ho.png",
+      "original_sha256": "92d1d1f5cc578bc02570fda69c1eb87c37e6a133011b83d44186654b8faa550f",
+      "prompt": "a polished wooden mantel clock with a round white face, simple marks instead of figures and two hands, on a tiled mantelpiece."
+    },
+    {
+      "id": "old-home-eu-fireplace",
+      "name": "Fireplace with a fire",
+      "asset": "assets/images/old_days/old-home-eu-fireplace.webp",
+      "sha256": "a9d302e5409fcdeeb9f88be85731e3f72d323d08ad7e4b02e1aaf7e137f08456",
+      "bytes": 27842,
+      "original": "nha-eu-lo-suoi.png",
+      "original_sha256": "846b98c9e9d3e2523d97e21a7b63cd72abf6c552131479405e234c5585da60ef",
+      "prompt": "a small coal fire burning in a 1950s beige tiled fireplace with a brass coal scuttle beside it."
+    },
+    {
+      "id": "old-home-eu-kettle",
+      "name": "Kettle",
+      "asset": "assets/images/old_days/old-home-eu-kettle.webp",
+      "sha256": "3c526f81042fdf2caab3e7271814bb66e13be34e9a87a406a322140d991d76a4",
+      "bytes": 19226,
+      "original": "nha-eu-am-nuoc.png",
+      "original_sha256": "729c3fee65d6d26af3f2d34423b984a7fea1a6f8941de3ba8a3b910001de9911",
+      "prompt": "an orange enamel kettle on the ring of a white gas cooker, plain tiled wall behind."
+    },
+    {
+      "id": "old-home-eu-sewing-machine",
+      "name": "Old sewing machine",
+      "asset": "assets/images/old_days/old-home-eu-sewing-machine.webp",
+      "sha256": "353a542d808d0989bd9f5311aef8c8e3c7e418bec7740d1a9c5635d57da99920",
+      "bytes": 46136,
+      "original": "nha-eu-may-may.png",
+      "original_sha256": "ef09274e5772186480790812e411a50c64830aa7c65a0ea9e289d44df6414a3b",
+      "prompt": "a black hand-crank sewing machine with worn gold decoration and no lettering, on a wooden table with a piece of blue cloth under the needle."
+    },
+    {
+      "id": "old-home-eu-teapot",
+      "name": "Teapot",
+      "asset": "assets/images/old_days/old-home-eu-teapot.webp",
+      "sha256": "06a5d36b34b312e64127c3d705f462c081b5c5d790dd7cae2b59e160faafaa09",
+      "bytes": 28376,
+      "original": "nha-eu-am-tra.png",
+      "original_sha256": "6c8c880ac574561248cb5387adbfc6bf627eb4ada5a9e9c8e160f27f99a6149b",
+      "prompt": "a brown teapot wearing a striped knitted tea cosy, with one cup and saucer, on a white tablecloth."
+    },
+    {
+      "id": "old-home-eu-telephone",
+      "name": "Telephone",
+      "asset": "assets/images/old_days/old-home-eu-telephone.webp",
+      "sha256": "4ede28eeeaac35e62378fe6923990051395345741d3169742ce7e5faf7957453",
+      "bytes": 28774,
+      "original": "nha-eu-dien-thoai.png",
+      "original_sha256": "e97bdad8453a380838a0ea02fa6d34e19df9c1b7e55cb55406dbabf6776354dc",
+      "prompt": "a sage green rotary dial telephone with a coiled cord on a small wooden hall table, plain wallpaper behind; the dial has no readable figures."
+    },
+    {
+      "id": "old-home-eu-television",
+      "name": "Television",
+      "asset": "assets/images/old_days/old-home-eu-television.webp",
+      "sha256": "458b4823b74fcdc0a04c718f2d7eaf11712ba4e3c63bdb92a73484b9c51246d3",
+      "bytes": 32056,
+      "original": "nha-eu-tivi.png",
+      "original_sha256": "e62770c4f932b4ec79fe305925832d2ae8a3bac19c5e943b8da94f6dc9413937",
+      "prompt": "a 1970s wooden-cased television set with a dark blank screen and two knobs, on thin legs, against a plain papered wall."
+    },
+    {
+      "id": "old-music-asia-bamboo-flute",
+      "name": "Bamboo flute",
+      "asset": "assets/images/old_days/old-music-asia-bamboo-flute.webp",
+      "sha256": "9cf018f19877ee0b4879bd2f97e0dda81b66d7475f00ec44c99b8b615c8f50fb",
+      "bytes": 33668,
+      "original": "nhac-a-sao-truc.png",
+      "original_sha256": "a280e79e11c09bb3f59f74bccb4b6790f0abbb83ba1dc24c694e3702290af46c",
+      "prompt": "a single bamboo flute with six finger holes and one blowing hole, with a red tassel, lying on a folded indigo cloth."
+    },
+    {
+      "id": "old-music-asia-drum",
+      "name": "Drum",
+      "asset": "assets/images/old_days/old-music-asia-drum.webp",
+      "sha256": "d7553e0c9f906442e016cb3db25926b928a169597166cdfceb431c4aa3e83877",
+      "bytes": 40910,
+      "original": "nhac-a-trong.png",
+      "original_sha256": "2be6a5b12fb23b11b0b61ff0698dc4abc196b9e657113f280cae0bbbf596da27",
+      "prompt": "a large red wooden barrel drum with a pale skin head on a carved wooden stand, two drumsticks on top, in a village courtyard."
+    },
+    {
+      "id": "old-music-asia-moon-lute",
+      "name": "Moon lute",
+      "asset": "assets/images/old_days/old-music-asia-moon-lute.webp",
+      "sha256": "d07cbcb7c507c22f71520d336c39e94d74dbcee9c8b9618ab0e8f35136ecd72e",
+      "bytes": 18644,
+      "original": "nhac-a-dan-nguyet.png",
+      "original_sha256": "608b86fadf4737f3144383b83fcd9d47993ca939595e4590df7816fae2776bc3",
+      "prompt": "a Vietnamese dan nguyet moon lute with a perfectly round flat body, long thin neck and two strings, leaning on a wooden chair, whole instrument visible."
+    },
+    {
+      "id": "old-music-asia-radio",
+      "name": "Old radio",
+      "asset": "assets/images/old_days/old-music-asia-radio.webp",
+      "sha256": "7532c86bcacb52bea87cfa4baafe795bdbcb546c454019080f7f9a3cdd67e81c",
+      "bytes": 45502,
+      "original": "nhac-a-radio-da.png",
+      "original_sha256": "b0266387bd3bfeb074bd5a2d50a0e3bcf4328886b9a39da9b8d7dca56f458a7e",
+      "prompt": "a small transistor radio of the 1970s in a brown leather case with a strap, on a rattan table by a window, no lettering."
+    },
+    {
+      "id": "old-music-asia-radio-cassette",
+      "name": "Cassette player",
+      "asset": "assets/images/old_days/old-music-asia-radio-cassette.webp",
+      "sha256": "bfe2d7ef8b516a4a54506523b19f1f9a75d108a695e7b78e32efc5967aa992f1",
+      "bytes": 39924,
+      "original": "nhac-a-radio-cassette.png",
+      "original_sha256": "8a0f58c682a68dfbcf635990e18e3388362f98ca195ec077faa7b3f64399e809",
+      "prompt": "a large silver 1980s stereo radio cassette player with two speakers, on a wooden cabinet beside a paper sliding screen, no lettering."
+    },
+    {
+      "id": "old-music-asia-record-player",
+      "name": "Record player with a vinyl record",
+      "asset": "assets/images/old_days/old-music-asia-record-player.webp",
+      "sha256": "cd59bbc1223f1b81b293b31f4646afe53f867304f45ab5111eac26f252b8dc7e",
+      "bytes": 22212,
+      "original": "nhac-a-may-hat.png",
+      "original_sha256": "ea3d81b966c929eaf039050b46ab3394593734dee0bb2f9f994377e36d816517",
+      "prompt": "a 1970s Japanese stereo record player in a wooden case with a clear lid raised and a record on the turntable, on a low cabinet, plain label."
+    },
+    {
+      "id": "old-music-asia-two-string-fiddle",
+      "name": "Two-string fiddle",
+      "asset": "assets/images/old_days/old-music-asia-two-string-fiddle.webp",
+      "sha256": "69e0bc7e193684e2ea28a4cb43c550656c3e39bf00c139126c065c57b2f56266",
+      "bytes": 24812,
+      "original": "nhac-a-dan-nhi.png",
+      "original_sha256": "c08e638e477d88cb9b5177e1c1e96a70a1320ace49044587c384b6f4240c951d",
+      "prompt": "a two-string Asian fiddle with a small round sound box, long thin neck, two pegs and a bow, leaning against a plain chair, whole instrument visible."
+    },
+    {
+      "id": "old-music-asia-zither",
+      "name": "Zither",
+      "asset": "assets/images/old_days/old-music-asia-zither.webp",
+      "sha256": "f825fd93b9abb1624513992cb5ac79d02c95ef425b6c371eb0215f2da27e6a47",
+      "bytes": 30630,
+      "original": "nhac-a-dan-tranh.png",
+      "original_sha256": "a8031f3fc5f99f24bd698133e4ecf4906d17400bb6394138d1f768afa359becd",
+      "prompt": "a Vietnamese dan tranh, a long curved wooden zither with sixteen strings on small movable bridges, on a low wooden stand, whole instrument visible."
+    },
+    {
+      "id": "old-music-eu-accordion",
+      "name": "Accordion",
+      "asset": "assets/images/old_days/old-music-eu-accordion.webp",
+      "sha256": "d9a574b016472b9c203614fdf84f452cc5b8c1438e6994909bb80147fd18e85f",
+      "bytes": 38260,
+      "original": "nhac-eu-dan-xep.png",
+      "original_sha256": "8afe67b28113546206420c85f8b1ec4d26974d215817fe1ef1321b05ef8455c7",
+      "prompt": "a red pearl piano accordion with bellows slightly open, resting on a wooden chair."
+    },
+    {
+      "id": "old-music-eu-cassette-player",
+      "name": "Cassette player",
+      "asset": "assets/images/old_days/old-music-eu-cassette-player.webp",
+      "sha256": "3244488e668afb459a00acd37ef60e176800dc21f755c13a3e58450eff821049",
+      "bytes": 82906,
+      "original": "nhac-eu-cassette.png",
+      "original_sha256": "f5303bb4d0a402f682e880a398ee03708e2ab918268ff27d93afc8bb7d335711",
+      "note": "An earlier sample made with the same tool; its prompt is not in the lists."
+    },
+    {
+      "id": "old-music-eu-guitar",
+      "name": "Acoustic guitar",
+      "asset": "assets/images/old_days/old-music-eu-guitar.webp",
+      "sha256": "393f95719a98dac5b8549005100a6595135c103aabfa7d4b3200b00cd74d7f94",
+      "bytes": 37958,
+      "original": "nhac-eu-guitar.png",
+      "original_sha256": "1884c00aa3916cc01c495c31f9014eef4a032472fe199c7036c0593909801dfa",
+      "prompt": "an acoustic guitar leaning against a plain armchair, whole guitar visible, six strings."
+    },
+    {
+      "id": "old-music-eu-jukebox",
+      "name": "Jukebox",
+      "asset": "assets/images/old_days/old-music-eu-jukebox.webp",
+      "sha256": "5f2227af4620718e020a450c6495c9658bace06d4203eb3d9e173a48fa2f106a",
+      "bytes": 34860,
+      "original": "nhac-eu-may-hat-tu.png",
+      "original_sha256": "b158063667382053670c9fe9b40f9b32b94eae68682e079929ad23d73197899c",
+      "prompt": "a glowing chrome jukebox of the early 1960s standing in the corner of a cafe, all labels blank."
+    },
+    {
+      "id": "old-music-eu-piano",
+      "name": "Upright piano",
+      "asset": "assets/images/old_days/old-music-eu-piano.webp",
+      "sha256": "bc70609ff612d50a0ed7ab6b445c4a2307cdaa062c0f8be5f09f7ed40b43430d",
+      "bytes": 35124,
+      "original": "nhac-eu-piano.png",
+      "original_sha256": "dd2ba1f5cd79744aff8afba229b71b333c1e3652f9b8ed9a753e0be4c5d918d6",
+      "prompt": "a brown upright piano with its lid open and a stool in front, plain wall behind, no sheet music."
+    },
+    {
+      "id": "old-music-eu-radio",
+      "name": "Old radio",
+      "asset": "assets/images/old_days/old-music-eu-radio.webp",
+      "sha256": "314876cf9b9089ef602b9d401ec5b0cfbefd3129588f4c09c77495569082fc80",
+      "bytes": 34402,
+      "original": "nhac-eu-radio.png",
+      "original_sha256": "711a674e5a2a0054d6742a26e2f03befcf1567b58f9ecbe489c82cd3ca0f5834",
+      "prompt": "a small 1970s transistor radio with a leather-look case, carrying handle and round tuning dial without figures, on a kitchen windowsill."
+    },
+    {
+      "id": "old-music-eu-record-player",
+      "name": "Record player with a vinyl record",
+      "asset": "assets/images/old_days/old-music-eu-record-player.webp",
+      "sha256": "55b0c30c46dafb444b604ed39537acc8bd1e6d2272c966a3cbd3a0a59085c5d2",
+      "bytes": 41872,
+      "original": "nhac-eu-may-hat.png",
+      "original_sha256": "d0396751bb1c24a12a43fb9b670558bfe537dc3d57288f814e08811db063a79e",
+      "prompt": "a red portable record player with its lid open and a black record on the turntable, plain label, on a sideboard."
+    },
+    {
+      "id": "old-music-eu-reel-tape-recorder",
+      "name": "Tape recorder",
+      "asset": "assets/images/old_days/old-music-eu-reel-tape-recorder.webp",
+      "sha256": "b6b859a0adc1076735d5ec9862881585296c82a504cce9aa3c2fba50bc8514da",
+      "bytes": 22162,
+      "original": "nhac-eu-may-bang-coi.png",
+      "original_sha256": "e1c18d1a550b0b78fa7e680bcdc82628b71b2d569a8636a6a1da8117061a2e73",
+      "prompt": "an open reel-to-reel tape recorder of the 1970s with two large reels of brown tape, on a wooden shelf."
+    },
+    {
+      "id": "old-streets-asia-barber-chair",
+      "name": "Barber’s chair",
+      "asset": "assets/images/old_days/old-streets-asia-barber-chair.webp",
+      "sha256": "18123060d544b773ac6d735057279330ea8da75b081ff06d94db779f7a414a10",
+      "bytes": 39166,
+      "original": "pho-a-ghe-cat-toc.png",
+      "original_sha256": "1bdf655e0cea2cc93bc9463b00bddf7c2cfc4d8a8e59f04d12e1064fa69e57bb",
+      "prompt": "an old street barber's chair with a square mirror hung on a pale green wall, a small shelf with a brush, in a Southeast Asian street."
+    },
+    {
+      "id": "old-streets-asia-bicycles",
+      "name": "Bicycles by a wall",
+      "asset": "assets/images/old_days/old-streets-asia-bicycles.webp",
+      "sha256": "dcdccab516c2abb3bbe58ee7bed9f218c711ae7784d54ed3e707047448c6fd3c",
+      "bytes": 77476,
+      "original": "pho-a-xe-dap-tuong-vang.png",
+      "original_sha256": "6f75dfeb93b82e7f5b24e2807f76c4aebefdb971f18b20a588bc327b330d03bd",
+      "note": "An earlier sample made with the same tool; its prompt is not in the lists."
+    },
+    {
+      "id": "old-streets-asia-fruit-baskets",
+      "name": "Baskets of fruit",
+      "asset": "assets/images/old_days/old-streets-asia-fruit-baskets.webp",
+      "sha256": "26ed4db3e12ea5cd53776e99cfcd45f8ef0752cf8270358a2262ce54e81be45d",
+      "bytes": 53770,
+      "original": "pho-a-ganh-trai-cay.png",
+      "original_sha256": "ce32690242c39e83457f911265db147d906060091cb35aa87eb6fe164a559613",
+      "prompt": "two round bamboo baskets of oranges and bananas joined by a bamboo shoulder pole resting on the pavement, by a pale yellow wall in Vietnam."
+    },
+    {
+      "id": "old-streets-asia-ice-cream-cart",
+      "name": "Ice cream cart",
+      "asset": "assets/images/old_days/old-streets-asia-ice-cream-cart.webp",
+      "sha256": "b7e50da8c729875148eef035b5a642bbc995909186adc22b5844c2cc7992ac55",
+      "bytes": 49094,
+      "original": "pho-a-xe-kem.png",
+      "original_sha256": "74b4a8aa9eadf424af1b7a03fa321d333bd0ea71d95bae2a49e49b28b58c27a2",
+      "prompt": "a small white and blue ice-cream pushcart with two bicycle wheels and a striped umbrella, on a street in Southeast Asia, no signs."
+    },
+    {
+      "id": "old-streets-asia-lanterns",
+      "name": "Red lanterns",
+      "asset": "assets/images/old_days/old-streets-asia-lanterns.webp",
+      "sha256": "04c3f232c96cdad772f6ee1975444ef2730df8c1e07130e91c7c5643e29c2ca1",
+      "bytes": 38392,
+      "original": "pho-a-den-long.png",
+      "original_sha256": "ca7a512054943c2ffc6f76a5aceb64219f84c83d5f6fa4c120f6cd55d6a4b930",
+      "prompt": "a row of round red paper lanterns hanging under the wooden eaves of an old shophouse, no writing."
+    },
+    {
+      "id": "old-streets-asia-noodle-cart",
+      "name": "Noodle cart",
+      "asset": "assets/images/old_days/old-streets-asia-noodle-cart.webp",
+      "sha256": "f72db667fa04549ee4d4c7f628518af30123ecc84dfae9a183e579bd73660caf",
+      "bytes": 52626,
+      "original": "pho-a-xe-mi.png",
+      "original_sha256": "56dd9acd3b3da865b86b0f9db41e787332f18de51c7f4b0dd74386d2cc6518de",
+      "prompt": "a wooden noodle cart of the 1980s with glass cabinet, bowls and a steaming pot, under a small canvas roof on a street in Asia, no signs."
+    },
+    {
+      "id": "old-streets-asia-shophouse",
+      "name": "Old town house",
+      "asset": "assets/images/old_days/old-streets-asia-shophouse.webp",
+      "sha256": "ed3297f3ccdaac1469ac2dd723c94190be5233d006ca07c024f9f279e90f0fd9",
+      "bytes": 36182,
+      "original": "pho-a-nha-pho.png",
+      "original_sha256": "ae74fe67d347917782284f9c87b1637e343ddd446f5ab18e36bb3e03dd412bb0",
+      "prompt": "a two-storey old shophouse in pale blue with wooden shutters and an arched walkway in Southeast Asia, seen from the front, no signs."
+    },
+    {
+      "id": "old-streets-asia-sugar-cane-press",
+      "name": "Sugar cane press",
+      "asset": "assets/images/old_days/old-streets-asia-sugar-cane-press.webp",
+      "sha256": "6d0e1a2539d7ee3886a13a57b70f00c3711061fa7bba455b80bbcd2f65a4a740",
+      "bytes": 45316,
+      "original": "pho-a-may-ep-mia.png",
+      "original_sha256": "24a4ff48b0966ab0da086e94112070d4b104a2403065aacffaea3d54a038614f",
+      "prompt": "a hand-turned sugar-cane juice press with a big iron wheel on a wooden stand, sugar cane stalks and two glasses of juice beside it."
+    },
+    {
+      "id": "old-streets-eu-deckchairs",
+      "name": "Deckchairs",
+      "asset": "assets/images/old_days/old-streets-eu-deckchairs.webp",
+      "sha256": "4841bffa3d945e8ca0b3de8dffcef4ed319d381413afb780385113a5e9e5d47a",
+      "bytes": 43512,
+      "original": "pho-eu-ghe-vai.png",
+      "original_sha256": "491e8fcb0dc5e61eb53307baa5abad8db93fdf73924384f54a1bd9da7c92092e",
+      "prompt": "two striped canvas deckchairs side by side on a sandy beach facing the camera, calm sea behind."
+    },
+    {
+      "id": "old-streets-eu-ice-cream-van",
+      "name": "Ice cream van",
+      "asset": "assets/images/old_days/old-streets-eu-ice-cream-van.webp",
+      "sha256": "7ec039b5e17493c2685629a71c541d4ce9f2f4f113743fbd1c36c1c4b671eb75",
+      "bytes": 31866,
+      "original": "pho-eu-xe-kem.png",
+      "original_sha256": "8c04fe64fa154818444ca3f5b2c1108e19b94512c694bf2580d885d7b8f686e3",
+      "prompt": "a pink and cream ice-cream van of the 1970s parked by a seaside railing, no lettering, no pictures on it."
+    },
+    {
+      "id": "old-streets-eu-market-stall",
+      "name": "Market stall",
+      "asset": "assets/images/old_days/old-streets-eu-market-stall.webp",
+      "sha256": "8ecabb9e00ed443a1b8b4c13c5d54ad3d7771bdbef2ff4c71f7a93cb7c0c7676",
+      "bytes": 46186,
+      "original": "pho-eu-sap-trai-cay.png",
+      "original_sha256": "21b4b4efe377ea07202d46b699155e3982b1a3093f1b7f5a1602da2d8006f633",
+      "prompt": "a wooden market stall with a striped awning and neat boxes of apples, oranges and cabbages, no price tickets."
+    },
+    {
+      "id": "old-streets-eu-milk-bottles",
+      "name": "Milk bottles",
+      "asset": "assets/images/old_days/old-streets-eu-milk-bottles.webp",
+      "sha256": "26d668b4e64014e7dfadb2c8b652b861d777b44857a8c18685a73c0e395306d8",
+      "bytes": 37446,
+      "original": "pho-eu-chai-sua.png",
+      "original_sha256": "76a2075c378a1b84078af64c9a11b1673229b8c52832cd81533fbe71357c1c9a",
+      "prompt": "three glass pint bottles of milk with silver foil tops on a stone doorstep in front of a dark green front door."
+    },
+    {
+      "id": "old-streets-eu-milk-float",
+      "name": "Milk float",
+      "asset": "assets/images/old_days/old-streets-eu-milk-float.webp",
+      "sha256": "6e994ac245f97299b08c99dac210c53a13ab7e8c11f8bc20eb63affcd92bd24e",
+      "bytes": 61294,
+      "original": "pho-eu-xe-sua.png",
+      "original_sha256": "9d1db280511f62fe6398177ae65e23ae1d746b0c836b9ae61e14ce4f519a36e1",
+      "prompt": "a small cream and blue electric milk float loaded with crates of milk bottles, standing in an empty street with a brick wall behind."
+    },
+    {
+      "id": "old-streets-eu-petrol-pump",
+      "name": "Petrol pump",
+      "asset": "assets/images/old_days/old-streets-eu-petrol-pump.webp",
+      "sha256": "8e5dff970c8ce7c2ec4bca576dccbd57b6da30e54a6e64c3dde3af3e48f4802c",
+      "bytes": 35070,
+      "original": "pho-eu-cay-xang.png",
+      "original_sha256": "8dcb25e501a2d09dc7384b803fc6b503bcc928c5f6db107b68c76f9b86109e2e",
+      "prompt": "a single old red petrol pump of the 1960s with a hose, standing outside a white country garage; dial blank."
+    },
+    {
+      "id": "old-streets-eu-postbox",
+      "name": "Postbox",
+      "asset": "assets/images/old_days/old-streets-eu-postbox.webp",
+      "sha256": "464bbeac0b11d09fbd1f2379420e53535eb3ec6bec4a6b29578719fb9b265664",
+      "bytes": 53708,
+      "original": "pho-eu-thung-thu.png",
+      "original_sha256": "d96500fde527dfb4f11416a34bf7c48e329fe6c57b9b6893d08da4f3f021a11a",
+      "prompt": "a red cast-iron British pillar box on a pavement in front of a grey stone wall, plain, with no lettering or royal cipher."
+    },
+    {
+      "id": "old-streets-eu-telephone-box",
+      "name": "Red telephone box",
+      "asset": "assets/images/old_days/old-streets-eu-telephone-box.webp",
+      "sha256": "abc8cf71c145c13dc814a246e306aaaa9a95b46c1975619b776f3651061aef69",
+      "bytes": 78336,
+      "original": "pho-eu-buong-dien-thoai.png",
+      "original_sha256": "ec83e23503512cdf1578190866840220cd04f0af28feaa5d8d8920672bd5a49c",
+      "prompt": "a red British telephone box on a quiet pavement in front of a green hedge; its sign panels are blank white."
+    },
+    {
+      "id": "old-travel-asia-bicycle",
+      "name": "Bicycle",
+      "asset": "assets/images/old_days/old-travel-asia-bicycle.webp",
+      "sha256": "683889f902f58d25034ae5eed48ff55549a5bccadb7d4cd66baadfeddf2b9e58",
+      "bytes": 42626,
+      "original": "xe-a-xe-dap.png",
+      "original_sha256": "b0bb691c679e72a3f4dc1c344fe979f2bdfcf48b7b0151adb80044d37ebae28c",
+      "prompt": "a black Asian roadster bicycle of the 1970s with upright handlebars, full chain case and a rear rack, on its stand by a grey courtyard wall, side view."
+    },
+    {
+      "id": "old-travel-asia-boat",
+      "name": "Wooden boat",
+      "asset": "assets/images/old_days/old-travel-asia-boat.webp",
+      "sha256": "0af4ebd3f3be51e41ad003a2064c99ef25f5317ffd98de6f244e63bd13eb6d83",
+      "bytes": 43404,
+      "original": "xe-a-thuyen.png",
+      "original_sha256": "0a9976d2c262e12b0ad183a4ddceb13721c56a0b5cee84a2eda5cbf74590160d",
+      "prompt": "a wooden sampan with a curved woven bamboo roof tied up on a calm brown river, palm trees far behind."
+    },
+    {
+      "id": "old-travel-asia-bus",
+      "name": "Bus",
+      "asset": "assets/images/old_days/old-travel-asia-bus.webp",
+      "sha256": "e6f011fa82a30b116bdfe58517943c4082d34341f37c498c72047b2b62d22e4e",
+      "bytes": 48954,
+      "original": "xe-a-xe-buyt.png",
+      "original_sha256": "ba7fd1b158e0cb1f99d29365cd2d331e8ab9f02b0b36854bdb73219892a50165",
+      "prompt": "a small rounded blue and cream country bus of the 1960s with a roof rack carrying baskets, on a dirt road beside rice fields."
+    },
+    {
+      "id": "old-travel-asia-car",
+      "name": "Yellow car",
+      "asset": "assets/images/old_days/old-travel-asia-car.webp",
+      "sha256": "920c34eb0301f24b21c579cffd0dee5086b691b3551796ba87f83aa507b1df2c",
+      "bytes": 47748,
+      "original": "xe-a-xe-hoi.png",
+      "original_sha256": "d739f966f38a5daa8aaba53ea4318b260d343ca81b34e9081be7644ef257823c",
+      "prompt": "a small yellow boxy four-door Japanese family car of the 1970s parked by a low wall on a quiet street in Japan, three-quarter view, blank number plate."
+    },
+    {
+      "id": "old-travel-asia-cyclo",
+      "name": "Pedal rickshaw",
+      "asset": "assets/images/old_days/old-travel-asia-cyclo.webp",
+      "sha256": "39b09d7676b6c7c137e051aaa273dcfb78eab9eee19340b181a3908b8f508fa8",
+      "bytes": 60942,
+      "original": "xe-a-xich-lo.png",
+      "original_sha256": "ac1d6dd9293a3c1c77401cba2c8ee6c4c77f6437be106f1c8f163207556c5b29",
+      "prompt": "a Vietnamese cyclo of the 1980s, a three-wheeled pedal cab with the passenger seat with a folding hood in FRONT and the rider's saddle behind, empty, side view on a quiet street."
+    },
+    {
+      "id": "old-travel-asia-moped",
+      "name": "Moped",
+      "asset": "assets/images/old_days/old-travel-asia-moped.webp",
+      "sha256": "05d13a8f4d8f5531a76c534e48e8d2e474a56f01e5088def8d4930f8b2409636",
+      "bytes": 34758,
+      "original": "xe-a-xe-may.png",
+      "original_sha256": "aa79ebf418705df2314a390f0a049f1b477471ab31d5990c071bc06283fd26c2",
+      "prompt": "a turquoise and white 1970s step-through motorbike with leg shields on its stand in front of a pale yellow wall in a Southeast Asian town, side view."
+    },
+    {
+      "id": "old-travel-asia-tram",
+      "name": "Tram",
+      "asset": "assets/images/old_days/old-travel-asia-tram.webp",
+      "sha256": "b1cecc99ddff46e55c4a09513ef967e7138e636c12881c8db296b9cfc83a52e7",
+      "bytes": 62762,
+      "original": "xe-a-tau-dien.png",
+      "original_sha256": "b34472527e62a7f1aae11a1374b94eec02deb772d662d0113b62ea8f2379e847",
+      "prompt": "a cream and green single-deck city tram of the 1970s standing on street rails in an East Asian city, three-quarter view, blank destination blind."
+    },
+    {
+      "id": "old-travel-asia-tuk-tuk",
+      "name": "Tuk-tuk",
+      "asset": "assets/images/old_days/old-travel-asia-tuk-tuk.webp",
+      "sha256": "f5528cd83bfec310825b519b78103a9bce1e14b1510b04acf77cb676b4848342",
+      "bytes": 49288,
+      "original": "xe-a-tuk-tuk.png",
+      "original_sha256": "8d43eda87f2d1e853f14793d99fc8aa11307e688ab3d372e8ed5c56fc8c45e76",
+      "prompt": "a blue and yellow three-wheeled auto rickshaw of the 1980s, empty, three-quarter view on a quiet street in Thailand."
+    },
+    {
+      "id": "old-travel-eu-camper-van",
+      "name": "Camper van",
+      "asset": "assets/images/old_days/old-travel-eu-camper-van.webp",
+      "sha256": "c6b69051d20d31379cb5f71e2723e92247c81fc8ff8ee38a3b3de661fd77cde5",
+      "bytes": 45994,
+      "original": "xe-cam-trai.png",
+      "original_sha256": "877f274236ac5a6e5c4e80d8041d1184adf4edefd8d3076527760ce83f3285dd",
+      "prompt": "a rounded camper van of the early 1970s, sky blue below and white above, parked on short grass at a campsite, three-quarter view."
+    },
+    {
+      "id": "old-travel-eu-double-decker",
+      "name": "Red double-decker bus",
+      "asset": "assets/images/old_days/old-travel-eu-double-decker.webp",
+      "sha256": "f6831643f48f95780ce86f70a9227799fb34fdd61c84f8ab09ac97ef89e0ff54",
+      "bytes": 85900,
+      "original": "xe-buyt-hai-tang.png",
+      "original_sha256": "9178dedfbc901b23086cdb5e56e655d0d991bfce6221f87a7fb6d0fd4d968083",
+      "prompt": "a red double-decker city bus of the 1970s standing at the kerb of a quiet British street, three-quarter view, blank destination blind."
+    },
+    {
+      "id": "old-travel-eu-family-car",
+      "name": "Green and cream car",
+      "asset": "assets/images/old_days/old-travel-eu-family-car.webp",
+      "sha256": "7412c76b6005a4672629c279900f94abaea0a301487f1d2a4a18d5829d508b4a",
+      "bytes": 67376,
+      "original": "xe-sedan-xanh.png",
+      "original_sha256": "2e7cac1dd39c437c74962e6a2ae364faa4ec241b44cf84d8d224700e97351488",
+      "note": "An earlier sample made with the same tool; its prompt is not in the lists."
+    },
+    {
+      "id": "old-travel-eu-motorcycle",
+      "name": "Motorcycle",
+      "asset": "assets/images/old_days/old-travel-eu-motorcycle.webp",
+      "sha256": "5faa5b80bedda6305c6607e48c9d5605c9aa17abbf055aef1941ee0e13de93b8",
+      "bytes": 58368,
+      "original": "mo-to.png",
+      "original_sha256": "dc897c50e72c654a609dbe762818f7adf1fc9948198afcc3baabdf4980f3398f",
+      "prompt": "a black and chrome British-style motorcycle of the early 1970s on its stand in front of a red brick wall, side view."
+    },
+    {
+      "id": "old-travel-eu-racing-bicycle",
+      "name": "Bicycle",
+      "asset": "assets/images/old_days/old-travel-eu-racing-bicycle.webp",
+      "sha256": "ac44278c2c7e2b908b00737849a26c1bd209fff5ada037f51fae1b6efb7191da",
+      "bytes": 51920,
+      "original": "xe-dap.png",
+      "original_sha256": "177dee2c489cac07e0ab6b4fc9e3fced660c8363eb8de370adb23c77aa38a686",
+      "prompt": "a man's orange racing bicycle of the 1970s with drop handlebars leaning against a pale stone wall, side view."
+    },
+    {
+      "id": "old-travel-eu-small-car",
+      "name": "Red car",
+      "asset": "assets/images/old_days/old-travel-eu-small-car.webp",
+      "sha256": "91ac004c7dc53094eed8a6519489dbedae66f213dcd23aa671b83278bcc08adf",
+      "bytes": 42086,
+      "original": "xe-nho-do.png",
+      "original_sha256": "0bd0addb17cb2925fb54e26c6570dd3109845901547230e7affce360a802a86d",
+      "prompt": "a small boxy red three-door family car of the late 1970s, parked on a gravel seaside car park, three-quarter view."
+    },
+    {
+      "id": "old-travel-eu-steam-train",
+      "name": "Steam train",
+      "asset": "assets/images/old_days/old-travel-eu-steam-train.webp",
+      "sha256": "b7fcdc249ff8af8583593c345038ba52de26e9fe7992329753d97b6d16bf5c16",
+      "bytes": 59034,
+      "original": "tau-hoa.png",
+      "original_sha256": "4fb922200f4c64f50dfc75bd34876a6a523471b77fd21c4eea2da8b2068d4fd4",
+      "prompt": "a green steam locomotive with a puff of white steam standing at a small country railway platform, three-quarter front view."
+    },
+    {
+      "id": "old-travel-eu-tractor",
+      "name": "Tractor",
+      "asset": "assets/images/old_days/old-travel-eu-tractor.webp",
+      "sha256": "4ca52d6f400d7e8d84c5c25d6a5f3681a30baae97159d3fd172070a326ee44f2",
+      "bytes": 60404,
+      "original": "may-cay.png",
+      "original_sha256": "98cc43d78f35260a6a10ed78911c77b136b18204021edba9fc923c2f118cdfcb",
+      "prompt": "a blue farm tractor of the 1970s without a cab standing on a ploughed field, side view."
+    }
+  ]
+}

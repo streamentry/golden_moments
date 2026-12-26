@@ -1,28 +1,24 @@
 import 'dart:math';
 
 /// A matching activity with no clock, score, penalty, or delayed callbacks.
-/// A non-matching pair stays visible until the next deliberate tap.
+/// A non-matching pair stays visible until the next deliberate tap, or until
+/// the page calls [turnBack] (Moments turns it back after a short pause).
 class GentleBoard {
   new(List<String> pictureIds, {Random? random}) {
     if (pictureIds.length < 2 ||
-        pictureIds.length > 6 ||
+        pictureIds.length > maxPairs ||
         pictureIds.toSet().length != pictureIds.length) {
-      throw ArgumentError('Choose between two and six different pictures.');
+      throw ArgumentError(
+        'Choose between two and $maxPairs different pictures.',
+      );
     }
-    final shuffled = [...pictureIds, ...pictureIds]
-      ..shuffle(random ?? Random());
-    // Four tiles sit two by two. Pairs side by side would look already
-    // solved, so each pair goes on a diagonal: every picture stays in view
-    // and easy to find, but the first board still reads as a game to play
-    // (maintainer decision, 2026-11-11). Which picture is where stays
-    // random. Larger boards keep the plain shuffle.
-    if (pictureIds.length == 2) {
-      final first = shuffled.first;
-      final second = first == pictureIds[0] ? pictureIds[1] : pictureIds[0];
-      cards = List<String>.unmodifiable([first, second, second, first]);
-    } else {
-      cards = List<String>.unmodifiable(shuffled);
-    }
+    // Every board, four tiles included, is a plain shuffle: pairs land in
+    // rows, columns or diagonals by chance, so no layout repeats round
+    // after round (product owner Tuấn, 2026-12-13; this replaces the
+    // 2026-11-11 rule that always put four tiles on the diagonals).
+    cards = List<String>.unmodifiable(
+      [...pictureIds, ...pictureIds]..shuffle(random ?? Random()),
+    );
   }
 
   new _restored(
@@ -49,7 +45,7 @@ class GentleBoard {
     final pairs = counts.length;
     if (cards.length != pairs * 2 ||
         pairs < 2 ||
-        pairs > 6 ||
+        pairs > maxPairs ||
         counts.values.any((n) => n != 2)) {
       return null;
     }
@@ -80,6 +76,9 @@ class GentleBoard {
     return board.complete ? null : board;
   }
 
+  /// The largest board there is: 24 tiles.
+  static const int maxPairs = 12;
+
   late final List<String> cards;
   final Set<int> _matched = {};
   final List<int> _selected = [];
@@ -98,6 +97,28 @@ class GentleBoard {
   bool isSelected(int index) => _selected.contains(index);
   bool isVisible(int index, {required bool keepVisible}) =>
       keepVisible || isMatched(index) || isSelected(index);
+
+  /// Puts a mismatched pair back to how it was before it was picked.
+  /// Returns false when there is no mismatched pair to turn back.
+  bool turnBack() {
+    if (!waitingForNextTurn) return false;
+    _selected.clear();
+    return true;
+  }
+
+  /// Puts both tiles of [pictureId] with the found ones, for a picture that can
+  /// no longer be shown, so the rest of the board stays playable. Returns false
+  /// when there is nothing to change.
+  bool setAside(String pictureId) {
+    final at = [
+      for (var i = 0; i < cards.length; i++)
+        if (cards[i] == pictureId) i,
+    ];
+    if (at.isEmpty || _matched.containsAll(at)) return false;
+    _selected.removeWhere(at.contains);
+    _matched.addAll(at);
+    return true;
+  }
 
   /// Returns false for taps that do not change the activity.
   bool tap(int index) {

@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "id": "home-laundry",
+ "camera": {
+  "drift_x": 0.028,
+  "drift_y": 0.0053,
+  "breath": 0.0093
+ },
+ "layers": [
+  {
+   "name": "sky",
+   "depth": 0,
+   "motion": "sky_drift"
+  },
+  {
+   "name": "distance",
+   "depth": 0.1,
+   "motion": "rigid"
+  },
+  {
+   "name": "ground",
+   "depth": 0.6,
+   "motion": "rigid"
+  },
+  {
+   "name": "sheet",
+   "depth": 0.64,
+   "motion": "neck",
+   "neck": {
+    "px": 38,
+    "period_s": 6,
+    "phase": 0,
+    "shape": "sway",
+    "dir": [
+     1,
+     0.15
+    ],
+    "root": 0.12,
+    "base": "top"
+   }
+  },
+  {
+   "name": "towel",
+   "depth": 0.64,
+   "motion": "neck",
+   "neck": {
+    "px": 22,
+    "period_s": 4,
+    "phase": 0.4,
+    "shape": "sway",
+    "dir": [
+     1,
+     0.1
+    ],
+    "root": 0.12,
+    "base": "top"
+   }
+  },
+  {
+   "name": "line",
+   "depth": 0.65,
+   "motion": "rigid"
+  },
+  {
+   "name": "canopy",
+   "depth": 0.8,
+   "motion": "sway",
+   "pivot": [
+    -80,
+    -60
+   ]
+  },
+  {
+   "name": "hydrangea",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  },
+  {
+   "name": "roses",
+   "depth": 1.0,
+   "motion": "bend",
+   "bend_px": 10
+  }
+ ],
+ "audio": {
+  "accents": [
+   {
+    "file": "cloth_flap_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "cloth_flap_b.m4a",
+    "weight": 1
+   },
+   {
+    "file": "bird_sparrow_a.m4a",
+    "weight": 2
+   },
+   {
+    "file": "bird_blackcap_a.m4a",
+    "weight": 1
+   }
+  ],
+  "accent_every_s": [
+   9,
+   25
+  ],
+  "accent_volume": [
+   0.15,
+   0.7
+  ],
+  "accent_balance": 0.7,
+  "bgm": "bgm.m4a",
+  "ambience": "amb.m4a"
+ }
+}

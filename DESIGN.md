@@ -41,6 +41,93 @@ colors:
   on-warning: "#FFFFFF"
   error: "#B03127"
   on-error: "#FFFFFF"
+  # ── Moments redesign tokens (moments-* prefix) ──────────────────────────
+  # Legacy tokens above remain active until GM_REDESIGN becomes the default.
+  # Player area – standard palette
+  moments-player-scene-fade: "#13422C"
+  moments-player-sheet: "#1E5A39"
+  moments-player-sheet-texture: "#155332"
+  moments-player-raised: "#13422C"
+  moments-player-tile: "#0F2B18"
+  moments-player-tile-edge: "#001A08"
+  moments-player-selected: "#FFFFFF"
+  moments-player-text-primary: "#FFFFFF"
+  moments-player-text-secondary: "#FBF7E7"
+  moments-player-text-on-light: "#0F2B18"
+  moments-player-action-primary: "#FFD86C"
+  moments-player-action-texture: "#F5CE62"
+  moments-player-action-edge: "#F39430"
+  moments-player-action-pressed: "#FFECAC"
+  moments-player-action-label: "#0F2B18"
+  moments-player-secondary-line: "#FBF7E7"
+  moments-player-chip: "#1E5A39"
+  moments-player-chip-edge: "#13422C"
+  moments-player-matched-badge: "#FFD86C"
+  moments-player-focus: "#FFD86C"
+  moments-player-card-back: "#2C7444"
+  # Player area – high-contrast overrides (only values that differ)
+  moments-player-sheet-hc: "#13422C"
+  moments-player-sheet-texture-hc: "#13422C"
+  moments-player-raised-hc: "#0F2B18"
+  moments-player-text-secondary-hc: "#FFFFFF"
+  moments-player-action-primary-hc: "#FFECAC"
+  moments-player-action-texture-hc: "#FFECAC"
+  moments-player-action-pressed-hc: "#FFF7CE"
+  moments-player-secondary-line-hc: "#FFFFFF"
+  moments-player-chip-hc: "#13422C"
+  moments-player-chip-edge-hc: "#0F2B18"
+  # Carer area – standard palette (light, parchment-toned)
+  moments-carer-bg: "#FBF7E7"
+  moments-carer-surface: "#FFFFFF"
+  moments-carer-text: "#0F2B18"
+  moments-carer-text-secondary: "#4D4F3F"
+  moments-carer-border: "#7C7C68"
+  moments-carer-divider: "#E5DDBD"
+  moments-carer-action: "#1E5A39"
+  moments-carer-action-label: "#FFFFFF"
+  moments-carer-focus: "#9B4900"
+  moments-carer-selected-bg: "#EFFCE2"
+  moments-carer-error: "#8F2D24"
+  moments-carer-choice: "#F6E7B0"
+  moments-carer-choice-pressed: "#EEDB97"
+  moments-carer-choice-edge: "#E6D18A"
+  # Carer area – high-contrast overrides (only values that differ)
+  moments-carer-bg-hc: "#FFFFFF"
+  moments-carer-text-hc: "#001A08"
+  moments-carer-text-secondary-hc: "#373A2C"
+  moments-carer-border-hc: "#4D4F3F"
+  moments-carer-divider-hc: "#7C7C68"
+  moments-carer-action-hc: "#13422C"
+  moments-carer-focus-hc: "#0F2B18"
+  moments-carer-selected-bg-hc: "#E0F6CB"
+  moments-carer-error-hc: "#7A231B"
+  moments-carer-choice-edge-hc: "#4D4F3F"
+  # Feedback colors (shared across both areas)
+  moments-fb-error-text: "#8F2D24"
+  moments-fb-error-bg: "#FBEAE6"
+  moments-fb-warning-text: "#5D2400"
+  moments-fb-warning-bg: "#FFF7CE"
+  moments-fb-info-text: "#274B76"
+  moments-fb-info-bg: "#E6EEF8"
+  # Home activity marks – the small landscape print on each tile
+  moments-mark-mat: "#F4F8F1"
+  moments-mark-sky: "#A9D19E"
+  moments-mark-sun: "#D9602A"
+  moments-mark-hill-back: "#4E8A50"
+  moments-mark-hill-front: "#3B7444"
+  # Foil – the one mark of a picture with its own sound and movement
+  moments-foil-lilac: "#E9D4FF"
+  moments-foil-pink: "#F6CDE8"
+  moments-foil-cream: "#FFE7AA"
+  moments-foil-mint: "#C8F3D6"
+  moments-foil-sky: "#ACD9F9"
+  moments-foil-sheen: "#5FBFAE"
+  moments-foil-rim-white: "#F7FBFF"
+  moments-foil-wash-violet: "#B07CFF"
+  moments-foil-wash-pink: "#FF6FA8"
+  moments-foil-wash-yellow: "#FFD84D"
+  moments-foil-wash-green: "#6EE07A"
+  moments-foil-wash-blue: "#4FC3F7"
 typography:
   headline-hero:
     fontFamily: Fraunces
@@ -113,12 +200,60 @@ typography:
     fontSize: 16px
     fontWeight: 700
     lineHeight: 1.2
+  # ── Moments redesign type roles ─────────────────────────────────────────
+  # iPhone size / iPad size / weight / family. Dynamic Type caps documented
+  # in lib/design_system.dart (gmMCap*). Text floor: 17px (moments-small).
+  moments-display:
+    fontFamily: Charis SIL
+    fontSize: 40px
+    fontWeight: 700
+    lineHeight: 1.08
+  moments-title:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 28px
+    fontWeight: 700
+    lineHeight: 1.15
+  moments-lead:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 24px
+    fontWeight: 400
+    lineHeight: 1.3
+  moments-button:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 22px
+    fontWeight: 700
+    lineHeight: 1.0
+  moments-label:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 19px
+    fontWeight: 700
+    lineHeight: 1.2
+  moments-body:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 19px
+    fontWeight: 400
+    lineHeight: 1.35
+  moments-small:
+    fontFamily: Atkinson Hyperlegible Next
+    fontSize: 17px
+    fontWeight: 700
+    lineHeight: 1.2
 rounded:
   sm: 4px
   md: 8px
   lg: 16px
   xl: 28px
   full: 9999px
+  # ── Moments redesign radii ───────────────────────────────────────────────
+  moments-sheet: 48px
+  moments-tile: 28px
+  moments-tile-image: 20px
+  moments-board-tile: 24px
+  moments-board-tile-small: 18px
+  moments-box: 24px
+  moments-thumb: 20px
+  moments-field: 16px
+  moments-foil-frame: 40px
 spacing:
   xs: 4px
   sm: 8px
@@ -134,6 +269,54 @@ spacing:
   tile-min: 64px
   content-max: 720px
   wide-max: 1160px
+  # ── Moments redesign spacing (4pt grid) ─────────────────────────────────
+  moments-sheet-margin: 8px
+  moments-sheet-inset: 24px
+  moments-box-inset: 16px
+  moments-stack-tight: 8px
+  moments-stack: 12px
+  moments-section: 20px
+  moments-tile-gap: 12px
+  moments-tile-inset: 8px
+  moments-board-tile-inset: 4px
+  moments-board-gap-dense: 8px
+  moments-board-tile-min: 56px
+  moments-board-badge: 28px
+  moments-chip-inset-x: 16px
+  moments-ledge: 4px
+  moments-button-gap: 10px
+  moments-home-bar-room: 33px
+  moments-heart: 44px
+  moments-button-max-width: 400px
+  moments-sheet-max-width: 640px
+  # ── Moments iPad layouts ───────────────────────────────────────────────
+  moments-tablet-min: 600px
+  moments-split-min: 820px
+  moments-tablet-sheet-width: 560px
+  moments-tablet-side-column: 480px
+  moments-form-max-width: 600px
+  moments-idea-column: 300px
+  moments-tablet-tile-max-portrait: 320px
+  moments-tablet-tile-max-landscape: 280px
+  moments-carer-list-width: 380px
+  moments-carer-current-bar: 4px
+  moments-theme-picture-min: 60px
+  moments-theme-picture-target: 88px
+  moments-theme-name-min: 46px
+  moments-carer-nav-height: 60px
+  # ── Moments first-run choice card ──────────────────────────────────────
+  moments-choice-min-height: 128px
+  moments-choice-figure: 148px
+  moments-interest-photo: 104px
+  moments-style-photo: 120px
+  # ── Moments loading screen ─────────────────────────────────────────────
+  moments-loading-mark-phone: 104px
+  moments-loading-mark-tablet-portrait: 136px
+  moments-loading-mark-tablet-landscape: 120px
+  moments-loading-name-bottom-phone: 166px
+  moments-loading-name-bottom-tablet-portrait: 199px
+  moments-loading-name-bottom-tablet-landscape: 199px
+  moments-pulse-dot: 8px
 components:
   screen-high-contrast:
     backgroundColor: "{colors.high-contrast-surface}"
@@ -289,6 +472,183 @@ components:
     textColor: "{colors.on-error}"
     typography: "{typography.label-sm}"
     rounded: "{rounded.md}"
+  # ── Moments redesign components (GM_REDESIGN=true) ───────────────────────
+  # Player area – standard palette (bg/text pairs verified ≥4.5:1)
+  moments-player-sheet:
+    backgroundColor: "{colors.moments-player-sheet}"
+    textColor: "{colors.moments-player-text-primary}"
+    rounded: "{rounded.moments-sheet}"
+    padding: 24px
+  moments-player-texture:
+    backgroundColor: "{colors.moments-player-sheet-texture}"
+    textColor: "{colors.moments-player-text-secondary}"
+    rounded: "{rounded.moments-sheet}"
+  moments-player-scene:
+    backgroundColor: "{colors.moments-player-scene-fade}"
+    textColor: "{colors.moments-player-secondary-line}"
+  moments-player-action:
+    backgroundColor: "{colors.moments-player-action-primary}"
+    textColor: "{colors.moments-player-action-label}"
+    rounded: "{rounded.moments-box}"
+    height: 64px
+  moments-player-action-pressed:
+    backgroundColor: "{colors.moments-player-action-pressed}"
+    textColor: "{colors.moments-player-chip}"
+    rounded: "{rounded.moments-box}"
+  moments-player-chip-slot:
+    backgroundColor: "{colors.moments-player-chip-edge}"
+    textColor: "{colors.moments-player-matched-badge}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  # Player area – structural surface tokens (single backgroundColor, no contrast check)
+  moments-player-raised:
+    backgroundColor: "{colors.moments-player-raised}"
+  moments-player-on-light:
+    backgroundColor: "{colors.moments-player-text-on-light}"
+  moments-player-tile:
+    backgroundColor: "{colors.moments-player-tile}"
+    rounded: "{rounded.moments-tile}"
+    size: 120px
+  moments-player-tile-edge:
+    backgroundColor: "{colors.moments-player-tile-edge}"
+  moments-player-card-back:
+    backgroundColor: "{colors.moments-player-card-back}"
+    rounded: "{rounded.moments-tile-image}"
+  moments-player-selected:
+    backgroundColor: "{colors.moments-player-selected}"
+  moments-player-focus-ring:
+    backgroundColor: "{colors.moments-player-focus}"
+  moments-player-action-texture:
+    backgroundColor: "{colors.moments-player-action-texture}"
+  moments-player-action-edge:
+    backgroundColor: "{colors.moments-player-action-edge}"
+  # Player area – high-contrast overrides
+  moments-player-sheet-hc:
+    backgroundColor: "{colors.moments-player-sheet-hc}"
+    textColor: "{colors.moments-player-text-secondary-hc}"
+    rounded: "{rounded.moments-sheet}"
+  moments-player-raised-hc:
+    backgroundColor: "{colors.moments-player-raised-hc}"
+    textColor: "{colors.moments-player-action-primary-hc}"
+  moments-player-sheet-texture-hc:
+    backgroundColor: "{colors.moments-player-sheet-texture-hc}"
+  moments-player-action-texture-hc:
+    backgroundColor: "{colors.moments-player-action-texture-hc}"
+  moments-player-action-pressed-hc:
+    backgroundColor: "{colors.moments-player-action-pressed-hc}"
+  moments-player-secondary-line-hc:
+    backgroundColor: "{colors.moments-player-secondary-line-hc}"
+  moments-player-chip-hc:
+    backgroundColor: "{colors.moments-player-chip-hc}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  moments-player-chip-edge-hc:
+    backgroundColor: "{colors.moments-player-chip-edge-hc}"
+  # Carer area – standard palette
+  moments-carer-bg:
+    backgroundColor: "{colors.moments-carer-bg}"
+    textColor: "{colors.moments-carer-text}"
+    rounded: "{rounded.moments-sheet}"
+  moments-carer-surface:
+    backgroundColor: "{colors.moments-carer-surface}"
+    textColor: "{colors.moments-carer-text-secondary}"
+  moments-carer-action:
+    backgroundColor: "{colors.moments-carer-action}"
+    textColor: "{colors.moments-carer-action-label}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  moments-carer-border:
+    backgroundColor: "{colors.moments-carer-border}"
+  moments-carer-divider:
+    backgroundColor: "{colors.moments-carer-divider}"
+  moments-carer-focus:
+    backgroundColor: "{colors.moments-carer-focus}"
+  moments-carer-selected-bg:
+    backgroundColor: "{colors.moments-carer-selected-bg}"
+  moments-carer-error:
+    backgroundColor: "{colors.moments-carer-error}"
+  # First-run "Who will play?" card: cream-gold, a gold-brown line and ledge
+  moments-carer-choice:
+    backgroundColor: "{colors.moments-carer-choice}"
+    textColor: "{colors.moments-carer-text}"
+    rounded: "{rounded.moments-tile}"
+    height: 128px
+  moments-carer-choice-pressed:
+    backgroundColor: "{colors.moments-carer-choice-pressed}"
+    textColor: "{colors.moments-carer-text}"
+  moments-carer-choice-edge:
+    backgroundColor: "{colors.moments-carer-choice-edge}"
+  # Carer area – high-contrast overrides
+  moments-carer-bg-hc:
+    backgroundColor: "{colors.moments-carer-bg-hc}"
+    textColor: "{colors.moments-carer-text-hc}"
+    rounded: "{rounded.moments-sheet}"
+  moments-carer-focus-hc:
+    backgroundColor: "{colors.moments-carer-selected-bg-hc}"
+    textColor: "{colors.moments-carer-text-secondary-hc}"
+  moments-carer-border-hc:
+    backgroundColor: "{colors.moments-carer-border-hc}"
+  moments-carer-divider-hc:
+    backgroundColor: "{colors.moments-carer-divider-hc}"
+  moments-carer-action-hc:
+    backgroundColor: "{colors.moments-carer-action-hc}"
+    rounded: "{rounded.moments-box}"
+    height: 56px
+  moments-carer-focus-color-hc:
+    backgroundColor: "{colors.moments-carer-focus-hc}"
+  moments-carer-error-hc:
+    backgroundColor: "{colors.moments-carer-error-hc}"
+  moments-carer-choice-edge-hc:
+    backgroundColor: "{colors.moments-carer-choice-edge-hc}"
+  # Feedback colors (shared across both areas)
+  moments-fb-error:
+    backgroundColor: "{colors.moments-fb-error-bg}"
+    textColor: "{colors.moments-fb-error-text}"
+    rounded: "{rounded.moments-box}"
+  moments-fb-warning:
+    backgroundColor: "{colors.moments-fb-warning-bg}"
+    textColor: "{colors.moments-fb-warning-text}"
+    rounded: "{rounded.moments-box}"
+  moments-fb-info:
+    backgroundColor: "{colors.moments-fb-info-bg}"
+    textColor: "{colors.moments-fb-info-text}"
+    rounded: "{rounded.moments-box}"
+  moments-mark-print:
+    backgroundColor: "{colors.moments-mark-mat}"
+  moments-mark-sky:
+    backgroundColor: "{colors.moments-mark-sky}"
+  moments-mark-sun:
+    backgroundColor: "{colors.moments-mark-sun}"
+  moments-mark-hill-back:
+    backgroundColor: "{colors.moments-mark-hill-back}"
+  moments-mark-hill-front:
+    backgroundColor: "{colors.moments-mark-hill-front}"
+  moments-foil-edge:
+    backgroundColor: "{colors.moments-foil-cream}"
+    rounded: "{rounded.moments-foil-frame}"
+  moments-foil-sheen:
+    backgroundColor: "{colors.moments-foil-sheen}"
+  moments-foil-band-lilac:
+    backgroundColor: "{colors.moments-foil-lilac}"
+  moments-foil-band-pink:
+    backgroundColor: "{colors.moments-foil-pink}"
+  moments-foil-band-mint:
+    backgroundColor: "{colors.moments-foil-mint}"
+  moments-foil-band-sky:
+    backgroundColor: "{colors.moments-foil-sky}"
+  moments-foil-scene-card:
+    backgroundColor: "{colors.moments-foil-rim-white}"
+    rounded: "{rounded.moments-tile}"
+  moments-foil-wash-violet:
+    backgroundColor: "{colors.moments-foil-wash-violet}"
+  moments-foil-wash-pink:
+    backgroundColor: "{colors.moments-foil-wash-pink}"
+  moments-foil-wash-yellow:
+    backgroundColor: "{colors.moments-foil-wash-yellow}"
+  moments-foil-wash-green:
+    backgroundColor: "{colors.moments-foil-wash-green}"
+  moments-foil-wash-blue:
+    backgroundColor: "{colors.moments-foil-wash-blue}"
 ---
 
 # Golden Moments design system
@@ -320,7 +680,7 @@ The direction is **Golden Hour**: a well-lit family album open on a kitchen tabl
 
 | Album quality | What it means on screen |
 | --- | --- |
-| Paper, not glass | Opaque parchment and linen surfaces with hairlines. No translucency, blur, glass or pure white glare |
+| Paper, not glass | Opaque parchment and linen surfaces with hairlines. No translucency, blur, glass or pure white glare (one exception: the soft blur of a scene picture under the status bar, see Home picture and scene shades) |
 | Prints, not thumbnails | Every picture is *mounted*: a print-white mat with a hairline edge, inside a linen card or tile, with softly rounded corners |
 | Warm light | One sunlit glow (`primary-container` at about 60%) may sit in a hero corner. Shadows, where they exist, are warm umber (`shadow-ink`), never grey or black |
 | Handwritten titles, printed captions | Headlines and large titles are **Fraunces**, a soft old-style serif. Everything that is *read*, from body text to buttons, is **Roboto**. Two families, never a third |
@@ -562,7 +922,7 @@ The 2026 mobile-game playbook, filtered for older adults and shared play:
 - **Haptics:** at most a light selection tick on a match, and none on a mismatch.
 - **Ethical retention:** no streaks, daily-reward calendars, energy, lives, loot, countdowns, leaderboards, ads, push-notification nagging or purchase pressure. Return visits must come from a good experience. The cues are a reminder a helper chooses to set and the hint under Today's activity on Home, both worded by the rules in `docs/retention/nudges.md` (see *Reminders* under Voice & Content).
 - **Sharing:** word of mouth from one caregiver to another is the best way families find the app, so make sharing easy and ask rarely. See *Sharing* under Voice & Content.
-- **Next deliberate tap, everywhere:** both the gentle board and the picture-pack game leave a mismatch face up, and a hint's pair visible, until the player taps again. That tap turns them over and starts the next turn. No game state changes on a timer.
+- **Next deliberate tap, everywhere:** both the gentle board and the picture-pack game leave a mismatch face up, and a hint's pair visible, until the player taps again. That tap turns them over and starts the next turn. No game state changes on a timer. Exception: the Moments redesign below turns a mismatched pair back after one second (see Moments › Motion).
 - **One paced exception:** the website's calm breathing pause (`site/src/games/CalmBreathing.tsx`) changes its circle on a timer, because pacing is the activity. It starts only on a tap, stops on a tap or by itself after six breaths, announces only starting and stopping, and honors Reduce Motion. Its circle is the one place the full gold ramp appears at once (`accent-pale` → `primary-container` → `accent-deep`, with a 3px `primary` edge). No game uses this pattern.
 - **Optional prompts** in Look Together are open-ended ("What do you notice in this picture?"). They are never "Who is this?" or "Do you remember…?".
 
@@ -616,7 +976,7 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - **Targets:** ≥48×48 for every control, ≥56 high for buttons, 64 for the Home hero action and tiles ≥64 (as large as the screen allows). Interactive elements are at least 8px apart.
 - **Contrast:** text ≥4.5:1, with body text aimed at ≥7:1. Control boundaries and selection indicators are ≥3:1. Re-measure when a color token changes; the figures in the Colors tables are the record.
 - **Text scale:** check 100%, 150% and 200%, portrait and landscape, on iPhone SE, iPhone Pro Max and iPad. Nothing essential clips or truncates. Fraunces is wider than Roboto, so re-check every headline that sits beside an icon or an action at 200%.
-- **Screen readers:** every tile is a button with a position and state. Hidden tiles use generic labels and never leak their picture. Visible family-photo tiles may include the user's saved caption and description in their semantic label; those labels are user-entered, not automatically generated. Live regions announce turn guidance. Decorative icons, prints, glows and rules are excluded.
+- **Screen readers:** every tile is a button with a position and state. Hidden tiles use generic labels and never leak their picture. Visible family-photo tiles may include the user's saved caption and description in their semantic label (legacy board only; the Moments board says "Family photo 2", see Picture pairs boards); those labels are user-entered, not automatically generated. Live regions announce turn guidance. Decorative icons, prints, glows and rules are excluded.
 - **Motion and sound:** the app and the website are fully usable with Reduce Motion on and the sound off.
 - **Focus:** keyboard and switch-access focus is visible (a 3px `primary` ring, ≥3:1) and follows the reading order.
 - **Store labels:** declare an App Store *Accessibility Nutrition Label* feature (VoiceOver, Larger Text, Sufficient Contrast, Reduced Motion, Differentiate Without Color) only after it has passed on a real device for the submitted build.
@@ -637,9 +997,524 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - **Don't** use bright gold (`accent`, `accent-pale`, `accent-deep`) for text or as the only outline, or color difficulty as green, orange or red.
 - **Don't** set text below 16px, Fraunces below 24px, ALL CAPS, tightened tracking in body text, or a text scale clamped anywhere but the app-wide 100–200% range.
 - **Don't** add a third typeface, a grey shadow, a second glow, a gradient behind body text or a dark mode.
-- **Don't** auto-advance turns, auto-hide mismatches, or raise difficulty automatically.
+- **Don't** auto-advance turns, auto-hide mismatches (except the Moments one-second turn back and face-down preview), or raise difficulty automatically.
 - **Don't** use translucent backgrounds behind text, or pure white pages.
 - **Don't** imply diagnosis, treatment, cognitive measurement or clinical validation in UI, copy or store art.
+
+## Moments redesign (GM\_REDESIGN)
+
+> Status: foundation tokens and theme builder only. No screens are changed.
+> Enable with `--dart-define=GM_REDESIGN=true`. Default build is unchanged.
+> Legacy tokens above remain active until this flag becomes the default.
+
+The Moments redesign replaces the Golden Hour palette with a two-area system:
+**player** (dark forest-green surfaces, gold actions) and **carer** (warm parchment
+surfaces, forest-green actions). Both areas share the same accessibility principles as
+the legacy design. Carer DARK mode is deferred.
+
+### Fonts
+
+| Family | Role | File | License |
+| --- | --- | --- | --- |
+| **Atkinson Hyperlegible Next** v2.001 (variable) | All UI text: body, labels, buttons, chips, titles | `assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf` | OFL 1.1 |
+| **Charis SIL** Bold | Scene titles and `displayLarge` only | `assets/fonts/Charis-Bold.ttf` | OFL 1.1 |
+
+Roboto and Fraunces remain bundled for the legacy default build.
+
+### Type roles
+
+| Role | iPhone size | iPad size | Weight | Family | Dynamic Type cap |
+| --- | --- | --- | --- | --- | --- |
+| `moments-display` | 40 / 1.08 | 48 / 1.08 | 700 | Charis SIL | 47 |
+| `moments-title` | 28 / 1.15 | 34 / 1.15 | 700 | Atkinson | 34 |
+| `moments-lead` | 24 / 1.3 | 28 / 1.3 | 400 | Atkinson | 43 |
+| `moments-button` | 22 / 1.0 | 24 / 1.0 | 700 | Atkinson | 29 |
+| `moments-label` | 19 / 1.2 | 21 / 1.2 | 700 | Atkinson | 26 |
+| `moments-body` | 19 / 1.35 | 20 / 1.35 | 400 | Atkinson | 59 |
+| `moments-small` | 17 / 1.2 | 17 / 1.2 | 700 | Atkinson | 23 |
+
+**Text floor is 17 px** (`moments-small`). `moments-body` may scale freely to its
+cap (59 pt) to aid legibility; titles and buttons are capped so controls stay
+on-screen at 200%. Caps are `gmMCap*` constants; apply by clamping
+`MediaQuery.textScaler` per role at the widget level.
+
+**Picture names.** A name on a card in the list of pictures is never broken inside a
+word: it is drawn smaller, down to the text floor (`gmMTextFloor`), until its longest
+word fits. A theme with a name that does not fit even then shows one card fewer in a
+row (one on a phone, two on an iPad).
+
+**Carer area.** Every role (titles, group labels, the back link, row text)
+scales as far as body text does (`gmMCarerTextScaleMax` = 59 / 19, about 3.1×),
+so a page title is never smaller than the rows under it. Where one word would
+not fit the line, the text stops at the size where it does, so a word is never
+split in the middle. From a text scale of 1.3 (`gmMCarerStackedScale`) a row
+puts its value on its own line under the title, with the chevron at the end.
+
+### Controls
+
+- All interactive controls: ≥48×48 (same as legacy).
+- All buttons: ≥**56 tall**. This overrules any hifi measurement showing 48 for carer.
+- Player primary button: ≥**64 tall** (120×64 minimum size in `FilledButton`).
+- One filled button per screen. Keep the way out always visible.
+- Anything that takes a touch takes it on at least 56 × 56, also where it is drawn
+  smaller: the heart on a picture card is drawn 44 (`moments-heart`).
+- The last button of a player screen ends at least 20 above the Home bar
+  (`moments-home-bar-room` from the bottom of the screen; `momentsBottomInset`).
+
+### Button rows
+
+Approved with the button review (product owner Tuấn, 2026-12-24).
+
+- One gold button per screen, and at most two outlined ones, in one row
+  (`MomentsButtonRow`). A row never turns into a stack, in any language or text size.
+- A button that does something has an icon and a short label. Cancel and Not now
+  have no icon. In the carer area whatever removes something is brick-outlined with
+  the bin (`MomentsCarerButton.danger`).
+- The icon sits beside the label (after it for a forward arrow). When a label of the
+  row does not fit, every button of the row puts its icon above its label; the longest
+  word is then drawn smaller, down to the text floor, before it would break. Button
+  labels grow to at most 140 % (`gmMCapButton`).
+- Two outlined buttons are equally wide while both fit. Continue and Restart on Home
+  share a row, each as wide as its words need.
+- Previous is round with only its arrow; Next takes the rest of the row
+  (`MomentsStepButtons`). Look closer and Close are round too. An icon-only button
+  always has a spoken name.
+- The way out says where it goes (`MomentsExitButton`): Home, All pictures, Themes,
+  Carer area. It stands at the top start and has no arrow, so a screen never shows two
+  arrows pointing the same way.
+- On a board Take a break and the round share one row (`MomentsPlayBar`): dots and
+  "1 of 3", without a frame. Where it is narrow the dots go above the words, then the
+  pause icon above its label.
+- A touch changes color, icon or words, never size or place: a button with two labels
+  (Hide and Show) keeps the room of the longer one.
+
+### Picture pairs boards
+
+Approved with the boards review (product owner Tuấn, 2026-12-24; the largest counts
+await confirmation from Hồng and are set in one place, `support_level.dart`).
+
+- **Two choices, no levels.** How the pictures start (Face up, Face down) and how many
+  there are (4, 6, 8, 12, 16; 24 on an iPad only). Every count works both ways. 4 face up
+  is the default. A count the device or the picture set cannot give plays as the next
+  smaller one; the saved choice is not changed.
+- **Columns × rows.** Every row is full.
+
+  | Pictures | iPhone | iPhone SE | iPad upright | iPad on its side |
+  |---|---|---|---|---|
+  | 4 | 2×2 | 2×2 | 2×2 | 2×2 |
+  | 6 | 2×3, names | 3×2, names | 2×3 | 3×2 |
+  | 8 | 2×4 | 2×4 | 2×4 | 4×2 |
+  | 12 | 3×4 | 3×4 | 3×4 | 4×3 |
+  | 16 | 4×4 | 4×4 | 4×4 | 4×4 |
+  | 24 | – | – | 4×6 | 6×4 |
+
+  On an iPhone SE six pictures go back to two columns when a word of a name would break.
+  A phone on its side has two rows.
+- **Tiles are square and as large as the room allows**, at least `moments-board-tile-min`.
+  The picture is inset `moments-board-tile-inset`. The gap is `moments-tile-gap`, or
+  `moments-board-gap-dense` between four columns on a phone. Tiles below 100 pt have the
+  small radius. The whole board is on screen at every text size.
+- **Names** are written only on the six-picture phone board, under a picture that stays
+  square. Every tile speaks its name.
+- **A picked tile** has the white frame and, inside it, a thin dark green line, so it
+  shows against a pale picture too. A state changes color or icon only, never a tile's
+  size or place.
+- **The conversation idea** is under the board. It starts open on an iPad, and on a phone
+  with 4 or 16 pictures; otherwise it starts folded. On an iPad on its side the instruction
+  and the idea are a `moments-idea-column` column right of the board, centred on it. The
+  column keeps the room of the open idea, so nothing moves when it folds.
+- **Pictures.** A board shows single things, never a whole painted scene. No picture comes
+  twice, and things easily taken for one another (teapot and kettle) are kept apart while
+  the set has others (`board_pictures.dart`). One board has one style: the painted tiles of
+  one theme, the simple drawings of one theme, the photo-style pictures of one theme, the
+  old-days pictures of one theme and one region, or family photos.
+- **Photo-style**: 84 pictures in five themes (Animals, Cars and travel, Food, Flowers,
+  Places), generated with an AI image tool (`docs/photo-style-image-sources.json`). They look
+  like photographs and are not: never call them real photos. A car is named by its color or
+  kind, never by a make (product owner Tuấn, 2026-12-24).
+- **The old days**: 64 pictures of things from some decades ago, generated with an AI image
+  tool (`docs/old-days-image-sources.json`). They look like old photographs and are not: never
+  call them real photos. Four themes of its own (Home, Cars and travel, Streets, Music), each
+  with eight pictures from Europe and eight from Asia. A board has pictures of one region only
+  and at most 16 tiles; a larger chosen size stays saved. The conversation ideas are open and
+  about today or the picture, never "Do you remember" (product owner Tuấn, 2026-12-26).
+- **Family photos** are a card of the theme chooser when at least two photos are shown and
+  they are not turned off in Picture styles; a hidden photo is never used. The board is the largest size up to
+  the chosen one that the photos can fill, and the chosen size stays saved. It never tests
+  who anybody is: no caption or description on the board, beside a large photo, on the end screen or for a screen
+  reader, at any size. A tile speaks "Family photo 2, tile 5". A photo fills its square
+  tile; an upright one is cropped around a point a little above its middle
+  (`gmMPhotoTileAlignY`, -0.5), where faces mostly are. A photo that cannot be read any
+  more is taken off an untouched board; once play has begun its pair is set aside as found,
+  so the round can always end. The photo between the rounds and at the end is whole, in a
+  frame of its own shape. Photos are only read (product owner Tuấn, 2026-12-24).
+
+### Choosing a theme
+
+Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one chooser
+(`MomentsChooserView`).
+
+- **Four cards at a time**, two to a row (four on an iPad on its side), nothing to scroll at
+  100 % text. A small phone first gives up room around the name, then picture height, from
+  `moments-theme-picture-target` down to `moments-theme-picture-min`. Where it is still tight
+  a name that would need two lines is set a little smaller on one. On a phone less than 700
+  high "Choose a theme" is not drawn above the style row; a screen reader still reads it.
+- **The style row** (Picture pairs, `MomentsSegmentRow`; product owner Tuấn, 2026-12-26)
+  stands between the heading and the cards: Photo, Simple, Painted, Old days, always in this
+  order, only the styles that are on, and no row when one is on. A tap swaps the cards in
+  place and is saved as the style shown first, so Start follows. Selection changes color
+  only: nothing moves or grows. Each cell is a button of a group that reads out selected, at
+  least 56 high. Cells are equal while every word has 12 on each
+  side in its pill; otherwise they follow the words, with the same room beside each, whichever
+  is chosen. From 130 %
+  text, or when the words do not fit, there are two cells to a row and the page scrolls.
+- **The order never changes** between visits: Animals, Cars and travel, Food, Family photos,
+  Music, Flowers, Places, Home life, Work and trades. The person's interests come first. A
+  theme with nothing to show leaves its place to the next. In Picture pairs the cards are the
+  themes of the selected style; The old days has its own four and no More themes. In Look together Family photos stand
+  first.
+- **More themes** swaps the cards in place and reads First themes on the last ones. Cards,
+  button and Play again stay where they are, also when the last group has fewer cards.
+- **Play again** (Picture pairs) appears between the cards and More themes once a board was
+  played: always the last game in the style it was played in, whichever style is selected.
+  Until then More themes stands right under the cards. When the style is off or has no pictures the next one is used; when
+  the theme has none left the card is not shown.
+- **A tap on a theme starts it** in the selected style. One
+  game has one style. Painted opens a painted scene of the theme with its three rounds, never
+  a hidden one, and another scene the next time.
+- **Three rounds in every style** (`MomentsPictureRoundsPage`; product owner Tuấn, 2026-12-26).
+  Photo-style, Simple, The old days and family photos play as a painted scene does, on the same
+  screens: a board, then one of its pictures large with its name, a conversation idea and Next
+  round; a board of other pictures and one of those; then one picture as large as it fits, with
+  no name, and Done. Pictures are whole, never cropped. A family photo has no name in any round.
+  - Pictures not yet shown in the game come first, before those also the ones the game before
+    did not have. One comes back only when the theme has too few: the board is never made
+    smaller to avoid it. The last picture is not one already shown large while there is another.
+  - The old days keeps one region through all three rounds.
+  - The break shows a picture of the game, whole in its frame: one of the board, the same for
+    the whole round and also the one shown after it. The theme's painted scene stands there only
+    when no picture can be opened.
+  - Take a break works in every step. Opened again, a game starts at round 1; a board left
+    unfinished comes back in its own round without a question, as in a painted scene. A board
+    saved by an earlier version is round 1.
+  - The last game is saved with the first finished board, and History gets one day at the end,
+    not one for each round.
+- **The end of a game** has Play again (gold), then Themes and Pictures in one row. Pictures
+  opens "Which pictures?": the styles that are on and have pictures for this theme, "Just
+  played" on the current one. It changes this game, not the carer's setting. With one style,
+  for family photos and for The old days (its themes belong to no other style), there is no
+  Pictures button and Themes fills the row.
+- **Look together** of a theme shows up to twelve pictures from the styles that are on.
+  The old days is one card there; when it is the only style, its four themes are the cards.
+- **Painted scenes**, the last card of Picture pairs in the Painted style and of Look
+  together while Painted is on, lists every painted scene
+  with the favorites first, so that single scenes and favorites stay in reach.
+
+### Picture styles
+
+Product owner Tuấn, 2026-12-25; The old days added 2026-12-26. Four styles: Photo-style,
+Simple, Painted, The old days, in that order until somebody chooses. Kept on the device only (`moments_picture_styles_v1`) and never sent.
+
+- **First run**, step 3 of 4: "Which pictures do they like?" with the first three styles; The
+  old days is found in the style row and the carer area. Several may be chosen; those
+  come first and nothing is turned off. Not sure yet clears the others; Not sure yet, nothing
+  or Skip leave the usual order and count as no choice. Steps 2 and 3 have Back. Who finished the first run before
+  does not see it again.
+- **Carer area › Picture styles**: a switch for each style, Show first among the ones that are
+  on, Family photos and, while The old days is on, which places to show. The last style that
+  is on is locked. Turning a style off deletes nothing.
+- **Places of The old days**: A mix of both (default), Asia or Europe. One game is one region;
+  a mix takes the other region for the next game. An unfinished board keeps its own.
+- Settings of an earlier version load unchanged, with The old days on and last.
+- **Start follows the choice** (product owner Tuấn, 2026-12-26). Once a style other than
+  Painted was chosen to come first (first run, style row or Show first), Start and Start playing open Picture
+  pairs of a theme that has that style, the person's interests first; Today's pictures and the
+  reminder use single pictures of it. With Painted chosen, or nothing chosen, Start is the
+  painted session. A choice is saved as one, because choosing only Photo-style gives the usual
+  order. An unfinished painted session keeps Continue and Restart on Home.
+- **A style that is off is in no activity.** With Painted off, Start on Home opens a theme (the
+  person's interests first) instead of a painted session, Today's pictures and the reminder use
+  single pictures, and an unfinished painted session is kept but not offered until Painted is
+  on again.
+
+### Carer parts
+
+- **Notice** (`MomentsNotice`): `moments-fb-info` pair, radius `moments-thumb`,
+  inset 16. A finished action leads with the done icon, a problem with the alert
+  icon, 8 before the words and level with their first line; a notice that is only
+  read has no icon. The fill is the same for all three. Its actions sit inside,
+  main one first.
+- **Question** (`momentsAsk`): Cancel is the filled button and comes first; the
+  action that removes something is the brick-outlined button with the bin below it. At large
+  text the words scroll, their lower edge fading until the end is reached, and
+  both buttons stay put. It never closes by itself.
+- **Direction**: arrows and chevrons point the other way in a right-to-left
+  language; no other icon is mirrored.
+- **Switch row**: the whole row is the target. Off is a white track with an
+  outline and a grey knob; locked is the same switch at `gmMDimmedOpacity`.
+- **Picture card** (library, family photos): nothing lies on the picture. The
+  name row holds the heart, or the word Hidden with its icon. A change of state
+  changes color and icon only, never the card's size.
+- **List and page** (iPad, from `moments-split-min`): every carer page opens
+  beside the list. Its row has the selected fill and a `moments-carer-current-bar`
+  bar in the action green at the start edge; its words are not bolder. The list
+  scrolls by itself only to keep that row in sight. A page opened from the open
+  page has its back link; the first one has none. An activity covers the whole
+  screen, ends with Done and returns to the page it was opened from.
+- **Text field**: bold label above, help below, radius `moments-field`; the
+  outline goes from 1 to 2 in the action green when focused.
+
+### Colors: rules
+
+- **Player gold** (`gmMPlayerActionPrimary` `#FFD86C`) is used only as a fill,
+  badge disc and focus ring. Never as text color. Never as the only outline.
+- **Color is never the only signal**: pair every state change with a border, icon or word.
+- Bright gold `#FFD86C` measures below 3:1 on dark green; it is decorative as text.
+- Body text ≥7:1, all text ≥4.5:1, outlines ≥3:1 — same WCAG AA/AAA targets.
+- High-contrast overrides: pass `highContrast: true` to `gmBuildMomentsTheme`.
+  HC values are the `-hc` YAML tokens and `gmM*Hc` Dart constants.
+
+### Motion
+
+- Feedback: 150 ms, `Cubic(0.2, 0, 0, 1)` (`gmMDurationFeedback`, `gmMCurve`).
+- Transition: 200 ms, same curve (`gmMDurationTransition`).
+- Reduced motion: 0 ms, fades only. No translate/scale/flip/rotate.
+- Nothing animates on a timer or loop, except the three loading dots (below) and the light sweep of a foil scene card in the scene list (Pictures with sound and movement).
+- Exception, living pictures (product owner Tuấn, 2026-12-13): a scene with sound and movement (so far Rocky bay) shows its whole-scene step as a living picture. Its layers drift slowly in depth, plants sway, the sea and shore move, clouds pass, and now and then a dolphin jumps (randomly every 30–50 s). Since 2026-12-14 a scene may also show soft steam from a funnel or engine, slow dust in a sunbeam (motes fade in and out over about 10 s and only shimmer gently, far below 3 flashes a second), or a small flock that crosses the far sky now and then (every 30–55 s, about 8 s across). Quiet music loops at −24 LUFS and the sea at −28 LUFS. Nothing in it changes the game state, asks for a tap or counts anything. With Reduce Motion the picture stays still; sound pauses when the app leaves the screen.
+- No confetti, streaks, countdowns, stars.
+- Player screens (Home → scene list → play, Today) fade in over 200 ms (`MomentsPlayerRoute`); the page below never moves. The iOS edge swipe still goes back, following the finger. Carer pages keep the standard iOS push.
+- Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
+- A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the color changes.
+- A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. Its back fills the whole tile, as in hi-fi 49: a `moments-player-card-back` panel on the raised green with a hairline diamond lattice, and the Golden Moments mark in gold inside a gold ring (at most 76 pt). A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
+- A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting color over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. No sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
+- Pictures that start face down: a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorize), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
+- The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
+- Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
+
+### Pictures with sound and movement
+
+A scene that has its own sound and movement is marked in play by one thing
+only: a 3 pt rainbow foil (`moments-foil-*`, the same family as the full set
+cards of board 54), never a word or a badge. The full set scenes get it
+(`MomentsScene.soundAndMovement`, by tier; Tuấn, 2026-12-13: shown ahead of
+the sound and movement itself, which must land before release), on every
+screen of their play: the board, the picture moment, the break and the
+ends. In play the foil never
+moves; it keeps clear of the rounded screen corners, the status bar and the home
+indicator, and stays under Reduce Motion (boards 54c, 54d):
+
+- Scene list: in each theme the free scenes, then the ad ones, as usual
+  cards; the two full set scenes follow as wide foil cards (frame C7), one to
+  a row on a phone, two on an iPad: the picture, with no wash of its own,
+  under a 6 pt pastel rainbow rim and three still sparkles, with the name
+  (Charis 28) and one line on what moves and sounds at the bottom. Above 130 %
+  text the green shade stands behind all the words, however high they climb. A light
+  passes over each foil card as on a holographic trading card, crossing from
+  the top start corner to the bottom end one in 2.4 s (ease in-out), then
+  6 s at rest (`gmMDurationFoilSweep`, `gmMDurationFoilRest`). As on a
+  card where only parts of the art are printed in foil, the light shows only
+  on the picture's bright parts (petals, stones, water, light on leaves:
+  brightness from `gmMFoilHoloFrom` 45 % over a `gmMFoilHoloRamp` 20 % soft
+  edge); dark grass and shade stay as they are. There it is a rainbow with a
+  thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 25 %, added
+  as light). The band is a third of the card's diagonal wide
+  (`gmMFoilSweepWidth`). On the rim (`gmMFoilSweepRimOpacity` 80 %) it turns the foil
+  vivid rainbow where it passes, and the rim's colors flow one full turn
+  along the card during the pass, so the rim rests as it started. Cards start at different
+  points so they never shine together; it is decoration, carries no meaning
+  and needs no tap. With Reduce Motion the light never passes. The only
+  looping ornament in the redesign outside loading (product owner Tuấn,
+  2026-12-13); it never runs in play.
+  No lock, price, "full set" word, Preview or "Ready to play": every
+  scene is open (Tuấn, 2026-12-13).
+- Face down: each card back gets a 3 pt inner foil edge and a soft
+  diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
+  all inside the card.
+- Face up: the pairs sheet gets a 3 pt foil frame 8 pt inside its top
+  and sides (radius 40), full color to 30 % of its height, fading out by 82 %.
+- Picture moment, iPhone: a 3 pt inner foil edge on the picture, clear in its
+  top 30 %, growing to full color by 78 % and along the bottom curve.
+  iPad upright: a 3 pt foil edge on the floating sheet. iPad on its side: a
+  3 pt foil line on the green side of the seam, fading out at both ends.
+
+### Home picture and scene shades
+
+- Home shows the first corner picture of the painted scene Start will play, picked ahead
+  from the person's interests; with an unfinished session, the first corner of
+  that session's scene. Start then opens on exactly that scene (product owner
+  Tuấn, 2026-12-14). Before any scene is chosen, the garden scene shows.
+- While Start opens a theme (Picture styles), Home shows a picture of exactly that theme in
+  exactly the style it opens in, for The old days also in that region (product owner Tuấn,
+  2026-12-26). The theme is picked ahead (`MomentsStartTheme`) and stays until it was played or
+  the style, the places or the interests change, not on every visit. A theme without pictures in
+  the first style shows its picture of the style it does open in. Never a family photo.
+- These 21 pictures are 2:3, their subject 26 to 62 % down, the top quarter empty
+  (`docs/home-image-sources.json`). They are pale at the top, so they have the shade of a
+  picture above content (`MomentsTopShade`) under Home's own: white on the status bar keeps
+  4.5:1. The painted scenes keep Home's shade alone.
+- Another picture is decoded first, then fades in once over the one before (150/200 ms,
+  instantly with Reduce Motion). The sheet, the chip and the buttons do not move, and turning an
+  iPad does not fade it again. The loading and launch screens keep the garden.
+- On an iPhone the Home picture is as wide as the screen and shown whole at the
+  top (402 × 603), never cropped at the sides; the loading and iOS launch screens
+  show it the same way, so nothing moves between them (`MomentsHomePicture`,
+  product owner Tuấn, 2026-12-22). A screen no taller than the picture (iPad) is
+  covered from the top.
+- Home: a scene-fade shade under the status bar and the chip, then the picture
+  melts into the scene fade color. iPhone, measured on the picture: 60 % at the
+  top, 20 % at 11.6 %, clear from 23.2 % to 60 %, 55 % at 80 %, solid exactly at
+  its bottom edge. iPad, measured on the screen: 60 %, 20 % at 8 %, clear from
+  16 % to 50 %, 55 % at 68 %, solid by 84 %.
+- Home's activities: Picture pairs and Look together, two equal tiles on every
+  device, content at the top. From 150 % text, or when a word would break, they
+  stand one above the other (product owner Tuấn, 2026-12-25).
+- A scene picture above content (break, picture moment, Look together): a
+  scene-fade shade, 60 % under the whole status bar, gone 44 pt below it
+  (`gmMPictureShadeFade`, product owner Tuấn, 2026-12-22).
+  Under the status bar the picture is blurred, strongest at the top edge
+  (`gmMSceneBlurSigma` 12) and easing to sharp just below the status bar (1.2 ×
+  its height, `gmMSceneBlurReach`), in eight steps (`MomentsTopBlur`). Home blurs
+  the same band. This is the one
+  blur over a picture (product owner Tuấn, 2026-12-14): it only softens the
+  picture under the status bar, and nothing that carries text is blurred.
+
+### Look together
+
+The Daily moment is part of Look together since 2026-12-25 (product owner Tuấn).
+
+**Choose pictures.** The way out with "Look together" beside it (under it where a
+word would not fit), then one gold card, "Today's pictures" / "New every day", with
+the first picture of the day (`MomentsTodayTile`); one tap opens the day's three.
+The themes follow, four at a time (Choosing a theme).
+
+**One screen for pictures** (`MomentsPictureView`), for Today's pictures and for a
+scene: "Today's pictures · 1 of 3" or "Flowers · 1 of 3", the name, one
+conversation idea of the picture's own theme, and Previous and Next
+(`MomentsStepButtons`): both are always there, Previous dimmed on the first picture,
+Finish on the last; the row is equally tall on every picture. On an iPad on its side
+the buttons stay at one height and longer text grows upwards. Themes stands at the
+picture's top start and the round Look closer at its top end; Look closer has no Hide
+for a painted picture. A scene shows its two corners, each named by its three things,
+then the whole scene, which moves and sounds where it can.
+
+**The end** has Look again (gold), then Themes and Home in one row; opened from the
+carer area Done takes the place of Home and returns to the page it came from.
+
+**Today's pictures**: the first corner of three scenes (three single pictures while
+Start opens a theme, see Picture styles) chosen by the date, never a
+hidden scene, and not the scene of an unfinished Today session. The same day shows
+the same three. Leaving at any picture saves nothing; Finish records the day in
+History and shows "A lovely moment together." with whether it was saved. Finishing
+leaves no mark on Home (product owner Tuấn, 2026-12-22). Every reminder is named
+Today's pictures and opens them directly, with Home as the way out. History calls
+days saved before the change "Daily moment", later ones "Today's pictures".
+
+### Picture library
+
+In the carer area: Favorites and Hidden with how many each has, then the eight
+themes. Cards stand two to a row, three from 560 of room, one from 130 % text;
+the cards of a row are equally tall (`MomentsEqualRow`). On a theme the heart marks
+a favorite and a tap on the card opens the picture's two switches, Favorite and
+Show in activities. A hidden picture's favorite switch is locked but remembered.
+At least four pictures always stay in the activities. A favorite taken off on the
+Favorites page keeps its place until the page is left. Favorites stand first in
+the player's list and in their own theme too (product owner Tuấn, 2026-12-22).
+Saved choices that cannot be read are never written over: everything shows, the
+switches are off, and "Clear these choices" asks first. A choice the device does not
+take holds until the app is closed, and the page says so.
+
+### Family photos
+
+**Carer area.** "Your family photos" holds one button (Choose photos), how many of
+the 24 there are, and the photos as the same cards as the library, in the order they
+were added. While photos are copied the button waits and a notice shows how far it
+is; a full collection says how to make room instead of showing the button. "Photo
+options" has no Save: a caption, a description for screen readers, Favorite and Show
+in activities are kept as they change, each on its own, so details that cannot be
+read are never written over. A change that was not saved stays on the page with "Try
+again". A list that cannot be read, or that a newer version wrote, says so and is
+never shown as an empty collection.
+
+**Looking together.** "Family photos" is the first theme card of Look together,
+only when a photo can be shown and they are not turned off in Picture styles; favorites come first and hidden ones are left out. A photo is
+always shown whole (`BoxFit.contain`) on the darkest green, with nothing drawn over
+it: All pictures and the round Look closer stand above it, and it keeps at least
+224 of height. The caption is the title; without one there is none. On a short
+screen and from 130 % text the conversation idea starts folded. Hide this picture,
+inside Look closer, returns to the photos, moves on to the next photo and says where to bring it back, with Undo; it asks
+nothing. Look closer, or a touch on the photo, opens it alone on the whole screen
+without the status bar, whole at first; "Make bigger" fills the screen, a touch
+enlarges around that spot, and a finger moves it, never past the photo's edges.
+Finish on the last photo records the day in History (product owner Tuấn, 2026-12-23).
+
+### Help for you
+
+A third group in the carer area (product owner Tuấn, 2026-12-22): What is hardest
+today?, Plan my day and Healthy habits. All three are something to read; nothing is
+scored, ticked off or counted.
+
+**What is hardest today?** Eight moments, then Your notes, with a number only when
+there are notes. A moment shows three numbered tries, when to get help in a notice
+without an icon, one activity by its Home name (none for "I'm worn out"), and how it
+went. Tapping an outcome saves at once. One visit to the page is one note: another
+outcome, or words written later, change that note. An activity opened here returns
+here with the words still in the field.
+
+**Your notes.** By day, newest first. "Remove" is red text beside the note, under it
+from 130 % text, and always asks. Notes that cannot be read are never written over:
+the page says so, offers Try again and, last, Clear all notes, and the moment pages
+lock their field and outcomes while the tries stay usable. While notes are read the
+page is silent; it never says "nothing yet" too early.
+
+**Plan my day** starts at the part of the day the greeting on Home names, for someone
+cared for. Look together is one row, also where the plan suggests the Daily moment.
+Suggestions are dots with text; only activities have a chevron. "Me" has none.
+**Healthy habits** opens with what is not proven and never promises.
+
+### Language
+
+Search, then the device's language with the name it resolves to, and the chosen one
+when that is another. Below stands every language by its own name in the order of
+those names, with what it is called in the language of the app under it (English
+where the system has no name). Either name finds it, without accents. Nothing found
+is said in a notice, never as an empty page (product owner Tuấn, 2026-12-22).
+
+### Loading screen
+
+The app opens offline in about a second, so loading is one calm screen: the Home
+scene (same image, fit and alignment as Home, so nothing jumps), fading into
+green at the bottom, and one column docked bottom centre: the mark, "Golden
+Moments" (`moments-display`, 48 on iPad), "Getting today ready" (`moments-body`,
+20 on iPad, secondary text color) and three dots. Mark and bottom gap per form
+factor: 104 / 88 (iPhone), 136 / 120 (iPad portrait), 120 / 120 (iPad landscape, as portrait, so the mark does not jump after the launch screen; Tuấn, 2026-12-22).
+The dots are paper colored, 8 px, and their opacity (1 / .55 / .25) rotates on a
+1.6 s ease-in-out loop; with Reduce Motion they stay still. No spinner, no
+percentage, no countdown, no artificial delay. When Home is ready its sheet slides
+up over the same scene (a fade with Reduce Motion), and Home's own picture fades in
+over the garden in 200 ms (at once with Reduce Motion). The column reads "Golden
+Moments. Getting today ready." once; the dots are excluded from semantics.
+
+A scene picture that is not decoded yet shows green paper (the scene fade color)
+with the same three dots, then the picture fades in over 200 ms.
+
+### Idle hints
+
+Idle hints (the "tap a picture to continue" prompt) are support prompts for the
+**player**, not time limits. They must not set a timer, auto-advance the game state,
+or dismiss any dialog automatically. The hint appears on a deliberate tap, stays until
+the next tap, and can be dismissed without a consequence.
+
+### Do's and Don'ts (Moments-specific)
+
+- **Do** use `gmMFontFamily` (Atkinson) and `gmMDisplayFontFamily` (Charis SIL). Never
+  set a Moments screen in Fraunces or Roboto.
+- **Do** use `gmBuildMomentsTheme(area: ..., highContrast: ...)` for every screen and
+  dialog in the Moments redesign path. Never mix legacy and Moments tokens on one screen.
+- **Do** use `gmM*` constants and `moments-*` tokens. Never hardcode hex or size literals.
+- **Don't** implement carer DARK mode. The player area's dark green is a fixed design
+  choice, not a system dark mode; `MaterialApp.themeMode` stays `ThemeMode.light`.
+- **Don't** show any score, timer, move count, streak, confetti, countdown or
+  auto-closing dialog anywhere in the redesign path.
 
 ## References
 
@@ -648,4 +1523,5 @@ Acceptance for any screen change. "Implemented" is not "verified"; record device
 - [Apple HIG: Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) and [Material 3 accessibility](https://m3.material.io/foundations/designing/overview).
 - [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/): no essential timing, and not relying on color alone.
 - [Fraunces](https://github.com/undercasetype/Fraunces) (SIL Open Font License 1.1) and [Roboto](https://github.com/googlefonts/roboto-classic): the two bundled families, with license texts beside the font files.
+- [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next-fonts) (SIL Open Font License 1.1) and [Charis SIL](https://software.sil.org/charis/) (SIL Open Font License 1.1): the Moments redesign families, with license texts beside the font files.
 - Systematic review of age-friendly mobile app design ([PMC12350549](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12350549/)), touchscreen guidelines for older adults with dementia ([University of Twente](https://essay.utwente.nl/essays/95898)), and [making software accessible for users with dementia](https://discovery.dundee.ac.uk/en/publications/making-software-accessible-for-users-with-dementia/).

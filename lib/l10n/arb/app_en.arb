@@ -2257,6 +2257,1652 @@
   "@nudgeL2": {
     "description": "Reminder notification text and Home line. The final note before reminders stop by themselves."
   },
+  "momentsForCarers": "For carers",
+  "@momentsForCarers": {
+    "description": "Moments redesign. Player Home chip that leads the carer to settings and help. Plain, short."
+  },
+  "momentsStart": "Start",
+  "@momentsStart": {
+    "description": "Moments redesign. The one main action on the player Home screen."
+  },
+  "momentsPicturePairs": "Picture pairs",
+  "@momentsPicturePairs": {
+    "description": "Moments redesign. Activity name: find two pictures that match. Not a test or a game of skill."
+  },
+  "momentsGreetingMorning": "Good morning · Today",
+  "@momentsGreetingMorning": {
+    "description": "Moments redesign. Small line above the Home title, before noon."
+  },
+  "momentsGreetingAfternoon": "Good afternoon · Today",
+  "@momentsGreetingAfternoon": {
+    "description": "Moments redesign. Small line above the Home title, noon to 6 pm."
+  },
+  "momentsGreetingEvening": "Good evening · Today",
+  "@momentsGreetingEvening": {
+    "description": "Moments redesign. Small line above the Home title, from 6 pm and at night."
+  },
+  "momentsPairsTitle": "Find the two that match",
+  "@momentsPairsTitle": {
+    "description": "Moments redesign. Picture pairs heading while playing. An invitation, not a test."
+  },
+  "momentsPairsLookAgain": "Have another look.",
+  "momentsPairsPreview": "Have a look first.",
+  "@momentsPairsPreview": {
+    "description": "Moments, face-down levels: title while a new board shows its pictures, before they turn over on their own. An invitation, never an instruction to remember."
+  },
+  "@momentsPairsLookAgain": {
+    "description": "Moments redesign. Picture pairs heading after two pictures that do not match. Never says wrong."
+  },
+  "momentsTakeABreak": "Take a break",
+  "@momentsTakeABreak": {
+    "description": "Moments redesign. Button at the top of an activity that stops it for now."
+  },
+  "momentsConversationIdea": "Conversation idea",
+  "@momentsConversationIdea": {
+    "description": "Moments redesign. Small heading of a box with one open question to talk about together."
+  },
+  "momentsShow": "Show",
+  "@momentsShow": {
+    "description": "Moments redesign. Opens the conversation idea box."
+  },
+  "momentsHide": "Hide",
+  "@momentsHide": {
+    "description": "Moments redesign. Folds the conversation idea box."
+  },
+  "momentsBreakTitle": "Having a rest.",
+  "@momentsBreakTitle": {
+    "description": "Moments redesign. Title of the break screen, shown when the person chooses to take a break from an activity."
+  },
+  "momentsCarryOn": "Carry on",
+  "@momentsCarryOn": {
+    "description": "Moments redesign. Main button on the break screen: goes back to the same board."
+  },
+  "momentsGoHome": "Go home",
+  "@momentsGoHome": {
+    "description": "Moments redesign. Button on the break and end screens: goes back to the Home screen."
+  },
+  "momentsChooseTheme": "Choose a theme",
+  "@momentsChooseTheme": {
+    "description": "Moments redesign. Title of the theme picker."
+  },
+  "momentsMoreThemes": "More themes",
+  "@momentsMoreThemes": {
+    "description": "Moments redesign. Button on the theme picker: shows the next four themes."
+  },
+  "momentsThemeGarden": "Flowers",
+  "@momentsThemeGarden": {
+    "description": "Moments redesign. Name of the theme with flowers and garden things. Short; also an interest to choose."
+  },
+  "momentsThemeKitchen": "Food",
+  "@momentsThemeKitchen": {
+    "description": "Moments redesign. Name of the theme with food and the kitchen. Short; also an interest to choose."
+  },
+  "momentsThemeSeaside": "Places",
+  "@momentsThemeSeaside": {
+    "description": "Moments redesign. Name of the theme with places and scenery: mountains, the sea, forests. Short."
+  },
+  "momentsThemeMusic": "Music",
+  "@momentsThemeMusic": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeAnimals": "Animals",
+  "@momentsThemeAnimals": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeTravel": "Cars and travel",
+  "@momentsThemeTravel": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeHomeLife": "Home life",
+  "@momentsThemeHomeLife": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsThemeWork": "Work and trades",
+  "@momentsThemeWork": {
+    "description": "Moments redesign. Theme name."
+  },
+  "momentsLookCount": "{theme} · {current} of {total}",
+  "@momentsLookCount": {
+    "description": "Moments redesign. Line above the picture on Look together: theme name and the place in it.",
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      },
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLookAgain": "Look again",
+  "@momentsLookAgain": {
+    "description": "Moments redesign. Button at the end of a theme: starts it again from the first picture."
+  },
+  "momentsChooseAnotherTheme": "Choose another theme",
+  "@momentsChooseAnotherTheme": {
+    "description": "Moments redesign. Button at the end of a theme: back to the theme picker."
+  },
+  "momentsRoundOf": "Round {current} of {total}",
+  "@momentsRoundOf": {
+    "description": "Moments redesign. Chip: which round of the Today session this is.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsRosesTogether": "The roses are together again.",
+  "@momentsRosesTogether": {
+    "description": "Moments redesign. Title of the first picture moment."
+  },
+  "momentsShedTogether": "All back in the shed.",
+  "@momentsShedTogether": {
+    "description": "Moments redesign. Title of the second picture moment."
+  },
+  "momentsIdeaRoses": "Ask: “Where does the smell of roses take you?”",
+  "@momentsIdeaRoses": {
+    "description": "Moments redesign. Conversation idea of the first picture moment."
+  },
+  "momentsIdeaFlowers": "Ask: “What color flowers do you like best?”",
+  "@momentsIdeaFlowers": {
+    "description": "Moments redesign. Conversation idea of the garden pairs rounds."
+  },
+  "momentsIdeaTools": "Ask: “Who kept the tools in your family?”",
+  "@momentsIdeaTools": {
+    "description": "Moments redesign. Conversation idea of the second picture moment."
+  },
+  "momentsIdeaGrow": "Ask: “If you had a garden, what would you grow?”",
+  "@momentsIdeaGrow": {
+    "description": "Moments redesign. Conversation idea of the third round."
+  },
+  "momentsNextRound": "Next round",
+  "@momentsNextRound": {
+    "description": "Moments redesign. Primary button after a picture moment."
+  },
+  "momentsAllForToday": "That’s all for today",
+  "@momentsAllForToday": {
+    "description": "Moments redesign. Primary button of the last round: ends the Today session."
+  },
+  "momentsLovelyAfternoon": "A lovely afternoon in the garden.",
+  "@momentsLovelyAfternoon": {
+    "description": "Moments redesign. Title of the end of the Today session."
+  },
+  "momentsRoses": "Roses",
+  "@momentsRoses": {
+    "description": "Moments redesign. Label of the roses picture at the end of the session."
+  },
+  "momentsShed": "Shed",
+  "@momentsShed": {
+    "description": "Moments redesign. Label of the shed picture at the end of the session."
+  },
+  "momentsVegetables": "Vegetables",
+  "@momentsVegetables": {
+    "description": "Moments redesign. Label of the vegetables picture at the end of the session."
+  },
+  "momentsBackToHome": "Back to home",
+  "@momentsBackToHome": {
+    "description": "Moments redesign. Button at the end of the Today session."
+  },
+  "momentsOneMoreRound": "One more round",
+  "@momentsOneMoreRound": {
+    "description": "Moments redesign. Button at the end of the Today session: plays one extra pairs round."
+  },
+  "momentsContinue": "Continue",
+  "@momentsContinue": {
+    "description": "Moments redesign. Home button that picks up an unfinished Today session."
+  },
+  "momentsStartTodayAgain": "Start today again",
+  "@momentsStartTodayAgain": {
+    "description": "Moments redesign. Home button that clears the unfinished Today session and starts at round 1."
+  },
+  "momentsHoldToOpen": "Press and hold for 2 seconds",
+  "@momentsHoldToOpen": {
+    "description": "Moments redesign. Carer gate: instruction under the title. A hold length, not a countdown."
+  },
+  "momentsHold": "Hold",
+  "@momentsHold": {
+    "description": "Moments redesign. Carer gate: label of the round hold button."
+  },
+  "momentsOpenCarerArea": "Open carer area",
+  "@momentsOpenCarerArea": {
+    "description": "Moments redesign. Carer gate: spoken action that opens the carer area directly for screen reader users."
+  },
+  "momentsCarerArea": "Carer area",
+  "@momentsCarerArea": {
+    "description": "Moments redesign. Title of the carer area and the back link to it."
+  },
+  "momentsGroupPlay": "Play",
+  "@momentsGroupPlay": {
+    "description": "Moments redesign. Carer area: group heading for play settings."
+  },
+  "momentsGroupAboutThem": "About them",
+  "@momentsGroupAboutThem": {
+    "description": "Moments redesign. Carer area: group heading for settings about the player."
+  },
+  "momentsSupportLevel": "Support level",
+  "@momentsSupportLevel": {
+    "description": "Moments redesign. Carer area: row and page title for how many pictures and whether they start face up."
+  },
+  "momentsSupportLevelIntro": "Start easy. You can change it any time; nothing is lost.",
+  "@momentsSupportLevelIntro": {
+    "description": "Moments redesign. Support level page: one line under the title."
+  },
+  "momentsOnlyOnIpad": "Only on iPad",
+  "@momentsOnlyOnIpad": {
+    "description": "Moments redesign. Support level page: second line of a level that needs a larger screen."
+  },
+  "momentsConversationIdeas": "Conversation ideas",
+  "@momentsConversationIdeas": {
+    "description": "Moments redesign. Carer area: row and page title for the conversation idea box in play."
+  },
+  "momentsShowIdeas": "Show conversation ideas",
+  "@momentsShowIdeas": {
+    "description": "Moments redesign. Conversation ideas page: switch label."
+  },
+  "momentsIdeasIntro": "A short question under the game, for you to ask out loud.",
+  "@momentsIdeasIntro": {
+    "description": "Moments redesign. Conversation ideas page: one line under the switch."
+  },
+  "momentsSettingsGroup": "Language · Display · Privacy",
+  "@momentsSettingsGroup": {
+    "description": "Moments redesign. Carer area: row and page title that groups language, display and privacy."
+  },
+  "momentsDisplay": "Display",
+  "@momentsDisplay": {
+    "description": "Moments redesign. Carer area: display settings row and page title."
+  },
+  "momentsContrast": "Contrast",
+  "@momentsContrast": {
+    "description": "Moments redesign. Display page: group heading."
+  },
+  "momentsStandard": "Standard",
+  "@momentsStandard": {
+    "description": "Moments redesign. Display page: normal contrast choice."
+  },
+  "momentsHigherContrast": "Higher contrast",
+  "@momentsHigherContrast": {
+    "description": "Moments redesign. Display page: stronger contrast choice."
+  },
+  "momentsOtherActivities": "Other activities",
+  "@momentsOtherActivities": {
+    "description": "Moments redesign. Carer area: row that opens the full menu of other activities."
+  },
+  "momentsNone": "None",
+  "@momentsNone": {
+    "description": "Moments redesign. Carer area: value shown when there is nothing yet, such as no family photos."
+  },
+  "momentsOn": "On",
+  "@momentsOn": {
+    "description": "Moments redesign. Carer area: value of a setting that is on."
+  },
+  "momentsOff": "Off",
+  "@momentsOff": {
+    "description": "Moments redesign. Carer area: value of a setting that is off."
+  },
+  "momentsHelpAndContact": "Help and contact",
+  "@momentsHelpAndContact": {
+    "description": "Moments redesign. Carer area: row that opens help and support."
+  },
+  "momentsShareApp": "Share the app",
+  "@momentsShareApp": {
+    "description": "Moments redesign. Carer area: row that opens the share sheet."
+  },
+  "momentsFamilyPhotos": "Family photos",
+  "@momentsFamilyPhotos": {
+    "description": "Moments redesign. Carer area: row that opens the family photos."
+  },
+  "momentsReminders": "Reminders",
+  "@momentsReminders": {
+    "description": "Moments redesign. Carer area: row that opens the reminder settings."
+  },
+  "momentsPrivacy": "Privacy",
+  "@momentsPrivacy": {
+    "description": "Moments redesign. Carer area: row that opens privacy information."
+  },
+  "momentsStepOf": "Step {current} of {total}",
+  "@momentsStepOf": {
+    "description": "Moments redesign. Step label above a first-run title. Placeholders: current step and total steps.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsSkip": "Skip",
+  "@momentsSkip": {
+    "description": "Moments redesign. Text button at the top of first-run steps 1 and 2: moves on without choosing."
+  },
+  "momentsWhoPlays": "Who will play with you?",
+  "@momentsWhoPlays": {
+    "description": "Moments redesign. First run step 1 title."
+  },
+  "momentsWhoMumDad": "Mum or Dad",
+  "@momentsWhoMumDad": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoMumDadLine": "Your mother or father",
+  "@momentsWhoMumDadLine": {
+    "description": "Moments redesign. First run step 1: line under the Mum or Dad choice."
+  },
+  "momentsWhoGrandparent": "Grandparent",
+  "@momentsWhoGrandparent": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoGrandparentLine": "Nan, Grandad, Gran",
+  "@momentsWhoGrandparentLine": {
+    "description": "Moments redesign. First run step 1: line under the Grandparent choice."
+  },
+  "momentsWhoPartner": "Husband or wife",
+  "@momentsWhoPartner": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoPartnerLine": "Your partner",
+  "@momentsWhoPartnerLine": {
+    "description": "Moments redesign. First run step 1: line under the Husband or wife choice."
+  },
+  "momentsWhoSomeone": "Someone else",
+  "@momentsWhoSomeone": {
+    "description": "Moments redesign. First run step 1 choice."
+  },
+  "momentsWhoSomeoneLine": "A friend, neighbor or relative",
+  "@momentsWhoSomeoneLine": {
+    "description": "Moments redesign. First run step 1: line under the Someone else choice."
+  },
+  "momentsWhatEnjoy": "What do they enjoy?",
+  "@momentsWhatEnjoy": {
+    "description": "Moments redesign. First run step 2 title."
+  },
+  "momentsWhatEnjoyLine": "Choose any. Their themes come first.",
+  "@momentsWhatEnjoyLine": {
+    "description": "Moments redesign. First run step 2: line under the title."
+  },
+  "momentsContinueChosen": "Continue · {count} chosen",
+  "@momentsContinueChosen": {
+    "description": "Moments redesign. First run step 2 button once some themes are chosen. Placeholder: how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPrivacyTitle": "Photos and names stay on this device",
+  "@momentsPrivacyTitle": {
+    "description": "Moments redesign. First run step 3 title."
+  },
+  "momentsPrivacyLine": "No account. They are never sent to us.",
+  "@momentsPrivacyLine": {
+    "description": "Moments redesign. First run step 3: line under the title \"Photos and names stay on this device\"; \"they\" are the photos and names."
+  },
+  "momentsStartPlaying": "Start playing",
+  "@momentsStartPlaying": {
+    "description": "Moments redesign. First run step 3 button: ends the first run and opens the first round."
+  },
+  "momentsAddFamilyPhotos": "Add family photos",
+  "@momentsAddFamilyPhotos": {
+    "description": "Moments redesign. First run step 3 button: opens the family photos page."
+  },
+  "momentsTheirInterests": "Their interests",
+  "@momentsTheirInterests": {
+    "description": "Moments redesign. Carer area: row and page title for the themes they enjoy."
+  },
+  "momentsChosenCount": "{count} chosen",
+  "@momentsChosenCount": {
+    "description": "Moments redesign. Carer area: value of the Their interests row. Placeholder: how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsBreakRoundWaiting": "Round {current} of {total} is waiting.",
+  "@momentsBreakRoundWaiting": {
+    "description": "Moments redesign. Line on the break screen of a Today session.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsStartRoundAgain": "Start this round again",
+  "@momentsStartRoundAgain": {
+    "description": "Moments redesign. Button on the break screen of a Today session: restarts the current round board."
+  },
+  "momentsLookEnd": "That’s all the {theme} pictures.",
+  "@momentsLookEnd": {
+    "description": "Moments redesign. Title of the end of Look together. Placeholder: the short theme name, such as garden.",
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsPairsEnd": "The {theme} pictures are together again.",
+  "@momentsPairsEnd": {
+    "description": "Moments redesign. Title of the end of Picture pairs. Placeholder: the short theme name, such as garden.",
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsThemeShortGarden": "flower",
+  "@momentsThemeShortGarden": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortKitchen": "food",
+  "@momentsThemeShortKitchen": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortSeaside": "scenery",
+  "@momentsThemeShortSeaside": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortMusic": "music",
+  "@momentsThemeShortMusic": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortAnimals": "animal",
+  "@momentsThemeShortAnimals": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortTravel": "travel",
+  "@momentsThemeShortTravel": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortHome": "home",
+  "@momentsThemeShortHome": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsThemeShortWork": "work",
+  "@momentsThemeShortWork": {
+    "description": "Moments redesign. Short lower-case name of a theme, used inside a sentence (\"That’s all the garden pictures.\")."
+  },
+  "momentsIdeaCatchesEye": "Ask: “What catches your eye?”",
+  "@momentsIdeaCatchesEye": {
+    "description": "Moments redesign. Generic conversation idea of Picture pairs."
+  },
+  "momentsIdeaLike": "Ask: “What do you like about this picture?”",
+  "@momentsIdeaLike": {
+    "description": "Moments redesign. Generic conversation idea of Picture pairs."
+  },
+  "momentsIdeaTalkOrMove": "Ask: “Would you like to talk about this, or look at another picture?”",
+  "@momentsIdeaTalkOrMove": {
+    "description": "Moments redesign. Generic conversation idea of Look together."
+  },
+  "momentsIdeaLikeToGrow": "Ask: “What did you like to grow?”",
+  "@momentsIdeaLikeToGrow": {
+    "description": "Moments redesign. Conversation idea of the second picture moment."
+  },
+  "momentsIdeaThemeGarden1": "Ask: “Which flowers did you like to grow?”",
+  "@momentsIdeaThemeGarden1": {
+    "description": "Moments redesign. Conversation idea 1 for the garden theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeGarden2": "Ask: “What did the garden smell like in summer?”",
+  "@momentsIdeaThemeGarden2": {
+    "description": "Moments redesign. Conversation idea 2 for the garden theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeGarden3": "Ask: “Who looked after the garden at home?”",
+  "@momentsIdeaThemeGarden3": {
+    "description": "Moments redesign. Conversation idea 3 for the garden theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeKitchen1": "Ask: “What was your favorite thing to cook?”",
+  "@momentsIdeaThemeKitchen1": {
+    "description": "Moments redesign. Conversation idea 1 for the kitchen theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeKitchen2": "Ask: “What did the kitchen smell like on a Sunday?”",
+  "@momentsIdeaThemeKitchen2": {
+    "description": "Moments redesign. Conversation idea 2 for the kitchen theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeKitchen3": "Ask: “Who made the tea in your house?”",
+  "@momentsIdeaThemeKitchen3": {
+    "description": "Moments redesign. Conversation idea 3 for the kitchen theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeSeaside1": "Ask: “Did you go to the seaside as a child?”",
+  "@momentsIdeaThemeSeaside1": {
+    "description": "Moments redesign. Conversation idea 1 for the seaside theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeSeaside2": "Ask: “What do you like about the sea?”",
+  "@momentsIdeaThemeSeaside2": {
+    "description": "Moments redesign. Conversation idea 2 for the seaside theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeSeaside3": "Ask: “What would you take to the beach?”",
+  "@momentsIdeaThemeSeaside3": {
+    "description": "Moments redesign. Conversation idea 3 for the seaside theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeMusic1": "Ask: “What kind of music did you like?”",
+  "@momentsIdeaThemeMusic1": {
+    "description": "Moments redesign. Conversation idea 1 for the music theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeMusic2": "Ask: “Was there a song you liked to sing?”",
+  "@momentsIdeaThemeMusic2": {
+    "description": "Moments redesign. Conversation idea 2 for the music theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeMusic3": "Ask: “Who played music at home?”",
+  "@momentsIdeaThemeMusic3": {
+    "description": "Moments redesign. Conversation idea 3 for the music theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeAnimals1": "Ask: “Did you have a pet or a favorite animal?”",
+  "@momentsIdeaThemeAnimals1": {
+    "description": "Moments redesign. Conversation idea 1 for the animals theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeAnimals2": "Ask: “Which animal makes you smile?”",
+  "@momentsIdeaThemeAnimals2": {
+    "description": "Moments redesign. Conversation idea 2 for the animals theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeAnimals3": "Ask: “What do you like about animals?”",
+  "@momentsIdeaThemeAnimals3": {
+    "description": "Moments redesign. Conversation idea 3 for the animals theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeTravel1": "Ask: “Where did you like to go?”",
+  "@momentsIdeaThemeTravel1": {
+    "description": "Moments redesign. Conversation idea 1 for the travel theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeTravel2": "Ask: “How did you travel when you were young?”",
+  "@momentsIdeaThemeTravel2": {
+    "description": "Moments redesign. Conversation idea 2 for the travel theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeTravel3": "Ask: “Where would you go for a day out?”",
+  "@momentsIdeaThemeTravel3": {
+    "description": "Moments redesign. Conversation idea 3 for the travel theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeHome1": "Ask: “Where was your favorite place to sit at home?”",
+  "@momentsIdeaThemeHome1": {
+    "description": "Moments redesign. Conversation idea 1 for the home theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeHome2": "Ask: “What did you like about your home?”",
+  "@momentsIdeaThemeHome2": {
+    "description": "Moments redesign. Conversation idea 2 for the home theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeHome3": "Ask: “What did you like to do in the evening?”",
+  "@momentsIdeaThemeHome3": {
+    "description": "Moments redesign. Conversation idea 3 for the home theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeWork1": "Ask: “What kind of work did you enjoy?”",
+  "@momentsIdeaThemeWork1": {
+    "description": "Moments redesign. Conversation idea 1 for the work theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeWork2": "Ask: “What did you like to make with your hands?”",
+  "@momentsIdeaThemeWork2": {
+    "description": "Moments redesign. Conversation idea 2 for the work theme (Picture pairs and Look together)."
+  },
+  "momentsIdeaThemeWork3": "Ask: “Who showed you how to mend things?”",
+  "@momentsIdeaThemeWork3": {
+    "description": "Moments redesign. Conversation idea 3 for the work theme (Picture pairs and Look together)."
+  },
+  "momentsThemesRange": "{activity} · {first}–{last} of {total}",
+  "@momentsThemesRange": {
+    "description": "Moments redesign. Subtitle under More themes: the activity and which themes are shown now.",
+    "placeholders": {
+      "activity": {
+        "type": "String"
+      },
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsFamilyPhotosLead": "Add photos to look at together.",
+  "@momentsFamilyPhotosLead": {
+    "description": "Moments redesign. Line at the top of the family photos page: photos are for looking at together, not for matching."
+  },
+  "momentsLoadingLine": "Getting today ready",
+  "@momentsLoadingLine": {
+    "description": "Moments redesign. The one short line on the loading screen, under the app name, while Home is getting ready. Calm, no countdown or percentage."
+  },
+  "momentsSceneGardenRooftop": "Rooftop garden",
+  "@momentsSceneGardenRooftop": {
+    "description": "Short name of a Moments scene picture: garden-rooftop."
+  },
+  "momentsSceneGardenCottage": "Cottage garden",
+  "@momentsSceneGardenCottage": {
+    "description": "Short name of a Moments scene picture: garden-cottage."
+  },
+  "momentsSceneGardenMountain": "Mountain garden",
+  "@momentsSceneGardenMountain": {
+    "description": "Short name of a Moments scene picture: garden-mountain."
+  },
+  "momentsSceneGardenAllotment": "Vegetable plot",
+  "@momentsSceneGardenAllotment": {
+    "description": "Short name of a Moments scene picture: garden-allotment."
+  },
+  "momentsSceneGardenOrchard": "Orchard",
+  "@momentsSceneGardenOrchard": {
+    "description": "Short name of a Moments scene picture: garden-orchard."
+  },
+  "momentsSceneGardenPond": "Lawn and pond",
+  "@momentsSceneGardenPond": {
+    "description": "Short name of a Moments scene picture: garden-pond."
+  },
+  "momentsSceneKitchenFarmhouse": "Farmhouse kitchen",
+  "@momentsSceneKitchenFarmhouse": {
+    "description": "Short name of a Moments scene picture: kitchen-farmhouse."
+  },
+  "momentsSceneKitchenCity": "City kitchen",
+  "@momentsSceneKitchenCity": {
+    "description": "Short name of a Moments scene picture: kitchen-city."
+  },
+  "momentsSceneKitchenFifties": "Fifties kitchen",
+  "@momentsSceneKitchenFifties": {
+    "description": "Short name of a Moments scene picture: kitchen-fifties."
+  },
+  "momentsSceneKitchenCabin": "Cabin kitchen",
+  "@momentsSceneKitchenCabin": {
+    "description": "Short name of a Moments scene picture: kitchen-cabin."
+  },
+  "momentsSceneKitchenSeaside": "Seaside kitchen",
+  "@momentsSceneKitchenSeaside": {
+    "description": "Short name of a Moments scene picture: kitchen-seaside."
+  },
+  "momentsSceneKitchenSunroom": "Sunny kitchen",
+  "@momentsSceneKitchenSunroom": {
+    "description": "Short name of a Moments scene picture: kitchen-sunroom."
+  },
+  "momentsSceneSeasideBeach": "Sandy beach",
+  "@momentsSceneSeasideBeach": {
+    "description": "Short name of a Moments scene picture: seaside-beach."
+  },
+  "momentsSceneSeasideHarbour": "Fishing harbor",
+  "@momentsSceneSeasideHarbour": {
+    "description": "Short name of a Moments scene picture: seaside-harbour."
+  },
+  "momentsSceneSeasideCliff": "Clifftop",
+  "@momentsSceneSeasideCliff": {
+    "description": "Short name of a Moments scene picture: seaside-cliff."
+  },
+  "momentsSceneSeasidePier": "Pier",
+  "@momentsSceneSeasidePier": {
+    "description": "Short name of a Moments scene picture: seaside-pier."
+  },
+  "momentsSceneSeasideBay": "Rocky bay",
+  "@momentsSceneSeasideBay": {
+    "description": "Short name of a Moments scene picture: seaside-bay."
+  },
+  "momentsSceneSeasideIsland": "Island beach",
+  "@momentsSceneSeasideIsland": {
+    "description": "Short name of a Moments scene picture: seaside-island."
+  },
+  "momentsSceneMusicParlour": "Piano room",
+  "@momentsSceneMusicParlour": {
+    "description": "Short name of a Moments scene picture: music-parlour."
+  },
+  "momentsSceneMusicBandstand": "Bandstand",
+  "@momentsSceneMusicBandstand": {
+    "description": "Short name of a Moments scene picture: music-bandstand."
+  },
+  "momentsSceneMusicCafe": "Jazz cafe",
+  "@momentsSceneMusicCafe": {
+    "description": "Short name of a Moments scene picture: music-cafe."
+  },
+  "momentsSceneMusicPorch": "Country dance",
+  "@momentsSceneMusicPorch": {
+    "description": "Short name of a Moments scene picture: music-porch."
+  },
+  "momentsSceneMusicHall": "Concert hall",
+  "@momentsSceneMusicHall": {
+    "description": "Short name of a Moments scene picture: music-hall."
+  },
+  "momentsSceneMusicSquare": "Village festival",
+  "@momentsSceneMusicSquare": {
+    "description": "Short name of a Moments scene picture: music-square."
+  },
+  "momentsSceneAnimalsFarmyard": "Farmyard",
+  "@momentsSceneAnimalsFarmyard": {
+    "description": "Short name of a Moments scene picture: animals-farmyard."
+  },
+  "momentsSceneAnimalsPond": "Village pond",
+  "@momentsSceneAnimalsPond": {
+    "description": "Short name of a Moments scene picture: animals-pond."
+  },
+  "momentsSceneAnimalsWoodland": "Woodland",
+  "@momentsSceneAnimalsWoodland": {
+    "description": "Short name of a Moments scene picture: animals-woodland."
+  },
+  "momentsSceneAnimalsMeadow": "Mountain meadow",
+  "@momentsSceneAnimalsMeadow": {
+    "description": "Short name of a Moments scene picture: animals-meadow."
+  },
+  "momentsSceneAnimalsPark": "City park",
+  "@momentsSceneAnimalsPark": {
+    "description": "Short name of a Moments scene picture: animals-park."
+  },
+  "momentsSceneAnimalsSafari": "Wildlife park",
+  "@momentsSceneAnimalsSafari": {
+    "description": "Short name of a Moments scene picture: animals-safari."
+  },
+  "momentsSceneTravelStation": "Railway station",
+  "@momentsSceneTravelStation": {
+    "description": "Short name of a Moments scene picture: travel-station."
+  },
+  "momentsSceneTravelLane": "Country lane",
+  "@momentsSceneTravelLane": {
+    "description": "Short name of a Moments scene picture: travel-lane."
+  },
+  "momentsSceneTravelFerry": "River ferry",
+  "@momentsSceneTravelFerry": {
+    "description": "Short name of a Moments scene picture: travel-ferry."
+  },
+  "momentsSceneTravelAirfield": "Airfield",
+  "@momentsSceneTravelAirfield": {
+    "description": "Short name of a Moments scene picture: travel-airfield."
+  },
+  "momentsSceneTravelPass": "Mountain pass",
+  "@momentsSceneTravelPass": {
+    "description": "Short name of a Moments scene picture: travel-pass."
+  },
+  "momentsSceneTravelCity": "City street",
+  "@momentsSceneTravelCity": {
+    "description": "Short name of a Moments scene picture: travel-city."
+  },
+  "momentsSceneHomeLiving": "Living room",
+  "@momentsSceneHomeLiving": {
+    "description": "Short name of a Moments scene picture: home-living."
+  },
+  "momentsSceneHomeBedroom": "Bedroom",
+  "@momentsSceneHomeBedroom": {
+    "description": "Short name of a Moments scene picture: home-bedroom."
+  },
+  "momentsSceneHomeLaundry": "Washing day",
+  "@momentsSceneHomeLaundry": {
+    "description": "Short name of a Moments scene picture: home-laundry."
+  },
+  "momentsSceneHomeSewing": "Sewing corner",
+  "@momentsSceneHomeSewing": {
+    "description": "Short name of a Moments scene picture: home-sewing."
+  },
+  "momentsSceneHomePorch": "Front porch",
+  "@momentsSceneHomePorch": {
+    "description": "Short name of a Moments scene picture: home-porch."
+  },
+  "momentsSceneHomeDining": "Dining room",
+  "@momentsSceneHomeDining": {
+    "description": "Short name of a Moments scene picture: home-dining."
+  },
+  "momentsSceneWorkCarpenter": "Carpenter’s workshop",
+  "@momentsSceneWorkCarpenter": {
+    "description": "Short name of a Moments scene picture: work-carpenter."
+  },
+  "momentsSceneWorkBakery": "Bakery",
+  "@momentsSceneWorkBakery": {
+    "description": "Short name of a Moments scene picture: work-bakery."
+  },
+  "momentsSceneWorkTailor": "Tailor’s shop",
+  "@momentsSceneWorkTailor": {
+    "description": "Short name of a Moments scene picture: work-tailor."
+  },
+  "momentsSceneWorkPost": "Post office",
+  "@momentsSceneWorkPost": {
+    "description": "Short name of a Moments scene picture: work-post."
+  },
+  "momentsSceneWorkFarm": "Harvest field",
+  "@momentsSceneWorkFarm": {
+    "description": "Short name of a Moments scene picture: work-farm."
+  },
+  "momentsSceneWorkSchool": "Schoolroom",
+  "@momentsSceneWorkSchool": {
+    "description": "Short name of a Moments scene picture: work-school."
+  },
+  "momentsChooseScene": "Choose a scene",
+  "@momentsChooseScene": {
+    "description": "Title of the Moments scene list for Picture pairs and Look together."
+  },
+  "momentsComingSoon": "Coming soon",
+  "@momentsComingSoon": {
+    "description": "Under a scene whose pictures are not in the app yet; the card cannot be opened."
+  },
+  "momentsSceneComingSoon": "{scene}, coming soon",
+  "@momentsSceneComingSoon": {
+    "description": "Screen reader name of a scene card that cannot be opened yet.",
+    "placeholders": {
+      "scene": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsListOfThree": "{first}, {second} and {third}",
+  "@momentsListOfThree": {
+    "description": "Three picture names in a sentence, e.g. \"Rose, wheelbarrow and butterfly\".",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsThingsTogether": "{things} are together again.",
+  "@momentsThingsTogether": {
+    "description": "After a pairs round of a scene; {things} is momentsListOfTwo or momentsListOfThree.",
+    "placeholders": {
+      "things": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsChooseAnotherScene": "Choose another scene",
+  "@momentsChooseAnotherScene": {
+    "description": "Button at the end of a scene: back to the scene list."
+  },
+  "momentsListOfTwo": "{first} and {second}",
+  "@momentsListOfTwo": {
+    "description": "Two picture names in a sentence, e.g. \"Rose and wheelbarrow\".",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsThingAbacus": "Abacus",
+  "@momentsThingAbacus": {
+    "description": "Name of a thing in a Moments scene: abacus."
+  },
+  "momentsThingAlarmClock": "Alarm clock",
+  "@momentsThingAlarmClock": {
+    "description": "Name of a thing in a Moments scene: alarm-clock."
+  },
+  "momentsThingApron": "Apron",
+  "@momentsThingApron": {
+    "description": "Name of a thing in a Moments scene: apron."
+  },
+  "momentsThingBackpack": "Backpack",
+  "@momentsThingBackpack": {
+    "description": "Name of a thing in a Moments scene: backpack."
+  },
+  "momentsThingBagpipes": "Bagpipes",
+  "@momentsThingBagpipes": {
+    "description": "Name of a thing in a Moments scene: bagpipes."
+  },
+  "momentsThingBaguette": "Baguette",
+  "@momentsThingBaguette": {
+    "description": "Name of a thing in a Moments scene: baguette."
+  },
+  "momentsThingBakersHat": "Baker’s hat",
+  "@momentsThingBakersHat": {
+    "description": "Name of a thing in a Moments scene: bakers-hat."
+  },
+  "momentsThingBanjo": "Banjo",
+  "@momentsThingBanjo": {
+    "description": "Name of a thing in a Moments scene: banjo."
+  },
+  "momentsThingBeachBall": "Beach ball",
+  "@momentsThingBeachBall": {
+    "description": "Name of a thing in a Moments scene: beach-ball."
+  },
+  "momentsThingBeachHut": "Beach hut",
+  "@momentsThingBeachHut": {
+    "description": "Name of a thing in a Moments scene: beach-hut."
+  },
+  "momentsThingBinoculars": "Binoculars",
+  "@momentsThingBinoculars": {
+    "description": "Name of a thing in a Moments scene: binoculars."
+  },
+  "momentsThingBirdBath": "Bird bath",
+  "@momentsThingBirdBath": {
+    "description": "Name of a thing in a Moments scene: bird-bath."
+  },
+  "momentsThingBoaterHat": "Straw boater",
+  "@momentsThingBoaterHat": {
+    "description": "Name of a thing in a Moments scene: boater-hat."
+  },
+  "momentsThingBreadOven": "Bread oven",
+  "@momentsThingBreadOven": {
+    "description": "Name of a thing in a Moments scene: bread-oven."
+  },
+  "momentsThingBucketAndSpade": "Bucket and spade",
+  "@momentsThingBucketAndSpade": {
+    "description": "Name of a thing in a Moments scene: bucket-and-spade."
+  },
+  "momentsThingBuoy": "Buoy",
+  "@momentsThingBuoy": {
+    "description": "Name of a thing in a Moments scene: buoy."
+  },
+  "momentsThingButtonJar": "Button jar",
+  "@momentsThingButtonJar": {
+    "description": "Name of a thing in a Moments scene: button-jar."
+  },
+  "momentsThingCabbage": "Cabbage",
+  "@momentsThingCabbage": {
+    "description": "Name of a thing in a Moments scene: cabbage."
+  },
+  "momentsThingCableCar": "Cable car",
+  "@momentsThingCableCar": {
+    "description": "Name of a thing in a Moments scene: cable-car."
+  },
+  "momentsThingCakeStand": "Cake stand",
+  "@momentsThingCakeStand": {
+    "description": "Name of a thing in a Moments scene: cake-stand."
+  },
+  "momentsThingCamperVan": "Camper van",
+  "@momentsThingCamperVan": {
+    "description": "Name of a thing in a Moments scene: camper-van."
+  },
+  "momentsThingCastanets": "Castanets",
+  "@momentsThingCastanets": {
+    "description": "Name of a thing in a Moments scene: castanets."
+  },
+  "momentsThingCello": "Cello",
+  "@momentsThingCello": {
+    "description": "Name of a thing in a Moments scene: cello."
+  },
+  "momentsThingChalkboard": "Chalkboard",
+  "@momentsThingChalkboard": {
+    "description": "Name of a thing in a Moments scene: chalkboard."
+  },
+  "momentsThingChipmunk": "Chipmunk",
+  "@momentsThingChipmunk": {
+    "description": "Name of a thing in a Moments scene: chipmunk."
+  },
+  "momentsThingClarinet": "Clarinet",
+  "@momentsThingClarinet": {
+    "description": "Name of a thing in a Moments scene: clarinet."
+  },
+  "momentsThingClothesPeg": "Clothes peg",
+  "@momentsThingClothesPeg": {
+    "description": "Name of a thing in a Moments scene: clothes-peg."
+  },
+  "momentsThingCowbell": "Cowbell",
+  "@momentsThingCowbell": {
+    "description": "Name of a thing in a Moments scene: cowbell."
+  },
+  "momentsThingCymbals": "Cymbals",
+  "@momentsThingCymbals": {
+    "description": "Name of a thing in a Moments scene: cymbals."
+  },
+  "momentsThingDeckchair": "Deckchair",
+  "@momentsThingDeckchair": {
+    "description": "Name of a thing in a Moments scene: deckchair."
+  },
+  "momentsThingDeskLamp": "Desk lamp",
+  "@momentsThingDeskLamp": {
+    "description": "Name of a thing in a Moments scene: desk-lamp."
+  },
+  "momentsThingDiningTable": "Dining table",
+  "@momentsThingDiningTable": {
+    "description": "Name of a thing in a Moments scene: dining-table."
+  },
+  "momentsThingDonkey": "Donkey",
+  "@momentsThingDonkey": {
+    "description": "Name of a thing in a Moments scene: donkey."
+  },
+  "momentsThingDoormat": "Doormat",
+  "@momentsThingDoormat": {
+    "description": "Name of a thing in a Moments scene: doormat."
+  },
+  "momentsThingDoubleBass": "Double bass",
+  "@momentsThingDoubleBass": {
+    "description": "Name of a thing in a Moments scene: double-bass."
+  },
+  "momentsThingDragonfly": "Dragonfly",
+  "@momentsThingDragonfly": {
+    "description": "Name of a thing in a Moments scene: dragonfly."
+  },
+  "momentsThingDressForm": "Dress form",
+  "@momentsThingDressForm": {
+    "description": "Name of a thing in a Moments scene: dress-form."
+  },
+  "momentsThingEagle": "Eagle",
+  "@momentsThingEagle": {
+    "description": "Name of a thing in a Moments scene: eagle."
+  },
+  "momentsThingEggBasket": "Egg basket",
+  "@momentsThingEggBasket": {
+    "description": "Name of a thing in a Moments scene: egg-basket."
+  },
+  "momentsThingEnvelope": "Envelope",
+  "@momentsThingEnvelope": {
+    "description": "Name of a thing in a Moments scene: envelope."
+  },
+  "momentsThingFabricRoll": "Roll of fabric",
+  "@momentsThingFabricRoll": {
+    "description": "Name of a thing in a Moments scene: fabric-roll."
+  },
+  "momentsThingFeedBucket": "Feed bucket",
+  "@momentsThingFeedBucket": {
+    "description": "Name of a thing in a Moments scene: feed-bucket."
+  },
+  "momentsThingFerry": "Ferry",
+  "@momentsThingFerry": {
+    "description": "Name of a thing in a Moments scene: ferry."
+  },
+  "momentsThingFishingNet": "Fishing net",
+  "@momentsThingFishingNet": {
+    "description": "Name of a thing in a Moments scene: fishing-net."
+  },
+  "momentsThingFlatCap": "Flat cap",
+  "@momentsThingFlatCap": {
+    "description": "Name of a thing in a Moments scene: flat-cap."
+  },
+  "momentsThingFlipFlops": "Flip-flops",
+  "@momentsThingFlipFlops": {
+    "description": "Name of a thing in a Moments scene: flip-flops."
+  },
+  "momentsThingFlourSack": "Flour sack",
+  "@momentsThingFlourSack": {
+    "description": "Name of a thing in a Moments scene: flour-sack."
+  },
+  "momentsThingFoxgloves": "Foxgloves",
+  "@momentsThingFoxgloves": {
+    "description": "Name of a thing in a Moments scene: foxgloves."
+  },
+  "momentsThingFrenchHorn": "French horn",
+  "@momentsThingFrenchHorn": {
+    "description": "Name of a thing in a Moments scene: french-horn."
+  },
+  "momentsThingGardenBench": "Garden bench",
+  "@momentsThingGardenBench": {
+    "description": "Name of a thing in a Moments scene: garden-bench."
+  },
+  "momentsThingGardenGloves": "Garden gloves",
+  "@momentsThingGardenGloves": {
+    "description": "Name of a thing in a Moments scene: garden-gloves."
+  },
+  "momentsThingGardenHose": "Garden hose",
+  "@momentsThingGardenHose": {
+    "description": "Name of a thing in a Moments scene: garden-hose."
+  },
+  "momentsThingGoldfish": "Goldfish",
+  "@momentsThingGoldfish": {
+    "description": "Name of a thing in a Moments scene: goldfish."
+  },
+  "momentsThingHairbrush": "Hairbrush",
+  "@momentsThingHairbrush": {
+    "description": "Name of a thing in a Moments scene: hairbrush."
+  },
+  "momentsThingHammer": "Hammer",
+  "@momentsThingHammer": {
+    "description": "Name of a thing in a Moments scene: hammer."
+  },
+  "momentsThingHammock": "Hammock",
+  "@momentsThingHammock": {
+    "description": "Name of a thing in a Moments scene: hammock."
+  },
+  "momentsThingHandbells": "Handbells",
+  "@momentsThingHandbells": {
+    "description": "Name of a thing in a Moments scene: handbells."
+  },
+  "momentsThingHarp": "Harp",
+  "@momentsThingHarp": {
+    "description": "Name of a thing in a Moments scene: harp."
+  },
+  "momentsThingHatBox": "Hat box",
+  "@momentsThingHatBox": {
+    "description": "Name of a thing in a Moments scene: hat-box."
+  },
+  "momentsThingHatStand": "Hat stand",
+  "@momentsThingHatStand": {
+    "description": "Name of a thing in a Moments scene: hat-stand."
+  },
+  "momentsThingHayBale": "Hay bale",
+  "@momentsThingHayBale": {
+    "description": "Name of a thing in a Moments scene: hay-bale."
+  },
+  "momentsThingHeron": "Heron",
+  "@momentsThingHeron": {
+    "description": "Name of a thing in a Moments scene: heron."
+  },
+  "momentsThingHikingBoots": "Hiking boots",
+  "@momentsThingHikingBoots": {
+    "description": "Name of a thing in a Moments scene: hiking-boots."
+  },
+  "momentsThingHippo": "Hippo",
+  "@momentsThingHippo": {
+    "description": "Name of a thing in a Moments scene: hippo."
+  },
+  "momentsThingHotAirBalloon": "Hot air balloon",
+  "@momentsThingHotAirBalloon": {
+    "description": "Name of a thing in a Moments scene: hot-air-balloon."
+  },
+  "momentsThingInkwell": "Inkwell",
+  "@momentsThingInkwell": {
+    "description": "Name of a thing in a Moments scene: inkwell."
+  },
+  "momentsThingJukebox": "Jukebox",
+  "@momentsThingJukebox": {
+    "description": "Name of a thing in a Moments scene: jukebox."
+  },
+  "momentsThingKayak": "Kayak",
+  "@momentsThingKayak": {
+    "description": "Name of a thing in a Moments scene: kayak."
+  },
+  "momentsThingKitchenScales": "Kitchen scales",
+  "@momentsThingKitchenScales": {
+    "description": "Name of a thing in a Moments scene: kitchen-scales."
+  },
+  "momentsThingLadle": "Ladle",
+  "@momentsThingLadle": {
+    "description": "Name of a thing in a Moments scene: ladle."
+  },
+  "momentsThingLantern": "Lantern",
+  "@momentsThingLantern": {
+    "description": "Name of a thing in a Moments scene: lantern."
+  },
+  "momentsThingLaundryBasket": "Laundry basket",
+  "@momentsThingLaundryBasket": {
+    "description": "Name of a thing in a Moments scene: laundry-basket."
+  },
+  "momentsThingLavender": "Lavender",
+  "@momentsThingLavender": {
+    "description": "Name of a thing in a Moments scene: lavender."
+  },
+  "momentsThingLifebuoy": "Lifebuoy",
+  "@momentsThingLifebuoy": {
+    "description": "Name of a thing in a Moments scene: lifebuoy."
+  },
+  "momentsThingLobsterPot": "Lobster pot",
+  "@momentsThingLobsterPot": {
+    "description": "Name of a thing in a Moments scene: lobster-pot."
+  },
+  "momentsThingMap": "Map",
+  "@momentsThingMap": {
+    "description": "Name of a thing in a Moments scene: map."
+  },
+  "momentsThingMaracas": "Maracas",
+  "@momentsThingMaracas": {
+    "description": "Name of a thing in a Moments scene: maracas."
+  },
+  "momentsThingMeasuringTape": "Measuring tape",
+  "@momentsThingMeasuringTape": {
+    "description": "Name of a thing in a Moments scene: measuring-tape."
+  },
+  "momentsThingMetronome": "Metronome",
+  "@momentsThingMetronome": {
+    "description": "Name of a thing in a Moments scene: metronome."
+  },
+  "momentsThingMicrophone": "Microphone",
+  "@momentsThingMicrophone": {
+    "description": "Name of a thing in a Moments scene: microphone."
+  },
+  "momentsThingMilkChurn": "Milk churn",
+  "@momentsThingMilkChurn": {
+    "description": "Name of a thing in a Moments scene: milk-churn."
+  },
+  "momentsThingMusicBox": "Music box",
+  "@momentsThingMusicBox": {
+    "description": "Name of a thing in a Moments scene: music-box."
+  },
+  "momentsThingMusicStand": "Music stand",
+  "@momentsThingMusicStand": {
+    "description": "Name of a thing in a Moments scene: music-stand."
+  },
+  "momentsThingNewspaper": "Newspaper",
+  "@momentsThingNewspaper": {
+    "description": "Name of a thing in a Moments scene: newspaper."
+  },
+  "momentsThingOvenGlove": "Oven glove",
+  "@momentsThingOvenGlove": {
+    "description": "Name of a thing in a Moments scene: oven-glove."
+  },
+  "momentsThingParcel": "Parcel",
+  "@momentsThingParcel": {
+    "description": "Name of a thing in a Moments scene: parcel."
+  },
+  "momentsThingPepperMill": "Pepper mill",
+  "@momentsThingPepperMill": {
+    "description": "Name of a thing in a Moments scene: pepper-mill."
+  },
+  "momentsThingPetrolPump": "Petrol pump",
+  "@momentsThingPetrolPump": {
+    "description": "Name of a thing in a Moments scene: petrol-pump."
+  },
+  "momentsThingPhotoFrame": "Photo frame",
+  "@momentsThingPhotoFrame": {
+    "description": "Name of a thing in a Moments scene: photo-frame."
+  },
+  "momentsThingPicnicBasket": "Picnic basket",
+  "@momentsThingPicnicBasket": {
+    "description": "Name of a thing in a Moments scene: picnic-basket."
+  },
+  "momentsThingPigeon": "Pigeon",
+  "@momentsThingPigeon": {
+    "description": "Name of a thing in a Moments scene: pigeon."
+  },
+  "momentsThingPilotCap": "Pilot’s cap",
+  "@momentsThingPilotCap": {
+    "description": "Name of a thing in a Moments scene: pilot-cap."
+  },
+  "momentsThingPitchfork": "Pitchfork",
+  "@momentsThingPitchfork": {
+    "description": "Name of a thing in a Moments scene: pitchfork."
+  },
+  "momentsThingPostbag": "Post bag",
+  "@momentsThingPostbag": {
+    "description": "Name of a thing in a Moments scene: postbag."
+  },
+  "momentsThingPostbox": "Postbox",
+  "@momentsThingPostbox": {
+    "description": "Name of a thing in a Moments scene: postbox."
+  },
+  "momentsThingPostcard": "Postcard",
+  "@momentsThingPostcard": {
+    "description": "Name of a thing in a Moments scene: postcard."
+  },
+  "momentsThingPushMower": "Push mower",
+  "@momentsThingPushMower": {
+    "description": "Name of a thing in a Moments scene: push-mower."
+  },
+  "momentsThingRecipeBook": "Recipe book",
+  "@momentsThingRecipeBook": {
+    "description": "Name of a thing in a Moments scene: recipe-book."
+  },
+  "momentsThingRecorder": "Recorder",
+  "@momentsThingRecorder": {
+    "description": "Name of a thing in a Moments scene: recorder."
+  },
+  "momentsThingRobin": "Robin",
+  "@momentsThingRobin": {
+    "description": "Name of a thing in a Moments scene: robin."
+  },
+  "momentsThingRubberStamp": "Rubber stamp",
+  "@momentsThingRubberStamp": {
+    "description": "Name of a thing in a Moments scene: rubber-stamp."
+  },
+  "momentsThingSaladBowl": "Salad bowl",
+  "@momentsThingSaladBowl": {
+    "description": "Name of a thing in a Moments scene: salad-bowl."
+  },
+  "momentsThingSandcastle": "Sandcastle",
+  "@momentsThingSandcastle": {
+    "description": "Name of a thing in a Moments scene: sandcastle."
+  },
+  "momentsThingSatchel": "Satchel",
+  "@momentsThingSatchel": {
+    "description": "Name of a thing in a Moments scene: satchel."
+  },
+  "momentsThingSaw": "Saw",
+  "@momentsThingSaw": {
+    "description": "Name of a thing in a Moments scene: saw."
+  },
+  "momentsThingSaxophone": "Saxophone",
+  "@momentsThingSaxophone": {
+    "description": "Name of a thing in a Moments scene: saxophone."
+  },
+  "momentsThingScarecrow": "Scarecrow",
+  "@momentsThingScarecrow": {
+    "description": "Name of a thing in a Moments scene: scarecrow."
+  },
+  "momentsThingSchoolBell": "School bell",
+  "@momentsThingSchoolBell": {
+    "description": "Name of a thing in a Moments scene: school-bell."
+  },
+  "momentsThingSeagull": "Seagull",
+  "@momentsThingSeagull": {
+    "description": "Name of a thing in a Moments scene: seagull."
+  },
+  "momentsThingSeedPacket": "Seed packet",
+  "@momentsThingSeedPacket": {
+    "description": "Name of a thing in a Moments scene: seed-packet."
+  },
+  "momentsThingSheetMusic": "Sheet music",
+  "@momentsThingSheetMusic": {
+    "description": "Name of a thing in a Moments scene: sheet-music."
+  },
+  "momentsThingShipsWheel": "Ship’s wheel",
+  "@momentsThingShipsWheel": {
+    "description": "Name of a thing in a Moments scene: ships-wheel."
+  },
+  "momentsThingShopBell": "Shop bell",
+  "@momentsThingShopBell": {
+    "description": "Name of a thing in a Moments scene: shop-bell."
+  },
+  "momentsThingSlippers": "Slippers",
+  "@momentsThingSlippers": {
+    "description": "Name of a thing in a Moments scene: slippers."
+  },
+  "momentsThingSnareDrum": "Snare drum",
+  "@momentsThingSnareDrum": {
+    "description": "Name of a thing in a Moments scene: snare-drum."
+  },
+  "momentsThingSpade": "Spade",
+  "@momentsThingSpade": {
+    "description": "Name of a thing in a Moments scene: spade."
+  },
+  "momentsThingStamps": "Stamps",
+  "@momentsThingStamps": {
+    "description": "Name of a thing in a Moments scene: stamps."
+  },
+  "momentsThingStationClock": "Station clock",
+  "@momentsThingStationClock": {
+    "description": "Name of a thing in a Moments scene: station-clock."
+  },
+  "momentsThingStreetLamp": "Street lamp",
+  "@momentsThingStreetLamp": {
+    "description": "Name of a thing in a Moments scene: street-lamp."
+  },
+  "momentsThingSunLounger": "Sun lounger",
+  "@momentsThingSunLounger": {
+    "description": "Name of a thing in a Moments scene: sun-lounger."
+  },
+  "momentsThingSunglasses": "Sunglasses",
+  "@momentsThingSunglasses": {
+    "description": "Name of a thing in a Moments scene: sunglasses."
+  },
+  "momentsThingSurfboard": "Surfboard",
+  "@momentsThingSurfboard": {
+    "description": "Name of a thing in a Moments scene: surfboard."
+  },
+  "momentsThingTambourine": "Tambourine",
+  "@momentsThingTambourine": {
+    "description": "Name of a thing in a Moments scene: tambourine."
+  },
+  "momentsThingTaxi": "Taxi",
+  "@momentsThingTaxi": {
+    "description": "Name of a thing in a Moments scene: taxi."
+  },
+  "momentsThingTelescope": "Telescope",
+  "@momentsThingTelescope": {
+    "description": "Name of a thing in a Moments scene: telescope."
+  },
+  "momentsThingTent": "Tent",
+  "@momentsThingTent": {
+    "description": "Name of a thing in a Moments scene: tent."
+  },
+  "momentsThingThermosFlask": "Flask",
+  "@momentsThingThermosFlask": {
+    "description": "Name of a thing in a Moments scene: thermos-flask."
+  },
+  "momentsThingThimble": "Thimble",
+  "@momentsThingThimble": {
+    "description": "Name of a thing in a Moments scene: thimble."
+  },
+  "momentsThingThreadSpool": "Reel of thread",
+  "@momentsThingThreadSpool": {
+    "description": "Name of a thing in a Moments scene: thread-spool."
+  },
+  "momentsThingTicket": "Ticket",
+  "@momentsThingTicket": {
+    "description": "Name of a thing in a Moments scene: ticket."
+  },
+  "momentsThingToolbox": "Toolbox",
+  "@momentsThingToolbox": {
+    "description": "Name of a thing in a Moments scene: toolbox."
+  },
+  "momentsThingTowel": "Towel",
+  "@momentsThingTowel": {
+    "description": "Name of a thing in a Moments scene: towel."
+  },
+  "momentsThingTram": "Tram",
+  "@momentsThingTram": {
+    "description": "Name of a thing in a Moments scene: tram."
+  },
+  "momentsThingTravelTrunk": "Travel trunk",
+  "@momentsThingTravelTrunk": {
+    "description": "Name of a thing in a Moments scene: travel-trunk."
+  },
+  "momentsThingTriangle": "Triangle",
+  "@momentsThingTriangle": {
+    "description": "Name of a thing in a Moments scene: triangle."
+  },
+  "momentsThingTurkey": "Turkey",
+  "@momentsThingTurkey": {
+    "description": "Name of a thing in a Moments scene: turkey."
+  },
+  "momentsThingUkulele": "Ukulele",
+  "@momentsThingUkulele": {
+    "description": "Name of a thing in a Moments scene: ukulele."
+  },
+  "momentsThingUmbrellaStand": "Umbrella stand",
+  "@momentsThingUmbrellaStand": {
+    "description": "Name of a thing in a Moments scene: umbrella-stand."
+  },
+  "momentsThingWashboard": "Washboard",
+  "@momentsThingWashboard": {
+    "description": "Name of a thing in a Moments scene: washboard."
+  },
+  "momentsThingWashingLine": "Washing line",
+  "@momentsThingWashingLine": {
+    "description": "Name of a thing in a Moments scene: washing-line."
+  },
+  "momentsThingWaterButt": "Water butt",
+  "@momentsThingWaterButt": {
+    "description": "Name of a thing in a Moments scene: water-butt."
+  },
+  "momentsThingWaterLily": "Water lily",
+  "@momentsThingWaterLily": {
+    "description": "Name of a thing in a Moments scene: water-lily."
+  },
+  "momentsThingWindChime": "Wind chime",
+  "@momentsThingWindChime": {
+    "description": "Name of a thing in a Moments scene: wind-chime."
+  },
+  "momentsThingWindsock": "Windsock",
+  "@momentsThingWindsock": {
+    "description": "Name of a thing in a Moments scene: windsock."
+  },
+  "momentsThingWoodPlane": "Wood plane",
+  "@momentsThingWoodPlane": {
+    "description": "Name of a thing in a Moments scene: wood-plane."
+  },
+  "momentsThingWorkbench": "Workbench",
+  "@momentsThingWorkbench": {
+    "description": "Name of a thing in a Moments scene: workbench."
+  },
+  "momentsThingXylophone": "Xylophone",
+  "@momentsThingXylophone": {
+    "description": "Name of a thing in a Moments scene: xylophone."
+  },
+  "momentsThingZebra": "Zebra",
+  "@momentsThingZebra": {
+    "description": "Name of a thing in a Moments scene: zebra."
+  },
+  "momentsSceneEndMorningGarden": "A lovely morning in the garden.",
+  "@momentsSceneEndMorningGarden": {
+    "description": "Title at the end of a scene painted at morning in the garden theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningKitchen": "A lovely morning in the kitchen.",
+  "@momentsSceneEndMorningKitchen": {
+    "description": "Title at the end of a scene painted at morning in the kitchen theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningSeaside": "A lovely morning by the sea.",
+  "@momentsSceneEndMorningSeaside": {
+    "description": "Title at the end of a scene painted at morning in the seaside theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningMusic": "A lovely morning with some music.",
+  "@momentsSceneEndMorningMusic": {
+    "description": "Title at the end of a scene painted at morning in the music theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningAnimals": "A lovely morning with the animals.",
+  "@momentsSceneEndMorningAnimals": {
+    "description": "Title at the end of a scene painted at morning in the animals theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningTravel": "A lovely morning out and about.",
+  "@momentsSceneEndMorningTravel": {
+    "description": "Title at the end of a scene painted at morning in the travel theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningHome": "A lovely morning at home.",
+  "@momentsSceneEndMorningHome": {
+    "description": "Title at the end of a scene painted at morning in the homelife theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndMorningWork": "A lovely morning at work.",
+  "@momentsSceneEndMorningWork": {
+    "description": "Title at the end of a scene painted at morning in the work theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonGarden": "A lovely midday in the garden.",
+  "@momentsSceneEndNoonGarden": {
+    "description": "Title at the end of a scene painted at noon in the garden theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonKitchen": "A lovely midday in the kitchen.",
+  "@momentsSceneEndNoonKitchen": {
+    "description": "Title at the end of a scene painted at noon in the kitchen theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonSeaside": "A lovely midday by the sea.",
+  "@momentsSceneEndNoonSeaside": {
+    "description": "Title at the end of a scene painted at noon in the seaside theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonMusic": "A lovely midday with some music.",
+  "@momentsSceneEndNoonMusic": {
+    "description": "Title at the end of a scene painted at noon in the music theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonAnimals": "A lovely midday with the animals.",
+  "@momentsSceneEndNoonAnimals": {
+    "description": "Title at the end of a scene painted at noon in the animals theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonTravel": "A lovely midday out and about.",
+  "@momentsSceneEndNoonTravel": {
+    "description": "Title at the end of a scene painted at noon in the travel theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonHome": "A lovely midday at home.",
+  "@momentsSceneEndNoonHome": {
+    "description": "Title at the end of a scene painted at noon in the homelife theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndNoonWork": "A lovely midday at work.",
+  "@momentsSceneEndNoonWork": {
+    "description": "Title at the end of a scene painted at noon in the work theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonGarden": "A lovely afternoon in the garden.",
+  "@momentsSceneEndAfternoonGarden": {
+    "description": "Title at the end of a scene painted at afternoon in the garden theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonKitchen": "A lovely afternoon in the kitchen.",
+  "@momentsSceneEndAfternoonKitchen": {
+    "description": "Title at the end of a scene painted at afternoon in the kitchen theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonSeaside": "A lovely afternoon by the sea.",
+  "@momentsSceneEndAfternoonSeaside": {
+    "description": "Title at the end of a scene painted at afternoon in the seaside theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonMusic": "A lovely afternoon with some music.",
+  "@momentsSceneEndAfternoonMusic": {
+    "description": "Title at the end of a scene painted at afternoon in the music theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonAnimals": "A lovely afternoon with the animals.",
+  "@momentsSceneEndAfternoonAnimals": {
+    "description": "Title at the end of a scene painted at afternoon in the animals theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonTravel": "A lovely afternoon out and about.",
+  "@momentsSceneEndAfternoonTravel": {
+    "description": "Title at the end of a scene painted at afternoon in the travel theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonHome": "A lovely afternoon at home.",
+  "@momentsSceneEndAfternoonHome": {
+    "description": "Title at the end of a scene painted at afternoon in the homelife theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndAfternoonWork": "A lovely afternoon at work.",
+  "@momentsSceneEndAfternoonWork": {
+    "description": "Title at the end of a scene painted at afternoon in the work theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningGarden": "A lovely evening in the garden.",
+  "@momentsSceneEndEveningGarden": {
+    "description": "Title at the end of a scene painted at evening in the garden theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningKitchen": "A lovely evening in the kitchen.",
+  "@momentsSceneEndEveningKitchen": {
+    "description": "Title at the end of a scene painted at evening in the kitchen theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningSeaside": "A lovely evening by the sea.",
+  "@momentsSceneEndEveningSeaside": {
+    "description": "Title at the end of a scene painted at evening in the seaside theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningMusic": "A lovely evening with some music.",
+  "@momentsSceneEndEveningMusic": {
+    "description": "Title at the end of a scene painted at evening in the music theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningAnimals": "A lovely evening with the animals.",
+  "@momentsSceneEndEveningAnimals": {
+    "description": "Title at the end of a scene painted at evening in the animals theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningTravel": "A lovely evening out and about.",
+  "@momentsSceneEndEveningTravel": {
+    "description": "Title at the end of a scene painted at evening in the travel theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningHome": "A lovely evening at home.",
+  "@momentsSceneEndEveningHome": {
+    "description": "Title at the end of a scene painted at evening in the homelife theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneEndEveningWork": "A lovely evening at work.",
+  "@momentsSceneEndEveningWork": {
+    "description": "Title at the end of a scene painted at evening in the work theme. A whole sentence, no score or praise."
+  },
+  "momentsSceneMotionGardenPond": "Ripples and a dragonfly",
+  "@momentsSceneMotionGardenPond": {
+    "description": "One short line under a Moments scene with its own sound and movement (garden-pond): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionGardenMountain": "Lavender in the wind",
+  "@momentsSceneMotionGardenMountain": {
+    "description": "One short line under a Moments scene with its own sound and movement (garden-mountain): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionKitchenFifties": "Tea poured, birds at the window",
+  "@momentsSceneMotionKitchenFifties": {
+    "description": "One short line under a Moments scene with its own sound and movement (kitchen-fifties): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionKitchenSeaside": "Waves and gulls outside",
+  "@momentsSceneMotionKitchenSeaside": {
+    "description": "One short line under a Moments scene with its own sound and movement (kitchen-seaside): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionSeasidePier": "Waves under the pier",
+  "@momentsSceneMotionSeasidePier": {
+    "description": "One short line under a Moments scene with its own sound and movement (seaside-pier): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionSeasideBay": "Waves on the rocks",
+  "@momentsSceneMotionSeasideBay": {
+    "description": "One short line under a Moments scene with its own sound and movement (seaside-bay): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionMusicBandstand": "A brass band plays",
+  "@momentsSceneMotionMusicBandstand": {
+    "description": "One short line under a Moments scene with its own sound and movement (music-bandstand): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionMusicHall": "The orchestra plays",
+  "@momentsSceneMotionMusicHall": {
+    "description": "One short line under a Moments scene with its own sound and movement (music-hall): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionAnimalsPond": "Ducks on the water",
+  "@momentsSceneMotionAnimalsPond": {
+    "description": "One short line under a Moments scene with its own sound and movement (animals-pond): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionAnimalsSafari": "Tall grass and a hippo",
+  "@momentsSceneMotionAnimalsSafari": {
+    "description": "One short line under a Moments scene with its own sound and movement (animals-safari): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionTravelStation": "A steam train whistles",
+  "@momentsSceneMotionTravelStation": {
+    "description": "One short line under a Moments scene with its own sound and movement (travel-station): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionTravelFerry": "Water lapping and gulls",
+  "@momentsSceneMotionTravelFerry": {
+    "description": "One short line under a Moments scene with its own sound and movement (travel-ferry): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionHomeLaundry": "Washing in the breeze",
+  "@momentsSceneMotionHomeLaundry": {
+    "description": "One short line under a Moments scene with its own sound and movement (home-laundry): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionHomePorch": "A rocking chair and wind chimes",
+  "@momentsSceneMotionHomePorch": {
+    "description": "One short line under a Moments scene with its own sound and movement (home-porch): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionWorkCarpenter": "A wood plane and birds outside",
+  "@momentsSceneMotionWorkCarpenter": {
+    "description": "One short line under a Moments scene with its own sound and movement (work-carpenter): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneMotionWorkFarm": "Wheat in the wind",
+  "@momentsSceneMotionWorkFarm": {
+    "description": "One short line under a Moments scene with its own sound and movement (work-farm): what moves and sounds in it. No verb of command."
+  },
+  "momentsSceneEndTitle": "A lovely time together.",
+  "@momentsSceneEndTitle": {
+    "description": "Title at the end of a scene, whatever the scene or time of day. No score or praise."
+  },
   "telemetryHeading": "Usage statistics",
   "@telemetryHeading": {
     "description": "Heading above the usage statistics switch and its explanation, on the Help and privacy page and in the guide sheet. Short, sentence case."
@@ -2272,5 +3918,1102 @@
   "telemetryExplain": "The app sends anonymous usage statistics to our own server: when the app is opened and for how long. They are not linked to you and are not used for tracking. They never include anything you write or choose in the app, such as photos, notes or answers. This is on to start with. You can turn it off at any time, and the app then stops sending.",
   "@telemetryExplain": {
     "description": "Paragraph under the usage statistics heading. Must stay accurate and calm: anonymous, to our own server, not linked to the person, not used for tracking, never anything written or chosen, on to start with, can be turned off at any time."
+  },
+  "momentsHistory": "History",
+  "@momentsHistory": {
+    "description": "Moments redesign. Carer area: row and page title. The days an activity was finished together."
+  },
+  "momentsHistoryIntro": "The days you finished an activity together, kept on this device. Nothing here is graded, and missed days are not shown.",
+  "@momentsHistoryIntro": {
+    "description": "Moments redesign. History page: line under the title."
+  },
+  "momentsHistoryEmpty": "No days yet. A day appears here when you finish an activity together.",
+  "@momentsHistoryEmpty": {
+    "description": "Moments redesign. History page with nothing saved."
+  },
+  "momentsHistoryUnreadable": "The saved history cannot be read, so nothing is shown. Nothing was changed. New days cannot be saved until you clear it and start again.",
+  "@momentsHistoryUnreadable": {
+    "description": "Moments redesign. History page when the saved record is damaged. The Clear this history button is right below."
+  },
+  "momentsHistoryClearBody": "The days listed here are removed from this device. This cannot be undone. Your pictures and other activities are not changed.",
+  "@momentsHistoryClearBody": {
+    "description": "Moments redesign. Question before the history is cleared."
+  },
+  "momentsHistoryClearUnreadableBody": "The saved history cannot be read. Clearing removes all of it from this device, including days you cannot see here. This cannot be undone.",
+  "@momentsHistoryClearUnreadableBody": {
+    "description": "Moments redesign. Question before a damaged history is cleared."
+  },
+  "momentsHistoryClearFailed": "The history could not be cleared. Nothing was changed. Please try again.",
+  "@momentsHistoryClearFailed": {
+    "description": "Moments redesign. History page after clearing failed; the days are still listed."
+  },
+  "momentsTodaysSession": "Today’s session",
+  "@momentsTodaysSession": {
+    "description": "Moments redesign. History: the name of the three rounds started with the Start button on Home, in a list such as Today’s session · Daily moment."
+  },
+  "momentsDailyEnd": "A lovely moment together.",
+  "@momentsDailyEnd": {
+    "description": "Moments redesign. Daily moment: title of the end screen, after three pictures. Warm and plain, no praise of performance."
+  },
+  "momentsDailySaved": "Saved on this device. Carers can see the day in History.",
+  "@momentsDailySaved": {
+    "description": "Moments redesign. Daily moment end screen: the day was recorded. History is the page in the carer area."
+  },
+  "momentsDailyNotSaved": "This day could not be saved. Nothing was changed.",
+  "@momentsDailyNotSaved": {
+    "description": "Moments redesign. Daily moment end screen: the day could not be recorded."
+  },
+  "momentsFinish": "Finish",
+  "@momentsFinish": {
+    "description": "Moments redesign. Button on the last picture of a Daily moment; it opens the end screen."
+  },
+  "momentsLibrary": "Picture library",
+  "@momentsLibrary": {
+    "description": "Carer area: row and page title of the library of painted pictures. Short."
+  },
+  "momentsLibraryIntro": "{count, plural, =1{1 picture} other{{count} pictures}}, sorted by theme. Favorites come first when they choose a picture. Hidden pictures stay out of every activity.",
+  "@momentsLibraryIntro": {
+    "description": "Picture library: line under the title. 'They' is the person being cared for.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLibraryIntroShort": "{count, plural, =1{1 picture} other{{count} pictures}}, sorted by theme.",
+  "@momentsLibraryIntroShort": {
+    "description": "Picture library: line under the title while favorites and hiding are off.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPictureCount": "{count, plural, =1{1 picture} other{{count} pictures}}",
+  "@momentsPictureCount": {
+    "description": "How many pictures a theme, Favorites or Hidden has. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPictureCountHidden": "{count, plural, =1{1 picture} other{{count} pictures}}, {hidden} hidden",
+  "@momentsPictureCountHidden": {
+    "description": "Under a theme in the library: how many pictures it has and how many of those are hidden. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "hidden": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsFavorites": "Favorites",
+  "@momentsFavorites": {
+    "description": "The group of pictures marked as a favorite. Row, page title and heading. Short."
+  },
+  "momentsHidden": "Hidden",
+  "@momentsHidden": {
+    "description": "Pictures kept out of the activities: row, page title, and the word under a hidden picture. Short."
+  },
+  "momentsLibraryThemes": "Themes",
+  "@momentsLibraryThemes": {
+    "description": "Picture library: heading above the eight themes. Short."
+  },
+  "momentsLibraryThemeIntro": "Tap the heart to make a picture a favorite. Tap a picture for more choices.",
+  "@momentsLibraryThemeIntro": {
+    "description": "Picture library, one theme: line under the title."
+  },
+  "momentsLibraryFavoritesIntro": "These come first when they choose a picture. Tap the heart to take one off.",
+  "@momentsLibraryFavoritesIntro": {
+    "description": "Favorites page: line under the title."
+  },
+  "momentsLibraryFavoritesEmpty": "No favorites yet. Open a theme and tap the heart on a picture. It will appear here.",
+  "@momentsLibraryFavoritesEmpty": {
+    "description": "Favorites page when there are none."
+  },
+  "momentsLibraryHiddenIntro": "These stay out of every activity. They are not deleted.",
+  "@momentsLibraryHiddenIntro": {
+    "description": "Hidden page: line under the title."
+  },
+  "momentsLibraryHiddenEmpty": "Nothing is hidden. To hide a picture, open it and turn off “Show in activities”.",
+  "@momentsLibraryHiddenEmpty": {
+    "description": "Hidden page when nothing is hidden. The quoted words are the switch momentsShowInActivities."
+  },
+  "momentsShowAgain": "Show again",
+  "@momentsShowAgain": {
+    "description": "Hidden page: button that puts a picture back into the activities. Short."
+  },
+  "momentsShowAgainLabel": "Show again, {picture}",
+  "@momentsShowAgainLabel": {
+    "description": "Screen-reader label of Show again, naming the picture.",
+    "placeholders": {
+      "picture": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsFavorite": "Favorite",
+  "@momentsFavorite": {
+    "description": "Options of one picture: the favorite switch. Short."
+  },
+  "momentsFavoriteLabel": "Favorite, {picture}",
+  "@momentsFavoriteLabel": {
+    "description": "Screen-reader label of the heart on a picture card, which is on or off.",
+    "placeholders": {
+      "picture": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsFavoriteHelp": "Comes first when they choose a picture.",
+  "@momentsFavoriteHelp": {
+    "description": "Line under the favorite switch."
+  },
+  "momentsFavoriteLocked": "Turn on “Show in activities”.",
+  "@momentsFavoriteLocked": {
+    "description": "Line under the favorite switch while the picture is hidden, so the switch cannot be used. The quoted words are the switch momentsShowInActivities."
+  },
+  "momentsShowInActivities": "Show in activities",
+  "@momentsShowInActivities": {
+    "description": "Options of one picture: switch that is off when the picture is hidden. Short."
+  },
+  "momentsShowInActivitiesHelp": "Turn off to hide it from Start, Picture pairs, Look together and Today’s pictures. You can turn it back on here.",
+  "@momentsShowInActivitiesHelp": {
+    "description": "Line under Show in activities while it is on. Use the app's names of the activities."
+  },
+  "momentsShowInActivitiesOff": "It is hidden from every activity. Turn on to show it again.",
+  "@momentsShowInActivitiesOff": {
+    "description": "Line under Show in activities while it is off."
+  },
+  "momentsShowInActivitiesMinimum": "At least {count} pictures stay on, so every activity works. Show another picture first, then you can hide this one.",
+  "@momentsShowInActivitiesMinimum": {
+    "description": "Line under Show in activities when no more pictures can be hidden.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLibraryUnreadable": "Your saved favorites and hidden pictures could not be read. Nothing was changed. All pictures show for now, and you cannot change favorites or hide pictures.",
+  "@momentsLibraryUnreadable": {
+    "description": "Picture library notice when the saved choices cannot be read from the device."
+  },
+  "momentsLibraryUnreadableTheme": "Favorites and hiding are off for now, because your saved choices could not be read.",
+  "@momentsLibraryUnreadableTheme": {
+    "description": "Notice on one theme when the saved choices cannot be read."
+  },
+  "momentsLibraryUnreadableOptions": "You cannot change these for now, because your saved choices could not be read. To start again, go back to Picture library and tap “Clear these choices”.",
+  "@momentsLibraryUnreadableOptions": {
+    "description": "Notice on one picture's options when the saved choices cannot be read. The quoted words are momentsLibraryClear."
+  },
+  "momentsLibraryClear": "Clear these choices",
+  "@momentsLibraryClear": {
+    "description": "Button that removes unreadable favorites and hidden choices, after asking."
+  },
+  "momentsLibraryClearTitle": "Clear favorites and hidden pictures?",
+  "@momentsLibraryClearTitle": {
+    "description": "Title of the question before clearing."
+  },
+  "momentsLibraryClearBody": "All favorites are taken off and every hidden picture shows again. No pictures are deleted. This cannot be undone.",
+  "@momentsLibraryClearBody": {
+    "description": "What clearing does."
+  },
+  "momentsLibraryCleared": "Favorites and hidden pictures cleared.",
+  "@momentsLibraryCleared": {
+    "description": "Notice after clearing."
+  },
+  "momentsLibraryClearFailed": "These choices could not be cleared. Nothing was changed. Please try again.",
+  "@momentsLibraryClearFailed": {
+    "description": "Notice when clearing did not work."
+  },
+  "momentsLibraryNotSaved": "Your choice could not be saved. It will apply until you close the app.",
+  "@momentsLibraryNotSaved": {
+    "description": "Notice when a favorite or hide choice could not be saved on the device."
+  },
+  "momentsPhotosIntro": "Choose photos you would enjoy looking at together. Tap the heart to make one a favorite. Tap a photo for more choices.",
+  "@momentsPhotosIntro": {
+    "description": "Family photos in the carer area, once there are photos: line under the title."
+  },
+  "momentsPhotosAdding": "Adding photos…",
+  "@momentsPhotosAdding": {
+    "description": "Family photos: the Choose photos button while chosen photos are copied. Short."
+  },
+  "momentsPhotosAddingTitle": "Adding your photos",
+  "@momentsPhotosAddingTitle": {
+    "description": "Family photos: heading of the box shown while chosen photos are copied."
+  },
+  "momentsPhotosAddingBody": "You can keep using the app. This may take a moment.",
+  "@momentsPhotosAddingBody": {
+    "description": "Family photos: under the heading while chosen photos are copied."
+  },
+  "momentsPhotosFull": "The collection is full. To add one, tap a photo and choose Remove this copy.",
+  "@momentsPhotosFull": {
+    "description": "Family photos when the most photos are saved. 'Remove this copy' is the button photosRemoveThisCopy."
+  },
+  "momentsPhotosRemovedOne": "Photo copy removed.",
+  "@momentsPhotosRemovedOne": {
+    "description": "Family photos: shown after one photo's copy was removed."
+  },
+  "momentsPhotosRemovedAll": "All photo copies removed.",
+  "@momentsPhotosRemovedAll": {
+    "description": "Family photos: shown after every photo's copy was removed."
+  },
+  "momentsPhotoOptionsIntro": "All of this is optional and stays on this device. Changes are saved as you go.",
+  "@momentsPhotoOptionsIntro": {
+    "description": "Options of one family photo: line under the title."
+  },
+  "momentsPhotoCaptionHelp": "Shown under the photo when you look together. Up to {count} characters.",
+  "@momentsPhotoCaptionHelp": {
+    "description": "Options of one family photo: help under the caption field.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPhotoDescriptionHelp": "Read aloud while the picture is showing. Up to {count} characters.",
+  "@momentsPhotoDescriptionHelp": {
+    "description": "Options of one family photo: help under the description for screen readers.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPhotoShowHelp": "It can appear when you look together.",
+  "@momentsPhotoShowHelp": {
+    "description": "Options of one family photo: under the switch Show in activities when it is on."
+  },
+  "momentsPhotoShowOff": "It stays hidden when you look together.",
+  "@momentsPhotoShowOff": {
+    "description": "Options of one family photo: under the switch Show in activities when it is off."
+  },
+  "momentsPhotoCount": "{count, plural, =1{1 photo} other{{count} photos}}",
+  "@momentsPhotoCount": {
+    "description": "Under Family photos when choosing what to look at: how many there are. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPhotoHiddenNote": "Hidden. You can show it again in the carer area, under Family photos.",
+  "@momentsPhotoHiddenNote": {
+    "description": "Looking at family photos: shown after Hide this picture."
+  },
+  "momentsUndo": "Undo",
+  "@momentsUndo": {
+    "description": "Button that brings back the photo just hidden. Short."
+  },
+  "momentsPhotosEnd": "That’s all the family photos.",
+  "@momentsPhotosEnd": {
+    "description": "Heading after the last family photo."
+  },
+  "momentsLookCloser": "Look closer",
+  "@momentsLookCloser": {
+    "description": "Spoken name of the button that shows a family photo on the whole screen."
+  },
+  "momentsMakeBigger": "Make bigger",
+  "@momentsMakeBigger": {
+    "description": "Button on a family photo shown on the whole screen. Short."
+  },
+  "momentsMakeSmaller": "Make smaller",
+  "@momentsMakeSmaller": {
+    "description": "Button that shows the whole family photo again after Make bigger. Short."
+  },
+  "momentsGroupHelpForYou": "Help for you",
+  "@momentsGroupHelpForYou": {
+    "description": "Carer area: heading above the pages for the carer. Short."
+  },
+  "momentsWornOutTry2": "In the U.S., call the Alzheimer’s Association 24/7 Helpline, 1-800-272-3900. It is free and confidential.",
+  "@momentsWornOutTry2": {
+    "description": "I'm worn out: second thing to try. The number works in the United States only."
+  },
+  "momentsWornOutTry3": "In the U.S., ask the Eldercare Locator, 1-800-677-1116, about respite care near you.",
+  "@momentsWornOutTry3": {
+    "description": "I'm worn out: third thing to try. The number works in the United States only."
+  },
+  "momentsNoteHelp": "Then tap how it went. It is saved in Your notes.",
+  "@momentsNoteHelp": {
+    "description": "What is hardest today, under the text field: the choices follow it. 'Your notes' is the page todayNotesHeading."
+  },
+  "momentsNoteSaved": "Saved in Your notes.",
+  "@momentsNoteSaved": {
+    "description": "Shown after how it went was saved. 'Your notes' is the page todayNotesHeading."
+  },
+  "momentsNoteRemoveTitle": "Remove this note?",
+  "@momentsNoteRemoveTitle": {
+    "description": "Your notes: question before one note is removed."
+  },
+  "momentsNoteRemoveBody": "It is removed from this device. This cannot be undone.",
+  "@momentsNoteRemoveBody": {
+    "description": "Your notes: under the question before one note is removed."
+  },
+  "momentsNoteRemove": "Remove note",
+  "@momentsNoteRemove": {
+    "description": "Your notes: button that removes one note, in the question. Short."
+  },
+  "momentsNoteRemoveLabel": "Remove, {note}",
+  "@momentsNoteRemoveLabel": {
+    "description": "Your notes: spoken name of the Remove button of one note; {note} is what the note says.",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsNoteRemoveFailed": "Could not remove this note. Nothing has changed.",
+  "@momentsNoteRemoveFailed": {
+    "description": "Your notes: shown when removing a note failed."
+  },
+  "momentsNotesUnreadable": "Your notes could not be read on this device.",
+  "@momentsNotesUnreadable": {
+    "description": "Heading of the box shown when the saved notes cannot be read."
+  },
+  "momentsNotesUnreadableBody": "Nothing has been deleted. New notes are paused until they can be read, so nothing is written over.",
+  "@momentsNotesUnreadableBody": {
+    "description": "Under the heading when the saved notes cannot be read."
+  },
+  "momentsNotesUnreadableClear": "If trying again does not help, you can clear the notes and start again.",
+  "@momentsNotesUnreadableClear": {
+    "description": "Your notes, after momentsNotesUnreadableBody when the notes cannot be read."
+  },
+  "momentsNotesClear": "Clear all notes",
+  "@momentsNotesClear": {
+    "description": "Your notes: button that removes notes that cannot be read. Short."
+  },
+  "momentsNotesClearTitle": "Clear all notes?",
+  "@momentsNotesClearTitle": {
+    "description": "Your notes: question before every note is removed."
+  },
+  "momentsNotesClearBody": "The saved notes cannot be read. Clearing removes all of them from this device, including notes you cannot see here. This cannot be undone.",
+  "@momentsNotesClearBody": {
+    "description": "Your notes: under the question before every note is removed."
+  },
+  "momentsNotesClearFailed": "The notes could not be cleared. Nothing has changed.",
+  "@momentsNotesClearFailed": {
+    "description": "Your notes: shown when clearing every note failed."
+  },
+  "momentsNotesShareNote": "The notes are shared as text, headed: “{line}”",
+  "@momentsNotesShareNote": {
+    "description": "Your notes, under the share button; {line} is todayShareDisclaimer.",
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "momentsVisitNoPhotos": "There are no family photos yet. You can add some, then look at them together.",
+  "@momentsVisitNoPhotos": {
+    "description": "A visit is coming up: above the button Add family photos."
+  },
+  "momentsVisitPhotosHidden": "All family photos are hidden. Show at least one, then look at it together.",
+  "@momentsVisitPhotosHidden": {
+    "description": "A visit is coming up: above the button Choose photos to show."
+  },
+  "momentsVisitChoosePhotos": "Choose photos to show",
+  "@momentsVisitChoosePhotos": {
+    "description": "A visit is coming up: button to the family photos when all are hidden. Short."
+  },
+  "momentsPlanStart": "Start an activity",
+  "@momentsPlanStart": {
+    "description": "Plan my day: heading above the activities that open. Short."
+  },
+  "momentsPlanNote": "Nothing is saved or ticked off.",
+  "@momentsPlanNote": {
+    "description": "Plan my day: last line of the page."
+  },
+  "momentsHabitsLead": "No habit, game or diet has been proven to prevent dementia.",
+  "@momentsHabitsLead": {
+    "description": "Healthy habits: the bold first line of the box at the top. Keep it exact; it is a health statement."
+  },
+  "momentsHabitsIntro": "These habits are linked with a lower chance of dementia across large groups of people. They are not a promise for any one person.",
+  "@momentsHabitsIntro": {
+    "description": "Healthy habits: under momentsHabitsLead. Keep it exact; it is a health statement."
+  },
+  "momentsLanguageSearch": "Search languages",
+  "@momentsLanguageSearch": {
+    "description": "Language picker: the words inside the empty search field. Short."
+  },
+  "momentsLanguageClearSearch": "Clear the search",
+  "@momentsLanguageClearSearch": {
+    "description": "Language picker: spoken name of the button that empties the search field."
+  },
+  "momentsLanguageAll": "All languages",
+  "@momentsLanguageAll": {
+    "description": "Language picker: heading above the list of every language. Short."
+  },
+  "momentsLanguageFound": "{count, plural, =1{1 language} other{{count} languages}}",
+  "@momentsLanguageFound": {
+    "description": "Language picker: how many languages the search found, above them.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsLanguageNone": "No language found",
+  "@momentsLanguageNone": {
+    "description": "Language picker: heading of the box when the search found nothing."
+  },
+  "momentsLanguageNoneBody": "Check the spelling, or clear the search to see every language.",
+  "@momentsLanguageNoneBody": {
+    "description": "Language picker: under momentsLanguageNone."
+  },
+  "momentsCountOf": "{current} of {total}",
+  "@momentsCountOf": {
+    "description": "Moments redesign. Beside the round dots at the top of a board: which round this is, without the word Round. As short as possible.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsHome": "Home",
+  "@momentsHome": {
+    "description": "Moments redesign. Button with a house icon that leaves for the Home screen. Names the place; one short word."
+  },
+  "momentsAllPictures": "All pictures",
+  "@momentsAllPictures": {
+    "description": "Moments redesign. Button that leaves a picture for the list of all pictures. Names the place; short."
+  },
+  "momentsRestart": "Restart",
+  "@momentsRestart": {
+    "description": "Moments redesign. Button beside Continue (Home) that starts today's session from the beginning. One short word."
+  },
+  "momentsHowPicturesStart": "How the pictures start",
+  "@momentsHowPicturesStart": {
+    "description": "Moments redesign. Support level page: label over the two choices Face up and Face down."
+  },
+  "momentsFaceUp": "Face up",
+  "@momentsFaceUp": {
+    "description": "Moments redesign. Support level page: a choice; the pictures lie face up from the start. Also the end of a value such as \"8 · Face up\". Short."
+  },
+  "momentsFaceUpHelp": "Every picture stays in view.",
+  "@momentsFaceUpHelp": {
+    "description": "Moments redesign. Support level page: one line under Face up."
+  },
+  "momentsFaceDown": "Face down",
+  "@momentsFaceDown": {
+    "description": "Moments redesign. Support level page: a choice; the pictures lie face down, like cards. Also the end of a value such as \"8 · Face down\". Short."
+  },
+  "momentsFaceDownHelp": "Turn over two at a time.",
+  "@momentsFaceDownHelp": {
+    "description": "Moments redesign. Support level page: one line under Face down; two pictures are turned over at a time."
+  },
+  "momentsHowManyPictures": "How many pictures",
+  "@momentsHowManyPictures": {
+    "description": "Moments redesign. Support level page: label over the numbers of pictures on a board (4, 6, 8 …). Not a question."
+  },
+  "momentsSmallestPictures": "The smallest pictures",
+  "@momentsSmallestPictures": {
+    "description": "Moments redesign. Support level page: one line under the largest number; with that many pictures each one is smallest."
+  },
+  "momentsTodaysPictures": "Today’s pictures",
+  "@momentsTodaysPictures": {
+    "description": "Moments redesign. The day’s three pictures: a card in Look together, the line above each picture, the name in History and in a reminder (“This morning: Today’s pictures”)."
+  },
+  "momentsChoosePictures": "Choose pictures",
+  "@momentsChoosePictures": {
+    "description": "Moments redesign. Title of the list in Look together: today’s pictures, family photos and scenes."
+  },
+  "momentsNewEveryDay": "New every day",
+  "@momentsNewEveryDay": {
+    "description": "Moments redesign. Under Today’s pictures on its card: there are new pictures every day. Short."
+  },
+  "momentsPhotoStyle": "Photo-style",
+  "@momentsPhotoStyle": {
+    "description": "Moments redesign. Name of a picture style: pictures made to look like photographs, though they are not photographs. Do not translate it as real photos. Also a tile that opens a theme’s pictures in this style."
+  },
+  "momentsPairsEndFamilyPhotos": "The family photos are together again.",
+  "@momentsPairsEndFamilyPhotos": {
+    "description": "Moments redesign. Title of the end of Picture pairs with the family’s own photos."
+  },
+  "momentsPictureCarRedSmall": "Red car",
+  "@momentsPictureCarRedSmall": {
+    "description": "Moments redesign. Name of a photo-style picture: red car."
+  },
+  "momentsPictureCar1960s": "Green and cream car",
+  "@momentsPictureCar1960s": {
+    "description": "Moments redesign. Name of a photo-style picture: green and cream car."
+  },
+  "momentsPictureCarBlack": "Black car",
+  "@momentsPictureCarBlack": {
+    "description": "Moments redesign. Name of a photo-style picture: black car."
+  },
+  "momentsPictureCarBlueEstate": "Dark blue station wagon",
+  "@momentsPictureCarBlueEstate": {
+    "description": "Moments redesign. Name of a photo-style picture: dark blue station wagon."
+  },
+  "momentsPictureCarBlueOpen": "Light blue convertible",
+  "@momentsPictureCarBlueOpen": {
+    "description": "Moments redesign. Name of a photo-style picture: light blue convertible."
+  },
+  "momentsPictureCarGreenPickup": "Green pickup truck",
+  "@momentsPictureCarGreenPickup": {
+    "description": "Moments redesign. Name of a photo-style picture: green pickup truck."
+  },
+  "momentsPictureCarOrange": "Orange car",
+  "@momentsPictureCarOrange": {
+    "description": "Moments redesign. Name of a photo-style picture: orange car."
+  },
+  "momentsPictureCarStriped": "Sports car with stripes",
+  "@momentsPictureCarStriped": {
+    "description": "Moments redesign. Name of a photo-style picture: sports car with stripes."
+  },
+  "momentsPictureCarWhiteSuv": "White car",
+  "@momentsPictureCarWhiteSuv": {
+    "description": "Moments redesign. Name of a photo-style picture: white car."
+  },
+  "momentsPictureCarYellow": "Yellow car",
+  "@momentsPictureCarYellow": {
+    "description": "Moments redesign. Name of a photo-style picture: yellow car."
+  },
+  "momentsPictureLandscapeAurora": "Northern lights",
+  "@momentsPictureLandscapeAurora": {
+    "description": "Moments redesign. Name of a photo-style picture: northern lights."
+  },
+  "momentsPictureLandscapeBeach": "Palm tree on a beach",
+  "@momentsPictureLandscapeBeach": {
+    "description": "Moments redesign. Name of a photo-style picture: palm tree on a beach."
+  },
+  "momentsPictureLandscapeCanyon": "Canyon",
+  "@momentsPictureLandscapeCanyon": {
+    "description": "Moments redesign. Name of a photo-style picture: canyon."
+  },
+  "momentsPictureLandscapeCliff": "White cliffs",
+  "@momentsPictureLandscapeCliff": {
+    "description": "Moments redesign. Name of a photo-style picture: white cliffs."
+  },
+  "momentsPictureLandscapeCoral": "Coral reef",
+  "@momentsPictureLandscapeCoral": {
+    "description": "Moments redesign. Name of a photo-style picture: coral reef."
+  },
+  "momentsPictureLandscapeDesert": "Sand dunes",
+  "@momentsPictureLandscapeDesert": {
+    "description": "Moments redesign. Name of a photo-style picture: sand dunes."
+  },
+  "momentsPictureLandscapeForest": "Forest path",
+  "@momentsPictureLandscapeForest": {
+    "description": "Moments redesign. Name of a photo-style picture: forest path."
+  },
+  "momentsPictureLandscapeIceberg": "Iceberg",
+  "@momentsPictureLandscapeIceberg": {
+    "description": "Moments redesign. Name of a photo-style picture: iceberg."
+  },
+  "momentsPictureLandscapeLake": "Lake with a dock",
+  "@momentsPictureLandscapeLake": {
+    "description": "Moments redesign. Name of a photo-style picture: lake with a dock."
+  },
+  "momentsPictureLandscapeRainforest": "Rainforest",
+  "@momentsPictureLandscapeRainforest": {
+    "description": "Moments redesign. Name of a photo-style picture: rainforest."
+  },
+  "momentsPictureLandscapeRange": "Mountain range",
+  "@momentsPictureLandscapeRange": {
+    "description": "Moments redesign. Name of a photo-style picture: mountain range."
+  },
+  "momentsPictureLandscapeRiver": "River",
+  "@momentsPictureLandscapeRiver": {
+    "description": "Moments redesign. Name of a photo-style picture: river."
+  },
+  "momentsPictureLandscapeSavannah": "Acacia tree",
+  "@momentsPictureLandscapeSavannah": {
+    "description": "Moments redesign. Name of a photo-style picture: acacia tree."
+  },
+  "momentsPictureLandscapeSnow": "Cabin in the snow",
+  "@momentsPictureLandscapeSnow": {
+    "description": "Moments redesign. Name of a photo-style picture: cabin in the snow."
+  },
+  "momentsPictureLandscapeSunset": "Sunset over the sea",
+  "@momentsPictureLandscapeSunset": {
+    "description": "Moments redesign. Name of a photo-style picture: sunset over the sea."
+  },
+  "momentsPictureLandscapeVolcano": "Volcano",
+  "@momentsPictureLandscapeVolcano": {
+    "description": "Moments redesign. Name of a photo-style picture: volcano."
+  },
+  "momentsPictureLandscapeWildflowers": "Wildflowers",
+  "@momentsPictureLandscapeWildflowers": {
+    "description": "Moments redesign. Name of a photo-style picture: wildflowers."
+  },
+  "momentsPictureMountainFuji": "Mount Fuji",
+  "@momentsPictureMountainFuji": {
+    "description": "Moments redesign. Name of a photo-style picture: Mount Fuji."
+  },
+  "momentsPictureMountainHills": "Autumn hills",
+  "@momentsPictureMountainHills": {
+    "description": "Moments redesign. Name of a photo-style picture: autumn hills."
+  },
+  "momentsPictureMountainMisty": "Misty hills",
+  "@momentsPictureMountainMisty": {
+    "description": "Moments redesign. Name of a photo-style picture: misty hills."
+  },
+  "momentsPictureMountainPeak": "Snowy mountain",
+  "@momentsPictureMountainPeak": {
+    "description": "Moments redesign. Name of a photo-style picture: snowy mountain."
+  },
+  "momentsPictureMountainRocky": "Rocky mountain",
+  "@momentsPictureMountainRocky": {
+    "description": "Moments redesign. Name of a photo-style picture: rocky mountain."
+  },
+  "momentsPictureMountainValley": "House in the mountains",
+  "@momentsPictureMountainValley": {
+    "description": "Moments redesign. Name of a photo-style picture: house in the mountains."
+  },
+  "momentsPictureFlowerRose": "Pink rose",
+  "@momentsPictureFlowerRose": {
+    "description": "Moments redesign. Name of a photo-style picture: pink rose."
+  },
+  "momentsPictureFlowerAnthurium": "Red anthurium",
+  "@momentsPictureFlowerAnthurium": {
+    "description": "Moments redesign. Name of a photo-style picture: red anthurium."
+  },
+  "momentsPictureFlowerChrysanthemum": "Orange chrysanthemum",
+  "@momentsPictureFlowerChrysanthemum": {
+    "description": "Moments redesign. Name of a photo-style picture: orange chrysanthemum."
+  },
+  "momentsPictureFlowerDelphinium": "Purple delphinium",
+  "@momentsPictureFlowerDelphinium": {
+    "description": "Moments redesign. Name of a photo-style picture: purple delphinium."
+  },
+  "momentsPictureFlowerFrangipani": "White frangipani",
+  "@momentsPictureFlowerFrangipani": {
+    "description": "Moments redesign. Name of a photo-style picture: white frangipani."
+  },
+  "momentsPictureFlowerHibiscus": "Red hibiscus",
+  "@momentsPictureFlowerHibiscus": {
+    "description": "Moments redesign. Name of a photo-style picture: red hibiscus."
+  },
+  "momentsPictureFlowerHydrangea": "Blue hydrangea",
+  "@momentsPictureFlowerHydrangea": {
+    "description": "Moments redesign. Name of a photo-style picture: blue hydrangea."
+  },
+  "momentsPictureFlowerPlumeria": "Pink frangipani",
+  "@momentsPictureFlowerPlumeria": {
+    "description": "Moments redesign. Name of a photo-style picture: pink frangipani."
+  },
+  "momentsPictureFlowerSaraca": "Orange ashoka flowers",
+  "@momentsPictureFlowerSaraca": {
+    "description": "Moments redesign. Name of a photo-style picture: orange ashoka flowers."
+  },
+  "momentsPictureDessertPancakes": "Pancakes",
+  "@momentsPictureDessertPancakes": {
+    "description": "Moments redesign. Name of a photo-style picture: pancakes."
+  },
+  "momentsPictureDessertCaramelCake": "Caramel cake",
+  "@momentsPictureDessertCaramelCake": {
+    "description": "Moments redesign. Name of a photo-style picture: caramel cake."
+  },
+  "momentsPictureDessertCrepe": "Crepes with strawberries",
+  "@momentsPictureDessertCrepe": {
+    "description": "Moments redesign. Name of a photo-style picture: crepes with strawberries."
+  },
+  "momentsPictureDessertMacarons": "Macarons",
+  "@momentsPictureDessertMacarons": {
+    "description": "Moments redesign. Name of a photo-style picture: macarons."
+  },
+  "momentsPictureDessertPastries": "Fruit tarts",
+  "@momentsPictureDessertPastries": {
+    "description": "Moments redesign. Name of a photo-style picture: fruit tarts."
+  },
+  "momentsPictureDessertSundae": "Ice cream sundae",
+  "@momentsPictureDessertSundae": {
+    "description": "Moments redesign. Name of a photo-style picture: ice cream sundae."
+  },
+  "momentsPictureStreetBao": "Steamed buns",
+  "@momentsPictureStreetBao": {
+    "description": "Moments redesign. Name of a photo-style picture: steamed buns."
+  },
+  "momentsPictureStreetBurger": "Hamburger",
+  "@momentsPictureStreetBurger": {
+    "description": "Moments redesign. Name of a photo-style picture: hamburger."
+  },
+  "momentsPictureStreetDumplings": "Steamed dumplings",
+  "@momentsPictureStreetDumplings": {
+    "description": "Moments redesign. Name of a photo-style picture: steamed dumplings."
+  },
+  "momentsPictureStreetPancakeRoll": "Banana crepe",
+  "@momentsPictureStreetPancakeRoll": {
+    "description": "Moments redesign. Name of a photo-style picture: banana crepe."
+  },
+  "momentsPictureStreetPizza": "Slice of pizza",
+  "@momentsPictureStreetPizza": {
+    "description": "Moments redesign. Name of a photo-style picture: slice of pizza."
+  },
+  "momentsPictureStreetRamen": "Noodle soup",
+  "@momentsPictureStreetRamen": {
+    "description": "Moments redesign. Name of a photo-style picture: noodle soup."
+  },
+  "momentsPictureStreetSamosa": "Samosas",
+  "@momentsPictureStreetSamosa": {
+    "description": "Moments redesign. Name of a photo-style picture: samosas."
+  },
+  "momentsPictureStreetSatay": "Chicken skewers",
+  "@momentsPictureStreetSatay": {
+    "description": "Moments redesign. Name of a photo-style picture: chicken skewers."
+  },
+  "momentsPictureStreetTaco": "Tacos",
+  "@momentsPictureStreetTaco": {
+    "description": "Moments redesign. Name of a photo-style picture: tacos."
+  },
+  "momentsPictureStreetTakoyaki": "Takoyaki",
+  "@momentsPictureStreetTakoyaki": {
+    "description": "Moments redesign. Name of a photo-style picture: takoyaki."
+  },
+  "momentsPictureFarmBuffalo": "Water buffalo",
+  "@momentsPictureFarmBuffalo": {
+    "description": "Moments redesign. Name of a photo-style picture: water buffalo."
+  },
+  "momentsPictureFarmDuck": "Duck with ducklings",
+  "@momentsPictureFarmDuck": {
+    "description": "Moments redesign. Name of a photo-style picture: duck with ducklings."
+  },
+  "momentsPictureFarmRooster": "Rooster",
+  "@momentsPictureFarmRooster": {
+    "description": "Moments redesign. Name of a photo-style picture: rooster."
+  },
+  "momentsPictureSafariCheetah": "Cheetah",
+  "@momentsPictureSafariCheetah": {
+    "description": "Moments redesign. Name of a photo-style picture: cheetah."
+  },
+  "momentsPictureSafariCrocodile": "Crocodile",
+  "@momentsPictureSafariCrocodile": {
+    "description": "Moments redesign. Name of a photo-style picture: crocodile."
+  },
+  "momentsPictureSafariJaguar": "Jaguar",
+  "@momentsPictureSafariJaguar": {
+    "description": "Moments redesign. Name of a photo-style picture: jaguar."
+  },
+  "momentsPictureSafariPeacock": "Peacock",
+  "@momentsPictureSafariPeacock": {
+    "description": "Moments redesign. Name of a photo-style picture: peacock."
+  },
+  "momentsPictureSafariPolarBear": "Polar bear",
+  "@momentsPictureSafariPolarBear": {
+    "description": "Moments redesign. Name of a photo-style picture: polar bear."
+  },
+  "momentsPictureSafariRaccoon": "Raccoon",
+  "@momentsPictureSafariRaccoon": {
+    "description": "Moments redesign. Name of a photo-style picture: raccoon."
+  },
+  "momentsPictureSafariRhino": "Rhinoceros",
+  "@momentsPictureSafariRhino": {
+    "description": "Moments redesign. Name of a photo-style picture: rhinoceros."
+  },
+  "momentsPictureSafariTiger": "Tiger",
+  "@momentsPictureSafariTiger": {
+    "description": "Moments redesign. Name of a photo-style picture: tiger."
+  },
+  "momentsPictureSafariTurtle": "Sea turtle",
+  "@momentsPictureSafariTurtle": {
+    "description": "Moments redesign. Name of a photo-style picture: sea turtle."
+  },
+  "momentsPictureSafariWolf": "Wolf",
+  "@momentsPictureSafariWolf": {
+    "description": "Moments redesign. Name of a photo-style picture: wolf."
+  },
+  "momentsFirstThemes": "First themes",
+  "@momentsFirstThemes": {
+    "description": "Moments redesign. Theme chooser. Button in place of “More themes” on the last group: goes back to the first four themes."
+  },
+  "momentsPictures": "Pictures",
+  "@momentsPictures": {
+    "description": "Moments redesign. End of a round. Button, short: play the same theme with other pictures."
+  },
+  "momentsWhichPictures": "Which pictures?",
+  "@momentsWhichPictures": {
+    "description": "Moments redesign. Title of the page where one picks the kind of pictures (photo-style, simple or painted) for a theme."
+  },
+  "momentsJustPlayed": "Just played",
+  "@momentsJustPlayed": {
+    "description": "Moments redesign. Which pictures page: under the kind of pictures the last round had."
+  },
+  "momentsStyleSimple": "Simple",
+  "@momentsStyleSimple": {
+    "description": "Moments redesign. A kind of picture: simple drawings with bold outlines. Short."
+  },
+  "momentsStylePainted": "Painted",
+  "@momentsStylePainted": {
+    "description": "Moments redesign. A kind of picture: painted scenes with more detail. Short."
+  },
+  "momentsStyleNotSure": "Not sure yet",
+  "@momentsStyleNotSure": {
+    "description": "Moments redesign. First run: the choice for someone who does not know yet which kind of pictures the person likes. Short."
+  },
+  "momentsStylesTitle": "Which pictures do they like?",
+  "@momentsStylesTitle": {
+    "description": "Moments redesign. First run step 3 title. “They” is the person who plays."
+  },
+  "momentsStylesTitleLine": "Choose any. You can change this later.",
+  "@momentsStylesTitleLine": {
+    "description": "Moments redesign. First run step 3: one line under the title. Several may be chosen."
+  },
+  "momentsPictureStyles": "Picture styles",
+  "@momentsPictureStyles": {
+    "description": "Moments redesign. Carer area: row and page title for which kinds of pictures the activities use."
+  },
+  "momentsStylesOn": "{count, plural, =1{1 style on} other{{count} styles on}}",
+  "@momentsStylesOn": {
+    "description": "Moments redesign. Carer area: value of the Picture styles row, how many kinds of pictures are turned on. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "momentsPictureStylesLine": "Turn off anything they don’t enjoy. Nothing is deleted.",
+  "@momentsPictureStylesLine": {
+    "description": "Moments redesign. Picture styles page: one line under the title. “They” is the person who plays."
+  },
+  "momentsPictureStyle": "Picture style",
+  "@momentsPictureStyle": {
+    "description": "Moments redesign. Picture styles page: heading above the three switches."
+  },
+  "momentsStylePhotoLine": "Look like real photos.",
+  "@momentsStylePhotoLine": {
+    "description": "Moments redesign. Under “Photo-style”: these pictures look like photos but are not real photos."
+  },
+  "momentsStyleSimpleLine": "One clear thing, bold outlines.",
+  "@momentsStyleSimpleLine": {
+    "description": "Moments redesign. Under “Simple”: what these pictures are like."
+  },
+  "momentsStylePaintedLine": "More detail to look at.",
+  "@momentsStylePaintedLine": {
+    "description": "Moments redesign. Under “Painted”: what these pictures are like."
+  },
+  "momentsOneStyleOn": "One style always stays on.",
+  "@momentsOneStyleOn": {
+    "description": "Moments redesign. Picture styles page: note under the three switches."
+  },
+  "momentsShowFirst": "Show first",
+  "@momentsShowFirst": {
+    "description": "Moments redesign. Picture styles page: heading above the choice of which kind of pictures comes first."
+  },
+  "momentsAlsoShow": "Also show",
+  "@momentsAlsoShow": {
+    "description": "Moments redesign. Picture styles page: heading above the switch for family photos."
+  },
+  "momentsPaintedScenes": "Painted scenes",
+  "@momentsPaintedScenes": {
+    "description": "Moments redesign. Theme chooser: the last card, which opens the list of every painted scene with the favorites first."
+  },
+  "momentsStylePhotoShort": "Photo",
+  "@momentsStylePhotoShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Pictures that look like photographs."
+  },
+  "momentsStyleSimpleShort": "Simple",
+  "@momentsStyleSimpleShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Simple drawings."
+  },
+  "momentsStylePaintedShort": "Painted",
+  "@momentsStylePaintedShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Painted scenes."
+  },
+  "momentsStyleOldDaysShort": "Old days",
+  "@momentsStyleOldDaysShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Things from years ago."
+  },
+  "momentsStyleOldDays": "The old days",
+  "@momentsStyleOldDays": {
+    "description": "Moments redesign. A kind of picture: homes, cars, streets and music as they were years ago. Warm, never “antique” or “outdated”."
+  },
+  "momentsStyleOldDaysLine": "Homes, cars and streets, years ago.",
+  "@momentsStyleOldDaysLine": {
+    "description": "Moments redesign. Under “The old days”: what the pictures show."
+  },
+  "momentsOldDaysPlaces": "The old days: which places to show",
+  "@momentsOldDaysPlaces": {
+    "description": "Moments redesign. Picture styles page: heading above the choice between a mix, Asia and Europe."
+  },
+  "momentsPlacesMix": "A mix of both",
+  "@momentsPlacesMix": {
+    "description": "Moments redesign. Choice: pictures from both Asia and Europe."
+  },
+  "momentsPlacesAsia": "Asia",
+  "@momentsPlacesAsia": {
+    "description": "Moments redesign. Choice: the continent."
+  },
+  "momentsPlacesEurope": "Europe",
+  "@momentsPlacesEurope": {
+    "description": "Moments redesign. Choice: the continent."
+  },
+  "momentsThemeOldHome": "Home",
+  "@momentsThemeOldHome": {
+    "description": "Moments redesign. Theme name: things in the home years ago. Not the button that goes to the home screen."
+  },
+  "momentsThemeOldStreets": "Streets",
+  "@momentsThemeOldStreets": {
+    "description": "Moments redesign. Theme name: things seen in the street years ago."
+  },
+  "momentsThemeShortOldStreets": "street",
+  "@momentsThemeShortOldStreets": {
+    "description": "Moments redesign. Put into “The {theme} pictures are together again.” and “That’s all the {theme} pictures.”, like the other momentsThemeShort strings."
+  },
+  "momentsThemeShortOldDays": "old days",
+  "@momentsThemeShortOldDays": {
+    "description": "Moments redesign. Put into “That’s all the {theme} pictures.”, like the other momentsThemeShort strings."
+  },
+  "momentsIdeaOldHome": "Ask: “Would you like to have this in your home?”",
+  "@momentsIdeaOldHome": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldTravel": "Ask: “Where would you like to go today?”",
+  "@momentsIdeaOldTravel": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldStreets1": "Ask: “What do you like about a walk around town?”",
+  "@momentsIdeaOldStreets1": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldStreets2": "Ask: “What would you like to buy at a market?”",
+  "@momentsIdeaOldStreets2": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldStreets3": "Ask: “What might you hear on a busy street?”",
+  "@momentsIdeaOldStreets3": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldMusic": "Ask: “What music would you like to hear now?”",
+  "@momentsIdeaOldMusic": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsPictureOldTelevision": "Television",
+  "@momentsPictureOldTelevision": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a television set of the 1970s. Short, sentence case."
+  },
+  "momentsPictureOldMotorcycle": "Motorcycle",
+  "@momentsPictureOldMotorcycle": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a black motorcycle. Short, sentence case."
+  },
+  "momentsPictureOldDoubleDecker": "Red double-decker bus",
+  "@momentsPictureOldDoubleDecker": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a red bus with two floors. Short, sentence case."
+  },
+  "momentsPictureOldTelephoneBox": "Red telephone box",
+  "@momentsPictureOldTelephoneBox": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a British telephone kiosk. Short, sentence case."
+  },
+  "momentsPictureOldMilkFloat": "Milk float",
+  "@momentsPictureOldMilkFloat": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a small electric truck that delivers milk. Short, sentence case."
+  },
+  "momentsPictureOldMarketStall": "Market stall",
+  "@momentsPictureOldMarketStall": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a stall with fruit and cabbages. Short, sentence case."
+  },
+  "momentsPictureOldIceCreamVan": "Ice cream van",
+  "@momentsPictureOldIceCreamVan": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a van that sells ice cream. Short, sentence case."
+  },
+  "momentsPictureOldMilkBottles": "Milk bottles",
+  "@momentsPictureOldMilkBottles": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: three glass bottles of milk on a doorstep. Short, sentence case."
+  },
+  "momentsPictureOldDeckchairs": "Deckchairs",
+  "@momentsPictureOldDeckchairs": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: two folding beach chairs. Short, sentence case."
+  },
+  "momentsPictureOldTapeRecorder": "Tape recorder",
+  "@momentsPictureOldTapeRecorder": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a tape recorder with two large reels. Short, sentence case."
+  },
+  "momentsPictureOldCassettePlayer": "Cassette player",
+  "@momentsPictureOldCassettePlayer": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a radio that plays cassettes. Short, sentence case."
+  },
+  "momentsPictureOldMoped": "Moped",
+  "@momentsPictureOldMoped": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a small green motorbike, common in Southeast Asia. Short, sentence case."
+  },
+  "momentsPictureOldCyclo": "Pedal rickshaw",
+  "@momentsPictureOldCyclo": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a three-wheeled bicycle taxi; in Vietnamese “xích lô”. Short, sentence case."
+  },
+  "momentsPictureOldTukTuk": "Tuk-tuk",
+  "@momentsPictureOldTukTuk": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a three-wheeled motor taxi. Short, sentence case."
+  },
+  "momentsPictureOldWoodenBoat": "Wooden boat",
+  "@momentsPictureOldWoodenBoat": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a river boat with a woven roof. Short, sentence case."
+  },
+  "momentsPictureOldTableFan": "Table fan",
+  "@momentsPictureOldTableFan": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: an electric fan. Short, sentence case."
+  },
+  "momentsPictureOldRiceCooker": "Rice cooker",
+  "@momentsPictureOldRiceCooker": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: an electric rice cooker. Short, sentence case."
+  },
+  "momentsPictureOldRattanChair": "Rattan chair",
+  "@momentsPictureOldRattanChair": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a chair made of cane. Short, sentence case."
+  },
+  "momentsPictureOldTeaSet": "Tea set",
+  "@momentsPictureOldTeaSet": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a teapot with four small cups on a tray. Short, sentence case."
+  },
+  "momentsPictureOldOilLamp": "Oil lamp",
+  "@momentsPictureOldOilLamp": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a glass oil lamp with a small flame. Short, sentence case."
+  },
+  "momentsPictureOldWallClock": "Wall clock",
+  "@momentsPictureOldWallClock": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a wooden clock with a pendulum. Short, sentence case."
+  },
+  "momentsPictureOldNoodleCart": "Noodle cart",
+  "@momentsPictureOldNoodleCart": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a cart that sells noodles. Short, sentence case."
+  },
+  "momentsPictureOldFruitBaskets": "Baskets of fruit",
+  "@momentsPictureOldFruitBaskets": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: two baskets with oranges and bananas. Short, sentence case."
+  },
+  "momentsPictureOldBarberChair": "Barber’s chair",
+  "@momentsPictureOldBarberChair": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a chair for a haircut. Short, sentence case."
+  },
+  "momentsPictureOldLanterns": "Red lanterns",
+  "@momentsPictureOldLanterns": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: round paper lanterns under a roof. Short, sentence case."
+  },
+  "momentsPictureOldIceCreamCart": "Ice cream cart",
+  "@momentsPictureOldIceCreamCart": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a small cart with a striped umbrella. Short, sentence case."
+  },
+  "momentsPictureOldOldTownHouse": "Old town house",
+  "@momentsPictureOldOldTownHouse": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a blue two-storey house with shutters. Short, sentence case."
+  },
+  "momentsPictureOldSugarCanePress": "Sugar cane press",
+  "@momentsPictureOldSugarCanePress": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a hand-turned machine that makes sugar cane juice. Short, sentence case."
+  },
+  "momentsPictureOldBicyclesByWall": "Bicycles by a wall",
+  "@momentsPictureOldBicyclesByWall": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: two bicycles by a yellow wall. Short, sentence case."
+  },
+  "momentsPictureOldMoonLute": "Moon lute",
+  "@momentsPictureOldMoonLute": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a round string instrument; in Vietnamese “đàn nguyệt”. Short, sentence case."
+  },
+  "momentsPictureOldZither": "Zither",
+  "@momentsPictureOldZither": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a long string instrument that lies flat; in Vietnamese “đàn tranh”. Short, sentence case."
+  },
+  "momentsPictureOldBambooFlute": "Bamboo flute",
+  "@momentsPictureOldBambooFlute": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a flute. Short, sentence case."
+  },
+  "momentsPictureOldTwoStringFiddle": "Two-string fiddle",
+  "@momentsPictureOldTwoStringFiddle": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: an instrument with two strings and a bow; in Vietnamese “đàn nhị”. Short, sentence case."
   }
 }

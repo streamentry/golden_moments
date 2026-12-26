@@ -11,6 +11,9 @@
 # never printed. They reach Flutter through a private temporary file that is
 # removed on exit, so they are not on the command line or in the process list.
 # See docs/specs/telemetry.md. Debug and profile builds do not need this.
+#
+# iOS store builds carry the Moments redesign (GM_REDESIGN=true) from 1.12.0 on.
+# Android stays on the earlier interface until that is decided.
 set -euo pipefail
 
 target="${1:-}"
@@ -18,8 +21,8 @@ target="${1:-}"
 
 case "$target" in
   android) build=(flutter build appbundle --release --flavor production) ;;
-  ios-config) build=(flutter build ios --release --no-codesign --config-only) ;;
-  ipa) build=(flutter build ipa --release) ;;
+  ios-config) build=(flutter build ios --release --no-codesign --config-only --dart-define=GM_REDESIGN=true) ;;
+  ipa) build=(flutter build ipa --release --dart-define=GM_REDESIGN=true) ;;
   *)
     echo "usage: scripts/release_build.sh android|ios-config|ipa [flutter args]" >&2
     exit 2

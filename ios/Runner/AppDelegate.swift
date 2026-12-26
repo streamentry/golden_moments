@@ -35,7 +35,7 @@ import UserNotifications
 }
 
 /// The channel behind lib/shared/native/gm_native.dart: Apple's rating
-/// prompt and local reminders. Nothing here uses the network.
+/// prompt, local reminders and language names. Nothing here uses the network.
 enum GoldenMomentsNative {
   /// Every reminder this app schedules starts with this, so cancelling never
   /// touches anything else.
@@ -75,12 +75,30 @@ enum GoldenMomentsNative {
       case "takeReminderTap":
         result(pendingTap)
         pendingTap = false
+      case "languageNames":
+        result(languageNames(call.arguments as? [String: Any]))
       case "cancelReminders":
         cancelReminders { DispatchQueue.main.async { result(nil) } }
       default:
         result(FlutterMethodNotImplemented)
       }
     }
+  }
+
+  /// What the system calls each language in the language of the app. iOS
+  /// falls back to its own language when it has no names in that one; those
+  /// would mix languages on one page, so none are given then.
+  static func languageNames(_ args: [String: Any]?) -> [String: String] {
+    guard let tags = args?["tags"] as? [String], let inside = args?["in"] as? String,
+      let code = Locale(identifier: inside).languageCode,
+      Locale.availableIdentifiers.contains(where: { $0 == code || $0.hasPrefix(code + "_") })
+    else { return [:] }
+    let locale = Locale(identifier: inside)
+    var names: [String: String] = [:]
+    for tag in tags {
+      if let name = locale.localizedString(forIdentifier: tag), name != tag { names[tag] = name }
+    }
+    return names
   }
 
   /// The system decides whether the prompt actually appears.

@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:equatable/equatable.dart';
+import 'package:golden_moments/shared/utils/prefs_order.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The hard moments on "What is hardest today?", in the order shown. Each
@@ -161,6 +162,77 @@ abstract final class TodayNotes {
       '${now.day.toString().padLeft(2, '0')}';
 }
 
+/// The saved notes as they really are, for changes that must lose nothing.
+///
+/// [TodayNotes.parse] drops an entry it cannot read; here such an entry is
+/// kept as it was found and written back with every change, and a record that
+/// cannot be read at all is said to be [readable] false, not empty.
+class SavedNotes extends Equatable {
+  const new _(this._entries, {required this.readable});
+
+  /// Nothing saved yet.
+  const new empty() : this._(const [], readable: true);
+  const new unreadable() : this._(const [], readable: false);
+
+  factory parse(Object? raw) {
+    if (raw == null) return const SavedNotes.empty();
+    if (raw is! String) return const SavedNotes.unreadable();
+    if (raw.isEmpty) return const SavedNotes.empty();
+    try {
+      final data = jsonDecode(raw);
+      if (data is! List) return const SavedNotes.unreadable();
+      return SavedNotes._([
+        for (final Object? entry in data)
+          (raw: entry, note: TodayNote.fromJson(entry)),
+      ], readable: true);
+    } on FormatException {
+      return const SavedNotes.unreadable();
+    }
+  }
+
+  final List<({Object? raw, TodayNote? note})> _entries;
+
+  /// False when something is saved that cannot be read. Nothing is written
+  /// then, so nothing is written over.
+  final bool readable;
+
+  /// The notes that can be read, newest first.
+  List<TodayNote> get notes => [for (final entry in _entries) ?entry.note];
+
+  /// With [note] first, or in the place of the one with its id. The oldest
+  /// notes are dropped past [TodayNotes.maxNotes], never an entry that
+  /// cannot be read.
+  SavedNotes put(TodayNote note) {
+    final [clean, ...] = TodayNotes.add(const [], note);
+    final place = _entries.indexWhere((entry) => entry.note?.id == note.id);
+    final next = [..._entries];
+    if (place < 0) {
+      next.insert(0, (raw: null, note: clean));
+    } else {
+      next[place] = (raw: next[place].raw, note: clean);
+    }
+    var left = TodayNotes.maxNotes;
+    return SavedNotes._([
+      for (final entry in next)
+        if (entry.note == null || left-- > 0) entry,
+    ], readable: true);
+  }
+
+  SavedNotes without(String id) => SavedNotes._([
+    for (final entry in _entries)
+      if (entry.note?.id != id) entry,
+  ], readable: true);
+
+  /// What this version does not know of an entry is written back too.
+  String encode() => jsonEncode([
+    for (final (:raw, :note) in _entries)
+      if (note == null) raw else {if (raw is Map) ...raw, ...note.toJson()},
+  ]);
+
+  @override
+  List<Object?> get props => [_entries, readable];
+}
+
 /// Saves notes on this device only. Nothing is sent anywhere.
 class TodayNotesStore {
   const new();
@@ -177,4 +249,33 @@ class TodayNotesStore {
     final prefs = await SharedPreferences.getInstance();
     return await prefs.setString(storageKey, TodayNotes.encode(notes));
   }
+
+  /// What is saved now; a storage that fails is unreadable, not empty.
+  Future<SavedNotes> read() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      return SavedNotes.parse(prefs.get(storageKey));
+    } on Object {
+      return const SavedNotes.unreadable();
+    }
+  }
+
+  /// Adds [note], or changes the one with its id. False, with nothing
+  /// changed, when the saved notes cannot be read or written.
+  Future<bool> put(TodayNote note) => _change((saved) => saved.put(note));
+
+  /// Removes one note; false as for [put].
+  Future<bool> remove(String id) => _change((saved) => saved.without(id));
+
+  /// Removes everything, also what cannot be read; false when that failed.
+  Future<bool> clear() =>
+      changePrefsInOrder((prefs) => prefs.remove(storageKey));
+
+  /// Starts from what is saved at that moment, one change after another.
+  Future<bool> _change(SavedNotes Function(SavedNotes saved) change) =>
+      changePrefsInOrder((prefs) async {
+        final saved = SavedNotes.parse(prefs.get(storageKey));
+        if (!saved.readable) return false;
+        return await prefs.setString(storageKey, change(saved).encode());
+      });
 }

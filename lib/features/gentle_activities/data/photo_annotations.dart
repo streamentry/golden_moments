@@ -234,6 +234,14 @@ class PhotoAnnotationStore {
   Future<Map<String, PhotoAnnotation>> update(
     String id,
     PhotoAnnotation note,
+  ) => change(id, (_) => note);
+
+  /// Like [update], starting from the details as they are stored now, so
+  /// changing one of them never resets the others: a page that could not read
+  /// them does not know that the photo was hidden.
+  Future<Map<String, PhotoAnnotation>> change(
+    String id,
+    PhotoAnnotation Function(PhotoAnnotation saved) edit,
   ) => _serial(() async {
     if (!_validId.hasMatch(id)) {
       throw const FormatException('Invalid photo ID.');
@@ -245,6 +253,7 @@ class PhotoAnnotationStore {
         'These photo details were saved by a newer version of the app.',
       );
     }
+    final note = edit(notes[id] ?? const PhotoAnnotation());
     if (note.isEmpty) {
       notes.remove(id);
     } else {

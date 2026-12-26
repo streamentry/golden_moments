@@ -1,51 +1,16 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/legal/presentation/legal_links.dart';
 import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/shared/widgets/gm_copyable_text.dart';
-import 'package:url_launcher/url_launcher.dart';
-
-// The website that publishes the legal pages (site/ in this repository).
-const _site = 'https://dementiaactivities.games/';
-const _appPrivacyUrl = '${_site}app-privacy/';
-const _privacyChoicesUrl = '${_site}privacy-choices/';
-const _termsUrl = '${_site}terms/';
-const _safetyUrl = '${_site}safety/';
-const _supportUrl = '${_site}support/';
+import 'package:material_ui/material_ui.dart';
 
 /// Offline-readable privacy summary and opt-in links to public legal pages.
 ///
 /// Viewing this screen makes no network request. URLs only open after a tap.
 class LegalInfoPage extends StatelessWidget {
   const new({super.key});
-
-  Future<void> _openExternal(BuildContext context, String url) async {
-    var opened = false;
-    try {
-      opened = await launchUrl(
-        Uri.parse(url),
-        mode: LaunchMode.externalApplication,
-      );
-    } on Object {
-      // A missing browser, offline device, or unsupported platform is okay.
-      // Keep the current screen visible and offer a copyable address.
-    }
-    if (opened || !context.mounted) return;
-
-    final l10n = context.l10n;
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(
-        content: Text(l10n.legalOpenFailed),
-        action: SnackBarAction(
-          label: l10n.legalCopyLink,
-          onPressed: () =>
-              unawaited(Clipboard.setData(ClipboardData(text: url))),
-        ),
-      ),
-    );
-  }
 
   Widget _link(
     BuildContext context, {
@@ -63,7 +28,7 @@ class LegalInfoPage extends StatelessWidget {
           SizedBox(
             width: double.infinity,
             child: OutlinedButton.icon(
-              onPressed: () => unawaited(_openExternal(context, url)),
+              onPressed: () => unawaited(openLegalLink(context, url)),
               icon: Icon(icon),
               label: Text(label),
             ),
@@ -109,35 +74,35 @@ class LegalInfoPage extends StatelessWidget {
                   context,
                   label: l10n.legalPrivacyPolicyLink,
                   description: l10n.legalPrivacyPolicyDescription,
-                  url: _appPrivacyUrl,
+                  url: legalPrivacyUrl,
                   icon: Icons.privacy_tip_outlined,
                 ),
                 _link(
                   context,
                   label: l10n.legalPrivacyChoicesLink,
                   description: l10n.legalPrivacyChoicesDescription,
-                  url: _privacyChoicesUrl,
+                  url: legalPrivacyChoicesUrl,
                   icon: Icons.delete_outline,
                 ),
                 _link(
                   context,
                   label: l10n.legalTermsLink,
                   description: l10n.legalTermsDescription,
-                  url: _termsUrl,
+                  url: legalTermsUrl,
                   icon: Icons.description_outlined,
                 ),
                 _link(
                   context,
                   label: l10n.legalSafetyLink,
                   description: l10n.legalSafetyDescription,
-                  url: _safetyUrl,
+                  url: legalSafetyUrl,
                   icon: Icons.info_outline,
                 ),
                 _link(
                   context,
                   label: l10n.legalSupportLink,
                   description: l10n.legalSupportDescription,
-                  url: _supportUrl,
+                  url: legalSupportUrl,
                   icon: Icons.help_outline,
                 ),
                 const SizedBox(height: gmSpaceSm),

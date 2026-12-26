@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:golden_moments/data/models/pack.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/game/game.dart';
@@ -6,6 +5,7 @@ import 'package:golden_moments/l10n/l10n.dart';
 import 'package:golden_moments/l10n/pack_text.dart';
 import 'package:golden_moments/shared/widgets/gm_mounted_picture.dart';
 import 'package:golden_moments/shared/widgets/pressable.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Every pack is bundled and starts with a single tap.
 ///

@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Opens the Home menu from its title-bar button, then chooses the labelled
 /// row [label], as a person does.

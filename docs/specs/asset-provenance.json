@@ -85,10 +85,39 @@
       ]
     },
     {
+      "id": "font-atkinson-hyperlegible-next",
+      "paths": [
+        "assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf",
+        "assets/fonts/AtkinsonHyperlegibleNext_LICENSE.txt"
+      ],
+      "license": "OFL-1.1",
+      "license_file": "assets/fonts/AtkinsonHyperlegibleNext_LICENSE.txt",
+      "rights_status": "license_text_bundled",
+      "source": "https://github.com/googlefonts/atkinson-hyperlegible-next-fonts",
+      "missing": [
+        "exact upstream source URL and version of the font file",
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "font-charis-sil",
+      "paths": [
+        "assets/fonts/Charis-Bold.ttf",
+        "assets/fonts/Charis_LICENSE.txt"
+      ],
+      "license": "OFL-1.1",
+      "license_file": "assets/fonts/Charis_LICENSE.txt",
+      "rights_status": "license_text_bundled",
+      "source": "https://software.sil.org/charis/",
+      "missing": [
+        "exact upstream source URL and version of the font file",
+        "a person's review date"
+      ]
+    },
+    {
       "id": "sounds",
       "paths": [
         "assets/sounds/button_tap.mp3",
-        "assets/sounds/music.mp3",
         "assets/sounds/winner.mp3"
       ],
       "rights_status": "unreviewed",
@@ -107,11 +136,22 @@
         "assets/icons/app_icon_padded.png",
         "assets/icons/app_icon_bk.png"
       ],
+      "source": "assets/icons/app_icon.png (the launcher icon source, also used to generate the iOS and Android icons) is the 1024 px RGB square without alpha made by Tuan (the designer) in the Moments hi-fi, board \"05 Brand / App icon Moments\", exported 2026-12-13 as AppIcon-1024.png. Owned by the app owner. app_icon_padded.png and app_icon_bk.png are earlier files, still used by the native splash and older builds.",
       "rights_status": "unreviewed",
       "missing": [
-        "origin and author",
-        "license or permission",
-        "review date"
+        "a person's review date for the earlier padded and bk files"
+      ]
+    },
+    {
+      "id": "moments-mark",
+      "paths": [
+        "assets/images/moments/mark.png"
+      ],
+      "source": "The Golden Moments mark (two paper petals and a gold drop), made by Tuan (the designer) in the Moments hi-fi; exported at 3x as launch/mark@3x.png from the loading board (2026-12-13). Owned by the app owner.",
+      "used_by": "lib/features/home/presentation/moments_loading_view.dart (loading screen, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
       ]
     },
     {
@@ -132,21 +172,187 @@
       "note": "Chosen by the person on their own device; never bundled, uploaded or included in screenshots."
     },
     {
+      "id": "moments-scene-home",
+      "paths": [
+        "assets/images/moments/scene_home.jpg"
+      ],
+      "source": "Illustration made for this app with an image model from the designer's written brief, following the Moments image specification, and chosen by the designer. Owned by the app owner.",
+      "used_by": "lib/features/home/presentation/moments_home_view.dart (player Home background, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-scene-themes",
+      "paths": [
+        "assets/images/moments/scene_animals.jpg",
+        "assets/images/moments/scene_homelife.jpg",
+        "assets/images/moments/scene_kitchen.jpg",
+        "assets/images/moments/scene_music.jpg",
+        "assets/images/moments/scene_roses.jpg",
+        "assets/images/moments/scene_seaside.jpg",
+        "assets/images/moments/scene_shed.jpg",
+        "assets/images/moments/scene_travel.jpg",
+        "assets/images/moments/scene_veg.jpg",
+        "assets/images/moments/scene_work.jpg"
+      ],
+      "source": "Illustration made for this app with an image model from the designer's written brief, following the Moments image specification, and chosen by the designer. Owned by the app owner.",
+      "used_by": "lib/features/gentle_activities/data/moments_themes.dart (theme cards of the theme picker, GM_REDESIGN only) and lib/features/gentle_activities/presentation/today_session_page.dart (Today session scenes, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-scene-catalogue",
+      "paths": [
+        "assets/images/scenes/"
+      ],
+      "source": "Scene illustrations (a whole scene, two corner close-ups and six single things each) made for this app with an image model from the designer's written briefs in the scene catalogue, and chosen by the designer. Owned by the app owner.",
+      "used_by": "lib/features/gentle_activities/data/moments_scenes.dart (scene list, Picture pairs and Look together of a scene, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-photo-style-pictures",
+      "paths": [
+        "assets/images/photo_style/"
+      ],
+      "count": 84,
+      "register": "docs/photo-style-image-sources.json",
+      "recorded": "per image: SHA-256, byte size, SHA-256 of the original and, for 76 of them, the prompt",
+      "source": "Generated with a GPT image tool in December 2026 to take the place of 84 stock photographs. They look like photographs and are not; never call them real photos.",
+      "used_by": "lib/features/gentle_activities/data/moments_photo_style.dart (Picture pairs, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of the tool's terms for commercial use of generated images",
+        "a person's check for vehicle designs, logos or other protected likenesses",
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-old-days-pictures",
+      "paths": [
+        "assets/images/old_days/"
+      ],
+      "count": 64,
+      "register": "docs/old-days-image-sources.json",
+      "recorded": "per image: SHA-256, byte size, file name and SHA-256 of the original and, for 61 of them, the prompt",
+      "source": "Generated with a GPT image tool in December 2026 in the look of snapshots on film. They are not photographs and not from the time they show; never call them real or old photos.",
+      "used_by": "lib/features/gentle_activities/data/moments_old_days.dart (Picture pairs and Look together, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of the tool's terms for commercial use of generated images",
+        "a person's check for vehicle designs, logos or other protected likenesses",
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-home-pictures",
+      "paths": [
+        "assets/images/home/"
+      ],
+      "count": 21,
+      "register": "docs/home-image-sources.json",
+      "recorded": "per image: SHA-256, byte size, file name and SHA-256 of the original and the prompt",
+      "source": "Generated with a GPT image tool in December 2026 from the look of the app's own generated pictures. They are not photographs; never call them real or old photos.",
+      "used_by": "lib/features/gentle_activities/data/moments_start_theme.dart (behind Home while Start opens a theme, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of the tool's terms for commercial use of generated images",
+        "a person's check for vehicle designs, logos or other protected likenesses",
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-first-run-illustrations",
+      "paths": [
+        "assets/images/moments/interest_bread.jpg",
+        "assets/images/moments/interest_car.jpg",
+        "assets/images/moments/interest_dog.jpg",
+        "assets/images/moments/interest_garden.jpg",
+        "assets/images/moments/interest_record.jpg",
+        "assets/images/moments/interest_teapot.jpg"
+      ],
+      "source": "Illustration made for this app with an image model from the designer's written brief, following the Moments image specification, and chosen by the designer. Owned by the app owner.",
+      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (the first run, GM_REDESIGN only) and the carer area's Their interests page.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-picture-style-samples",
+      "paths": [
+        "assets/images/moments/style_painted.jpg",
+        "assets/images/moments/style_simple.jpg"
+      ],
+      "source": "Sample pictures from the designer's design file (first-run style step), exported at 512 px. The third sample is a photo-style picture, listed under its own entry.",
+      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (style step) and the carer area's Picture styles page, GM_REDESIGN only.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of how each picture was made",
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-first-run-people",
+      "paths": [
+        "assets/images/moments/people_friend.png",
+        "assets/images/moments/people_grandad.png",
+        "assets/images/moments/people_mum.png",
+        "assets/images/moments/people_partner.png",
+        "assets/images/moments/scene_privacy.jpg"
+      ],
+      "source": "Vector illustration drawn by the designer in the app's hi-fi design file (first-run boards), exported at 4x. The step 3 scene has its empty cream bottom edge trimmed, so the picture reaches the screen edge. Owned by the app owner.",
+      "used_by": "lib/features/gentle_activities/presentation/moments_first_run_views.dart (step 1 who-plays cards and the step 3 scene, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-line-icons",
+      "paths": [
+        "assets/icons/moments/"
+      ],
+      "source": "Drawn for this app by its designer for the Moments redesign. 38 SVG line icons, 24x24 viewBox, paths only (absolute M L H V C A Z commands), currentColor + --icon-accent. Owned by the app owner.",
+      "used_by": "lib/shared/moments/moments_icon.dart (MomentsIcon widget, painted via CustomPainter from embedded path data; SVG source kept as provenance). Not registered as Flutter assets.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
       "id": "native-icon-and-splash-art",
       "paths": [
         "ios/Runner/Assets.xcassets/AppIcon.appiconset/",
-        "ios/Runner/Assets.xcassets/LaunchImage.imageset/",
         "android/app/src/main/res/",
         "android/app/src/main/ic_launcher-playstore.png",
         "android/app/src/development/",
         "android/app/src/staging/"
       ],
       "rights_status": "unreviewed",
-      "note": "Launcher icons and splash images checked into the native projects; generated from assets/icons by flutter_launcher_icons and flutter_native_splash, so they carry the same origin question as the app-icons group.",
+      "note": "Launcher icons and splash images checked into the native projects; generated from assets/icons by flutter_launcher_icons and flutter_native_splash, so they carry the same origin question as the app-icons group. The iOS launch screen no longer comes from flutter_native_splash; see moments-launch-screen.",
       "missing": [
         "origin and author of the source icon",
         "license or permission",
         "review date"
+      ]
+    },
+    {
+      "id": "moments-launch-screen",
+      "paths": [
+        "ios/Runner/Assets.xcassets/LaunchBackground.imageset/",
+        "ios/Runner/Assets.xcassets/LaunchBranding.imageset/"
+      ],
+      "source": "LaunchBackground is the Home garden scene (moments-scene-home), sized for iPhone and iPad; LaunchBranding is the Golden Moments mark and name (moments-mark) from the designer's loading board in the Moments hi-fi, exported 2026-12-13 at 1x/2x/3x. Placed by the iOS launch storyboard; flutter_native_splash no longer regenerates them. Owned by the app owner.",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
       ]
     },
     {
@@ -158,6 +364,296 @@
       "recorded": "Native captures of main at fce00d7 (iOS 26.5 simulators; build 6 frames before that) with synthetic teacup/flowers and built-in image_gen background. PROMPTS.md and manifest.json record generation, capture tools, composition and file hashes. No private family photos. Marketing assets only; not listed in pubspec.yaml and not bundled in the app.",
       "missing": [
         "Publisher rights sign-off for the app UI and inherited catalog/font artwork appearing inside captures; see the existing catalog-images, font-roboto and icon groups."
+      ]
+    },
+    {
+      "id": "moments-live-scene-pictures",
+      "paths": [
+        "assets/live/seaside-bay/layer_beach.webp",
+        "assets/live/seaside-bay/layer_branches.webp",
+        "assets/live/seaside-bay/layer_buoy.webp",
+        "assets/live/seaside-bay/layer_distance.webp",
+        "assets/live/seaside-bay/layer_dolphin.webp",
+        "assets/live/seaside-bay/layer_flowers.webp",
+        "assets/live/seaside-bay/layer_foreground.webp",
+        "assets/live/seaside-bay/layer_grass.webp",
+        "assets/live/seaside-bay/layer_sea.webp",
+        "assets/live/seaside-bay/layer_sky.webp",
+        "assets/live/seaside-bay/layers.json",
+        "assets/live/seaside-bay/scene.json",
+        "assets/live/seaside-bay/water_beach.png",
+        "assets/live/seaside-pier/layer_beach.webp",
+        "assets/live/seaside-pier/layer_blossom.webp",
+        "assets/live/seaside-pier/layer_distance.webp",
+        "assets/live/seaside-pier/layer_gulls.webp",
+        "assets/live/seaside-pier/layer_hydrangeas.webp",
+        "assets/live/seaside-pier/layer_promenade.webp",
+        "assets/live/seaside-pier/layer_sea.webp",
+        "assets/live/seaside-pier/layer_sky.webp",
+        "assets/live/seaside-pier/layer_table.webp",
+        "assets/live/seaside-pier/layers.json",
+        "assets/live/seaside-pier/scene.json",
+        "assets/live/garden-pond/layer_border.webp",
+        "assets/live/garden-pond/layer_canopy.webp",
+        "assets/live/garden-pond/layer_daisies.webp",
+        "assets/live/garden-pond/layer_distance.webp",
+        "assets/live/garden-pond/layer_dragonfly.webp",
+        "assets/live/garden-pond/layer_front.webp",
+        "assets/live/garden-pond/layer_garden.webp",
+        "assets/live/garden-pond/layer_lily.webp",
+        "assets/live/garden-pond/layer_pond.webp",
+        "assets/live/garden-pond/layer_sky.webp",
+        "assets/live/garden-pond/layers.json",
+        "assets/live/garden-pond/scene.json",
+        "assets/live/travel-ferry/layer_blossom.webp",
+        "assets/live/travel-ferry/layer_canopy.webp",
+        "assets/live/travel-ferry/layer_distance.webp",
+        "assets/live/travel-ferry/layer_ferry.webp",
+        "assets/live/travel-ferry/layer_jetty.webp",
+        "assets/live/travel-ferry/layer_reeds.webp",
+        "assets/live/travel-ferry/layer_river.webp",
+        "assets/live/travel-ferry/layer_sky.webp",
+        "assets/live/travel-ferry/layers.json",
+        "assets/live/travel-ferry/scene.json",
+        "assets/live/animals-pond/layer_bank.webp",
+        "assets/live/animals-pond/layer_distance.webp",
+        "assets/live/animals-pond/layer_duck.webp",
+        "assets/live/animals-pond/layer_flowers.webp",
+        "assets/live/animals-pond/layer_ground.webp",
+        "assets/live/animals-pond/layer_pond.webp",
+        "assets/live/animals-pond/layer_reeds.webp",
+        "assets/live/animals-pond/layer_sky.webp",
+        "assets/live/animals-pond/layer_swan.webp",
+        "assets/live/animals-pond/layer_tree.webp",
+        "assets/live/animals-pond/layers.json",
+        "assets/live/animals-pond/scene.json",
+        "assets/live/animals-pond/layer_duck_head.webp",
+        "assets/live/animals-pond/layer_goose_neck.webp",
+        "assets/live/animals-pond/layer_heron_neck.webp",
+        "assets/live/animals-pond/layer_swan_neck.webp",
+        "assets/live/animals-safari/layer_acacia.webp",
+        "assets/live/animals-safari/layer_distance.webp",
+        "assets/live/animals-safari/layer_elephant.webp",
+        "assets/live/animals-safari/layer_elephant_trunk.webp",
+        "assets/live/animals-safari/layer_giraffe.webp",
+        "assets/live/animals-safari/layer_giraffe_neck.webp",
+        "assets/live/animals-safari/layer_grass_front.webp",
+        "assets/live/animals-safari/layer_ground.webp",
+        "assets/live/animals-safari/layer_hippo.webp",
+        "assets/live/animals-safari/layer_lion.webp",
+        "assets/live/animals-safari/layer_lion_tail.webp",
+        "assets/live/animals-safari/layer_sky.webp",
+        "assets/live/animals-safari/layer_tree.webp",
+        "assets/live/animals-safari/layer_waterhole.webp",
+        "assets/live/animals-safari/layers.json",
+        "assets/live/animals-safari/scene.json",
+        "assets/live/home-laundry/layer_canopy.webp",
+        "assets/live/home-laundry/layer_distance.webp",
+        "assets/live/home-laundry/layer_ground.webp",
+        "assets/live/home-laundry/layer_hydrangea.webp",
+        "assets/live/home-laundry/layer_line.webp",
+        "assets/live/home-laundry/layer_roses.webp",
+        "assets/live/home-laundry/layer_sheet.webp",
+        "assets/live/home-laundry/layer_sky.webp",
+        "assets/live/home-laundry/layer_towel.webp",
+        "assets/live/home-laundry/layers.json",
+        "assets/live/home-laundry/scene.json",
+        "assets/live/home-porch/layer_chair.webp",
+        "assets/live/home-porch/layer_chime.webp",
+        "assets/live/home-porch/layer_distance.webp",
+        "assets/live/home-porch/layer_hydrangea.webp",
+        "assets/live/home-porch/layer_porch.webp",
+        "assets/live/home-porch/layer_roses.webp",
+        "assets/live/home-porch/layer_sky.webp",
+        "assets/live/home-porch/layers.json",
+        "assets/live/home-porch/scene.json",
+        "assets/live/garden-mountain/layer_canopy.webp",
+        "assets/live/garden-mountain/layer_distance.webp",
+        "assets/live/garden-mountain/layer_frog.webp",
+        "assets/live/garden-mountain/layer_front_left.webp",
+        "assets/live/garden-mountain/layer_front_right.webp",
+        "assets/live/garden-mountain/layer_garden.webp",
+        "assets/live/garden-mountain/layer_lavender.webp",
+        "assets/live/garden-mountain/layer_sky.webp",
+        "assets/live/garden-mountain/layers.json",
+        "assets/live/garden-mountain/scene.json",
+        "assets/live/kitchen-fifties/layer_curtain_left.webp",
+        "assets/live/kitchen-fifties/layer_front_left.webp",
+        "assets/live/kitchen-fifties/layer_front_right.webp",
+        "assets/live/kitchen-fifties/layer_ivy.webp",
+        "assets/live/kitchen-fifties/layer_lamp.webp",
+        "assets/live/kitchen-fifties/layer_room.webp",
+        "assets/live/kitchen-fifties/layer_window.webp",
+        "assets/live/kitchen-fifties/layers.json",
+        "assets/live/kitchen-fifties/scene.json",
+        "assets/live/kitchen-seaside/layer_apron.webp",
+        "assets/live/kitchen-seaside/layer_bougainvillea.webp",
+        "assets/live/kitchen-seaside/layer_curtain.webp",
+        "assets/live/kitchen-seaside/layer_distance.webp",
+        "assets/live/kitchen-seaside/layer_front_left.webp",
+        "assets/live/kitchen-seaside/layer_front_right.webp",
+        "assets/live/kitchen-seaside/layer_room.webp",
+        "assets/live/kitchen-seaside/layer_sea.webp",
+        "assets/live/kitchen-seaside/layer_sky.webp",
+        "assets/live/kitchen-seaside/layer_vase.webp",
+        "assets/live/kitchen-seaside/layer_vine.webp",
+        "assets/live/kitchen-seaside/layers.json",
+        "assets/live/kitchen-seaside/scene.json",
+        "assets/live/music-bandstand/layer_bunting.webp",
+        "assets/live/music-bandstand/layer_canopy.webp",
+        "assets/live/music-bandstand/layer_daisies.webp",
+        "assets/live/music-bandstand/layer_distance.webp",
+        "assets/live/music-bandstand/layer_front.webp",
+        "assets/live/music-bandstand/layer_park.webp",
+        "assets/live/music-bandstand/layer_sky.webp",
+        "assets/live/music-bandstand/layers.json",
+        "assets/live/music-bandstand/scene.json",
+        "assets/live/music-hall/layer_curtain.webp",
+        "assets/live/music-hall/layer_front_left.webp",
+        "assets/live/music-hall/layer_front_right.webp",
+        "assets/live/music-hall/layer_hall.webp",
+        "assets/live/music-hall/layer_lamps.webp",
+        "assets/live/music-hall/layer_stage.webp",
+        "assets/live/music-hall/layer_triangle.webp",
+        "assets/live/music-hall/layers.json",
+        "assets/live/music-hall/scene.json",
+        "assets/live/travel-station/layer_distance.webp",
+        "assets/live/travel-station/layer_front_left.webp",
+        "assets/live/travel-station/layer_front_right.webp",
+        "assets/live/travel-station/layer_leaves.webp",
+        "assets/live/travel-station/layer_sky.webp",
+        "assets/live/travel-station/layer_station.webp",
+        "assets/live/travel-station/layer_train.webp",
+        "assets/live/travel-station/layer_umbrella.webp",
+        "assets/live/travel-station/layers.json",
+        "assets/live/travel-station/scene.json",
+        "assets/live/work-carpenter/layer_front_right.webp",
+        "assets/live/work-carpenter/layer_ivy.webp",
+        "assets/live/work-carpenter/layer_pot_flowers.webp",
+        "assets/live/work-carpenter/layer_room.webp",
+        "assets/live/work-carpenter/layer_shavings.webp",
+        "assets/live/work-carpenter/layer_window.webp",
+        "assets/live/work-carpenter/layers.json",
+        "assets/live/work-carpenter/scene.json",
+        "assets/live/work-farm/layer_distance.webp",
+        "assets/live/work-farm/layer_field.webp",
+        "assets/live/work-farm/layer_grass_left.webp",
+        "assets/live/work-farm/layer_sky.webp",
+        "assets/live/work-farm/layer_stubble.webp",
+        "assets/live/work-farm/layer_tree.webp",
+        "assets/live/work-farm/layers.json",
+        "assets/live/work-farm/scene.json"
+      ],
+      "source": "Ten depth layers and a water/sand mask of the Rocky bay scene, nine depth layers of the Pier scene (seaside-pier) ten depth layers of the Lawn and pond scene (garden-pond) eight depth layers of the River ferry scene (travel-ferry) ten depth layers of the Village pond scene (animals-pond) eleven depth layers of the Wildlife park scene (animals-safari) nine depth layers of the Washing day scene (home-laundry), seven depth layers of the Front porch scene (home-porch) eight depth layers of the Mountain garden scene (garden-mountain) seven depth layers of the Fifties kitchen scene (kitchen-fifties), eleven depth layers of the Seaside kitchen scene (kitchen-seaside), seven depth layers of the Bandstand scene (music-bandstand), seven depth layers of the Concert hall scene (music-hall), eight depth layers of the Railway station scene (travel-station), six depth layers of the Carpenter's workshop scene (work-carpenter) and six depth layers of the Harvest field scene (work-farm; the hay bale, churn, bucket and basket stay in the field layer so their bases sit on the painted ground) (moments-scene-catalogue), split with an image model (Nano Banana 3, Google AI Studio) and cleaned by the designer's scene pipeline (pixels the model added that are not in the painting are cut, and gaps in the ground are filled from the painting); layers.json and scene.json (how each layer moves and which sounds play) are written for this app by the designer's scene pipeline. Owned by the app owner.",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park, Washing day, Front porch, Mountain garden, Fifties kitchen, Seaside kitchen, Bandstand, Concert hall, Railway station, Carpenter's workshop and Harvest field, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review date"
+      ]
+    },
+    {
+      "id": "moments-live-scene-sound",
+      "paths": [
+        "assets/live/seaside-bay/amb.m4a",
+        "assets/live/seaside-bay/bgm.m4a",
+        "assets/live/seaside-bay/splash_in.m4a",
+        "assets/live/seaside-bay/splash_out.m4a",
+        "assets/live/seaside-bay/bird_gull_a.m4a",
+        "assets/live/seaside-bay/bird_gull_b.m4a",
+        "assets/live/seaside-bay/bird_gull_c.m4a",
+        "assets/live/seaside-bay/bird_song_a.m4a",
+        "assets/live/seaside-bay/bird_song_b.m4a",
+        "assets/live/seaside-bay/bird_sparrow_a.m4a",
+        "assets/live/seaside-pier/amb.m4a",
+        "assets/live/seaside-pier/bgm.m4a",
+        "assets/live/seaside-pier/bird_gull_a.m4a",
+        "assets/live/seaside-pier/bird_gull_b.m4a",
+        "assets/live/seaside-pier/bird_gull_c.m4a",
+        "assets/live/seaside-pier/bird_sparrow_a.m4a",
+        "assets/live/garden-pond/amb.m4a",
+        "assets/live/garden-pond/bgm.m4a",
+        "assets/live/garden-pond/bird_blackcap_a.m4a",
+        "assets/live/garden-pond/bird_sparrow_a.m4a",
+        "assets/live/garden-pond/bird_wren_a.m4a",
+        "assets/live/travel-ferry/amb.m4a",
+        "assets/live/travel-ferry/bgm.m4a",
+        "assets/live/travel-ferry/bird_gull_a.m4a",
+        "assets/live/travel-ferry/bird_gull_c.m4a",
+        "assets/live/travel-ferry/bird_sparrow_a.m4a",
+        "assets/live/animals-pond/amb.m4a",
+        "assets/live/animals-pond/bgm.m4a",
+        "assets/live/animals-pond/bird_blackcap_a.m4a",
+        "assets/live/animals-pond/duck_quack_a.m4a",
+        "assets/live/animals-pond/duck_quack_b.m4a",
+        "assets/live/animals-pond/frog_a.m4a",
+        "assets/live/animals-pond/church_bell_far.m4a",
+        "assets/live/animals-safari/amb.m4a",
+        "assets/live/animals-safari/bgm.m4a",
+        "assets/live/animals-safari/bird_lodge.m4a",
+        "assets/live/animals-safari/hippo_grunt.m4a",
+        "assets/live/animals-safari/hippo_honk.m4a",
+        "assets/live/animals-safari/parrot_a.m4a",
+        "assets/live/animals-safari/parrot_b.m4a",
+        "assets/live/home-laundry/amb.m4a",
+        "assets/live/home-laundry/bgm.m4a",
+        "assets/live/home-laundry/bird_blackcap_a.m4a",
+        "assets/live/home-laundry/bird_sparrow_a.m4a",
+        "assets/live/home-laundry/cloth_flap_a.m4a",
+        "assets/live/home-laundry/cloth_flap_b.m4a",
+        "assets/live/home-porch/amb.m4a",
+        "assets/live/home-porch/bgm.m4a",
+        "assets/live/home-porch/bird_sparrow_a.m4a",
+        "assets/live/home-porch/chair_creak.m4a",
+        "assets/live/home-porch/chime_a.m4a",
+        "assets/live/home-porch/chime_b.m4a",
+        "assets/live/home-porch/chime_c.m4a",
+        "assets/live/garden-mountain/amb.m4a",
+        "assets/live/garden-mountain/bgm.m4a",
+        "assets/live/garden-mountain/bird_blackcap_a.m4a",
+        "assets/live/garden-mountain/bird_wren_a.m4a",
+        "assets/live/garden-mountain/drip_barrel.m4a",
+        "assets/live/garden-mountain/frog_a.m4a",
+        "assets/live/kitchen-fifties/amb.m4a",
+        "assets/live/kitchen-fifties/bgm.m4a",
+        "assets/live/kitchen-fifties/bird_sparrow_a.m4a",
+        "assets/live/kitchen-fifties/cup_down.m4a",
+        "assets/live/kitchen-fifties/spoon_stir.m4a",
+        "assets/live/kitchen-fifties/tea_pour.m4a",
+        "assets/live/kitchen-seaside/amb.m4a",
+        "assets/live/kitchen-seaside/bgm.m4a",
+        "assets/live/kitchen-seaside/gull_a.m4a",
+        "assets/live/kitchen-seaside/ice_a.m4a",
+        "assets/live/kitchen-seaside/ice_b.m4a",
+        "assets/live/music-bandstand/amb.m4a",
+        "assets/live/music-bandstand/bell_a.m4a",
+        "assets/live/music-bandstand/bgm.m4a",
+        "assets/live/music-bandstand/bird_wren_a.m4a",
+        "assets/live/music-bandstand/cymbal_a.m4a",
+        "assets/live/music-hall/amb.m4a",
+        "assets/live/music-hall/bgm.m4a",
+        "assets/live/music-hall/handbell_a.m4a",
+        "assets/live/music-hall/harp_a.m4a",
+        "assets/live/music-hall/triangle_a.m4a",
+        "assets/live/travel-station/amb.m4a",
+        "assets/live/travel-station/bgm.m4a",
+        "assets/live/travel-station/steam_a.m4a",
+        "assets/live/travel-station/whistle_a.m4a",
+        "assets/live/work-carpenter/amb.m4a",
+        "assets/live/work-carpenter/bgm.m4a",
+        "assets/live/work-carpenter/bird_wren_a.m4a",
+        "assets/live/work-carpenter/plane_a.m4a",
+        "assets/live/work-carpenter/plane_b.m4a",
+        "assets/live/work-farm/amb.m4a",
+        "assets/live/work-farm/bgm.m4a",
+        "assets/live/work-farm/cow_a.m4a",
+        "assets/live/work-farm/skylark_a.m4a"
+      ],
+      "source": "bgm.m4a (Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park, Washing day, Front porch, Mountain garden, Fifties kitchen, Seaside kitchen, Bandstand, Concert hall, Railway station, Carpenter's workshop and Harvest field, one track each): instrumental music generated with Suno on the designer's paid plan, looped and levelled to -24 LUFS. amb.m4a, splash_in.m4a, splash_out.m4a: sea and splash sounds synthesised for this app, sea levelled to -28 LUFS; Lawn and pond's amb.m4a is a breeze in the leaves, synthesised for this app; River ferry's amb.m4a is a CC0 recording of lake water lapping at boats (Freesound 637945, kyles), looped; Village pond's amb.m4a is a CC0 recording of a duck pond (Freesound 254683, monotraum), high-passed and lightly limited, looped; Wildlife park's amb.m4a is a CC0 recording of the African bush with birds and light wind (Freesound 171513, felix.blume), high-passed and lightly limited, looped; Washing day's amb.m4a is a CC0 recording of a rural backyard in the early morning (Freesound 451943, kyles), high-passed and lightly limited, looped; Front porch's amb.m4a is a CC0 recording of birds and a light breeze in a summer garden (Freesound 207370, luckylittleraven), high-passed and lightly limited, looped; Mountain garden's amb.m4a is a CC0 recording of water dripping after rain with birds (Freesound 637774, kyles), high-passed and lightly limited, looped; Fifties kitchen's amb.m4a is a CC0 recording of birds heard through a kitchen window (Freesound 477872, The-Sacha-Rush), high-passed and lightly limited, looped; Seaside kitchen's amb.m4a is a CC0 recording of distant waves on a Greek beach with crickets and cicadas (Freesound 550929, Profispiesser), high-passed and lightly limited, looped; Bandstand's amb.m4a is a CC0 recording of birds in a park (Freesound 238840, dmnvz), high-passed and lightly limited, looped; Concert hall's amb.m4a is a CC0 recording of the quiet air inside a large church (Freesound 475954, Zetheyo), high-passed and lightly limited, looped; Railway station's amb.m4a is a CC0 recording of house sparrows chirping (Freesound 737994, kooii), high-passed and lightly limited, looped; Carpenter's workshop's amb.m4a is a CC0 recording of a quiet workshop with birds singing outside (Freesound 667765, felix.blume), high-passed and lightly limited, looped; Harvest field's amb.m4a is a CC0 recording of crickets in the French countryside on a summer evening (Freesound 345655, etienne.leplumey), high-passed and lightly limited, looped. All are levelled to -28 LUFS. bird_*.m4a: trimmed from Creative Commons 0 recordings on Freesound (freesound.org/s/510917, /507380, /827197, /853671, /861888; Lawn and pond uses the sparrow 861888, the blackcap 827197 and the wren 853671; River ferry uses the gulls 510917 and 507380 and the sparrow 861888; Village pond uses the mallard 188375 (calodas), the frog 700367 (DBMARSH), the blackcap 827197 and a distant church bell 511681 (jerry.berumen); Wildlife park uses parrots 141252 (OroborosNZ), hippos 194870 (toadie) and 759858 (cmp1) and lodge birds 704918 (geoffvt); Washing day uses the sparrow 861888 and the blackcap 827197). cloth_flap_*.m4a: trimmed from a Creative Commons 0 recording of cloth flapping on a clothesline (freesound.org/s/330638, leonelmail). chime_*.m4a: trimmed from Creative Commons 0 recordings of wind chimes (freesound.org/s/879798, Qvantor; /437337, giddster). chair_creak.m4a: trimmed from a Creative Commons 0 recording of a rocking chair (freesound.org/s/545551, rsellick). Front porch also uses the sparrow 861888. Mountain garden uses the frog 700367 (DBMARSH), the blackcap 827197, the wren 853671 and drip_barrel.m4a, trimmed from a Creative Commons 0 recording of water drops on a barrel (freesound.org/s/83742, bsumusictech). Fifties kitchen uses the sparrow 861888 and tea_pour.m4a, cup_down.m4a and spoon_stir.m4a, trimmed from Creative Commons 0 recordings of tea poured into a cup (freesound.org/s/333050, growlerr), a teacup set down (/764772, nikerk) and a spoon in a cup of tea (/850417, ANARKYA). Seaside kitchen uses the gull 263786 (steaq) and ice_*.m4a, trimmed from Creative Commons 0 recordings of an ice cube falling in a glass (freesound.org/s/837690 and /837693, Valerie-Vivegnis). Bandstand uses the wren 853671 and cymbal_a.m4a and bell_a.m4a, trimmed from Creative Commons 0 recordings of a cymbal tap (freesound.org/s/116971, CBeeching) and a far church bell (/511681, jerry.berumen). Concert hall uses harp_a.m4a, handbell_a.m4a and triangle_a.m4a, trimmed from Creative Commons 0 recordings of a harp glissando (freesound.org/s/436129, Cunningar0807), chromatic handbells (/370007, radwoc) and a triangle (/349504, cabled_mess). Railway station uses whistle_a.m4a and steam_a.m4a, trimmed from Creative Commons 0 recordings of a distant steam train whistle (freesound.org/s/438775, craigsmith) and a small steam locomotive hissing (/575649, Garuda1982). Carpenter's workshop uses plane_a.m4a and plane_b.m4a, trimmed from a Creative Commons 0 recording of a hand plane on Douglas fir (freesound.org/s/847374, DeqstersLab), and reuses the wren call. Harvest field uses skylark_a.m4a and cow_a.m4a, trimmed from Creative Commons 0 recordings of a single skylark (freesound.org/s/387426, Kinoton) and a distant cow (/233145, JarredGibb).",
+      "used_by": "lib/features/live_scene/live_scene_pilot.dart (living pictures of Rocky bay, Pier, Lawn and pond, River ferry, Village pond, Wildlife park, Washing day, Front porch, Mountain garden, Fifties kitchen, Seaside kitchen, Bandstand, Concert hall, Railway station, Carpenter's workshop and Harvest field, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "Suno plan terms and the account's commercial-use right at the time of generation",
+        "a person's review date"
       ]
     }
   ]

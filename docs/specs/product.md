@@ -18,12 +18,14 @@ Keep these stable story IDs for compatibility with earlier specifications:
 | --- | --- | --- |
 | G1 | Start without setup or internet | Four tiles/two pairs using included content; no account/download gate; GM-001 and GM-023 |
 | G2 | Change challenge without judgment | Visible pictures by default; 4/6/8/12 tiles when available; GM-006 and GM-007. Exception (maintainer decision, 2026-11-11): picture packs in the library keep their hidden-tile game, reached only from the menu |
-| G3 | Avoid pressure | No clock, score, penalty or automatic mismatch dismissal; easy exit; GM-002 |
+| G3 | Avoid pressure | No clock, score, penalty or automatic mismatch dismissal; easy exit; GM-002. Exception (product owner Tuấn, 2026-12-13): the Moments redesign turns a mismatched pair back after one second, and on face-down levels shows a new board face up for 2 s before it turns over |
 | P1 | Use selected pictures | System picker only; current collection bounded to 24 copies; GM-018 |
 | P2 | Reuse pictures offline | Normalized independent copies survive restart; GM-027 |
 | P3 | Control copies | Confirm removal; original library files untouched; GM-020 and GM-027 |
 | V1 | Simply look | One picture at a time with optional prompt, no completion requirement; GM-008 |
+| T1 | Choose a theme and the pictures (Moments) | Four theme cards at a time in a fixed order; one tap starts a game; the last game is two taps from Home; a style or the family photos turned off in the carer area is in no activity and nothing is deleted (product owner Tuấn, 2026-12-25; DESIGN.md › Choosing a theme) |
 | L1 | Retain included content | All eight packs bundled; preserve identities and old storage; GM-023 |
+| L2 | Living pictures work offline | The 16 full-set scenes with sound and movement (about 45 MB under `assets/live/`) ship inside the app; no download or network step (product owner Tuấn, 2026-12-14) |
 
 A story appearing here is not proof of full device verification. Import errors retain valid content. Corrupt manifests are not silently reset. Matching needs two different images; viewing can start with one. Starter illustrations must not be marketed as personal family photographs.
 

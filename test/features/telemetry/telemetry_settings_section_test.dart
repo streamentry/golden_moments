@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_home_page.dart';
@@ -7,6 +6,7 @@ import 'package:golden_moments/features/telemetry/app_telemetry.dart';
 import 'package:golden_moments/features/telemetry/data/telemetry_consent_store.dart';
 import 'package:golden_moments/features/telemetry/presentation/telemetry_settings_section.dart';
 import 'package:golden_moments/l10n/l10n.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -153,6 +153,8 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text(_title), findsOneWidget);
       expect(find.text('More help and privacy'), findsOneWidget);
-    });
+      // The redesigned Home has no guide sheet; there the switch is on the
+      // carer area's Privacy page (moments_carer_info_pages_test.dart).
+    }, skip: gmRedesign);
   });
 }

@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Words a person reads on screen, shared by several journeys.
 final Finder startGentleGame = find.text('Start a gentle game');

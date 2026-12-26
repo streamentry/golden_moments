@@ -1,6 +1,8 @@
 import 'dart:async';
 import 'dart:math' as math;
 
+import 'package:golden_moments/data/services/sound_service.dart';
+import 'package:golden_moments/shared/widgets/pressable.dart';
 /*
 ───────────────────────────────────────────────────────────────────────────────
  Golden Moments – design system implementation (Flutter)
@@ -18,9 +20,7 @@ import 'dart:math' as math;
 
 */
 
-import 'package:flutter/material.dart';
-import 'package:golden_moments/data/services/sound_service.dart';
-import 'package:golden_moments/shared/widgets/pressable.dart';
+import 'package:material_ui/material_ui.dart';
 
 ///////////////////////////////////////////////////////////////////////////////
 /// 1. COLOR TOKENS – “Golden Hour” (DESIGN.md › Colors)
@@ -873,3 +873,776 @@ extension GmAccessible on BuildContext {
 
 ///////////////////////////////////////////////////////////////////////////////
 /// See DESIGN.md › Components for usage.
+
+///////////////////////////////////////////////////////////////////////////////
+/// 7. MOMENTS REDESIGN  (behind GM_REDESIGN compile flag)
+///////////////////////////////////////////////////////////////////////////////
+// Activate with: flutter run -d <device> --dart-define=GM_REDESIGN=true
+// When false (default) the app looks exactly as before this PR.
+const bool gmRedesign = bool.fromEnvironment('GM_REDESIGN');
+
+/// Developer widget gallery (--dart-define=GM_GALLERY=true).
+/// Only active when [gmRedesign] is also true; never shipped.
+const bool gmGallery = bool.fromEnvironment('GM_GALLERY');
+
+/// Which half of the screen the Moments theme is being applied to.
+/// Player: dark forest-green surfaces, gold actions.
+/// Carer: warm parchment surfaces, forest-green actions.
+enum GmMomentsArea { player, carer }
+
+// ── Font families ──────────────────────────────────────────────────────────
+/// Atkinson Hyperlegible Next v2.001 (variable, OFL 1.1) – all UI text.
+const gmMFontFamily = 'Atkinson Hyperlegible Next';
+
+/// Charis SIL Bold (OFL 1.1) – display/scene-title role only.
+const gmMDisplayFontFamily = 'Charis SIL';
+
+// ── Dynamic Type caps ──────────────────────────────────────────────────────
+// Max rendered size (pt/dp/px) so play screens need not scroll at large text.
+// Apply at the widget level by clamping MediaQuery.textScaler per role.
+const double gmMTextFloor = 17; // no text is drawn smaller (moments-small)
+const double gmMCapDisplay = 47;
+const double gmMCapTitle = 34;
+const double gmMCapLead = 43;
+const double gmMCapButton = 29;
+const double gmMCapLabel = 26;
+const double gmMCapBody = 59; // body scales freely to aid legibility
+const double gmMCapSmall = 23;
+// Carer area: every role scales as far as body text does (59 / 19), so a title
+// is never smaller than the rows under it. Where one word would not fit the
+// line, the text stops at the size that fits it (never split mid-word).
+const double gmMCarerTextScaleMax = gmMCapBody / 19;
+// From this text scale a carer row puts its value under its title.
+const double gmMCarerStackedScale = 1.3;
+
+// ── Player area – standard ─────────────────────────────────────────────────
+const gmMPlayerSceneFade = Color(0xFF13422C); // page/scene background
+const gmMPlayerSheet = Color(0xFF1E5A39); // card / sheet surface
+const gmMPlayerSheetTexture = Color(0xFF155332); // inner texture layer
+const gmMPlayerRaised = Color(0xFF13422C); // raised element over sheet
+const gmMPlayerTile = Color(0xFF0F2B18); // tile face
+const gmMPlayerTileEdge = Color(0xFF001A08); // deep edge / ledge
+const gmMPlayerSelected = Color(0xFFFFFFFF); // selected ring / fill
+const gmMPlayerTextPrimary = Color(0xFFFFFFFF); // primary text on green
+const gmMPlayerTextSecondary = Color(0xFFFBF7E7); // secondary / caption
+const gmMPlayerTextOnLight = Color(0xFF0F2B18); // dark text on gold/white
+const gmMPlayerActionPrimary = Color(0xFFFFD86C); // gold button fill
+const gmMPlayerActionTexture = Color(0xFFF5CE62); // inner texture on button
+const gmMPlayerActionEdge = Color(0xFFF39430); // bottom ledge edge
+const gmMPlayerActionPressed = Color(0xFFFFECAC); // pressed / highlighted
+const gmMPlayerActionLabel = Color(0xFF0F2B18); // text on gold button
+const gmMPlayerSecondaryLine = Color(0xFFFBF7E7); // hairline / divider
+const gmMPlayerChip = Color(0xFF1E5A39); // chip background
+const gmMPlayerChipEdge = Color(0xFF13422C); // chip border
+const gmMPlayerMatchedBadge = Color(0xFFFFD86C); // match checkmark circle
+const gmMPlayerFocus = Color(0xFFFFD86C); // focus ring
+const gmMPlayerCardBack = Color(0xFF2C7444); // face-down card panel
+
+// ── Player area – high-contrast overrides ─────────────────────────────────
+const gmMPlayerSheetHc = Color(0xFF13422C);
+const gmMPlayerSheetTextureHc = Color(0xFF13422C);
+const gmMPlayerRaisedHc = Color(0xFF0F2B18);
+const gmMPlayerTextSecondaryHc = Color(0xFFFFFFFF);
+const gmMPlayerActionPrimaryHc = Color(0xFFFFECAC);
+const gmMPlayerActionTextureHc = Color(0xFFFFECAC);
+const gmMPlayerActionPressedHc = Color(0xFFFFF7CE);
+const gmMPlayerSecondaryLineHc = Color(0xFFFFFFFF);
+const gmMPlayerChipHc = Color(0xFF13422C);
+const gmMPlayerChipEdgeHc = Color(0xFF0F2B18);
+
+// ── Carer area – standard ──────────────────────────────────────────────────
+const gmMCarerBg = Color(0xFFFBF7E7); // warm parchment page
+const gmMCarerSurface = Color(0xFFFFFFFF); // card / sheet surface
+const gmMCarerText = Color(0xFF0F2B18); // primary text
+const gmMCarerTextSecondary = Color(0xFF4D4F3F); // caption / helper
+const gmMCarerBorder = Color(0xFF7C7C68); // resting border (≥3:1)
+const gmMCarerDivider = Color(0xFFE5DDBD); // section divider
+const gmMCarerAction = Color(0xFF1E5A39); // button / link fill
+const gmMCarerActionLabel = Color(0xFFFFFFFF); // text on green button
+const gmMCarerFocus = Color(0xFF9B4900); // focus ring
+const gmMCarerSelectedBg = Color(0xFFEFFCE2); // selected item highlight
+const gmMCarerError = Color(0xFF8F2D24); // error text / icon
+// First-run choice card ("Who will play?"): cream-gold all over with a
+// gold-brown line and ledge, as in the hi-fi. The words carry the meaning.
+const gmMCarerChoice = Color(0xFFF6E7B0);
+const gmMCarerChoicePressed = Color(0xFFEEDB97);
+const gmMCarerChoiceEdge = Color(0xFFE6D18A);
+
+// ── Carer area – high-contrast overrides ──────────────────────────────────
+const gmMCarerBgHc = Color(0xFFFFFFFF);
+const gmMCarerTextHc = Color(0xFF001A08);
+const gmMCarerTextSecondaryHc = Color(0xFF373A2C);
+const gmMCarerBorderHc = Color(0xFF4D4F3F);
+const gmMCarerDividerHc = Color(0xFF7C7C68);
+const gmMCarerActionHc = Color(0xFF13422C);
+const gmMCarerFocusHc = Color(0xFF0F2B18);
+const gmMCarerSelectedBgHc = Color(0xFFE0F6CB);
+const gmMCarerErrorHc = Color(0xFF7A231B);
+const gmMCarerChoiceEdgeHc = Color(0xFF4D4F3F);
+
+// ── Feedback (shared across both areas) ───────────────────────────────────
+const gmMFbErrorText = Color(0xFF8F2D24);
+const gmMFbErrorBg = Color(0xFFFBEAE6);
+const gmMFbWarningText = Color(0xFF5D2400);
+const gmMFbWarningBg = Color(0xFFFFF7CE);
+const gmMFbInfoText = Color(0xFF274B76);
+const gmMFbInfoBg = Color(0xFFE6EEF8);
+
+// Home activity marks: the small landscape print on the Picture pairs and
+// Look together tiles. Decoration only; the tile's words carry the meaning.
+const gmMMarkMat = Color(0xFFF4F8F1);
+const gmMMarkSky = Color(0xFFA9D19E);
+const gmMMarkSun = Color(0xFFD9602A);
+const gmMMarkHillBack = Color(0xFF4E8A50);
+const gmMMarkHillFront = Color(0xFF3B7444);
+
+// Foil: the one mark of a scene with its own sound and movement (board 54c).
+// Decoration only; the sound and movement speak for themselves.
+const gmMFoilLilac = Color(0xFFE9D4FF);
+const gmMFoilPink = Color(0xFFF6CDE8);
+const gmMFoilCream = Color(0xFFFFE7AA);
+const gmMFoilMint = Color(0xFFC8F3D6);
+const gmMFoilSky = Color(0xFFACD9F9);
+const gmMFoilSheen = Color(0xFF5FBFAE);
+const double gmMStrokeFoil = 3;
+const double gmMFoilSheenOpacity = 0.2;
+const double gmMRadiusFoilFrame = 40;
+const gmMFoilRimWhite = Color(0xFFF7FBFF); // the chrome highlight in the rim
+const double gmMFoilRim = 6; // the foil rim round a scene card
+// The light sweep of a foil scene card (holographic card): one 2.4 s pass,
+// then 6 s at rest. Stops under Reduce Motion. Tuấn, 2026-12-13.
+const int gmMDurationFoilSweep = 2400;
+const int gmMDurationFoilRest = 6000;
+// Strength of the light on the picture's foil print and on the rim, and
+// the width of the band as a share of the card's diagonal (Tuấn,
+// 2026-12-13: two thirds as wide as first built, light on the picture,
+// strong on the rim).
+const double gmMFoilSweepOpacity = 0.25;
+const double gmMFoilSweepRimOpacity = 0.8;
+const double gmMFoilSweepWidth = 1 / 3;
+// Only the picture's bright parts are "printed in foil" and catch the
+// light: fully from this brightness (0..1) plus the ramp, none below it.
+const double gmMFoilHoloFrom = 0.45;
+const double gmMFoilHoloRamp = 0.2;
+// The rainbow of the light passing over a foil scene card
+// (decoration, never a signal).
+const gmMFoilWashViolet = Color(0xFFB07CFF);
+const gmMFoilWashPink = Color(0xFFFF6FA8);
+const gmMFoilWashYellow = Color(0xFFFFD84D);
+const gmMFoilWashGreen = Color(0xFF6EE07A);
+const gmMFoilWashBlue = Color(0xFF4FC3F7);
+const double gmMFoilCardAspect = 1.1; // width : height of a foil scene card
+const double gmMFoilCardTitle = 28; // the scene name on a foil card (Charis)
+
+// ── Spacing (4pt grid) ─────────────────────────────────────────────────────
+const double gmMSheetMargin = 8;
+const double gmMSheetInset = 24;
+const double gmMBoxInset = 16;
+const double gmMStackTight = 8;
+const double gmMStack = 12;
+const double gmMSection = 20;
+const double gmMTileGap = 12;
+const double gmMTileInset = 8;
+// Picture pairs boards of 4 to 24 tiles: the frame around a tile's picture.
+const double gmMBoardTileInset = 4;
+// Four columns on a phone leave this gap.
+const double gmMBoardGapDense = 8;
+// Face-down card back (hi-fi 49): the lattice's spacing along a row and the
+// largest emblem disc.
+const double gmMCardBackLatticeStep = 18.3;
+const double gmMCardBackEmblem = 76;
+const double gmMChipInsetX = 16;
+const double gmMLedge = 4; // hard bottom edge on every Moments pressable block
+const double gmMButtonGap = 10; // icon-to-label gap in secondary buttons
+// Idle-hint fade for the other tiles: still clearly visible and tappable.
+const double gmMDimmedOpacity = 0.45;
+
+/// The least room under the last button of a screen with a Home bar: 20 above
+/// the bar, whose top edge is 13 from the bottom of the screen.
+const double gmMHomeBarRoom = 33;
+
+/// The heart on a picture card is drawn this large; it takes touches on 56.
+const double gmMHeartSize = 44;
+// The player's main button never stretches past this on a wide phone; on an
+// iPad every button is the full width of its (already narrow) column.
+const double gmMButtonMaxWidth = 400;
+// The player sheet never grows wider than this on iPad.
+const double gmMSheetMaxWidth = 640;
+
+// ── iPad layouts ───────────────────────────────────────────────────────────
+// A screen whose shortest side is at least this is a tablet.
+const double gmMTabletShortestSide = 600;
+// The carer area shows a list and a page side by side from this width.
+const double gmMSplitMinWidth = 820;
+// Portrait: the picture screens' sheet, centred at the bottom.
+const double gmMTabletSheetWidth = 560;
+// Landscape: the column on the right half of a picture screen.
+const double gmMTabletSideColumn = 480;
+// First-run form column.
+const double gmMFormMaxWidth = 600;
+// Landscape play: the instruction and the conversation idea beside the board.
+const double gmMIdeaColumn = 300;
+const double gmMTabletTileMaxPortrait = 320;
+const double gmMTabletTileMaxLandscape = 280;
+// Carer area: the list pane of the split view.
+const double gmMCarerListWidth = 380;
+// The bar at the start edge of the row whose page is open beside the list.
+const double gmMCarerCurrentBar = 4;
+// Theme chooser: a card's picture is square where there is room. On a small
+// phone the 46 high place of the name gives way until the picture is 88 tall,
+// then the picture down to 60; below that the page scrolls.
+const double gmMThemePictureMin = 60;
+const double gmMThemePictureTarget = 88;
+const double gmMThemeNameMin = 46;
+// Carer pages: the bar under the status bar that holds Back or Done, the
+// link centred in it.
+const double gmMCarerNavHeight = 60;
+// First-run choice card: its least height and the person's square, which
+// is taller than the card and stands on its bottom edge.
+const double gmMChoiceMinHeight = 128;
+const double gmMChoiceFigure = 148;
+// First-run interest tile: the picture band's height (the picture is shown
+// whole on cream inside it).
+const double gmMInterestPhoto = 104;
+// First-run style tile on a phone: the band its picture fills.
+const double gmMStylePhoto = 120;
+// Shade over the top of a scene so the status bar and chips stay legible.
+const double gmMSceneShadeOpacity = 0.6;
+// Player Home (hi-fi 2a): the scene shade under the status bar and the chip
+// (0.6 at the top, 0.2 at 8 %, gone at 16 % of the screen), then the
+// picture melts into the scene background: clear at half the screen, 0.55
+// at 68 %, solid at 84 %.
+const gmMHomeFadeStops = <double>[0, 0.08, 0.16, 0.5, 0.68, 0.84];
+const gmMHomeFadeAlphas = <double>[0.6, 0.2, 0, 0, 0.55, 1];
+// The height of a scene picture for its width. On a screen taller than that
+// (an iPhone) Home shows the whole picture at the top, and the fade follows
+// the picture: solid exactly at its bottom edge.
+const double gmMScenePictureAspect = 1.5;
+const gmMHomePictureFadeStops = <double>[0, 0.116, 0.232, 0.6, 0.8, 1];
+// A scene picture above content (break, picture moment; hi-fi 3b): a shade
+// as strong as [gmMSceneShadeOpacity] under the whole status bar, gone this
+// far below it.
+const double gmMPictureShadeFade = 44;
+// Under the status bar the picture is also blurred, strongest at the top
+// edge and easing to sharp just below the status bar (its height times
+// gmMSceneBlurReach): this many bands, each a little less blurred than the
+// one above.
+const double gmMSceneBlurSigma = 12;
+const int gmMSceneBlurBands = 8;
+const double gmMSceneBlurReach = 1.2;
+// The barrier behind a centred card (the iPad carer gate) dims the whole
+// screen, picture included, by this much.
+const double gmMScrimOpacity = 0.6;
+
+/// The scrim behind a carer question, over the carer text colour.
+const double gmMCarerScrimOpacity = 0.5;
+
+/// How much paper covers a hidden picture in the library.
+const double gmMHiddenVeilOpacity = 0.6;
+
+/// The soft edge under a question whose words scroll.
+const double gmMDialogFade = 56;
+
+/// A question keeps its buttons in view from this height up; lower, the
+/// whole card scrolls.
+const double gmMDialogPinnedMinHeight = 420;
+
+/// A carer row with a switch.
+const double gmMCarerSwitchRowHeight = 64;
+
+/// From this text size on, tiles stand one above the other.
+const double gmMStackTextScale = 1.5;
+
+/// iPad on its side: how far below the middle a held row of buttons ends.
+const double gmMTabletSideHold = 160;
+
+// ── Loading screen ─────────────────────────────────────────────────────────
+// The mark above the name, and where the bottom of the name sits above the
+// screen's bottom edge, per form factor (phone / iPad portrait / iPad
+// landscape). The native iOS launch screen pins the name at the same place,
+// so nothing moves when Flutter takes over.
+const double gmMLoadingMarkPhone = 104;
+const double gmMLoadingMarkTabletPortrait = 136;
+const double gmMLoadingMarkTabletLandscape = 120;
+const double gmMLoadingNameBottomPhone = 166;
+const double gmMLoadingNameBottomTabletPortrait = 199;
+const double gmMLoadingNameBottomTabletLandscape = 199;
+// The scene's fade, top to bottom, into the page green: stop positions and
+// the green's opacity at each (hi-fi 53, launch/SPEC.md).
+const gmMLoadingFadeStops = <double>[0, 0.08, 0.16, 0.42, 0.6, 0.76];
+const gmMLoadingFadeAlphas = <double>[0.6, 0.2, 0, 0, 0.7, 1];
+const gmMLoadingFadeStopsLandscape = <double>[0, 0.08, 0.16, 0.34, 0.56, 0.7];
+const gmMLoadingFadeAlphasLandscape = <double>[0.6, 0.2, 0, 0, 0.8, 1];
+// iPad sizes of the two text roles on this screen (DESIGN.md type roles).
+const double gmMTabletDisplaySize = 48;
+const double gmMTabletBodySize = 20;
+// Three pulsing dots: size, and the opacity of the lead, middle and last dot.
+// The brightness moves along them on a 1.6 s ease-in-out loop.
+const double gmMPulseDotSize = 8;
+const List<double> gmMPulseDotOpacities = [1, 0.55, 0.25];
+const int gmMPulseLoopMs = 1600;
+// Home's sheet slides up this far (a share of its own height) as it arrives.
+const double gmMSheetRiseOffset = 0.2;
+// Where the dots sit on a scene that is still being decoded: this far down
+// the picture, as an Alignment y (-1 top, 1 bottom).
+const double gmMScenePlaceholderDotsY = -0.5;
+
+// ── Radii ──────────────────────────────────────────────────────────────────
+const double gmMRadiusSheet = 48;
+const double gmMRadiusTile = 28;
+const double gmMRadiusTileImage = 20;
+// A board tile, and one narrower than gmMBoardTileSmallBelow.
+const double gmMRadiusBoardTile = 24;
+const double gmMRadiusBoardTileSmall = 18;
+const double gmMRadiusBox = 24;
+const double gmMRadiusThumb = 20;
+const double gmMThumbSize = 64;
+
+/// Pictures on the carer's cards are decoded for a card this wide.
+const double gmMCardDecodeWidth = 210;
+
+/// The least height a family photo keeps on a player screen; with less room
+/// the screen scrolls.
+const double gmMPhotoMinHeight = 224;
+
+/// The square photo on the Family photos tile above the scenes.
+const double gmMPhotosTilePicture = 112;
+
+/// Where an upright family photo is cropped to a board tile, from -1 (top) to
+/// 1 (bottom).
+const double gmMPhotoTileAlignY = -0.5;
+
+/// The square picture on the Today's pictures tile above them.
+const double gmMTodayTilePicture = 80;
+
+/// The box a family photo is shown whole in on its options page.
+const double gmMPhotoOptionsHeight = 240;
+
+/// "Make bigger" shows a family photo at least this many times larger, or as
+/// large as fills the screen when that is more.
+const double gmMPhotoBigger = 2;
+
+/// The large picture on a carer page about one picture, by the room there is.
+const double gmMCarerPictureHeight = 300;
+const double gmMCarerPictureHeightShort = 200;
+const double gmMCarerPictureHeightWide = 400;
+
+/// A screen lower than this (an iPhone SE) gets the short picture.
+const double gmMCarerShortScreen = 700;
+
+/// A carer page this wide shows three cards in a row, a narrower one two.
+const double gmMCarerThreeCardWidth = 560;
+const double gmMRadiusField = 16;
+// Buttons, chips and badges use StadiumBorder (pill = full radius).
+
+// ── Strokes ────────────────────────────────────────────────────────────────
+const double gmMStrokeHairline = 1;
+const double gmMStrokeControl = 2;
+const double gmMStrokeChoice = 1.5;
+const double gmMStrokeIcon = 2.5;
+const double gmMStrokeCarerRule = 4;
+const double gmMStrokeSelected = 4;
+// The dark line inside the white frame of the picked board tile.
+const double gmMStrokeSelectedInner = 3;
+const double gmMStrokeFocus = 4;
+const double gmMStrokeFocusGap = 3;
+
+// ── Sizes ──────────────────────────────────────────────────────────────────
+const double gmMTileMin = 120;
+const double gmMBadgeSize = 36;
+
+/// A board tile never gets smaller than this; then the page scrolls. The
+/// smallest supported iPhone shows 16 tiles at 62.
+const double gmMBoardTileMin = 56;
+const double gmMBoardTileSmallBelow = 100;
+const double gmMBoardBadgeSize = 28;
+const double gmMBoardBadgeIcon = 20;
+
+/// A phone lower than this (an iPhone SE) has closer spacing on a board.
+const double gmMBoardShortPhone = 700;
+const double gmMIconSize = 24;
+const double gmMPlayerIconSize = 28;
+
+// ── Motion ─────────────────────────────────────────────────────────────────
+const int gmMDurationFeedback = 150;
+const int gmMDurationTransition = 200;
+// Moments: how long a mismatched pair stays in view before it turns back on
+// its own, so the rule of the game shows itself (Tuấn, 2026-12-13).
+const int gmMDurationMismatchPause = 1000;
+// Moments, face-down levels: how long a new board shows its pictures before
+// it turns over on its own, whatever its size. A glimpse of how the game
+// goes, not time to memorise (product owner Tuấn, 2026-12-13).
+const int gmMDurationPreview = 2000;
+const Curve gmMCurve = Cubic(0.2, 0, 0, 1);
+// reduced-motion: 0ms, fades only (never translate/scale).
+
+// ── Text theme helper ──────────────────────────────────────────────────────
+TextTheme _gmMTextTheme(Color onSurface) {
+  // Atkinson ships as one variable font: fontWeight alone would make the
+  // engine fake bold, so the weight axis is set explicitly too.
+  TextStyle body(double size, FontWeight weight, double height) => TextStyle(
+    fontFamily: gmMFontFamily,
+    fontSize: size,
+    fontWeight: weight,
+    fontVariations: [FontVariation.weight(weight.value.toDouble())],
+    height: height,
+    color: onSurface,
+    letterSpacing: 0,
+  );
+  TextStyle display(double size, double height) => TextStyle(
+    fontFamily: gmMDisplayFontFamily,
+    fontFamilyFallback: const [gmMFontFamily],
+    fontSize: size,
+    fontWeight: FontWeight.w700,
+    height: height,
+    color: onSurface,
+    letterSpacing: 0,
+  );
+
+  return TextTheme(
+    // Charis SIL: scene/display titles only
+    displayLarge: display(40, 1.08), // moments-display
+    displayMedium: display(40, 1.08),
+    displaySmall: display(40, 1.08),
+    // Atkinson Bold: section and app-bar titles
+    headlineLarge: body(28, FontWeight.w700, 1.15), // moments-title
+    headlineMedium: body(28, FontWeight.w700, 1.15),
+    headlineSmall: body(24, FontWeight.w400, 1.3), // moments-lead
+    titleLarge: body(28, FontWeight.w700, 1.15), // moments-title
+    titleMedium: body(19, FontWeight.w700, 1.2), // moments-label
+    titleSmall: body(17, FontWeight.w700, 1.2), // moments-small (floor)
+    // Atkinson Regular: reading text
+    bodyLarge: body(19, FontWeight.w400, 1.35), // moments-body
+    bodyMedium: body(19, FontWeight.w400, 1.35),
+    bodySmall: body(17, FontWeight.w700, 1.2), // moments-small (floor)
+    // Atkinson Bold: interactive labels
+    labelLarge: body(22, FontWeight.w700, 1), // moments-button
+    labelMedium: body(19, FontWeight.w700, 1.2), // moments-label
+    labelSmall: body(17, FontWeight.w700, 1.2), // moments-small (floor)
+  );
+}
+
+// ── Theme builder ──────────────────────────────────────────────────────────
+
+/// Builds a Material [ThemeData] from the Moments design tokens.
+///
+/// [area] selects the player (dark forest-green) or carer (warm parchment)
+/// palette. [highContrast] applies the HC overrides documented in DESIGN.md.
+///
+/// The player area uses dark surfaces with gold actions; its ColorScheme
+/// brightness is [Brightness.dark]. The app always runs at
+/// [ThemeMode.light] — the dark-green player look is a design choice, not
+/// system dark mode. Carer DARK mode is deferred.
+ThemeData gmBuildMomentsTheme({
+  required bool highContrast,
+  required GmMomentsArea area,
+}) => switch (area) {
+  GmMomentsArea.player => _gmMPlayerTheme(highContrast: highContrast),
+  GmMomentsArea.carer => _gmMCarerTheme(highContrast: highContrast),
+};
+
+ThemeData _gmMPlayerTheme({required bool highContrast}) {
+  final sheet = highContrast ? gmMPlayerSheetHc : gmMPlayerSheet;
+  final actionPrimary = highContrast
+      ? gmMPlayerActionPrimaryHc
+      : gmMPlayerActionPrimary;
+  final actionPressed = highContrast
+      ? gmMPlayerActionPressedHc
+      : gmMPlayerActionPressed;
+  final textSecondary = highContrast
+      ? gmMPlayerTextSecondaryHc
+      : gmMPlayerTextSecondary;
+  final secondaryLine = highContrast
+      ? gmMPlayerSecondaryLineHc
+      : gmMPlayerSecondaryLine;
+  final raised = highContrast ? gmMPlayerRaisedHc : gmMPlayerRaised;
+  final chipEdge = highContrast ? gmMPlayerChipEdgeHc : gmMPlayerChipEdge;
+
+  final scheme = ColorScheme(
+    brightness: Brightness.dark,
+    primary: actionPrimary,
+    onPrimary: gmMPlayerActionLabel,
+    primaryContainer: actionPressed,
+    onPrimaryContainer: gmMPlayerActionLabel,
+    secondary: secondaryLine,
+    onSecondary: gmMPlayerTextOnLight,
+    secondaryContainer: raised,
+    onSecondaryContainer: gmMPlayerTextPrimary,
+    tertiary: gmMPlayerMatchedBadge,
+    onTertiary: gmMPlayerTextOnLight,
+    tertiaryContainer: gmMPlayerTile,
+    onTertiaryContainer: gmMPlayerTextPrimary,
+    error: gmMFbErrorText,
+    onError: Colors.white,
+    errorContainer: gmMFbErrorBg,
+    onErrorContainer: gmMFbErrorText,
+    surface: sheet,
+    onSurface: gmMPlayerTextPrimary,
+    onSurfaceVariant: textSecondary,
+    surfaceContainerLowest: gmMPlayerSceneFade,
+    surfaceContainerLow: gmMPlayerSceneFade,
+    surfaceContainer: sheet,
+    surfaceContainerHigh: raised,
+    surfaceContainerHighest: gmMPlayerTile,
+    outline: secondaryLine,
+    outlineVariant: chipEdge,
+    inverseSurface: gmMPlayerSelected,
+    onInverseSurface: gmMPlayerTextOnLight,
+    scrim: Colors.black,
+  );
+
+  final text = _gmMTextTheme(gmMPlayerTextPrimary);
+  const pill = StadiumBorder();
+  const buttonPadding = EdgeInsets.symmetric(
+    horizontal: gmMSheetInset,
+    vertical: gmMStackTight,
+  );
+
+  return ThemeData(
+    colorScheme: scheme,
+    fontFamily: gmMFontFamily,
+    useMaterial3: true,
+    textTheme: text,
+    scaffoldBackgroundColor: gmMPlayerSceneFade,
+    dividerColor: scheme.outlineVariant,
+    iconTheme: const IconThemeData(
+      color: gmMPlayerTextPrimary,
+      size: gmMPlayerIconSize,
+    ),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(
+        minimumSize: const Size(
+          gmMTileMin,
+          gmMTileMin,
+        ), // 120×64 player primary
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        minimumSize: const Size(gmMTileMin, 56),
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style:
+          OutlinedButton.styleFrom(
+            minimumSize: const Size(gmMTileMin, 56),
+            padding: buttonPadding,
+            textStyle: text.labelLarge,
+            foregroundColor: actionPrimary,
+            shape: pill,
+          ).copyWith(
+            side: WidgetStateProperty.resolveWith(
+              (states) => BorderSide(
+                width: gmMStrokeControl,
+                color: states.contains(WidgetState.disabled)
+                    ? scheme.onSurface.withValues(alpha: 0.24)
+                    : actionPrimary,
+              ),
+            ),
+          ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        minimumSize: const Size(gmMTileMin, 56),
+        padding: const EdgeInsets.symmetric(horizontal: gmMBoxInset),
+        textStyle: text.labelLarge,
+        foregroundColor: actionPrimary,
+        shape: pill,
+      ),
+    ),
+    chipTheme: ChipThemeData(
+      labelStyle: text.labelMedium,
+      backgroundColor: highContrast ? gmMPlayerChipHc : gmMPlayerChip,
+      selectedColor: actionPressed,
+      checkmarkColor: gmMPlayerActionLabel,
+      side: BorderSide(color: chipEdge, width: gmMStrokeControl),
+      shape: const StadiumBorder(),
+      padding: const EdgeInsets.symmetric(horizontal: gmMChipInsetX),
+    ),
+    cardTheme: CardThemeData(
+      color: sheet,
+      surfaceTintColor: Colors.transparent,
+      shadowColor: Colors.transparent,
+      elevation: 0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(gmMRadiusTile),
+        side: BorderSide(color: chipEdge),
+      ),
+    ),
+  );
+}
+
+ThemeData _gmMCarerTheme({required bool highContrast}) {
+  final bg = highContrast ? gmMCarerBgHc : gmMCarerBg;
+  final carerText = highContrast ? gmMCarerTextHc : gmMCarerText;
+  final textSecondary = highContrast
+      ? gmMCarerTextSecondaryHc
+      : gmMCarerTextSecondary;
+  final border = highContrast ? gmMCarerBorderHc : gmMCarerBorder;
+  final divider = highContrast ? gmMCarerDividerHc : gmMCarerDivider;
+  final action = highContrast ? gmMCarerActionHc : gmMCarerAction;
+  final error = highContrast ? gmMCarerErrorHc : gmMCarerError;
+  final selectedBg = highContrast ? gmMCarerSelectedBgHc : gmMCarerSelectedBg;
+  final focus = highContrast ? gmMCarerFocusHc : gmMCarerFocus;
+  final choiceEdge = highContrast ? gmMCarerChoiceEdgeHc : gmMCarerChoiceEdge;
+
+  final scheme = ColorScheme(
+    brightness: Brightness.light,
+    primary: action,
+    onPrimary: gmMCarerActionLabel,
+    primaryContainer: selectedBg,
+    onPrimaryContainer: carerText,
+    secondary: focus,
+    onSecondary: gmMCarerActionLabel,
+    secondaryContainer: selectedBg,
+    onSecondaryContainer: carerText,
+    tertiary: gmMFbInfoText,
+    onTertiary: Colors.white,
+    tertiaryContainer: gmMFbInfoBg,
+    onTertiaryContainer: gmMFbInfoText,
+    error: error,
+    onError: Colors.white,
+    errorContainer: gmMFbErrorBg,
+    onErrorContainer: error,
+    surface: gmMCarerSurface,
+    // The first-run choice card: fill, pressed fill and its line and ledge.
+    secondaryFixed: gmMCarerChoice,
+    secondaryFixedDim: gmMCarerChoicePressed,
+    onSecondaryFixedVariant: choiceEdge,
+    onSurface: carerText,
+    onSurfaceVariant: textSecondary,
+    surfaceContainerLowest: bg,
+    surfaceContainerLow: bg,
+    surfaceContainer: gmMCarerSurface,
+    surfaceContainerHigh: gmMCarerSurface,
+    surfaceContainerHighest: selectedBg,
+    outline: border,
+    outlineVariant: divider,
+    inverseSurface: carerText,
+    onInverseSurface: bg,
+    scrim: Colors.black,
+  );
+
+  final text = _gmMTextTheme(carerText);
+  const pill = StadiumBorder();
+  const buttonPadding = EdgeInsets.symmetric(
+    horizontal: gmMSheetInset,
+    vertical: gmMStackTight,
+  );
+
+  return ThemeData(
+    colorScheme: scheme,
+    fontFamily: gmMFontFamily,
+    useMaterial3: true,
+    textTheme: text,
+    scaffoldBackgroundColor: bg,
+    dividerColor: divider,
+    // As the hi-fi: a green track when on, the resting border colour when
+    // off (>=3:1 on white), a white knob, no extra outline. Shown as the
+    // platform's own switch (Switch.adaptive) on iOS.
+    switchTheme: SwitchThemeData(
+      thumbColor: const WidgetStatePropertyAll(gmMCarerSurface),
+      trackColor: WidgetStateProperty.resolveWith(
+        (states) => states.contains(WidgetState.selected) ? action : border,
+      ),
+      trackOutlineColor: const WidgetStatePropertyAll(Colors.transparent),
+    ),
+    iconTheme: IconThemeData(color: carerText, size: gmMIconSize),
+    appBarTheme: AppBarTheme(
+      backgroundColor: WidgetStateColor.resolveWith(
+        (states) =>
+            states.contains(WidgetState.scrolledUnder) ? gmMCarerSurface : bg,
+      ),
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      scrolledUnderElevation: 0,
+      toolbarHeight: gmTargetHero,
+      iconTheme: IconThemeData(color: carerText, size: gmMIconSize),
+      actionsIconTheme: IconThemeData(color: carerText, size: gmMIconSize),
+      titleTextStyle: text.titleLarge,
+    ),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(
+        minimumSize: const Size(gmTargetMin * 2, 56),
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        minimumSize: const Size(gmTargetMin * 2, 56),
+        padding: buttonPadding,
+        textStyle: text.labelLarge,
+        shape: pill,
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style:
+          OutlinedButton.styleFrom(
+            minimumSize: const Size(gmTargetMin * 2, 56),
+            padding: buttonPadding,
+            textStyle: text.labelLarge,
+            foregroundColor: action,
+            shape: pill,
+          ).copyWith(
+            side: WidgetStateProperty.resolveWith(
+              (states) => BorderSide(
+                width: gmMStrokeControl,
+                color: states.contains(WidgetState.disabled)
+                    ? scheme.onSurface.withValues(alpha: 0.24)
+                    : action,
+              ),
+            ),
+          ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        minimumSize: const Size(gmTargetMin, 56),
+        padding: const EdgeInsets.symmetric(horizontal: gmMBoxInset),
+        textStyle: text.labelLarge,
+        foregroundColor: action,
+        shape: pill,
+      ),
+    ),
+    chipTheme: ChipThemeData(
+      labelStyle: text.labelMedium,
+      backgroundColor: bg,
+      selectedColor: selectedBg,
+      checkmarkColor: carerText,
+      side: BorderSide(color: border),
+      shape: const StadiumBorder(),
+      padding: const EdgeInsets.symmetric(horizontal: gmMChipInsetX),
+    ),
+    cardTheme: CardThemeData(
+      color: gmMCarerSurface,
+      surfaceTintColor: Colors.transparent,
+      shadowColor: Colors.transparent,
+      elevation: 0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(gmMRadiusBox),
+        side: BorderSide(color: border),
+      ),
+    ),
+    dialogTheme: DialogThemeData(
+      insetPadding: const EdgeInsets.symmetric(
+        horizontal: gmMBoxInset,
+        vertical: gmMSheetInset,
+      ),
+      backgroundColor: gmMCarerSurface,
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      titleTextStyle: text.headlineSmall,
+      contentTextStyle: text.bodyLarge,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(gmMRadiusSheet),
+      ),
+    ),
+  );
+}

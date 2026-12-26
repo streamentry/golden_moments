@@ -8,6 +8,8 @@ import 'package:golden_moments/data/models/sound_setting.dart';
 import 'package:golden_moments/data/services/sound_service.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/high_contrast_setting.dart';
+import 'package:golden_moments/features/live_scene/live_scene_pilot.dart';
+import 'package:golden_moments/features/live_scene/live_scene_spec.dart';
 import 'package:golden_moments/features/telemetry/app_telemetry.dart';
 import 'package:golden_moments/features/telemetry/presentation/telemetry_lifecycle.dart';
 import 'package:golden_moments/l10n/app_language.dart';
@@ -44,6 +46,16 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
       await SoundService().initialize(soundSettings);
     } on Object {
       log('Optional sound initialization unavailable.');
+    }
+  }
+
+  // Which scenes have a living picture: read from the bundled asset
+  // manifest, never the network.
+  if (gmLiveScene) {
+    try {
+      await LiveSceneCatalog.load();
+    } on Object {
+      log('Living pictures unavailable.');
     }
   }
 

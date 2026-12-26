@@ -1,42 +1,44 @@
 name: golden_moments
 description: Gentle shared photo activities with offline starter games and selected family photos.
-version: 1.11.0+15
+version: 1.12.0+19
 publish_to: none
 
 environment:
-  sdk: ^3.13.5
-  flutter: ">=3.47.7"
+  sdk: ^3.14.3
+  flutter: ">=3.50.3"
 
 dependencies:
-  audioplayers: ^6.5.0
-  bloc: ^9.0.0
+  audioplayers: ^6.8.1
+  bloc: ^9.2.3
   crypto: ^3.0.8
+  cupertino_ui: ^1.1.8
   equatable: ^3.0.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.3
   flutter_localizations:
     sdk: flutter
   image_picker: ^1.2.4
-  intl: ^0.20.2
-  path_provider: ^2.1.4
-  provider: ^6.1.5
+  intl: ^0.20.3
+  material_ui: ^1.13.0
+  path_provider: ^2.1.6
+  provider: ^6.1.6
   runlumi_telemetry:
     path: packages/runlumi_telemetry
   share_plus: ^13.3.1
-  shared_preferences: ^2.2.3
+  shared_preferences: ^2.5.6
   url_launcher: ^6.3.3
 
 dev_dependencies:
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.2
   flutter_launcher_icons: ^0.14.4
-  flutter_native_splash: ^2.4.1
+  flutter_native_splash: ^2.4.8
   flutter_test:
     sdk: flutter
   integration_test:
     sdk: flutter
   mocktail: ^1.0.5
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 flutter:
   # Plugins link through CocoaPods (ios/Podfile). This Flutter turns Swift
@@ -60,18 +62,60 @@ flutter:
       fonts:
         - asset: assets/fonts/Fraunces-Bold.ttf
           weight: 700
+    # Moments redesign fonts (behind GM_REDESIGN compile flag; legacy
+    # Roboto/Fraunces remain for the default build).
+    # Atkinson Hyperlegible Next v2.001 variable font (OFL 1.1).
+    - family: Atkinson Hyperlegible Next
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf
+    # Charis SIL Bold (OFL 1.1) – display/scene-title role only.
+    - family: Charis SIL
+      fonts:
+        - asset: assets/fonts/Charis-Bold.ttf
+          weight: 700
   assets:
     - assets/data/
     # Picture-pack text per app language (docs/engineering/localization.md).
     - assets/data/i18n/
     - assets/fonts/Roboto_LICENSE.txt
     - assets/fonts/Fraunces_LICENSE.txt
+    - assets/fonts/AtkinsonHyperlegibleNext_LICENSE.txt
+    - assets/fonts/Charis_LICENSE.txt
     - assets/images/catalog/
     # Drawings shared with the website (site/scripts/export-pictures.mjs).
     - assets/images/pictures/
     # More drawings in the same style, made with the Codex CLI image tool.
     - assets/images/illustrations/
+    # Moments redesign scenes (docs/specs/asset-provenance.json).
+    - assets/images/moments/
+    - assets/images/scenes/
+    # AI-generated, photo-like pictures (docs/photo-style-image-sources.json).
+    - assets/images/photo_style/
+    # The old days: AI-generated as well (docs/old-days-image-sources.json).
+    - assets/images/old_days/
+    # Behind Home, AI-generated as well (docs/home-image-sources.json).
+    - assets/images/home/
     - assets/sounds/
+    # Living picture of Rocky bay (Moments, scenes with sound and movement).
+    - assets/live/animals-pond/
+    - assets/live/animals-safari/
+    - assets/live/garden-mountain/
+    - assets/live/garden-pond/
+    - assets/live/home-laundry/
+    - assets/live/home-porch/
+    - assets/live/kitchen-fifties/
+    - assets/live/kitchen-seaside/
+    - assets/live/music-bandstand/
+    - assets/live/music-hall/
+    - assets/live/travel-station/
+    - assets/live/work-carpenter/
+    - assets/live/work-farm/
+    - assets/live/seaside-bay/
+    - assets/live/seaside-pier/
+    - assets/live/travel-ferry/
+  shaders:
+    - shaders/live_sea.frag
+    - shaders/live_shore.frag
 
 flutter_launcher_icons:
   android: "launcher_icon"
@@ -81,7 +125,9 @@ flutter_launcher_icons:
 
 flutter_native_splash:
   android: true
-  ios: true
+  # iOS has its own launch screen (ios/Runner/Base.lproj/LaunchScreen.storyboard,
+  # hi-fi 53): the Home scene with the mark and the name. Do not regenerate it.
+  ios: false
   web: false
   color: "#FFF5DE"
   image: assets/icons/app_icon_padded.png

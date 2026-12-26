@@ -1,21 +1,14 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/gentle_game_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_collection_page.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/photo_together_page.dart';
 import 'package:golden_moments/features/today/data/today_notes.dart';
+import 'package:golden_moments/features/today/presentation/today_words.dart';
 import 'package:golden_moments/l10n/l10n.dart';
-import 'package:share_plus/share_plus.dart';
-
-/// Hands the notes to the system share sheet; replaceable in tests.
-typedef ShareNotes = Future<void> Function(String text, String subject);
-
-Future<void> _shareWithSystem(String text, String subject) async {
-  await SharePlus.instance.share(ShareParams(text: text, subject: subject));
-}
+import 'package:material_ui/material_ui.dart';
 
 /// "What is hardest today?" for the family caregiver (the website's /today/
 /// in the app): one hard moment, three things to try, when to get help, one
@@ -24,7 +17,7 @@ Future<void> _shareWithSystem(String text, String subject) async {
 class TodayPage extends StatefulWidget {
   const new({
     this.store = const TodayNotesStore(),
-    this.share = _shareWithSystem,
+    this.share = shareNotesWithSystem,
     this.clock = DateTime.now,
     super.key,
   });
@@ -36,9 +29,6 @@ class TodayPage extends StatefulWidget {
   @override
   State<TodayPage> createState() => _TodayPageState();
 }
-
-/// Words for one situation, in the app's language.
-typedef _Words = ({String label, List<String> tries, String help});
 
 class _TodayPageState extends State<TodayPage> {
   final GlobalKey _answerKey = GlobalKey();
@@ -117,69 +107,6 @@ class _TodayPageState extends State<TodayPage> {
     if (mounted) _text.clear();
   }
 
-  static _Words _words(Situation s, AppLocalizations l10n) => switch (s) {
-    Situation.goHome => (
-      label: l10n.todayGoHome,
-      tries: [l10n.todayGoHomeTry1, l10n.todayGoHomeTry2, l10n.todayGoHomeTry3],
-      help: l10n.todayHelpDoctor,
-    ),
-    Situation.sameQuestion => (
-      label: l10n.todaySameQuestion,
-      tries: [
-        l10n.todaySameQuestionTry1,
-        l10n.todaySameQuestionTry2,
-        l10n.todaySameQuestionTry3,
-      ],
-      help: l10n.todayHelpDoctor,
-    ),
-    Situation.saysNo => (
-      label: l10n.todaySaysNo,
-      tries: [l10n.todaySaysNoTry1, l10n.todaySaysNoTry2, l10n.todaySaysNoTry3],
-      help: l10n.todayHelpDoctor,
-    ),
-    Situation.lateDay => (
-      label: l10n.todayLateDay,
-      tries: [
-        l10n.todayLateDayTry1,
-        l10n.todayLateDayTry2,
-        l10n.todayLateDayTry3,
-      ],
-      help: l10n.todayHelpDoctor,
-    ),
-    Situation.nothingToDo => (
-      label: l10n.todayNothingToDo,
-      tries: [
-        l10n.todayNothingToDoTry1,
-        l10n.todayNothingToDoTry2,
-        l10n.todayNothingToDoTry3,
-      ],
-      help: l10n.todayHelpDoctor,
-    ),
-    Situation.hardToTalk => (
-      label: l10n.todayHardToTalk,
-      tries: [
-        l10n.todayHardToTalkTry1,
-        l10n.todayHardToTalkTry2,
-        l10n.todayHardToTalkTry3,
-      ],
-      help: l10n.todayHelpDoctor,
-    ),
-    Situation.visit => (
-      label: l10n.todayVisit,
-      tries: [l10n.todayVisitTry1, l10n.todayVisitTry2, l10n.todayVisitTry3],
-      help: l10n.todayHelpVisit,
-    ),
-    Situation.wornOut => (
-      label: l10n.todayWornOut,
-      tries: [
-        l10n.todayWornOutTry1,
-        l10n.todayWornOutTry2,
-        l10n.todayWornOutTry3,
-      ],
-      help: l10n.todayHelpCrisis,
-    ),
-  };
-
   /// One activity already in the app, or none when the moment is the
   /// caregiver's own.
   static ({String label, IconData icon, Widget Function() page})? _activity(
@@ -204,12 +131,6 @@ class _TodayPageState extends State<TodayPage> {
     Situation.wornOut => null,
   };
 
-  String _outcomeLabel(Outcome o, AppLocalizations l10n) => switch (o) {
-    Outcome.helped => l10n.todayOutcomeHelped,
-    Outcome.notReally => l10n.todayOutcomeNotReally,
-    Outcome.notTried => l10n.todayOutcomeNotTried,
-  };
-
   String _dayLabel(String day) {
     final parsed = DateTime.tryParse(day);
     return parsed == null
@@ -219,8 +140,8 @@ class _TodayPageState extends State<TodayPage> {
 
   String _noteLine(TodayNote n, AppLocalizations l10n) {
     final words =
-        '${_words(n.situation, l10n).label}: '
-        '${_outcomeLabel(n.outcome, l10n)}';
+        '${situationWords(n.situation, l10n).label}: '
+        '${outcomeLabel(n.outcome, l10n)}';
     return n.text.isEmpty ? words : '$words. ${n.text}';
   }
 
@@ -269,7 +190,7 @@ class _TodayPageState extends State<TodayPage> {
                 const SizedBox(height: gmSpaceLg),
                 for (final s in Situation.values) ...[
                   _SituationButton(
-                    label: _words(s, l10n).label,
+                    label: situationWords(s, l10n).label,
                     selected: s == chosen,
                     onPressed: () => _choose(s),
                   ),
@@ -278,7 +199,7 @@ class _TodayPageState extends State<TodayPage> {
                 if (chosen != null)
                   _Answer(
                     key: _answerKey,
-                    words: _words(chosen, l10n),
+                    words: situationWords(chosen, l10n),
                     activity: _activity(chosen, l10n),
                     heading: heading,
                     onOpen: (page) => Navigator.of(context)
@@ -288,7 +209,7 @@ class _TodayPageState extends State<TodayPage> {
                       for (final o in Outcome.values)
                         OutlinedButton(
                           onPressed: _saving ? null : () => _record(o),
-                          child: Text(_outcomeLabel(o, l10n)),
+                          child: Text(outcomeLabel(o, l10n)),
                         ),
                     ],
                   ),
@@ -403,7 +324,7 @@ class _Answer extends StatelessWidget {
     super.key,
   });
 
-  final _Words words;
+  final SituationWords words;
   final ({String label, IconData icon, Widget Function() page})? activity;
   final Widget Function(String text, {TextStyle? style}) heading;
   final void Function(Widget Function() page) onOpen;

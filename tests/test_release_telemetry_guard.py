@@ -81,6 +81,20 @@ class ReleaseBuildScriptTests(unittest.TestCase):
         self.assertIn('--release', result.stderr)
         self.assertIn('--flavor production', result.stderr)
 
+    def test_ios_store_builds_carry_the_redesign_and_android_does_not(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        flutter = Path(tmp.name) / 'flutter'
+        flutter.write_text('#!/bin/sh\necho "$*"\n')
+        flutter.chmod(0o755)
+        for target, carried in (('ipa', True), ('ios-config', True),
+                                ('android', False)):
+            with self.subTest(target=target):
+                result = run(target, env=GOOD, path_extra=tmp.name)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(
+                    '--dart-define=GM_REDESIGN=true' in result.stdout, carried)
+
     def test_script_never_prints_the_values(self):
         text = SCRIPT.read_text()
         for line in text.splitlines():
