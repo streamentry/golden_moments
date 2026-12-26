@@ -1141,13 +1141,13 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
 - **Family photos** are a card of the theme chooser when at least two photos are shown and
   they are not turned off in Picture styles; a hidden photo is never used. The board is the largest size up to
   the chosen one that the photos can fill, and the chosen size stays saved. It never tests
-  who anybody is: no caption or description on the board, on the end screen or for a screen
+  who anybody is: no caption or description on the board, beside a large photo, on the end screen or for a screen
   reader, at any size. A tile speaks "Family photo 2, tile 5". A photo fills its square
   tile; an upright one is cropped around a point a little above its middle
   (`gmMPhotoTileAlignY`, -0.5), where faces mostly are. A photo that cannot be read any
   more is taken off an untouched board; once play has begun its pair is set aside as found,
-  so the round can always end. The end screen shows one of the photos, whole, in a frame of
-  its own shape. Photos are only read (product owner Tuấn, 2026-12-24).
+  so the round can always end. The photo between the rounds and at the end is whole, in a
+  frame of its own shape. Photos are only read (product owner Tuấn, 2026-12-24).
 
 ### Choosing a theme
 
@@ -1173,14 +1173,28 @@ Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one choo
   first.
 - **More themes** swaps the cards in place and reads First themes on the last ones. Cards,
   button and Play again stay where they are, also when the last group has fewer cards.
-- **Play again** (Picture pairs) appears between the cards and More themes once a round was
+- **Play again** (Picture pairs) appears between the cards and More themes once a board was
   played: always the last game in the style it was played in, whichever style is selected.
   Until then More themes stands right under the cards. When the style is off or has no pictures the next one is used; when
   the theme has none left the card is not shown.
 - **A tap on a theme starts it** in the selected style. One
-  round has one style. Painted opens a painted scene of the theme with its three rounds, never
+  game has one style. Painted opens a painted scene of the theme with its three rounds, never
   a hidden one, and another scene the next time.
-- **The end of a round** has Play again (gold), then Themes and Pictures in one row. Pictures
+- **Three rounds in every style** (`MomentsPictureRoundsPage`; product owner Tuấn, 2026-12-26).
+  Photo-style, Simple, The old days and family photos play as a painted scene does, on the same
+  screens: a board, then one of its pictures large with its name, a conversation idea and Next
+  round; a board of other pictures and one of those; then one picture as large as it fits, with
+  no name, and Done. Pictures are whole, never cropped. A family photo has no name in any round.
+  - Pictures not yet shown in the game come first, before those also the ones the game before
+    did not have. One comes back only when the theme has too few: the board is never made
+    smaller to avoid it. The last picture is not one already shown large while there is another.
+  - The old days keeps one region through all three rounds.
+  - Take a break works in every step. Opened again, a game starts at round 1; a board left
+    unfinished comes back in its own round without a question, as in a painted scene. A board
+    saved by an earlier version is round 1.
+  - The last game is saved with the first finished board, and History gets one day at the end,
+    not one for each round.
+- **The end of a game** has Play again (gold), then Themes and Pictures in one row. Pictures
   opens "Which pictures?": the styles that are on and have pictures for this theme, "Just
   played" on the current one. It changes this game, not the carer's setting. With one style,
   for family photos and for The old days (its themes belong to no other style), there is no
