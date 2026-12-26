@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
@@ -15,6 +16,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 const MomentsPictureStyle _photo = MomentsPictureStyle.photo;
 const MomentsPictureStyle _simple = MomentsPictureStyle.simple;
 const MomentsPictureStyle _painted = MomentsPictureStyle.painted;
+const MomentsPictureStyle _oldDays = MomentsPictureStyle.oldDays;
 
 MomentsPictureStyles _off(Set<MomentsPictureStyle> off) =>
     MomentsPictureStyles(off: off);
@@ -30,12 +32,13 @@ void main() {
   group('the styles', () {
     test('all are on until a carer says otherwise, Photo-style first', () {
       const styles = MomentsPictureStyles();
-      expect(styles.enabled, [_photo, _simple, _painted]);
+      expect(styles.enabled, [_photo, _simple, _painted, _oldDays]);
+      expect(styles.places, MomentsOldDaysPlaces.mix);
       expect(styles.familyPhotos, isTrue);
     });
 
     test('one style always stays on', () {
-      final styles = _off({_photo, _simple});
+      final styles = _off({_photo, _simple, _oldDays});
       expect(styles.mayTurnOff(_painted), isFalse);
       expect(styles.withStyle(_painted, on: false), styles);
       expect(styles.withStyle(_painted, on: false).enabled, [_painted]);
@@ -48,7 +51,7 @@ void main() {
             .withStyle(_painted, on: false)
             .withStyle(_painted, on: true)
             .enabled,
-        [_painted, _photo, _simple],
+        [_painted, _photo, _simple, _oldDays],
       );
     });
 
@@ -59,12 +62,19 @@ void main() {
           (now) => now
               .withFirst({_simple})
               .withStyle(_painted, on: false)
-              .withFamilyPhotos(on: false),
+              .withFamilyPhotos(on: false)
+              .withPlaces(MomentsOldDaysPlaces.asia),
         ),
         isTrue,
       );
       final read = await store.load();
-      expect(read.enabled, [_simple, _photo]);
+      expect(read.enabled, [_simple, _photo, _oldDays]);
+      expect(read.places, MomentsOldDaysPlaces.asia);
+      // Every change keeps the rest.
+      expect(
+        read.withFirst({_photo}).withStyle(_photo, on: false).places,
+        MomentsOldDaysPlaces.asia,
+      );
       expect(read.familyPhotos, isFalse);
     });
 
@@ -74,9 +84,19 @@ void main() {
       ('{"off":["photo","simple","painted"]}', MomentsPictureStyle.values),
       (
         '{"order":["later","painted"],"off":["x"]}',
-        [_painted, _photo, _simple],
+        [_painted, _photo, _simple, _oldDays],
       ),
-      ('{"order":"painted","off":["photo"]}', [_simple, _painted]),
+      ('{"order":"painted","off":["photo"]}', [_simple, _painted, _oldDays]),
+      (
+        '{"order":["photo","simple","painted","oldDays"],'
+            '"off":["photo","simple","painted"],"places":"moon"}',
+        [_oldDays],
+      ),
+      (
+        '{"order":["photo","simple","painted","oldDays"],'
+            '"off":["photo","simple","painted","oldDays"]}',
+        MomentsPictureStyle.values,
+      ),
     ]) {
       test('$saved never leaves a screen empty', () async {
         SharedPreferences.setMockInitialValues({
@@ -163,6 +183,71 @@ void main() {
       });
     }
 
+    test('a record of an earlier build keeps its order, what is off and '
+        'whether it was chosen; The old days joins at the end', () async {
+      for (final (saved, enabled, chosen) in [
+        (
+          '"order":["simple","painted","photo"],"off":["painted"]',
+          [_simple, _photo, _oldDays],
+          true,
+        ),
+        (
+          '"order":["photo","simple","painted"],"off":["photo"]',
+          [_simple, _painted, _oldDays],
+          false,
+        ),
+        (
+          '"order":["photo","simple","painted"],"off":[],"chosen":true',
+          [_photo, _simple, _painted, _oldDays],
+          true,
+        ),
+      ]) {
+        SharedPreferences.setMockInitialValues({
+          PictureStylesStore.storageKey: '{"v":1,$saved,"family":false}',
+        });
+        final read = await const PictureStylesStore().load();
+        expect(read.enabled, enabled);
+        expect(read.chosen, chosen);
+        expect(read.familyPhotos, isFalse);
+        expect(read.places, MomentsOldDaysPlaces.mix);
+      }
+      SharedPreferences.setMockInitialValues({
+        LastGameStore.storageKey: '{"v":1,"theme":"music","style":"simple"}',
+      });
+      final last = (await const LastGameStore().load())!;
+      expect((last.themeId, last.style), ('music', _simple));
+    });
+
+    test('is a theme of The old days only when it comes first', () {
+      List<String> themes(MomentsPictureStyles styles) => [
+        for (final t in MomentsAvailablePictures(
+          styles,
+          momentsScenes,
+        ).startThemes())
+          t.theme.id,
+      ];
+      const old = [
+        'old-days-home',
+        'old-days-travel',
+        'old-days-streets',
+        'old-days-music',
+      ];
+      expect(themes(none.withFirst({_oldDays})), old);
+      expect(themes(_off({_photo, _simple, _painted})), old);
+      expect(themes(none.withFirst({_photo})), isNot(contains(old.first)));
+      expect(themes(_off({_painted})), isNot(contains(old.first)));
+      for (var day = 1; day < 9; day++) {
+        final pictures = momentsDaySinglePictures(
+          DateTime(2026, 12, day),
+          MomentsAvailablePictures(none.withFirst({_oldDays}), momentsScenes),
+        );
+        expect(pictures, hasLength(momentsDailyCount));
+        expect({
+          for (final p in pictures) p.image.assetName.contains('-asia-'),
+        }, hasLength(1));
+      }
+    });
+
     for (final style in [_photo, _simple]) {
       test('has only themes with ${style.name} pictures once it is chosen', () {
         final themes = MomentsAvailablePictures(
@@ -201,10 +286,11 @@ void main() {
     for (final style in MomentsPictureStyle.values) {
       test('with only ${style.name} on every theme offered is of that style '
           'and there are at least four', () {
-        final themes = MomentsAvailablePictures(
+        final available = MomentsAvailablePictures(
           _off({...MomentsPictureStyle.values}..remove(style)),
           momentsScenes,
-        ).themes();
+        );
+        final themes = [...available.themes(), ...available.oldDaysThemes];
         expect(themes.length, greaterThanOrEqualTo(4));
         for (final theme in themes) {
           expect(theme.styles, [style]);

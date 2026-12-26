@@ -208,6 +208,7 @@ class _Pressable extends StatefulWidget {
     this.padding = EdgeInsets.zero,
     this.ringInside = false,
     this.selected,
+    this.exclusive = false,
     this.toggled,
     this.semanticsLabel,
     this.excludeChildSemantics = false,
@@ -232,6 +233,9 @@ class _Pressable extends StatefulWidget {
   /// Draws the focus ring inside the block (rows inside a clipped card).
   final bool ringInside;
   final bool? selected;
+
+  /// One of a few of which only one is [selected].
+  final bool exclusive;
 
   /// Set for a switch: it is announced as on or off, not as a button.
   final bool? toggled;
@@ -379,6 +383,7 @@ class _PressableState extends State<_Pressable>
       button: widget.toggled == null,
       enabled: enabled,
       selected: widget.selected,
+      inMutuallyExclusiveGroup: widget.exclusive ? true : null,
       toggled: widget.toggled,
       label: widget.semanticsLabel,
       excludeSemantics: widget.excludeChildSemantics,
@@ -1582,6 +1587,7 @@ class MomentsThemeCard extends StatelessWidget {
     this.labelLines = 2,
     this.pictureHeight,
     this.labelHeight = 0,
+    this.labelSize,
     this.wholePicture = false,
     this.note,
     this.semanticsLabel,
@@ -1595,6 +1601,9 @@ class MomentsThemeCard extends StatelessWidget {
 
   /// The least room for the name.
   final double labelHeight;
+
+  /// The size of the name; the usual one when null.
+  final double? labelSize;
 
   /// Shows a drawing whole where [pictureHeight] would cut it.
   final bool wholePicture;
@@ -1625,6 +1634,7 @@ class MomentsThemeCard extends StatelessWidget {
     final note = this.note;
     final labelStyle = Theme.of(context).textTheme.titleMedium?.copyWith(
       color: note == null ? scheme.onSurface : scheme.onSurfaceVariant,
+      fontSize: labelSize,
     );
     final picture = ClipRRect(
       borderRadius: BorderRadius.circular(gmMRadiusTileImage),

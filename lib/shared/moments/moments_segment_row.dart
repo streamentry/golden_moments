@@ -4,8 +4,8 @@ part of 'moments_widgets.dart';
 /// kind of picture above the themes. Choosing changes colours only; nothing
 /// moves or grows.
 ///
-/// All in one row while the system text is below 130% and every word is on
-/// one line; two in a row otherwise. The whole height of a cell takes
+/// All in one row while the system text is below 130% and every word fits on
+/// one line, long words in wider cells; two in a row otherwise. The whole height of a cell takes
 /// touches, 56 at least, while its pill is drawn 4 inside.
 class MomentsSegmentRow extends StatelessWidget {
   const new({
@@ -27,36 +27,57 @@ class MomentsSegmentRow extends StatelessWidget {
   static TextStyle? _style(BuildContext context) =>
       Theme.of(context).textTheme.labelSmall;
 
-  /// How many cells one row of [width] has.
-  static int _perRow(BuildContext context, List<String> labels, double width) {
+  /// How wide each label's cell is in one row of [width]: all the same while
+  /// every word fits, otherwise by the length of the words. Null when they do
+  /// not fit in one row.
+  static List<double>? _oneRow(
+    BuildContext context,
+    List<String> labels,
+    double width,
+  ) {
     final scale = MediaQuery.textScalerOf(context).scale(1);
-    if (scale >= gmMCarerStackedScale) return math.min(2, labels.length);
-    final room = _textRoom(width, labels.length);
-    final fits = labels.every(
-      (label) =>
-          momentsLineWidth(context, label, _style(context), gmMCapSmall) <=
-          room,
-    );
-    return fits ? labels.length : math.min(2, labels.length);
+    if (scale >= gmMCarerStackedScale) return null;
+    final needs = [
+      for (final label in labels)
+        math.max(
+          gmTargetPrimary,
+          momentsLineWidth(context, label, _style(context), gmMCapSmall) +
+              2 * _inset,
+        ),
+    ];
+    final spare = width - _inset - needs.reduce((a, b) => a + b);
+    if (spare < 0) return null;
+    final same = (width - _inset) / labels.length;
+    if (needs.every((need) => need <= same)) {
+      return [for (final _ in labels) same];
+    }
+    return [for (final need in needs) need + spare / labels.length];
   }
 
-  static double _textRoom(double width, int perRow) =>
-      (width - _inset) / perRow - _inset - gmMStackTight;
+  /// The widths of the cells of one line of the row.
+  static List<double> _widths(
+    BuildContext context,
+    List<String> labels,
+    double width,
+  ) {
+    final perRow = math.min(2, labels.length);
+    return _oneRow(context, labels, width) ??
+        List.filled(perRow, (width - _inset) / perRow);
+  }
 
   static double _cellHeight(
     BuildContext context,
     List<String> labels,
-    double width,
-    int perRow,
+    List<double> widths,
   ) => [
     gmTargetPrimary,
-    for (final label in labels)
+    for (final (index, label) in labels.indexed)
       momentsTextHeight(
             context,
             label,
             _style(context),
             gmMCapSmall,
-            _textRoom(width, perRow),
+            widths[index % widths.length] - 2 * _inset,
           ) +
           4 * _inset,
   ].reduce(math.max);
@@ -67,22 +88,22 @@ class MomentsSegmentRow extends StatelessWidget {
     List<String> labels,
     double width,
   ) {
-    final perRow = _perRow(context, labels, width);
-    return (labels.length / perRow).ceil() *
-        _cellHeight(context, labels, width, perRow);
+    final widths = _widths(context, labels, width);
+    return (labels.length / widths.length).ceil() *
+        _cellHeight(context, labels, widths);
   }
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) {
       final scheme = Theme.of(context).colorScheme;
-      final perRow = _perRow(context, labels, box.maxWidth);
-      final height = _cellHeight(context, labels, box.maxWidth, perRow);
+      final widths = _widths(context, labels, box.maxWidth);
+      final perRow = widths.length;
+      final height = _cellHeight(context, labels, widths);
       Widget cell(int index) {
         final chosen = index == selected;
-        return Semantics(
+        return KeyedSubtree(
           key: ValueKey('segment-$index'),
-          inMutuallyExclusiveGroup: true,
           child: _Pressable(
             // The same cream as the small text of the player area, so the
             // chosen one stands out without the white of a chosen picture.
@@ -101,11 +122,10 @@ class MomentsSegmentRow extends StatelessWidget {
             ),
             ringInside: true,
             selected: chosen,
+            exclusive: true,
             child: Center(
               child: Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: gmMStackTight / 2,
-                ),
+                padding: const EdgeInsets.symmetric(horizontal: _inset / 2),
                 child: MomentsCappedText(
                   labels[index],
                   style: _style(context)?.copyWith(
@@ -135,11 +155,12 @@ class MomentsSegmentRow extends StatelessWidget {
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      for (var i = from; i < from + perRow; i++)
-                        Expanded(
-                          child: i < labels.length
-                              ? cell(i)
-                              : const SizedBox.shrink(),
+                      for (final (i, width) in widths.indexed)
+                        SizedBox(
+                          width: width,
+                          child: from + i < labels.length
+                              ? cell(from + i)
+                              : null,
                         ),
                     ],
                   ),

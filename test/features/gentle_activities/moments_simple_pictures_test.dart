@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/board_pictures.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
@@ -106,6 +107,8 @@ void main() {
         for (final s in momentsScenes) ...[...s.round1, ...s.round2],
         for (final t in momentsThemes)
           for (final p in t.photoStylePictures) p.id,
+        for (final pictures in momentsOldDaysAll.values)
+          for (final p in pictures) p.id,
       };
       for (final group in momentsLookAlikes) {
         expect(ids, containsAll(group));

@@ -6,6 +6,7 @@ import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_preferences.dart';
 import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
@@ -42,6 +43,14 @@ const List<_Device> _devices = [
 ];
 
 final _Device _phone = _devices[1];
+
+const MomentsPictureStyles _onlyOldDays = MomentsPictureStyles(
+  off: {
+    MomentsPictureStyle.photo,
+    MomentsPictureStyle.simple,
+    MomentsPictureStyle.painted,
+  },
+);
 
 Future<void> _pump(
   WidgetTester tester,
@@ -130,6 +139,7 @@ List<Rect> _rects(WidgetTester tester, Finder finder) => [
 
 final Finder _cards = find.byType(MomentsThemeCard);
 final Finder _again = find.byKey(const ValueKey('play-again'));
+Finder _segment(int index) => find.byKey(ValueKey('segment-$index'));
 final Finder _more = find.byKey(const ValueKey('more-themes'));
 
 double _scrolls(WidgetTester tester) => tester
@@ -234,7 +244,6 @@ void main() {
         await _pump(tester, _chooser(_pairs), device: device);
         expect(_again, findsNothing);
         final cards = _rects(tester, _cards);
-        final more = tester.getRect(_more);
 
         _save(
           last: const MomentsLastGame.theme(
@@ -244,22 +253,39 @@ void main() {
         );
         await _pump(tester, _chooser(_pairs), device: device);
         final again = tester.getRect(_again);
+        final more = tester.getRect(_more);
         expect(_rects(tester, _cards), cards);
-        expect(tester.getRect(_more), more);
-
-        await _tap(tester, _more);
-        expect(_rects(tester, _cards), cards);
-        expect(tester.getRect(_more), more);
-        expect(tester.getRect(_again), again);
+        // Play again comes first: above, or on the near side.
+        expect(
+          device.name == 'iPad on its side'
+              ? again.right < more.left
+              : again.bottom < more.top,
+          isTrue,
+        );
 
         // The last ones: fewer cards, everything else in its place.
+        await _tap(tester, _segment(2));
+        await _tap(tester, _more);
         await _tap(tester, _more);
         expect(find.text('First themes'), findsOneWidget);
         expect(_rects(tester, _cards), cards.take(1));
         expect(tester.getRect(_more), more);
         expect(tester.getRect(_again), again);
-        await _tap(tester, _more);
-        expect(find.text('Animals'), findsNWidgets(2));
+
+        // Another style: its themes from the first, in the same places.
+        final row = _rects(tester, find.byType(MomentsSegmentRow));
+        for (final (index, shown) in [(0, 4), (1, 4), (3, 4), (2, 4)]) {
+          await _tap(tester, _segment(index));
+          expect(_rects(tester, _cards), cards.take(shown));
+          expect(tester.getRect(_again), again);
+          expect(_rects(tester, find.byType(MomentsSegmentRow)), row);
+          if (index == 3) {
+            expect(_more, findsNothing);
+          } else {
+            expect(tester.getRect(_more), more);
+          }
+        }
+        expect(find.text('Work and trades'), findsNothing);
       });
     }
   });
@@ -270,10 +296,15 @@ void main() {
     ) async {
       _save(
         styles: const MomentsPictureStyles(
-          off: {MomentsPictureStyle.simple, MomentsPictureStyle.painted},
+          off: {
+            MomentsPictureStyle.simple,
+            MomentsPictureStyle.painted,
+            MomentsPictureStyle.oldDays,
+          },
         ),
       );
       await _pump(tester, _chooser(_pairs));
+      expect(find.byType(MomentsSegmentRow), findsNothing);
       final names = <String>[];
       for (var i = 0; i < 2; i++) {
         names.addAll([
@@ -306,8 +337,115 @@ void main() {
       );
       await _pump(tester, _chooser(_look));
       await _tap(tester, _more);
+      await _tap(tester, _more);
       expect(find.text('First themes'), findsOneWidget);
       expect(find.text('Painted scenes'), findsNothing);
+    });
+
+    testWidgets('the row has the styles that are on; a tap shows the themes '
+        'of one, keeps it first and is read out', (tester) async {
+      final semantics = tester.ensureSemantics();
+      await _pump(tester, _chooser(_pairs));
+      List<String> names() => [
+        for (final c in tester.widgetList<MomentsThemeCard>(_cards)) c.label,
+      ];
+      void chosen(int index) {
+        for (final (i, label) in [
+          'Photo',
+          'Simple',
+          'Painted',
+          'Old days',
+        ].indexed) {
+          expect(
+            tester.getSemantics(find.text(label)),
+            isSemantics(
+              label: label,
+              isButton: true,
+              hasSelectedState: true,
+              isSelected: i == index,
+              isInMutuallyExclusiveGroup: true,
+              hasTapAction: true,
+            ),
+          );
+        }
+      }
+
+      chosen(0);
+      expect(names().first, 'Animals');
+      await _tap(tester, _segment(3));
+      chosen(3);
+      expect(names(), ['Home', 'Cars and travel', 'Streets', 'Music']);
+      expect(_more, findsNothing);
+      final saved = await const PictureStylesStore().load();
+      expect(saved.enabled.first, MomentsPictureStyle.oldDays);
+      expect(saved.startPlaysTheme, isTrue);
+
+      // Only the painted themes have the scenes one by one among them.
+      for (final (index, there) in [(0, false), (1, false), (2, true)]) {
+        await _tap(tester, _segment(index));
+        final all = names();
+        while (find.text('First themes').evaluate().isEmpty) {
+          await _tap(tester, _more);
+          all.addAll(names());
+        }
+        expect(all.contains('Painted scenes'), there, reason: '$index');
+      }
+      semantics.dispose();
+    });
+
+    testWidgets('a short phone has no heading to see, but one to hear', (
+      tester,
+    ) async {
+      final semantics = tester.ensureSemantics();
+      await _pump(tester, _chooser(_pairs), device: _devices.first);
+      expect(find.text('Choose a theme'), findsNothing);
+      expect(
+        tester.getSemantics(find.bySemanticsLabel('Choose a theme')),
+        isSemantics(label: 'Choose a theme', isHeader: true),
+      );
+      semantics.dispose();
+    });
+
+    testWidgets('large text puts the styles two by two', (tester) async {
+      await _pump(tester, _chooser(_pairs), scale: 1.3);
+      expect(
+        tester.getRect(_segment(2)).top,
+        tester.getRect(_segment(0)).bottom,
+      );
+      for (var i = 0; i < 4; i++) {
+        expect(
+          tester.getSize(_segment(i)).height,
+          greaterThanOrEqualTo(gmTargetPrimary),
+        );
+      }
+    });
+
+    testWidgets('The old days is one card of Look together, its four themes '
+        'when it is the only style', (tester) async {
+      List<String> names() => [
+        for (final c in tester.widgetList<MomentsThemeCard>(_cards)) c.label,
+      ];
+      await _pump(tester, _chooser(_look));
+      expect(find.byType(MomentsSegmentRow), findsNothing);
+      await _tap(tester, _more);
+      await _tap(tester, _more);
+      expect(names(), contains('The old days'));
+      await _tap(tester, find.text('The old days'));
+      expect(find.text('The old days · 1 of 12'), findsOneWidget);
+
+      _save(
+        styles: const MomentsPictureStyles().withFirst({
+          MomentsPictureStyle.oldDays,
+        }),
+      );
+      await _pump(tester, _chooser(_look));
+      expect(names().first, 'The old days');
+
+      _save(styles: _onlyOldDays);
+      await _pump(tester, _chooser(_look));
+      expect(names(), ['Home', 'Cars and travel', 'Streets', 'Music']);
+      await _tap(tester, find.text('Streets'));
+      expect(find.text('Streets · 1 of 8'), findsOneWidget);
     });
 
     testWidgets("Today's pictures are single ones while Painted is off", (
@@ -545,7 +683,16 @@ void main() {
       expect(PictureStylesStore.lastKnown.enabled, [
         MomentsPictureStyle.simple,
         MomentsPictureStyle.photo,
+        MomentsPictureStyle.oldDays,
       ]);
+      await _tap(tester, key('places-asia'));
+      expect(PictureStylesStore.lastKnown.places, MomentsOldDaysPlaces.asia);
+      expect(
+        tester.widget<MomentsCarerRow>(key('places-asia')).selected,
+        isTrue,
+      );
+      await _tap(tester, key('style-oldDays'));
+      expect(key('places-asia'), findsNothing);
       await _tap(tester, key('style-photo'));
       expect(row(tester, 'style-simple').onChanged, isNull);
       expect(row(tester, 'style-simple').value, isTrue);
@@ -613,10 +760,86 @@ void main() {
       expect(_assets(tester), everyElement(isNot(contains('photo_style/'))));
     });
 
+    testWidgets('The old days: a round of one region, Play again of the '
+        'other, Themes back to its themes, and Start follows', (tester) async {
+      _save();
+      await const GentlePreferencesStore().save(const GentlePreferences());
+      await _pumpHome(tester);
+      await tester.tap(find.text('Picture pairs'));
+      await tester.pump();
+      await _until(tester, _segment(3));
+      await _tap(tester, _segment(3));
+      await _tap(tester, find.text('Streets'));
+      expect(_assets(tester), everyElement(contains('/old-streets-eu-')));
+      await _finishBoard(tester);
+      expect(
+        find.text('The street pictures are together again.'),
+        findsOneWidget,
+      );
+      expect(find.text('Pictures'), findsNothing);
+      await _tap(tester, find.text('Play again'));
+      expect(_assets(tester), everyElement(contains('/old-streets-asia-')));
+      await _finishBoard(tester);
+      await tester.tap(find.text('Themes'));
+      await tester.pump();
+      await _until(tester, _again);
+      expect(tester.widget<MomentsTodayTile>(_again).detail, 'Streets');
+
+      // Another style above leaves Play again as it was.
+      await _tap(tester, _segment(1));
+      expect(tester.widget<MomentsTodayTile>(_again).detail, 'Streets');
+      await tester.tap(_again);
+      await tester.pumpAndSettle();
+      expect(_assets(tester), everyElement(contains('/old-streets-eu-')));
+      await _finishBoard(tester);
+      await tester.tap(find.text('Themes'));
+      await tester.pump();
+      await _until(tester, _segment(3));
+      await _tap(tester, _segment(3));
+      await _tap(tester, find.byType(MomentsExitButton));
+      await _until(tester, find.text('Start'));
+      await _tap(tester, find.text('Start'));
+      expect(_assets(tester), everyElement(contains('/old-')));
+    });
+
+    testWidgets('an unfinished board of The old days comes back in its region, '
+        'unless that is not shown any more', (tester) async {
+      for (final places in MomentsOldDaysPlaces.values) {
+        _save(
+          styles: _onlyOldDays.withPlaces(places),
+          interests: const ['music'],
+        );
+        await const GentleSessionStore().save(
+          'old-days-music',
+          GentleSession.fromBoard(
+            GentleBoard(['old-music-asia-drum', 'old-music-asia-zither']),
+          ),
+        );
+        await const OldDaysRegionStore().save(MomentsOldDaysRegion.asia);
+        await _pump(tester, _chooser(_pairs));
+        await _tap(tester, find.text('Music'));
+        final offered = places != MomentsOldDaysPlaces.europe;
+        expect(
+          find.text('Carry on'),
+          offered ? findsOneWidget : findsNothing,
+          reason: places.name,
+        );
+        if (offered) await _tap(tester, find.text('Carry on'));
+        expect(
+          _assets(tester),
+          everyElement(contains(offered ? '-asia-' : '-eu-')),
+        );
+      }
+    });
+
     testWidgets('with one style the end has no Pictures', (tester) async {
       _save(
         styles: const MomentsPictureStyles(
-          off: {MomentsPictureStyle.photo, MomentsPictureStyle.painted},
+          off: {
+            MomentsPictureStyle.photo,
+            MomentsPictureStyle.painted,
+            MomentsPictureStyle.oldDays,
+          },
         ),
       );
       await const GentlePreferencesStore().save(const GentlePreferences());
@@ -636,7 +859,12 @@ void main() {
       ];
       _save(
         styles: const MomentsPictureStyles(
-          off: {MomentsPictureStyle.photo, MomentsPictureStyle.simple},
+          order: [
+            MomentsPictureStyle.painted,
+            MomentsPictureStyle.photo,
+            MomentsPictureStyle.simple,
+            MomentsPictureStyle.oldDays,
+          ],
         ),
         last: MomentsLastGame.theme(
           'animals',

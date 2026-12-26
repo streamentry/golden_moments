@@ -129,6 +129,30 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
     );
   }
 
+  /// The largest size at which every one of [labels] is on one line of
+  /// [width]; null when even the smallest is too wide.
+  static double? _oneLineSize(
+    BuildContext context,
+    Iterable<String> labels,
+    double width,
+  ) {
+    final style = Theme.of(context).textTheme.titleMedium;
+    for (
+      var size = style?.fontSize ?? gmMTextFloor;
+      size >= gmMTextFloor;
+      size -= 0.5
+    ) {
+      final smaller = style?.copyWith(fontSize: size);
+      if (labels.every(
+        (label) =>
+            momentsLineWidth(context, label, smaller, gmMCapLabel) <= width,
+      )) {
+        return size;
+      }
+    }
+    return null;
+  }
+
   Widget _body(BuildContext context, Size room, {required bool landscape}) {
     final l10n = context.l10n;
     final text = Theme.of(context).textTheme;
@@ -157,7 +181,7 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
 
     // The room every part takes at this text size, whichever themes are
     // shown, so that the pictures of the cards get what is left.
-    final namesNeed = momentsNamesHeight(context, labels.toList(), square);
+    final nameLines = momentsNamesHeight(context, labels.toList(), square);
     final more = all.every((i) => i.length <= MomentsChooserView.perGroup)
         ? 0.0
         : math.max(
@@ -232,7 +256,27 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
     // takes it from the room around the name first, then from the picture;
     // when even that is not enough the page scrolls, with taller pictures.
     final left = ((room.height - rest) / rows).floorToDouble();
-    final fits = left - namesNeed >= math.min(gmMThemePictureMin, square);
+    final least = math.min(gmMThemePictureMin, square);
+    // Where names on two lines leave little of the pictures, as on a small
+    // phone, all names are set a little smaller on one line. Not when that
+    // would still not be enough, or the smallest text size is too wide.
+    var nameSize = left - nameLines >= math.min(gmMThemePictureTarget, square)
+        ? null
+        : _oneLineSize(context, labels, square);
+    var namesNeed = nameSize == null
+        ? nameLines
+        : momentsTextHeight(
+            context,
+            labels.first,
+            text.titleMedium?.copyWith(fontSize: nameSize),
+            gmMCapLabel,
+            square,
+          );
+    if (left - namesNeed < least) {
+      nameSize = null;
+      namesNeed = nameLines;
+    }
+    final fits = left - namesNeed >= least;
     final names = math.max(
       namesNeed,
       fits
@@ -253,6 +297,7 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
         width: cardWidth,
         pictureHeight: picture,
         labelHeight: names,
+        labelSize: nameSize,
         // A sliver off the edge of a drawing's plain ground is no loss.
         wholePicture: item.wholePicture && picture < square * 0.85,
         onTap: item.onTap,

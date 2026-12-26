@@ -412,11 +412,12 @@ void main() {
         MomentsPictureStyle.painted,
         MomentsPictureStyle.photo,
         MomentsPictureStyle.simple,
+        MomentsPictureStyle.oldDays,
       ]);
     });
 
     for (final way in ['Not sure yet', 'nothing', 'Skip']) {
-      testWidgets('$way leaves all three on in the usual order', (
+      testWidgets('$way leaves every style on in the usual order', (
         tester,
       ) async {
         await toStep3(tester);

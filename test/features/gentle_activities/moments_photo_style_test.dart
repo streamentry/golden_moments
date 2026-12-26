@@ -178,8 +178,7 @@ void main() {
         reason: theme.id,
       );
     }
-    // The card has the photo-style cover where there is one, and a simple
-    // drawing where there is none.
+    // Photo shows the themes that have some; the others are among Simple.
     await _open(tester, MomentsThemeActivity.picturePairs);
     String cover(String id) =>
         (tester
@@ -188,6 +187,9 @@ void main() {
                 as AssetImage)
             .assetName;
     expect(cover('animals'), startsWith('assets/images/photo_style/'));
+    expect(find.byKey(const ValueKey('theme-music')), findsNothing);
+    await tester.tap(find.text('Simple'));
+    await tester.pumpAndSettle();
     expect(cover('music'), isNot(contains('photo_style/')));
   });
 
