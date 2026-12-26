@@ -91,6 +91,8 @@ flutter:
     - assets/images/scenes/
     # AI-generated, photo-like pictures (docs/photo-style-image-sources.json).
     - assets/images/photo_style/
+    # The old days: AI-generated as well (docs/old-days-image-sources.json).
+    - assets/images/old_days/
     - assets/sounds/
     # Living picture of Rocky bay (Moments, scenes with sound and movement).
     - assets/live/animals-pond/

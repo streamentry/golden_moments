@@ -253,12 +253,15 @@ class _ContinueButton extends StatelessWidget {
   }
 }
 
-/// The same car in each picture style, to choose a style by.
+/// The same car in each picture style, to choose a style by. The old days has
+/// things of its own.
 AssetImage momentsStyleImage(MomentsPictureStyle style) => AssetImage(
   switch (style) {
     MomentsPictureStyle.photo => 'assets/images/photo_style/car-red-small.webp',
     MomentsPictureStyle.simple => 'assets/images/moments/style_simple.jpg',
     MomentsPictureStyle.painted => 'assets/images/moments/style_painted.jpg',
+    MomentsPictureStyle.oldDays =>
+      'assets/images/old_days/old-home-eu-television.webp',
   },
 );
 
@@ -333,8 +336,7 @@ class MomentsStylesView extends StatelessWidget {
         pictureHeight: height,
         whole: false,
         images: [
-          for (final style in MomentsPictureStyle.values)
-            momentsStyleImage(style),
+          for (final style in _styles.reversed) momentsStyleImage(style),
         ],
         selected: notSure,
         onTap: onNotSure,

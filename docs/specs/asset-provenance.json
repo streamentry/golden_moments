@@ -234,6 +234,23 @@
       ]
     },
     {
+      "id": "moments-old-days-pictures",
+      "paths": [
+        "assets/images/old_days/"
+      ],
+      "count": 64,
+      "register": "docs/old-days-image-sources.json",
+      "recorded": "per image: SHA-256, byte size, file name and SHA-256 of the original and, for 61 of them, the prompt",
+      "source": "Generated with a GPT image tool in December 2026 in the look of snapshots on film. They are not photographs and not from the time they show; never call them real or old photos.",
+      "used_by": "lib/features/gentle_activities/data/moments_old_days.dart (Picture pairs and Look together, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of the tool's terms for commercial use of generated images",
+        "a person's check for vehicle designs, logos or other protected likenesses",
+        "a person's review date"
+      ]
+    },
+    {
       "id": "moments-first-run-illustrations",
       "paths": [
         "assets/images/moments/interest_bread.jpg",

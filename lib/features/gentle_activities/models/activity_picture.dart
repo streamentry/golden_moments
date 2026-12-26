@@ -1,3 +1,4 @@
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_photo_style.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_library.g.dart';
@@ -47,12 +48,16 @@ class ActivityPicture {
     if (path != null || asset == null) return label;
     final locale = l10n.localeName;
     final base = locale.split('_').first;
-    final id = momentsPhotoStyleSameName[this.id] ?? this.id;
+    final id =
+        momentsPhotoStyleSameName[this.id] ??
+        momentsOldDaysSameName[this.id] ??
+        this.id;
     // A scene thing the library has no name for takes its own translated name.
     return pictureNames[locale]?[id] ??
         pictureNames[base]?[id] ??
         momentsThingName(l10n, id) ??
         momentsPhotoStyleName(l10n, id) ??
+        momentsOldDaysName(l10n, id) ??
         label;
   }
 

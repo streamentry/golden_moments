@@ -101,7 +101,10 @@ List<MomentsDayPicture> momentsDaySinglePictures(
   final all = [
     for (final pictures in available.startThemes())
       if (pictures.styles.first case final style)
-        for (final picture in pictures.pictures(style))
+        for (final picture in pictures.pictures(
+          style,
+          region: available.styles.places.on(day),
+        ))
           (
             order: momentsDailyOrder(day, '${style.name}-${picture.id}'),
             theme: pictures.theme,

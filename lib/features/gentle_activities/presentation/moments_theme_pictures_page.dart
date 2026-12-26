@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:golden_moments/design_system.dart';
 import 'package:golden_moments/features/gentle_activities/data/conversation_ideas_setting.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_chooser_page.dart';
@@ -39,24 +40,30 @@ List<MomentsLookPicture> momentsLookPictures(
   MomentsThemePictures pictures,
   Random random, {
   int most = 12,
-}) => [
-  for (final style in pictures.styles)
-    ...[
-      for (final picture in pictures.pictures(style))
-        MomentsLookPicture(
-          image: AssetImage(picture.asset!),
-          name: picture.localizedLabel,
-        ),
-      if (style == MomentsPictureStyle.painted)
-        for (final scene in pictures.scenes)
+}) {
+  // The old days: of one region a visit, either one with a mix.
+  final region = pictures.theme.oldDaysPictures == null
+      ? null
+      : pictures.places.after(MomentsOldDaysRegion.values[random.nextInt(2)]);
+  return [
+    for (final style in pictures.styles)
+      ...[
+        for (final picture in pictures.pictures(style, region: region))
           MomentsLookPicture(
-            image: scene.full,
-            name: scene.name,
-            sceneId: scene.id,
-            foil: scene.soundAndMovement,
+            image: AssetImage(picture.asset!),
+            name: picture.localizedLabel,
           ),
-    ]..shuffle(random),
-].take(most).toList();
+        if (style == MomentsPictureStyle.painted)
+          for (final scene in pictures.scenes)
+            MomentsLookPicture(
+              image: scene.full,
+              name: scene.name,
+              sceneId: scene.id,
+              foil: scene.soundAndMovement,
+            ),
+      ]..shuffle(random),
+  ].take(most).toList();
+}
 
 /// Look together of one theme (`GM_REDESIGN`): its pictures one at a time on
 /// the screen Today's pictures has too, each with a question to ask. Nothing

@@ -120,10 +120,7 @@ class _MomentsFirstRunGateState extends State<MomentsFirstRunGate> {
   /// chosen is the usual order, also when they came back and changed it.
   void _continueFromStyles(Set<MomentsPictureStyle> chosen) {
     _stylesSaved = widget.stylesStore.change(
-      (now) => MomentsPictureStyles(
-        off: now.off,
-        familyPhotos: now.familyPhotos,
-      ).withFirst(chosen),
+      (now) => now.withUsualOrder().withFirst(chosen),
     );
     _go(_Phase.privacy);
   }

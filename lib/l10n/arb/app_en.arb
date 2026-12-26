@@ -4803,5 +4803,217 @@
   "momentsPaintedScenes": "Painted scenes",
   "@momentsPaintedScenes": {
     "description": "Moments redesign. Theme chooser: the last card, which opens the list of every painted scene with the favorites first."
+  },
+  "momentsStylePhotoShort": "Photo",
+  "@momentsStylePhotoShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Pictures that look like photographs."
+  },
+  "momentsStyleSimpleShort": "Simple",
+  "@momentsStyleSimpleShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Simple drawings."
+  },
+  "momentsStylePaintedShort": "Painted",
+  "@momentsStylePaintedShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Painted scenes."
+  },
+  "momentsStyleOldDaysShort": "Old days",
+  "@momentsStyleOldDaysShort": {
+    "description": "Moments redesign. One of four words side by side on a narrow phone: the kind of picture. One short word if possible, at most 10 letters. Things from years ago."
+  },
+  "momentsStyleOldDays": "The old days",
+  "@momentsStyleOldDays": {
+    "description": "Moments redesign. A kind of picture: homes, cars, streets and music as they were years ago. Warm, never “antique” or “outdated”."
+  },
+  "momentsStyleOldDaysLine": "Homes, cars and streets, years ago.",
+  "@momentsStyleOldDaysLine": {
+    "description": "Moments redesign. Under “The old days”: what the pictures show."
+  },
+  "momentsOldDaysPlaces": "The old days: which places to show",
+  "@momentsOldDaysPlaces": {
+    "description": "Moments redesign. Picture styles page: heading above the choice between a mix, Asia and Europe."
+  },
+  "momentsPlacesMix": "A mix of both",
+  "@momentsPlacesMix": {
+    "description": "Moments redesign. Choice: pictures from both Asia and Europe."
+  },
+  "momentsPlacesAsia": "Asia",
+  "@momentsPlacesAsia": {
+    "description": "Moments redesign. Choice: the continent."
+  },
+  "momentsPlacesEurope": "Europe",
+  "@momentsPlacesEurope": {
+    "description": "Moments redesign. Choice: the continent."
+  },
+  "momentsThemeOldHome": "Home",
+  "@momentsThemeOldHome": {
+    "description": "Moments redesign. Theme name: things in the home years ago. Not the button that goes to the home screen."
+  },
+  "momentsThemeOldStreets": "Streets",
+  "@momentsThemeOldStreets": {
+    "description": "Moments redesign. Theme name: things seen in the street years ago."
+  },
+  "momentsThemeShortOldStreets": "street",
+  "@momentsThemeShortOldStreets": {
+    "description": "Moments redesign. Put into “The {theme} pictures are together again.” and “That’s all the {theme} pictures.”, like the other momentsThemeShort strings."
+  },
+  "momentsThemeShortOldDays": "old days",
+  "@momentsThemeShortOldDays": {
+    "description": "Moments redesign. Put into “That’s all the {theme} pictures.”, like the other momentsThemeShort strings."
+  },
+  "momentsIdeaOldHome": "Ask: “Would you like to have this in your home?”",
+  "@momentsIdeaOldHome": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldTravel": "Ask: “Where would you like to go today?”",
+  "@momentsIdeaOldTravel": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldStreets1": "Ask: “What do you like about a walk around town?”",
+  "@momentsIdeaOldStreets1": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldStreets2": "Ask: “What would you like to buy at a market?”",
+  "@momentsIdeaOldStreets2": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldStreets3": "Ask: “What might you hear on a busy street?”",
+  "@momentsIdeaOldStreets3": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsIdeaOldMusic": "Ask: “What music would you like to hear now?”",
+  "@momentsIdeaOldMusic": {
+    "description": "Moments redesign. A question a carer asks out loud about the pictures. Open, never a test of memory. Keep “Ask:” and the quotation marks as in the other “Ask:” strings."
+  },
+  "momentsPictureOldTelevision": "Television",
+  "@momentsPictureOldTelevision": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a television set of the 1970s. Short, sentence case."
+  },
+  "momentsPictureOldMotorcycle": "Motorcycle",
+  "@momentsPictureOldMotorcycle": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a black motorcycle. Short, sentence case."
+  },
+  "momentsPictureOldDoubleDecker": "Red double-decker bus",
+  "@momentsPictureOldDoubleDecker": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a red bus with two floors. Short, sentence case."
+  },
+  "momentsPictureOldTelephoneBox": "Red telephone box",
+  "@momentsPictureOldTelephoneBox": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a British telephone kiosk. Short, sentence case."
+  },
+  "momentsPictureOldMilkFloat": "Milk float",
+  "@momentsPictureOldMilkFloat": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a small electric truck that delivers milk. Short, sentence case."
+  },
+  "momentsPictureOldMarketStall": "Market stall",
+  "@momentsPictureOldMarketStall": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a stall with fruit and cabbages. Short, sentence case."
+  },
+  "momentsPictureOldIceCreamVan": "Ice cream van",
+  "@momentsPictureOldIceCreamVan": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a van that sells ice cream. Short, sentence case."
+  },
+  "momentsPictureOldMilkBottles": "Milk bottles",
+  "@momentsPictureOldMilkBottles": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: three glass bottles of milk on a doorstep. Short, sentence case."
+  },
+  "momentsPictureOldDeckchairs": "Deckchairs",
+  "@momentsPictureOldDeckchairs": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: two folding beach chairs. Short, sentence case."
+  },
+  "momentsPictureOldTapeRecorder": "Tape recorder",
+  "@momentsPictureOldTapeRecorder": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a tape recorder with two large reels. Short, sentence case."
+  },
+  "momentsPictureOldCassettePlayer": "Cassette player",
+  "@momentsPictureOldCassettePlayer": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a radio that plays cassettes. Short, sentence case."
+  },
+  "momentsPictureOldMoped": "Moped",
+  "@momentsPictureOldMoped": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a small green motorbike, common in Southeast Asia. Short, sentence case."
+  },
+  "momentsPictureOldCyclo": "Pedal rickshaw",
+  "@momentsPictureOldCyclo": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a three-wheeled bicycle taxi; in Vietnamese “xích lô”. Short, sentence case."
+  },
+  "momentsPictureOldTukTuk": "Tuk-tuk",
+  "@momentsPictureOldTukTuk": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a three-wheeled motor taxi. Short, sentence case."
+  },
+  "momentsPictureOldWoodenBoat": "Wooden boat",
+  "@momentsPictureOldWoodenBoat": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a river boat with a woven roof. Short, sentence case."
+  },
+  "momentsPictureOldTableFan": "Table fan",
+  "@momentsPictureOldTableFan": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: an electric fan. Short, sentence case."
+  },
+  "momentsPictureOldRiceCooker": "Rice cooker",
+  "@momentsPictureOldRiceCooker": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: an electric rice cooker. Short, sentence case."
+  },
+  "momentsPictureOldRattanChair": "Rattan chair",
+  "@momentsPictureOldRattanChair": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a chair made of cane. Short, sentence case."
+  },
+  "momentsPictureOldTeaSet": "Tea set",
+  "@momentsPictureOldTeaSet": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a teapot with four small cups on a tray. Short, sentence case."
+  },
+  "momentsPictureOldOilLamp": "Oil lamp",
+  "@momentsPictureOldOilLamp": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a glass oil lamp with a small flame. Short, sentence case."
+  },
+  "momentsPictureOldWallClock": "Wall clock",
+  "@momentsPictureOldWallClock": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a wooden clock with a pendulum. Short, sentence case."
+  },
+  "momentsPictureOldNoodleCart": "Noodle cart",
+  "@momentsPictureOldNoodleCart": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a cart that sells noodles. Short, sentence case."
+  },
+  "momentsPictureOldFruitBaskets": "Baskets of fruit",
+  "@momentsPictureOldFruitBaskets": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: two baskets with oranges and bananas. Short, sentence case."
+  },
+  "momentsPictureOldBarberChair": "Barber’s chair",
+  "@momentsPictureOldBarberChair": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a chair for a haircut. Short, sentence case."
+  },
+  "momentsPictureOldLanterns": "Red lanterns",
+  "@momentsPictureOldLanterns": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: round paper lanterns under a roof. Short, sentence case."
+  },
+  "momentsPictureOldIceCreamCart": "Ice cream cart",
+  "@momentsPictureOldIceCreamCart": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a small cart with a striped umbrella. Short, sentence case."
+  },
+  "momentsPictureOldOldTownHouse": "Old town house",
+  "@momentsPictureOldOldTownHouse": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a blue two-storey house with shutters. Short, sentence case."
+  },
+  "momentsPictureOldSugarCanePress": "Sugar cane press",
+  "@momentsPictureOldSugarCanePress": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a hand-turned machine that makes sugar cane juice. Short, sentence case."
+  },
+  "momentsPictureOldBicyclesByWall": "Bicycles by a wall",
+  "@momentsPictureOldBicyclesByWall": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: two bicycles by a yellow wall. Short, sentence case."
+  },
+  "momentsPictureOldMoonLute": "Moon lute",
+  "@momentsPictureOldMoonLute": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a round string instrument; in Vietnamese “đàn nguyệt”. Short, sentence case."
+  },
+  "momentsPictureOldZither": "Zither",
+  "@momentsPictureOldZither": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a long string instrument that lies flat; in Vietnamese “đàn tranh”. Short, sentence case."
+  },
+  "momentsPictureOldBambooFlute": "Bamboo flute",
+  "@momentsPictureOldBambooFlute": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: a flute. Short, sentence case."
+  },
+  "momentsPictureOldTwoStringFiddle": "Two-string fiddle",
+  "@momentsPictureOldTwoStringFiddle": {
+    "description": "Moments redesign. Name of a picture from years ago, read aloud and shown under it: an instrument with two strings and a bow; in Vietnamese “đàn nhị”. Short, sentence case."
   }
 }

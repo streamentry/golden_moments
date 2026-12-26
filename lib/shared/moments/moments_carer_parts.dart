@@ -848,7 +848,7 @@ class _Heart extends StatelessWidget {
       // Drawn 44, touched on 56.
       minHeight: gmMHeartSize,
       minWidth: gmMHeartSize,
-      faceInset: (gmTargetPrimary - gmMHeartSize) / 2,
+      faceInset: const EdgeInsets.all((gmTargetPrimary - gmMHeartSize) / 2),
       toggled: filled,
       semanticsLabel: label,
       excludeChildSemantics: true,

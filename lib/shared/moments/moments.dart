@@ -68,6 +68,7 @@ export 'moments_widgets.dart'
         MomentsRowButton,
         MomentsSearchField,
         MomentsSecondaryButton,
+        MomentsSegmentRow,
         MomentsSheet,
         MomentsTextField,
         MomentsThemeCard,

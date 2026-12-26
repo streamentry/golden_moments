@@ -68,6 +68,10 @@ const momentsLookAlikes = <Set<String>>[
   {'landscape-lake', 'landscape-river'},
   {'landscape-snow', 'mountain-valley'},
   {'landscape-sunset', 'mountain-misty'},
+  // The old days, compared the same way.
+  {'old-travel-eu-family-car', 'old-travel-eu-small-car'},
+  {'old-streets-eu-petrol-pump', 'old-streets-eu-postbox'},
+  {'old-music-asia-moon-lute', 'old-music-asia-two-string-fiddle'},
 ];
 
 /// The first [count] pictures of [from] to put beside [chosen] on one board:

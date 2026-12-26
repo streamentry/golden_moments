@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:golden_moments/features/gentle_activities/data/family_album.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_carer_scaffold.dart';
 import 'package:golden_moments/features/gentle_activities/presentation/moments_first_run_views.dart';
@@ -138,6 +139,24 @@ class _MomentsPictureStylesPageState extends State<MomentsPictureStylesPage> {
               ),
             ],
           ),
+          if (styles.isOn(MomentsPictureStyle.oldDays))
+            MomentsCarerGroup(
+              label: l10n.momentsOldDaysPlaces,
+              rows: [
+                for (final places in MomentsOldDaysPlaces.values)
+                  MomentsCarerRow(
+                    key: ValueKey('places-${places.name}'),
+                    title: switch (places) {
+                      MomentsOldDaysPlaces.mix => l10n.momentsPlacesMix,
+                      MomentsOldDaysPlaces.asia => l10n.momentsPlacesAsia,
+                      MomentsOldDaysPlaces.europe => l10n.momentsPlacesEurope,
+                    },
+                    selected: styles.places == places,
+                    onTap: () =>
+                        unawaited(_change((now) => now.withPlaces(places))),
+                  ),
+              ],
+            ),
         ],
       ],
     );

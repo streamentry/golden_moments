@@ -222,6 +222,12 @@ class _PlayerSamples extends StatelessWidget {
             ],
           ),
           const SizedBox(height: gmMStack),
+          MomentsSegmentRow(
+            labels: const ['Photo', 'Simple', 'Painted', 'Old days'],
+            selected: 0,
+            onSelect: (_) {},
+          ),
+          const SizedBox(height: gmMStack),
           MomentsTodayTile(
             name: 'Today’s pictures',
             detail: 'New every day',

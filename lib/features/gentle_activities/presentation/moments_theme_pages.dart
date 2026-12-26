@@ -50,10 +50,17 @@ const _themesBeforePhotos = 3;
 /// from one visit to the next. The themes the carer said they enjoy come
 /// first (first run or carer area › Their interests).
 ///
-/// A theme opens at once in the style shown first (carer area › Picture
-/// styles), or in the next one it has pictures in. The family photos are one
-/// of the cards when there are enough and they are not turned off. The last
-/// card opens every painted scene one by one, the favorites first, while
+/// Picture pairs has the styles that are on above the themes, when there is
+/// more than one: a tap shows the themes of that style in the same place and
+/// keeps it as the style shown first (carer area › Picture styles), so Start
+/// follows. The old days has four themes of its own.
+///
+/// Look together opens a theme in the style shown first, or in the next one it
+/// has pictures in, and has The old days as one card.
+///
+/// The family photos are one of the cards when there are enough and they are
+/// not turned off. The last card opens every painted scene one by one, the
+/// favorites first: among the painted themes, or in Look together while
 /// Painted is on.
 class MomentsThemePickerPage extends StatefulWidget {
   const new({
@@ -109,6 +116,10 @@ typedef _Offer = ({
 class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   _Offer? _offer;
 
+  /// The style chosen here, until the page is left: kept also when the device
+  /// did not save it.
+  MomentsPictureStyle? _chosen;
+
   bool get _pairs => widget.activity == MomentsThemeActivity.picturePairs;
 
   DailyMomentStore get _daily => DailyMomentStore(
@@ -159,27 +170,43 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     if (mounted) await _load();
   }
 
-  void _openTheme(MomentsThemePictures pictures, {MomentsLastGame? again}) =>
-      unawaited(
-        _open(
-          _pairs
-              ? MomentsThemeGamePage(
-                  pictures: pictures,
-                  style: again?.style,
-                  lastSceneId: _offer?.last?.sceneId,
-                  historyStore: widget.historyStore,
-                  lastGameStore: widget.lastGameStore,
-                  clock: widget.clock,
-                  onDone: widget.onDone,
-                )
-              : MomentsThemePicturesPage(
-                  pictures: pictures,
-                  historyStore: widget.historyStore,
-                  clock: widget.clock,
-                  onDone: widget.onDone,
-                ),
-        ),
-      );
+  /// The style whose themes are shown in Picture pairs.
+  MomentsPictureStyle _style(_Offer offer) {
+    final styles = offer.available.styles;
+    final chosen = _chosen;
+    return chosen != null && styles.isOn(chosen)
+        ? chosen
+        : styles.enabled.first;
+  }
+
+  void _chooseStyle(MomentsPictureStyle style) {
+    setState(() => _chosen = style);
+    unawaited(widget.stylesStore.change((now) => now.withFirst({style})));
+  }
+
+  void _openTheme(
+    MomentsThemePictures pictures, {
+    MomentsPictureStyle? style,
+  }) => unawaited(
+    _open(
+      _pairs
+          ? MomentsThemeGamePage(
+              pictures: pictures,
+              style: style,
+              lastSceneId: _offer?.last?.sceneId,
+              historyStore: widget.historyStore,
+              lastGameStore: widget.lastGameStore,
+              clock: widget.clock,
+              onDone: widget.onDone,
+            )
+          : MomentsThemePicturesPage(
+              pictures: pictures,
+              historyStore: widget.historyStore,
+              clock: widget.clock,
+              onDone: widget.onDone,
+            ),
+    ),
+  );
 
   void _openToday() => unawaited(
     _open(
@@ -255,24 +282,51 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
     );
   }
 
-  List<MomentsChooserItem> _items(
-    _Offer offer,
-    List<MomentsThemePictures> themes,
-  ) {
+  MomentsChooserItem _themeItem(
+    MomentsThemePictures pictures,
+    MomentsPictureStyle style,
+  ) => MomentsChooserItem(
+    id: pictures.theme.id,
+    label: pictures.theme.name(context.l10n),
+    image: pictures.cover(style),
+    wholePicture: style == MomentsPictureStyle.simple,
+    onTap: () => _openTheme(pictures, style: style),
+  );
+
+  /// The cards of Picture pairs in [style], or of Look together when null.
+  List<MomentsChooserItem> _items(_Offer offer, MomentsPictureStyle? style) {
     final l10n = context.l10n;
-    final painted = [
-      for (final theme in themes)
-        if (theme.styles.contains(MomentsPictureStyle.painted)) ...theme.scenes,
+    final available = offer.available;
+    final oldDays = [
+      for (final pictures in available.oldDaysThemes)
+        _themeItem(pictures, MomentsPictureStyle.oldDays),
     ];
+    if (style == MomentsPictureStyle.oldDays) return oldDays;
+    final themes = [
+      for (final pictures in available.themes(offer.interests))
+        if (style == null || pictures.styles.contains(style)) pictures,
+    ];
+    final painted = [
+      if (style == null || style == MomentsPictureStyle.painted)
+        for (final theme in themes)
+          if (theme.styles.contains(MomentsPictureStyle.painted))
+            ...theme.scenes,
+    ];
+    final together = switch (available.oldDaysTogether) {
+      final pictures? when style == null && themes.isNotEmpty => _themeItem(
+        pictures,
+        MomentsPictureStyle.oldDays,
+      ),
+      _ => null,
+    };
+    final oldDaysFirst =
+        available.styles.enabled.first == MomentsPictureStyle.oldDays;
     final items = [
+      if (oldDaysFirst) ?together,
+      if (style == null && themes.isEmpty) ...oldDays,
       for (final pictures in themes)
-        MomentsChooserItem(
-          id: pictures.theme.id,
-          label: pictures.theme.name(l10n),
-          image: pictures.cover(pictures.styles.first),
-          wholePicture: pictures.styles.first == MomentsPictureStyle.simple,
-          onTap: () => _openTheme(pictures),
-        ),
+        _themeItem(pictures, style ?? pictures.styles.first),
+      if (!oldDaysFirst) ?together,
       if (painted.isNotEmpty)
         MomentsChooserItem(
           id: 'painted-scenes',
@@ -310,10 +364,7 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
 
   /// The last game, while its pictures are still among those offered; a theme
   /// whose style was turned off opens in the next one.
-  MomentsChooserTile? _playAgain(
-    _Offer offer,
-    List<MomentsThemePictures> themes,
-  ) {
+  MomentsChooserTile? _playAgain(_Offer offer) {
     final l10n = context.l10n;
     final last = offer.last;
     if (last == null) return null;
@@ -326,7 +377,10 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
         onTap: () => _openPhotos(offer.photos),
       );
     }
-    for (final pictures in themes) {
+    for (final pictures in [
+      ...offer.available.themes(),
+      ...offer.available.oldDaysThemes,
+    ]) {
       if (pictures.theme.id != last.themeId) continue;
       final style = pictures.styles.contains(last.style)
           ? last.style!
@@ -335,7 +389,7 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
         name: l10n.commonPlayAgain,
         detail: pictures.theme.name(l10n),
         image: pictures.cover(style),
-        onTap: () => _openTheme(pictures, again: last),
+        onTap: () => _openTheme(pictures, style: style),
       );
     }
     return null;
@@ -345,7 +399,19 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final offer = _offer;
-    final themes = offer?.available.themes(offer.interests) ?? const [];
+    final style = offer == null || !_pairs ? null : _style(offer);
+    // Always in the same order, whichever is shown first.
+    final styles = [
+      if (offer != null && _pairs)
+        for (final style in MomentsPictureStyle.values)
+          if (offer.available.styles.isOn(style))
+            MomentsChooserStyle(
+              id: style.name,
+              label: momentsStyleShortName(l10n, style),
+              items: _items(offer, style),
+              onTap: () => _chooseStyle(style),
+            ),
+    ];
     final fromCarer = widget.onDone != null;
     return momentsInPlayerTheme(
       context,
@@ -360,8 +426,13 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
               widget.onDone ??
               () => Navigator.of(context).popUntil((route) => route.isFirst),
         ),
-        items: offer == null ? const [] : _items(offer, themes),
-        playAgain: offer == null ? null : _playAgain(offer, themes),
+        items: offer == null
+            ? const []
+            : styles.where((s) => s.id == style?.name).firstOrNull?.items ??
+                  _items(offer, null),
+        styles: styles,
+        style: style?.name,
+        playAgain: offer == null ? null : _playAgain(offer),
         today: switch (offer?.today) {
           null => null,
           final image => MomentsChooserTile(
@@ -406,7 +477,7 @@ class _MomentsStartThemePageState extends State<MomentsStartThemePage> {
     final themes = available.startThemes();
     final enjoyed = [
       for (final pictures in themes)
-        if (interests.contains(pictures.theme.id)) pictures,
+        if (pictures.theme.enjoyedBy(interests)) pictures,
     ];
     final from = enjoyed.isEmpty ? themes : enjoyed;
     final others = [

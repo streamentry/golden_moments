@@ -1,3 +1,4 @@
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_photo_style.dart';
 import 'package:golden_moments/features/gentle_activities/models/activity_picture.dart';
 import 'package:golden_moments/l10n/l10n.dart';
@@ -15,6 +16,8 @@ class MomentsTheme {
     required this.scene,
     required this.pictureIds,
     this.boardIdeas,
+    this.interestId,
+    this.oldDaysCover = MomentsOldDaysRegion.europe,
   });
 
   /// Stable id; also keys the saved Picture pairs board of this theme.
@@ -36,6 +39,23 @@ class MomentsTheme {
   /// The simple drawings of the theme. Every drawing of the library is in at
   /// least one theme. The first one stands for the set in the scene list.
   final List<String> pictureIds;
+
+  /// The theme of this id counts as enjoyed when it is among their interests;
+  /// the theme's own [id] when null.
+  final String? interestId;
+
+  /// Whether the theme is among [interests].
+  bool enjoyedBy(List<String> interests) =>
+      interests.contains(interestId ?? id);
+
+  /// The region whose first picture is on the card while The old days shows a
+  /// mix, so the card stays the same from one game to the next.
+  final MomentsOldDaysRegion oldDaysCover;
+
+  /// The pictures of The old days, by region; null for the other themes. A
+  /// theme has these or the other styles, never both.
+  Map<MomentsOldDaysRegion, List<ActivityPicture>>? get oldDaysPictures =>
+      id == 'old-days' ? momentsOldDaysAll : momentsOldDaysPictures[id];
 
   /// What to ask about a simple or photo-style picture of the theme.
   List<String Function(AppLocalizations)> get pictureIdeas =>
@@ -331,6 +351,73 @@ const momentsThemes = <MomentsTheme>[
   ),
 ];
 
+/// The four themes of The old days, in the order they are shown. They have
+/// pictures of that style only.
+const momentsOldDaysThemes = <MomentsTheme>[
+  MomentsTheme(
+    id: 'old-days-home',
+    name: _oldHome,
+    shortName: _shortHome,
+    ideas: [_ideaOldHome, _ideaHome2, _ideaHome3],
+    scene: AssetImage('assets/images/moments/scene_homelife.jpg'),
+    pictureIds: [],
+    interestId: 'homelife',
+    oldDaysCover: MomentsOldDaysRegion.asia,
+  ),
+  MomentsTheme(
+    id: 'old-days-travel',
+    name: _travel,
+    shortName: _shortTravel,
+    ideas: [_ideaOldTravel, _ideaTravel1, _ideaTravel3],
+    scene: AssetImage('assets/images/moments/scene_travel.jpg'),
+    pictureIds: [],
+    interestId: 'travel',
+  ),
+  MomentsTheme(
+    id: 'old-days-streets',
+    name: _oldStreets,
+    shortName: _shortOldStreets,
+    ideas: [_ideaOldStreets1, _ideaOldStreets2, _ideaOldStreets3],
+    scene: AssetImage('assets/images/scenes/travel-city_full.webp'),
+    pictureIds: [],
+    oldDaysCover: MomentsOldDaysRegion.asia,
+  ),
+  MomentsTheme(
+    id: 'old-days-music',
+    name: _music,
+    shortName: _shortMusic,
+    ideas: [_ideaOldMusic, _ideaMusic1, _ideaMusic2],
+    scene: AssetImage('assets/images/moments/scene_music.jpg'),
+    pictureIds: [],
+    interestId: 'music',
+  ),
+];
+
+/// The old days as one card of Look together: things of all its themes.
+const momentsOldDaysTogether = MomentsTheme(
+  id: 'old-days',
+  name: _oldDays,
+  shortName: _shortOldDays,
+  ideas: [_ideaOldHome, _ideaLike, _ideaCatchesEye],
+  scene: AssetImage('assets/images/moments/scene_homelife.jpg'),
+  pictureIds: [],
+);
+
+String _oldDays(AppLocalizations l10n) => l10n.momentsStyleOldDays;
+String _shortOldDays(AppLocalizations l10n) => l10n.momentsThemeShortOldDays;
+String _ideaLike(AppLocalizations l10n) => l10n.momentsIdeaLike;
+String _ideaCatchesEye(AppLocalizations l10n) => l10n.momentsIdeaCatchesEye;
+String _oldHome(AppLocalizations l10n) => l10n.momentsThemeOldHome;
+String _oldStreets(AppLocalizations l10n) => l10n.momentsThemeOldStreets;
+String _shortOldStreets(AppLocalizations l10n) =>
+    l10n.momentsThemeShortOldStreets;
+String _ideaOldHome(AppLocalizations l10n) => l10n.momentsIdeaOldHome;
+String _ideaOldTravel(AppLocalizations l10n) => l10n.momentsIdeaOldTravel;
+String _ideaOldStreets1(AppLocalizations l10n) => l10n.momentsIdeaOldStreets1;
+String _ideaOldStreets2(AppLocalizations l10n) => l10n.momentsIdeaOldStreets2;
+String _ideaOldStreets3(AppLocalizations l10n) => l10n.momentsIdeaOldStreets3;
+String _ideaOldMusic(AppLocalizations l10n) => l10n.momentsIdeaOldMusic;
+
 String _garden(AppLocalizations l10n) => l10n.momentsThemeGarden;
 String _kitchen(AppLocalizations l10n) => l10n.momentsThemeKitchen;
 String _seaside(AppLocalizations l10n) => l10n.momentsThemeSeaside;
@@ -352,7 +439,6 @@ String _shortSeaside(AppLocalizations l10n) => l10n.momentsThemeShortSeaside;
 String _ideaSeaside1(AppLocalizations l10n) => l10n.momentsIdeaThemeSeaside1;
 String _ideaSeaside2(AppLocalizations l10n) => l10n.momentsIdeaThemeSeaside2;
 String _ideaSeaside3(AppLocalizations l10n) => l10n.momentsIdeaThemeSeaside3;
-String _ideaLike(AppLocalizations l10n) => l10n.momentsIdeaLike;
 String _shortMusic(AppLocalizations l10n) => l10n.momentsThemeShortMusic;
 String _ideaMusic1(AppLocalizations l10n) => l10n.momentsIdeaThemeMusic1;
 String _ideaMusic2(AppLocalizations l10n) => l10n.momentsIdeaThemeMusic2;

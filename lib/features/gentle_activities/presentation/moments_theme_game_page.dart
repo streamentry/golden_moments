@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:golden_moments/design_system.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_photo_style.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
@@ -20,7 +21,19 @@ String momentsStyleName(AppLocalizations l10n, MomentsPictureStyle style) =>
       MomentsPictureStyle.photo => l10n.momentsPhotoStyle,
       MomentsPictureStyle.simple => l10n.momentsStyleSimple,
       MomentsPictureStyle.painted => l10n.momentsStylePainted,
+      MomentsPictureStyle.oldDays => l10n.momentsStyleOldDays,
     };
+
+/// The style in one word, where the styles stand side by side.
+String momentsStyleShortName(
+  AppLocalizations l10n,
+  MomentsPictureStyle style,
+) => switch (style) {
+  MomentsPictureStyle.photo => l10n.momentsStylePhotoShort,
+  MomentsPictureStyle.simple => l10n.momentsStyleSimpleShort,
+  MomentsPictureStyle.painted => l10n.momentsStylePaintedShort,
+  MomentsPictureStyle.oldDays => l10n.momentsStyleOldDaysShort,
+};
 
 /// One line on what the pictures of a style are like.
 String momentsStyleLine(AppLocalizations l10n, MomentsPictureStyle style) =>
@@ -28,6 +41,7 @@ String momentsStyleLine(AppLocalizations l10n, MomentsPictureStyle style) =>
       MomentsPictureStyle.photo => l10n.momentsStylePhotoLine,
       MomentsPictureStyle.simple => l10n.momentsStyleSimpleLine,
       MomentsPictureStyle.painted => l10n.momentsStylePaintedLine,
+      MomentsPictureStyle.oldDays => l10n.momentsStyleOldDaysLine,
     };
 
 /// Picture pairs of one theme (`GM_REDESIGN`), one round after another until
@@ -35,6 +49,9 @@ String momentsStyleLine(AppLocalizations l10n, MomentsPictureStyle style) =>
 /// photo-style pictures, or a painted scene of the theme in its three rounds,
 /// another scene each time. Pictures at the end changes the style for this
 /// game and leaves the carer's choice as it is.
+///
+/// A theme of The old days has things of one region in a game; with a mix the
+/// next game has the other one.
 class MomentsThemeGamePage extends StatefulWidget {
   const new({
     required this.pictures,
@@ -85,11 +102,40 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
   /// The painted scene now; null for the other styles and until it is picked.
   MomentsScene? _scene;
 
+  /// Where the things on the board come from; null for the other styles and
+  /// until it is picked.
+  MomentsOldDaysRegion? _region;
+
+  // The keys of the boards saved by earlier versions: never change them.
+  String get _sessionKey => switch (_style) {
+    MomentsPictureStyle.photo => 'photo-style-${widget.pictures.theme.id}',
+    MomentsPictureStyle.oldDays => widget.pictures.theme.id,
+    _ => 'simple-${widget.pictures.theme.id}',
+  };
+
   @override
   void initState() {
     super.initState();
+    if (_style == MomentsPictureStyle.oldDays) unawaited(_pickRegion());
     if (_style == MomentsPictureStyle.painted) unawaited(_pickScene());
   }
+
+  Future<void> _pickRegion() async {
+    final region = await nextOldDaysRegion(
+      widget.pictures.places,
+      theme: widget.pictures.theme,
+      sessionKey: _sessionKey,
+    );
+    if (mounted) setState(() => _region = region);
+  }
+
+  /// Play again: the pictures of the next region. The page stays the same, so
+  /// [_region] is only where it began.
+  Future<List<ActivityPicture>> _nextOldDays() async =>
+      widget.pictures.pictures(
+        MomentsPictureStyle.oldDays,
+        region: await nextOldDaysRegion(widget.pictures.places),
+      );
 
   /// A scene of the theme, not the last one and not the one an unfinished
   /// Start is waiting in, as long as there is another.
@@ -185,9 +231,16 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
       );
     }
     final photo = _style == MomentsPictureStyle.photo;
+    final oldDays = _style == MomentsPictureStyle.oldDays;
+    if (oldDays && _region == null) {
+      return momentsInPlayerTheme(
+        context,
+        const Scaffold(body: SizedBox.shrink()),
+      );
+    }
     return GentleGamePage(
       key: ValueKey('${_style.name}-$_game'),
-      pictures: widget.pictures.pictures(_style),
+      pictures: widget.pictures.pictures(_style, region: _region),
       // A board left by an earlier version may have pictures that are in
       // another theme now.
       earlierPictures: photo
@@ -195,11 +248,13 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
               for (final pictures in momentsPhotoStylePictures.values)
                 ...pictures,
             ]
+          : oldDays
+          ? const []
           : ActivityPicture.samples,
       theme: theme,
       ideas: theme.pictureIdeas,
-      // The keys of the boards saved by earlier versions: never change them.
-      sessionKey: photo ? 'photo-style-${theme.id}' : 'simple-${theme.id}',
+      sessionKey: _sessionKey,
+      refreshPictures: oldDays ? _nextOldDays : null,
       onBoardComplete: _boardPlayed,
       onThemes: _themes,
       onPictures: onPictures,

@@ -10,6 +10,7 @@ import 'package:material_ui/material_ui.dart';
 
 part 'moments_button_row.dart';
 part 'moments_carer_parts.dart';
+part 'moments_segment_row.dart';
 
 // ── Shared building blocks ──────────
 
@@ -211,7 +212,7 @@ class _Pressable extends StatefulWidget {
     this.semanticsLabel,
     this.excludeChildSemantics = false,
     this.foreground,
-    this.faceInset = 0,
+    this.faceInset = EdgeInsets.zero,
   });
 
   final Color fill;
@@ -241,7 +242,7 @@ class _Pressable extends StatefulWidget {
   final CustomPainter? foreground;
 
   /// How far the face is drawn inside the area that takes touches.
-  final double faceInset;
+  final EdgeInsets faceInset;
 
   @override
   State<_Pressable> createState() => _PressableState();
@@ -369,8 +370,8 @@ class _PressableState extends State<_Pressable>
       );
     }
 
-    if (widget.faceInset > 0) {
-      face = Padding(padding: EdgeInsets.all(widget.faceInset), child: face);
+    if (widget.faceInset != EdgeInsets.zero) {
+      face = Padding(padding: widget.faceInset, child: face);
     }
 
     face = Semantics(

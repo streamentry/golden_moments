@@ -26,6 +26,22 @@ class MomentsChooserItem {
   final bool wholePicture;
 }
 
+/// One of the styles above the cards, with the cards it shows.
+@immutable
+class MomentsChooserStyle {
+  const new({
+    required this.id,
+    required this.label,
+    required this.items,
+    required this.onTap,
+  });
+
+  final String id;
+  final String label;
+  final List<MomentsChooserItem> items;
+  final VoidCallback onTap;
+}
+
 /// The words, picture and action of a chooser's gold tile.
 @immutable
 class MomentsChooserTile {
@@ -46,16 +62,17 @@ class MomentsChooserTile {
 /// time and nothing to scroll at the usual text size. More themes swaps the
 /// four in place; on the last ones it goes back to the first.
 ///
-/// Every place on the page is fixed: the cards, More themes and the gold tile
-/// are where they are whichever themes are shown and whether or not there is
-/// a game to play again. The caller wraps it in the player theme and owns the
-/// navigation.
+/// Every place on the page is fixed: the cards, the gold tile and More themes
+/// are where they are whichever style and themes are shown. The caller wraps
+/// it in the player theme and owns the navigation.
 class MomentsChooserView extends StatefulWidget {
   const new({
     required this.activity,
     required this.exit,
     required this.items,
     super.key,
+    this.styles = const [],
+    this.style,
     this.today,
     this.playAgain,
   });
@@ -66,11 +83,17 @@ class MomentsChooserView extends StatefulWidget {
   /// In the order they are offered; empty until they are known.
   final List<MomentsChooserItem> items;
 
+  /// The styles to choose from above the cards; one or none is no choice and
+  /// is not shown.
+  final List<MomentsChooserStyle> styles;
+
+  /// The id of the one whose [items] are shown.
+  final String? style;
+
   /// Today's pictures, above the cards (Look together).
   final MomentsChooserTile? today;
 
   /// The last game, under the cards (Picture pairs); null when there is none.
-  /// Its place is kept free.
   final MomentsChooserTile? playAgain;
 
   /// How many cards are shown at a time.
@@ -89,7 +112,7 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
   @override
   void didUpdateWidget(MomentsChooserView oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (_group >= _groups) _group = 0;
+    if (_group >= _groups || oldWidget.style != widget.style) _group = 0;
   }
 
   @override
@@ -117,12 +140,25 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
         .floorToDouble();
     final square = cardWidth - 2 * gmMTileInset;
 
+    // Everything any style may show here: nothing moves from one to another.
+    final all = [widget.items, for (final style in widget.styles) style.items];
+    final labels = {
+      for (final items in all)
+        for (final item in items) item.label,
+    };
+    final row = widget.styles.length < 2
+        ? null
+        : [for (final style in widget.styles) style.label];
+    final rowWidth = math.min(room.width, gmMSheetMaxWidth);
+    // On a short phone the style row says enough: the heading is only read
+    // out, and the pictures get its room.
+    final silent =
+        row != null && MediaQuery.sizeOf(context).height < gmMBoardShortPhone;
+
     // The room every part takes at this text size, whichever themes are
     // shown, so that the pictures of the cards get what is left.
-    final namesNeed = momentsNamesHeight(context, [
-      for (final item in widget.items) item.label,
-    ], square);
-    final more = _groups < 2
+    final namesNeed = momentsNamesHeight(context, labels.toList(), square);
+    final more = all.every((i) => i.length <= MomentsChooserView.perGroup)
         ? 0.0
         : math.max(
             gmTargetPrimary,
@@ -154,12 +190,12 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
     final again = !pairs
         ? 0.0
         : [
-            for (final item in widget.items)
+            for (final label in labels)
               MomentsTodayTile.heightOf(
                 context,
                 width: againWidth,
                 name: l10n.commonPlayAgain,
-                detail: item.label,
+                detail: label,
                 largeName: largeAgain,
               ),
           ].reduce(math.max);
@@ -173,13 +209,19 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
       ),
     };
     final rest =
-        momentsTextHeight(
-          context,
-          title,
-          text.displaySmall,
-          gmMCapDisplay,
-          room.width,
-        ) +
+        (silent
+            ? 1
+            : momentsTextHeight(
+                context,
+                title,
+                text.displaySmall,
+                gmMCapDisplay,
+                room.width,
+              )) +
+        (row == null
+            ? 0
+            : (silent ? 0 : gmMStack) +
+                  MomentsSegmentRow.heightOf(context, row, rowWidth)) +
         (today == 0 ? 0 : gmMStack + today) +
         (landscape
             ? gmMBoxInset + math.max(more, again)
@@ -226,22 +268,20 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
             icon: last ? GmMIcon.refresh : GmMIcon.arrowRight,
             onTap: () => setState(() => _group = last ? 0 : _group + 1),
           );
-    final playAgain = !pairs
-        ? null
-        : SizedBox(
-            height: again,
-            child: switch (widget.playAgain) {
-              null => null,
-              final tile => MomentsTodayTile(
-                key: const ValueKey('play-again'),
-                name: tile.name,
-                detail: tile.detail,
-                image: tile.image,
-                largeName: largeAgain,
-                onTap: tile.onTap,
-              ),
-            },
-          );
+    final playAgain = switch (widget.playAgain) {
+      final tile? when pairs => SizedBox(
+        height: again,
+        child: MomentsTodayTile(
+          key: const ValueKey('play-again'),
+          name: tile.name,
+          detail: tile.detail,
+          image: tile.image,
+          largeName: largeAgain,
+          onTap: tile.onTap,
+        ),
+      ),
+      _ => null,
+    };
 
     return Padding(
       // On an iPad on its side there is height to spare: centred, as drawn.
@@ -251,16 +291,39 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Semantics(
-            header: true,
-            child: MomentsCappedText(
-              title,
-              style: text.displaySmall?.copyWith(
-                color: Theme.of(context).colorScheme.onSurface,
+          if (silent)
+            Semantics(
+              header: true,
+              label: title,
+              child: const SizedBox(height: 1),
+            )
+          else
+            Semantics(
+              header: true,
+              child: MomentsCappedText(
+                title,
+                style: text.displaySmall?.copyWith(
+                  color: Theme.of(context).colorScheme.onSurface,
+                ),
+                cap: gmMCapDisplay,
               ),
-              cap: gmMCapDisplay,
             ),
-          ),
+          if (row != null) ...[
+            if (!silent) const SizedBox(height: gmMStack),
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: SizedBox(
+                width: rowWidth,
+                child: MomentsSegmentRow(
+                  labels: row,
+                  selected: widget.styles.indexWhere(
+                    (style) => style.id == widget.style,
+                  ),
+                  onSelect: (index) => widget.styles[index].onTap(),
+                ),
+              ),
+            ),
+          ],
           if (widget.today case final tile?) ...[
             const SizedBox(height: gmMStack),
             MomentsTodayTile(
@@ -273,7 +336,7 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
           const SizedBox(height: gmMStack),
           MomentsFadeThrough(
             child: Column(
-              key: ValueKey(_group),
+              key: ValueKey((widget.style, _group)),
               spacing: gmMStack,
               children: [
                 for (var row = 0; row < rows; row++)
@@ -297,18 +360,22 @@ class _MomentsChooserViewState extends State<MomentsChooserView> {
             Row(
               spacing: gmMBoxInset,
               children: [
-                if (moreButton != null) Expanded(child: moreButton),
-                if (playAgain != null) Expanded(child: playAgain),
+                Expanded(child: playAgain ?? moreButton ?? const SizedBox()),
+                Expanded(
+                  child: playAgain == null
+                      ? const SizedBox()
+                      : moreButton ?? const SizedBox(),
+                ),
               ],
             ),
           ] else ...[
-            if (moreButton != null) ...[
-              const SizedBox(height: gmMStack),
-              moreButton,
-            ],
             if (playAgain != null) ...[
               const SizedBox(height: gmMStack),
               playAgain,
+            ],
+            if (moreButton != null) ...[
+              const SizedBox(height: gmMStack),
+              moreButton,
             ],
           ],
         ],

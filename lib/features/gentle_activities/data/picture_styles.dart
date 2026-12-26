@@ -1,6 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:golden_moments/features/gentle_activities/data/gentle_session.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_old_days.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
@@ -11,8 +13,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// How the pictures of a theme are made (`GM_REDESIGN`), in the order they
 /// are offered until a carer says otherwise. The names are saved: never
-/// rename one.
-enum MomentsPictureStyle { photo, simple, painted }
+/// rename one, and add a new one at the end.
+///
+/// The first three show the same themes; [oldDays] has themes of its own
+/// ([momentsOldDaysThemes]).
+enum MomentsPictureStyle { photo, simple, painted, oldDays }
 
 /// Which picture styles the activities use and which comes first, and whether
 /// the family photos are among the pictures (carer area › Picture styles).
@@ -26,6 +31,7 @@ class MomentsPictureStyles {
     this.off = const {},
     this.familyPhotos = true,
     this.chosen = false,
+    this.places = MomentsOldDaysPlaces.mix,
   });
 
   /// What a saved record says. A part that cannot be understood takes its
@@ -40,6 +46,14 @@ class MomentsPictureStyles {
     ];
     final order = styles(json['order']);
     final off = styles(json['off']).toSet();
+    // A build without The old days could only turn off the other three. All
+    // three off is not a choice it offered.
+    final broken = off.containsAll([
+      for (final style in MomentsPictureStyle.values)
+        if (style != MomentsPictureStyle.oldDays ||
+            order.contains(MomentsPictureStyle.oldDays))
+          style,
+    ]);
     final all = [
       ...order,
       for (final style in MomentsPictureStyle.values)
@@ -47,13 +61,17 @@ class MomentsPictureStyles {
     ];
     return MomentsPictureStyles(
       order: all,
-      off: off.length == MomentsPictureStyle.values.length ? const {} : off,
+      off: broken ? const {} : off,
       familyPhotos: json['family'] != false,
       // Records of earlier builds do not say; an order other than the usual
       // one can only come from a choice.
       chosen:
           json['chosen'] == true ||
           !listEquals(all, MomentsPictureStyle.values),
+      places: MomentsOldDaysPlaces.values.firstWhere(
+        (places) => places.name == json['places'],
+        orElse: () => MomentsOldDaysPlaces.mix,
+      ),
     );
   }
 
@@ -67,6 +85,23 @@ class MomentsPictureStyles {
   /// Whether somebody said which style comes first (first run or Show first).
   /// The order alone cannot tell: Photo-style first is also the usual order.
   final bool chosen;
+
+  /// Where the things in the pictures of The old days come from.
+  final MomentsOldDaysPlaces places;
+
+  MomentsPictureStyles _with({
+    List<MomentsPictureStyle>? order,
+    Set<MomentsPictureStyle>? off,
+    bool? familyPhotos,
+    bool? chosen,
+    MomentsOldDaysPlaces? places,
+  }) => MomentsPictureStyles(
+    order: order ?? this.order,
+    off: off ?? this.off,
+    familyPhotos: familyPhotos ?? this.familyPhotos,
+    chosen: chosen ?? this.chosen,
+    places: places ?? this.places,
+  );
 
   /// The styles in use, the one to show first at the front. Never empty.
   List<MomentsPictureStyle> get enabled => [
@@ -92,41 +127,37 @@ class MomentsPictureStyles {
     required bool on,
   }) {
     if (!on && !mayTurnOff(style)) return this;
-    return MomentsPictureStyles(
-      order: order,
+    return _with(
       off: on
           ? {
               for (final other in off)
                 if (other != style) other,
             }
           : {...off, style},
-      familyPhotos: familyPhotos,
-      chosen: chosen,
     );
   }
 
   /// [first] at the front in their usual order, the others after them as they
   /// were. Turns nothing on or off. Naming none is not a choice.
-  MomentsPictureStyles withFirst(Set<MomentsPictureStyle> first) =>
-      MomentsPictureStyles(
-        order: [
-          for (final style in MomentsPictureStyle.values)
-            if (first.contains(style)) style,
-          for (final style in order)
-            if (!first.contains(style)) style,
-        ],
-        off: off,
-        familyPhotos: familyPhotos,
-        chosen: chosen || first.isNotEmpty,
-      );
+  MomentsPictureStyles withFirst(Set<MomentsPictureStyle> first) => _with(
+    order: [
+      for (final style in MomentsPictureStyle.values)
+        if (first.contains(style)) style,
+      for (final style in order)
+        if (!first.contains(style)) style,
+    ],
+    chosen: chosen || first.isNotEmpty,
+  );
 
   MomentsPictureStyles withFamilyPhotos({required bool on}) =>
-      MomentsPictureStyles(
-        order: order,
-        off: off,
-        familyPhotos: on,
-        chosen: chosen,
-      );
+      _with(familyPhotos: on);
+
+  MomentsPictureStyles withPlaces(MomentsOldDaysPlaces places) =>
+      _with(places: places);
+
+  /// The usual order and no choice of what comes first; the rest stays.
+  MomentsPictureStyles withUsualOrder() =>
+      _with(order: MomentsPictureStyle.values, chosen: false);
 
   Map<String, Object> toJson() => {
     'v': 1,
@@ -134,6 +165,7 @@ class MomentsPictureStyles {
     'off': [for (final style in off) style.name]..sort(),
     'family': familyPhotos,
     'chosen': chosen,
+    'places': places.name,
   };
 
   @override
@@ -142,7 +174,8 @@ class MomentsPictureStyles {
       listEquals(other.order, order) &&
       setEquals(other.off, off) &&
       other.familyPhotos == familyPhotos &&
-      other.chosen == chosen;
+      other.chosen == chosen &&
+      other.places == places;
 
   @override
   int get hashCode => Object.hash(
@@ -150,6 +183,7 @@ class MomentsPictureStyles {
     Object.hashAllUnordered(off),
     familyPhotos,
     chosen,
+    places,
   );
 }
 
@@ -199,7 +233,8 @@ class PictureStylesStore {
 /// not hidden.
 class MomentsThemePictures {
   new(this.theme, MomentsPictureStyles styles, Iterable<MomentsScene> scenes)
-    : scenes = [
+    : places = styles.places,
+      scenes = [
         for (final scene in scenes)
           if (scene.ready && scene.themeId == theme.id) scene,
       ] {
@@ -209,12 +244,16 @@ class MomentsThemePictures {
           MomentsPictureStyle.photo => theme.photoStylePictures.isNotEmpty,
           MomentsPictureStyle.simple => theme.pictures.isNotEmpty,
           MomentsPictureStyle.painted => this.scenes.isNotEmpty,
+          MomentsPictureStyle.oldDays => theme.oldDaysPictures != null,
         })
           style,
     ];
   }
 
   final MomentsTheme theme;
+
+  /// Which regions The old days shows.
+  final MomentsOldDaysPlaces places;
 
   /// The theme's painted scenes that may be shown.
   final List<MomentsScene> scenes;
@@ -224,12 +263,22 @@ class MomentsThemePictures {
   late final List<MomentsPictureStyle> styles;
 
   /// The single pictures of [style]; none for painted, which has whole
-  /// scenes.
-  List<ActivityPicture> pictures(MomentsPictureStyle style) => switch (style) {
+  /// scenes. The old days gives those of one [region], the one on its card
+  /// when null.
+  List<ActivityPicture> pictures(
+    MomentsPictureStyle style, {
+    MomentsOldDaysRegion? region,
+  }) => switch (style) {
     MomentsPictureStyle.photo => theme.photoStylePictures,
     MomentsPictureStyle.simple => theme.pictures,
     MomentsPictureStyle.painted => const [],
+    MomentsPictureStyle.oldDays =>
+      theme.oldDaysPictures?[region ?? _cardRegion] ?? const [],
   };
+
+  MomentsOldDaysRegion get _cardRegion => places == MomentsOldDaysPlaces.mix
+      ? theme.oldDaysCover
+      : places.after(null);
 
   /// The picture that stands for the theme in [style].
   AssetImage cover(MomentsPictureStyle style) =>
@@ -256,8 +305,21 @@ class MomentsAvailablePictures {
 
   bool get painted => styles.isOn(MomentsPictureStyle.painted);
 
-  /// The themes with something to show, those of [interests] first and
-  /// otherwise always in the same order.
+  /// The themes of The old days while it is on, always in the same order.
+  List<MomentsThemePictures> get oldDaysThemes => [
+    if (styles.isOn(MomentsPictureStyle.oldDays))
+      for (final theme in momentsOldDaysThemes)
+        MomentsThemePictures(theme, styles, scenes),
+  ];
+
+  /// The old days as one card; null while it is off.
+  MomentsThemePictures? get oldDaysTogether =>
+      styles.isOn(MomentsPictureStyle.oldDays)
+      ? MomentsThemePictures(momentsOldDaysTogether, styles, scenes)
+      : null;
+
+  /// The themes of the other styles with something to show, those of
+  /// [interests] first and otherwise always in the same order.
   List<MomentsThemePictures> themes([List<String> interests = const []]) => [
     for (final theme in momentsThemesInterestsFirst(momentsThemes, interests))
       if (MomentsThemePictures(theme, styles, scenes) case final pictures
@@ -268,8 +330,12 @@ class MomentsAvailablePictures {
   /// The themes Start, Today's pictures and the reminder take their pictures
   /// from while [MomentsPictureStyles.startPlaysTheme]: those that have the
   /// chosen style. With Painted off every theme counts, each in the first
-  /// style it has.
+  /// style it has. The old days is among them only when it comes first, and
+  /// then alone.
   List<MomentsThemePictures> startThemes() {
+    if (styles.enabled.first == MomentsPictureStyle.oldDays) {
+      return oldDaysThemes;
+    }
     final all = themes();
     if (!painted) return all;
     final chosen = [
@@ -278,6 +344,56 @@ class MomentsAvailablePictures {
     ];
     return chosen.isEmpty ? all : chosen;
   }
+}
+
+/// Remembers the region of the last game with pictures of The old days, on
+/// this device only, so that with a mix the next game has the other one.
+/// Reading and writing never throw.
+class OldDaysRegionStore {
+  const new();
+
+  static const storageKey = 'moments_old_days_region_v1';
+
+  Future<MomentsOldDaysRegion?> load() async {
+    try {
+      final saved = (await SharedPreferences.getInstance()).get(storageKey);
+      for (final region in MomentsOldDaysRegion.values) {
+        if (region.name == saved) return region;
+      }
+    } on Object {
+      // As if there had been no game yet.
+    }
+    return null;
+  }
+
+  Future<bool> save(MomentsOldDaysRegion region) =>
+      changePrefsInOrder((prefs) => prefs.setString(storageKey, region.name));
+}
+
+/// The region of the next game of [theme]: the one an unfinished board saved
+/// under [sessionKey] has while it may still be shown, otherwise the one
+/// [places] gives after the last game. It is remembered as the last one.
+Future<MomentsOldDaysRegion> nextOldDaysRegion(
+  MomentsOldDaysPlaces places, {
+  MomentsTheme? theme,
+  String? sessionKey,
+  GentleSessionStore sessionStore = const GentleSessionStore(),
+  OldDaysRegionStore store = const OldDaysRegionStore(),
+}) async {
+  final saved = sessionKey == null ? null : await sessionStore.load(sessionKey);
+  MomentsOldDaysRegion? region;
+  if (saved != null && saved.cards.isNotEmpty) {
+    for (final MapEntry(:key, value: pictures)
+        in (theme?.oldDaysPictures ?? const {}).entries) {
+      final mayShow =
+          places == MomentsOldDaysPlaces.mix || places.after(null) == key;
+      final ids = {for (final picture in pictures) picture.id};
+      if (mayShow && saved.cards.every(ids.contains)) region = key;
+    }
+  }
+  region ??= places.after(await store.load());
+  await store.save(region);
+  return region;
 }
 
 /// The last game of Picture pairs that was played: a theme and its style, or
