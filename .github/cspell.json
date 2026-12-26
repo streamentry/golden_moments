@@ -418,7 +418,14 @@
     "Tshiluba",
     "Kiluba",
     "Xitsonga",
-    "retarget"
+    "retarget",
+    "Tuấn",
+    "Hồng",
+    "Hồng's",
+    "Hyperlegible",
+    "Charis",
+    "Holo",
+    "LUFS"
   ],
   "ignorePaths": [
     "**/docs/store-description/**",

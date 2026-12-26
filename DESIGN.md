@@ -102,7 +102,7 @@ colors:
   moments-carer-selected-bg-hc: "#E0F6CB"
   moments-carer-error-hc: "#7A231B"
   moments-carer-choice-edge-hc: "#4D4F3F"
-  # Feedback colours (shared across both areas)
+  # Feedback colors (shared across both areas)
   moments-fb-error-text: "#8F2D24"
   moments-fb-error-bg: "#FBEAE6"
   moments-fb-warning-text: "#5D2400"
@@ -600,7 +600,7 @@ components:
     backgroundColor: "{colors.moments-carer-error-hc}"
   moments-carer-choice-edge-hc:
     backgroundColor: "{colors.moments-carer-choice-edge-hc}"
-  # Feedback colours (shared across both areas)
+  # Feedback colors (shared across both areas)
   moments-fb-error:
     backgroundColor: "{colors.moments-fb-error-bg}"
     textColor: "{colors.moments-fb-error-text}"
@@ -1014,7 +1014,7 @@ the legacy design. Carer DARK mode is deferred.
 
 ### Fonts
 
-| Family | Role | File | Licence |
+| Family | Role | File | License |
 | --- | --- | --- | --- |
 | **Atkinson Hyperlegible Next** v2.001 (variable) | All UI text: body, labels, buttons, chips, titles | `assets/fonts/AtkinsonHyperlegibleNext-Variable.ttf` | OFL 1.1 |
 | **Charis SIL** Bold | Scene titles and `displayLarge` only | `assets/fonts/Charis-Bold.ttf` | OFL 1.1 |
@@ -1085,13 +1085,13 @@ Approved with the button review (product owner Tuấn, 2026-12-24).
 - On a board Take a break and the round share one row (`MomentsPlayBar`): dots and
   "1 of 3", without a frame. Where it is narrow the dots go above the words, then the
   pause icon above its label.
-- A touch changes colour, icon or words, never size or place: a button with two labels
+- A touch changes color, icon or words, never size or place: a button with two labels
   (Hide and Show) keeps the room of the longer one.
 
 ### Picture pairs boards
 
 Approved with the boards review (product owner Tuấn, 2026-12-24; the largest counts
-await Hồng's confirmation and are set in one place, `support_level.dart`).
+await confirmation from Hồng and are set in one place, `support_level.dart`).
 
 - **Two choices, no levels.** How the pictures start (Face up, Face down) and how many
   there are (4, 6, 8, 12, 16; 24 on an iPad only). Every count works both ways. 4 face up
@@ -1117,7 +1117,7 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
 - **Names** are written only on the six-picture phone board, under a picture that stays
   square. Every tile speaks its name.
 - **A picked tile** has the white frame and, inside it, a thin dark green line, so it
-  shows against a pale picture too. A state changes colour or icon only, never a tile's
+  shows against a pale picture too. A state changes color or icon only, never a tile's
   size or place.
 - **The conversation idea** is under the board. It starts open on an iPad, and on a phone
   with 4 or 16 pictures; otherwise it starts folded. On an iPad on its side the instruction
@@ -1130,7 +1130,7 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
   old-days pictures of one theme and one region, or family photos.
 - **Photo-style**: 84 pictures in five themes (Animals, Cars and travel, Food, Flowers,
   Places), generated with an AI image tool (`docs/photo-style-image-sources.json`). They look
-  like photographs and are not: never call them real photos. A car is named by its colour or
+  like photographs and are not: never call them real photos. A car is named by its color or
   kind, never by a make (product owner Tuấn, 2026-12-24).
 - **The old days**: 64 pictures of things from some decades ago, generated with an AI image
   tool (`docs/old-days-image-sources.json`). They look like old photographs and are not: never
@@ -1162,7 +1162,7 @@ Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one choo
 - **The style row** (Picture pairs, `MomentsSegmentRow`; product owner Tuấn, 2026-12-26)
   stands between the heading and the cards: Photo, Simple, Painted, Old days, always in this
   order, only the styles that are on, and no row when one is on. A tap swaps the cards in
-  place and is saved as the style shown first, so Start follows. Selection changes colour
+  place and is saved as the style shown first, so Start follows. Selection changes color
   only: nothing moves or grows. Each cell is a button of a group that reads out selected, at
   least 56 high. Cells are equal while every word has 12 on each
   side in its pill; otherwise they follow the words, with the same room beside each, whichever
@@ -1254,7 +1254,7 @@ Simple, Painted, The old days, in that order until somebody chooses. Kept on the
   outline and a grey knob; locked is the same switch at `gmMDimmedOpacity`.
 - **Picture card** (library, family photos): nothing lies on the picture. The
   name row holds the heart, or the word Hidden with its icon. A change of state
-  changes colour and icon only, never the card's size.
+  changes color and icon only, never the card's size.
 - **List and page** (iPad, from `moments-split-min`): every carer page opens
   beside the list. Its row has the selected fill and a `moments-carer-current-bar`
   bar in the action green at the start edge; its words are not bolder. The list
@@ -1284,10 +1284,10 @@ Simple, Painted, The old days, in that order until somebody chooses. Kept on the
 - No confetti, streaks, countdowns, stars.
 - Player screens (Home → scene list → play, Today) fade in over 200 ms (`MomentsPlayerRoute`); the page below never moves. The iOS edge swipe still goes back, following the finger. Carer pages keep the standard iOS push.
 - Steps inside a session (round → picture moment → round → end) fade through: the old step goes at once, the next fades in over 200 ms (`MomentsFadeThrough`).
-- A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the colour changes.
+- A held button or tile sinks onto its 4 pt ledge (150 ms) and rises when let go; a quick tap still sinks fully. With Reduce Motion only the color changes.
 - A face-down tile turns over in place (a 200 ms flip on the vertical axis): it never moves or resizes. Its back fills the whole tile, as in hi-fi 49: a `moments-player-card-back` panel on the raised green with a hairline diamond lattice, and the Golden Moments mark in gold inside a gold ring (at most 76 pt). A found pair dims over 200 ms and its tick fades in, growing from 0.8 to 1 with no overshoot.
-- A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting colour over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. No sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
-- Pictures that start face down: a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorise), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
+- A mismatched pair stays in view for one second (`gmMDurationMismatchPause`), then turns back on its own: face-down tiles flip back, face-up tiles return to their resting color over 150 ms, and "Have another look." cross-fades back to the board title. A tap before then turns it back at once. No sound, shake or red (Tuấn, 2026-12-13, so the rule of the game shows itself).
+- Pictures that start face down: a new board first shows every picture face up under "Have a look first." for 2 s, whatever the number of tiles (`gmMDurationPreview`; a glimpse of how the game goes, not time to memorize), then all tiles turn over together with the 200 ms flip and the title cross-fades to "Find the two that match". Tiles cannot be picked during the look; no countdown, bar or number is shown. A board taken up again after a break or a restart of the app goes straight on, face down. Nothing else changes on a timer (product owner Tuấn, 2026-12-13: older players should not need to do anything to start).
 - The conversation idea box grows and shrinks over 200 ms when opened or folded; a new idea cross-fades in over 150 ms.
 - Haptics (redesign): a selection tick on a pick, a light impact on a match, nothing on a mismatch.
 
@@ -1319,7 +1319,7 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   thin bright core (`moments-foil-wash-*`, `gmMFoilSweepOpacity` 25 %, added
   as light). The band is a third of the card's diagonal wide
   (`gmMFoilSweepWidth`). On the rim (`gmMFoilSweepRimOpacity` 80 %) it turns the foil
-  vivid rainbow where it passes, and the rim's colours flow one full turn
+  vivid rainbow where it passes, and the rim's colors flow one full turn
   along the card during the pass, so the rim rests as it started. Cards start at different
   points so they never shine together; it is decoration, carries no meaning
   and needs no tap. With Reduce Motion the light never passes. The only
@@ -1331,9 +1331,9 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   diagonal sheen (`moments-foil-sheen` → mint → cream, 20 %) under the emblem,
   all inside the card.
 - Face up: the pairs sheet gets a 3 pt foil frame 8 pt inside its top
-  and sides (radius 40), full colour to 30 % of its height, fading out by 82 %.
+  and sides (radius 40), full color to 30 % of its height, fading out by 82 %.
 - Picture moment, iPhone: a 3 pt inner foil edge on the picture, clear in its
-  top 30 %, growing to full colour by 78 % and along the bottom curve.
+  top 30 %, growing to full color by 78 % and along the bottom curve.
   iPad upright: a 3 pt foil edge on the floating sheet. iPad on its side: a
   3 pt foil line on the green side of the seam, fading out at both ends.
 
@@ -1361,7 +1361,7 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   product owner Tuấn, 2026-12-22). A screen no taller than the picture (iPad) is
   covered from the top.
 - Home: a scene-fade shade under the status bar and the chip, then the picture
-  melts into the scene fade colour. iPhone, measured on the picture: 60 % at the
+  melts into the scene fade color. iPhone, measured on the picture: 60 % at the
   top, 20 % at 11.6 %, clear from 23.2 % to 60 %, 55 % at 80 %, solid exactly at
   its bottom edge. iPad, measured on the screen: 60 %, 20 % at 8 %, clear from
   16 % to 50 %, 55 % at 68 %, solid by 84 %.
@@ -1485,16 +1485,16 @@ The app opens offline in about a second, so loading is one calm screen: the Home
 scene (same image, fit and alignment as Home, so nothing jumps), fading into
 green at the bottom, and one column docked bottom centre: the mark, "Golden
 Moments" (`moments-display`, 48 on iPad), "Getting today ready" (`moments-body`,
-20 on iPad, secondary text colour) and three dots. Mark and bottom gap per form
+20 on iPad, secondary text color) and three dots. Mark and bottom gap per form
 factor: 104 / 88 (iPhone), 136 / 120 (iPad portrait), 120 / 120 (iPad landscape, as portrait, so the mark does not jump after the launch screen; Tuấn, 2026-12-22).
-The dots are paper coloured, 8 px, and their opacity (1 / .55 / .25) rotates on a
+The dots are paper colored, 8 px, and their opacity (1 / .55 / .25) rotates on a
 1.6 s ease-in-out loop; with Reduce Motion they stay still. No spinner, no
 percentage, no countdown, no artificial delay. When Home is ready its sheet slides
 up over the same scene (a fade with Reduce Motion), and Home's own picture fades in
 over the garden in 200 ms (at once with Reduce Motion). The column reads "Golden
 Moments. Getting today ready." once; the dots are excluded from semantics.
 
-A scene picture that is not decoded yet shows green paper (the scene fade colour)
+A scene picture that is not decoded yet shows green paper (the scene fade color)
 with the same three dots, then the picture fades in over 200 ms.
 
 ### Idle hints
