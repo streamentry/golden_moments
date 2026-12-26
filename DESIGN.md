@@ -1126,12 +1126,18 @@ await Hồng's confirmation and are set in one place, `support_level.dart`).
 - **Pictures.** A board shows single things, never a whole painted scene. No picture comes
   twice, and things easily taken for one another (teapot and kettle) are kept apart while
   the set has others (`board_pictures.dart`). One board has one style: the painted tiles of
-  one theme, the simple drawings of one theme, the photo-style pictures of one theme, or
-  family photos.
+  one theme, the simple drawings of one theme, the photo-style pictures of one theme, the
+  old-days pictures of one theme and one region, or family photos.
 - **Photo-style**: 84 pictures in five themes (Animals, Cars and travel, Food, Flowers,
   Places), generated with an AI image tool (`docs/photo-style-image-sources.json`). They look
   like photographs and are not: never call them real photos. A car is named by its colour or
   kind, never by a make (product owner Tuấn, 2026-12-24).
+- **The old days**: 64 pictures of things from some decades ago, generated with an AI image
+  tool (`docs/old-days-image-sources.json`). They look like old photographs and are not: never
+  call them real photos. Four themes of its own (Home, Cars and travel, Streets, Music), each
+  with eight pictures from Europe and eight from Asia. A board has pictures of one region only
+  and at most 16 tiles; a larger chosen size stays saved. The conversation ideas are open and
+  about today or the picture, never "Do you remember" (product owner Tuấn, 2026-12-26).
 - **Family photos** are a card of the theme chooser when at least two photos are shown and
   they are not turned off in Picture styles; a hidden photo is never used. The board is the largest size up to
   the chosen one that the photos can fill, and the chosen size stays saved. It never tests
@@ -1150,43 +1156,59 @@ Product owner Tuấn, 2026-12-25. Picture pairs and Look together share one choo
 
 - **Four cards at a time**, two to a row (four on an iPad on its side), nothing to scroll at
   100 % text. A small phone first gives up room around the name, then picture height, from
-  `moments-theme-picture-target` down to `moments-theme-picture-min`. Only on an iPhone SE in a
-  language with long names, as German, is a little left to scroll.
+  `moments-theme-picture-target` down to `moments-theme-picture-min`. Where it is still tight
+  a name that would need two lines is set a little smaller on one. On a phone less than 700
+  high "Choose a theme" is not drawn above the style row; a screen reader still reads it.
+- **The style row** (Picture pairs, `MomentsSegmentRow`; product owner Tuấn, 2026-12-26)
+  stands between the heading and the cards: Photo, Simple, Painted, Old days, always in this
+  order, only the styles that are on, and no row when one is on. A tap swaps the cards in
+  place and is saved as the style shown first, so Start follows. Selection changes colour
+  only: nothing moves or grows. Each cell is a button of a group that reads out selected, at
+  least 56 high. A long word may take width from its neighbours. From 130 %
+  text, or when the words do not fit, there are two cells to a row and the page scrolls.
 - **The order never changes** between visits: Animals, Cars and travel, Food, Family photos,
   Music, Flowers, Places, Home life, Work and trades. The person's interests come first. A
-  theme with nothing to show leaves its place to the next. In Look together Family photos stand
+  theme with nothing to show leaves its place to the next. In Picture pairs the cards are the
+  themes of the selected style; The old days has its own four and no More themes. In Look together Family photos stand
   first.
 - **More themes** swaps the cards in place and reads First themes on the last ones. Cards,
   button and Play again stay where they are, also when the last group has fewer cards.
-- **Play again** (Picture pairs) appears under the cards once a round was played: the last
-  theme in the same style, two taps from Home. Its room is kept from the first visit, so its
-  arrival moves nothing. When the style is off or has no pictures the next one is used; when
+- **Play again** (Picture pairs) appears between the cards and More themes once a round was
+  played: always the last game in the style it was played in, whichever style is selected.
+  Until then More themes stands right under the cards. When the style is off or has no pictures the next one is used; when
   the theme has none left the card is not shown.
-- **A tap on a theme starts it** in the first style that is on and has pictures for it. One
+- **A tap on a theme starts it** in the selected style. One
   round has one style. Painted opens a painted scene of the theme with its three rounds, never
   a hidden one, and another scene the next time.
 - **The end of a round** has Play again (gold), then Themes and Pictures in one row. Pictures
   opens "Which pictures?": the styles that are on and have pictures for this theme, "Just
   played" on the current one. It changes this game, not the carer's setting. With one style,
-  and for family photos, there is no Pictures button and Themes fills the row.
+  for family photos and for The old days (its themes belong to no other style), there is no
+  Pictures button and Themes fills the row.
 - **Look together** of a theme shows up to twelve pictures from the styles that are on.
-- **Painted scenes**, the last card of both while Painted is on, lists every painted scene
+  The old days is one card there; when it is the only style, its four themes are the cards.
+- **Painted scenes**, the last card of Picture pairs in the Painted style and of Look
+  together while Painted is on, lists every painted scene
   with the favorites first, so that single scenes and favorites stay in reach.
 
 ### Picture styles
 
-Product owner Tuấn, 2026-12-25. Three styles: Photo-style, Simple, Painted, in that order
-until somebody chooses. Kept on the device only (`moments_picture_styles_v1`) and never sent.
+Product owner Tuấn, 2026-12-25; The old days added 2026-12-26. Four styles: Photo-style,
+Simple, Painted, The old days, in that order until somebody chooses. Kept on the device only (`moments_picture_styles_v1`) and never sent.
 
-- **First run**, step 3 of 4: "Which pictures do they like?" Several may be chosen; those
+- **First run**, step 3 of 4: "Which pictures do they like?" with the first three styles; The
+  old days is found in the style row and the carer area. Several may be chosen; those
   come first and nothing is turned off. Not sure yet clears the others; Not sure yet, nothing
   or Skip leave the usual order and count as no choice. Steps 2 and 3 have Back. Who finished the first run before
   does not see it again.
 - **Carer area › Picture styles**: a switch for each style, Show first among the ones that are
-  on, and Family photos. The last style that is on is locked. Turning a style off deletes
-  nothing.
-- **Start follows the choice** (product owner Tuấn, 2026-12-26). Once Photo-style or Simple
-  was chosen to come first (first run or Show first), Start and Start playing open Picture
+  on, Family photos and, while The old days is on, which places to show. The last style that
+  is on is locked. Turning a style off deletes nothing.
+- **Places of The old days**: A mix of both (default), Asia or Europe. One game is one region;
+  a mix takes the other region for the next game. An unfinished board keeps its own.
+- Settings of an earlier version load unchanged, with The old days on and last.
+- **Start follows the choice** (product owner Tuấn, 2026-12-26). Once a style other than
+  Painted was chosen to come first (first run, style row or Show first), Start and Start playing open Picture
   pairs of a theme that has that style, the person's interests first; Today's pictures and the
   reminder use single pictures of it. With Painted chosen, or nothing chosen, Start is the
   painted session. A choice is saved as one, because choosing only Photo-style gives the usual
