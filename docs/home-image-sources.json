@@ -1,0 +1,218 @@
+{
+  "meaning": "The pictures behind Home while Start opens a theme (GM_REDESIGN): one for each theme in Photo-style, Simple and, for each region, The old days. Every one was generated with a GPT image tool in December 2026 from the look of the app's own pictures. None is a photograph, however much some look like one. Never call them real or old photos in the app, the store listing or the docs.",
+  "tool": "GPT image generation",
+  "approved_by": "product owner Tuấn, 2026-12-26 (the drawing of Home with these pictures); rights not reviewed",
+  "derivation": "1024 x 1536 px PNG stored as lossy WebP of the same size (cwebp -m 6, quality 92 for Simple, 84 for the others); no crop, flip or retouch",
+  "images": [
+    {
+      "id": "old-home-asia",
+      "name": "Television",
+      "asset": "assets/images/home/old-home-asia.webp",
+      "sha256": "e41d423f318ed2fa74b9f3bddc54592e48dca74cd0c3968beaef6154c0feba90",
+      "bytes": 77916,
+      "original": "ngay-xua-trong-nha-a.png",
+      "original_sha256": "6878108281becd0349f0d035969557ececf705836fb96297032cbe7f12ac71b0",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: show the same television with the same film look, faded colours, fine grain, on a plain tiled floor in front of a plain wall in an Asian home. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-home-eu",
+      "name": "Armchair",
+      "asset": "assets/images/home/old-home-eu.webp",
+      "sha256": "93856b64f6259865e1aa11e5a4beb79434d218c9a76e30f2a8d4222a6693541f",
+      "bytes": 142872,
+      "original": "ngay-xua-trong-nha-eu.png",
+      "original_sha256": "3e7de2df476c6facc2524257ea45e8d91cb2405ac774026f525e9e5593442edd",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: show the same armchair with the same film look, faded colours, fine grain, on a plain brown carpet in front of a plain papered wall. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-music-asia",
+      "name": "Cassette player",
+      "asset": "assets/images/home/old-music-asia.webp",
+      "sha256": "d87a382bd3e116b9564945c79ed08c9b967b25f901703c60b582c8d0a2f47237",
+      "bytes": 76716,
+      "original": "ngay-xua-am-nhac-a.png",
+      "original_sha256": "35c0d577dd578a25ad6af4a206570a2b1873c91f85113c10c6ec08967e41a090",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: show the same record player with the same film look, faded colours, fine grain, on a plain wooden cabinet in front of a plain wall. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-music-eu",
+      "name": "Record player",
+      "asset": "assets/images/home/old-music-eu.webp",
+      "sha256": "969a23b177479c1a7346636d5a811113948c512cddf807cf902634841d4a0400",
+      "bytes": 146304,
+      "original": "ngay-xua-am-nhac-eu.png",
+      "original_sha256": "6dadcc5dfb3b0b76e86146b07d23e4688e95280088a63034daeed13d0b7f8c16",
+      "prompt": "Image 1 is a photograph with a 1980s colour print film look: show the same portable cassette player with the same film look, faded colours, fine grain, standing on a plain wooden table seen slightly from above, in front of one plain softly lit cream wall that fills the whole top of the picture. Composition for a phone background: the main subject is whole, its centre 40% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 25% and 57% of the height, including its feet, plate or base, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-streets-asia",
+      "name": "Bicycles by a yellow wall",
+      "asset": "assets/images/home/old-streets-asia.webp",
+      "sha256": "806ca2e24f0783fdcc50c6c9c0897bd3ebb3d2606f6da4bab67ba1390b2a85a1",
+      "bytes": 151012,
+      "original": "ngay-xua-pho-a.png",
+      "original_sha256": "e30ad7192346d52b1fb628cce9015173d70f392a299048c670b5d3bc5fcd9594",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: a new photograph of two old bicycles leaning against one tall plain weathered yellow wall that runs unbroken up to the top edge, same film look, faded colours, fine grain, one branch of pink bougainvillea hanging in at the top left, no windows, no roof, no seams; plain paved street in front. Composition for a phone background: the main subject is whole, its centre 40% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 25% and 57% of the height, including its feet, plate or base, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-streets-eu",
+      "name": "Market stall",
+      "asset": "assets/images/home/old-streets-eu.webp",
+      "sha256": "3c5a45ca78467debecb33b30962df7e0fe62e0cf1d88c71208c150f0a3bb8301",
+      "bytes": 147418,
+      "original": "ngay-xua-pho-eu.png",
+      "original_sha256": "113002d496c277972a8b411703da66cfba0dfcd3a35449d551ccd9b051cc2762",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: show the same fruit stall with the same film look, faded colours, fine grain, on a quiet paved street with plain house fronts behind. No price signs. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-travel-asia",
+      "name": "Cyclo",
+      "asset": "assets/images/home/old-travel-asia.webp",
+      "sha256": "7973adb94756cce61f034fbe6e5f37ea8cf79cd2f3b5ad012c10d2f552462cc0",
+      "bytes": 190586,
+      "original": "ngay-xua-xe-a.png",
+      "original_sha256": "7b9a571df3eee396cc42e8f7dc6a47b426d8f4fd82a65fe93f5a933cc429b5cf",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: show the same cycle rickshaw with the same film look, faded colours, fine grain, standing on a quiet street in front of a plain wall in Vietnam. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "old-travel-eu",
+      "name": "Green and cream car",
+      "asset": "assets/images/home/old-travel-eu.webp",
+      "sha256": "7f821dfab60b11dffa399578be111723a5667d5053a93cb5a230d616845e6a25",
+      "bytes": 197296,
+      "original": "ngay-xua-xe.png",
+      "original_sha256": "47b5d88bc062e8905a54cef3825bbac00df8c06960e7a5cbcbf3144d25bfa40b",
+      "prompt": "Image 1 is a photograph with a 1970s colour print film look: show the same car with the same film look, slightly faded colours, fine grain, parked on a quiet street in front of simple houses. Composition for a phone background: the main subject is whole, its centre one third down from the top edge, it fills about 75% of the width and lies entirely between 14% and 52% of the height. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "photo-animals",
+      "name": "Cow in a meadow",
+      "asset": "assets/images/home/photo-animals.webp",
+      "sha256": "0abf309571edb0958a55928f2cf74bf257211d925dacf872937963690cb68d2e",
+      "bytes": 255744,
+      "original": "anh-chup-con-vat.png",
+      "original_sha256": "90e4890f1d4a8ccfe7888d6e62afe008ac19f87cdc8cbea04155ecf7907d777c",
+      "prompt": "Image 1 shows a cow: show the same cow, same markings, same photographic look, standing in an open green meadow under a soft sky with distant trees low on the horizon, natural daylight, simple background. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it fills about 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "photo-garden",
+      "name": "Red hibiscus",
+      "asset": "assets/images/home/photo-garden.webp",
+      "sha256": "4c88a5c4ff4d2319fca8b5e3d508163e7f312911d57d57a54a6742141932ec48",
+      "bytes": 64452,
+      "original": "anh-chup-hoa.png",
+      "original_sha256": "717adc8c16c8b8014cb6efd843a858ac2c1d8ede03df965f8f9d09ba636ff689",
+      "prompt": "Image 1 shows a red hibiscus flower: show the same flower, same photographic look, one large bloom against softly blurred green leaves; the lower half is only blurred green leaves. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "photo-kitchen",
+      "name": "Pancakes with strawberries",
+      "asset": "assets/images/home/photo-kitchen.webp",
+      "sha256": "8a1efd2d979cb126e1a326a9ffbb717da360ef894c59412a2998324f4440c2bb",
+      "bytes": 106318,
+      "original": "anh-chup-mon-an.png",
+      "original_sha256": "8b950db93d7cb20eed561b4bb13d9311c07bad239826e6f4096ea3368cd6d1e2",
+      "prompt": "Image 1 shows a plate of pancakes with strawberries: show the same plate and food, same photographic look, on a plain light wooden table seen slightly from above, plain softly lit kitchen wall behind. Composition for a phone background: the main subject is whole, its centre 40% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 25% and 57% of the height, including its feet, plate or base, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "photo-seaside",
+      "name": "Snowy mountain",
+      "asset": "assets/images/home/photo-seaside.webp",
+      "sha256": "f14ba9277cbaba50758cbe3c8bf6a16a251839c0d5948c209c953e9d43706896",
+      "bytes": 277712,
+      "original": "anh-chup-phong-canh.png",
+      "original_sha256": "cd3f167379a1e1e3c14d442e34e47020e120ba35b042385e345ec8e0ce83b779",
+      "prompt": "Image 1 shows a snowy mountain: show the same mountain, same photographic look, the peak whole under a clear blue sky, a calm green meadow or lake in front. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "photo-travel",
+      "name": "Red car",
+      "asset": "assets/images/home/photo-travel.webp",
+      "sha256": "55926fda88fed73b0fdfe6b2a33492301a8ea26c8e6129f53ee1a9e5f3f32d85",
+      "bytes": 188228,
+      "original": "anh-chup-xe.png",
+      "original_sha256": "73eac087a7e9e2d76375138623e1d29e08998f1aa45b1f517fde0e3d815e4854",
+      "prompt": "Image 1 shows a small red car: show the same car, same photographic look, parked on a quiet clean road with a low hedge and soft sky behind, natural daylight. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-animals",
+      "name": "Dog",
+      "asset": "assets/images/home/simple-animals.webp",
+      "sha256": "d1bb060e036082821442ea2c1b2354fcdb365e7a8963b7f9537a0b60320658d8",
+      "bytes": 27376,
+      "original": "don-gian-con-vat.png",
+      "original_sha256": "b724fda14342eb68b7989fce078d6bc4548fa461e2f4f67eca22e7a99428b78a",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same dog in exactly the same drawing style, colours and line weight, on a plain pale warm pink background. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-garden",
+      "name": "Sunflower",
+      "asset": "assets/images/home/simple-garden.webp",
+      "sha256": "9438271426b485ba0e032deca5ad0b99748b2adb941b9f9f59cac6c2daa6a24b",
+      "bytes": 47066,
+      "original": "don-gian-hoa.png",
+      "original_sha256": "4fdcac31214f0f04290da5ea836e3e0fafb67c1320f242d6256fab21a19b52ce",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same sunflower in exactly the same drawing style, colours and line weight, the stem running down out of the lower half, on a plain pale green background. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-homelife",
+      "name": "Armchair",
+      "asset": "assets/images/home/simple-homelife.webp",
+      "sha256": "2251cb5c4d53455e73f7a4a5dc012f6ad9a0909655216dba34200973d3c92675",
+      "bytes": 15214,
+      "original": "don-gian-trong-nha.png",
+      "original_sha256": "270f195e0896662687a7a3adc1df6a43807a6c19e95f94eed5b9ac1bf1bec305",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same armchair in exactly the same drawing style, colours and line weight, on a plain pale floor band with a plain pale warm wall. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 40% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 25% and 57% of the height, including its feet, plate or base, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-kitchen",
+      "name": "Cup of coffee",
+      "asset": "assets/images/home/simple-kitchen.webp",
+      "sha256": "584269af314a053c5c827216afd28c9c5a9b1c6427abd8af60c9dd21ebfe972e",
+      "bytes": 33354,
+      "original": "don-gian-mon-an.png",
+      "original_sha256": "0892afc6ef32d936e36264281d3539340181ca16a0c17c18b62c7afab24e175a",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same cup and saucer in exactly the same drawing style, colours and line weight, on a plain pale table band with a plain pale warm background. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 40% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 25% and 57% of the height, including its feet, plate or base, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-music",
+      "name": "Record player",
+      "asset": "assets/images/home/simple-music.webp",
+      "sha256": "6d4b48400860154fcb0a106ae6cad1929926418b9e7709ca6353152be315d008",
+      "bytes": 47768,
+      "original": "don-gian-am-nhac.png",
+      "original_sha256": "f926d9eb9ffd105e87dfadd43ef7c19de969ec8de18c8bec8d7de5ed20e8c512",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same record player in exactly the same drawing style, colours and line weight, on a plain pale table band with a plain pale warm background. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-seaside",
+      "name": "Mountain",
+      "asset": "assets/images/home/simple-seaside.webp",
+      "sha256": "09a103bdd4beae8048fa0e9af47dd2e68252813b2f72d50fded5ecc15593f7f0",
+      "bytes": 24192,
+      "original": "don-gian-phong-canh.png",
+      "original_sha256": "f5111481690b65e5cec8abfea69be07321ad83c27da5c72557daa72841cf45d1",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same mountain in exactly the same drawing style, colours and line weight, with one plain flat green field below it and a plain pale sky. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-travel",
+      "name": "Blue car",
+      "asset": "assets/images/home/simple-travel.webp",
+      "sha256": "a8b7fa1c0eb54b7b007909c7e16d3b35a7841e1b1c97bbcbed2422a3fe382021",
+      "bytes": 26364,
+      "original": "don-gian-xe.png",
+      "original_sha256": "05c4bf0134ca0d5d1e93838f10e7a8bd9eadc3c74e4bb162017eaac39a85efc0",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same car in exactly the same drawing style, colours and line weight, on a plain pale road band with a plain pale warm background, perhaps one simple rounded hill. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre one third down from the top edge, it fills about 75% of the width and lies entirely between 14% and 52% of the height. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    },
+    {
+      "id": "simple-work",
+      "name": "Sewing machine",
+      "asset": "assets/images/home/simple-work.webp",
+      "sha256": "3e5eacc4ee2be0fbb3325a994547b72cd27312685a23bec94d080f93742e1cce",
+      "bytes": 35108,
+      "original": "don-gian-cong-viec.png",
+      "original_sha256": "9f223d109933c1f8e2811ed111f1d71aee952ec78105caf6b8842853a8602c77",
+      "prompt": "Image 1 is a simple flat drawing with bold dark outlines: show the same sewing machine in exactly the same drawing style, colours and line weight, on a plain pale table band with a plain pale warm background. Very few shapes, flat colours. Composition for a phone background: the main subject is whole, its centre 44% down from the top edge, it is as large as fits in at most 78% of the width and lies entirely between 26% and 62% of the height, so the whole top quarter is empty. Above it calm sky or wall with nothing important; the lower half is only a calm continuation of the ground, with no other object. No people, no text, no numbers, no brand names or badges, no border."
+    }
+  ]
+}

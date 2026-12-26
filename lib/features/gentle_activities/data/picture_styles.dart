@@ -373,12 +373,13 @@ class OldDaysRegionStore {
 
 /// The region of the next game of [theme]: the one an unfinished board saved
 /// under [sessionKey], in either round, has while it may still be shown,
-/// otherwise the one [places] gives after the last game. It is remembered as
-/// the last one.
-Future<MomentsOldDaysRegion> nextOldDaysRegion(
+/// otherwise [picked] or, without it, the one [places] gives after the last
+/// game.
+Future<MomentsOldDaysRegion> upcomingOldDaysRegion(
   MomentsOldDaysPlaces places, {
   MomentsTheme? theme,
   String? sessionKey,
+  MomentsOldDaysRegion? picked,
   GentleSessionStore sessionStore = const GentleSessionStore(),
   OldDaysRegionStore store = const OldDaysRegionStore(),
 }) async {
@@ -386,17 +387,36 @@ Future<MomentsOldDaysRegion> nextOldDaysRegion(
       ? null
       : await sessionStore.load(sessionKey) ??
             await sessionStore.load(momentsSecondRoundKey(sessionKey));
-  MomentsOldDaysRegion? region;
   if (saved != null && saved.cards.isNotEmpty) {
     for (final MapEntry(:key, value: pictures)
         in (theme?.oldDaysPictures ?? const {}).entries) {
       final mayShow =
           places == MomentsOldDaysPlaces.mix || places.after(null) == key;
       final ids = {for (final picture in pictures) picture.id};
-      if (mayShow && saved.cards.every(ids.contains)) region = key;
+      if (mayShow && saved.cards.every(ids.contains)) return key;
     }
   }
-  region ??= places.after(await store.load());
+  return picked ?? places.after(await store.load());
+}
+
+/// [upcomingOldDaysRegion] for a game that opens now: it is remembered as the
+/// last one.
+Future<MomentsOldDaysRegion> nextOldDaysRegion(
+  MomentsOldDaysPlaces places, {
+  MomentsTheme? theme,
+  String? sessionKey,
+  MomentsOldDaysRegion? picked,
+  GentleSessionStore sessionStore = const GentleSessionStore(),
+  OldDaysRegionStore store = const OldDaysRegionStore(),
+}) async {
+  final region = await upcomingOldDaysRegion(
+    places,
+    theme: theme,
+    sessionKey: sessionKey,
+    picked: picked,
+    sessionStore: sessionStore,
+    store: store,
+  );
   await store.save(region);
   return region;
 }

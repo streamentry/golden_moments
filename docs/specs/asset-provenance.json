@@ -251,6 +251,23 @@
       ]
     },
     {
+      "id": "moments-home-pictures",
+      "paths": [
+        "assets/images/home/"
+      ],
+      "count": 21,
+      "register": "docs/home-image-sources.json",
+      "recorded": "per image: SHA-256, byte size, file name and SHA-256 of the original and the prompt",
+      "source": "Generated with a GPT image tool in December 2026 from the look of the app's own generated pictures. They are not photographs; never call them real or old photos.",
+      "used_by": "lib/features/gentle_activities/data/moments_start_theme.dart (behind Home while Start opens a theme, GM_REDESIGN only).",
+      "rights_status": "unreviewed",
+      "missing": [
+        "a person's review of the tool's terms for commercial use of generated images",
+        "a person's check for vehicle designs, logos or other protected likenesses",
+        "a person's review date"
+      ]
+    },
+    {
       "id": "moments-first-run-illustrations",
       "paths": [
         "assets/images/moments/interest_bread.jpg",

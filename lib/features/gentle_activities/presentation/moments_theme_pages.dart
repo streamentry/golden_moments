@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:io';
-import 'dart:math';
 
 import 'package:golden_moments/features/gentle_activities/data/family_album.dart';
 import 'package:golden_moments/features/gentle_activities/data/family_photo_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_start_theme.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
@@ -444,61 +444,45 @@ class _MomentsThemePickerPageState extends State<MomentsThemePickerPage> {
   }
 }
 
-/// Start on Home while Painted is off: Picture pairs of a random theme, one
-/// they enjoy when there are any and not the last one played, in the style
-/// shown first. Themes at the end opens the chooser, as it does after any
-/// other game.
+/// Start on Home while it opens a theme: Picture pairs of [start], the one
+/// Home shows the picture of. Themes at the end opens the chooser, as it does
+/// after any other game.
 class MomentsStartThemePage extends StatefulWidget {
-  const new({super.key, this.random});
+  const new({super.key, this.start});
 
-  /// Replaceable in tests, so the pick is predictable.
-  final Random? random;
+  /// Picked here when null.
+  final MomentsStartTheme? start;
 
   @override
   State<MomentsStartThemePage> createState() => _MomentsStartThemePageState();
 }
 
 class _MomentsStartThemePageState extends State<MomentsStartThemePage> {
-  MomentsThemePictures? _pictures;
+  late MomentsStartTheme? _start = widget.start;
 
   @override
   void initState() {
     super.initState();
-    unawaited(_pick());
+    if (_start == null) unawaited(_pick());
   }
 
   Future<void> _pick() async {
-    final available = await MomentsAvailablePictures.load();
-    final interests = await const MomentsFirstRunStore().loadInterests();
-    final last = await const LastGameStore().load();
-    final themes = available.startThemes();
-    final enjoyed = [
-      for (final pictures in themes)
-        if (pictures.theme.enjoyedBy(interests)) pictures,
-    ];
-    final from = enjoyed.isEmpty ? themes : enjoyed;
-    final others = [
-      for (final pictures in from)
-        if (pictures.theme.id != last?.themeId) pictures,
-    ];
-    final pool = others.isEmpty ? from : others;
-    if (!mounted) return;
-    setState(
-      () => _pictures = pool[(widget.random ?? Random()).nextInt(pool.length)],
-    );
+    final start = await MomentsStartTheme.pick();
+    if (mounted) setState(() => _start = start);
   }
 
   @override
   Widget build(BuildContext context) {
-    final pictures = _pictures;
-    if (pictures == null) {
+    final start = _start;
+    if (start == null) {
       return momentsInPlayerTheme(
         context,
         const Scaffold(body: SizedBox.shrink()),
       );
     }
     return MomentsThemeGamePage(
-      pictures: pictures,
+      pictures: start.pictures,
+      region: start.region,
       onThemes: () => Navigator.of(context).pushReplacement(
         MomentsPlayerRoute<void>(
           builder: (_) => const MomentsThemePickerPage(

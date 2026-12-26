@@ -32,6 +32,7 @@ class MomentsHomeView extends StatelessWidget {
     this.onStartAgain,
     this.riseIn = false,
     this.scene = momentsHomeScene,
+    this.pale = false,
   }) : assert(
          todayRound == null || (onContinue != null && onStartAgain != null),
          'An unfinished Today session needs Continue and Start again.',
@@ -64,8 +65,14 @@ class MomentsHomeView extends StatelessWidget {
   /// The picture behind Home: the first corner picture of the scene Start
   /// (or Continue) plays, so the session opens on what Home showed. The
   /// garden scene is the loading screen's picture; when [scene] differs and
-  /// [riseIn] is set, [scene] fades in over it as Home appears.
+  /// [riseIn] is set, [scene] fades in over it as Home appears. While Start
+  /// plays a theme it is that theme's picture. Another [scene] later fades in
+  /// over the one before.
   final ImageProvider scene;
+
+  /// [scene] is pale at the top, unlike the painted scenes: it gets a second
+  /// shade, so the status bar stays legible.
+  final bool pale;
 
   @override
   Widget build(BuildContext context) {
@@ -166,7 +173,7 @@ class MomentsHomeView extends StatelessWidget {
           // A soft shade under the status bar and the chip, then the
           // picture melts into the scene background behind the sheet.
           MomentsHomePicture(
-            picture: _HomeScene(scene: scene, fadeIn: riseIn),
+            picture: _picture(context),
             over: const MomentsTopBlur(),
             fadeAlphas: gmMHomeFadeAlphas,
             coverStops: gmMHomeFadeStops,
@@ -222,6 +229,14 @@ class MomentsHomeView extends StatelessWidget {
     );
     return MomentsStatusBar(overPicture: true, child: page);
   }
+
+  /// One picture for both ways up, so turning an iPad does not fade it again.
+  Widget _picture(BuildContext context) => _HomeScene(
+    key: GlobalObjectKey(context),
+    scene: scene,
+    pale: pale,
+    fadeIn: riseIn,
+  );
 
   /// Picture pairs and Look together, two equal tiles in a row. Where a name
   /// would not fit, or the text is large, they stand one above the other.
@@ -298,7 +313,7 @@ class MomentsHomeView extends StatelessWidget {
             child: Stack(
               fit: StackFit.expand,
               children: [
-                _HomeScene(scene: scene, fadeIn: riseIn),
+                _picture(context),
                 const MomentsTopBlur(),
                 const MomentsTopShade(),
               ],
@@ -454,33 +469,71 @@ class _RiseState extends State<_Rise> with SingleTickerProviderStateMixin {
 
 String _gardenTitle(AppLocalizations l10n) => l10n.momentsThemeGarden;
 
-/// The Home picture: [scene] over the garden of the loading screen. When
-/// [fadeIn] and the two differ, [scene] fades in once over the garden
-/// (instantly with Reduce Motion); otherwise it simply shows.
-class _HomeScene extends StatelessWidget {
-  const new({required this.scene, required this.fadeIn});
+/// The Home picture. When [fadeIn], it fades in once (instantly with Reduce
+/// Motion): the first one over the garden of the loading screen, another one
+/// over the one before. Otherwise it simply shows.
+class _HomeScene extends StatefulWidget {
+  const new({
+    required this.scene,
+    required this.pale,
+    required this.fadeIn,
+    super.key,
+  });
 
   final ImageProvider scene;
+  final bool pale;
   final bool fadeIn;
 
   @override
-  Widget build(BuildContext context) {
+  State<_HomeScene> createState() => _HomeSceneState();
+}
+
+class _HomeSceneState extends State<_HomeScene> {
+  /// What [_HomeScene.scene] fades in over.
+  late Widget? _under = widget.scene == momentsHomeScene
+      ? null
+      : _picture(momentsHomeScene, pale: false);
+
+  @override
+  void didUpdateWidget(_HomeScene old) {
+    super.didUpdateWidget(old);
+    if (old.scene != widget.scene) {
+      _under = _picture(old.scene, pale: old.pale);
+    }
+  }
+
+  static Widget _picture(ImageProvider image, {required bool pale}) {
     final picture = MomentsSceneImage(
-      key: ValueKey(scene),
-      image: scene,
+      key: ValueKey(image),
+      image: image,
       alignment: Alignment.topCenter,
     );
-    if (!fadeIn || scene == momentsHomeScene) return picture;
+    return pale
+        ? Stack(
+            fit: StackFit.expand,
+            children: [
+              picture,
+              const Align(
+                alignment: Alignment.topCenter,
+                child: MomentsTopShade(),
+              ),
+            ],
+          )
+        : picture;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final picture = _picture(widget.scene, pale: widget.pale);
+    final under = _under;
+    if (!widget.fadeIn || under == null) return picture;
     final instant = MediaQuery.disableAnimationsOf(context);
     return Stack(
       fit: StackFit.expand,
       children: [
-        const MomentsSceneImage(
-          image: momentsHomeScene,
-          alignment: Alignment.topCenter,
-        ),
+        under,
         TweenAnimationBuilder<double>(
-          key: ValueKey(scene),
+          key: ValueKey(widget.scene),
           tween: Tween(begin: instant ? 1 : 0, end: 1),
           duration: instant
               ? Duration.zero

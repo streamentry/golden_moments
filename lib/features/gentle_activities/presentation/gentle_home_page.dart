@@ -9,6 +9,7 @@ import 'package:golden_moments/features/gentle_activities/data/high_contrast_set
 import 'package:golden_moments/features/gentle_activities/data/moments_daily.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_scenes.dart';
+import 'package:golden_moments/features/gentle_activities/data/moments_start_theme.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_themes.dart';
 import 'package:golden_moments/features/gentle_activities/data/picture_styles.dart';
 import 'package:golden_moments/features/gentle_activities/data/scene_preferences.dart';
@@ -82,6 +83,14 @@ class _GentleHomePageState extends State<GentleHomePage>
   /// The interests [_upcoming] was picked for: when they change (the first
   /// run or the carer area saves new ones) Start picks again.
   String? _upcomingFor;
+
+  /// The theme Start plays next while it does not play a painted scene,
+  /// picked ahead for the same reason.
+  MomentsStartTheme? _startTheme;
+
+  /// The picture behind Home now. It follows [_wantedPicture] once that is
+  /// decoded.
+  ({ImageProvider image, bool pale}) _picture = _garden;
 
   /// Moments redesign: Home is ready once the saved Today session is read
   /// and the scene is decoded; the loading screen shows until then.
@@ -234,16 +243,24 @@ class _GentleHomePageState extends State<GentleHomePage>
         avoid: daily,
       );
     }
-    final shown = unfinished ? _sceneById(progress.sceneId) : upcoming;
-    if (shown != null && mounted) {
+    final startTheme = PictureStylesStore.lastKnown.startPlaysTheme
+        ? await MomentsStartTheme.pick(now: _startTheme)
+        : null;
+    final shown = _pictureOf(
+      unfinished ? _sceneById(progress.sceneId) : upcoming,
+      unfinished ? null : startTheme,
+    );
+    if (mounted) {
       // Home appears with its picture ready, not fading in from paper.
-      await precacheImage(shown.corner1, context).catchError((Object _) {});
+      await precacheImage(shown.image, context).catchError((Object _) {});
     }
     if (!mounted) return;
     setState(() {
       _today = unfinished ? progress : null;
       _upcoming = upcoming;
       _upcomingFor = pickedFor;
+      _startTheme = startTheme;
+      _picture = shown;
       _todayLoaded = true;
     });
   }
@@ -261,18 +278,45 @@ class _GentleHomePageState extends State<GentleHomePage>
     return null;
   }
 
-  /// The picture behind Home: the first corner of the saved scene, or of
-  /// the scene Start plays next. While Start plays a theme it is decoration.
-  ImageProvider get _homeScene =>
-      (_today != null ? _sceneById(_today?.sceneId) : _upcoming)?.corner1 ??
-      momentsHomeScene;
+  static const ({ImageProvider image, bool pale}) _garden = (
+    image: momentsHomeScene,
+    pale: false,
+  );
 
-  /// Start opens a random painted scene, or Picture pairs of a random theme
-  /// in the style that was chosen to come first
+  /// The picture of what Start or Continue opens: that of the theme, or the
+  /// first corner of the painted scene.
+  static ({ImageProvider image, bool pale}) _pictureOf(
+    MomentsScene? scene,
+    MomentsStartTheme? theme,
+  ) => switch ((theme?.homePicture, scene)) {
+    (final picture?, _) => (image: picture, pale: true),
+    (_, final scene?) => (image: scene.corner1, pale: false),
+    _ => _garden,
+  };
+
+  ({ImageProvider image, bool pale}) get _wantedPicture => _today != null
+      ? _pictureOf(_sceneById(_today?.sceneId), null)
+      : _pictureOf(_upcoming, _startTheme);
+
+  Future<void> _showWantedPicture() async {
+    final wanted = _wantedPicture;
+    await precacheImage(wanted.image, context).catchError((Object _) {});
+    if (mounted && wanted == _wantedPicture) setState(() => _picture = wanted);
+  }
+
+  /// Start opens the painted scene or the theme Home shows
   /// ([MomentsPictureStyles.startPlaysTheme]).
-  void _openStart() => PictureStylesStore.lastKnown.startPlaysTheme
-      ? _open(const MomentsStartThemePage())
-      : _openToday();
+  void _openStart() {
+    final styles = PictureStylesStore.lastKnown;
+    if (!styles.startPlaysTheme) return _openToday();
+    final theme = _startTheme;
+    // A choice made a moment ago may be ahead of the pick.
+    _open(
+      MomentsStartThemePage(
+        start: theme != null && theme.fits(styles) ? theme : null,
+      ),
+    );
+  }
 
   /// The painted session: Continue opens the saved one at its step.
   void _openToday([TodayProgress? resume]) =>
@@ -295,6 +339,12 @@ class _GentleHomePageState extends State<GentleHomePage>
         _upcomingFor = pickedFor;
       });
     }
+    final startTheme = PictureStylesStore.lastKnown.startPlaysTheme
+        ? await MomentsStartTheme.pick(now: _startTheme)
+        : null;
+    if (!mounted) return;
+    _startTheme = startTheme;
+    unawaited(_showWantedPicture());
     // A style they just chose opens even over an unfinished painted session,
     // which stays saved behind Continue on Home.
     _today == null || PictureStylesStore.lastKnown.startPlaysTheme
@@ -477,7 +527,8 @@ class _GentleHomePageState extends State<GentleHomePage>
         onStartPlaying: () => unawaited(_startAfterFirstRun()),
         home: MomentsHomeView(
           riseIn: true,
-          scene: _homeScene,
+          scene: _picture.image,
+          pale: _picture.pale,
           onStart: _openStart,
           todayRound: _today?.step.round,
           todayTitle: _todayTheme?.name,

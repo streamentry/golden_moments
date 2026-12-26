@@ -93,6 +93,8 @@ flutter:
     - assets/images/photo_style/
     # The old days: AI-generated as well (docs/old-days-image-sources.json).
     - assets/images/old_days/
+    # Behind Home, AI-generated as well (docs/home-image-sources.json).
+    - assets/images/home/
     - assets/sounds/
     # Living picture of Rocky bay (Moments, scenes with sound and movement).
     - assets/live/animals-pond/

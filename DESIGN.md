@@ -1235,7 +1235,7 @@ Simple, Painted, The old days, in that order until somebody chooses. Kept on the
 - **A style that is off is in no activity.** With Painted off, Start on Home opens a theme (the
   person's interests first) instead of a painted session, Today's pictures and the reminder use
   single pictures, and an unfinished painted session is kept but not offered until Painted is
-  on again. The painting behind Home is decoration and stays.
+  on again.
 
 ### Carer parts
 
@@ -1343,7 +1343,18 @@ indicator, and stays under Reduce Motion (boards 54c, 54d):
   from the person's interests; with an unfinished session, the first corner of
   that session's scene. Start then opens on exactly that scene (product owner
   Tuấn, 2026-12-14). Before any scene is chosen, the garden scene shows.
-  While Start opens a theme (Picture styles) the painting is decoration.
+- While Start opens a theme (Picture styles), Home shows a picture of exactly that theme in
+  exactly the style it opens in, for The old days also in that region (product owner Tuấn,
+  2026-12-26). The theme is picked ahead (`MomentsStartTheme`) and stays until it was played or
+  the style, the places or the interests change, not on every visit. A theme without pictures in
+  the first style shows its picture of the style it does open in. Never a family photo.
+- These 21 pictures are 2:3, their subject 26 to 62 % down, the top quarter empty
+  (`docs/home-image-sources.json`). They are pale at the top, so they have the shade of a
+  picture above content (`MomentsTopShade`) under Home's own: white on the status bar keeps
+  4.5:1. The painted scenes keep Home's shade alone.
+- Another picture is decoded first, then fades in once over the one before (150/200 ms,
+  instantly with Reduce Motion). The sheet, the chip and the buttons do not move, and turning an
+  iPad does not fade it again. The loading and launch screens keep the garden.
 - On an iPhone the Home picture is as wide as the screen and shown whole at the
   top (402 × 603), never cropped at the sides; the loading and iOS launch screens
   show it the same way, so nothing moves between them (`MomentsHomePicture`,

@@ -57,6 +57,7 @@ class MomentsThemeGamePage extends StatefulWidget {
     required this.pictures,
     super.key,
     this.style,
+    this.region,
     this.lastSceneId,
     this.onThemes,
     this.onDone,
@@ -71,6 +72,10 @@ class MomentsThemeGamePage extends StatefulWidget {
   /// The style to start with; the theme's first when null or when it is no
   /// longer offered.
   final MomentsPictureStyle? style;
+
+  /// The region the first game of The old days has, unless an unfinished
+  /// board has the other one; null for whichever is next.
+  final MomentsOldDaysRegion? region;
 
   /// The painted scene played last time: the first one now is another.
   final String? lastSceneId;
@@ -125,6 +130,7 @@ class _MomentsThemeGamePageState extends State<MomentsThemeGamePage> {
       widget.pictures.places,
       theme: widget.pictures.theme,
       sessionKey: _sessionKey,
+      picked: widget.region,
     );
     if (mounted) setState(() => _region = region);
   }
