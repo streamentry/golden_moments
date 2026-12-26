@@ -1,0 +1,3 @@
+tags:
+  # Read by very_good test in CI: the file runs on its own.
+  skip_very_good_optimization:

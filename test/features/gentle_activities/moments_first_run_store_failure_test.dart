@@ -1,3 +1,8 @@
+// CI merges test files into one run, where another file's mock storage would
+// replace the failing storage this file needs.
+@Tags(['skip_very_good_optimization'])
+library;
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_moments/features/gentle_activities/data/moments_first_run_store.dart';
 
