@@ -134,12 +134,14 @@
       "paths": [
         "assets/icons/app_icon.png",
         "assets/icons/app_icon_padded.png",
+        "assets/icons/app_icon_adaptive_background.png",
+        "assets/icons/app_icon_adaptive_foreground.png",
         "assets/icons/app_icon_bk.png"
       ],
-      "source": "assets/icons/app_icon.png (the launcher icon source, also used to generate the iOS and Android icons) is the 1024 px RGB square without alpha made by Tuan (the designer) in the Moments hi-fi, board \"05 Brand / App icon Moments\", exported 2026-12-13 as AppIcon-1024.png. Owned by the app owner. app_icon_padded.png and app_icon_bk.png are earlier files, still used by the native splash and older builds.",
+      "source": "assets/icons/app_icon.png (the launcher icon source, also used to generate the iOS and Android icons) is the 1024 px RGB square without alpha made by Tuan (the designer) in the Moments hi-fi, board \"05 Brand / App icon Moments\", exported 2026-12-13 as AppIcon-1024.png. Owned by the app owner. app_icon_padded.png (Android splash) is that icon with rounded corners on a transparent canvas. The two adaptive files are its green gradient extended outward and its heart-and-drop mark cut out, for the Android adaptive icon (2026-12-31). app_icon_bk.png is an earlier, unused file.",
       "rights_status": "unreviewed",
       "missing": [
-        "a person's review date for the earlier padded and bk files"
+        "a person's review date for the earlier bk file"
       ]
     },
     {
