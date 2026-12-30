@@ -58,6 +58,7 @@ FALLBACKS = {
 PROTECTED_EXACT = {
     'Golden Moments',
     'Dementia Games: Golden Moments',
+    'Dementia Games & Reminiscence',
     'Cloudjet Solutions Pte. Ltd.',
 }
 

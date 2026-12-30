@@ -1,1 +1,1 @@
-memory,seniors,elderly,matching,caregiver,reminiscence,family,picture,puzzle,grandparents,nostalgia
+memory,seniors,elderly,matching,caregiver,alzheimers,family,picture,puzzle,grandparents,nostalgia
