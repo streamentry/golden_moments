@@ -10,7 +10,7 @@ PROJECT = ROOT / 'ios/Runner.xcodeproj/project.pbxproj'
 
 class PrivacyManifestTests(unittest.TestCase):
     """The app's own privacy manifest matches what the app does: no tracking,
-    the two data types the anonymous usage statistics collect (not linked,
+    the three data types the anonymous usage statistics collect (not linked,
     analytics only; docs/specs/telemetry.md), and a stated reason for each
     required-reason API its own code relies on."""
 
@@ -28,9 +28,11 @@ class PrivacyManifestTests(unittest.TestCase):
         }
         # App opens and session length are Product Interaction; the random
         # install identifier the app makes for itself is declared as Device ID.
+        # The service stores the country of a request: Coarse Location.
         self.assertEqual(set(collected), {
             'NSPrivacyCollectedDataTypeProductInteraction',
             'NSPrivacyCollectedDataTypeDeviceID',
+            'NSPrivacyCollectedDataTypeCoarseLocation',
         })
         for name, entry in collected.items():
             with self.subTest(data_type=name):

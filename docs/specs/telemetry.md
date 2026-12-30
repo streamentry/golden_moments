@@ -174,15 +174,17 @@ appear only if someone runs those builds with a key. With two ids it would be si
   location, contacts or storage permission. Google Play shows "full network
   access". `tests/test_network_boundary.py` pins that INTERNET is the only
   permission. Decision: approved with this record, for the statistics only.
-- **iOS privacy manifest.** `PrivacyInfo.xcprivacy` now lists two collected data
+- **iOS privacy manifest.** `PrivacyInfo.xcprivacy` now lists three collected data
   types, each not linked to the person, not used for tracking, purpose
-  Analytics: Product Interaction and Device ID (the random install id).
+  Analytics: Product Interaction, Device ID (the random install id) and Coarse
+  Location (the service stores the country of a request; owner, 2026-12-25). The
+  app itself never reads a location and asks for no location permission.
   `NSPrivacyTracking` stays false with no tracking domains.
   `tests/test_privacy_manifest.py` pins it. No App Transport Security change
   (HTTPS).
 - **App Store label:** "Data Not Linked to You": Usage Data (Product
-  Interaction) and Identifiers (Device ID). **Google Play Data safety:** App
-  activity: App interactions, and Device or other IDs; collected, not shared,
+  Interaction), Identifiers (Device ID) and Location (Coarse Location). **Google Play Data safety:** App
+  activity: App interactions, Device or other IDs, and Approximate location; collected, not shared,
   encrypted in transit, and the person can ask to turn collection off in the
   app (it is on by default, not required). These need to be entered in App
   Store Connect and Play Console by hand before the next release; the merge does

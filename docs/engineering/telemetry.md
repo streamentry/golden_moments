@@ -18,7 +18,7 @@ https://github.com/RunLumi/telemetry/blob/main/docs/ADOPTING.md first.
    mounted in `lib/bootstrap.dart`. `AppTelemetry` has no event method. One app id
    for both platforms, `com.mindfulness.goldenmoments`, with a platform field;
    not the Android application id. Android declares only `INTERNET`.
-   `ios/Runner/PrivacyInfo.xcprivacy` lists Product Interaction and Device ID,
+   `ios/Runner/PrivacyInfo.xcprivacy` lists Product Interaction, Device ID and Coarse Location,
    not linked, no tracking.
 3. **Build config.** A release needs `TELEMETRY_ENDPOINT` (https base URL, no
    path), `TELEMETRY_KEY` (43 base64url characters) and `TELEMETRY_KID` (for
@@ -48,8 +48,8 @@ https://github.com/RunLumi/telemetry/blob/main/docs/ADOPTING.md first.
 6. **Store text and consent.** Listings carry an "ANONYMOUS USAGE STATISTICS"
    section in all 116 locales (`metadata/`); keep it. The owner enters the
    labels by hand: App Store "Data Not Linked to You" (Usage Data: Product
-   Interaction; Identifiers: Device ID) and Google Play Data safety (App
-   activity: App interactions; Device or other IDs; collected, not shared,
+   Interaction; Identifiers: Device ID; Location: Coarse Location) and Google Play Data safety (App
+   activity: App interactions; Device or other IDs; Approximate location; collected, not shared,
    encrypted in transit). Merging updates neither. First launch: the first
    events are sent when the app first comes forward, before anyone can find the
    switch, with no prompt (owner's choice). Regions that need consent before any
