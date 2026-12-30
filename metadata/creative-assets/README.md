@@ -11,7 +11,7 @@ pictures as style references. No words, so one file serves every language.
 | `header-source.png`, `search-source.png` | Images as generated, before upscaling |
 
 Four directions were compared (garden bench, open album, two cards, six cards); the bench
-became the header and the two cards were refined once for the search image. The key art of
+became the header and the two card directions were combined, in two versions, for the search image. The key art of
 both sits inside Apple's safe area. These are illustrations, not pictures of the app's screens.
 
 ## Header prompt
@@ -24,6 +24,6 @@ References: `assets/images/moments/scene_kitchen.jpg`, `scene_home.jpg`, `intere
 ## Search prompt
 
 > Use the imagegen skill in its built-in image_gen mode to make exactly ONE landscape 3:2 image, highest quality and largest size available. Style, light and card designs must match the attached images exactly: warm sunlit storybook oil/gouache, dappled leaf light, dark forest green linen (#1E5A39), cream square cards with softly rounded corners. No people, no hands, no text, no letters, no numbers, no logos, no phone, no interface, no border. Opaque, edge to edge.
-> Recreate the attached picture of the two teapot cards on green linen with the same roses in the top left and bottom right corners, but seen from a little further away: the pair of identical teapot cards stays exactly centred and spans only 54 percent of the image width and 38 percent of its height, with generous calm green cloth and dappled light all around, and a gentle golden glow around the pair. In the upper right and lower left lie two more cream cards in soft shade, partly out of the picture: one with a coral rose, one with a red-striped deckchair.
+> Composition, seen from straight above: in the exact centre two IDENTICAL cream cards side by side, each with the same rose-painted cream teapot, together spanning 52 percent of the image width and each about 38 percent of the image height, with a gentle warm golden glow around the pair. Clearly separated from them and in softer shade, four other cards of the same size lie face up around the edges and are partly cut off by the image border: a coral rose card at far left, a red-striped deckchair card at far right, a loaf of bread card at the top, a garden bench card at the bottom. One loose real rose with leaves in a lower corner. The glowing pair must be unmistakably the subject at thumbnail size.
 
 References: the two earlier search directions (two cards, six cards).
