@@ -149,7 +149,7 @@
       "paths": [
         "metadata/creative-assets/"
       ],
-      "source": "Generated 2026-12-31 with the Codex imagegen skill from this app's own scene pictures; prompts in metadata/creative-assets/README.md. Store art only, not in the app.",
+      "source": "Generated 2026-12-31 with the image generation skill of Codex from this app's own scene pictures; prompts in metadata/creative-assets/README.md. Store art only, not in the app.",
       "rights_status": "unreviewed",
       "missing": [
         "a person's review date"
