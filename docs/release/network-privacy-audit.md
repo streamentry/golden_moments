@@ -20,7 +20,7 @@ Machine-checked guard: [`tests/test_network_boundary.py`](../../tests/test_netwo
 1. **Firebase is removed from source and from the iOS build inputs.** The maintainer decided to remove it. On 2026-10-18 `ios/Podfile.lock` and the SwiftPM pins were regenerated on a Mac (Flutter 3.47.7, Xcode 27.1, CocoaPods 1.17.0): no pod remains besides Flutter, and both `Package.resolved` files were deleted because Firebase was the only remote Swift package. A `flutter build ios --release --no-codesign` of that commit embeds only `Flutter.framework` and `objective_c.framework`, its binary contains no `firebase`, Crashlytics, app-measurement or googleapis strings, the bundle identifier is unchanged and `Info.plist` declares only `NSPhotoLibraryUsageDescription`. The lock files are now guard-tested. This is a static build inspection, not a signed archive or traffic capture. Library manifests may still add `INTERNET`/network-state permissions to the **merged** Android manifest from other plugins; the merged result has not been inspected.
 2. **No runtime capture.** A clean install with network observation (airplane mode and a recording proxy), backgrounding, the picker flow and every explicit external action (share sheet, legal links) has not been run. Unexplained transmission is a release blocker.
 3. **OS and store transports** (photo retrieval, device backup of app data, store delivery, share destinations) are outside the app's control. The in-app guide mentions device backups and that the app does not upload copies; it does not describe the other transports, which the privacy policy must cover.
-4. **iOS App Privacy answers** have not been checked against a signed archive. The app now has its own `PrivacyInfo.xcprivacy` (added 2026-10-19, with the two usage statistics data types added 2026-12-19); the release build also carries plugin privacy manifests (Flutter, share_plus, shared_preferences_foundation, url_launcher_ios, image_picker_ios).
+4. **iOS App Privacy answers** were published on 2026-12-31 and match the app manifest in the signed 1.12.1 archive; the plugin manifests in it were not compared. The app now has its own `PrivacyInfo.xcprivacy` (added 2026-10-19, with two usage statistics data types added 2026-12-19 and Coarse Location in 1.12.1); the release build also carries plugin privacy manifests (Flutter, share_plus, shared_preferences_foundation, url_launcher_ios, image_picker_ios).
 5. **Web catalog** (`MainNavigation` on web) is a separate surface and is not covered by mobile claims.
 
 ## Remaining actions
@@ -46,14 +46,16 @@ default, with a switch in Help and privacy. Record, limits and tests:
   `lib/features/telemetry/` imports it; no other package or Dart file in `lib/`
   or `packages/` uses `http` or a socket.
 - Android declares `INTERNET` and nothing else sensitive. iOS declares Product
-  Interaction and Device ID, both not linked and not used for tracking, and
-  still no tracking domains.
+  Interaction, Device ID and Coarse Location (the statistics service stores the
+  country of a request), all not linked and not used for tracking, and still no
+  tracking domains.
 - Store answers: Apple "Data Not Linked to You" (Usage Data: Product
-  Interaction; Identifiers: Device ID). Google Play Data safety: App activity
-  (App interactions) and Device or other IDs, collected, not shared, encrypted
+  Interaction; Identifiers: Device ID; Location: Coarse Location). Google Play Data safety:
+  App activity (App interactions), Device or other IDs and Approximate location, collected, not shared, encrypted
   in transit.
 
 Still open (not verified): a runtime traffic capture on a clean install on a
 physical device showing only the telemetry host and the events listed in the
-spec, with the switch on and off; the signed archive checks above; entering the
-store answers; and the release build guard on a real iOS archive.
+spec, with the switch on and off; and the plugin manifests in the signed archive.
+Done with [1.12.1](app-store-1.12.1-build20.md): store answers published on both
+stores, and the app's own privacy manifest checked in the signed archive.
