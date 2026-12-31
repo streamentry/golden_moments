@@ -27,3 +27,21 @@ References: `assets/images/moments/scene_kitchen.jpg`, `scene_home.jpg`, `intere
 > Composition, seen from straight above: in the exact centre two IDENTICAL cream cards side by side, each with the same rose-painted cream teapot, together spanning 52 percent of the image width and each about 38 percent of the image height, with a gentle warm golden glow around the pair. Clearly separated from them and in softer shade, four other cards of the same size lie face up around the edges and are partly cut off by the image border: a coral rose card at far left, a red-striped deckchair card at far right, a loaf of bread card at the top, a garden bench card at the bottom. One loose real rose with leaves in a lower corner. The glowing pair must be unmistakably the subject at thumbnail size.
 
 References: the two earlier search directions (two cards, six cards).
+
+# Google Play banner (feature graphic)
+
+`play-feature-graphic-1024x500.png` replaced the purple banner with old app screens and a timer on
+2026-12-31. It is set for `en-US`, the only language that had its own banner. It has no words and is
+an illustration, not a picture of the app's screens. `play-feature-graphic-source.png` is the image as
+generated (1774 x 887), scaled down for the export.
+
+Three directions were compared: two upright cards in a garden, cards seen from above, and a real
+teapot between two cards. The first was refined in two versions, using the garden and light of the
+third; the version without cups was chosen because it reads best at thumbnail size.
+
+## Google Play prompt
+
+> Use the imagegen skill in its built-in image_gen mode to make exactly ONE wide landscape image, aspect ratio 2:1 (target 2048x1000 or larger), highest quality. Two images are attached. From the FIRST take the composition: two IDENTICAL cream square cards with softly rounded corners, each with the same rose-painted cream teapot, standing upright side by side, exactly centred, facing the viewer. From the SECOND take the garden, the golden evening light, the colours and the teapot design. Warm sunlit storybook oil/gouache, finely detailed, dignified and adult. The two cards must be the brightest thing in the picture, warm cream lit by golden sun with a gentle golden rim of light, sharp and level, equal in size and height, about 58 percent of the image height, together about 56 percent of the image width, with a narrow gap between them. They stand on a table with forest green linen (#1E5A39) and dappled leaf light. No other cards. No people, no hands, no text, no letters, no numbers, no logos, no phones, no user interface, no frame, no border. Opaque, edge to edge. It must read clearly at 300 pixels wide. Nothing important in the outer 12 percent on any side.
+> The table is otherwise calm and empty except for one loose coral rose with leaves lying low in front of the gap between the cards. Behind them a deep green garden, darker and softly blurred so the cards stand out strongly, with a few coral roses and lavender framing left and right and a glow of low sun directly behind the cards.
+
+References: the first and third directions.
